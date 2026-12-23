@@ -15,6 +15,14 @@ This file is for AI agents and for people. The building itself is described in [
 
 Groups 1 to 6 are held by genesisdone and Claude.
 
+## Settings
+
+Before the first model, write this into `rules.json` of realistic-model-remaster, so its checks hold you to our rules:
+
+```json
+{"sold_before": 2008, "never_print": ["STILTECH"]}
+```
+
 ## The plan
 
 Plans are in `plans/GROUP/NAME.json`. To begin, with both folders side by side:
