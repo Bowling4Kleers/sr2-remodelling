@@ -1,0 +1,592 @@
+{
+ "object": "Yellow painted concrete wheel stop",
+ "slug": "parking-block",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   2322,
+   297,
+   226
+  ],
+  "features": [
+   "Long low bar with a wide bevel along both upper edges, cut straight at the ends",
+   "Yellow paint on top and upper sides, peeling to grey stone with a ragged lower border",
+   "Small bare spots with a dark rim in the paint"
+  ],
+  "places": [
+   "Seven in one row on the upper lot of sr2_chunk151 (1354 to 1360) from x 1565 to 1586, z -1174 to -1163, about 3.8 apart, each turned a little differently"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the game still shows its 2008 model with painted-on detail"
+  ],
+  "keep": [
+   "length, section and row positions",
+   "paint that stops in a ragged line above the ground"
+  ]
+ },
+ "counterpart": {
+  "variant": "Precast concrete wheel stop, 7 ft class, two pin holes, two rain gaps in the lower edge, traffic yellow paint, 1990s",
+  "why": "The drawn seven foot stop has the same wide bevels and flat base; its section is 203 high and 305 wide, close to the original 226 by 297.",
+  "sources": [
+   "https://www.gilmorekramer.com (84 in concrete wheel stop with drain slots)",
+   "County Materials wheel stop sheet, 1 in holes for a no. 5 bar",
+   "Oldcastle 6 ft car stop sheet"
+  ],
+  "period": {
+   "introduced": "before 2008",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-08-01_Demolished_turtarrier.jpg (photo of an old broken concrete stop, 1 August 2008)",
+   "note": "No first year and no older dated sheet was found; the broken weathered stop in the photo proves only that the type was in use before 2008."
+  }
+ },
+ "brand": {
+  "lookup": [
+   "library.py brand parking",
+   "library.py brand concrete"
+  ],
+  "result": "No game brand listed for this item",
+  "chosen": "ULTOR",
+  "file": null,
+  "texture": null,
+  "shown": "no mark; the original shows none"
+ },
+ "dimensions": [
+  {
+   "what": "length",
+   "mm": 2322,
+   "from": "original mesh 1354"
+  },
+  {
+   "what": "width at the base",
+   "mm": 297,
+   "from": "original mesh"
+  },
+  {
+   "what": "width of the flat top",
+   "mm": 196,
+   "from": "original mesh"
+  },
+  {
+   "what": "height",
+   "mm": 226,
+   "from": "original mesh"
+  },
+  {
+   "what": "upright side below the bevel",
+   "mm": 146,
+   "from": "original mesh, from -113 to 33"
+  },
+  {
+   "what": "bevel rise",
+   "mm": 80,
+   "from": "original mesh"
+  },
+  {
+   "what": "pin holes",
+   "mm": [
+    25,
+    1626
+   ],
+   "from": "1 in holes; distance scaled from the 84 in drawing, estimate"
+  },
+  {
+   "what": "rain gaps",
+   "mm": [
+    250,
+    50
+   ],
+   "from": "50 high as in the drawing, length estimated from the photo"
+  },
+  {
+   "what": "row spacing",
+   "mm": 3820,
+   "from": "placement of 1354 to 1360"
+  }
+ ],
+ "views": {
+  "front": [
+   "g16-ws-broken",
+   "g16-ws-a"
+  ],
+  "back": [
+   "g16-ws-b",
+   "g16-ws-a"
+  ],
+  "side": [
+   "g16-ws-a",
+   "g16-ws-broken"
+  ],
+  "top": [
+   "g16-ws-a"
+  ],
+  "underside": [
+   "g16-ws-a",
+   "g16-ws-broken"
+  ]
+ },
+ "parts": [
+  {
+   "id": "bar",
+   "shape": "Cast bar with a flat top of 196, two bevels of 80 rise and 50 run, upright sides of 146 and square ends; edges rounded by 8 and worn to 15 at the car side.",
+   "size_mm": [
+    2322,
+    297,
+    226
+   ],
+   "joins": "lies on the asphalt, held by the two pins",
+   "photos": [
+    "g16-ws-broken",
+    "g16-ws-a"
+   ],
+   "material": "Peeling yellow paint",
+   "details": [
+    "top hollowed 3 by tires in the middle",
+    "long air holes on the bevel",
+    "form line at the middle of both ends",
+    "ends chipped"
+   ]
+  },
+  {
+   "id": "pin-holes",
+   "shape": "Two upright round holes through the bar with a funnel mouth of 60 where the concrete broke out.",
+   "size_mm": [
+    25,
+    25,
+    226
+   ],
+   "joins": "take the steel pins",
+   "photos": [
+    "g16-ws-broken",
+    "g16-ws-a"
+   ],
+   "material": "Bare stop concrete",
+   "details": [
+    "mouth filled with dirt and one cigarette end",
+    "paint missing 20 round it"
+   ],
+   "count": 2
+  },
+  {
+   "id": "pins",
+   "shape": "Ribbed reinforcing bar of 16 across driven through the hole, its hammered mushroom head 24 wide lies 6 below the top.",
+   "size_mm": [
+    16,
+    16,
+    450
+   ],
+   "joins": "goes 220 into the ground",
+   "photos": [
+    "g16-ws-broken",
+    "g16-ws-a"
+   ],
+   "material": "Rusty pin steel",
+   "details": [
+    "ribs at 10 spacing",
+    "split head"
+   ],
+   "count": 2
+  },
+  {
+   "id": "broken-corner",
+   "shape": "Rough break at one end with sharp broken stones and a bare bar end; a second copy has only a small chip.",
+   "size_mm": [
+    210,
+    120,
+    130
+   ],
+   "joins": "part of the bar; the loose lump lies 150 away beside it",
+   "photos": [
+    "g16-ws-broken"
+   ],
+   "material": "Bare stop concrete",
+   "details": [
+    "stones 10 to 20 in lighter sand",
+    "rust round the bar",
+    "crack running 400 into the bar"
+   ]
+  },
+  {
+   "id": "paint-coat",
+   "shape": "Two coats of traffic yellow, about half a millimetre thick, ending in a ragged border above the ground",
+   "size_mm": [
+    2322,
+    297,
+    150
+   ],
+   "joins": "Sits on the cast bar",
+   "photos": [
+    "pb-yellow",
+    "g16-ws-broken"
+   ],
+   "material": "Peeling yellow paint",
+   "details": [
+    "bare chips",
+    "older ochre coat at the border",
+    "tire marks"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Peeling yellow paint",
+   "scan": [
+    "PaintedPlaster009",
+    "PaintedMetal007",
+    "Concrete034"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.7,
+    0.51,
+    0.12
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "peeling",
+     "where": "lower third",
+     "how": "ragged border with a dark thin edge, grey stone below"
+    },
+    {
+     "what": "bare spots",
+     "where": "top and bevels",
+     "how": "15 to 60 across"
+    },
+    {
+     "what": "tire rub",
+     "where": "car side",
+     "how": "black slanted marks"
+    },
+    {
+     "what": "second coat",
+     "where": "chip borders",
+     "how": "older cream white line under the yellow"
+    }
+   ],
+   "uv": "top, bevels and sides as one strip of 2322 by 690 at 1 px per mm; ends extra; three wear masks for seven copies"
+  },
+  {
+   "name": "Bare stop concrete",
+   "scan": [
+    "Concrete047A",
+    "Concrete034",
+    "SurfaceImperfections010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.38,
+    0.36,
+    0.33
+   ],
+   "roughness": [
+    0.86,
+    0.97
+   ],
+   "wear": [
+    {
+     "what": "silt",
+     "where": "lower 40 and gaps",
+     "how": "dark brown"
+    },
+    {
+     "what": "broken stone",
+     "where": "chips",
+     "how": "lighter, sharp"
+    },
+    {
+     "what": "moss",
+     "where": "shaded side",
+     "how": "dull green line"
+    }
+   ],
+   "uv": "box projection at 1 px per mm"
+  },
+  {
+   "name": "Rusty pin steel",
+   "scan": [
+    "Rust004",
+    "Metal053C"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.28,
+    0.15,
+    0.09
+   ],
+   "roughness": [
+    0.7,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "scale",
+     "where": "head",
+     "how": "flakes"
+    },
+    {
+     "what": "stain",
+     "where": "around the hole",
+     "how": "orange ring"
+    },
+    {
+     "what": "hammer marks",
+     "where": "top",
+     "how": "smoother dark spots"
+    }
+   ],
+   "uv": "unrolled at 1 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Peeling yellow paint",
+   "Bare stop concrete"
+  ],
+  "labels and print": {
+   "absent": "the original has no print or number"
+  },
+  "seams and panel gaps": [
+   "bar"
+  ],
+  "vents and grilles": {
+   "absent": "solid bar"
+  },
+  "hinges and latches": {
+   "absent": "nothing moves"
+  },
+  "feet and casters": [
+   "pins"
+  ],
+  "cables and strain relief": {
+   "absent": "no wiring"
+  },
+  "welds": {
+   "absent": "concrete with driven pins"
+  },
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "bar",
+   "broken-corner"
+  ],
+  "underside": [
+   "pin-holes"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1344,
+   "keeps": "rounded worn edges, chips, pin holes"
+  },
+  {
+   "triangles": 348,
+   "keeps": "bevels with one flat edge strip, big chips"
+  },
+  {
+   "triangles": 104,
+   "keeps": "beveled bar with uneven edges"
+  },
+  {
+   "triangles": 32,
+   "keeps": "beveled bar only"
+  }
+ ],
+ "steps": [
+  "Pull the original section to 2322 and round the edges, more on the car side.",
+  "Cut both pin holes and the two rain gaps, then set the bars with split heads.",
+  "Sculpt three variants: worn whole, one end chipped, one end broken with a lump beside it.",
+  "Spread the variants over 1354 to 1360 so that equal ones never stand next to each other; keep the turn angles.",
+  "Bake edges and air holes, then paint stone, cream coat, yellow coat and the peeled border.",
+  "Add tire marks only on the side toward the parking bays and silt round the lower edge.",
+  "Make the four levels and check that the ragged paint border still reads at 15 m."
+ ],
+ "proof": [
+  "Row of seven beside the original",
+  "One stop, front three quarter",
+  "Broken end with stones and bar",
+  "Pin hole from above",
+  "Rain gap from ground level"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Yellow or white?",
+   "chosen": "Yellow paint, like the original",
+   "why": "The used part of the texture is the yellow strip."
+  },
+  {
+   "question": "Real stops are shorter, change the length?",
+   "chosen": "No, the length of the original stays",
+   "why": "The game length sets the row spacing."
+  },
+  {
+   "question": "Rain gaps in the lower edge?",
+   "chosen": "None, the lower edge runs through as on the original",
+   "why": "The original has none, and no photo that could be opened shows them."
+  }
+ ],
+ "placements": [
+  {
+   "piece": "PI151_4parkingBlockA",
+   "area": "sr2_chunk151",
+   "object": 1354,
+   "at_m": [
+    1585.63,
+    16.29,
+    -1163.18
+   ],
+   "yaw_deg": -28.5
+  },
+  {
+   "piece": "PI151_4parkingBlockA",
+   "area": "sr2_chunk151",
+   "object": 1355,
+   "at_m": [
+    1582.22,
+    16.29,
+    -1165.0
+   ],
+   "yaw_deg": -25.0
+  },
+  {
+   "piece": "PI151_4parkingBlockA",
+   "area": "sr2_chunk151",
+   "object": 1356,
+   "at_m": [
+    1578.78,
+    16.29,
+    -1166.72
+   ],
+   "yaw_deg": -28.5
+  },
+  {
+   "piece": "PI151_4parkingBlockA",
+   "area": "sr2_chunk151",
+   "object": 1357,
+   "at_m": [
+    1575.36,
+    16.29,
+    -1168.56
+   ],
+   "yaw_deg": -26.0
+  },
+  {
+   "piece": "PI151_4parkingBlockA",
+   "area": "sr2_chunk151",
+   "object": 1358,
+   "at_m": [
+    1571.94,
+    16.29,
+    -1170.26
+   ],
+   "yaw_deg": -27.5
+  },
+  {
+   "piece": "PI151_4parkingBlockA",
+   "area": "sr2_chunk151",
+   "object": 1359,
+   "at_m": [
+    1568.5,
+    16.29,
+    -1172.01
+   ],
+   "yaw_deg": -25.5
+  },
+  {
+   "piece": "PI151_4parkingBlockA",
+   "area": "sr2_chunk151",
+   "object": 1360,
+   "at_m": [
+    1565.11,
+    16.29,
+    -1173.75
+   ],
+   "yaw_deg": -28.0
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g16-ws-draw": {
+   "object": "parking block",
+   "source": "https://gilmorekramer.com/guards-and-barriers-all-types/bollards/84-inch-concrete-parking-stop-with-drain.html",
+   "license": "unstated, reference use only"
+  },
+  "g16-ws-a": {
+   "object": "parking block",
+   "source": "https://commons.wikimedia.org/wiki/File:Rabe_auf_Parkplatz.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g16-ws-b": {
+   "object": "parking block",
+   "source": "https://commons.wikimedia.org/wiki/File:Rabe_auf_Parkplatz.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-ws-underslot": {
+   "object": "parking block",
+   "source": "https://gilmorekramer.com/guards-and-barriers-all-types/bollards/84-inch-concrete-parking-stop-with-drain.html",
+   "license": "unstated, reference use only"
+  },
+  "g16-ws-broken": {
+   "object": "parking block",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-08-01_Demolished_turtarrier.jpg",
+   "license": "unstated, reference use only"
+  }
+ },
+ "class": "simple",
+ "earlier": {
+  "none": "No earlier remake of this wheel stop exists in the group list."
+ },
+ "shared": {
+  "places": [
+   "prison upper car park",
+   "car parks all over the city",
+   "loading yards"
+  ]
+ },
+ "limits": [
+  {
+   "feature": "cast bar",
+   "original": "A long block of six flat faces with knife sharp corners.",
+   "real": "A cast concrete bar with the same wide bevels, worn round corners and chipped edges.",
+   "photos": [
+    "g16-ws-broken",
+    "g16-ws-a"
+   ],
+   "build": "Same section with rounded edges, uneven worn corners, real chips along the edges and at one end."
+  },
+  {
+   "feature": "pin holes",
+   "original": "Nothing holds the block on the ground.",
+   "real": "Upright holes in the top near each end for the steel pins that fix it.",
+   "photos": [
+    "g16-ws-broken",
+    "pb-yellow"
+   ],
+   "build": "Two funnel shaped holes with the hammered pin head inside."
+  },
+  {
+   "feature": "paint",
+   "original": "A blurry picture of yellow paint stretched along the sides.",
+   "real": "Traffic yellow paint worn off to grey concrete where water and tires reach it.",
+   "photos": [
+    "pb-yellow",
+    "g16-ws-broken"
+   ],
+   "build": "Paint layer with its own thickness, ragged lower border, bare chips, tire marks and dirt."
+  }
+ ]
+}
