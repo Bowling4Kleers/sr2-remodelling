@@ -7,7 +7,7 @@ if len(sys.argv)!=3:sys.exit(__doc__)
 k,f=sys.argv[1],Path(sys.argv[2]);p=R/f'plans/{k}.json'
 if not p.is_file():sys.exit(f'No plan {k}. Names are listed by: python tools/pick.py')
 if not (f/'model.json').is_file():sys.exit(f'Start the folder first: python remaster.py new {f.name}')
-d=json.loads(p.read_text(encoding='utf8'));S=d.get('photo_sources') or {};(f/'photos').mkdir(exist_ok=True);(f/'original').mkdir(exist_ok=True)
+d=json.loads(p.read_text(encoding='utf8'));d['remake']=k;S=d.get('photo_sources') or {};(f/'photos').mkdir(exist_ok=True);(f/'original').mkdir(exist_ok=True)
 i=R/f'pics/original/{k}.webp'
 if i.is_file():shutil.copy(i,f/'original/original.webp');d.setdefault('original',{})['pictures']=['original/original.webp']
 (f/'plan.json').write_text(json.dumps(d,indent=1,ensure_ascii=False)+'\n',encoding='utf8')

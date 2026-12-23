@@ -1,0 +1,23 @@
+"""Write the review record of the mouse pad. Photo ids are in the shared library."""
+import json
+from pathlib import Path
+D=Path(__file__).resolve().parent
+SRC=[['White cloth pad, new beside worn','https://www.flickr.com/photos/35034349299@N01/6750909609'],['Blue cloth pad with black sponge edge on an office desk','https://commons.wikimedia.org/wiki/File:HP_mouse_and_mousepad_20060803.jpg'],['Black sponge rubber tread','https://www.flickr.com/photos/49782305@N02/9233430028'],['Used OS/2 Warp cloth pad','https://www.flickr.com/photos/51035806117@N01/3406869783']]
+def part(id,group,label,q,checks,photos,views,variant,feat,**k):
+ return dict(id=id,group=group,label=label,question=q,checks=checks,views=photos+views,counterpart=dict(variant=variant,source='Library photos '+', '.join(photos),photos=photos,features={(a if type(a)==str else a[0]):('modeled' if type(a)==str else {'adapted':a[1]}) for a in feat}),**k)
+NO,HP,OS,WE,TA,TS,SG='mousepad-new-old mousepad-hp-desk mousepad-os2-worn mousepad-weave mousepad-tread-angle mousepad-tread-straight mousepad-sgi'.split()
+P=[
+ part('cloth','Top','Cloth top','Does the cloth look like an old, greasy pad and not a new one?',['part','surface','textile'],[NO,OS,WE,HP],['o_pad','r_top','r_cloth','r_wrist','r_stain','r_three_rake','r_cloth_rake','r_use'],'White polyester cloth mouse pad, worn, photographed beside a new one',['rounded corners','fine cloth you can see close up','brown grime in uneven clouds','dark patch where the hand rests',('printed picture','the original game pad is plain')]),
+ part('edge','Edge','Cut edge','Is thin cloth over black sponge visible, with a picked, slightly frayed edge?',['part','surface'],[HP,OS,SG],['o_pad','r_edge','r_corner','r_three','r_corner_rake','r_underedge'],'Blue cloth pad with a black sponge rubber body on a 2006 office desk',['thin cloth layer on black sponge','dull black open sponge side','yarn ends along the cut, painted',('straight cut side','the original game pad has a sloped edge, so the cloth rolls over it')]),
+ part('curl','Edge','Lifted corner','Does the far left corner lift like the used pad, without looking broken?',['part'],[OS,NO],['r_curl','r_far','r_curl_rake'],'Used OS/2 Warp cloth pad with a warped side',['one side no longer flat','dark gap under the lifted part','rest of the pad flat on the desk']),
+ part('under','Underside','Sponge rubber underside','Do the staggered slots, pores and lint match the close-up?',['part','surface'],[TA,TS],['r_under','r_underq','r_tread','r_underedge','r_tread_rake'],'Black sponge rubber mouse pad base with staggered slot tread',['short slots in stepped rows','open pores','lint and crumbs in the tread','small ridges at the slot ends'])]
+wear=lambda n,scan,marks,parts:dict(finish='textured',scan=scan,wear=dict(clean=f'Clean/maps/{n}_BaseColor.png',marks=[dict(what=a,where=b) for a,b in marks]),parts=parts)
+M=dict(Cloth=wear('Cloth',['Fabric031','SurfaceImperfections008','SurfaceImperfections013','SurfaceImperfections014','SurfaceImperfections016','Plastic018B'],[('hand grease','front, right of the middle'),('broken mug ring','far right corner'),('dried spill','front left'),('pen marks','left side'),('pills, lint and hairs','round the rubbed area'),('dirt','edge and corners')],['cloth','edge','curl']),
+ Sponge=wear('Sponge',['Rubber004','SurfaceImperfections008','SurfaceImperfections013','SurfaceImperfections014','SurfaceImperfections016','Scratches003','Plastic018B'],[('desk dirt','slots and rim'),('rubbed crowns','under the hand'),('lint and crumbs','tread'),('old ring from the desk','right side seen from below')],['under','edge']))
+im={k:dict(library=k,role='photo') for k in(NO,HP,OS,WE,TA,TS,SG)};im['o_pad']=dict(file='refs/og_pad.png',role='original',label='Original SR2, pad and mouse')
+for p in P:
+ for v in p['views']:
+  if v[:2]=='r_':b=v[2:];r=b.endswith('_rake');b=b[:-5] if r else b;im[v]=dict(file=f"proof/{b}_{'rake' if r else 'soft'}_wear0.png",role='render',label='Model '+v[2:])
+A=lambda t:{'absent':t}
+C={'materials and aging':['cloth','under'],'labels and print':A('the original pad is plain, and no print was found or made up'),'seams and panel gaps':['edge'],'vents and grilles':A('a pad has none'),'hinges and latches':A('a pad has none'),'feet and casters':A('the sponge itself grips the desk'),'cables and strain relief':A('a pad has none'),'welds':A('cloth glued to sponge'),'screens and lights':A('a pad has none'),'back':['edge'],'underside':['under']}
+(D/'review.json').write_text(json.dumps(dict(asset='SR2 office mouse pad',exports=['game/Pad_LOD0.glb'],sources=SRC,images=im,parts=P,materials=M,coverage=C,fasteners=[],fit='fit.json'),indent=1,ensure_ascii=False),encoding='utf8')

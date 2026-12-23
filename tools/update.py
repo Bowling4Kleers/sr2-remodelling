@@ -26,6 +26,8 @@ def progress(plans):
         except Exception as e:print('skipped',f,e);continue
         if s.get('status') in('finished','fixes') and (k in plans or re.fullmatch(r'SR2-\d{5}',k)):
             P[k]=dict(status=s['status'],note=str(s.get('note',''))[:400],by=str(s.get('by',''))[:60],folder=f.parent.relative_to(R).as_posix(),pictures=[str(x)[:120] for x in s.get('pictures',[]) if re.fullmatch(r'[\w.-]+\.(webp|jpg|png)',str(x))][:70],**({'tris':s['triangles']} if isinstance(s.get('triangles'),list) and len(s['triangles'])==4 and all(type(x) is int for x in s['triangles']) else {}))
+    for k,q in P.items():
+        if any((R/'remakes'/k).glob('*.py')):q['scripts']=f'remakes/{k}'
     return P
 def held(k,plans,P,C,of):
     """Why this cannot be claimed, or None."""

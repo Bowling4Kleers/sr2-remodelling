@@ -1,0 +1,152 @@
+"""Shared painter: `from painter import *` in a model's paint.py, add one function per finish, then run(globals())."""
+import sys,json,zlib,weakref,numpy as np,cv2 as cv
+from functools import lru_cache
+from pathlib import Path
+from PIL import Image,ImageDraw,ImageFont
+import scans as sc
+from pbr import write_set
+D=Path('.').resolve();CFG=json.loads((D/'model.json').read_text(encoding='utf8'));I=json.loads((D/'art/islands.json').read_text());sat=lambda a:np.clip(a,0,1);STAT={}
+def n(a):
+ "Centred scan. A scan taken straight from S keeps the average and spread of the WHOLE scan, so neighbouring pieces agree."
+ q=STAT.get(id(a))
+ return np.clip((a-q[1])/q[2],-3.2,3.2) if q is not None and q[0]() is a else sc.norm(a)
+G=lambda x,y,cx,cy,a,b:np.exp(-((x-cx)/a)**2-((y-cy)/b)**2)
+step=lambda a,lo,hi:sat((a-lo)/(hi-lo))**2*(3-2*sat((a-lo)/(hi-lo)))
+@lru_cache(60)
+def small(id,kind,f):
+ a=rust(id) if kind=='Rust' else sc.raw(id,kind);return cv.resize(a,None,fx=f,fy=f,interpolation=cv.INTER_AREA) if f<.99 else a
+@lru_cache(200)
+def spread(id,kind,f):a=small(id,kind,f);return float(a.mean()),float(a.std())+1e-6
+@lru_cache(4)
+def rust(id):
+ "How brown each point of a rusted scan is."
+ r=sc.ROWS[id];a=cv.imread(str(Path(r['folder'])/r['maps']['Color'])).astype('f');return cv.GaussianBlur(sat((a[...,2]-a[...,0]-18)/70),(0,0),.8)
+class Piece:
+ def __init__(s,key,t,maps):
+  s.key,s.t=key,t;g=6;w,h=(t['h'],t['w']) if t['turned'] else (t['w'],t['h']);s.s=t['s'];s.y0,s.x0=max(0,t['y']-g),max(0,t['x']-g);s.y1,s.x1=min(t['N'],int(t['y']+h*s.s)+g+1),min(t['N'],int(t['x']+w*s.s)+g+1);s.box=np.s_[s.y0:s.y1,s.x0:s.x1]
+  yy,xx=np.mgrid[s.y0:s.y1,s.x0:s.x1].astype('f');a,b=(xx-t['x'])/s.s,(yy-t['y'])/s.s;s.u,s.v=(b,a) if t['turned'] else (a,b);s.P=maps['place'][s.box].astype('f');s.N=maps['dir'][s.box].astype('f');s.ao=sat(maps['ao'][s.box].astype('f'));s.on=maps['on'][s.box];s.seed=zlib.crc32(key.encode());s.rng=np.random.default_rng(s.seed);s.shape=s.u.shape
+  du,dv=t.get('at',(0,0));s.su,s.sv=s.u+du,s.v+dv;s.sseed=zlib.crc32(t['root'].encode()) if 'root' in t else s.seed
+  s.gu,s.gv=(s.su,s.sv) if t['grain']=='u' else (s.sv,s.su)
+  if t['grain']=='round':cu,cv_=t['w']/2,t['h']/2;r=np.hypot(s.u-cu,s.v-cv_);s.gu,s.gv=np.arctan2(s.v-cv_,s.u-cu)*max(3.,min(cu,cv_)*.7),r
+  c=np.zeros(s.shape,'f')
+  for ax in(0,1):
+   if s.shape[ax]<4:continue
+   dP=np.roll(s.P,-1,ax)-np.roll(s.P,1,ax);dN=np.roll(s.N,-1,ax)-np.roll(s.N,1,ax);l=(dP*dP).sum(2);c+=np.where((l<9)&(l>1e-4),(dP*dN).sum(2)/np.maximum(l,.02),0)
+  c=cv.GaussianBlur(np.clip(c,-1.5,1.5),(0,0),1.1);s.crest,s.crease=sat(c/.35),sat(-c/.35);s.x,s.y,s.z=s.P[...,0],s.P[...,1],s.P[...,2]
+ def S(s,id_,kind='Opacity',k=4.,i=0,grain=False):
+  """Scan value at every point; k is scan pixels per millimetre. Normal maps come back as slopes in sheet directions."""
+  f=min(1.,round(1.05*s.s/k,3));a=small(id_,kind,f);o=np.random.default_rng(s.sseed+7*i).uniform(0,2000,2)*f;u,v=(s.gu,s.gv) if grain else (s.su,s.sv);h,w=a.shape[:2]
+  r=cv.remap(a,np.float32((u*k*f+o[0])%(w-1)),np.float32((v*k*f+o[1])%(h-1)),cv.INTER_LINEAR)
+  if kind!='Normal':
+   if r.ndim==2:STAT[id(r)]=(weakref.ref(r),*spread(id_,kind,f))
+   return r
+  su,sv=r[...,0],r[...,1]
+  if grain and s.t['grain']=='round':return r*0
+  if grain and s.t['grain']!='u':su,sv=-sv,-su
+  return np.dstack([-sv,-su]) if s.t['turned'] else np.dstack([su,sv])
+ def slope(s,id,k,deg,i=0,grain=False):
+  a=s.S(id,'Normal',k,i,grain);ref=sc.raw(id,'Normal');return a*(np.tan(np.radians(deg))/steep(id))
+@lru_cache(40)
+def steep(id):a=sc.raw(id,'Normal');return max(1e-4,float(np.percentile(np.hypot(a[...,0],a[...,1]),95)))
+def mix(c,k,t):k=np.asarray(k,"f")[...,None];return c*(1-k)+np.array(t,"f")*k
+def axle(p):
+ "Direction of the wheel axle: the way the two flat side plates face."
+ m=p.N.reshape(-1,3);m=m[(np.abs(m[:,2])<.2)&(np.linalg.norm(m,axis=1)>.5)];w,v=np.linalg.eigh(m.T@m);return v[:,2].astype('f')
+def soil(p):
+ "Masks every piece shares."
+ q=type('q',(),{})();q.film=sat(p.S('SurfaceImperfections016',i=1)*1.5);q.speck=sat(p.S('SurfaceImperfections014',i=2)*1.5);q.lint=p.S('SurfaceImperfections013',i=3,k=5);q.cloud=n(p.S('SurfaceImperfections008',k=3,i=4));q.scr=np.maximum(p.S('Scratches003',i=5,k=3.4),.8*p.S('Scratches002',k=5,i=6));q.hand=p.S('Fingerprints002',k=8,i=7)
+ q.low=step(p.z,240,60);q.up=sat(p.N[...,2]);q.grime=sat(p.crease*.7+1.15*sat(.86-p.ao)*(.5+.7*q.film)+.10*q.film+.22*q.low*(.4+q.film));q.dust=sat(q.up*(.12+.42*q.film*q.speck+.2*q.speck)*sat(p.ao*1.4)+.3*p.crease*q.film+.22*sat(q.lint-.35));return q
+def metal(p,wear,tone_,grain_id,k,deg,rough,haze=.05,oxide=.25,rusty=.0,streak=1.):
+ g=p.S(grain_id,'Color',k,11,True);m0=float(sc.raw(grain_id,'Color').mean());h=p.S('Metal055A','Color',2.6,12);hr=n(p.S('Metal055A','Roughness',2.6,12));base=np.array(tone_,'f');v=(1+streak*(g/m0-1))*(1+haze*n(h))
+ c=base*np.clip(v,.6,1.35)[...,None];r=rough+.035*hr+.10*streak*(1-g/m0);sl=p.slope(grain_id,k,deg,11,True)+.4*p.slope('Metal055A',2.6,1.2,12);ht=.5+.03*(g/m0-1);m=np.ones(p.shape,'f')
+ if not wear:return c,r,m,ht,sl
+ q=soil(p);ox=sat(.35+.35*q.cloud)*oxide;c=c*(1-.16*ox[...,None])+ox[...,None]*np.array([10,10,11],'f');r=r+.16*ox
+ rub=sat(p.crest*(.45+.5*q.cloud));c=c*(1+.10*rub[...,None]);r=r-.07*rub
+ sc_=sat(q.scr*(.5+.5*sat(q.cloud+.3)));c=c*(1+.10*sc_[...,None]);r=r+.05*sc_;ht=ht-.03*sc_
+ if rusty:
+  spot=p.S('Metal053C','Rust',3.,13);where=sat(p.crease*1.2+1.3*sat(.8-p.ao)+.5*sat(q.cloud-.4))*rusty;ru=step(spot*where,.18,.5);c=mix(c,ru*.85,(104,74,50));r=r+.3*ru;m=m*(1-.8*ru);ht=ht+.02*ru
+ return dirt(p,q,c,r,m,ht,sl)
+def dirt(p,q,c,r,m,ht,sl,grime=(66,58,48),dust=(140,133,120)):
+ k=.55*q.grime;c=mix(c,k,grime);r=r*(1-k)+.72*k;m=m*(1-.75*k);k=.42*q.dust;c=mix(c,k,dust);r=r*(1-k)+.88*k;m=m*(1-.8*k);return c,r,m,ht,sl
+def dark(p,w):a=n(p.S('Rubber004','Roughness',4,91));return np.array([24,23,22],'f')*(1+.1*a)[...,None],.86+.02*a,0*a,.5+.01*a,p.slope('Rubber004',4,5,91)
+FONT='C:/Windows/Fonts/'
+def cracks(p,cx,cy,rad,seed):
+ """Worn-through skin as on the photographed seat: ragged flakes where it is worst, short hairline splits around them."""
+ f=G(p.x,p.y,cx,cy,rad[0],rad[1])*(.8+.35*n(p.S('SurfaceImperfections008',k=8,i=seed)));fl=p.S('Metal053C','Rust',17,seed)*.65+.35*p.S('PaintedMetal014','Rust',11,seed+1);flake=step(fl*sat(1.5*f-.35),.33,.42)
+ w=n(cv.GaussianBlur(p.rng.standard_normal(p.shape,dtype='f'),(0,0),1.3*p.s))*1.6;w2=n(cv.GaussianBlur(p.rng.standard_normal(p.shape,dtype='f'),(0,0),1.1*p.s))*1.4
+ g=np.random.default_rng(seed);m=int(p.shape[0]*p.shape[1]/(p.s*6.)**2);a=np.full(p.shape,255,'uint8');a[g.integers(0,p.shape[0],m),g.integers(0,p.shape[1],m)]=0;_,l=cv.distanceTransformWithLabels(a,cv.DIST_L2,5,labelType=cv.DIST_LABEL_PIXEL)
+ yy,xx=np.mgrid[0:p.shape[0],0:p.shape[1]].astype('f');l=cv.remap(l.astype('f'),xx+w*p.s*.9,yy+w2*p.s*.9,cv.INTER_NEAREST);e=((l!=np.roll(l,1,0))|(l!=np.roll(l,1,1))).astype('f');hair=cv.GaussianBlur(e,(0,0),.55)*1.5*step(n(p.S('SurfaceImperfections008',k=14,i=seed+2))+2.2*f,.9,1.9)
+ cut=sat(np.maximum(flake,.75*hair*step(f,.18,.5)));lip=sat(cv.GaussianBlur(cut,(0,0),2.)*1.7-cut);return cut,lip
+def carry_on(on,isles,*L):
+ """Far levels have fewer corners, so they reach past what the near level shows. Every unpainted point takes the paint of
+ the nearest painted one, from its own island first."""
+ on=np.asarray(on)>.5
+ if not on.any():return L
+ L=[None if a is None else a.copy() for a in L];have=on.copy()
+ def fill(b,src,to):
+  _,l=cv.distanceTransformWithLabels(np.uint8(~src),cv.DIST_L2,5,labelType=cv.DIST_LABEL_PIXEL);w=np.zeros(l.max()+1,'i8');w[l[src]]=np.flatnonzero(src);k=w[l[to]]
+  for a in L:
+   if a is not None:v=a[b];v[to]=v.reshape((-1,)+v.shape[2:])[k]
+ for t in isles:
+  w,h=(t['h'],t['w']) if t['turned'] else (t['w'],t['h']);b=np.s_[max(0,int(t['y'])):int(np.ceil(t['y']+h*t['s'])),max(0,int(t['x'])):int(np.ceil(t['x']+w*t['s']))];q=on[b]
+  if q.any() and not q.all():fill(b,q,~q);have[b]=1
+ if not have.all():fill(np.s_[:,:],have.copy(),~have)
+ return L
+FAST={'zinc':(150,148,140),'steel':(150,149,144),'nickel':(158,155,147),'chrome':(170,170,168),'black':(52,52,50),'dark':(52,52,50),'brass':(150,124,78)}
+key_top=lambda p:p.key.endswith('/top')
+def far_marks(p,t,near,marks,c,r,m,h,s,ao):
+ """What only far levels show: closed openings stay dark openings, fasteners that are no longer built stay visible as flat heads."""
+ far=p.on&~near
+ if t.get('holes') and far.any():
+  k=np.zeros(p.shape,'u1');o=np.array([t['x'],t['y']],float)
+  for q in t['holes']:
+   a=np.array(q,float)*t['s'];a=a[:,::-1] if t['turned'] else a;cv.fillPoly(k,[np.int32(np.round((a+o-np.array([p.x0,p.y0]))*16))],1,shift=4)
+  k=(k>0)&far;c[k]=(20,19,18);r[k]=.85;m[k]=0;h[k]=.34;s[k]=0;ao[k]=1
+ if not p.on.any():return
+ lo,hi=p.P[p.on].min(0)-1,p.P[p.on].max(0)+1
+ for q in marks:
+  o=np.array(q['o'],'f')
+  mine=t['part']==q['name']
+  if mine and not(q['cross'] and key_top(p)) or (o<lo-q['r']).any() or (o>hi+q['r']).any():continue
+  d=p.P-o;z,x=np.array(q['z'],'f'),np.array(q['x'],'f');e=d@z;R=np.linalg.norm(d-e[...,None]*z,axis=2)/q['r'];k=p.on&(mine|(np.abs(e)<.7))&(R<1)&(p.N@z>.7)
+  if not k.any():continue
+  b=np.array(FAST.get(q['kind']) or c[k].mean(0)*.9,'f');v=c.copy()
+  if not mine:v[k]=b*(1.08-.5*step(R,.70,1.))[k][:,None]
+  if q['cross']:u=np.abs(d@x)/q['r'];w=np.abs(d@np.cross(z,x))/q['r'];g=k&(np.maximum(u,.5*u+.866*w)<.44) if q['cross']=='hex' else k&(np.minimum(u,w)<.13)&(np.maximum(u,w)<.52);v[g]=(24,23,21);h[g]=.22
+  c[k]=v[k]
+  if mine:continue
+  r[k]=.42;m[k]=.6 if q['kind'] in FAST and q['kind'] not in('black','dark') else 0;ao[k]=1
+def uncover(a,on):
+ "Paint under a part that lies flat on it bakes to black. Far levels have smaller or fewer parts there, so that paint gets the shade of the open paint beside it: soft at the edge, clean further in. Closed insides, which have no open paint, stay as they are."
+ z=np.ones((3,3),np.uint8);k=cv.morphologyEx(((a<.008)&(on>0)).astype(np.uint8),cv.MORPH_OPEN,z)
+ if not k.any():return
+ k=cv.dilate(k,z,iterations=2);ok=(k<1)&(on>0)
+ if ok.sum()<.05*(on>0).sum():return
+ d,l=cv.distanceTransformWithLabels((~ok).astype(np.uint8),cv.DIST_L2,5,labelType=cv.DIST_LABEL_PIXEL);v=np.zeros(l.max()+1,'f');v[l[ok]]=a[ok];g=(k>0)&(on>0);a[g]=np.maximum(v[l[g]],.72*np.clip(d[g]/8.,0,1))
+def sheet(name,wears,own):
+ maps={k:np.load(D/f'art/{name}_{k}.npy') for k in('place','dir','ao','on')};near=np.load(D/f'art/{name}_near.npy') if (D/f'art/{name}_near.npy').exists() else maps['on'];marks=json.loads((D/'art/stamps.json').read_text()) if (D/'art/stamps.json').exists() else [];N=maps['ao'].shape[0]
+ for key,t in I.items():
+  if t['mat']==name:p=Piece(key,t,maps);uncover(maps['ao'][p.box],near[p.box])
+ for wear in wears:
+  clear=np.ones((N,N),'f') if name in CFG.get('clear',()) else None;glow=np.zeros((N,N,3),'f') if name in CFG.get('glow',{}) else None;c=np.full((N,N,3),70,'f');r=np.full((N,N),.6,'f');m=np.zeros((N,N),'f');h=np.full((N,N),.5,'f');s=np.zeros((N,N,2),'f');ao=np.ones((N,N),'f')
+  for key,t in I.items():
+   if t['mat']!=name:continue
+   p=Piece(key,t,maps);q=own[t['kind']](p,wear);deep=.45+.55*sat(p.ao*1.25);c[p.box]=q[0]*deep[...,None];r[p.box],m[p.box],h[p.box],s[p.box]=q[1],q[2],q[3],q[4];ao[p.box]=sat(p.ao)
+   far_marks(p,t,near[p.box],marks,c[p.box],r[p.box],m[p.box],h[p.box],s[p.box],ao[p.box])
+   if clear is not None and len(q)>5 and q[5] is not None:clear[p.box]=sat(q[5])
+   if glow is not None and len(q)>6:glow[p.box]=np.clip(q[6],0,255)
+  c,r,m,h,s,ao,clear,glow=carry_on(maps['on'],[t for t in I.values() if t['mat']==name],c,r,m,h,s,ao,clear,glow)
+  write_set(D if wear else D/'Clean',name,np.clip(c,0,255),np.clip(r,.16,.97),sat(m),sat(h),ao,7.,slope=s);see_through(D if wear else D/'Clean',name,clear);lit(D if wear else D/'Clean',name,glow);print('painted',name,'worn' if wear else 'clean',flush=True)
+def see_through(root,name,clear):
+ "Clear plastic, glass and water: how solid each point is goes into the fourth channel of the color picture."
+ if clear is None:return
+ for f in [root/'maps'/f'{name}_BaseColor.png']+sorted((root/'game/textures').glob(f'{name}_LOD*_BaseColor.png')):
+  b=cv.imread(str(f))[:,:,:3];cv.imwrite(str(f),np.dstack([b,np.uint8(255*cv.resize(clear,(b.shape[1],b.shape[0]),interpolation=cv.INTER_AREA))]))
+def lit(root,name,glow):
+ "Lit screens and lamps: a painter's seventh value is the light a point gives off."
+ if glow is None:return
+ for f in sorted((root/'game/textures').glob(f'{name}_LOD*_BaseColor.png')):
+  b=cv.imread(str(f));cv.imwrite(str(f).replace('_BaseColor','_Glow'),np.uint8(cv.resize(glow,(b.shape[1],b.shape[0]),interpolation=cv.INTER_AREA))[:,:,::-1])
+def run(own):
+ w=[k for k in('clean','worn') if k in sys.argv];w=[('clean','worn').index(k) for k in w] or [0,1]
+ for a in [a for a in sys.argv[1:] if a in CFG['sheets']] or CFG['sheets']:sheet(a,w,own)

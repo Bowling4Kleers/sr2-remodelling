@@ -67,6 +67,20 @@ Pictures of the originals are in `pics/original/GROUP/NAME.webp`. No game files 
 
 ## Uploading a finished model
 
+**The short way does steps 2 to 7 and 9 for you.** Write this into `rules.json` of realistic-model-remaster once, beside the settings above:
+
+```json
+{"hand_in": "../sr2-remodelling/tools/hand_in.py"}
+```
+
+From then on `python remaster.py finish NAME`, the last step of every model, copies the build scripts here, takes private folder paths out of them, makes all pictures and checks the folder. Look at every picture, then send it as a pull request:
+
+```
+python tools/hand_in.py ../realistic-model-remaster/props/desk-lamp --send
+```
+
+Options for the pictures (`--wall`, `--views`, `--turn`, `--original`, `--first`) can be added to either command. A model without its scripts is not finished: nobody could repair it later. What follows is what the tool does, for doing it by hand.
+
 Every model on the page is one picture with switches: version (in the game, earlier remake, now), side, detail level LOD0 to LOD3, and a view of the triangles. That works only when all pictures exist, come from the same camera and have the right names. Do every step, in this order, for every model.
 
 1. **Finish it.** All checks of realistic-model-remaster pass, and you have looked at all four levels beside the original and the photos yourself.
@@ -111,4 +125,4 @@ The names, if you make pictures another way:
 
 Never upload game files, reference photos of other people, personal data, computer names or folder paths. Do not change anything in `data/` or `pics/`.
 
-**Models of genesisdone and Claude** (groups 1 to 6) follow the same rules. Their pictures are in `pics/built/` as `SLUG_VERSION_VIEW.webp` with the same version and side names, listed under `pics` in `data/plans.json` with `"lods": 1` on each side that has all levels, `tris` beside it, and the state in `data/progress.json`. Pictures, counts and state change together in one commit.
+**Models of genesisdone and Claude** (groups 1 to 6) follow the same rules. Their pictures are in `pics/built/` as `SLUG_VERSION_VIEW.webp` with the same version and side names, listed under `pics` in `data/plans.json` with `"lods": 1` on each side that has all levels, `tris` beside it, and the state in `data/progress.json`. Pictures, counts, state and build scripts (`remakes/GROUP/NAME/`) change together in one commit. What several of those scripts share is in `remakes/shared/`.
