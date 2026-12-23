@@ -19,6 +19,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # the newest state, not the commit that started this run: several merges in a row would clash
       - run: python3 tools/test_update.py
       - run: python3 tools/update.py
         env:
