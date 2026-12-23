@@ -29,10 +29,10 @@ def main(a):
     if not k:sys.exit('Say which model this is: GROUP/NAME or SR2-00123')
     by=o.get('--by') or run('gh','api','user','-q','.login',capture_output=True).stdout.strip()
     if not by:sys.exit('Give your GitHub name with --by')
-    d=R/'remakes'/k;new=not d.exists();C=json.loads((src/'model.json').read_text(encoding='utf8'));print('scripts:',*scripts(src,d))
+    d=R/'remakes'/k;new=not d.exists();before=json.loads((d/'status.json').read_text(encoding='utf8')).get('pictures',[]) if (d/'status.json').is_file() else [];C=json.loads((src/'model.json').read_text(encoding='utf8'));print('scripts:',*scripts(src,d))
     q=[x for n in('--views','--turn') if n in o for x in(n,o[n])]+[x for n in('--original','--first') if n in o for x in(n,Path(o[n]).resolve())]
     if run(blender(),'-b','--factory-startup','--python','tools/pictures.py','--',d,src/'game',*q,*(['--wall'] if '--wall' in flags else []),capture_output=True).returncode or not (d/'status.json').is_file():sys.exit('The pictures failed. Run tools/pictures.py by hand to see why')
-    s=json.loads((d/'status.json').read_text(encoding='utf8'));s.update(what=k,by=by,status='fixes' if '--fixes' in flags else 'finished',note=o.get('--note',s.get('note','')));s['class']=C.get('class','');s.update({n:C[n] for n in('budget_why',) if n in C})
+    s=json.loads((d/'status.json').read_text(encoding='utf8'));s['pictures']+=[x for x in before if x.startswith(('original_','first_')) and x not in s['pictures'] and (d/x).is_file()];s.update(what=k,by=by,status='fixes' if '--fixes' in flags else 'finished',note=o.get('--note',s.get('note','')));s['class']=C.get('class','');s.update({n:C[n] for n in('budget_why',) if n in C})
     (d/'status.json').write_text(json.dumps(s,indent=1,ensure_ascii=False)+'\n',encoding='utf8',newline='\n')
     if run(sys.executable,'-X','utf8','tools/check_remake.py',d).returncode:sys.exit(f'Not sent. Repair what is listed. The folder is {d.relative_to(R).as_posix()}')
     print(len(s['pictures']),'pictures in',d.relative_to(R).as_posix(),'- look at every one of them')

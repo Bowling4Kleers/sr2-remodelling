@@ -20,7 +20,7 @@ Groups 1 to 6 are held by genesisdone and Claude.
 Before the first model, write this into `rules.json` of realistic-model-remaster, so its checks hold you to our rules:
 
 ```json
-{"sold_before": 2008, "never_print": ["STILTECH"]}
+{"sold_before": 2008, "never_print": ["STILTECH"], "hand_in": "../sr2-remodelling/tools/hand_in.py"}
 ```
 
 ## The plan
@@ -67,13 +67,7 @@ Pictures of the originals are in `pics/original/GROUP/NAME.webp`. No game files 
 
 ## Uploading a finished model
 
-**The short way does steps 2 to 7 and 9 for you.** Write this into `rules.json` of realistic-model-remaster once, beside the settings above:
-
-```json
-{"hand_in": "../sr2-remodelling/tools/hand_in.py"}
-```
-
-From then on `python remaster.py finish NAME`, the last step of every model, copies the build scripts here, takes private folder paths out of them, makes all pictures and checks the folder. Look at every picture, then send it as a pull request:
+**The short way does steps 2 to 7 and 9 for you.** With `"hand_in"` in `rules.json`, as shown under Settings, `python remaster.py finish NAME`, the last step of every model, copies the build scripts here, takes private folder paths out of them, makes all pictures and checks the folder. Look at every picture, then send it as a pull request:
 
 ```
 python tools/hand_in.py ../realistic-model-remaster/props/desk-lamp --send
