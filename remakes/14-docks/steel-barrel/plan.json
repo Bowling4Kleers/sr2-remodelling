@@ -1,0 +1,616 @@
+{
+ "object": "Rusty white oil drum with hazard diamond (3BarrelD)",
+ "slug": "steel-barrel",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   724,
+   688,
+   895
+  ],
+  "features": [
+   "Twelve-sided closed drum with two rolling hoops at about one and two thirds of the height",
+   "Off-white paint with thick brown rust at every edge and hoop",
+   "Large flaked dark patch low on the wall",
+   "One round bung opening near the rim of the head",
+   "Orange EXPLOSIVES 1 diamond on the front above the middle",
+   "Some copies stand and some lie on their side"
+  ],
+  "places": [
+   "8 copies in sr2_chunk140_props, world position x, height, z in metres: object 55 at 1472.3, -0.8, -1084.8; object 56 at 1464.1, -0.8, -1055.4; object 147 at 1531.7, -0.7, -983.8; object 227 at 1474.8, -0.7, -1071.8; object 228 at 1475.1, -0.7, -1073.1; object 290 at 1490.1, -5.4, -1037.3; object 291 at 1490.0, -5.3, -1038.9; object 295 at 1491.1, -5.3, -1038.3",
+   "Most stand on the dock boards or pallets, some lie tipped over between crates"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Closed-head 55 US gallon steel drum with two rolled hoops, 2 inch and 3/4 inch bungs, in use since the 1930s",
+  "why": "Two hoops, closed heads and a bung near the rim are exactly the closed-head 55 gallon drum; the photographed old drums show how the chimes and hoops rust first, which is also where the original texture is brown.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:44-gallon_drum_NT.PNG",
+   "https://commons.wikimedia.org/wiki/File:A_MOUNTAIN_OF_DAMAGED_OIL_DRUMS_NEAR_THE_EXXON_REFINERY",
+   "https://www.containerexchanger.com (drum offers s010344 and s011193)"
+  ],
+  "period": {
+   "introduced": "by 1905",
+   "source": "https://patents.google.com/patent/US808327/en (US patent 808327, Metal barrel, granted 1905-12-26)",
+   "note": "Metal barrel with two hoops, rims and threaded bungs in 1905; the 55 gallon size with rolled hoops followed later."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole drum",
+   "mm": [
+    724,
+    688,
+    895
+   ],
+   "from": "measured on the original mesh, object 55"
+  },
+  {
+   "what": "height",
+   "mm": 895,
+   "from": "measured on the original mesh, object 55"
+  },
+  {
+   "what": "hoop heights",
+   "mm": [
+    287,
+    582
+   ],
+   "from": "read from the hoop lines of the original texture at 895 high"
+  },
+  {
+   "what": "hazard diamond, side length",
+   "mm": 240,
+   "from": "from the picture coordinates of the original decal on the wall, about 340 across the corners"
+  },
+  {
+   "what": "diamond centre height",
+   "mm": 670,
+   "from": "from the picture coordinates of the original decal"
+  },
+  {
+   "what": "bung ring outside",
+   "mm": 118,
+   "from": "read from the original head texture, 92 px of 495 enlarged width over 640"
+  },
+  {
+   "what": "real drum",
+   "mm": [
+    585,
+    585,
+    880
+   ],
+   "from": "outside size of a 55 gallon drum in the section drawing g14-bar-sect and common trade size; the SR2 drum is 1.2 times as wide"
+  },
+  {
+   "what": "chime height",
+   "mm": 16,
+   "from": "estimate from photo g14-bar-top against the 2 inch bung"
+  }
+ ],
+ "views": {
+  "front": [
+   "bar-moss",
+   "g14-bar-hot"
+  ],
+  "back": [
+   "bar-moss",
+   "g14-bar-pile"
+  ],
+  "side": [
+   "g14-bar-hot",
+   "g14-bar-sect"
+  ],
+  "top": [
+   "g14-bar-pile",
+   "bar-moss"
+  ],
+  "underside": [
+   "g14-bar-pile",
+   "g14-bar-sect"
+  ]
+ },
+ "parts": [
+  {
+   "id": "wall",
+   "shape": "Round tube of 24 sides in the first level, dished in at one place as if a fork hit it, 14 deep over 260 wide, and flattened 6 along the rear where it has lain; one welded side seam runs from chime to chime as a flat band 14 wide",
+   "size_mm": [
+    724,
+    688,
+    863
+   ],
+   "joins": "Rolled into both chimes",
+   "photos": [
+    "bar-moss",
+    "g14-bar-hot"
+   ],
+   "material": "worn off white drum paint",
+   "details": [
+    "side seam band",
+    "fork dent",
+    "slightly bulged field between the hoops"
+   ]
+  },
+  {
+   "id": "hoops",
+   "shape": "Two pressed ribs with round crest, each 17 high and 38 wide with soft foot, small flat bruises on the crest every 200 to 400",
+   "size_mm": [
+    724,
+    688,
+    38
+   ],
+   "joins": "Part of the wall at 287 and 582 height",
+   "photos": [
+    "bar-moss",
+    "g14-bar-hot",
+    "g14-bar-sect"
+   ],
+   "material": "worn off white drum paint",
+   "details": [
+    "flat bruises",
+    "rust along the lower foot",
+    "crest worn to grey"
+   ]
+  },
+  {
+   "id": "chimes",
+   "shape": "Rolled double seam rings, 16 high and 7 thick with rounded top, standing 16 above the head so that a gutter is formed; bent out over 150 at one place and folded in over 60 at another",
+   "size_mm": [
+    724,
+    688,
+    16
+   ],
+   "joins": "Rolled over wall and head at both ends",
+   "photos": [
+    "g14-bar-pile"
+   ],
+   "material": "worn off white drum paint",
+   "details": [
+    "gutter behind the ring",
+    "bent place",
+    "row of roller marks"
+   ]
+  },
+  {
+   "id": "head",
+   "shape": "Flat steel disc 16 below the rim with one shallow raised ring near the edge and a soft oil can dish of 5 in the middle; dirt and rust water lie in the gutter",
+   "size_mm": [
+    690,
+    655,
+    5
+   ],
+   "joins": "Rolled into the top chime",
+   "photos": [
+    "g14-bar-pile",
+    "bar-moss"
+   ],
+   "material": "worn off white drum paint",
+   "details": [
+    "raised ring",
+    "dished middle",
+    "rust pool ring"
+   ]
+  },
+  {
+   "id": "bottom",
+   "shape": "Plain disc without openings, same gutter, dark rust on the ring that stands on the wet boards",
+   "size_mm": [
+    690,
+    655,
+    5
+   ],
+   "joins": "Rolled into the bottom chime",
+   "photos": [
+    "g14-bar-pile",
+    "g14-bar-sect"
+   ],
+   "material": "worn off white drum paint",
+   "details": [
+    "rust ring",
+    "scrape marks",
+    "pressed maker line"
+   ]
+  },
+  {
+   "id": "large-bung",
+   "shape": "Two inch bung: eight-sided pressed flange, rim ring and recessed round plug with two crossed lugs, scaled 1.2 with the drum",
+   "size_mm": [
+    98,
+    98,
+    18
+   ],
+   "joins": "Screwed into the head, centre 95 from the rim",
+   "photos": [
+    "g14-bar-pile"
+   ],
+   "material": "rusted bung steel",
+   "details": [
+    "thread gap 1.5",
+    "two crossed lugs 9 high",
+    "grey gasket lip"
+   ]
+  },
+  {
+   "id": "small-bung",
+   "shape": "Three quarter inch vent bung, same build at small size, opposite the large one",
+   "size_mm": [
+    48,
+    48,
+    12
+   ],
+   "joins": "Screwed into the head, centre 85 from the rim",
+   "photos": [
+    "g14-bar-pile"
+   ],
+   "material": "rusted bung steel",
+   "details": [
+    "crossed lugs",
+    "gasket lip",
+    "rust run toward the gutter"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "large-plug",
+   "type": "threaded 2 inch drum plug",
+   "head": "recessed round head 78 across",
+   "drive": "two crossed lugs for a drum wrench",
+   "finish": "rusted grey",
+   "size_mm": [
+    98,
+    18
+   ],
+   "count": 1,
+   "where": "head, 95 from the rim",
+   "photos": [
+    "g14-bar-pile"
+   ]
+  },
+  {
+   "id": "small-plug",
+   "type": "threaded 3/4 inch drum plug",
+   "head": "recessed round head 36 across",
+   "drive": "two crossed lugs",
+   "finish": "rusted grey",
+   "size_mm": [
+    48,
+    12
+   ],
+   "count": 1,
+   "where": "head, opposite the large plug",
+   "photos": [
+    "g14-bar-pile"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "large plug",
+   "travel": "unscrews, stays closed in the scene",
+   "gap_mm": 1.5
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "hazard-diamond",
+   "text": "EXPLOSIVES 1",
+   "symbol": "bursting ball above the word, orange field, black border",
+   "source": "read from the second picture layer of the original, lower right field; drawn new",
+   "size_mm": "side 262",
+   "place": "front of the wall, centre 667 above the foot, turned 45 degrees",
+   "sits": "printed film, lies flat on the curve",
+   "brand": "none, public hazard sign",
+   "brand_file": "none, drawn new",
+   "brand_texture": "none",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "worn off white drum paint",
+   "scan": [
+    "rusty_painted_metal",
+    "PaintedMetal004",
+    "Rust004",
+    "Smear004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    196,
+    190,
+    178
+   ],
+   "roughness": [
+    0.45,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "heavy brown rust bands",
+     "where": "under the top chime, on both hoops and at the bottom chime",
+     "how": "mask from edge distance 20 to 110 with torn edge, core 72,50,34, soft stain 134,106,84 outside"
+    },
+    {
+     "what": "flaked patches down to dark rust",
+     "where": "one large hand shaped patch low on the front and small islands near the foot, as in the original",
+     "how": "patch 240 x 210 at 200 above the foot, paint edge 0.5 proud, floor 58,40,28 with pits"
+    },
+    {
+     "what": "brown wash and yellow green tint",
+     "where": "whole wall below each hoop",
+     "how": "flat overlay of the original stain picture colours 87,65,49 at 38 percent mean cover"
+    },
+    {
+     "what": "grey scuffs and rope rub",
+     "where": "middle of the belly and the outer hoop edges",
+     "how": "bare grey lines 1 to 4 wide, roughness .4"
+    }
+   ],
+   "uv": "Wall unrolled as one strip 1 px per mm in the first level at 1024 x 512, both heads as round islands; the eight copies turn the strip by different angles"
+  },
+  {
+   "name": "rusted bung steel",
+   "scan": [
+    "Rust006",
+    "Metal009",
+    "rusty_metal_03"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    96,
+    74,
+    56
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "orange rust",
+     "where": "thread gap and lug corners",
+     "how": "noise mask 40 percent"
+    },
+    {
+     "what": "bright wrench marks",
+     "where": "lug sides",
+     "how": "lines 1 wide, roughness .3"
+    },
+    {
+     "what": "black oil film",
+     "where": "round the large bung, running to the rim",
+     "how": "30 percent dark overlay, roughness .25"
+    }
+   ],
+   "uv": "Both bungs on one 256 patch of the head sheet"
+  },
+  {
+   "name": "hazard sticker film",
+   "scan": [
+    "SurfaceImperfections012",
+    "Smear005",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    214,
+    140,
+    34
+   ],
+   "roughness": [
+    0.35,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "bleached colour",
+     "where": "upper corner that points to the sun",
+     "how": "25 percent toward pale yellow"
+    },
+    {
+     "what": "torn corner and scratches",
+     "where": "lower left edge",
+     "how": "paint shows through as white, edge ragged 3 to 8"
+    },
+    {
+     "what": "brown rust water runs",
+     "where": "from the hoop and through the letters",
+     "how": "streaks 6 to 20 wide at 35 percent"
+    }
+   ],
+   "uv": "Own 256 square on the sticker sheet; the plane follows the curve of the wall 0.4 above it"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "worn off white drum paint",
+   "rusted bung steel",
+   "hazard sticker film"
+  ],
+  "labels and print": [
+   "wall"
+  ],
+  "seams and panel gaps": [
+   "wall",
+   "chimes"
+  ],
+  "vents and grilles": [
+   "small-bung"
+  ],
+  "hinges and latches": {
+   "absent": "closed-head drum without lid"
+  },
+  "feet and casters": [
+   "chimes"
+  ],
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": [
+   "wall"
+  ],
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "wall",
+   "hoops"
+  ],
+  "underside": [
+   "bottom"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 7092,
+   "keeps": "round body, hoops, rims, plugs"
+  },
+  {
+   "triangles": 1652,
+   "keeps": "thirty steps, hoops, rims"
+  },
+  {
+   "triangles": 326,
+   "keeps": "twelve steps, hoops as one ridge"
+  },
+  {
+   "triangles": 174,
+   "keeps": "ten sided drum"
+  }
+ ],
+ "steps": [
+  "Load object 55 as guide and set a 24-sided tube to the same outline and height",
+  "Cut loops at 287 and 582 and raise the hoops with a round crest and soft foot",
+  "Build one chime with gutter, mirror it to the bottom, then the two heads with the raised ring",
+  "Build the large bung with crossed lugs, scale it for the small one and set both opposite each other",
+  "Press the fork dent, the bent chime places and the flat side; keep the standing ring level",
+  "Unwrap wall, heads and chimes; put seam band, bruises and flakes in the normal map",
+  "Paint base, hoop and rim rust, the large flaked patch from the original, brown wash, then scuffs",
+  "Lay the diamond and the stencil flat on the wall and run the rust streaks over them",
+  "Make a second dirt set for lying drums (tide along the lower side) and the simpler versions down to 48"
+ ],
+ "proof": [
+  "Front beside original layers.jpg and g14-bar-hot",
+  "Head beside g14-bar-top",
+  "Hoop and chime close-up beside g14-bar-hoops",
+  "Bottom beside g14-bar-pile",
+  "Diamond readable at 2 m",
+  "Standing and lying copy together on dock boards",
+  "Four levels in clay"
+ ],
+ "reuse": [
+  "hazard diamond sheet shared with propane-shelf (FLAMMABLE 3 field)",
+  "drum can stand in for any 55 gallon drum in other areas"
+ ],
+ "decisions": [
+  {
+   "question": "Keep the explosives sign?",
+   "chosen": "Yes, redrawn at the same place",
+   "why": "The game puts it there as a second picture layer; it is a public hazard sign without a company name."
+  },
+  {
+   "question": "Add an owner name?",
+   "chosen": "No other lettering, as on the original",
+   "why": "The original drum has none."
+  },
+  {
+   "question": "Larger than a real drum?",
+   "chosen": "Yes, the size of the original stays",
+   "why": "It is cover in the game and sits on fixed places."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g14-bar-hoops": {
+   "object": "steel barrel",
+   "source": "https://containerexchanger.com/bulk-containers/storage-drums-for-sale/used-55-gallons-steel-drums-previous-food-grade-kansas/s011193",
+   "license": "unstated, reference use only"
+  },
+  "g14-bar-hot": {
+   "object": "steel barrel",
+   "source": "https://commons.wikimedia.org/wiki/File:%27Hot%27_fire-bin!_(2158610895).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g14-bar-top": {
+   "object": "steel barrel",
+   "source": "https://containerexchanger.com/bulk-containers/storage-drums-for-sale/used-55-gallon-food-grade-closed-head-steel-drums-sealed-tops-w-2-bungs-minnesota/s010344",
+   "license": "unstated, reference use only"
+  },
+  "g14-bar-sect": {
+   "object": "steel barrel",
+   "source": "https://commons.wikimedia.org/wiki/File:44-gallon_drum_NT.PNG",
+   "license": "unstated, reference use only"
+  },
+  "g14-bar-pile": {
+   "object": "steel barrel",
+   "source": "https://commons.wikimedia.org/wiki/File:A_MOUNTAIN_OF_DAMAGED_OIL_DRUMS_NEAR_THE_EXXON_REFINERY_-_NARA_-_546000.jpg",
+   "license": "unstated, reference use only"
+  }
+ },
+ "class": "furniture",
+ "earlier": {
+  "none": "No earlier remake of this drum exists in the group list."
+ },
+ "shared": {
+  "places": [
+   "prison harbour",
+   "docks and industrial yards of the city",
+   "places with the other drum pictures"
+  ]
+ },
+ "limits": [
+  {
+   "feature": "body",
+   "original": "A prism of twelve flat sides.",
+   "real": "A round drum of rolled steel sheet.",
+   "photos": [
+    "g14-bar-hot",
+    "g14-bar-pile"
+   ],
+   "build": "Sixty steps round, small dents and a welded side seam."
+  },
+  {
+   "feature": "hoops and rims",
+   "original": "Hoops and rims are only painted lines.",
+   "real": "Two pressed rolling hoops and rolled rims that stand above both heads.",
+   "photos": [
+    "g14-bar-sect",
+    "bar-moss"
+   ],
+   "build": "Real rounded hoops at the painted heights, rolled rims with a gutter behind them."
+  },
+  {
+   "feature": "openings in the head",
+   "original": "A blurry dark spot.",
+   "real": "A large and a small threaded plug in a raised ring.",
+   "photos": [
+    "g14-bar-sect",
+    "g14-bar-pile"
+   ],
+   "build": "Two plugs with raised ring and cross lugs, the large one where the spot is."
+  },
+  {
+   "feature": "hazard sign",
+   "original": "A picture of 60 pixels.",
+   "real": "A printed diamond that lies flat on the wall.",
+   "photos": [
+    "g14-bar-hot",
+    "g14-bar-pile"
+   ],
+   "build": "The same EXPLOSIVES 1 diamond drawn sharp, scratched and stained with the wall."
+  }
+ ]
+}
