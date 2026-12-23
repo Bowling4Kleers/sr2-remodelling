@@ -1,0 +1,701 @@
+{
+ "object": "Wide red hand pallet truck with grey forks",
+ "slug": "red-pallet-jack",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1453,
+   1451,
+   2370
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: engineblock_me [109 102 100] in set jack, A18_metal_tm [74 20 21] in set jack, A18_metal_tm [87 86 81] in set jack. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: engineblock_me [109 102 100] looks like [79 73 67] through A02_d_stain2_co*1.00; A18_metal_tm [74 20 21] looks like [56 17 16] through A02_d_stain2_co*1.00; A18_metal_tm [87 86 81] looks like [64 65 61] through A02_d_stain2_co*1.00, enbolt_me*1.00. Compare the finished model with these second numbers",
+   "dark red pump body with sloped sides",
+   "two long grey steel forks 610 apart",
+   "upright grey tiller with a red closed grip frame",
+   "small wheels under body and fork ends",
+   "dirt stain layer"
+  ],
+  "places": [
+   "World position x, height, z in metres. 1 in sr2_intfamismeatplant: object 1015 at -556.4, 5.2, 609.8. In the loading corridor and hall."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "hand hydraulic pallet truck",
+  "why": "The pallet jack photos show tiller, control lever, pump, steer wheels, fork roots, load rollers and chipped paint; the patent of 1964 gives the lifting parts.",
+  "sources": [
+   "pallet jack with handle under red fish tubs - https://www.flickr.com/photos/bob_wall/55599145567/",
+   "red pallet truck: hydraulic pump, frame and fork roots - https://www.flickr.com/photos/ohiodot/55560529506/",
+   "row of red forks with worn labels - https://www.flickr.com/photos/ohiodot/55560528961/",
+   "yellow pallet truck: handle foot, steering wheels, chipped forks - https://www.flickr.com/photos/valleybox/55355664850/",
+   "fork ends with roller openings and scratches - https://www.flickr.com/photos/valleybox/55355445554/",
+   "US patent 3159380 of 1964, hand pallet truck - https://patents.google.com/patent/US3159380A"
+  ],
+  "period": {
+   "introduced": 1964,
+   "source": "https://patents.google.com/patent/US3159380A/en (US patent, Hand pallet truck, published 1964)",
+   "note": "Patent page opened, title and dates read there. Same machine type."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (1453 x 1451 x 2370)",
+   "mm": [
+    1453,
+    1451,
+    2370
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "fork length",
+   "mm": 1500,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "fork width",
+   "mm": 290,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "fork height",
+   "mm": 85,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "body with forks (1453 x 310 x 2369)",
+   "mm": [
+    1453,
+    310,
+    2369
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "tiller (79 x 1290 x 417)",
+   "mm": [
+    79,
+    1290,
+    417
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "grip frame (361 x 336 x 165)",
+   "mm": [
+    361,
+    336,
+    165
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "steer wheel (45 x 74 x 174)",
+   "mm": [
+    45,
+    74,
+    174
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "load roller across",
+   "mm": 80,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "body width",
+   "mm": 1300,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-pj-red",
+   "g39-pj-yellow"
+  ],
+  "back": [
+   "g39-pj-forks"
+  ],
+  "side": [
+   "g39-pj-base",
+   "g39-pj-yellow"
+  ],
+  "top": [
+   "g39-pj-tips",
+   "g39-pj-base"
+  ],
+  "underside": {
+   "none": "photos do not show the lower side of the forks",
+   "tried": [
+    "Flickr tag fishcrate",
+    "Flickr tags shrimp market",
+    "Flickr tags clams market",
+    "Flickr tag cardboardbox",
+    "Flickr tag woodencrate",
+    "Flickr tag palletjack"
+   ],
+   "instead": "build open fork profile from below with push rods, cross axles and load rollers"
+  }
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "Welded red steel body with sloped sides, rounded edges and a deck plate over the pump.",
+   "size_mm": [
+    1300,
+    360,
+    560
+   ],
+   "joins": "welded to the fork roots",
+   "photos": [
+    "g39-pj-base",
+    "g39-pj-forks"
+   ],
+   "material": "Dark red truck paint",
+   "details": [
+    "weld seams",
+    "chipped edges",
+    "label place"
+   ]
+  },
+  {
+   "id": "forks",
+   "shape": "Two folded steel forks, open below, with rounded tips and slots for the rollers.",
+   "size_mm": [
+    290,
+    85,
+    1500
+   ],
+   "joins": "welded to the body with ribs",
+   "photos": [
+    "g39-pj-tips",
+    "g39-pj-forks"
+   ],
+   "material": "Worn grey fork steel",
+   "details": [
+    "long scratches",
+    "bent tip",
+    "roller slot"
+   ]
+  },
+  {
+   "id": "pump",
+   "shape": "Hydraulic pump with cylinder, rod and foot on the steer axle.",
+   "size_mm": [
+    180,
+    420,
+    200
+   ],
+   "joins": "bolted on the axle, rod in the body cup",
+   "photos": [
+    "g39-pj-base"
+   ],
+   "material": "Dark red truck paint",
+   "details": [
+    "oil weep",
+    "chrome rod",
+    "the block has rounded cast edges and one filler plug"
+   ]
+  },
+  {
+   "id": "tiller",
+   "shape": "Tube handle with fork foot, leans back by 12 degrees. Flat plate ears weld to the tube at the lower end.",
+   "size_mm": [
+    79,
+    1290,
+    417
+   ],
+   "joins": "pivot pin at the pump",
+   "photos": [
+    "g39-pj-yellow",
+    "g39-pj-red"
+   ],
+   "material": "Worn grey tiller steel",
+   "details": [
+    "paint worn",
+    "pin with ring",
+    "chain to the valve"
+   ]
+  },
+  {
+   "id": "grip",
+   "shape": "Closed red frame grip with control lever in the middle and round hand bars.",
+   "size_mm": [
+    361,
+    336,
+    165
+   ],
+   "joins": "welded on the tiller",
+   "photos": [
+    "g39-pj-red",
+    "g39-pj-yellow"
+   ],
+   "material": "Dark red truck paint",
+   "details": [
+    "hand worn bars",
+    "lever with black knob"
+   ]
+  },
+  {
+   "id": "steer-wheels",
+   "shape": "Two wheels with black tyre on a common axle. Steel disc hub with grease nipple, tyre with rounded shoulders.",
+   "size_mm": [
+    45,
+    174,
+    174
+   ],
+   "joins": "axle with washers and split pins",
+   "photos": [
+    "g39-pj-base",
+    "g39-pj-yellow"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "flat spots",
+    "string round the axle",
+    "the hub is a steel disc with a grease nipple"
+   ]
+  },
+  {
+   "id": "load-rollers",
+   "shape": "Steel or nylon rollers in the fork ends on a rocker. Two sit one behind the other in each fork end.",
+   "size_mm": [
+    90,
+    80,
+    80
+   ],
+   "joins": "pins in the push rod rocker",
+   "photos": [
+    "g39-pj-tips"
+   ],
+   "material": "Worn grey fork steel",
+   "details": [
+    "worn face",
+    "grease",
+    "two rollers sit one behind the other in each fork"
+   ]
+  },
+  {
+   "id": "push-rods",
+   "shape": "Long flat rods under the forks from body to rollers. Each has a forked end and an adjusting nut.",
+   "size_mm": [
+    40,
+    12,
+    1300
+   ],
+   "joins": "pins at both ends",
+   "photos": [
+    "g39-pj-tips"
+   ],
+   "material": "Worn grey fork steel",
+   "details": [
+    "only seen from below",
+    "rust",
+    "each rod has a forked end and an adjusting nut"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "pin",
+   "type": "clevis pin with ring",
+   "head": "round",
+   "drive": "none",
+   "finish": "dull zinc",
+   "size_mm": [
+    24,
+    60,
+    24
+   ],
+   "count": 6,
+   "where": "tiller foot, rods, rockers",
+   "photos": [
+    "g39-pj-base"
+   ]
+  },
+  {
+   "id": "label-rivet",
+   "type": "blind rivet",
+   "head": "domed",
+   "drive": "none",
+   "finish": "dull zinc",
+   "size_mm": [
+    5,
+    2,
+    5
+   ],
+   "count": 4,
+   "where": "load plate on the body",
+   "photos": [
+    "g39-pj-forks"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "tiller",
+   "travel": "80 degrees back and 90 degrees to each side, stands upright leaning 12 degrees",
+   "gap_mm": "4"
+  },
+  {
+   "part": "forks",
+   "travel": "lift 115, stand down",
+   "gap_mm": "2"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "load",
+   "text": "CAPACITY 5000 LB",
+   "symbol": "",
+   "source": "common load plate wording",
+   "size_mm": [
+    160,
+    60
+   ],
+   "place": "body front",
+   "sits": "flat plate with printed text",
+   "brand": "none",
+   "brand_file": "",
+   "brand_texture": ""
+  },
+  {
+   "id": "maker",
+   "text": "ULTOR",
+   "symbol": "",
+   "source": "plain ULTOR letters drawn as outline text, the allowed filler company of the game",
+   "size_mm": [
+    240,
+    60
+   ],
+   "place": "body side",
+   "sits": "flat stencil",
+   "brand": "ULTOR",
+   "brand_file": "",
+   "brand_texture": ""
+  }
+ ],
+ "materials": [
+  {
+   "name": "Dark red truck paint",
+   "scan": [
+    "PaintedMetal014",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.29,
+    0.078,
+    0.082
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "chips to bare steel",
+     "where": "edges and grip",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    },
+    {
+     "what": "old grease",
+     "where": "pump",
+     "how": "brown-black smooth film that catches dust, soft edge"
+    },
+    {
+     "what": "scuffs",
+     "where": "body front",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    },
+    {
+     "what": "rust",
+     "where": "weld seams",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "grey dust",
+     "where": "deck",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Worn grey fork steel",
+   "scan": [
+    "Metal027",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.427,
+    0.4,
+    0.392
+   ],
+   "roughness": [
+    0.35,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "along the forks",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "rubbed bright",
+     "where": "tips",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    },
+    {
+     "what": "rust",
+     "where": "slots",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "brown stains",
+     "where": "brown clouds on the upper side",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Worn grey tiller steel",
+   "scan": [
+    "PaintedMetal014",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.341,
+    0.337,
+    0.318
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "hand dirt",
+     "where": "upper third",
+     "how": "darker greasy patch with single finger ovals 12 to 18 wide"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "foot",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    },
+    {
+     "what": "rust",
+     "where": "pin",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.055,
+    0.055,
+    0.057
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey floor dust",
+     "where": "lower half",
+     "how": "fine grey film with rubbed tracks"
+    },
+    {
+     "what": "flattened edge",
+     "where": "floor contact ring",
+     "how": "smoother, 1 to 3 wide"
+    },
+    {
+     "what": "dry pale bloom",
+     "where": "sides",
+     "how": "slightly paler clouds"
+    }
+   ],
+   "uv": "Along the length on a shared strip at 10.24 px per cm"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark red truck paint",
+   "Worn grey fork steel",
+   "Worn grey tiller steel",
+   "Black rubber",
+   "Dull zinc hardware"
+  ],
+  "labels and print": [
+   "body"
+  ],
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "body"
+  ],
+  "vents and grilles": {
+   "absent": "open frame"
+  },
+  "hinges and latches": [
+   "tiller",
+   "pump"
+  ],
+  "feet and casters": [
+   "steer-wheels",
+   "load-rollers"
+  ],
+  "cables and strain relief": {
+   "absent": "hand pump without electric part"
+  },
+  "welds": [
+   "body",
+   "forks"
+  ],
+  "back": [
+   "body",
+   "pump"
+  ],
+  "underside": [
+   "forks",
+   "push-rods"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 4200,
+   "keeps": "rounded body, pump, lever, wheels 24 sides, rollers"
+  },
+  {
+   "triangles": 1800,
+   "keeps": "wheels 14 sides, pump simple"
+  },
+  {
+   "triangles": 520,
+   "keeps": "body, forks, tiller, grip frame"
+  },
+  {
+   "triangles": 110,
+   "keeps": "six blocks"
+  }
+ ],
+ "steps": [
+  "Build body and forks on the original wide outline, forks as folded open profile",
+  "Build pump, axle, wheels and tiller with pivot",
+  "Build grip frame with lever and thin chain",
+  "Add rollers, rocker and push rods below",
+  "Paint worn forks, chipped red edges and grease",
+  "Check wheel and roller contact on the floor"
+ ],
+ "proof": [
+  "Front, side and rear beside the original",
+  "Pump and steer wheels close",
+  "Fork end with rollers",
+  "Grip with lever",
+  "Under view of one fork",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Is the great width of 1453 kept?",
+   "chosen": "Yes, the original width leads",
+   "why": "Normal trucks are about half as wide, the shape of the original is kept."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-pj-red": {
+   "object": "red pallet jack",
+   "source": "https://www.flickr.com/photos/bob_wall/55599145567/",
+   "license": "unstated, reference use only"
+  },
+  "g39-pj-yellow": {
+   "object": "red pallet jack",
+   "source": "https://www.flickr.com/photos/valleybox/55355664850/",
+   "license": "unstated, reference use only"
+  },
+  "g39-pj-forks": {
+   "object": "red pallet jack",
+   "source": "https://www.flickr.com/photos/ohiodot/55560528961/",
+   "license": "unstated, reference use only"
+  },
+  "g39-pj-base": {
+   "object": "red pallet jack",
+   "source": "https://www.flickr.com/photos/ohiodot/55560529506/",
+   "license": "unstated, reference use only"
+  },
+  "g39-pj-tips": {
+   "object": "red pallet jack",
+   "source": "https://www.flickr.com/photos/valleybox/55355445554/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

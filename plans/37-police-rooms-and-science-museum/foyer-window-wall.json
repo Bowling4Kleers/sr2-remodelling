@@ -1,0 +1,666 @@
+{
+ "object": "Slanted black glass wall between foyer and exhibit hall with roof frame, dark curved end walls and amber edges",
+ "slug": "foyer-window-wall",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   18992,
+   16442,
+   67089
+  ],
+  "features": [
+   "black square bars form a glass wall 67 m long and 11.9 m high with four level bars",
+   "three door openings 3 m wide without door leaves in the lowest row",
+   "a slanting second frame leans back from the foot to the roof edge, so that the side view is a triangle",
+   "big grey-green dusty panes",
+   "two dark curved metal walls and two flat fins with an amber-orange metal strip along the front edge",
+   "one thin turquoise line along the head of the door zone",
+   "game colors, 0 to 255 on screen: refInsideMon: glass, bb-glass1_s | TT_Metal02D_me: tint.py 45,45,45 | TT_Metal02agedD_me: tint.py 41,41,41 | TT_Metal02D_me: seen on the faces 211,142,0 (bb-flatreflect1_s, tint.py leaves this tint out) | neon_01_TOD_gl: seen on the faces 6,232,156 (sr2-simplediffuse1_s, tint.py leaves this tint out)"
+  ],
+  "places": [
+   "sr2_intmumisscimus, 35 object(s), world x, height, z in metres: object 1429 -706.7, 51.0, -1551.5; object 1431 -728.3, 48.6, -1526.7; object 1378 -717.6, 47.0, -1535.0; object 1379 -717.6, 50.7, -1535.0; object 1380 -717.6, 53.6, -1535.0; object 1381 -727.6, 47.0, -1527.2; object 1382 -727.6, 50.7, -1527.2; object 1383 -727.6, 53.6, -1527.2; object 1384 -736.0, 47.0, -1520.6; object 1385 -736.0, 50.7, -1520.6; object 1386 -736.0, 53.6, -1520.6; object 1387 -750.1, 44.5, -1509.6; object 1388 -750.1, 47.0, -1509.6; object 1389 -750.1, 50.7, -1509.6; the rest in list.md. Bars y 42.7 to 54.6, curved walls to y 59.2"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "aluminium or steel mullion curtain wall with 19 mm glass, 1970s to 1990s",
+  "why": "flat black grid with large panes and level transoms is a stick built curtain wall; the section photos show the same bars with pressure plate and cap",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Curtain_wall_(architecture) (read: aluminium extrusions)",
+   "photos g37-cw-sect, g37-cw-cut, g37-cw-door, g37-gw-inside (seen)",
+   "https://en.wikipedia.org/wiki/Cold_cathode (read: neon and fluorescent kinds)"
+  ],
+  "period": {
+   "introduced": 1980,
+   "source": "https://en.wikipedia.org/wiki/Curtain_wall_(architecture) (read: aluminium curtain walls common long before; the year is an estimate for this hall)",
+   "note": "stick built curtain wall"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Glass wall (67089 x 11855)",
+   "mm": [
+    67089,
+    11855
+   ],
+   "from": "original object 1431"
+  },
+  {
+   "what": "Pane thickness",
+   "mm": 19.5,
+   "from": "original object 1387"
+  },
+  {
+   "what": "Door opening width",
+   "mm": 3000,
+   "from": "original picture, estimated"
+  },
+  {
+   "what": "Door head height",
+   "mm": 3200,
+   "from": "original object 1431, transom y 45.9"
+  },
+  {
+   "what": "Bar face",
+   "mm": 200,
+   "from": "original picture, estimated"
+  },
+  {
+   "what": "Curved wall height",
+   "mm": 16381,
+   "from": "original object 1429"
+  },
+  {
+   "what": "Amber strip width",
+   "mm": 220,
+   "from": "original picture, estimated"
+  },
+  {
+   "what": "Turquoise line height",
+   "mm": 30,
+   "from": "original picture, estimated"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-cw-door",
+   "g37-gw-inside"
+  ],
+  "back": [
+   "g37-gw-end",
+   "g37-gw-corner"
+  ],
+  "side": [
+   "g37-cw-sect",
+   "g37-cw-cut"
+  ],
+  "top": [
+   "g37-cw-corner",
+   "g37-cw-sect"
+  ],
+  "underside": [
+   "g37-cw-door",
+   "g37-gw-inside"
+  ]
+ },
+ "parts": [
+  {
+   "id": "uprights",
+   "shape": "Black hollow bars 200 wide and 250 deep with a cap 20 deep snapped on the outer face, joint sleeve at 6 m",
+   "size_mm": [
+    200,
+    11855,
+    250
+   ],
+   "joins": "anchored to floor and roof beam with steel angles",
+   "photos": [
+    "g37-cw-sect",
+    "g37-cw-cut"
+   ],
+   "material": "Black frame paint",
+   "details": [
+    "cap joint",
+    "screw plugs",
+    "rubbed corner beside doors"
+   ]
+  },
+  {
+   "id": "level-bars",
+   "shape": "Four rows of level bars at the original heights, notched to the uprights, weep slot below each pane",
+   "size_mm": [
+    3300,
+    200,
+    250
+   ],
+   "joins": "shear blocks with two screws, sealed",
+   "photos": [
+    "g37-cw-cut",
+    "g37-cw-door"
+   ],
+   "material": "Black frame paint",
+   "details": [
+    "weep slots",
+    "dust on upper faces",
+    "sealant line"
+   ]
+  },
+  {
+   "id": "slanted-frame",
+   "shape": "Second row of bars that leans from the floor line to the roof edge and is braced at the head, each with a bolted end plate",
+   "size_mm": [
+    200,
+    14000,
+    250
+   ],
+   "joins": "end plates with four bolts at foot and head",
+   "photos": [
+    "g37-gw-corner",
+    "g37-gr-base"
+   ],
+   "material": "Black frame paint",
+   "details": [
+    "bolt heads",
+    "weld bead",
+    "dust streaks"
+   ]
+  },
+  {
+   "id": "panes",
+   "shape": "Single clear panes 19.5 thick with grey-green edge, in black gaskets, 33 pieces cut to the sloping outline",
+   "size_mm": [
+    3100,
+    2900,
+    19.5
+   ],
+   "joins": "gasket and pressure plate on four sides",
+   "photos": [
+    "g37-gw-inside",
+    "g37-cw-sect"
+   ],
+   "material": "Dusty grey-green glass",
+   "details": [
+    "cleaning arcs",
+    "hand marks at doors",
+    "safety stamp in the corner",
+    "one repaired chip"
+   ]
+  },
+  {
+   "id": "door-openings",
+   "shape": "Three free openings with jamb plates and threshold strip, floor pivots left from removed leaves under round covers",
+   "size_mm": [
+    3000,
+    3200,
+    250
+   ],
+   "joins": "jamb plates screwed on the uprights",
+   "photos": [
+    "g37-cw-door",
+    "g37-ad-doors"
+   ],
+   "material": "Black frame paint",
+   "details": [
+    "pivot cover",
+    "jamb screws",
+    "carpet strip"
+   ]
+  },
+  {
+   "id": "curved-end-walls",
+   "shape": "Dark metal walls bent as quarter curves, 16.4 m high, panels 1200 wide with thin joints",
+   "size_mm": [
+    4500,
+    16381,
+    120
+   ],
+   "joins": "panels hooked on hidden rails",
+   "photos": [
+    "g37-cw-corner"
+   ],
+   "material": "Dark wall metal",
+   "details": [
+    "panel joints",
+    "dents at 900",
+    "dust edge"
+   ]
+  },
+  {
+   "id": "amber-strips",
+   "shape": "Orange-amber anodised metal strips along the front edges of curved walls and fins",
+   "size_mm": [
+    220,
+    16381,
+    20
+   ],
+   "joins": "screwed behind the edge fold",
+   "photos": [
+    "g37-cw-cut"
+   ],
+   "material": "Amber metal strip",
+   "details": [
+    "scratches",
+    "joint at 6 m",
+    "duller lower part"
+   ]
+  },
+  {
+   "id": "head-line",
+   "shape": "Thin lens line along the door head bar with tubes in the bar",
+   "size_mm": [
+    3000,
+    30,
+    40
+   ],
+   "joins": "slides into the bar groove",
+   "photos": [
+    "g37-lt-holder"
+   ],
+   "material": "Lit turquoise lens",
+   "details": [
+    "tube joint",
+    "dust"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plate-bolt",
+   "type": "hex bolt with washer",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "black paint, chipped",
+   "size_mm": [
+    19,
+    10
+   ],
+   "count": 176,
+   "where": "end plates of the slanted frame",
+   "photos": [
+    "g37-gr-base"
+   ]
+  },
+  {
+   "id": "jamb-screw",
+   "type": "countersunk screw",
+   "head": "flat",
+   "drive": "cross slot",
+   "finish": "black",
+   "size_mm": [
+    8,
+    2
+   ],
+   "count": 48,
+   "where": "jamb plates",
+   "photos": [
+    "g37-cw-door"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "head-line",
+   "color": "turquoise-green, 6,232,156 on screen, steady",
+   "where": "tubes behind a milky lens; head bar of the openings; self light 1.0 in the original"
+  }
+ ],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Black frame paint",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    45,
+    45,
+    45
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and touch places",
+     "how": "dark grey steel line 1 to 3 wide"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and joints",
+     "how": "bare spots 2 to 10, some with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "grey film with finger wipes"
+    }
+   ],
+   "uv": "trim sheet 1024 px per m along the bar, each bar offset; edge wear from a curvature mask"
+  },
+  {
+   "name": "Dusty grey-green glass",
+   "scan": [
+    "Fingerprints002",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    107,
+    107,
+    107
+   ],
+   "roughness": [
+    0.04,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "900 to 1600 above the floor, handles",
+     "how": "greasy clouds and prints"
+    },
+    {
+     "what": "dried run marks",
+     "where": "below the upper frame",
+     "how": "thin pale lines from cleaning"
+    },
+    {
+     "what": "edge dust",
+     "where": "lower corners",
+     "how": "grey wedge 5 to 20 wide"
+    }
+   ],
+   "uv": "one sheet per pane, 1024 px per m, dust thicker at the lower edge"
+  },
+  {
+   "name": "Dark wall metal",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    41,
+    41,
+    41
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "dust film",
+     "where": "all upward faces, thickest where no cloth reaches",
+     "how": "soft grey layer with a few wipe lanes"
+    },
+    {
+     "what": "chips",
+     "where": "edges of panels, screw heads, steps and handles",
+     "how": "bare metal spots 1 to 6 with a darker rim"
+    },
+    {
+     "what": "oily fingers",
+     "where": "hatches, handles and edges within reach",
+     "how": "darker smooth prints"
+    },
+    {
+     "what": "faded side",
+     "where": "the side that faces the big windows",
+     "how": "slightly paler and duller color"
+    }
+   ],
+   "uv": "one trim sheet with panels, rivet rows and seams at 512 px per m on large skins and 1024 px per m on parts at eye level; second UV set for dust and streaks"
+  },
+  {
+   "name": "Amber metal strip",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    211,
+    142,
+    0
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "dust film",
+     "where": "all upward faces, thickest where no cloth reaches",
+     "how": "soft grey layer with a few wipe lanes"
+    },
+    {
+     "what": "chips",
+     "where": "edges of panels, screw heads, steps and handles",
+     "how": "bare metal spots 1 to 6 with a darker rim"
+    },
+    {
+     "what": "oily fingers",
+     "where": "hatches, handles and edges within reach",
+     "how": "darker smooth prints"
+    },
+    {
+     "what": "faded side",
+     "where": "the side that faces the big windows",
+     "how": "slightly paler and duller color"
+    }
+   ],
+   "uv": "one trim sheet with panels, rivet rows and seams at 512 px per m on large skins and 1024 px per m on parts at eye level; second UV set for dust and streaks"
+  },
+  {
+   "name": "Lit turquoise lens",
+   "scan": [
+    "Plastic012A",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    6,
+    232,
+    156
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "dust line",
+     "where": "upper edge of each lens",
+     "how": "grey band that dims the light a little"
+    },
+    {
+     "what": "dark tube end",
+     "where": "every joint of two tubes",
+     "how": "paler or darker 30 long zone"
+    },
+    {
+     "what": "finger film",
+     "where": "buttons, edges and handles",
+     "how": "smooth dark film"
+    },
+    {
+     "what": "scratches",
+     "where": "corners",
+     "how": "white hair lines"
+    },
+    {
+     "what": "dust",
+     "where": "joints and slots",
+     "how": "grey line"
+    }
+   ],
+   "uv": "one strip texture along the line, 512 px per m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Black frame paint",
+   "Dusty grey-green glass",
+   "Dark wall metal",
+   "Amber metal strip"
+  ],
+  "labels and print": {
+   "absent": "no words on it in the original"
+  },
+  "seams and panel gaps": [
+   "uprights",
+   "level-bars"
+  ],
+  "vents and grilles": [
+   "level-bars"
+  ],
+  "hinges and latches": [
+   "door-openings"
+  ],
+  "feet and casters": [
+   "door-openings"
+  ],
+  "cables and strain relief": [
+   "head-line"
+  ],
+  "welds": [
+   "slanted-frame"
+  ],
+  "screens and lights": [
+   "head-line"
+  ],
+  "back": [
+   "slanted-frame",
+   "uprights"
+  ],
+  "underside": [
+   "level-bars"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 12500,
+   "keeps": "bars with cap line, gasket step, end plates, smooth curved walls"
+  },
+  {
+   "triangles": 4600,
+   "keeps": "bars as boxes, gaskets in the normal map"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "bars 4 sided, panes as single faces"
+  },
+  {
+   "triangles": 380,
+   "keeps": "one flat grid texture with alpha free dark lines on glass"
+  }
+ ],
+ "steps": [
+  "Take bar places and heights from the original grid.",
+  "Build upright and level bar profiles and cut the joints.",
+  "Add the slanted frame with end plates.",
+  "Set 33 panes with real thickness only at visible edges.",
+  "Finish the three openings with jamb and pivot covers.",
+  "Bend the end walls as true curves and add amber strips.",
+  "Paint dust, arcs and hand marks."
+ ],
+ "proof": [
+  "Front view over the original grid.",
+  "Side view shows the triangle.",
+  "Joint of upright and level bar at 0.5 m.",
+  "Glass sorting: exhibits visible through two layers.",
+  "Amber edge visible from the stairs."
+ ],
+ "reuse": [
+  "bureau-window-wall and lobby-glass-walls of this group for bar joints and gaskets"
+ ],
+ "decisions": [
+  {
+   "question": "Movement of the lit lines",
+   "chosen": "steady light, two weak tube ends per hall",
+   "why": "a cold cathode line burns steady; the original has no animation on it"
+  },
+  {
+   "question": "Door leaves",
+   "chosen": "none, as in the original",
+   "why": "the original openings are free; pivots with covers explain them"
+  },
+  {
+   "question": "Edge color",
+   "chosen": "amber-orange",
+   "why": "the material tint is 211,142,0; the average printed as pale grey comes from the reflection map"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g37-cw-door": {
+   "object": "glass wall",
+   "source": "https://www.kawneer.com/kawneer_files/shared%20files/97911-Arch_Manual/ADMD050EN.pdf (page 12)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-inside": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-end": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-corner": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g37-cw-sect": {
+   "object": "glass wall",
+   "source": "https://www.kawneer.com/kawneer_files/shared%20files/97911-Arch_Manual/ADMD050EN.pdf (page 11)",
+   "license": "unstated, reference use only"
+  },
+  "g37-cw-cut": {
+   "object": "glass wall",
+   "source": "https://www.kawneer.com/kawneer_files/shared%20files/97911-Arch_Manual/ADMD050EN.pdf (page 6)",
+   "license": "unstated, reference use only"
+  },
+  "g37-cw-corner": {
+   "object": "glass wall",
+   "source": "https://www.kawneer.com/kawneer_files/shared%20files/97911-Arch_Manual/ADMD050EN.pdf (page 13)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-base": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 9)",
+   "license": "unstated, reference use only"
+  },
+  "g37-ad-doors": {
+   "object": "shell photos",
+   "source": "https://commons.wikimedia.org/wiki/File:Dufferin_TTC_station_D92.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g37-lt-holder": {
+   "object": "lights",
+   "source": "https://commons.wikimedia.org/wiki/File:Fluorescent_lamp_hold_for_T8_and_T12_lamps.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

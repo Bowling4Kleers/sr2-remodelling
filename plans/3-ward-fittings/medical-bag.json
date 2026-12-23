@@ -1,0 +1,500 @@
+{
+ "object": "Medical bag",
+ "slug": "medical-bag",
+ "file": "WardB_QC/game/LOD0/Hos_Ops_BaggieA03.glb",
+ "original": {
+  "size_mm": [
+   243,
+   213,
+   93
+  ],
+  "features": [
+   "Soft square parcel in pale surgical green (about RGB 120 165 150), 251 x 221 mm on its own axes, turned 7 degrees.",
+   "A top flap from the left overlaps the right half and ends in a straight edge just right of the middle, with a 9 mm step.",
+   "Two white tape strips about 75 x 15 mm hold the flap down, one near each end.",
+   "Belly 93 mm high in the middle; the sides bulge at 31 to 39 mm height and tuck in toward the bottom."
+  ],
+  "places": [
+   "On the lab island beside the instrument tray, unopened."
+  ]
+ },
+ "current": {
+  "faults": [
+   "Became a zip bag with an orange zipper and a big red cross, a different object.",
+   "No layers: the open fold at the end of the original is missing.",
+   "Fabric looks like flat plastic."
+  ],
+  "keep": "Placement and the 7 degree turn only."
+ },
+ "counterpart": {
+  "variant": "Hospital CSR minor procedure pack in two-ply green 140-count cotton wrapper, 30 x 30 in, closed with 3/4 in steam indicator tape",
+  "why": "Shape, color and the two short white strips over one straight flap match a cloth-wrapped sterile pack, not a bag. Green cotton wrappers were standard in US hospitals until non-woven sheets took over.",
+  "sources": [
+   "https://www.instructables.com/How-to-Wrap-a-Veterinary-Surgical-Pack/",
+   "https://open.lib.umn.edu/clinicalskills/chapter/dissection-kit-and-huck-towel-pack",
+   "https://aggielife.ucdavis.edu/coveloclinic/surgical-instruments-and-packs/"
+  ],
+  "period": {
+   "introduced": "by 1980",
+   "source": "FDA 510(k) K800873, TIME Steam Autoclave Tape, Professional Tape Co., decided 8 May 1980 (openFDA device/510k)",
+   "note": "Dates the striped steam tape, the only product-like part. The folded green cotton wrapper is a plain sewn cloth square."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Pack, own axes",
+   "mm": [
+    221,
+    251,
+    93
+   ],
+   "from": "mesh 63 measured after removing the 7 degree turn"
+  },
+  {
+   "what": "Base",
+   "mm": [
+    204,
+    242
+   ],
+   "from": "mesh 63, lowest ring"
+  },
+  {
+   "what": "Widest line above the counter",
+   "mm": [
+    31,
+    39
+   ],
+   "from": "mesh 63 vertex rows"
+  },
+  {
+   "what": "Flap edge from the right side",
+   "mm": 88,
+   "from": "read from the original picture"
+  },
+  {
+   "what": "Flap step",
+   "mm": 9,
+   "from": "mesh 63, 70 to 79 mm rows"
+  },
+  {
+   "what": "Tape width and length",
+   "mm": [
+    19,
+    78
+   ],
+   "from": "3/4 in tape; length from the original"
+  },
+  {
+   "what": "Cloth thickness, two plies",
+   "mm": 0.9,
+   "from": "two layers of 0.45 mm cotton sheeting; estimate"
+  },
+  {
+   "what": "Hem width",
+   "mm": 12,
+   "from": "g3-bag-cloth against a 14 mm finger ring; estimate"
+  }
+ ],
+ "views": {
+  "front": [
+   "g3-bag-wrapped"
+  ],
+  "side": [
+   "g3-bag-fold2"
+  ],
+  "top": [
+   "g3-bag-fold1"
+  ],
+  "back": [
+   "g3-bag-fold0"
+  ],
+  "underside": {
+   "none": "Packs are only photographed lying on a table, so no picture of the bottom of a closed cloth pack was found.",
+   "tried": [
+    "sterile surgical pack green cloth wrapper autoclave tape stripes photo \"wrapped\" instrument pack vet clinic how to wrap a surgery pack step by step pictures",
+    "CSR wrapped surgical linen pack envelope fold autoclave indicator tape photo sterile wrap how to fold steps",
+    "hospital sterile instrument wrap pack green autoclave tape textile gown pack OR \"medical bag\" green canvas surgical kit bag vintage zip straps product photos",
+    "Wikimedia Commons category Sterilization (microbiology)"
+   ],
+   "instead": "One flat double layer of cloth 204 x 242 mm with 14 mm rounded lower corners. Tray outline 190 x 228 mm pressed through as a ridge 1.2 mm high and 4 mm wide, two diagonal pull creases from the corners, light grey counter dirt on the ridge."
+  }
+ },
+ "parts": [
+  {
+   "id": "body-wrap",
+   "shape": "Cloth body over an inner tray: a cushion-shaped box with sides that bulge 6 to 9 mm at a third of the height and a softly domed top. Built as a cloth sheet draped over a 190 x 228 x 60 mm tray block with two towels on it, not as a sculpted box.",
+   "size_mm": [
+    221,
+    251,
+    84
+   ],
+   "joins": "The far corner is under both side folds; the flap covers its right half",
+   "photos": [
+    "g3-bag-fold0",
+    "g3-bag-cloth"
+   ],
+   "material": "Green cotton",
+   "details": [
+    "Pull creases run from each lower corner upward 60 to 90 mm",
+    "Edge of the tray shows as a faint straight ridge",
+    "Bulge larger on the left"
+   ]
+  },
+  {
+   "id": "side-folds",
+   "shape": "Two side corners folded to the middle, giving three visible cloth layers at each end. The near end stays open like a mouth 150 mm wide and 5 to 11 mm high, showing dark layered edges as in the original.",
+   "size_mm": [
+    120,
+    251,
+    10
+   ],
+   "joins": "Between body and flap, stitched hems resting on each other",
+   "photos": [
+    "g3-bag-fold1",
+    "g3-bag-fold2"
+   ],
+   "material": "Green cotton",
+   "details": [
+    "Folded-back tip triangle 55 mm on the left end",
+    "Layer edges 0.9 mm thick with a rounded fold",
+    "Shadow gap really open 40 mm deep"
+   ]
+  },
+  {
+   "id": "flap",
+   "shape": "Last corner brought over from the left and tucked straight: a 133 x 246 mm sheet with a 12 mm double hem on its free edge. The edge rises 9 mm at the tape and gapes 3 to 6 mm between the tapes.",
+   "size_mm": [
+    133,
+    246,
+    9
+   ],
+   "joins": "Held only by the two tapes; its left side is one with the body",
+   "photos": [
+    "g3-bag-wrapped",
+    "g3-bag-fold1"
+   ],
+   "material": "Green cotton",
+   "details": [
+    "Two stitch rows 2 mm and 10 mm from the edge, 3 stitches per cm",
+    "Edge waves by 4 mm along its length",
+    "Two sharp ironed creases crossing in the flap, 1 mm high"
+   ]
+  },
+  {
+   "id": "tapes",
+   "shape": "Two crepe paper strips 19 x 78 mm, 0.15 mm thick, stuck across the flap edge 45 mm from each end and following the 9 mm step with a soft bridge. One end of the upper strip is folded under 8 mm as a pull tab.",
+   "size_mm": [
+    19,
+    78,
+    0.15
+   ],
+   "joins": "Glued to flap and body; a 2 mm bridge gap under the step",
+   "photos": [
+    "g3-bag-wrapped",
+    "g3-bag-tape"
+   ],
+   "material": "Crepe tape",
+   "details": [
+    "Torn, slightly jagged ends",
+    "Diagonal stripes 3 mm wide, 12 mm apart, dark brown after steam",
+    "Fine cross crepe wrinkles"
+   ]
+  },
+  {
+   "id": "writing",
+   "shape": "Handwritten contents and date on the lower strip in black felt marker, letters 6 to 7 mm high, slightly slanted.",
+   "size_mm": [
+    62,
+    9,
+    0
+   ],
+   "joins": "Printed in the tape color map",
+   "photos": [
+    "g3-bag-tape",
+    "g3-bag-wrapped"
+   ],
+   "material": "Crepe tape",
+   "details": [
+    "Ink bleeds 0.3 mm into the crepe",
+    "Last digits squeezed near the end"
+   ]
+  }
+ ],
+ "cushions": [
+  {
+   "part": "body-wrap",
+   "crown_mm": 14,
+   "sag_mm": 5,
+   "creases": "six pull creases from the lower corners, two ironed cross creases 1 mm high, small wrinkles along the open end",
+   "seams": "12 mm double hem with two stitch rows on the flap edge and on the inner layers"
+  }
+ ],
+ "marks": [
+  {
+   "id": "contents",
+   "source": "Labeling with contents and date as described in both wrapping guides",
+   "size_mm": [
+    62,
+    9
+   ],
+   "place": "lower tape strip",
+   "sits": "hand-written on the tape, flat",
+   "text": "MINOR TRAY  10-12-06"
+  },
+  {
+   "id": "stripes",
+   "source": "g3-bag-tape",
+   "size_mm": [
+    19,
+    78
+   ],
+   "place": "both tapes",
+   "sits": "indicator ink inside the paper, flat",
+   "symbol": "diagonal bars at 45 degrees, 3 mm wide, 12 mm pitch"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Green cotton",
+   "scan": [
+    "Fabric036",
+    "Fabric030",
+    "SurfaceImperfections012"
+   ],
+   "finish": "textured",
+   "rgb": [
+    104,
+    158,
+    136
+   ],
+   "roughness": [
+    0.78,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "washed-out folds",
+     "where": "along every crease and hem",
+     "how": "color 18 percent paler on the ridge, 1 to 2 mm wide"
+    },
+    {
+     "what": "old stains",
+     "where": "flap middle and left side",
+     "how": "three washed brown-grey rings 15 to 30 mm wide at 12 percent"
+    },
+    {
+     "what": "pilling and lint",
+     "where": "upper surface",
+     "how": "tiny fuzz in the normal map plus eight short white threads"
+    },
+    {
+     "what": "handling dirt",
+     "where": "around the open end",
+     "how": "soft grey shade at 8 percent"
+    }
+   ],
+   "uv": "4096 sheet, 9 px per mm, one flat cloth layout per layer so that the weave follows the folds; weave 28 threads per cm"
+  },
+  {
+   "name": "Crepe tape",
+   "scan": [
+    "Paper004",
+    "Fabric077"
+   ],
+   "finish": "textured",
+   "rgb": [
+    214,
+    206,
+    184
+   ],
+   "roughness": [
+    0.65,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "steam-darkened stripes",
+     "where": "whole strip",
+     "how": "brown RGB 74 60 48 with uneven density"
+    },
+    {
+     "what": "lifted corner",
+     "where": "upper strip, right end",
+     "how": "edge raised 2 mm with a dark gap"
+    },
+    {
+     "what": "soiled edge",
+     "where": "both long edges",
+     "how": "grey line 0.5 mm from dust in the glue"
+    }
+   ],
+   "uv": "512 x 128 px per strip, 6 px per mm, strips have different stripe offset"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Green cotton",
+   "Crepe tape"
+  ],
+  "labels and print": [
+   "writing",
+   "tapes"
+  ],
+  "seams and panel gaps": [
+   "side-folds",
+   "flap"
+  ],
+  "vents and grilles": {
+   "absent": "cloth parcel has no openings for air"
+  },
+  "hinges and latches": {
+   "absent": "closed by tape only"
+  },
+  "feet and casters": {
+   "absent": "lies on its cloth bottom"
+  },
+  "cables and strain relief": {
+   "absent": "no cables"
+  },
+  "welds": {
+   "absent": "nothing welded"
+  },
+  "screens and lights": {
+   "absent": "has no lamp or screen"
+  },
+  "back": [
+   "body-wrap"
+  ],
+  "underside": [
+   "body-wrap"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2500,
+   "keeps": "domed body, open layers, flap with hem, tapes; weave and fine creases in the maps"
+  },
+  {
+   "triangles": 800,
+   "keeps": "body, flap step, tapes"
+  },
+  {
+   "triangles": 250,
+   "keeps": "body with flap step"
+  },
+  {
+   "triangles": 80,
+   "keeps": "one soft box shape"
+  }
+ ],
+ "steps": [
+  "Block the contents: tray 190 x 228 x 60 mm with two folded towels making a 14 mm crown on top.",
+  "Drape a 762 mm square two-ply cloth in the order far corner, left tip folded back, right side, flap, with cloth simulation at 6 mm grid; stop when the outline matches 221 x 251 x 93 mm.",
+  "Straighten the flap edge to run parallel with the long side, 88 mm from the right, and open the near end 5 to 11 mm.",
+  "Reduce to the target count while keeping hem and crease edges, then give every free edge 0.9 mm thickness.",
+  "Cut the two tape strips from the finished surface, offset 0.15 mm, and bridge the flap step.",
+  "Lay out each cloth layer flat, transfer weave from Fabric036 and stitches as a normal strip along the hem.",
+  "Paint in this order: base green, paler folds, stains, dirt at the open end, tape stripes, handwriting, lint.",
+  "Turn the finished parcel 7 degrees and place it where the original lies."
+ ],
+ "proof": [
+  "Same camera as the original render: outline, flap line and two strips agree",
+  "Low view into the open end showing three layers",
+  "Close-up of the tape bridge, stripes and handwriting",
+  "Top view with creases under raking light",
+  "Bottom view with the tray ridge"
+ ],
+ "decisions": [
+  {
+   "question": "Bag or parcel?",
+   "chosen": "Cloth-wrapped sterile pack, no zipper and no cross",
+   "why": "The original has neither; its file name says baggie but the shape is a taped surgical wrap."
+  },
+  {
+   "question": "Stripes on the tape?",
+   "chosen": "Dark brown steam stripes",
+   "why": "Real tape of this kind always has them, and in the original they are too small to be shown."
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "glow": [],
+ "sockets": [],
+ "reuse": [],
+ "open": [],
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "cloth body",
+   "original": "A cushion made of a few flat faces",
+   "real": "Two layers of cotton wrapped round a tray, soft and creased",
+   "photos": [
+    "g3-bag-wrapped",
+    "g3-bag-cloth"
+   ],
+   "build": "Softly domed parcel with bulging sides and real creases, never flat on top"
+  },
+  {
+   "feature": "folds",
+   "original": "One line and a cut out corner",
+   "real": "Corner folded over corner, with open layers at the ends",
+   "photos": [
+    "g3-bag-fold0",
+    "g3-bag-fold1",
+    "g3-bag-fold2"
+   ],
+   "build": "Three layers visible at each end with an open mouth"
+  },
+  {
+   "feature": "tape",
+   "original": "Two white bars floating on top",
+   "real": "Thin crepe paper tape with ink stripes, lying on the cloth",
+   "photos": [
+    "g3-bag-tape",
+    "g3-bag-wrapped"
+   ],
+   "build": "Thin flat strips following the step of the flap, with dark stripes"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a strong fresh green that is easy to see among steel things",
+   "kept": "The green is a clear surgical green and not a pale grey"
+  }
+ ],
+ "shared": {
+  "single": "One wrapped pack on the infirmary lab island and its copy in the riot version of the same room."
+ },
+ "photo_sources": {
+  "g3-bag-wrapped": {
+   "object": "medical bag",
+   "source": "https://open.lib.umn.edu/clinicalskills/chapter/dissection-kit-and-huck-towel-pack",
+   "license": "unstated, reference use only"
+  },
+  "g3-bag-fold2": {
+   "object": "medical bag",
+   "source": "https://www.instructables.com/Wrapping-Surgical-Tools-for-the-Autoclave",
+   "license": "unstated, reference use only"
+  },
+  "g3-bag-fold1": {
+   "object": "medical bag",
+   "source": "https://www.instructables.com/Wrapping-Surgical-Tools-for-the-Autoclave",
+   "license": "unstated, reference use only"
+  },
+  "g3-bag-fold0": {
+   "object": "medical bag",
+   "source": "https://www.instructables.com/Wrapping-Surgical-Tools-for-the-Autoclave",
+   "license": "unstated, reference use only"
+  },
+  "g3-bag-cloth": {
+   "object": "medical bag",
+   "source": "https://www.instructables.com/How-to-Wrap-a-Veterinary-Surgical-Pack/",
+   "license": "unstated, reference use only"
+  },
+  "g3-bag-tape": {
+   "object": "medical bag",
+   "source": "https://open.lib.umn.edu/clinicalskills/chapter/dissection-kit-and-huck-towel-pack",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,604 @@
+{
+ "original": {
+  "size_mm": [
+   350,
+   350,
+   4960
+  ],
+  "features": [
+   "upright leafy columns 5 m high, up to 6.5 m",
+   "broad pointed dark green leaves (.31,.37,.20) with a pale middle line",
+   "yellow flower heads in the leaf picture",
+   "stems stand 0.35 m wide and free"
+  ],
+  "places": [
+   "Veg_weed_small in sr2_chunk140, 18 equal beds of 92 stems on the lake bed round the island, y -14.6 to -6.6",
+   "the size above is one stem column; water stands at y -6.0, so the tops end 0.6 m or more under it"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; 6,624 triangles for each bed, all 18 beds are the same",
+   "12 flat cards for each stem, same rosette from top to bottom"
+  ],
+  "keep": [
+   "place and height of the beds",
+   "dark green broad leaves, thickness of the columns"
+  ]
+ },
+ "counterpart": {
+  "variant": "Whitestem pondweed, Potamogeton praelongus, tall stems, with large leaf pondweed, Potamogeton amplifolius, at the foot",
+  "why": "SR2 shows tall free stems with broad veined leaves under lake water; whitestem pondweed has the longest leafy stems of the northern broad leaved pondweeds, and large leaf pondweed gives the wide low leaves.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Potamogeton_praelongus (read: stems up to 3 m, leaves 60 to 150 mm and up to 250 long, 14 to 40 mm wide, clear pale to deep green, flowers on 80 to 200 mm stalks, rust spotted root stems, seldom in water under 1 m, northern US and Canada)",
+   "https://en.wikipedia.org/wiki/Potamogeton_amplifolius (read: stem about 1 m, sunk leaves up to 200 x 70 mm with up to 49 veins, floating leaves 100 x 50 mm, North American lakes)",
+   "https://www.inaturalist.org/observations/59844327 (photo of a bed under water)",
+   "https://www.inaturalist.org/observations/95146323 (photo of a stem held up)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://en.wikipedia.org/wiki/Potamogeton_praelongus (read: stems up to 3 m, leaves 60 to 150 mm and up to 250 long, 14 to 40 mm wide, clear pale to deep green, flowers on 80 to 200 mm stalks, rust spotted root stems, seldom in water under 1 m, northern US and Canada)",
+   "note": "Wild lake plants of northern North America; no product and no year."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "column width x height",
+   "mm": [
+    350,
+    4960
+   ],
+   "from": "measured on the SR2 mesh, zero is the foot on the lake bed"
+  },
+  {
+   "what": "highest column",
+   "mm": 6500,
+   "from": "measured on the SR2 mesh"
+  },
+  {
+   "what": "stems in one bed",
+   "mm": 92,
+   "from": "counted on the SR2 mesh"
+  },
+  {
+   "what": "leaf length",
+   "mm": [
+    60,
+    250
+   ],
+   "from": "read on the Wikipedia page Potamogeton praelongus"
+  },
+  {
+   "what": "leaf width",
+   "mm": [
+    14,
+    40
+   ],
+   "from": "read on the Wikipedia page Potamogeton praelongus"
+  },
+  {
+   "what": "low leaf",
+   "mm": [
+    200,
+    70
+   ],
+   "from": "read on the Wikipedia page Potamogeton amplifolius, greatest size"
+  },
+  {
+   "what": "flower stalk",
+   "mm": [
+    80,
+    200
+   ],
+   "from": "read on the Wikipedia page Potamogeton praelongus"
+  },
+  {
+   "what": "real stem length",
+   "mm": 3000,
+   "from": "greatest length read on the Wikipedia page; SR2 height of 5 m is kept"
+  }
+ ],
+ "views": {
+  "front": [
+   "g28-pond-bed"
+  ],
+  "back": [
+   "g28-pond-hold"
+  ],
+  "side": [
+   "g28-pond-plant",
+   "g28-pond-shallow"
+  ],
+  "top": [
+   "g28-pond-lake",
+   "g28-pond-two",
+   "g28-pond-brown"
+  ],
+  "underside": [
+   "g28-pond-root"
+  ]
+ },
+ "parts": [
+  {
+   "id": "stems",
+   "shape": "Round pale zigzag stems that rise together from a creeping root stem, two or three to each SR2 column, slightly waving, one side branch near the top.",
+   "size_mm": [
+    6,
+    4960,
+    6
+   ],
+   "joins": "root in silt, spread to 0.35 m width",
+   "photos": [
+    "g28-pond-plant",
+    "g28-pond-order",
+    "g28-pond-hold"
+   ],
+   "material": "PaleStem",
+   "details": [
+    "bend at every leaf",
+    "pale olive white",
+    "thinner to the top"
+   ]
+  },
+  {
+   "id": "long-leaves",
+   "shape": "Pointed wavy leaves with a boat shaped tip in two rows, clasping the stem, folded edges, 6 to 9 for each 0.5 m near.",
+   "size_mm": [
+    180,
+    32,
+    20
+   ],
+   "joins": "clasp the stem at each bend",
+   "photos": [
+    "g28-pond-leaf",
+    "g28-pond-pair",
+    "g28-pond-order",
+    "g28-pond-joint"
+   ],
+   "material": "PondLeaf",
+   "details": [
+    "long pale veins",
+    "wavy rim",
+    "light shines through"
+   ]
+  },
+  {
+   "id": "wide-low-leaves",
+   "shape": "Broad curved brown green leaves of the second species in the lowest 1.2 m of one third of the stems.",
+   "size_mm": [
+    180,
+    65,
+    40
+   ],
+   "joins": "on short stems between the tall ones",
+   "photos": [
+    "g28-pond-brown",
+    "g28-pond-leaf",
+    "g28-pond-pair"
+   ],
+   "material": "LowLeaf",
+   "details": [
+    "folded and bent back",
+    "many long veins",
+    "brown lime crust"
+   ]
+  },
+  {
+   "id": "flower-heads",
+   "shape": "Short brown yellow spikes on thick stalks at the top of one stem in eight, still under water.",
+   "size_mm": [
+    12,
+    45,
+    12
+   ],
+   "joins": "rise from the top leaf joints",
+   "photos": [
+    "g28-pond-spike",
+    "g28-pond-flower"
+   ],
+   "material": "PondFlower",
+   "details": [
+    "ring rows of small flowers",
+    "stalk thicker than the stem",
+    "green to brown"
+   ]
+  },
+  {
+   "id": "foot",
+   "shape": "Creeping root stem, old leaf bits and silt around each stem group so nothing starts from a clean point.",
+   "size_mm": [
+    500,
+    500,
+    60
+   ],
+   "joins": "lies in the silt of the lake bed ground sheet",
+   "photos": [
+    "g28-pond-root",
+    "g28-pond-lake"
+   ],
+   "material": "SiltFoot",
+   "details": [
+    "white and rusty roots",
+    "dead brown leaves",
+    "small stones"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "stems",
+   "travel": "100 to 450 mm at the top in slow swell, 0.12 per second, all lean one way",
+   "gap_mm": "none"
+  },
+  {
+   "part": "long-leaves",
+   "travel": "10 to 40 mm slow wave",
+   "gap_mm": "none"
+  },
+  {
+   "part": "flower-heads",
+   "travel": "move with the stem top",
+   "gap_mm": "none"
+  }
+ ],
+ "materials": [
+  {
+   "name": "PondLeaf",
+   "scan": [
+    "Leaf003",
+    "Leaf001"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.31,
+    0.373,
+    0.198
+   ],
+   "roughness": [
+    0.25,
+    0.5
+   ],
+   "uv": "1024 px atlas with 10 leaves, front and back, 3 px per mm.",
+   "wear": [
+    {
+     "what": "lime crust",
+     "where": "old leaves",
+     "how": "pale tan film"
+    },
+    {
+     "what": "brown edge",
+     "where": "lower leaves",
+     "how": "soft rim"
+    },
+    {
+     "what": "bites",
+     "where": "some",
+     "how": "round holes"
+    },
+    {
+     "what": "algae threads",
+     "where": "lower half",
+     "how": "thin green hair"
+    }
+   ],
+   "scan_use": "library scan gives grain and relief only; the picture is cut from the g28 photos",
+   "scan_to_add": "Nearest atlas to add: ambientCG LeafSet013 (long wavy spotted leaves). The ambientCG atlases named here are not in the library catalog yet; their previews were looked at on ambientcg.com.",
+   "light_through": 0.6
+  },
+  {
+   "name": "LowLeaf",
+   "scan": [
+    "Leaf002",
+    "low_tide_rocks"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.34,
+    0.29,
+    0.17
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "uv": "Same atlas, four broad leaves at 3 px per mm.",
+   "wear": [
+    {
+     "what": "brown film",
+     "where": "whole leaf",
+     "how": "olive brown"
+    },
+    {
+     "what": "tears",
+     "where": "edge",
+     "how": "along the veins"
+    },
+    {
+     "what": "silt",
+     "where": "upward side",
+     "how": "pale dust"
+    }
+   ],
+   "scan_use": "library scan gives grain and relief only; the picture is cut from the g28 photos",
+   "scan_to_add": "Nearest atlas to add: ambientCG LeafSet018 (oval leaves with long veins). The ambientCG atlases named here are not in the library catalog yet; their previews were looked at on ambientcg.com.",
+   "light_through": 0.4
+  },
+  {
+   "name": "PaleStem",
+   "scan": [
+    "Leaf003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.55,
+    0.55,
+    0.38
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "uv": "Strips at 3 px per mm on the leaf atlas.",
+   "wear": [
+    {
+     "what": "rust spots",
+     "where": "lower stem",
+     "how": "small brown dots"
+    },
+    {
+     "what": "algae",
+     "where": "lowest meter",
+     "how": "green film"
+    },
+    {
+     "what": "scars",
+     "where": "lost leaves",
+     "how": "brown rings"
+    }
+   ]
+  },
+  {
+   "name": "PondFlower",
+   "scan": [
+    "Moss003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.5,
+    0.4,
+    0.19
+   ],
+   "roughness": [
+    0.6,
+    0.85
+   ],
+   "uv": "Small patch of the leaf atlas.",
+   "wear": [
+    {
+     "what": "brown grains",
+     "where": "ripe spikes",
+     "how": "darker"
+    },
+    {
+     "what": "gaps",
+     "where": "lower part",
+     "how": "lost seeds"
+    },
+    {
+     "what": "silt",
+     "where": "side",
+     "how": "pale film"
+    }
+   ]
+  },
+  {
+   "name": "SiltFoot",
+   "scan": [
+    "brown_mud",
+    "river_small_rocks"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.29,
+    0.27,
+    0.21
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "uv": "World scale mask layer on the lake bed.",
+   "wear": [
+    {
+     "what": "dead leaves",
+     "where": "around the foot",
+     "how": "brown flat pieces"
+    },
+    {
+     "what": "roots",
+     "where": "rim",
+     "how": "thin rusty lines"
+    },
+    {
+     "what": "stones",
+     "where": "between",
+     "how": "pale and rounded"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "PondLeaf",
+   "LowLeaf",
+   "PaleStem"
+  ],
+  "labels and print": {
+   "absent": "wild plant without any label"
+  },
+  "seams and panel gaps": {
+   "absent": "soft plant, no seams"
+  },
+  "vents and grilles": {
+   "absent": "wild plant without grilles"
+  },
+  "hinges and latches": {
+   "absent": "stems bend, nothing on hinges"
+  },
+  "feet and casters": [
+   "foot"
+  ],
+  "cables and strain relief": {
+   "absent": "nothing electrical"
+  },
+  "welds": {
+   "absent": "wild plant, no metal"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "long-leaves",
+   "stems"
+  ],
+  "underside": [
+   "foot",
+   "wide-low-leaves"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 340,
+   "keeps": "one stem closer than 8 m: about 60 bent leaves, 31,000 for a whole bed"
+  },
+  {
+   "triangles": 110,
+   "keeps": "8 to 20 m: 24 bigger leaves"
+  },
+  {
+   "triangles": 28,
+   "keeps": "20 to 45 m: 7 bent cards, 2,600 for a bed"
+  },
+  {
+   "triangles": 6,
+   "keeps": "45 to 80 m: 2 cards, then hidden by the murky water"
+  }
+ ],
+ "steps": [
+  "Read the 18 bed places and the 92 stem places and heights in the bed.",
+  "Cut ten leaves and the flower head from the g28 pondweed photos.",
+  "Build five stem forms of 4 to 6.5 m with leaves in two rows, denser at the top, and two low broad leaved forms.",
+  "Fill each bed with the forms in SR2 places; turn and shift the bed differently for all 18 so no two look equal.",
+  "Add the foot with silt, roots and dead leaves on the lake bed.",
+  "Store swell weights from 0 at the foot to 1 at the top and make four detail levels that fade in the water fog."
+ ],
+ "proof": [
+  "bed beside the SR2 bed under water",
+  "single stem close with light from above",
+  "view up from the lake bed",
+  "view down from a boat",
+  "slow swell for ten seconds",
+  "detail levels in water fog"
+ ],
+ "reuse": [],
+ "cost": "18 beds of 92 stems: SR2 spends 119,232 triangles; planned at most one bed near (31,000) and the rest far, so about 60,000 in a normal dive view (estimate).",
+ "decisions": [
+  {
+   "question": "A real pondweed is at most 3 m long, SR2 stems are 5 m",
+   "chosen": "Keep the SR2 height",
+   "why": "original outline first; the plant is seen only in murky water, and the difference is written down here"
+  },
+  {
+   "question": "Which species has broad leaves and tall stems?",
+   "chosen": "Whitestem pondweed with large leaf pondweed at the foot",
+   "why": "no single northern lake plant found has both"
+  },
+  {
+   "question": "Could it be sea kelp?",
+   "chosen": "No, lake plants",
+   "why": "the island is planned in a cold lake with dolostone shores, kelp lives in the sea"
+  }
+ ],
+ "leaf_picture_rights": "Photo licenses are in photos.json; many iNaturalist photos are for non commercial use only. Cut the atlas from the CC0, CC BY and public domain ones, the ambientCG atlases or own photos if the model is ever published.",
+ "object": "Underwater weed beds (18 beds, 1,656 stems)",
+ "slug": "underwater-pondweed",
+ "file": "none yet",
+ "fasteners": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g28-pond-bed": {
+   "object": "underwater pondweed",
+   "source": "https://www.inaturalist.org/observations/59844327",
+   "license": "unstated, reference use only"
+  },
+  "g28-pond-hold": {
+   "object": "underwater pondweed",
+   "source": "https://www.inaturalist.org/observations/95146323",
+   "license": "unstated, reference use only"
+  },
+  "g28-pond-plant": {
+   "object": "underwater pondweed",
+   "source": "https://www.inaturalist.org/observations/130022104",
+   "license": "unstated, reference use only"
+  },
+  "g28-pond-shallow": {
+   "object": "underwater pondweed",
+   "source": "https://www.inaturalist.org/observations/95146323",
+   "license": "unstated, reference use only"
+  },
+  "g28-pond-lake": {
+   "object": "underwater pondweed",
+   "source": "https://www.inaturalist.org/observations/239906849",
+   "license": "unstated, reference use only"
+  },
+  "g28-pond-two": {
+   "object": "underwater pondweed",
+   "source": "https://www.inaturalist.org/observations/253963046",
+   "license": "unstated, reference use only"
+  },
+  "g28-pond-brown": {
+   "object": "underwater pondweed",
+   "source": "https://www.inaturalist.org/observations/130559320",
+   "license": "unstated, reference use only"
+  },
+  "g28-pond-root": {
+   "object": "underwater pondweed",
+   "source": "https://www.inaturalist.org/observations/302690188",
+   "license": "unstated, reference use only"
+  },
+  "g28-pond-order": {
+   "object": "underwater pondweed",
+   "source": "https://www.inaturalist.org/observations/186268513",
+   "license": "unstated, reference use only"
+  },
+  "g28-pond-leaf": {
+   "object": "underwater pondweed",
+   "source": "https://www.inaturalist.org/observations/309869359",
+   "license": "unstated, reference use only"
+  },
+  "g28-pond-pair": {
+   "object": "underwater pondweed",
+   "source": "https://www.inaturalist.org/observations/302690188",
+   "license": "unstated, reference use only"
+  },
+  "g28-pond-joint": {
+   "object": "underwater pondweed",
+   "source": "https://www.inaturalist.org/observations/142388481",
+   "license": "unstated, reference use only"
+  },
+  "g28-pond-spike": {
+   "object": "underwater pondweed",
+   "source": "https://www.inaturalist.org/observations/169069231",
+   "license": "unstated, reference use only"
+  },
+  "g28-pond-flower": {
+   "object": "underwater pondweed",
+   "source": "https://www.inaturalist.org/observations/169069231",
+   "license": "unstated, reference use only"
+  }
+ }
+}

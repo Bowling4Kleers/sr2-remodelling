@@ -1,0 +1,1426 @@
+{
+ "object": "Two storey police lobby: floor with star, walls, plank ceiling and side bay",
+ "slug": "lobby-shell",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   33155,
+   13708,
+   38669
+  ],
+  "features": [
+   "cream marble floor in 1000 squares with a grey star set off by a bronze line in front of the desk",
+   "blue-green carpet field running from the offices to the side bay",
+   "brown-grey checker terrazzo in the bow entrance",
+   "white plaster walls with grime along every edge, tan lower band 1070 high with a red-brown wood strip",
+   "coursed rubble stone fields left and right of the entrance, full height",
+   "pale marble slabs on the round inner corners",
+   "sloped ceiling of pale boards between two dark steel edges, 9.32 rising to 10.73 m",
+   "grey board ceilings over hall and bow",
+   "three small lamps in the low ceiling",
+   "game colors, 0 to 255 on screen: C17_MainWall_co: seen on the faces 218,211,199 (bb-flatreflect1_s, tint.py leaves this tint out) | cubiclecarpet_ca: tint.py 162,163,163 (seen on the faces with its layers 156,156,157) | genIntWall01: seen on the faces 162,160,159 (bb-simplediffusedecal_s, tint.py leaves this tint out) | C17_MainWall_co: seen on the faces 181,180,189 (bb-flatreflect1_s, tint.py leaves this tint out) | TT_Metal02D_me: tint.py 48,48,48 | The_carpet03_ca: tint.py 126,153,160 (seen on the faces with its layers 115,135,141) | tw_block1_co: tint.py 231,221,211 (seen on the faces with its layers 133,122,107) | genIntWall01: seen on the faces 142,112,81 (bb-simplediffusedecal_s, tint.py leaves this tint out) | The_CeilTile_dw: tint.py 164,165,164"
+  ],
+  "places": [
+   "sr2_intsrmispolice01, x -678 to -646, z 369 to 408, floor at y -2.67: objects A507 A505 A634 A686 A506 A625 A687 A663 A593 A635 A677 A641 A638 A349 A350 A366 and B1409 of sr2_intsrmispolice02"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Public lobby of a 1950s to 1990s American police headquarters, after Parker Center in Los Angeles",
+  "why": "Parker Center is a real police headquarters whose written survey lists the same things as this room: a two storey lobby with hard stone and terrazzo floor, marble walls, wood wall boards, mineral ceilings and metal framed glass",
+  "sources": [
+   "https://www.loc.gov/item/ca4333/ - HABS CA-2923 Parker Center, drawings (seen)",
+   "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca4300/ca4333/data/ca4333data.pdf - written data pages (read)"
+  ],
+  "period": {
+   "introduced": "1955",
+   "source": "HABS CA-2923, written data pages, Library of Congress: Parker Center, Los Angeles police headquarters, built 1952 to 1955 (read there)",
+   "note": "lobby with terrazzo floor and marble walls, wood wall boards, mineral tile ceilings, glass partitions over wood panels, metal framed glass doors: all long before 2008"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Lobby floor height",
+   "mm": -2670,
+   "from": "original object A507"
+  },
+  {
+   "what": "Marble field (1000 x 1000)",
+   "mm": [
+    1000,
+    1000
+   ],
+   "from": "original texture scale, four tiles on 2 m"
+  },
+  {
+   "what": "Tan lower wall band height",
+   "mm": 1070,
+   "from": "original A625, from -2.54 to -1.47"
+  },
+  {
+   "what": "Wood base strip height",
+   "mm": 130,
+   "from": "original A625, tile floor -2.67 to -2.54"
+  },
+  {
+   "what": "Low edge of plank ceiling above floor",
+   "mm": 11990,
+   "from": "original A634"
+  },
+  {
+   "what": "High edge of plank ceiling above floor",
+   "mm": 13400,
+   "from": "original A634"
+  },
+  {
+   "what": "Star, outside (4480 x 4270)",
+   "mm": [
+    4480,
+    4270
+   ],
+   "from": "original A593"
+  },
+  {
+   "what": "Lower steel edge beam (520 x 450)",
+   "mm": [
+    520,
+    450
+   ],
+   "from": "original A635"
+  },
+  {
+   "what": "Bow deck thickness",
+   "mm": 490,
+   "from": "original A686, 1.06 to 1.55"
+  },
+  {
+   "what": "Ceiling bar face",
+   "mm": 24,
+   "from": "15/16 in grid, Wikipedia page Dropped ceiling (read there)"
+  },
+  {
+   "what": "Stone course heights (90 to 260)",
+   "mm": [
+    90,
+    260
+   ],
+   "from": "texture tw_block1 at 2 m per sheet"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-pk-lobbyelev",
+   "g37-ro-bare",
+   "g36-ce-lobby"
+  ],
+  "back": [
+   "g37-ro-exit",
+   "g37-ro-tall2"
+  ],
+  "side": [
+   "g37-pk-lobbydet",
+   "g37-df-wall"
+  ],
+  "top": [
+   "g37-fl-diag",
+   "g37-ro-inlay"
+  ],
+  "underside": [
+   "g37-ct-tile",
+   "g37-ro-beam",
+   "g10-sk-barrel"
+  ]
+ },
+ "parts": [
+  {
+   "id": "marble-floor",
+   "shape": "Flat field of square slabs 1000 by 1000, 20 thick, edges eased by 0.8, laid in line with the entrance axis; cut strips along the glass walls and round the carpet, no strip under 120 wide",
+   "size_mm": [
+    32000,
+    20,
+    32000
+   ],
+   "joins": "laid in mortar, 2.5 joints; meets carpet and terrazzo at a brass strip",
+   "photos": [
+    "g36-ce-lobby",
+    "g37-gw-inside",
+    "g34-g36-fm-lobby"
+   ],
+   "material": "Cream marble floor tile",
+   "details": [
+    "five to seven chipped corners near the entrance",
+    "three whiter replaced slabs",
+    "two slabs with a hairline crack"
+   ]
+  },
+  {
+   "id": "star",
+   "shape": "Five pointed star of dark grey stone, points sharp, each arm folded only in color not in height, edged by a bronze strip 60 wide; flush with the floor, polished in one go with it",
+   "size_mm": [
+    4480,
+    20,
+    4270
+   ],
+   "joins": "cut into the marble field, brass strips between star, border and floor",
+   "photos": [
+    "g37-ro-inlay",
+    "g37-tz-divider",
+    "g31-tz-strip"
+   ],
+   "material": "Dark star stone",
+   "details": [
+    "strips 5 wide at the mitred points",
+    "one repaired point with paler grout",
+    "dull walk lane crosses two arms"
+   ]
+  },
+  {
+   "id": "carpet-field",
+   "shape": "Office carpet glued down over the whole width between the glass walls and the offices, 9 thick with loop pile, seams along the 3660 roll width",
+   "size_mm": [
+    15000,
+    9,
+    28800
+   ],
+   "joins": "glued to the slab, edge under a brass strip against the marble",
+   "photos": [
+    "g25-po-carpetedge",
+    "g27-op-loop",
+    "g27-op-seam"
+   ],
+   "material": "Worn blue-green office carpet",
+   "details": [
+    "two lifted seam stretches with loose loops",
+    "furniture dents 45 across near the walls",
+    "cleaner edge under radiators"
+   ]
+  },
+  {
+   "id": "entrance-terrazzo",
+   "shape": "Checker of two brown-grey terrazzo tiles 500 by 500 in the bow, the round front edge cut to the glass foot; tiles 20 thick",
+   "size_mm": [
+    16970,
+    20,
+    5740
+   ],
+   "joins": "brass strip against the marble, cement joint 1.5 between tiles",
+   "photos": [
+    "g37-fl-bens",
+    "g37-fl-diag",
+    "g31-tz-strip2"
+   ],
+   "material": "Checker terrazzo floor",
+   "details": [
+    "salt-pale dull lane from the doors",
+    "mat shadow 2400 by 1500 lighter than the rest",
+    "hairline crack from the left door post"
+   ]
+  },
+  {
+   "id": "plaster-walls",
+   "shape": "Plaster faces of the return walls with wide openings to the corridors, 300 to 490 thick, outer corners rounded by 4 with a hidden corner bead that shows as a thin ridge",
+   "size_mm": [
+    27920,
+    13440,
+    49170
+   ],
+   "joins": "stands on the floor; head meets the ceiling edge beam with a 10 shadow joint",
+   "photos": [
+    "g37-ro-tall",
+    "g37-ro-corr",
+    "g30-alc-room"
+   ],
+   "material": "Painted wall plaster",
+   "details": [
+    "repair patch slightly smoother beside an opening",
+    "corner bead laid bare on two corners",
+    "picture hook holes"
+   ]
+  },
+  {
+   "id": "tan-band",
+   "shape": "Lower wall band in tan paint, flush with the wall above, cut in by brush so its upper edge wavers by 1 to 2, closed by a slim wood strip",
+   "size_mm": [
+    27920,
+    1070,
+    2
+   ],
+   "joins": "painted on the same plaster, ends at the wood strip",
+   "photos": [
+    "g37-ro-shine",
+    "g37-ro-exit"
+   ],
+   "material": "Tan lower wall paint",
+   "details": [
+    "brush edge",
+    "trolley band at 300 to 500",
+    "two touch-ups in a wrong tan"
+   ]
+  },
+  {
+   "id": "wood-strips",
+   "shape": "Square planed strips: foot strip 130 high and 20 thick, dado strip 60 high and 25 thick, opening casings 100 wide; front edges rounded by 2",
+   "size_mm": [
+    3000,
+    130,
+    20
+   ],
+   "joins": "screwed to plugs in the wall, screw heads filled; mitred at outer corners, butted at inner ones",
+   "photos": [
+    "g4-casedopening",
+    "g4-woodscuff",
+    "g4-wooddooredge"
+   ],
+   "material": "Red-brown wood trim",
+   "details": [
+    "plugged screw heads every 600",
+    "butt joints every 3000",
+    "crushed corner beside the corridor"
+   ]
+  },
+  {
+   "id": "stone-fields",
+   "shape": "Facing of flat bedded rubble stones in level courses 90 to 260 high, stones 150 to 700 long, faces split and standing 5 to 25 proud of the joint; outer 300 at each corner built from real corner stones; near stones are modelled as a height step of 5 to 25, far ones by the normal map",
+   "size_mm": [
+    5510,
+    11860,
+    60
+   ],
+   "joins": "mortared to the wall behind, wood foot strip 250 below, plank ceiling edge above",
+   "photos": [
+    "g33-sw-face",
+    "g31-ws-shaker",
+    "g37-gw-hearth"
+   ],
+   "material": "Coursed rubble stone facing",
+   "details": [
+    "two loose pointing patches in a paler mortar",
+    "dust on ledges",
+    "nail from an old sign with a rust run"
+   ]
+  },
+  {
+   "id": "marble-slabs",
+   "shape": "Pale grey polished slabs 1000 by 1000, 20 thick on the round inner corners of the bow and on the upper wall; on the curve every slab is a flat chord 1000 wide with a ground vertical edge",
+   "size_mm": [
+    1130,
+    20,
+    11860
+   ],
+   "joins": "pinned to the wall with hidden cramps, joints 2 with filler",
+   "photos": [
+    "g36-ct-directory2",
+    "g36-ce-lobby"
+   ],
+   "material": "Pale grey marble wall slab",
+   "details": [
+    "brass plug 12 across over one drilled fixing",
+    "one slab with cracked corner",
+    "yellowed filler"
+   ]
+  },
+  {
+   "id": "plank-ceiling",
+   "shape": "Boards 140 wide running up the slope, 18 thick with a V joint 4 wide; two rows of boards with staggered ends; rises 1410 over 4400",
+   "size_mm": [
+    47630,
+    18,
+    4620
+   ],
+   "joins": "nailed to bearers above; lower and upper edges end behind the two steel beams",
+   "photos": [
+    "g15-gaz-ceil",
+    "g30-floor-oldpine",
+    "g24-od-front"
+   ],
+   "material": "Pale oak boards",
+   "details": [
+    "hidden nails, but a few face nails with dark rings",
+    "two water-stained boards below the roof edge",
+    "board ends 1 to 3 apart"
+   ]
+  },
+  {
+   "id": "steel-edges",
+   "shape": "Box beam 520 wide and 450 high of folded 2 thick sheet at the low edge and a flat bar edge 160 by 100 at the high edge, joints every 3000 with a hairline and four screws",
+   "size_mm": [
+    47660,
+    450,
+    520
+   ],
+   "joins": "hung on the roof beam behind; ceiling boards end on its flange",
+   "photos": [
+    "g37-ro-beam",
+    "g37-gw-corner"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "joint covers every 3000",
+    "dust line on top",
+    "two dents from a ladder"
+   ]
+  },
+  {
+   "id": "board-ceilings",
+   "shape": "Flat grey sprayed fibre boards 1200 by 2400 with fine butt joints over hall and bow, perimeter shadow joint 12 wide",
+   "size_mm": [
+    24640,
+    16,
+    26910
+   ],
+   "joins": "screwed to hidden rails, shadow joint against wall and beam",
+   "photos": [
+    "g37-ro-tall",
+    "g30-ceil-broken2"
+   ],
+   "material": "Grey sprayed ceiling board",
+   "details": [
+    "one board replaced and cleaner",
+    "dust streak at every joint",
+    "rust dots at screws"
+   ]
+  },
+  {
+   "id": "bow-deck",
+   "shape": "Low flat deck over the bow with grey steel faces 490 high; folded cassettes 1450 wide with a 6 joint, top deck closed",
+   "size_mm": [
+    17400,
+    490,
+    6060
+   ],
+   "joins": "rests on the entrance frames and on the wall",
+   "photos": [
+    "g37-cw-sect",
+    "g27-pf-anchor"
+   ],
+   "material": "Dull grey steel",
+   "details": [
+    "cassette joints",
+    "four screws per cassette on the underside edge",
+    "drip stain at one joint"
+   ]
+  },
+  {
+   "id": "inset-lamps",
+   "shape": "Round recessed lamp: dished white ring 453 across with a stepped cone, inside a frosted lens 250 across standing 20 below the ceiling; cone turned with 48 sides near",
+   "size_mm": [
+    453,
+    205,
+    453
+   ],
+   "joins": "spring clips hold the ring against the ceiling",
+   "photos": [
+    "g34-ad-cones",
+    "g37-ro-corr"
+   ],
+   "material": "White lamp ring",
+   "details": [
+    "heat-yellowed cone",
+    "dust and three dead flies on the lens",
+    "gap of 1 at one side"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "sheet-screw",
+   "type": "pan head sheet metal screw",
+   "head": "pan",
+   "drive": "slotted",
+   "finish": "dull zinc",
+   "size_mm": [
+    8,
+    4
+   ],
+   "count": 96,
+   "where": "four at each joint cover of the steel edge and the deck cassettes",
+   "photos": [
+    "g3-casework-hinges"
+   ]
+  },
+  {
+   "id": "board-nail",
+   "type": "oval brad nail",
+   "head": "oval",
+   "drive": "plain",
+   "finish": "rusty steel",
+   "size_mm": [
+    3,
+    3
+   ],
+   "count": 120,
+   "where": "face nails of loose ceiling boards, two per board end",
+   "photos": [
+    "g13-door-boards"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "inset-lamps",
+   "color": "warm white 3000 K",
+   "where": "the lens of each of the three lamps; steady, no flicker"
+  }
+ ],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Cream marble floor tile",
+   "scan": [
+    "Tiles074",
+    "Marble014",
+    "Scratches003",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    218,
+    211,
+    199
+   ],
+   "roughness": [
+    0.14,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "walk lane",
+     "where": "from door to door and round the desk",
+     "how": "polish worn to a dull grey lane 1200 to 1800 wide"
+    },
+    {
+     "what": "dark joints",
+     "where": "all joints",
+     "how": "2 to 3 wide, grey-black, darkest in the lanes"
+    },
+    {
+     "what": "chipped corners",
+     "where": "about one tile in fifteen, more at doors",
+     "how": "shell shaped chips 5 to 25 with dirt inside"
+    },
+    {
+     "what": "replaced tiles",
+     "where": "three or four in the hall",
+     "how": "slightly whiter and glossier than their neighbours"
+    },
+    {
+     "what": "heel strokes",
+     "where": "at turns and before the desk",
+     "how": "black rubber curves 40 to 200 long"
+    }
+   ],
+   "uv": "one tile is 1000 by 1000 as in the original (texture C17_MainWall has four tiles on 2 by 2 m); 1024 px per tile, eight different tiles turned at random; second UV set for lanes"
+  },
+  {
+   "name": "Coursed rubble stone facing",
+   "scan": [
+    "stone_tile_wall",
+    "sandstone_blocks_05",
+    "Bricks112B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    133,
+    122,
+    107
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "dark joints",
+     "where": "all mortar joints",
+     "how": "grey-brown mortar 8 to 15 wide, set back 6 to 12, dirt in the lower edge"
+    },
+    {
+     "what": "dust on ledges",
+     "where": "upper edge of every stone",
+     "how": "pale grey line, thicker below 1500"
+    },
+    {
+     "what": "hand polish",
+     "where": "900 to 1500 at outer corners and beside doors",
+     "how": "smoother, darker stone"
+    },
+    {
+     "what": "chips",
+     "where": "outer corners and near the floor",
+     "how": "lighter fresh breaks 10 to 40 across"
+    }
+   ],
+   "uv": "1024 px per m on a 4 by 4 m sheet with about 90 stones; corners get real corner stones so no course is cut; second UV set for dirt"
+  },
+  {
+   "name": "Pale grey marble wall slab",
+   "scan": [
+    "Marble004",
+    "Marble007",
+    "Tiles074",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    159,
+    155,
+    149
+   ],
+   "roughness": [
+    0.16,
+    0.42
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "900 to 1600",
+     "how": "dull greasy clouds on the polish"
+    },
+    {
+     "what": "mop edge",
+     "where": "lowest 120",
+     "how": "grey-brown line with splashes"
+    },
+    {
+     "what": "dark joints",
+     "where": "all joints",
+     "how": "1.5 to 3 wide with a yellowed filler"
+    },
+    {
+     "what": "hairline cracks",
+     "where": "two or three slabs",
+     "how": "fine line from a corner, filled with darker resin"
+    }
+   ],
+   "uv": "slabs 1000 by 1000 as in the original; 1024 px per slab, veins run on over the joint only inside one book matched pair; second UV set for dirt"
+  },
+  {
+   "name": "Checker terrazzo floor",
+   "scan": [
+    "Terrazzo006",
+    "Terrazzo008",
+    "terrazzo_tiles",
+    "SurfaceImperfections008",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    118,
+    112,
+    105
+   ],
+   "roughness": [
+    0.18,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "polished lane",
+     "where": "middle 1400 of the hall and round corners",
+     "how": "chips smooth and clear, field beside it dull with old wax"
+    },
+    {
+     "what": "yellowed wax",
+     "where": "along walls and below benches",
+     "how": "brown-yellow film 100 to 250 wide with a hard edge"
+    },
+    {
+     "what": "hairline cracks",
+     "where": "from column corners, crossing several tiles",
+     "how": "0.3 to 0.8 wide, one or two filled in another grey"
+    },
+    {
+     "what": "dark joints",
+     "where": "strips and joints",
+     "how": "black line, brass dull brown beside it"
+    },
+    {
+     "what": "drip spots",
+     "where": "near machines and bins",
+     "how": "coffee brown rings 20 to 60 across"
+    }
+   ],
+   "uv": "one checker field is 500 by 500 as in the original (texture C01_floor01TT, four fields on 1 by 1 m); 1024 px per m, chips never repeat inside 3 m; second UV set for lanes and wax"
+  },
+  {
+   "name": "Worn blue-green office carpet",
+   "scan": [
+    "Carpet002",
+    "Carpet012",
+    "Fabric030",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    115,
+    135,
+    141
+   ],
+   "roughness": [
+    0.82,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "trodden lane",
+     "where": "door to door and before desks",
+     "how": "pile pressed flat, 10 percent darker and slightly shiny"
+    },
+    {
+     "what": "spots",
+     "where": "near tables and seats",
+     "how": "coffee and gum spots 20 to 120 across with a darker rim"
+    },
+    {
+     "what": "edge dust",
+     "where": "against walls and furniture",
+     "how": "grey soft line 20 to 60 wide"
+    },
+    {
+     "what": "seam",
+     "where": "every 3660 (12 ft roll width)",
+     "how": "fine straight line with a few pulled loops"
+    }
+   ],
+   "uv": "1024 px per m on a 2 by 2 m loop sheet turned with the roll; second UV set at 128 px per m for lanes and spots"
+  },
+  {
+   "name": "Painted wall plaster",
+   "scan": [
+    "painted_plaster_wall",
+    "PaintedPlaster016",
+    "Plaster001",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    162,
+    160,
+    159
+   ],
+   "roughness": [
+    0.6,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "edge dirt",
+     "where": "inner corners, wall foot and wall head",
+     "how": "soft brown-grey gradient 150 to 400 wide, as the grime sheet genIntWall01 of the original draws it"
+    },
+    {
+     "what": "shoulder and hand grease",
+     "where": "900 to 1500 above the floor beside doors, switches and outer corners",
+     "how": "darker, smoother clouds with a faint sheen"
+    },
+    {
+     "what": "chair and trolley scrapes",
+     "where": "250 to 950 above the floor",
+     "how": "level grey strokes 60 to 500 long, a few cut through to white filler"
+    },
+    {
+     "what": "hairline cracks",
+     "where": "from upper corners of openings",
+     "how": "0.2 to 0.6 wide, two or three branches, dirt in the line"
+    }
+   ],
+   "uv": "level world mapping, 512 px per m on a 4 by 4 m sheet, own offset for every wall; second UV set at 128 px per m for dirt placed by hand"
+  },
+  {
+   "name": "Tan lower wall paint",
+   "scan": [
+    "painted_plaster_wall",
+    "PaintedPlaster016",
+    "Plaster001",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    139,
+    138,
+    127
+   ],
+   "roughness": [
+    0.6,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "edge dirt",
+     "where": "inner corners, wall foot and wall head",
+     "how": "soft brown-grey gradient 150 to 400 wide, as the grime sheet genIntWall01 of the original draws it"
+    },
+    {
+     "what": "shoulder and hand grease",
+     "where": "900 to 1500 above the floor beside doors, switches and outer corners",
+     "how": "darker, smoother clouds with a faint sheen"
+    },
+    {
+     "what": "chair and trolley scrapes",
+     "where": "250 to 950 above the floor",
+     "how": "level grey strokes 60 to 500 long, a few cut through to white filler"
+    },
+    {
+     "what": "hairline cracks",
+     "where": "from upper corners of openings",
+     "how": "0.2 to 0.6 wide, two or three branches, dirt in the line"
+    }
+   ],
+   "uv": "level world mapping, 512 px per m on a 4 by 4 m sheet, own offset for every wall; second UV set at 128 px per m for dirt placed by hand"
+  },
+  {
+   "name": "Red-brown wood trim",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    101,
+    45,
+    17
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed varnish",
+     "where": "hand height and every outer edge",
+     "how": "paler orange-brown wood, dull, 5 to 30 wide"
+    },
+    {
+     "what": "dents and shoe marks",
+     "where": "lowest 200",
+     "how": "black rubber strokes and small pressed dents with bright rims"
+    },
+    {
+     "what": "dust line",
+     "where": "upper ledges and against the wall",
+     "how": "grey film with finger wipes"
+    },
+    {
+     "what": "open joints",
+     "where": "mitres and butt joints",
+     "how": "dark gap 0.5 to 1.5, varnish chipped beside it"
+    }
+   ],
+   "uv": "grain runs with the length of each strip; trim sheet 1024 px per m, every length starts at another place of the sheet"
+  },
+  {
+   "name": "Pale oak boards",
+   "scan": [
+    "Planks021",
+    "wood_floor_worn",
+    "Wood026",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    142,
+    112,
+    81
+   ],
+   "roughness": [
+    0.4,
+    0.78
+   ],
+   "wear": [
+    {
+     "what": "colour change",
+     "where": "board to board",
+     "how": "about five tones from honey to grey-brown, as in the original strip G21_wood"
+    },
+    {
+     "what": "walk path or water edge",
+     "where": "middle of the surface or along the wall",
+     "how": "grey dull lane, or a brown ring where water stood"
+    },
+    {
+     "what": "open joints",
+     "where": "between boards",
+     "how": "1 to 3 wide, filled with black dirt"
+    },
+    {
+     "what": "nail and filler dots",
+     "where": "two at each bearing",
+     "how": "dark round dots 4 across, some sunk 0.5"
+    }
+   ],
+   "uv": "1024 px per m; one sheet of 14 different boards 2 by 2 m, each room starts at another board; second UV set for the path"
+  },
+  {
+   "name": "Black painted steel frame",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    48,
+    48,
+    48
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners from 300 to 1700",
+     "how": "dark grey steel shows as a line 1 to 3 wide"
+    },
+    {
+     "what": "cleaner film",
+     "where": "beside the glass",
+     "how": "pale dried run marks and wipe arcs"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and at door posts",
+     "how": "bare spots 3 to 15, a few with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces of level bars",
+     "how": "grey film, thick where no hand reaches"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m along the bar, each bar offset; edge wear from a curvature mask in the second UV set"
+  },
+  {
+   "name": "Dull grey steel",
+   "scan": [
+    "Metal048C",
+    "Metal049B",
+    "Scratches002",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    146,
+    146,
+    145
+   ],
+   "roughness": [
+    0.34,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "finger polish",
+     "where": "900 to 1400",
+     "how": "smoother, darker with prints"
+    },
+    {
+     "what": "scratches",
+     "where": "lowest 600 and round the locks",
+     "how": "fine bright lines in all directions"
+    },
+    {
+     "what": "brown corners",
+     "where": "welded corners and floor ends",
+     "how": "thin rust film 10 to 40 wide"
+    },
+    {
+     "what": "run marks",
+     "where": "below level bars",
+     "how": "thin pale streaks from cleaning"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m, brushed direction along the bar; second UV set for grime as in genGrdGrime01"
+  },
+  {
+   "name": "Grey sprayed ceiling board",
+   "scan": [
+    "Fabric030",
+    "PaintedPlaster016",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    156,
+    156,
+    157
+   ],
+   "roughness": [
+    0.88,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "dust veil",
+     "where": "whole face, stronger near openings",
+     "how": "even grey film with cleaner patches where air blows"
+    },
+    {
+     "what": "joint lines",
+     "where": "every 1200",
+     "how": "fine straight shadow, one or two opened to 2"
+    },
+    {
+     "what": "rust dots",
+     "where": "at hidden screws",
+     "how": "brown points 3 to 6 across"
+    }
+   ],
+   "uv": "512 px per m on a 4 by 4 m sheet; second UV set at 64 px per m for dust"
+  },
+  {
+   "name": "Dull brass strip",
+   "scan": [
+    "Metal009",
+    "Metal027",
+    "Scratches003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    148,
+    103,
+    55
+   ],
+   "roughness": [
+    0.3,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "tarnish",
+     "where": "whole strip",
+     "how": "brown to black-brown film"
+    },
+    {
+     "what": "polished stretch",
+     "where": "in walk lanes",
+     "how": "clear yellow line"
+    },
+    {
+     "what": "scratches",
+     "where": "across the strip",
+     "how": "fine lines from sand under shoes"
+    }
+   ],
+   "uv": "2048 px per m, strip sheet 256 by 2048"
+  },
+  {
+   "name": "Dark star stone",
+   "scan": [
+    "Marble016",
+    "Marble021",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    51,
+    57,
+    66
+   ],
+   "roughness": [
+    0.14,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "walk lane",
+     "where": "from door to door and round the desk",
+     "how": "polish worn to a dull grey lane 1200 to 1800 wide"
+    },
+    {
+     "what": "dark joints",
+     "where": "all joints",
+     "how": "2 to 3 wide, grey-black, darkest in the lanes"
+    },
+    {
+     "what": "chipped corners",
+     "where": "about one tile in fifteen, more at doors",
+     "how": "shell shaped chips 5 to 25 with dirt inside"
+    },
+    {
+     "what": "replaced tiles",
+     "where": "three or four in the hall",
+     "how": "slightly whiter and glossier than their neighbours"
+    },
+    {
+     "what": "heel strokes",
+     "where": "at turns and before the desk",
+     "how": "black rubber curves 40 to 200 long"
+    },
+    {
+     "what": "bronze edge line",
+     "where": "round the star",
+     "how": "dull brown metal line 60 wide [0.5,0.35,0.18], brighter where the lane crosses"
+    }
+   ],
+   "uv": "star has its own 2048 texture over 4500 by 4500, chips and veins unbroken inside each arm"
+  },
+  {
+   "name": "White lamp ring",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal014",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    116,
+    116,
+    115
+   ],
+   "roughness": [
+    0.34,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "finger polish",
+     "where": "900 to 1400",
+     "how": "smoother, darker with prints"
+    },
+    {
+     "what": "scratches",
+     "where": "lowest 600 and round the locks",
+     "how": "fine bright lines in all directions"
+    },
+    {
+     "what": "brown corners",
+     "where": "welded corners and floor ends",
+     "how": "thin rust film 10 to 40 wide"
+    },
+    {
+     "what": "run marks",
+     "where": "below level bars",
+     "how": "thin pale streaks from cleaning"
+    }
+   ],
+   "uv": "one 512 sheet per lamp, second UV set for heat and dust"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Cream marble floor tile",
+   "Painted wall plaster",
+   "Red-brown wood trim"
+  ],
+  "labels and print": {
+   "absent": "the words of the lobby are own objects of group 32"
+  },
+  "seams and panel gaps": [
+   "marble-floor",
+   "plank-ceiling",
+   "wood-strips",
+   "bow-deck"
+  ],
+  "vents and grilles": {
+   "absent": "air grilles are own objects"
+  },
+  "hinges and latches": {
+   "absent": "doors are own families of this group"
+  },
+  "feet and casters": [
+   "wood-strips"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable is fixed to this shell"
+  },
+  "welds": {
+   "absent": "folded and screwed sheet, no weld in sight"
+  },
+  "screens and lights": [
+   "inset-lamps"
+  ],
+  "back": [
+   "plaster-walls",
+   "bow-deck"
+  ],
+  "underside": [
+   "plank-ceiling",
+   "board-ceilings",
+   "inset-lamps"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 9800,
+   "keeps": "slab chips as geometry near the desk, strips with bevel and mitre, stone relief at the corner stones, lamp cones"
+  },
+  {
+   "triangles": 4100,
+   "keeps": "strips as boxes, stone flat with normal map, lamps 24 sides"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "walls with openings, beams, slope, star as texture"
+  },
+  {
+   "triangles": 420,
+   "keeps": "floor, walls and ceiling planes with one combined texture"
+  }
+ ],
+ "steps": [
+  "Trace walls, floor edges and ceiling slopes from the original objects in world metres and lock the openings.",
+  "Lay floor fields: marble, carpet, terrazzo and star as separate flat faces with brass strips between them.",
+  "Build walls with real thickness, the tan band as a separate face, wood strips as one bevelled profile run round all corners.",
+  "Model the stone fields: corner stones as geometry, the rest as a displaced sheet of 5 to 25 height reduced to large flat stones.",
+  "Build the plank slope, steel edge beams and board ceilings with their shadow joints.",
+  "Place the three lamps with the ring in the ceiling plane and a warm emissive lens.",
+  "Unwrap by trim sheets and world mapped tiles, then paint lanes, grime and stains in the second UV set.",
+  "Make the four detail levels and compare each with the original outline from eight camera points."
+ ],
+ "proof": [
+  "View from the entrance to the desk beside the same view of the original: same colors in the same places.",
+  "Star from above with strips and the dull lane across it.",
+  "Corner of stone field, wood strip and marble floor at eye height.",
+  "View from below along the plank slope with both steel edges and the lamps lit.",
+  "Tan band with strip and scrapes from 1 m away.",
+  "Texture view: no field repeats within 3 m on floor and stone."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Is the star glass or stone?",
+   "chosen": "dark blue-grey stone with a bronze line",
+   "why": "the original gives it a dark reflecting glass surface and a bronze metal edge; a walked-on inlay in a lobby is stone or terrazzo between metal strips, as in the photographed inlay of 1934"
+  },
+  {
+   "question": "Two copies of this room",
+   "chosen": "B1409 is the same edge beam seen from the second area and is built once",
+   "why": "both areas of the station overlap at the lobby"
+  },
+  {
+   "question": "Real photo of this very lobby",
+   "chosen": "the drawings of Parker Center lead, single materials come from other photos",
+   "why": "the photo pages of the survey were not offered by the library page"
+  }
+ ],
+ "open": [],
+ "repeats": "one room; A349 A350 A366 are three copies of one lamp",
+ "max_distance_to_old_surface_mm": 5,
+ "openings": [
+  {
+   "what": "corridor opening",
+   "place": "left return wall z 376 to 381",
+   "size_mm": [
+    2000,
+    5300
+   ]
+  },
+  {
+   "what": "passage under the mezzanine",
+   "place": "x -675 z 381 to 388",
+   "size_mm": [
+    6600,
+    3500
+   ]
+  },
+  {
+   "what": "conference corridor",
+   "place": "x -673 z 393 to 397",
+   "size_mm": [
+    1500,
+    2500
+   ]
+  }
+ ],
+ "photo_sources": {
+  "g37-pk-lobbyelev": {
+   "object": "police hq",
+   "source": "https://www.loc.gov/item/ca4333",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-bare": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/nj1755",
+   "license": "unstated, reference use only"
+  },
+  "g36-ce-lobby": {
+   "object": "courtroom",
+   "source": "https://evergreene.com/?p=11570",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-exit": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/mt0338",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-tall2": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/ca3424",
+   "license": "unstated, reference use only"
+  },
+  "g37-pk-lobbydet": {
+   "object": "police hq",
+   "source": "https://www.loc.gov/item/ca4333",
+   "license": "unstated, reference use only"
+  },
+  "g37-df-wall": {
+   "object": "door frames",
+   "source": "https://steeldoor.org/wp-content/uploads/2020/02/SDI_111.pdf (page 7)",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-inlay": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/nj1755",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-barrel": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Ceiling_02_-_north-south_banking_hall_-_925_Euclid_(44131224621).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-inside": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g34-g36-fm-lobby": {
+   "object": "door mat",
+   "source": "https://notrax.justrite.com/buyers-guide/mat-placement/building-interior-entrance",
+   "license": "unstated, reference use only"
+  },
+  "g37-tz-divider": {
+   "object": "terrazzo",
+   "source": "https://ntma.com/wp-content/uploads/2025/07/Guide-Details-7-Terrazzo-Detail-at-Divider-Strip.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g31-tz-strip": {
+   "object": "terrazzo floor",
+   "source": "https://www.roserestoration.com/terrazzo/",
+   "license": "unstated, reference use only"
+  },
+  "g25-po-carpetedge": {
+   "object": "dance pole stage",
+   "source": "https://www.1stdibs.com/furniture/rugs-carpets/moroccan-rugs/shag-rug-50-x-70/id-f_41348752",
+   "license": "unstated, reference use only"
+  },
+  "g27-op-loop": {
+   "object": "oval carpet platform",
+   "source": "https://commons.wikimedia.org/wiki/File:Carpet_pattern.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g27-op-seam": {
+   "object": "oval carpet platform",
+   "source": "https://commons.wikimedia.org/wiki/File:Carpet_detail.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g31-tz-strip2": {
+   "object": "terrazzo floor",
+   "source": "https://www.roserestoration.com/terrazzo/",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-tall": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/ca3424",
+   "license": "unstated, reference use only"
+  },
+  "g30-alc-room": {
+   "object": "visitor and phone hall shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Alcatraz_(14880436715).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-shine": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/mt0338",
+   "license": "unstated, reference use only"
+  },
+  "g4-casedopening": {
+   "object": "door frame",
+   "source": "https://www.pineandprospecthome.com/1930s-cased-opening-tutorial/",
+   "license": "unstated, reference use only"
+  },
+  "g4-woodscuff": {
+   "object": "isolation door",
+   "source": "https://taraloubadger.com/2019/08/04/repairing-scratches-on-wood/",
+   "license": "unstated, reference use only"
+  },
+  "g4-wooddooredge": {
+   "object": "isolation door",
+   "source": "https://www.refinishingtouch.co.uk/repairs/door-repairs/",
+   "license": "unstated, reference use only"
+  },
+  "g33-sw-face": {
+   "object": "south shore stone wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Mission_Park_Wall_2017.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g31-ws-shaker": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/ma1385/",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-hearth": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-directory2": {
+   "object": "courtroom",
+   "source": "https://www.loc.gov/item/2019631179/",
+   "license": "unstated, reference use only"
+  },
+  "g15-gaz-ceil": {
+   "object": "gazebo",
+   "source": "https://www.fifthroom.com/CustomerGalleryPopup.aspx?CustomerGalleryItemID=6641",
+   "license": "unstated, reference use only"
+  },
+  "g30-floor-oldpine": {
+   "object": "administrative office shell",
+   "source": "https://inspectapedia.com/interiors/Age_of_Flooring.php",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-front": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/reclaimed-19th-century-2-lite-painted-french-door/id-f_44677032",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-corner": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g30-ceil-broken2": {
+   "object": "administrative office shell",
+   "source": "https://commons.wikimedia.org/wiki/File:BROKEN_CEILING_TILES_AND_DEBRIS_ON_FLOOR_OF_THE_ECRL_ENGINE_COMPONENTS_RESEARCH_LABORATORY_-_NARA_-_17471191.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-cw-sect": {
+   "object": "glass wall",
+   "source": "https://www.kawneer.com/kawneer_files/shared%20files/97911-Arch_Manual/ADMD050EN.pdf (page 11)",
+   "license": "unstated, reference use only"
+  },
+  "g27-pf-anchor": {
+   "object": "news desk platform",
+   "source": "https://cdn.shopify.com/s/files/1/0272/6992/2952/files/anchor-desk.pdf (page 5)",
+   "license": "unstated, reference use only"
+  },
+  "g34-ad-cones": {
+   "object": "ceiling air diffuser",
+   "source": "https://rectorseal.com/2003cd12",
+   "license": "unstated, reference use only"
+  },
+  "g3-casework-hinges": {
+   "object": "wall cabinet",
+   "source": "https://kewaunee.com/steel-casework/",
+   "license": "unstated, reference use only"
+  },
+  "g13-door-boards": {
+   "object": "door",
+   "source": "https://www.alamy.com/rough-crackled-paint-on-wooden-boards-white-color-paint-peeling-off-horizontal-wood-boards-image568663574.html",
+   "license": "unstated, reference use only"
+  }
+ }
+}

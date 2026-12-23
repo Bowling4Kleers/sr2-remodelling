@@ -1,0 +1,558 @@
+{
+ "object": "Tower trap door",
+ "slug": "tower-door",
+ "file": "SR2 PI140_08_TwrWdDr in sr2_chunk140 (no remake file yet)",
+ "original": {
+  "size_mm": [
+   1534,
+   1441,
+   148
+  ],
+  "features": [
+   "square flat wooden hatch",
+   "boards running one way inside a flat wooden frame",
+   "one or two boards much lighter than the rest",
+   "same picture on both sides, plain edge"
+  ],
+  "places": [
+   "one on top of the stone tower at 1728.6, 42.4, -1075.7 in sr2_chunk140"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, the game shows only the low SR2 mesh with small tinted textures",
+   "flat picture on a slab",
+   "no hinges, handle or battens",
+   "underside is a copy of the top"
+  ],
+  "keep": [
+   "outer size, place and turn of the original"
+  ]
+ },
+ "counterpart": {
+  "variant": "Ledged plank roof hatch with timber frame, forged strap hinges and ring pull (19th century fort type)",
+  "why": "A square hatch of side by side planks in a frame is the usual cover of a stair opening on a stone tower; the old cellar and floor hatches show the hinges, ring and battens that the flat original leaves out.",
+  "sources": [
+   "https://www.alamy.com/stock-photo/trap-door.html",
+   "https://www.alamy.com/stock-photo/trap-door.html",
+   "https://www.alamy.com/old-door-made-of-wooden-planks-with-iron-hinges-and-locks-beautiful-wood-textures-image601086981.html"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://www.alamy.com/stock-photo/trap-door.html (photographed old plank trap doors)",
+   "note": "Ledged plank hatch with battens, forged strap hinges and ring pull. This is a carpenter and smith form used for centuries, without maker or model."
+  }
+ },
+ "fasteners": [
+  {
+   "id": "hinge-bolts",
+   "type": "coach bolt 10 mm",
+   "head": "square forged head",
+   "drive": "square, wrench",
+   "finish": "black iron, rusty",
+   "size_mm": [
+    18,
+    18,
+    8
+   ],
+   "count": 8,
+   "where": "four per strap",
+   "photos": [
+    "g11-td-strap2",
+    "g11-td-cellar"
+   ]
+  },
+  {
+   "id": "plank-nails",
+   "type": "rose head nail",
+   "head": "round uneven head",
+   "drive": "hammered",
+   "finish": "black iron, rusty",
+   "size_mm": [
+    11,
+    11,
+    4
+   ],
+   "count": 54,
+   "where": "two per plank at each batten",
+   "photos": [
+    "g11-td-ring2",
+    "g11-td-strap"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "boards",
+   "travel": "whole hatch would open 95 degrees around the hinge pins, closed in game",
+   "gap_mm": "6 to the stone lip"
+  },
+  {
+   "part": "ring-pull",
+   "travel": "ring turns 180 degrees",
+   "gap_mm": "2"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "reuse": [
+  "strap hinge and nails for other wooden doors",
+  "plank strips for wood post"
+ ],
+ "open": [],
+ "dimensions": [
+  {
+   "what": "hatch",
+   "mm": [
+    1534,
+    1441,
+    148
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "frame board width",
+   "mm": 70,
+   "from": "original texture on the mesh"
+  },
+  {
+   "what": "number of boards",
+   "mm": 9,
+   "from": "counted in the original picture"
+  },
+  {
+   "what": "board width",
+   "mm": [
+    140,
+    165
+   ],
+   "from": "original picture, 1394 mm between the frame boards"
+  },
+  {
+   "what": "board thickness",
+   "mm": 45,
+   "from": "g11-td-cellar broken joint against the 150 mm board"
+  },
+  {
+   "what": "strap hinge",
+   "mm": [
+    620,
+    62,
+    6
+   ],
+   "from": "g11-td-cellar"
+  },
+  {
+   "what": "ring pull plate",
+   "mm": [
+    110,
+    110,
+    8
+   ],
+   "from": "g11-td-cellar inset plate"
+  },
+  {
+   "what": "ring diameter",
+   "mm": [
+    84,
+    12
+   ],
+   "from": "g11-td-ring proportion to its plate"
+  },
+  {
+   "what": "batten",
+   "mm": [
+    1390,
+    120,
+    45
+   ],
+   "from": "g11-td-brace"
+  },
+  {
+   "what": "gap between boards",
+   "mm": [
+    2,
+    6
+   ],
+   "from": "g11-td-hatch"
+  }
+ ],
+ "views": {
+  "front": [
+   "g11-td-cellar",
+   "g11-td-small"
+  ],
+  "back": [
+   "g11-td-open",
+   "g11-td-steel"
+  ],
+  "side": [
+   "g11-td-steel",
+   "g11-td-hatch"
+  ],
+  "top": [
+   "g11-td-cellar",
+   "g11-td-hatch"
+  ],
+  "underside": [
+   "g11-td-brace",
+   "g11-td-steel",
+   "g11-td-open"
+  ]
+ },
+ "parts": [
+  {
+   "id": "boards",
+   "shape": "Nine oak planks 45 mm thick, 140 to 165 mm wide, each cupped by 1 to 3 mm and set 0 to 3 mm higher or lower than its neighbour. Ends uneven by 2 mm. Real gaps of 2 to 6 mm go through.",
+   "size_mm": [
+    1394,
+    1301,
+    45
+   ],
+   "joins": "Nailed to three battens below, held at the ends by the frame",
+   "photos": [
+    "g11-td-hatch",
+    "g11-td-cellar",
+    "g11-td-boards"
+   ],
+   "material": "TowerPlanks",
+   "details": [
+    "two boards newer and lighter as in SR2",
+    "one split 380 mm long",
+    "wane edge on one board"
+   ]
+  },
+  {
+   "id": "frame",
+   "shape": "Four frame boards 70 mm wide and 148 mm deep with half-lapped corners standing 4 mm proud of the planks.",
+   "size_mm": [
+    1534,
+    1441,
+    148
+   ],
+   "joins": "Pinned at the corners by two wooden pegs each; rests on the stone lip",
+   "photos": [
+    "g11-td-cellar",
+    "g11-td-steel"
+   ],
+   "material": "TowerPlanks",
+   "details": [
+    "one corner open by 5 mm",
+    "rounded walking edge on the stair side",
+    "end grain at the laps"
+   ]
+  },
+  {
+   "id": "battens",
+   "shape": "Three cross planks 120 x 45 mm and two diagonals between them on the underside, edges chamfered 8 mm.",
+   "size_mm": [
+    1390,
+    1300,
+    45
+   ],
+   "joins": "Nailed through the planks, nail points bent over",
+   "photos": [
+    "g11-td-brace"
+   ],
+   "material": "TowerPlanks",
+   "details": [
+    "lighter wood because no sun",
+    "cobweb corners",
+    "clenched nail tips"
+   ]
+  },
+  {
+   "id": "strap-hinges",
+   "shape": "Two forged straps 620 mm long, 62 mm wide at the knuckle, tapered to a round tip, 6 mm thick, slightly bent up at the end.",
+   "size_mm": [
+    620,
+    62,
+    34
+   ],
+   "joins": "Four square head bolts each through plank and batten; knuckle on a pin plate at the frame",
+   "photos": [
+    "g11-td-cellar",
+    "g11-td-strap2",
+    "g11-td-small"
+   ],
+   "material": "ForgedIron",
+   "details": [
+    "one replaced by a flat bar with two bolts",
+    "rust runs on the wood below"
+   ]
+  },
+  {
+   "id": "ring-pull",
+   "shape": "Square dished plate let flush into the plank with a loose ring of 84 mm on a staple.",
+   "size_mm": [
+    110,
+    110,
+    22
+   ],
+   "joins": "Four square nails, let 8 mm into the wood",
+   "photos": [
+    "g11-td-ring",
+    "g11-td-cellar"
+   ],
+   "material": "ForgedIron",
+   "details": [
+    "ring lies down to one side",
+    "bright ring where hands pull"
+   ]
+  },
+  {
+   "id": "stay-chain",
+   "shape": "Short chain of eleven oval links from the underside to a ring at the frame, hanging slack.",
+   "size_mm": [
+    30,
+    30,
+    420
+   ],
+   "joins": "Staple in the batten and in the frame",
+   "photos": [
+    "g11-td-open"
+   ],
+   "material": "ForgedIron",
+   "details": [
+    "one link opened",
+    "rust dust below"
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "TowerPlanks",
+   "scan": [
+    "wood_peeling_paint_weathered",
+    "WoodSiding006",
+    "brown_planks_09"
+   ],
+   "finish": "textured",
+   "rgb": [
+    108,
+    96,
+    76
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "uv": "Each plank gets its own strip with grain along it at 5 px per mm, end grain on separate small squares; no two planks share a place.",
+   "wear": [
+    {
+     "what": "sun silvering",
+     "where": "upper face of all old planks",
+     "how": "grey brown with raised grain, darker in the soft rings"
+    },
+    {
+     "what": "wet dark edge",
+     "where": "140 mm along the lowest frame side where rain stands",
+     "how": "nearly black brown with green algae"
+    },
+    {
+     "what": "iron stain",
+     "where": "below and beside every nail and strap",
+     "how": "blue black halo with orange center"
+    },
+    {
+     "what": "foot polish",
+     "where": "middle path of 500 mm from ring to stair side",
+     "how": "smoother, lighter, grit scratches along the grain"
+    },
+    {
+     "what": "moss and dirt",
+     "where": "gaps between boards and frame corners",
+     "how": "green black filling 2 to 5 mm wide"
+    }
+   ]
+  },
+  {
+   "name": "ForgedIron",
+   "scan": [
+    "Metal053C",
+    "Rust004",
+    "SurfaceImperfections014"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    86,
+    66,
+    54
+   ],
+   "roughness": [
+    0.55,
+    0.86
+   ],
+   "uv": "Straps planar at 6 px per mm, ring unrolled.",
+   "wear": [
+    {
+     "what": "thick rust",
+     "where": "all faces",
+     "how": "red brown with darker scale plates"
+    },
+    {
+     "what": "polish",
+     "where": "ring lower half and strap middle",
+     "how": "dark smooth steel"
+    },
+    {
+     "what": "rain runs",
+     "where": "from the bolts",
+     "how": "orange lines on the strap"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "TowerPlanks",
+   "ForgedIron"
+  ],
+  "labels and print": {
+   "absent": "old hatches carry no writing on any photo"
+  },
+  "seams and panel gaps": [
+   "boards",
+   "frame"
+  ],
+  "vents and grilles": {
+   "absent": "closed plank hatch"
+  },
+  "hinges and latches": [
+   "strap-hinges",
+   "ring-pull"
+  ],
+  "feet and casters": {
+   "absent": "lies on a stone lip, no feet"
+  },
+  "cables and strain relief": {
+   "absent": "nothing electrical"
+  },
+  "welds": {
+   "absent": "forged and nailed, no welds"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "battens",
+   "stay-chain"
+  ],
+  "underside": [
+   "battens",
+   "stay-chain",
+   "frame"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 4200,
+   "keeps": "separate cupped planks with gaps, lapped frame, straps, ring with plate, battens, chain"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "planks with height steps, straps, ring, battens"
+  },
+  {
+   "triangles": 420,
+   "keeps": "frame and one plank field with grooves, straps flat"
+  },
+  {
+   "triangles": 60,
+   "keeps": "slab with frame edge as in the original"
+  }
+ ],
+ "steps": [
+  "Build the frame from four boards with half laps at the original size.",
+  "Lay nine planks with own width, cup and height; bevel every edge irregularly by 1 to 3 mm.",
+  "Turn it over: three battens, two diagonals, clenched nail tips and the slack chain.",
+  "Forge the straps with taper and bend, add square bolts; sink the ring plate into the wood.",
+  "Give each plank its own strip of a wood scan, choose two lighter ones at the original places.",
+  "Paint iron stains, wet edge, foot path, moss in the gaps.",
+  "Set it on the stone lip with 6 mm gap, make four levels, import again and render both sides."
+ ],
+ "proof": [
+  "top view beside the original with the light boards at the same places",
+  "low side view: height steps, gaps and rounded edges visible",
+  "underside with battens, nail tips and chain",
+  "ring and strap close-ups with rust halo",
+  "corner lap with end grain and peg",
+  "hatch in its place on the tower"
+ ],
+ "decisions": [
+  {
+   "question": "Door or hatch?",
+   "chosen": "Horizontal roof hatch",
+   "why": "It lies flat on the tower top in the original, 148 mm thick, so the name door means trap door."
+  },
+  {
+   "question": "Hinge side",
+   "chosen": "Side away from the stair mouth, to the outer wall",
+   "why": "A person climbing up can push it open and it leans against the parapet."
+  },
+  {
+   "question": "Add iron parts missing in SR2?",
+   "chosen": "Yes: two straps, ring, bolts",
+   "why": "Every photographed hatch has them, and they stay within 12 mm of the original surface."
+  }
+ ],
+ "photo_sources": {
+  "g11-td-strap2": {
+   "object": "tower door",
+   "source": "https://www.istockphoto.com/photos/rusty-barn-door-hinge",
+   "license": "unstated, reference use only"
+  },
+  "g11-td-cellar": {
+   "object": "tower door",
+   "source": "https://www.alamy.com/stock-photo/trap-door.html",
+   "license": "unstated, reference use only"
+  },
+  "g11-td-ring2": {
+   "object": "tower door",
+   "source": "https://www.dreamstime.com/heavy-rusty-iron-door-knocker-ring-front-rectangular-plate-weathered-grained-massive-old-wooden-entrance-castle-image240234384",
+   "license": "unstated, reference use only"
+  },
+  "g11-td-strap": {
+   "object": "tower door",
+   "source": "https://www.alamy.com/stock-photo/iron-strap-hinge.html",
+   "license": "unstated, reference use only"
+  },
+  "g11-td-brace": {
+   "object": "tower door",
+   "source": "https://www.alamy.com/old-door-made-of-wooden-planks-with-iron-hinges-and-locks-beautiful-wood-textures-image601086981.html",
+   "license": "unstated, reference use only"
+  },
+  "g11-td-hatch": {
+   "object": "tower door",
+   "source": "https://www.alamy.com/stock-photo/trap-door.html",
+   "license": "unstated, reference use only"
+  },
+  "g11-td-small": {
+   "object": "tower door",
+   "source": "https://mromavolley.com/floor-trap-door-hinges/",
+   "license": "unstated, reference use only"
+  },
+  "g11-td-open": {
+   "object": "tower door",
+   "source": "https://uk.pinterest.com/pin/hinges-for-trap-door-in-floor--281543718800961/",
+   "license": "unstated, reference use only"
+  },
+  "g11-td-steel": {
+   "object": "tower door",
+   "source": "https://www.etsy.com/listing/1732916589/custom-hatch-door-for-easy-cellar-and",
+   "license": "unstated, reference use only"
+  },
+  "g11-td-boards": {
+   "object": "tower door",
+   "source": "https://www.shutterstock.com/search/trap-door",
+   "license": "unstated, reference use only"
+  },
+  "g11-td-ring": {
+   "object": "tower door",
+   "source": "https://www.pinterest.com/pin/trapdoor-pull--356206651774760391/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

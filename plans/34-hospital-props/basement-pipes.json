@@ -1,0 +1,648 @@
+{
+ "object": "Rusty pipe runs with bends and hangers in the basement (Cylinder, Pipe_Curve, SM_Pipe, pipe_support)",
+ "slug": "basement-pipes",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   14600,
+   7600,
+   3740
+  ],
+  "features": [
+   "straight round pipes from 72 to 190 across, up to 14.6 m long",
+   "two bend types with wide radius, 168 and 240 across",
+   "pipes 72 lying side by side, slightly turned",
+   "hangers of flat bar with two rods and hangers of trapezium shape with one rod",
+   "all in brown rust with blue-grey rests"
+  ],
+  "places": [
+   "below the basement ceiling and along the walls",
+   "61 objects in sr2_intbamishospital, world x, height, z in metres: object 13 at -44.0, -9.5, -33.6; object 35 at -41.7, -7.4, -37.0; object 36 at -41.2, -7.5, -37.1; object 38 at -44.0, -9.5, -33.2; object 47 at -32.9, -8.0, -36.7; object 48 at -32.5, -8.0, -36.7; object 49 at -42.5, -7.5, -36.9; object 53 at -31.6, -7.4, -30.8; object 54 at -31.6, -7.4, -33.4; object 55 at -31.3, -7.6, -36.9; the other 51 are listed in ../list.md"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "US schedule 40 black steel pipe with welded and threaded joints, trapeze hangers and formed strap hangers on threaded rod",
+  "why": "Sizes 72, 94, 124 to 131, 140 to 151, 160 to 174 and 180 to 190 are near nominal 2-1/2, 3, 4, 5 and 6 inch pipe with couplings or a thin covering.",
+  "sources": [
+   "https://patents.google.com/patent/US5219427A/en",
+   "https://patents.google.com/patent/US2616645/en",
+   "Library photos g10-pp-* and g10-ph-*, pipe and hanger pictures"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://patents.google.com/patent/US2616645/en",
+   "note": "Black steel pipe and rod hangers are standard goods; the strut hanger patent was granted on 4 November 1952, date read for group 10."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "longest pipe, nine pieces",
+   "mm": [
+    131,
+    131,
+    14573
+   ],
+   "from": "measured on the original mesh"
+  },
+  {
+   "what": "ceiling pipe, three pieces",
+   "mm": [
+    190,
+    190,
+    8719
+   ],
+   "from": "measured on the original mesh"
+  },
+  {
+   "what": "wall pipe riser",
+   "mm": [
+    160,
+    160,
+    3736
+   ],
+   "from": "measured on the original mesh"
+  },
+  {
+   "what": "small pipe, eight pieces",
+   "mm": [
+    72,
+    72,
+    2824
+   ],
+   "from": "measured on the original mesh"
+  },
+  {
+   "what": "bend A",
+   "mm": [
+    168,
+    456,
+    2214
+   ],
+   "from": "measured on the original mesh"
+  },
+  {
+   "what": "bend B",
+   "mm": [
+    650,
+    240,
+    1676
+   ],
+   "from": "measured on the original mesh"
+  },
+  {
+   "what": "bar hanger",
+   "mm": [
+    103,
+    666,
+    599
+   ],
+   "from": "measured on the original mesh"
+  },
+  {
+   "what": "trapezium hanger A",
+   "mm": [
+    745,
+    197,
+    869
+   ],
+   "from": "measured on the original mesh"
+  },
+  {
+   "what": "trapezium hanger B",
+   "mm": [
+    855,
+    197,
+    821
+   ],
+   "from": "measured on the original mesh"
+  },
+  {
+   "what": "hanger strap thickness",
+   "mm": [
+    18
+   ],
+   "from": "measured on the original front picture, 5 mm accuracy"
+  },
+  {
+   "what": "pipe wall",
+   "mm": [
+    7
+   ],
+   "from": "estimate from cut ends in g10-pp-ends"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-pp-run",
+   "g10-pp-painted"
+  ],
+  "back": [
+   "g10-pp-painted",
+   "g10-pp-elbow"
+  ],
+  "side": [
+   "g10-ph-channel",
+   "g10-ph-bracket"
+  ],
+  "top": [
+   "g10-ph-bars",
+   "g10-pp-top"
+  ],
+  "underside": [
+   "g10-ph-corridor",
+   "g10-ph-ceiling"
+  ]
+ },
+ "parts": [
+  {
+   "id": "straight-pipes",
+   "shape": "Round tubes 32 sided near with 7 wall at open ends, weld seam ring or threaded coupling every 6 m, 0.3 percent sag between hangers",
+   "size_mm": [
+    190,
+    190,
+    14573
+   ],
+   "joins": "Butt welds and couplings, rests on hangers",
+   "photos": [
+    "g10-pp-long",
+    "g10-pp-flange"
+   ],
+   "material": "brown pipe rust",
+   "details": [
+    "joints each 6 m",
+    "weld beads",
+    "mill print",
+    "drip points"
+   ]
+  },
+  {
+   "id": "bends",
+   "shape": "Long radius bends 168 and 240 across with radius 400, seamless, with weld ring at both ends",
+   "size_mm": [
+    650,
+    456,
+    2214
+   ],
+   "joins": "Welded to the straight pipes; open ends go into the wall collar",
+   "photos": [
+    "g10-pp-elbow",
+    "g10-pp-run"
+   ],
+   "material": "brown pipe rust",
+   "details": [
+    "wrinkle inside the bend",
+    "weld rings",
+    "collar"
+   ]
+  },
+  {
+   "id": "small-pipes",
+   "shape": "Eight 72 pipes laid as loose floor stock and wall runs, each turned a little, threaded ends with plastic caps on three",
+   "size_mm": [
+    72,
+    72,
+    2824
+   ],
+   "joins": "Lie loose on the basement floor",
+   "photos": [
+    "g10-pp-ends",
+    "g10-pp-top"
+   ],
+   "material": "brown pipe rust",
+   "details": [
+    "threads",
+    "caps",
+    "chalk mark",
+    "floor dirt"
+   ]
+  },
+  {
+   "id": "bar-hangers",
+   "shape": "Flat bar 666 x 103 x 20 with two square-washer rods 14 thick, 599 high",
+   "size_mm": [
+    103,
+    666,
+    599
+   ],
+   "joins": "Rods into ceiling plates, nuts above and below the bar",
+   "photos": [
+    "g10-ph-corridor",
+    "g10-ph-bars"
+   ],
+   "material": "dark hanger steel",
+   "details": [
+    "nuts",
+    "rod threads",
+    "bent rod",
+    "clip on each pipe"
+   ]
+  },
+  {
+   "id": "trapezium-hangers",
+   "shape": "Bent strap 197 wide and 18 thick in a five sided loop with one square rod 45 at the top",
+   "size_mm": [
+    855,
+    197,
+    869
+   ],
+   "joins": "Rod welded into a ceiling plate",
+   "photos": [
+    "g10-ph-bracket",
+    "g10-ph-ceiling"
+   ],
+   "material": "dark hanger steel",
+   "details": [
+    "bend radius 20",
+    "cross bolt",
+    "weld",
+    "rubber pad"
+   ]
+  },
+  {
+   "id": "ceiling-plates",
+   "shape": "Square plates 140 x 140 x 10 with four anchors over each rod",
+   "size_mm": [
+    140,
+    140,
+    10
+   ],
+   "joins": "Anchored to the ceiling, missing in the original",
+   "photos": [
+    "g10-ph-ceiling",
+    "g10-ph-bolt"
+   ],
+   "material": "dark hanger steel",
+   "details": [
+    "anchor nuts",
+    "dust ring",
+    "crack"
+   ]
+  },
+  {
+   "id": "wall-collars",
+   "shape": "Two part sheet collars where a pipe meets a wall or the ceiling, gap filled with grey mortar",
+   "size_mm": [
+    260,
+    260,
+    20
+   ],
+   "joins": "Clamped round the pipe",
+   "photos": [
+    "g10-pp-painted"
+   ],
+   "material": "dark hanger steel",
+   "details": [
+    "split line",
+    "screws",
+    "mortar smear"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "rod-nut",
+   "type": "M14 hex nut with square washer",
+   "head": "hex 22",
+   "drive": "22 wrench",
+   "finish": "rusted",
+   "size_mm": [
+    14,
+    12
+   ],
+   "count": 20,
+   "where": "bar hangers",
+   "photos": [
+    "g10-ph-corridor",
+    "g10-ph-bolt"
+   ]
+  },
+  {
+   "id": "anchor",
+   "type": "M10 anchor nut",
+   "head": "hex 17",
+   "drive": "17 wrench",
+   "finish": "rusted",
+   "size_mm": [
+    10,
+    16
+   ],
+   "count": 68,
+   "where": "ceiling plates",
+   "photos": [
+    "g10-ph-ceiling"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "mill",
+   "text": "A53 B SCH 40",
+   "symbol": "",
+   "source": "Common mill print on such pipe, known without an opened page; estimate of this plan",
+   "size_mm": [
+    420,
+    30
+   ],
+   "place": "every sixth metre on four pipes",
+   "sits": "white stencil, mostly gone"
+  },
+  {
+   "id": "flow",
+   "text": "HOT WATER SUPPLY",
+   "symbol": "arrow",
+   "source": "Usual pipe marker, words chosen for this plan",
+   "size_mm": [
+    300,
+    60
+   ],
+   "place": "two ceiling pipes",
+   "sits": "yellowed wrap label"
+  }
+ ],
+ "materials": [
+  {
+   "name": "brown pipe rust",
+   "scan": [
+    "Rust004",
+    "Rust006",
+    "PaintedMetal003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    128,
+    98,
+    72
+   ],
+   "roughness": [
+    0.6,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "rust fields",
+     "where": "as in the original two colour texture",
+     "how": "134,96,64"
+    },
+    {
+     "what": "blue-grey mill skin",
+     "where": "between the rust",
+     "how": "104,112,122"
+    },
+    {
+     "what": "drip streak",
+     "where": "under joints",
+     "how": "82,48,32"
+    },
+    {
+     "what": "pale salt",
+     "where": "one coupling in five",
+     "how": "196,190,176"
+    },
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "136,126,110"
+    }
+   ],
+   "uv": "Pipes run lengthwise at 512 px per metre with turning offsets so that no two pipes look the same"
+  },
+  {
+   "name": "dark hanger steel",
+   "scan": [
+    "Rust003",
+    "Metal009",
+    "PaintedMetal003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    84,
+    74,
+    64
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "bends and nuts",
+     "how": "116,72,46"
+    },
+    {
+     "what": "rub mark",
+     "where": "pipe contact",
+     "how": "bright steel"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "grey"
+    }
+   ],
+   "uv": "Own strip on the shared sheet of this prop, 700 px per metre, seams on hidden edges"
+  },
+  {
+   "name": "plastic cap red",
+   "scan": [
+    "Plastic013A"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    140,
+    44,
+    38
+   ],
+   "roughness": [
+    0.5,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "fade",
+     "where": "top",
+     "how": "pink-grey"
+    },
+    {
+     "what": "dirt",
+     "where": "rim",
+     "how": "brown"
+    },
+    {
+     "what": "split",
+     "where": "one cap",
+     "how": "open edge"
+    }
+   ],
+   "uv": "Own strip on the shared sheet of this prop, 700 px per metre, seams on hidden edges"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "brown pipe rust",
+   "dark hanger steel"
+  ],
+  "labels and print": [
+   "straight-pipes",
+   "small-pipes"
+  ],
+  "seams and panel gaps": [
+   "straight-pipes"
+  ],
+  "vents and grilles": {
+   "absent": "closed pipes"
+  },
+  "hinges and latches": {
+   "absent": "fixed pipes"
+  },
+  "feet and casters": [
+   "ceiling-plates",
+   "wall-collars"
+  ],
+  "cables and strain relief": {
+   "absent": "no power on the pipes"
+  },
+  "welds": [
+   "bends",
+   "trapezium-hangers"
+  ],
+  "screens and lights": {
+   "absent": "no lamp or screen on it"
+  },
+  "back": [
+   "straight-pipes"
+  ],
+  "underside": [
+   "bar-hangers",
+   "trapezium-hangers"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "per hanger bay: 32 sided pipes, joints, nuts, threads"
+  },
+  {
+   "triangles": 2100,
+   "keeps": "20 sided pipes, nuts 6 sided"
+  },
+  {
+   "triangles": 640,
+   "keeps": "10 sided pipes, hangers as boxes"
+  },
+  {
+   "triangles": 140,
+   "keeps": "6 sided pipes, hangers as flat cut pieces"
+  }
+ ],
+ "steps": [
+  "Import all 61 pieces with their places",
+  "Take pipe skins, couplings and collars from 10-prison-services/pipes and scale to the six original widths",
+  "Build both bends and both hanger types once",
+  "Add ceiling plates, wall collars and pipe clips where the original only touches or floats",
+  "Check that no pipe cuts a hanger and that every open end is closed by wall, cap or collar",
+  "Paint with turning offsets, drips below joints and rub marks at hangers",
+  "Make four levels and compare the whole basement from four corners"
+ ],
+ "proof": [
+  "Whole basement beside the original",
+  "Bar hanger close view with three pipes",
+  "Trapezium hanger close view",
+  "Bend and wall collar close view",
+  "Loose small pipes on the floor"
+ ],
+ "reuse": [
+  "10-prison-services/pipes: skins, couplings, covers",
+  "10-prison-services/pipe-hangers: rods, flanges and nuts"
+ ],
+ "decisions": [
+  {
+   "question": "Same as plan 10 pipes?",
+   "chosen": "Own plan, same parts",
+   "why": "Widths, bend radius and both hanger forms differ, so only skins and small parts are shared."
+  },
+  {
+   "question": "Do the pipes on the floor stay?",
+   "chosen": "Yes, all eight",
+   "why": "They lie flat on the basement floor in the original, height -10.04, and read as loose stock."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g10-pp-run": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto,_Pozo_Rotilio_5.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-painted": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord,_Hochofen_5_--_2016_--_1149.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-elbow": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto,_La_Naya_11.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-channel": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Building_technologies_(9068735082),_pipe_clamp.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bracket": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Switzerland-03650_-_Big_Wheel_keep_on_turning.._(23482589104),_pipe_clamps.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bars": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Munitions_Demilitarization_Building_(32632300925),_clamps.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-top": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:GER_%E2%80%94_BY_%E2%80%93_Landkreis_Oberallg%C3%A4u_%E2%80%93_Immenstadt_%E2%80%93_N%C3%A4he_Mittagstra%C3%9Fe_(uraltes_Fallrohr_f%C3%BCr_Quellwasser)_2020.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-corridor": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Layout_and_installation_of_conduits_for_power_and_control_wires_for_a_power_substation_in_Queens._(49363966572).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-ceiling": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_sprinkler_victaulic_couplings.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-long": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Assortment_of_rusty_pipes_4.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-flange": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Rohre_--_2025_--_8549.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-ends": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Demir.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bolt": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Bolt_Nice_Light.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

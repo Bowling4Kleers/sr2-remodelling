@@ -1,0 +1,1338 @@
+{
+ "object": "Gurney",
+ "slug": "gurney",
+ "file": "WardB_QC/game/LOD0/HosGurneyA01.glb",
+ "original": {
+  "features": [
+   "Thin litter with olive-yellow frame edge and maroon pad with waves and strap shadows",
+   "X legs of two tubes each side, outer sleeve olive, thin bright inner tube below",
+   "Black hoop side rail 330 mm above the frame, raised, a second pair folded flat at the foot half",
+   "Pull handle loop with a small olive box in the middle at one end",
+   "Two long underslung pods below the rails",
+   "Central pump strut between the legs, four big casters with olive guards, two thin base side tubes"
+  ],
+  "places": [
+   "HosGurneyA01 in the ward aisle, game position x 1646.37 y 1071.74, seen from all sides and from above"
+  ],
+  "size_mm": [
+   2256.9,
+   776.1,
+   1161.8
+  ],
+  "game_mesh": "HosGurneyA01",
+  "game_triangles": 1550
+ },
+ "current": {
+  "faults": [
+   "Bright orange-yellow paint, the game is olive yellow",
+   "No pump strut, no pods, no telescoping legs, only flat bars",
+   "No box on the pull handle",
+   "Pad is a set of plain blocks, no straps, no piping, no holes under it",
+   "Casters have no guards or brake pedals of the right form"
+  ],
+  "keep": "Overall pose, maroon pad idea and the raised pair of rails",
+  "picture": "gurney.jpg"
+ },
+ "counterpart": {
+  "variant": "Stryker Power-PRO 6500 powered ambulance cot, first version of 2006",
+  "why": "It has every part of the game object: X of telescoping tubes, underslung pods, hydraulic strut in the middle, hoop side rails, foot end handle with the control box, guarded casters and two bent base side tubes.",
+  "sources": [
+   "https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0609/6500-009-001A.pdf (maker manual with drawings and screw lists, pages 4, 15, 67 to 113)",
+   "https://stretchersdepot.com/product/spp6500xt/ (used cots photographed from many sides)",
+   "https://medicalprosolutions.com/products/copy-of-arm-cover-guard-kit-stryker-power-load-6390700006 (loose foot end)"
+  ],
+  "period": {
+   "introduced": "by 2006",
+   "source": "Stryker Power-PRO 6500 maintenance manual 6500-009-001 Rev A, dated 2006/11: https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0609/6500-009-001A.pdf",
+   "note": "The manual file was made on 28 November 2006. FDA device reports of 25 August 2006 already name the Power-PRO ambulance cot 6500000000. It is a new and costly cot for 2007, but it was on sale."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "overall length, width, height in the game",
+   "mm": [
+    2257,
+    776,
+    1162
+   ],
+   "from": "game mesh HosGurneyA01 measured"
+  },
+  {
+   "what": "real overall length and width",
+   "mm": [
+    2060,
+    585
+   ],
+   "from": "maker manual page 4"
+  },
+  {
+   "what": "real seat height range",
+   "mm": [
+    355,
+    1050
+   ],
+   "from": "maker manual page 4"
+  },
+  {
+   "what": "caster diameter, width",
+   "mm": [
+    152,
+    51
+   ],
+   "from": "maker manual page 4; game wheel measures 170"
+  },
+  {
+   "what": "litter top above floor in the game",
+   "mm": 960,
+   "from": "game mesh side view"
+  },
+  {
+   "what": "X outer tube diameter",
+   "mm": 52,
+   "from": "photo proportion against the 152 mm caster"
+  },
+  {
+   "what": "X inner tube diameter",
+   "mm": 42,
+   "from": "photo proportion against the 152 mm caster"
+  },
+  {
+   "what": "side rail tube diameter",
+   "mm": 25,
+   "from": "photo proportion against the 152 mm caster"
+  },
+  {
+   "what": "base side tube diameter",
+   "mm": 32,
+   "from": "photo proportion against the 152 mm caster"
+  },
+  {
+   "what": "mattress thickness",
+   "mm": 75,
+   "from": "photo proportion against the 152 mm caster"
+  },
+  {
+   "what": "hole in litter plate",
+   "mm": 38,
+   "from": "drawing page 73, against the 585 mm width"
+  },
+  {
+   "what": "pod length, width, depth",
+   "mm": [
+    640,
+    70,
+    70
+   ],
+   "from": "game mesh side view, form from drawing page 84"
+  },
+  {
+   "what": "raised rail top above frame",
+   "mm": 165,
+   "from": "game mesh side view"
+  }
+ ],
+ "views": {
+  "front": [
+   "g2-gurney-foot-quarter",
+   "g2-gurney-raised",
+   "g2-gurney-foot-box"
+  ],
+  "back": [
+   "g2-gurney-drawing-views",
+   "g2-gurney-head-top"
+  ],
+  "side": [
+   "g2-gurney-side-left",
+   "g2-gurney-side-low",
+   "g2-gurney-drawing-side"
+  ],
+  "top": [
+   "g2-gurney-drawing-views",
+   "g2-gurney-drawing-deck",
+   "g2-gurney-head-top"
+  ],
+  "underside": [
+   "g2-gurney-drawing-under",
+   "g2-gurney-drawing-pump",
+   "g2-gurney-raised"
+  ]
+ },
+ "parts": [
+  {
+   "id": "outer-rails",
+   "shape": "Two rounded box tubes along the litter, 58 x 46 mm with 10 mm corners, 1900 mm long, closed by shaped plastic caps at the ends. Seen from outside they form the olive edge of the game model. Cross tubes join them at three places.",
+   "size_mm": [
+    1900,
+    46,
+    58
+   ],
+   "joins": "Clamped to the three cross tubes by saddle clamps with two screws each",
+   "photos": [
+    "g2-gurney-drawing-rail",
+    "g2-gurney-drawing-deck",
+    "g2-gurney-side-left"
+   ],
+   "material": "Olive yellow enamel",
+   "details": [
+    "end cap step 1 mm",
+    "saddle clamps with split line",
+    "row of rivets for the pod",
+    "worn slot where the rail legs fold"
+   ]
+  },
+  {
+   "id": "litter-plates",
+   "shape": "Three stamped aluminium plates 2 mm thick: head 720 mm, seat 330 mm, foot 690 mm, 480 mm wide, edges rolled down 12 mm, with rows of 38 mm round holes and clipped corners.",
+   "size_mm": [
+    1760,
+    480,
+    14
+   ],
+   "joins": "Riveted to the litter frame tubes every 90 mm",
+   "photos": [
+    "g2-gurney-drawing-views",
+    "g2-gurney-drawing-deck"
+   ],
+   "material": "Bare aluminium plate",
+   "details": [
+    "round holes with rolled rim",
+    "clipped corners",
+    "rivet heads 9 mm",
+    "hinge gap 8 mm between plates"
+   ]
+  },
+  {
+   "id": "litter-frame",
+   "shape": "Tube frame 32 mm diameter bent around the plates with 120 mm corner radius; the head part is a U that can tilt, resting flat here as in the game.",
+   "size_mm": [
+    1960,
+    560,
+    32
+   ],
+   "joins": "Hinged to the first cross tube, rests on two rubber pads on the rails",
+   "photos": [
+    "g2-gurney-head-top",
+    "g2-gurney-drawing-deck",
+    "g2-gurney-side-low"
+   ],
+   "material": "Olive yellow enamel",
+   "details": [
+    "bend flattening on the inner side",
+    "weld beads at the cross pieces",
+    "two rubber rests"
+   ]
+  },
+  {
+   "id": "mattress",
+   "shape": "Three joined foam pads in one maroon vinyl cover: head 650, seat 420, foot 690 mm long, 500 mm wide, 75 mm thick, corners rounded 45 mm, sewn side band with piping. The game waves are kept: head part lifted 35 mm at its end, low place at the seat.",
+   "size_mm": [
+    1760,
+    500,
+    90
+   ],
+   "joins": "Lies on the plates, held by four hook straps through the plate holes",
+   "photos": [
+    "g2-gurney-head-top",
+    "g2-gurney-side-low",
+    "g2-gurney-foot-quarter"
+   ],
+   "material": "Maroon vinyl",
+   "details": [
+    "piping 5 mm at the upper edge",
+    "two flat hinge seams across",
+    "zip 420 mm at the head end",
+    "four vent eyelets 8 mm on the side band"
+   ]
+  },
+  {
+   "id": "straps",
+   "shape": "Three black woven straps 50 mm wide and 1.6 mm thick with metal push buckles; two lie across the pad and press 12 mm into it, one hangs open over the edge with a curl at its end.",
+   "size_mm": [
+    1150,
+    50,
+    2
+   ],
+   "joins": "Looped round the outer rails and stitched back with a box stitch",
+   "photos": [
+    "g2-gurney-side-low",
+    "g2-gurney-foot-quarter"
+   ],
+   "material": "Black webbing",
+   "details": [
+    "box and cross stitch",
+    "buckle 72 x 58 x 18 mm with red release",
+    "frayed cut end melted"
+   ]
+  },
+  {
+   "id": "side-rails-up",
+   "shape": "Pair of raised hoops: 25 mm black tube, 640 mm long, 165 mm above the frame, two standing legs of olive flat tube 28 x 14 mm that pivot in brackets, long foam grip on the upper bar.",
+   "size_mm": [
+    640,
+    40,
+    190
+   ],
+   "joins": "Legs pivot on the outer rail brackets with one screw each, latch lever at the foot side leg",
+   "photos": [
+    "g2-gurney-side-left",
+    "g2-gurney-drawing-rail",
+    "g2-gurney-foot-quarter"
+   ],
+   "material": "Black enamel",
+   "details": [
+    "red latch lever 60 mm",
+    "pivot screws",
+    "paint gone at the latch",
+    "slack of 2 mm"
+   ]
+  },
+  {
+   "id": "side-rails-down",
+   "shape": "Second pair in the game, shorter and folded flat beside the pad at the foot half: 360 mm long bar with two end blocks resting on the outer rail.",
+   "size_mm": [
+    360,
+    45,
+    40
+   ],
+   "joins": "Same pivot brackets as the raised pair, swung down outward",
+   "photos": [
+    "g2-gurney-drawing-rail",
+    "g2-gurney-drawing-deck"
+   ],
+   "material": "Black enamel",
+   "details": [
+    "end blocks 40 x 34 mm",
+    "rub marks on the outer rail where it lands",
+    "latch lever"
+   ]
+  },
+  {
+   "id": "pods",
+   "shape": "Long shallow plastic boxes hung below the outer rails, 640 x 70 x 70 mm, sloped ends, flat outer face with a printed label. The left one holds the height sensor, the right one is empty.",
+   "size_mm": [
+    640,
+    70,
+    70
+   ],
+   "joins": "Two screws at each end into the rail",
+   "photos": [
+    "g2-gurney-drawing-rail",
+    "g2-gurney-side-left",
+    "g2-gurney-drawing-under"
+   ],
+   "material": "Black molded plastic",
+   "details": [
+    "seam 1 mm between box and rail",
+    "sloped ends 35 degrees",
+    "two screw pockets at each end",
+    "label field 220 x 40 mm"
+   ]
+  },
+  {
+   "id": "x-frame",
+   "shape": "Two crossing pairs of tubes. Upper sleeves 52 mm in olive, 610 mm long; lower inner tubes 42 mm slide in them; cast pivot plate with a 90 mm wide web at the crossing, cross shaft 25 mm through both sides.",
+   "size_mm": [
+    900,
+    480,
+    760
+   ],
+   "joins": "Top ends turn on the cross tubes, lower ends on the base cross tubes; pivot bolts at the crossing",
+   "photos": [
+    "g2-gurney-side-left",
+    "g2-gurney-raised",
+    "g2-gurney-drawing-caster",
+    "g2-gurney-drawing-under"
+   ],
+   "material": "Olive yellow enamel",
+   "details": [
+    "black plastic collar 66 mm at each sleeve end",
+    "cast web with two bolt eyes",
+    "scraped inner tubes",
+    "grease ring at the collar"
+   ]
+  },
+  {
+   "id": "inner-tubes",
+   "shape": "Four sliding tubes 42 mm diameter, 520 mm visible 250 to 330 mm, bright worn metal as in the game, with cast eye at the lower end.",
+   "size_mm": [
+    42,
+    42,
+    520
+   ],
+   "joins": "Slide in the sleeves with 0.8 mm play, eyes turn on the base cross tubes",
+   "photos": [
+    "g2-gurney-side-left",
+    "g2-gurney-drawing-caster"
+   ],
+   "material": "Bare aluminium tube",
+   "details": [
+    "long straight wear lines",
+    "eye casting with parting line",
+    "anti-chafe tape band 30 mm"
+   ]
+  },
+  {
+   "id": "pump-unit",
+   "shape": "Motor and valve block between two cut-out steel side plates 240 x 150 x 4 mm under the seat plate. Motor is a 78 mm black cylinder, valve block 60 x 60 x 90 mm with two hex plugs and hose fittings.",
+   "size_mm": [
+    300,
+    150,
+    160
+   ],
+   "joins": "Six screws hold the side plates to the cross tube clamps",
+   "photos": [
+    "g2-gurney-drawing-pump",
+    "g2-gurney-drawing-under",
+    "g2-gurney-raised"
+   ],
+   "material": "Black enamel",
+   "details": [
+    "triangular cut-outs in the plates",
+    "heat sink ribs",
+    "two hex plugs 19 mm",
+    "white part label"
+   ]
+  },
+  {
+   "id": "lift-cylinder",
+   "shape": "Hydraulic strut in the middle: body 45 mm diameter, 470 mm long, chromed rod 20 mm, eye end 38 mm wide with a large hex lock nut. Leans with the legs as in the game.",
+   "size_mm": [
+    55,
+    55,
+    900
+   ],
+   "joins": "Upper end pinned in the pump plates, eye end on the base cross tube",
+   "photos": [
+    "g2-gurney-drawing-pump",
+    "g2-gurney-drawing-under",
+    "g2-gurney-foot-quarter"
+   ],
+   "material": "Black enamel",
+   "details": [
+    "chromed rod with oil film",
+    "lock nut 32 mm",
+    "two hose elbows",
+    "weld ring at the body end"
+   ]
+  },
+  {
+   "id": "hoses-cable",
+   "shape": "Two black hoses 11 mm and one flat black cable 14 x 7 mm running in a slack curve from the pump to the cylinder and to the foot box, tied to the cross tube.",
+   "size_mm": [
+    700,
+    120,
+    350
+   ],
+   "joins": "Crimped ferrules in the valve block; cable enters the box from behind",
+   "photos": [
+    "g2-gurney-foot-quarter",
+    "g2-gurney-foot-box",
+    "g2-gurney-drawing-under"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "crimp ferrules 16 mm",
+    "two cable ties",
+    "printed line of lot letters unreadable from wear",
+    "chafed spot at the X"
+   ]
+  },
+  {
+   "id": "foot-handle",
+   "shape": "Two bent 32 mm tubes forming an upper and a lower loop at the foot end, 560 mm wide, reaching 250 mm out; foam rubber sleeves on the grips; joined to the rails by split castings.",
+   "size_mm": [
+    250,
+    560,
+    230
+   ],
+   "joins": "Split clamps with four screws each on the rail ends",
+   "photos": [
+    "g2-gurney-foot-box",
+    "g2-gurney-drawing-foot",
+    "g2-gurney-foot-quarter"
+   ],
+   "material": "Black enamel",
+   "details": [
+    "foam sleeves 150 mm long",
+    "split clamp gap 1.5 mm",
+    "end screws 8 mm",
+    "grip sleeve torn at one end"
+   ]
+  },
+  {
+   "id": "control-box",
+   "shape": "Box in the middle of the handle, the olive block of the game: 215 mm wide, 190 mm high, 85 mm deep, with two angled uprights in front, a clear window 60 x 18 mm, a red release at the top and a battery behind.",
+   "size_mm": [
+    85,
+    215,
+    190
+   ],
+   "joins": "Four screws through the uprights into both handle tubes",
+   "photos": [
+    "g2-gurney-foot-box",
+    "g2-gurney-drawing-foot",
+    "g2-gurney-foot-quarter"
+   ],
+   "material": "Olive yellow enamel",
+   "details": [
+    "window recess 2 mm",
+    "battery seam and thumb latch",
+    "hex socket screws in deep holes",
+    "cable grommet behind"
+   ]
+  },
+  {
+   "id": "switches",
+   "shape": "Two small switch heads under half-open hoods on the right side of the handle tubes, each with a red rocker 34 x 13 mm marked plus and minus.",
+   "size_mm": [
+    70,
+    45,
+    48
+   ],
+   "joins": "Clamped round the tube with one screw from below",
+   "photos": [
+    "g2-gurney-foot-box",
+    "g2-gurney-drawing-foot"
+   ],
+   "material": "Black molded plastic",
+   "details": [
+    "hood open to the front",
+    "red rocker rounded and faded",
+    "cable sealed in the clamp"
+   ]
+  },
+  {
+   "id": "base",
+   "shape": "Two cross tubes 48 mm diameter and two bent side tubes 32 mm; corner castings 95 mm long carry the casters. Side tubes bend inward by 40 mm in the middle, as the two thin lines in the game.",
+   "size_mm": [
+    1010,
+    560,
+    110
+   ],
+   "joins": "Corner castings clamp cross tube and side tube with one bolt each",
+   "photos": [
+    "g2-gurney-drawing-caster",
+    "g2-gurney-side-low",
+    "g2-gurney-drawing-side"
+   ],
+   "material": "Olive yellow enamel",
+   "details": [
+    "black grip tape 80 mm",
+    "post stub 60 mm high on one side tube",
+    "plug caps 38 mm at the tube ends",
+    "bolt head in a pocket"
+   ]
+  },
+  {
+   "id": "casters",
+   "shape": "Four swivel casters: wheel 152 x 51 mm with ribbed rubber tread, grey hub, fork stamped with a cover hood on both sides. The two at the foot end have a red brake pedal.",
+   "size_mm": [
+    152,
+    75,
+    190
+   ],
+   "joins": "Fork stem in the corner casting with one large nut, axle bolt with lock nut",
+   "photos": [
+    "g2-gurney-drawing-caster",
+    "g2-gurney-side-left",
+    "g2-gurney-side-low"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "tread blocks 5 mm deep",
+    "hood plate with cut-out",
+    "axle bolt head 17 mm",
+    "hair and thread round the axle",
+    "red pedal 60 mm on two casters"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "rail-screw",
+   "type": "button head cap screw M6",
+   "head": "button",
+   "drive": "hex socket 4 mm",
+   "finish": "black zinc, worn bright at the edge",
+   "size_mm": [
+    10.5,
+    10.5,
+    3.3
+   ],
+   "count": 18,
+   "where": "rails, pods and brackets",
+   "photos": [
+    "g2-gurney-drawing-views",
+    "g2-gurney-drawing-rail"
+   ]
+  },
+  {
+   "id": "clamp-screw",
+   "type": "button head cap screw M8",
+   "head": "button",
+   "drive": "hex socket 5 mm",
+   "finish": "black zinc",
+   "size_mm": [
+    14,
+    14,
+    4.4
+   ],
+   "count": 10,
+   "where": "saddle clamps and foot end clamps",
+   "photos": [
+    "g2-gurney-drawing-views",
+    "g2-gurney-foot-box"
+   ]
+  },
+  {
+   "id": "plate-rivet",
+   "type": "blind rivet 4.8 mm",
+   "head": "domed",
+   "drive": "none",
+   "finish": "aluminium, dull",
+   "size_mm": [
+    9,
+    9,
+    1.8
+   ],
+   "count": 46,
+   "where": "litter plates",
+   "photos": [
+    "g2-gurney-drawing-views",
+    "g2-gurney-drawing-deck"
+   ]
+  },
+  {
+   "id": "lock-nut",
+   "type": "lock nut M8 with plastic ring",
+   "head": "hex",
+   "drive": "13 mm wrench",
+   "finish": "zinc",
+   "size_mm": [
+    13,
+    13,
+    8
+   ],
+   "count": 8,
+   "where": "pivots of rails and X",
+   "photos": [
+    "g2-gurney-drawing-views"
+   ]
+  },
+  {
+   "id": "axle-bolt",
+   "type": "hex bolt M10 x 75 with lock nut",
+   "head": "hex",
+   "drive": "17 mm wrench",
+   "finish": "zinc, rust in the corners",
+   "size_mm": [
+    17,
+    17,
+    6.4
+   ],
+   "count": 4,
+   "where": "caster axles",
+   "photos": [
+    "g2-gurney-drawing-caster"
+   ]
+  },
+  {
+   "id": "box-screw",
+   "type": "socket head cap screw M6",
+   "head": "cylinder",
+   "drive": "hex socket 5 mm",
+   "finish": "black zinc",
+   "size_mm": [
+    10,
+    10,
+    6
+   ],
+   "count": 4,
+   "where": "control box uprights",
+   "photos": [
+    "g2-gurney-foot-box"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "x-frame",
+   "travel": "litter from 355 to 1050 mm height; built at the game height of 960",
+   "gap_mm": "6 between the legs and the pods"
+  },
+  {
+   "part": "side-rails-up",
+   "travel": "swing 180 degrees down outward",
+   "gap_mm": "4 to the outer rail, 12 to the pad"
+  },
+  {
+   "part": "casters",
+   "travel": "fork turns 360 degrees, wheel rolls",
+   "gap_mm": "7 wheel to hood, 14 fork to base tube"
+  },
+  {
+   "part": "litter-frame",
+   "travel": "head part tilts 0 to 73 degrees",
+   "gap_mm": "8 between plates"
+  },
+  {
+   "part": "switches",
+   "travel": "rocker 3 mm",
+   "gap_mm": "0.6"
+  }
+ ],
+ "cushions": [
+  {
+   "part": "mattress",
+   "crown_mm": 11,
+   "sag_mm": 16,
+   "creases": "five cross creases at the seat 2 to 4 mm deep, fan wrinkles at both hinge seams, 12 mm hollows under the two straps",
+   "seams": "piped seam round the top edge, two flat cross seams, stitches 4 mm apart, two needle holes torn at the seat edge"
+  }
+ ],
+ "glow": [],
+ "sockets": [
+  {
+   "part": "control-box",
+   "standard": "closed battery slide, 24 V tool battery form; no open socket shown",
+   "depth_mm": 0.8
+  }
+ ],
+ "marks": [
+  {
+   "id": "pod-label",
+   "text": "ULTOR POWER-PRO",
+   "source": "label place on the pod in g2-gurney-side-left; the maker name replaced by ULTOR, letters XT left out because the 2006 cot did not carry them",
+   "size_mm": [
+    210,
+    34
+   ],
+   "place": "outer face of both pods",
+   "sits": "flat printed film 0.15 mm, one end peeled 12 mm",
+   "only_here": false
+  },
+  {
+   "id": "leg-print",
+   "text": "ULTOR",
+   "source": "maker name on the upper leg in g2-gurney-side-left replaced",
+   "size_mm": [
+    190,
+    34
+   ],
+   "place": "outer face of the upper sleeve, both sides",
+   "sits": "printed black, half worn off at the lower letters",
+   "only_here": false
+  },
+  {
+   "id": "pinch",
+   "symbol": "Pinch point: hand under a pressing block with arrow and warning triangle",
+   "source": "maker manual page 15, figure 2",
+   "size_mm": [
+    42,
+    42
+   ],
+   "place": "outer rail next to the leg crossing, both sides",
+   "sits": "flat sticker, white and black, edges dirty",
+   "only_here": false
+  },
+  {
+   "id": "plus-minus",
+   "symbol": "Plus and minus on the rocker",
+   "source": "g2-gurney-foot-box",
+   "size_mm": [
+    8,
+    8
+   ],
+   "place": "two red rockers",
+   "sits": "molded 0.4 mm raised, tops worn",
+   "only_here": false
+  },
+  {
+   "id": "serial",
+   "text": "MODEL 6500  SERIAL NO. 070639412",
+   "source": "serial tag position on drawing page 73; number is made up in the same form",
+   "size_mm": [
+    76,
+    32
+   ],
+   "place": "head end cross tube",
+   "sits": "foil tag with two small rivets",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Olive yellow enamel",
+   "scan": [
+    "PaintedMetal009",
+    "Scratches005",
+    "SurfaceImperfections014"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    139,
+    127,
+    55
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "uv": "Tubes unwrapped straight with the seam inward, 4 px per mm at the grips and box, 2 px per mm below",
+   "wear": [
+    {
+     "what": "chips to grey metal",
+     "where": "corners of the base castings, caster hoods and rail ends",
+     "how": "sharp chips 2 to 9 mm, dark edge"
+    },
+    {
+     "what": "scraped band",
+     "where": "outer rails at 890 to 930 mm height from door frames",
+     "how": "long level scratches, some with white wall paint"
+    },
+    {
+     "what": "grime",
+     "where": "under clamps and collars",
+     "how": "dark brown line fading over 8 mm"
+    },
+    {
+     "what": "sticker ghosts",
+     "where": "upper leg",
+     "how": "cleaner rectangle 90 x 40 mm with glue edge"
+    }
+   ]
+  },
+  {
+   "name": "Black enamel",
+   "scan": [
+    "Metal027",
+    "Scratches003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    38,
+    38,
+    37
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "uv": "Straight tube strips, 4 px per mm",
+   "wear": [
+    {
+     "what": "polished bare spots",
+     "where": "top of the raised rails and handle loop",
+     "how": "silver showing through 30 to 70 mm long"
+    },
+    {
+     "what": "dust",
+     "where": "pump and cylinder top",
+     "how": "grey-brown film held by oil"
+    },
+    {
+     "what": "rust",
+     "where": "bend of the rail ends",
+     "how": "small orange dots"
+    }
+   ]
+  },
+  {
+   "name": "Maroon vinyl",
+   "scan": [
+    "fabric_leather_01",
+    "Leather011",
+    "Smear003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    96,
+    44,
+    48
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "uv": "Pad top, bands and bottom as separate islands, 3 px per mm, grain 1.2 mm scale by a detail tile",
+   "wear": [
+    {
+     "what": "body shine",
+     "where": "middle of head and seat part",
+     "how": "grain rubbed flat, lighter and smoother"
+    },
+    {
+     "what": "cracks",
+     "where": "seat edge and hinge seams",
+     "how": "fine net showing pale backing, 60 x 25 mm"
+    },
+    {
+     "what": "dried disinfectant",
+     "where": "side band and lower corners",
+     "how": "whitish drip lines"
+    },
+    {
+     "what": "patch",
+     "where": "foot part, left edge",
+     "how": "grey cloth tape 120 x 50 mm, corner rolled up"
+    }
+   ]
+  },
+  {
+   "name": "Bare aluminium tube",
+   "scan": [
+    "Metal050A",
+    "Scratches003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    170,
+    169,
+    163
+   ],
+   "roughness": [
+    0.25,
+    0.45
+   ],
+   "uv": "Strip along the slide direction, 4 px per mm",
+   "wear": [
+    {
+     "what": "slide lines",
+     "where": "full visible length",
+     "how": "straight bright and dark lines"
+    },
+    {
+     "what": "grease",
+     "where": "below the collar",
+     "how": "dark ring 6 mm"
+    },
+    {
+     "what": "dents",
+     "where": "one tube",
+     "how": "one shallow flat 18 mm long"
+    }
+   ]
+  },
+  {
+   "name": "Bare aluminium plate",
+   "scan": [
+    "Metal050C",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    158,
+    158,
+    153
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "uv": "Flat islands, 2 px per mm",
+   "wear": [
+    {
+     "what": "white bloom",
+     "where": "around rivets and holes",
+     "how": "powdery rings"
+    },
+    {
+     "what": "stain",
+     "where": "below the seat",
+     "how": "brown dried puddle edge"
+    },
+    {
+     "what": "scuffs",
+     "where": "plate edges",
+     "how": "bright rub from the pad straps"
+    }
+   ]
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "Rubber002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    40,
+    40,
+    39
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "uv": "Tread as one strip, 4 px per mm",
+   "wear": [
+    {
+     "what": "flat worn tread",
+     "where": "rolling face",
+     "how": "blocks rounded, grey dust in grooves"
+    },
+    {
+     "what": "cracks",
+     "where": "side walls and hose bends",
+     "how": "fine radial lines"
+    },
+    {
+     "what": "lint",
+     "where": "axle ends",
+     "how": "grey hair ring"
+    }
+   ]
+  },
+  {
+   "name": "Black molded plastic",
+   "scan": [
+    "Plastic010",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    44,
+    44,
+    43
+   ],
+   "roughness": [
+    0.45,
+    0.65
+   ],
+   "uv": "Small islands, 5 px per mm",
+   "wear": [
+    {
+     "what": "grey scuffs",
+     "where": "pod edges",
+     "how": "broken chalky lines"
+    },
+    {
+     "what": "finger shine",
+     "where": "rocker hoods",
+     "how": "smoother patch"
+    },
+    {
+     "what": "fading",
+     "where": "upper faces",
+     "how": "6 percent lighter and brownish"
+    }
+   ]
+  },
+  {
+   "name": "Black webbing",
+   "scan": [
+    "Fabric036",
+    "Fabric077"
+   ],
+   "finish": "textured",
+   "rgb": [
+    42,
+    41,
+    40
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "uv": "Along the strap, 6 px per mm",
+   "wear": [
+    {
+     "what": "fuzz",
+     "where": "edges",
+     "how": "pale short fibres"
+    },
+    {
+     "what": "stain",
+     "where": "middle of the seat strap",
+     "how": "stiff brown patch"
+    },
+    {
+     "what": "fading",
+     "where": "upper side",
+     "how": "greyer than the underside"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "outer-rails",
+   "mattress",
+   "x-frame",
+   "control-box"
+  ],
+  "labels and print": [
+   "pods",
+   "x-frame",
+   "outer-rails"
+  ],
+  "seams and panel gaps": [
+   "mattress",
+   "control-box",
+   "pods"
+  ],
+  "vents and grilles": {
+   "absent": "Pump runs a few seconds at a time and has open side plates, no vent openings"
+  },
+  "hinges and latches": [
+   "x-frame",
+   "side-rails-up",
+   "litter-frame"
+  ],
+  "feet and casters": [
+   "casters"
+  ],
+  "cables and strain relief": [
+   "hoses-cable"
+  ],
+  "welds": [
+   "litter-frame",
+   "lift-cylinder",
+   "base"
+  ],
+  "screens and lights": {
+   "absent": "The window on the control box is a dark LCD in the game; nothing on the gurney is lit"
+  },
+  "back": [
+   "foot-handle",
+   "litter-frame"
+  ],
+  "underside": [
+   "pump-unit",
+   "lift-cylinder",
+   "litter-plates",
+   "base"
+  ]
+ },
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 48000,
+   "keeps": "all parts, holes in the plates, screws, tread blocks"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 17000,
+   "keeps": "holes as texture, screws merged, tread as normal map"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 5000,
+   "keeps": "tubes 8 sided, pump as two blocks, no switches"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 900,
+   "keeps": "pad, frame edge, X, base and four wheels"
+  }
+ ],
+ "steps": [
+  "Set the game mesh as a guide and scale the maker drawings of pages 15 and 73 onto it: length 2257 mm, width 776 mm over the wheels, litter at 960 mm.",
+  "Build the base: cross tubes, bent side tubes, corner castings; add four casters and set each fork at a different angle.",
+  "Build the X with sleeves, collars and inner tubes so the eyes sit on the base tubes and the crossing falls at 610 mm height as in the game.",
+  "Add outer rails, cross tubes, saddle clamps, litter frame and the three holed plates with rolled edges.",
+  "Place pump unit under the seat, cylinder to the base cross tube, hoses and flat cable with real slack.",
+  "Add pods, raised rails, folded rails, foot handle, control box and switches; check each clearance in the moving list.",
+  "Model the pad as three foam bodies, drop the straps over it with a cloth run, freeze the 12 mm hollows, then add piping, seams, zip and eyelets.",
+  "Add screws, rivets and nuts by the counts from the maker lists, turned to random angles.",
+  "Unwrap: tubes straight, grips and box at 4 px per mm, two 4096 sheets (metal parts; pad and straps).",
+  "Paint olive enamel from the scan, then place wear by use: rails at door height, handle, caster hoods, pad seat; stickers last and flat.",
+  "Reduce to the lower levels, keeping the X, pods and rail hoops readable to the last one."
+ ],
+ "proof": [
+  "Three-quarter view beside the game picture and beside g2-gurney-side-left",
+  "Foot end close-up beside g2-gurney-foot-box",
+  "View from below with pump, hoses, cylinder and plate holes",
+  "Pad close-up with crown, straps pressing in, seams and tape patch",
+  "Caster close-up with tread, axle bolt, hood and lint",
+  "X crossing with collar gap and slide lines",
+  "Outline from the side over the game mesh"
+ ],
+ "reuse": [
+  "six inch caster with hood, not shared with other ward parts",
+  "M6 and M8 button head screws",
+  "black webbing strap with buckle"
+ ],
+ "decisions": [
+  {
+   "question": "Yellow of the real cot or olive of the game",
+   "chosen": "Olive yellow, clearly less bright than the real one",
+   "why": "The original texture is olive with green cast; the bright yellow of the current model drew attention away"
+  },
+  {
+   "question": "Mattress color",
+   "chosen": "Maroon vinyl",
+   "why": "Original pad is maroon; the real black pad gives only form and seams"
+  },
+  {
+   "question": "Second folded pair of rails",
+   "chosen": "Kept as short folded rails with the same brackets",
+   "why": "The real cot has one pair, the game mesh clearly shows two"
+  },
+  {
+   "question": "Size 2257 x 776 mm against the real 2060 x 585 mm",
+   "chosen": "Game size kept, tube and screw sizes real",
+   "why": "It must stand in the same place in the ward; parts keep true thickness so it reads as real"
+  },
+  {
+   "question": "Cot of 2006 or the later XT",
+   "chosen": "First Power-PRO 6500 as in the maintenance manual of November 2006",
+   "why": "The photos show used cots, some of them the later XT. They are used for color, wear and touch only; form, screws and tubes come from the drawings of the 2006 manual."
+  }
+ ],
+ "open": [],
+ "class": "complex",
+ "budget_why": "A powered ambulance cot seen from all sides in the open aisle: telescoping legs, holed plates, pump, hoses, four full casters, rails, straps and a control box that all move apart from each other.",
+ "limits": [
+  {
+   "feature": "mattress pad",
+   "original": "A flat strip with waves and straps painted on",
+   "real": "Three thick foam pads in vinyl with piping and seams",
+   "photos": [
+    "g2-gurney-head-top",
+    "g2-gurney-side-low",
+    "g2-gurney-foot-quarter"
+   ],
+   "build": "Three soft crowned pads 75 thick, pressed in by real straps, never flat on top"
+  },
+  {
+   "feature": "legs",
+   "original": "Square bars crossed without a joint",
+   "real": "Round sleeves with sliding inner tubes and a cast pivot",
+   "photos": [
+    "g2-gurney-side-left",
+    "g2-gurney-raised",
+    "g2-gurney-drawing-caster"
+   ],
+   "build": "Round telescoping tubes with a cast pivot plate and cross shaft"
+  },
+  {
+   "feature": "casters",
+   "original": "Dark blocks with a guard",
+   "real": "Round wheels with tread, hub, fork and brake",
+   "photos": [
+    "g2-gurney-drawing-caster",
+    "g2-gurney-side-low"
+   ],
+   "build": "Four round 152 wheels with tread, hub, fork hood and brake pedals"
+  },
+  {
+   "feature": "side rails",
+   "original": "Hoops made of straight pieces with corners",
+   "real": "Tube bent round with a foam grip",
+   "photos": [
+    "g2-gurney-drawing-rail",
+    "g2-gurney-side-left"
+   ],
+   "build": "Round tube with smooth bends and a thick foam grip"
+  },
+  {
+   "feature": "foot box",
+   "original": "A small plain block",
+   "real": "Control box with window, release, switches and hoses",
+   "photos": [
+    "g2-gurney-foot-box",
+    "g2-gurney-drawing-foot"
+   ],
+   "build": "Full control box with window, red release, two rockers and cables"
+  },
+  {
+   "feature": "underside",
+   "original": "Nearly nothing between the legs",
+   "real": "Plates with holes, a pump, cylinder and hoses",
+   "photos": [
+    "g2-gurney-drawing-under",
+    "g2-gurney-drawing-pump",
+    "g2-gurney-drawing-deck"
+   ],
+   "build": "Holed plates, pump unit, lift cylinder and hoses"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has bright yellow tubes against a rich red pad, which everyone liked at first sight",
+   "kept": "Clear olive yellow with worn black edges, and a deep maroon pad with soft highlights, neither turned grey or brown"
+  },
+  {
+   "better": "The rebuilt version has the full lift system and soft pads",
+   "kept": "Its parts are kept"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison riot and infirmary rooms (sr2_intsrmisprison02), two units"
+  ]
+ },
+ "photo_sources": {
+  "g2-gurney-foot-quarter": {
+   "object": "gurney",
+   "source": "https://stretchersdepot.com/product/spp6500xt/",
+   "license": "unstated, reference use only"
+  },
+  "g2-gurney-raised": {
+   "object": "gurney",
+   "source": "https://rowlandemergency.com/collections/stryker-ppxt-parts?page=2",
+   "license": "unstated, reference use only"
+  },
+  "g2-gurney-foot-box": {
+   "object": "gurney",
+   "source": "https://medicalprosolutions.com/products/copy-of-arm-cover-guard-kit-stryker-power-load-6390700006",
+   "license": "unstated, reference use only"
+  },
+  "g2-gurney-drawing-views": {
+   "object": "gurney",
+   "source": "https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0609/6500-009-001A.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g2-gurney-head-top": {
+   "object": "gurney",
+   "source": "https://coastbiomed.com/product/stryker-power-pro-xt-cot-model-6506-refurbished/",
+   "license": "unstated, reference use only"
+  },
+  "g2-gurney-side-left": {
+   "object": "gurney",
+   "source": "https://stretchersdepot.com/product/spp6500xt/",
+   "license": "unstated, reference use only"
+  },
+  "g2-gurney-side-low": {
+   "object": "gurney",
+   "source": "https://stretchersdepot.com/product/spp6500xt/",
+   "license": "unstated, reference use only"
+  },
+  "g2-gurney-drawing-side": {
+   "object": "gurney",
+   "source": "https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0609/6500-009-001A.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g2-gurney-drawing-deck": {
+   "object": "gurney",
+   "source": "https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0609/6500-009-001A.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g2-gurney-drawing-under": {
+   "object": "gurney",
+   "source": "https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0609/6500-009-001A.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g2-gurney-drawing-pump": {
+   "object": "gurney",
+   "source": "https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0609/6500-009-001A.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g2-gurney-drawing-rail": {
+   "object": "gurney",
+   "source": "https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0609/6500-009-001A.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g2-gurney-drawing-caster": {
+   "object": "gurney",
+   "source": "https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0609/6500-009-001A.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g2-gurney-drawing-foot": {
+   "object": "gurney",
+   "source": "https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0609/6500-009-001A.pdf",
+   "license": "unstated, reference use only"
+  }
+ }
+}

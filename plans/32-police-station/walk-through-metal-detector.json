@@ -1,0 +1,804 @@
+{
+ "object": "Walk-through metal detector gate (SRPSMetalDetector01)",
+ "slug": "walk-through-metal-detector",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1769,
+   1097,
+   2940
+  ],
+  "features": [
+   "two broad side panels 1097 deep with dark grey frame and pale grey fields inside and outside",
+   "dark frame feet a little wider than the panel",
+   "head box 278 high and 755 deep between the panels with the posts standing 110 above it",
+   "small recessed display window with a grey frame at the left end of the head on one side",
+   "weak own light of the display 0.1",
+   "no words"
+  ],
+  "places": [
+   "World position x, height, z in metres. 1 in sr2_intsrmispolice01: object 666 at -673.9, -1.2, 378.2. In the lobby beside the baggage scanner. The display side faces the officer."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "multi zone walk-through detector with laminate side panels and overhead control unit",
+  "why": "The Garrett PD 6500i has the same build as the original: dark posts, pale panels, feet as boots and a head unit with display at the left; the manual gives every part. The size of the game is kept, it is larger than the real 0.9 m by 2.2 m gate.",
+  "sources": [
+   "Garrett PD 6500i user manual, 2011 - https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf pages 7, 9, 11, 17, 46 and 53",
+   "gate on white - https://www.metaldetector.com/garrett-pd6500i-metal-detector",
+   "gate in use with guard - https://www.metaldetector.com/garrett-pd6500i-metal-detector",
+   "older gate at an airport - https://www.metaldetector.com/garrett-pd6500i-metal-detector"
+  ],
+  "period": {
+   "introduced": "by 2003",
+   "source": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf",
+   "note": "The opened manual is the 2011 revision. That a manual of the same model carries the year 2003 is known to me only from a search result (manualmachine.com, which refused to be opened)."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "gate (1769 x 1097 x 2940)",
+   "mm": [
+    1769,
+    1097,
+    2940
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "side panel depth",
+   "mm": 1097,
+   "from": "mesh, foot; panel 1010"
+  },
+  {
+   "what": "panel thickness",
+   "mm": 122,
+   "from": "mesh, 102 on the other side"
+  },
+  {
+   "what": "head (1657 x 755 x 278)",
+   "mm": [
+    1657,
+    755,
+    278
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "passage width",
+   "mm": 1545,
+   "from": "1769 minus 122 minus 102"
+  },
+  {
+   "what": "display window (390 x 170)",
+   "mm": [
+    390,
+    170
+   ],
+   "from": "mesh picture, 10 exact"
+  },
+  {
+   "what": "real gate (900 x 580 x 2200)",
+   "mm": [
+    900,
+    580,
+    2200
+   ],
+   "from": "manual page 7"
+  },
+  {
+   "what": "real passage (760 x 2000)",
+   "mm": [
+    760,
+    2000
+   ],
+   "from": "manual page 7"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-md-white",
+   "g32-md-cover",
+   "g32-md-lights"
+  ],
+  "back": [
+   "g32-md-head",
+   "g32-md-many",
+   "g32-md-lights"
+  ],
+  "side": [
+   "g32-md-side",
+   "g32-md-parts"
+  ],
+  "top": {
+   "none": "No photo looks on the upper side of the head unit; the manual describes a rubber plug there.",
+   "tried": [
+    "garrett pd6500i top view",
+    "walk through metal detector overhead unit top",
+    "metal detector power cord top plug",
+    "PD 6500i crosspiece top"
+   ],
+   "instead": "Flat metal top with folded edge, one rubber plug 38 across with a cord leaving upward, and dust."
+  },
+  "underside": [
+   "g32-md-foot",
+   "g32-md-wheels"
+  ]
+ },
+ "parts": [
+  {
+   "id": "side-panels",
+   "shape": "Two flat hollow panels with laminate faces, 90 thick, set in posts at front and rear.",
+   "size_mm": [
+    1010,
+    90,
+    2700
+   ],
+   "joins": "glued in the posts",
+   "photos": [
+    "g32-md-cover",
+    "g32-md-parts",
+    "g32-md-side"
+   ],
+   "material": "Pale grey laminate",
+   "details": [
+    "scratches of bags at 400 to 1000 height"
+   ]
+  },
+  {
+   "id": "posts",
+   "shape": "Rounded aluminum edge posts 60 wide on both long edges of each panel, half round outside.",
+   "size_mm": [
+    60,
+    122,
+    2900
+   ],
+   "joins": "pressed on the panel edge",
+   "photos": [
+    "g32-md-white",
+    "g32-md-parts"
+   ],
+   "material": "Dark grey metal frame",
+   "details": [
+    "end caps with rounded tops"
+   ]
+  },
+  {
+   "id": "light-strips",
+   "shape": "Narrow dark clear strips in the exit posts with eleven red zone lights each; entrance posts with a red hand and a green walking figure.",
+   "size_mm": [
+    14,
+    4,
+    2300
+   ],
+   "joins": "pushed in the post groove",
+   "photos": [
+    "g32-md-lights",
+    "g32-md-parts"
+   ],
+   "material": "Dark clear lens strip",
+   "details": [
+    "only the green walking figure is lit"
+   ]
+  },
+  {
+   "id": "head-unit",
+   "shape": "Folded metal box between the panels with a door over the full width and a recessed control field at the left.",
+   "size_mm": [
+    1545,
+    755,
+    278
+   ],
+   "joins": "four screws with finishing washers at each side",
+   "photos": [
+    "g32-md-cover",
+    "g32-md-head",
+    "g32-md-panel"
+   ],
+   "material": "Dark grey metal frame",
+   "details": [
+    "door gap 1.5, two small locks"
+   ]
+  },
+  {
+   "id": "control-panel",
+   "shape": "Recessed field in a grey metal frame: bar graph with ten lights above, two line display in the middle, two rows of rubber touch pads, key lock.",
+   "size_mm": [
+    390,
+    20,
+    170
+   ],
+   "joins": "screwed from inside",
+   "photos": [
+    "g32-md-panel"
+   ],
+   "material": "Control panel print",
+   "details": [
+    "display with dark figures on dim green",
+    "READY light green"
+   ]
+  },
+  {
+   "id": "cross-piece",
+   "shape": "Lower stiff cross bar behind the head, 200 high, on the exit side.",
+   "size_mm": [
+    1545,
+    40,
+    200
+   ],
+   "joins": "four screws with finishing washers",
+   "photos": [
+    "g32-md-parts",
+    "g32-md-cord"
+   ],
+   "material": "Dark grey metal frame",
+   "details": [
+    "inside the head depth of 755 as in the original"
+   ]
+  },
+  {
+   "id": "boots",
+   "shape": "Moulded sloped plastic feet at all four lower ends, 90 longer than the panel, with one floor screw each.",
+   "size_mm": [
+    1097,
+    122,
+    130
+   ],
+   "joins": "pushed over the posts, screwed below",
+   "photos": [
+    "g32-md-foot",
+    "g32-md-parts"
+   ],
+   "material": "Black boot plastic",
+   "details": [
+    "white scuffs on the slope",
+    "adhesive floor plate below"
+   ]
+  },
+  {
+   "id": "floor-plates",
+   "shape": "Flat stamped metal plates 8 thick with rounded corners and grey foam tape, one under each boot.",
+   "size_mm": [
+    120,
+    60,
+    8
+   ],
+   "joins": "screw up into the boot",
+   "photos": [
+    "g32-md-foot"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "8 high shadow gap"
+   ]
+  },
+  {
+   "id": "cord",
+   "shape": "Round black mains cord that leaves the inner side of one boot and runs to the wall outlet.",
+   "size_mm": [
+    8,
+    3000,
+    8
+   ],
+   "joins": "clamp inside the boot",
+   "photos": [
+    "g32-md-cord"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "taped to the floor with one strip of grey tape"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "Q1",
+   "type": "oval head screw with finishing washer",
+   "head": "washer round 16",
+   "drive": "phillips",
+   "finish": "black",
+   "size_mm": [
+    16,
+    16,
+    3
+   ],
+   "count": 16,
+   "where": "head unit and cross piece, eight each",
+   "photos": [
+    "g32-md-parts"
+   ]
+  },
+  {
+   "id": "F1",
+   "type": "floor bolt",
+   "head": "hex 10",
+   "drive": "hex",
+   "finish": "zinc",
+   "size_mm": [
+    10,
+    10,
+    4
+   ],
+   "count": 4,
+   "where": "boots",
+   "photos": [
+    "g32-md-foot"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "head door",
+   "travel": "folds down 90 degrees for service",
+   "gap_mm": 1.5
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "control-panel",
+   "color": "dim green display and one green READY light",
+   "where": "behind the recess"
+  },
+  {
+   "part": "light-strips",
+   "color": "one green walking figure at the entrance",
+   "where": "entrance posts; red zone lights stay off"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "head-unit",
+   "standard": "IEC C14 inlet inside the head for the mains lead",
+   "depth_mm": 18
+  }
+ ],
+ "marks": [
+  {
+   "id": "panel",
+   "text": "READY / ALARM / OPERATE / OFF / COUNTER / VOLUME / + / - / PROGRAM / ACCESS",
+   "symbol": "",
+   "source": "manual pages 9 and 10",
+   "size_mm": [
+    390,
+    0,
+    170
+   ],
+   "place": "control field",
+   "sits": "printed on rubber pads"
+  },
+  {
+   "id": "brand",
+   "text": "HEN08 SECURITY",
+   "symbol": "",
+   "source": "brand list of the project library",
+   "size_mm": [
+    160,
+    0.3,
+    30
+   ],
+   "place": "left of the control field, small",
+   "sits": "sticker",
+   "brand": "HEN08 Security"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Dark grey metal frame",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.12,
+    0.12,
+    0.12
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "scrapes",
+     "where": "edges at 300 to 900 height",
+     "how": "pale lines from bags and belts"
+    },
+    {
+     "what": "hand marks",
+     "where": "posts at 1100 to 1500",
+     "how": "smoother darker areas"
+    },
+    {
+     "what": "dust",
+     "where": "head top",
+     "how": "grey film"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Pale grey laminate",
+   "scan": [
+    "Plastic012A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.4,
+    0.4,
+    0.39
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "bag scratches",
+     "where": "400 to 1000 height, inner faces",
+     "how": "fine level lines"
+    },
+    {
+     "what": "smudges",
+     "where": "inner faces",
+     "how": "soft cloudy marks as in the original picture"
+    },
+    {
+     "what": "sticker rest",
+     "where": "one outer face",
+     "how": "pale square with glue edge"
+    }
+   ],
+   "uv": "World-size mapping 10.24 px per cm"
+  },
+  {
+   "name": "Dark clear lens strip",
+   "scan": [
+    "Plastic018B",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.05,
+    0.02,
+    0.02
+   ],
+   "roughness": [
+    0.15,
+    0.35
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "lower half",
+     "how": "fine"
+    },
+    {
+     "what": "dust",
+     "where": "groove",
+     "how": "grey line"
+    },
+    {
+     "what": "one dead light",
+     "where": "fourth from below",
+     "how": "dark"
+    }
+   ],
+   "uv": "Strip along the post"
+  },
+  {
+   "name": "Control panel print",
+   "scan": [
+    "Plastic004",
+    "Fingerprints008"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.1,
+    0.11,
+    0.12
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "worn pads",
+     "where": "ON and OFF pads",
+     "how": "shiny, print half gone"
+    },
+    {
+     "what": "finger grease",
+     "where": "pad field",
+     "how": "ovals"
+    },
+    {
+     "what": "dust",
+     "where": "lower edge of the recess",
+     "how": "grey"
+    }
+   ],
+   "uv": "One island at 40 px per cm"
+  },
+  {
+   "name": "Black boot plastic",
+   "scan": [
+    "Plastic013B",
+    "Plastic004",
+    "Fingerprints008",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.035,
+    0.035,
+    0.035
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "palm shine",
+     "where": "edges and places touched every day",
+     "how": "smoother and slightly darker"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces and slots",
+     "how": "pale film"
+    },
+    {
+     "what": "fine scratches",
+     "where": "front edges",
+     "how": "thin light lines"
+    }
+   ],
+   "uv": "World-size mapping, 20 px per cm, fine grain from the scan"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.055,
+    0.055,
+    0.057
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey floor dust",
+     "where": "lower half",
+     "how": "fine grey film with rubbed tracks"
+    },
+    {
+     "what": "flattened edge",
+     "where": "floor contact ring",
+     "how": "smoother, 1 to 3 wide"
+    },
+    {
+     "what": "dry pale bloom",
+     "where": "sides",
+     "how": "slightly paler clouds"
+    }
+   ],
+   "uv": "Along the length on a shared strip at 10.24 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark grey metal frame",
+   "Pale grey laminate",
+   "Black boot plastic"
+  ],
+  "labels and print": [
+   "control-panel"
+  ],
+  "seams and panel gaps": [
+   "posts",
+   "head-unit"
+  ],
+  "vents and grilles": {
+   "absent": "the head has no openings; it is closed against dust"
+  },
+  "hinges and latches": [
+   "head-unit"
+  ],
+  "feet and casters": [
+   "boots",
+   "floor-plates"
+  ],
+  "cables and strain relief": [
+   "cord"
+  ],
+  "welds": {
+   "absent": "screwed and pressed parts"
+  },
+  "screens and lights": [
+   "light-strips",
+   "control-panel"
+  ],
+  "back": [
+   "head-unit",
+   "cross-piece"
+  ],
+  "underside": [
+   "boots",
+   "floor-plates"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3900,
+   "keeps": "boots, rounded posts, control pads, screws with washers"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "posts with 4 steps, control field flat"
+  },
+  {
+   "triangles": 380,
+   "keeps": "boxes with slope feet"
+  },
+  {
+   "triangles": 60,
+   "keeps": "three boxes"
+  }
+ ],
+ "steps": [
+  "Build posts, panels and boots from the manual drawings at the size of the original",
+  "Set the head box at the original height and depth with the control field at the original place",
+  "Draw the control field with the words listed below, without the maker name",
+  "Add light strips, cross piece, floor plates and cord",
+  "Wire the glow: display dim green, READY green, one green walking figure",
+  "Wear by height of bags and hands",
+  "Compare every view with the original pictures and correct what differs"
+ ],
+ "proof": [
+  "Front, rear and side view beside the original",
+  "Close view of the control field",
+  "Low view of a boot with floor plate and cord",
+  "View through the gate with both light strips",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [
+  "cord and outlet end as in 4-building/outlet"
+ ],
+ "decisions": [
+  {
+   "question": "Real size is much smaller. Which one?",
+   "chosen": "Size of the game",
+   "why": "The passage has to fit the lobby and the player."
+  },
+  {
+   "question": "Red lights on when somebody walks through?",
+   "chosen": "Lights stay as described, still",
+   "why": "A blinking alarm needs game logic that is not part of the prop."
+  },
+  {
+   "question": "Maker name GARRETT",
+   "chosen": "Replaced by HEN08 Security",
+   "why": "No real company names are used."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g32-md-white": {
+   "object": "walk through metal detector",
+   "source": "https://www.metaldetector.com/garrett-pd6500i-metal-detector",
+   "license": "unstated, reference use only"
+  },
+  "g32-md-cover": {
+   "object": "walk through metal detector",
+   "source": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g32-md-lights": {
+   "object": "walk through metal detector",
+   "source": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf (page 11)",
+   "license": "unstated, reference use only"
+  },
+  "g32-md-head": {
+   "object": "walk through metal detector",
+   "source": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf (page 17)",
+   "license": "unstated, reference use only"
+  },
+  "g32-md-many": {
+   "object": "walk through metal detector",
+   "source": "https://www.metaldetector.com/garrett-pd6500i-metal-detector",
+   "license": "unstated, reference use only"
+  },
+  "g32-md-side": {
+   "object": "walk through metal detector",
+   "source": "https://www.metaldetector.com/garrett-pd6500i-metal-detector",
+   "license": "unstated, reference use only"
+  },
+  "g32-md-parts": {
+   "object": "walk through metal detector",
+   "source": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf (page 46)",
+   "license": "unstated, reference use only"
+  },
+  "g32-md-foot": {
+   "object": "walk through metal detector",
+   "source": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf (page 53)",
+   "license": "unstated, reference use only"
+  },
+  "g32-md-wheels": {
+   "object": "walk through metal detector",
+   "source": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf (page 52)",
+   "license": "unstated, reference use only"
+  },
+  "g32-md-panel": {
+   "object": "walk through metal detector",
+   "source": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf (page 9)",
+   "license": "unstated, reference use only"
+  },
+  "g32-md-cord": {
+   "object": "walk through metal detector",
+   "source": "https://cdn.shopify.com/s/files/1/0739/6753/4380/files/Garrett_PD6500i_Manual.pdf (page 18)",
+   "license": "unstated, reference use only"
+  }
+ }
+}

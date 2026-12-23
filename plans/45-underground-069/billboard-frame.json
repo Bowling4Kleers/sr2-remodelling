@@ -1,0 +1,544 @@
+{
+ "object": "Rusty lit billboard frame lying over the kiosk roof",
+ "slug": "billboard-frame",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   7393,
+   294,
+   1441
+  ],
+  "features": [
+   "four long rust-orange rails side by side, joined end to end from three lengths",
+   "three pairs of dark bent arms that reach over to one side",
+   "each arm pair carries a flat long lamp box about 1200 long",
+   "whole frame lies level, 1441 wide",
+   "rails 119,84,67, arms and lamps 161,159,153 average with layers"
+  ],
+  "places": [
+   "Snack kiosk roof in the great hall. 1 in sr2_ug_chunk069_cv (object at x, height, z in metres): 940 at -1038.6, -79.7, 616.6"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Billboard walkway rails with outreach arms and long fluorescent sign lights",
+  "why": "level stringers with outreach arms and long trough lamps are the lighting side of a billboard; here it is used as roof frame of the kiosk",
+  "sources": [
+   "US patents of 1928 and 1960 with billboard backs (library photos g43-bi-pat28 and g43-bi-pat60)",
+   "photo page of library id g43-bi-frame (billboard frame under repair)"
+  ],
+  "period": {
+   "introduced": "1960",
+   "source": "US patent of 1960 billboard back (library photo g43-bi-pat60)",
+   "note": "billboards with level rails existed before 1928"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole frame (7393 x 294 x 1441)",
+   "mm": [
+    7393,
+    294,
+    1441
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Rail (60 x 60)",
+   "mm": [
+    60,
+    60
+   ],
+   "from": "read from the top picture"
+  },
+  {
+   "what": "Rail field width",
+   "mm": 560,
+   "from": "read from the top picture"
+  },
+  {
+   "what": "Arm reach",
+   "mm": 980,
+   "from": "read from the end picture"
+  },
+  {
+   "what": "Lamp box (1200 x 60 x 130)",
+   "mm": [
+    1200,
+    60,
+    130
+   ],
+   "from": "read from the top picture"
+  },
+  {
+   "what": "Arm pair pitch",
+   "mm": 2900,
+   "from": "read from the top picture"
+  },
+  {
+   "what": "Rail wall",
+   "mm": 4,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g43-bi-frame",
+   "g43-bi-post"
+  ],
+  "back": [
+   "g43-bi-pat28",
+   "g43-bi-pat60"
+  ],
+  "side": [
+   "g43-bi-pat60"
+  ],
+  "top": [
+   "g43-bi-frame",
+   "g18-sb-webs"
+  ],
+  "underside": [
+   "g18-sb-ends",
+   "g18-sb-lattice"
+  ]
+ },
+ "parts": [
+  {
+   "id": "rails",
+   "shape": "Four steel angles 60 by 60 by 5 side by side in three lengths, joined by bolted splice plates",
+   "size_mm": [
+    7393,
+    60,
+    60
+   ],
+   "joins": "lie on the kiosk posts, bolted at each crossing",
+   "photos": [
+    "g18-sb-gusset",
+    "g43-bi-frame"
+   ],
+   "material": "Rusty steel",
+   "details": [
+    "splice every 2460 with four bolts",
+    "ends cut by torch"
+   ]
+  },
+  {
+   "id": "cross-bars",
+   "shape": "Flat bars 50 by 6 laid flat across the four rails at each arm pair, ends sheared square",
+   "size_mm": [
+    620,
+    6,
+    50
+   ],
+   "joins": "bolted on top of the rails",
+   "photos": [
+    "g18-sb-xplate"
+   ],
+   "material": "Rusty steel",
+   "details": [
+    "bolt heads with scale"
+   ]
+  },
+  {
+   "id": "arms",
+   "shape": "Bent flat steel arms 50 by 8: rise 200, run level and drop at the end to the lamp box",
+   "size_mm": [
+    980,
+    240,
+    50
+   ],
+   "joins": "riveted on the outer rail and the lamp box end",
+   "photos": [
+    "g43-bi-pat60",
+    "g18-sb-xplate"
+   ],
+   "material": "Grey worn steel",
+   "details": [
+    "bend with paint cracks",
+    "two arms per lamp"
+   ]
+  },
+  {
+   "id": "lamp-boxes",
+   "shape": "Long folded sheet trough open below with two tubes, end caps and a sloped top",
+   "size_mm": [
+    1200,
+    60,
+    130
+   ],
+   "joins": "two bolts at each arm",
+   "photos": [
+    "g27-nw-tube",
+    "g27-nw-tubes"
+   ],
+   "material": "Grey worn steel",
+   "details": [
+    "one tube missing in the middle box",
+    "dead insects in the lens foot"
+   ]
+  },
+  {
+   "id": "tubes",
+   "shape": "Two straight glass tubes 38 round per box with pressed metal end caps and two contact pins each",
+   "size_mm": [
+    1100,
+    38,
+    38
+   ],
+   "joins": "pins turned into the lampholders",
+   "photos": [
+    "g27-nw-tube"
+   ],
+   "material": "Dusty tube glass",
+   "details": [
+    "dark grey ends"
+   ]
+  },
+  {
+   "id": "feed-cable",
+   "shape": "Rubber cable from box to box, looped at each arm, end goes down a kiosk post",
+   "size_mm": [
+    7000,
+    9,
+    9
+   ],
+   "joins": "through a gland in every box end",
+   "photos": [
+    "g10-ca-bends",
+    "g27-cb-ruler"
+   ],
+   "material": "Black cable jacket",
+   "details": [
+    "wire ties every 700"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "splice-bolts",
+   "type": "hex bolt",
+   "head": "hex 19",
+   "drive": "hex",
+   "finish": "rust",
+   "size_mm": [
+    12,
+    35
+   ],
+   "count": 32,
+   "where": "splice plates of the rails",
+   "photos": [
+    "g18-sb-xplate"
+   ]
+  },
+  {
+   "id": "arm-rivets",
+   "type": "steel rivet",
+   "head": "round 18",
+   "drive": "none",
+   "finish": "rust over grey paint",
+   "size_mm": [
+    10,
+    20
+   ],
+   "count": 24,
+   "where": "arm ends",
+   "photos": [
+    "g18-sb-gusset"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "tubes",
+   "color": "cool white, steady, one box dim",
+   "where": "under the lamp boxes"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "lamp-boxes",
+   "standard": "medium bi-pin lampholder, G13",
+   "depth_mm": 8,
+   "place": "both inner ends",
+   "each_place": "tube pins turned in; one pair empty"
+  }
+ ],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Rusty steel",
+   "scan": [
+    "Rust003",
+    "Rust004",
+    "PaintedMetal012",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.467,
+    0.329,
+    0.263
+   ],
+   "roughness": [
+    0.65,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "scale",
+     "where": "whole face",
+     "how": "dark brown plates with lifted orange edges 5 to 30"
+    },
+    {
+     "what": "runs",
+     "where": "below bolts, laps and holes",
+     "how": "orange streaks 50 to 300 long"
+    },
+    {
+     "what": "rubbed metal",
+     "where": "edges and hand places",
+     "how": "dark smooth grey-brown steel"
+    }
+   ],
+   "uv": "1024 px per m on a 2 by 2 m sheet, every piece starts elsewhere; second UV set for runs"
+  },
+  {
+   "name": "Grey worn steel",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal012",
+    "Scratches003",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.631,
+    0.624,
+    0.6
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    },
+    {
+     "what": "mineral drip film",
+     "where": "below ceiling drips, upper faces and one flank",
+     "how": "pale grey-tan crust in thin runs and dots, dull against the paint"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Dusty tube glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "Smear005"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.843,
+    0.855,
+    0.804
+   ],
+   "roughness": [
+    0.2,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dark ends",
+     "where": "last 60",
+     "how": "grey-black metal film"
+    },
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "tan film"
+    },
+    {
+     "what": "mineral drip film",
+     "where": "below ceiling drips, upper faces and one flank",
+     "how": "pale grey-tan crust in thin runs and dots, dull against the paint"
+    }
+   ],
+   "uv": "strip 1024 along the tube"
+  },
+  {
+   "name": "Black cable jacket",
+   "scan": [
+    "Rubber004",
+    "Plastic004",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.133,
+    0.133,
+    0.133
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "brown-grey film"
+    },
+    {
+     "what": "kinks",
+     "where": "bends",
+     "how": "pale stress lines"
+    },
+    {
+     "what": "paint and drip dots",
+     "where": "whole length",
+     "how": "tan dots 1 to 4"
+    }
+   ],
+   "uv": "strip 512 px per m along the cable"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Rusty steel",
+   "Grey worn steel"
+  ],
+  "labels and print": {
+   "absent": "no words or labels on the original"
+  },
+  "seams and panel gaps": [
+   "rails"
+  ],
+  "vents and grilles": {
+   "absent": "trough is open below"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": {
+   "absent": "lies on the kiosk posts"
+  },
+  "cables and strain relief": [
+   "feed-cable"
+  ],
+  "welds": {
+   "absent": "bolted and riveted frame"
+  },
+  "screens and lights": [
+   "tubes"
+  ],
+  "back": [
+   "cross-bars",
+   "rails"
+  ],
+  "underside": [
+   "lamp-boxes",
+   "rails"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 4200,
+   "keeps": "bolts, angles with lips, tubes, cable"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "angles as L profiles, arms, boxes"
+  },
+  {
+   "triangles": 380,
+   "keeps": "square bars and boxes"
+  },
+  {
+   "triangles": 90,
+   "keeps": "flat strips and three boxes"
+  }
+ ],
+ "steps": [
+  "Place four rails of three spliced lengths at the measured spacing.",
+  "Bend the six arms to the profile of the original end view.",
+  "Fold the lamp troughs, add tubes and one empty lampholder pair.",
+  "Run the looped cable and tie it to the rails.",
+  "Bevel every outer edge that a player can see from 1 m, unwrap by material and bake the fine shapes into the lower detail levels.",
+  "Paint the wear listed with each material from its cause: ceiling drips, hands, feet and damp ground; no even noise.",
+  "Place all copies from the original positions and give each its own turn of wear and drips."
+ ],
+ "proof": [
+  "Top and end view beside the original: four rails, three lamps on one side.",
+  "Splice plate close-up with rust runs.",
+  "Lamp trough from below with tubes.",
+  "Close-up from 0.5 m at the joints and fasteners: every part touches or is held by the part named in the plan.",
+  "Back and underside pictures show finished faces without holes or missing sides.",
+  "Same camera and light as the original picture: outline, colour and proportions agree side by side."
+ ],
+ "reuse": [],
+ "decisions": [],
+ "open": [],
+ "photo_sources": {
+  "g18-sb-webs": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-ends": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_3.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-lattice": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:Muengstener-Bruecke-Stahl-08158.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-xplate": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:Dersum_-_Mittelweg_-_H%C3%B6chstspannungsleitung_D%C3%B6rpen-West%E2%80%93Wesel_(construction)_15_ies.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g27-nw-tube": {
+   "object": "news set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:D78_Stock_Philips_fluorescent_tube.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g27-nw-tubes": {
+   "object": "news set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:4x18W_with_Minisensor2.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g27-cb-ruler": {
+   "object": "studio floor cables",
+   "source": "https://commons.wikimedia.org/wiki/File:Audio_Cable_Cutv.JPG",
+   "license": "unstated, reference use only"
+  }
+ }
+}

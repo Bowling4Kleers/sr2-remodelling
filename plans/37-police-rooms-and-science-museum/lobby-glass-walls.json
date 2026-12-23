@@ -1,0 +1,698 @@
+{
+ "object": "Black steel framed glass walls round lobby, press room and corridor",
+ "slug": "lobby-glass-walls",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   32087,
+   9324,
+   27649
+  ],
+  "features": [
+   "square steel bars, uprights 77 to 116 wide with thick corner posts of 250",
+   "level bars every 1.7 to 2.0 m so the panes form a tall grid",
+   "dark blue-grey glass through which the next room is seen darker",
+   "walls two storeys high, bay wall with a sloping head",
+   "door openings 1.6 m wide with a level bar over them",
+   "corridor wall one storey high with three wide fields, blue-grey steel on its other face",
+   "game colors, 0 to 255 on screen: refGenericInside: glass, bb-glass3_s | refGenericInside: glass, bb-glass3_s | TT_Metal02D_me: tint.py 48,48,48 | refGenericInside: glass, bb-glass3_s | refGenericInside: glass, bb-glass1_s | C02_wallco_co: tint.py 190,185,177 (seen on the faces with its layers 158,154,148)"
+  ],
+  "places": [
+   "both police areas: frames A503 A630 A633 A649 A655 A680 A683 A644 B1408 B1411 B1412 B1418 B1404, glass A486 A487 A631 A646 A650 A654 A678 A679 A681 A682 B1419 B1405 B1406 B1407 B1410 B1386; for example corner wall A680 x -675 to -658, z 388.5, y 1.46 to 10.78"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Steel tube glazed screen with pressed-in glass and screwed stops, American public building of the 1950s to 1980s",
+  "why": "thin square steel uprights with single panes and screwed stops are what the photographed steel and glass house of 1951 and the lobby details of Parker Center show; the original has the same thin square grid",
+  "sources": [
+   "https://www.loc.gov/item/ca4333/ - HABS CA-2923 Parker Center, lobby details (seen)",
+   "https://en.wikipedia.org/wiki/Curtain_wall_(architecture) (read)",
+   "Kawneer 1600 Wall System 5 detail sheets (seen)",
+   "https://www.loc.gov/item/il0323/ - HABS IL-1105 Edith Farnsworth House, photos (seen)"
+  ],
+  "period": {
+   "introduced": "before 1980",
+   "source": "Wikipedia page Curtain wall (read there)",
+   "note": "early curtain walls had steel uprights; aluminium ones were widespread in the 1970s; the Parker Center lobby of 1952 to 1955 already had a metal framed glass wall"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Corner post (250 x 270)",
+   "mm": [
+    250,
+    270
+   ],
+   "from": "original A680"
+  },
+  {
+   "what": "Upright (77 x 83)",
+   "mm": [
+    77,
+    83
+   ],
+   "from": "original A680"
+  },
+  {
+   "what": "End upright (77 x 116)",
+   "mm": [
+    77,
+    116
+   ],
+   "from": "original A680"
+  },
+  {
+   "what": "Level bar height",
+   "mm": 77,
+   "from": "original A680, all bars"
+  },
+  {
+   "what": "Bar depth in the press wall",
+   "mm": 230,
+   "from": "original A503"
+  },
+  {
+   "what": "Press wall height",
+   "mm": 8810,
+   "from": "original A503"
+  },
+  {
+   "what": "Corner wall height",
+   "mm": 9320,
+   "from": "original A680"
+  },
+  {
+   "what": "Level bars above mezzanine floor (1.43, 3.51, 5.51)",
+   "mm": [
+    1.43,
+    3.51,
+    5.51
+   ],
+   "from": "original A503, metres"
+  },
+  {
+   "what": "Corridor wall (11550 x 3819 x 259)",
+   "mm": [
+    11550,
+    3819,
+    259
+   ],
+   "from": "original A630 with A631 and B1404"
+  },
+  {
+   "what": "Glass thickness",
+   "mm": 6,
+   "from": "1/4 in single glass, Wikipedia page Curtain wall (read there)"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-gw-end",
+   "g37-gw-inside"
+  ],
+  "back": [
+   "g37-gw-room",
+   "g37-ro-exit"
+  ],
+  "side": [
+   "g37-gw-corner",
+   "g37-cw-sect",
+   "g37-pk-lobbydet"
+  ],
+  "top": [
+   "g37-cw-corner"
+  ],
+  "underside": [
+   "g37-pk-lobbydet",
+   "g37-cw-door"
+  ]
+ },
+ "parts": [
+  {
+   "id": "corner-posts",
+   "shape": "Closed square tube 250 by 270 of 5 thick plate with outside corner radius 6, full height in one piece; foot stands on the floor, head ends in the ceiling beam",
+   "size_mm": [
+    250,
+    9320,
+    270
+   ],
+   "joins": "level bars weld to two faces; foot plate hidden in the floor",
+   "photos": [
+    "g37-cw-corner",
+    "g37-gw-corner"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "weld seam ground flat on the hidden side",
+    "chips at trolley height",
+    "dirt line at the floor"
+   ]
+  },
+  {
+   "id": "uprights",
+   "shape": "Square tubes 77 by 83, end ones 116 deep, wall 4, corner radius 3; spacing between 1.0 and 3.5 m exactly as the original of each wall",
+   "size_mm": [
+    77,
+    9320,
+    83
+   ],
+   "joins": "level bars butt against them, welded and ground",
+   "photos": [
+    "g37-gw-corner",
+    "g37-gw-inside",
+    "g37-cw-cut"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "ground weld marks at each bar",
+    "one upright bent 3 out at knee height"
+   ]
+  },
+  {
+   "id": "level-bars",
+   "shape": "Flat rectangular bars 77 high, as deep as the uprights, in line through every wall; top face catches dust",
+   "size_mm": [
+    3300,
+    77,
+    83
+   ],
+   "joins": "welded between the uprights, sealed at the wall end",
+   "photos": [
+    "g37-gw-end",
+    "g37-pk-lobbydet"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "dust strip on the top",
+    "dried runs under the ends",
+    "paint bridges at the joints"
+   ]
+  },
+  {
+   "id": "glass-stops",
+   "shape": "Square strips 12 by 16 on both sides of every pane, mitred, held by screws every 300; one side fixed, one side loose",
+   "size_mm": [
+    3200,
+    12,
+    16
+   ],
+   "joins": "screwed to the bars, press a black glazing tape 3 thick against the glass",
+   "photos": [
+    "g37-cw-sect",
+    "g37-pk-lobbydet",
+    "g4-foodhinge"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "oval screw heads with bright slots",
+    "two screws lost",
+    "tape squeezed out 1 to 2"
+   ]
+  },
+  {
+   "id": "panes",
+   "shape": "Flat dark glass 6 thick, seated 10 behind the stops, real clear depth through it; every pane tilted by up to 0.2 degree so reflections differ",
+   "size_mm": [
+    3200,
+    1950,
+    6
+   ],
+   "joins": "rests on two setting blocks on the bar below",
+   "photos": [
+    "g37-gw-room",
+    "g37-gw-corner",
+    "g34-gt-low"
+   ],
+   "material": "Dark tinted glass",
+   "details": [
+    "small maker oval sand-blown in one lower corner without letters large enough to read",
+    "cleaning arcs",
+    "one scratch group near the doors"
+   ]
+  },
+  {
+   "id": "door-heads",
+   "shape": "Same bars around the free openings of 1650 by 4080 in the press wall: posts 125 wide, bar over the opening; no leaf stands here in the original",
+   "size_mm": [
+    1735,
+    4080,
+    260
+   ],
+   "joins": "posts stand on the floor with a square foot plate of 6",
+   "photos": [
+    "g37-cw-door",
+    "g37-ro-bare"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "hand grease at 1000 to 1400",
+    "foot plate with two screws",
+    "scraped inner faces"
+   ]
+  },
+  {
+   "id": "floor-channel",
+   "shape": "Foot bar 77 high set on the finished floor with a thin black sealing line, shaped to the round floor where the bow begins",
+   "size_mm": [
+    18690,
+    77,
+    260
+   ],
+   "joins": "anchored to the slab every 600 below the glass stop",
+   "photos": [
+    "g37-gw-corner",
+    "g37-gr-base"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "mop-worn lower edge",
+    "grey soap line",
+    "rust points at two anchors"
+   ]
+  },
+  {
+   "id": "blue-face",
+   "shape": "Corridor side of the one storey wall: cover sheet in blue-grey paint on the bars, 1.5 thick, wrapped 15 round the edges",
+   "size_mm": [
+    11550,
+    3819,
+    130
+   ],
+   "joins": "screwed on the bars from the edge",
+   "photos": [
+    "g37-pk-partition",
+    "g36-gr-post"
+   ],
+   "material": "Blue-grey painted steel edge",
+   "details": [
+    "cover joints in the middle of bars",
+    "dents at 300 to 500",
+    "finger dirt at bar height"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "stop-screw",
+   "type": "oval head machine screw",
+   "head": "oval",
+   "drive": "slotted",
+   "finish": "black paint worn to steel",
+   "size_mm": [
+    8,
+    3
+   ],
+   "count": 420,
+   "where": "glass stops up to 2.5 m above the floors, every 300; above that in the texture",
+   "photos": [
+    "g4-foodhinge",
+    "g37-cw-cut"
+   ]
+  },
+  {
+   "id": "foot-screw",
+   "type": "countersunk screw",
+   "head": "flat",
+   "drive": "slotted",
+   "finish": "dull zinc",
+   "size_mm": [
+    12,
+    1
+   ],
+   "count": 12,
+   "where": "foot plates of the opening posts",
+   "photos": [
+    "g37-gr-base"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Black painted steel frame",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    48,
+    48,
+    48
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners from 300 to 1700",
+     "how": "dark grey steel shows as a line 1 to 3 wide"
+    },
+    {
+     "what": "cleaner film",
+     "where": "beside the glass",
+     "how": "pale dried run marks and wipe arcs"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and at door posts",
+     "how": "bare spots 3 to 15, a few with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces of level bars",
+     "how": "grey film, thick where no hand reaches"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m along the bar, each bar offset; edge wear from a curvature mask in the second UV set"
+  },
+  {
+   "name": "Dark tinted glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "Fingerprints002",
+    "Fingerprints008"
+   ],
+   "finish": "clear",
+   "rgb": [
+    31,
+    38,
+    46
+   ],
+   "roughness": [
+    0.03,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "hand prints",
+     "where": "900 to 1600 at doors and rails",
+     "how": "grease prints and wiped arcs"
+    },
+    {
+     "what": "dust edge",
+     "where": "lower 40 and corners",
+     "how": "grey film with a scalloped edge from cleaning"
+    },
+    {
+     "what": "dry runs",
+     "where": "from the upper frame",
+     "how": "thin pale drops 100 to 400 long"
+    },
+    {
+     "what": "small scratches",
+     "where": "lower half",
+     "how": "fine curved lines, seen only in the light"
+    }
+   ],
+   "uv": "512 px per m, every pane takes its own part of a 4096 dirt sheet; glass 6 thick with green-black edge where an edge is free"
+  },
+  {
+   "name": "Blue-grey painted steel edge",
+   "scan": [
+    "PaintedMetal012",
+    "Metal041A",
+    "Scratches003",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    84,
+    99,
+    112
+   ],
+   "roughness": [
+    0.38,
+    0.68
+   ],
+   "wear": [
+    {
+     "what": "rubbed upper edge",
+     "where": "whole length at the walk side",
+     "how": "bare grey steel 2 to 6 wide"
+    },
+    {
+     "what": "shoe scrapes",
+     "where": "face below the walk line",
+     "how": "black and white strokes 50 to 300 long"
+    },
+    {
+     "what": "rust points",
+     "where": "joints between lengths",
+     "how": "brown points with short runs"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m, each length offset; second UV set for grime"
+  },
+  {
+   "name": "Zinc plated steel",
+   "scan": [
+    "Metal049B",
+    "Metal041A",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    133,
+    130,
+    122
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dull bloom",
+     "where": "flat faces",
+     "how": "chalky grey film"
+    },
+    {
+     "what": "brown rust",
+     "where": "slots and edges",
+     "how": "orange-brown points"
+    },
+    {
+     "what": "driver marks",
+     "where": "slots",
+     "how": "bright burrs"
+    }
+   ],
+   "uv": "one 512 sheet for all small steel parts, 2048 px per m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Black painted steel frame",
+   "Dark tinted glass",
+   "Blue-grey painted steel edge"
+  ],
+  "labels and print": {
+   "absent": "the wall carries no words; notices are own objects"
+  },
+  "seams and panel gaps": [
+   "glass-stops",
+   "blue-face",
+   "level-bars"
+  ],
+  "vents and grilles": {
+   "absent": "no vent in these walls"
+  },
+  "hinges and latches": {
+   "absent": "openings have no leaves here"
+  },
+  "feet and casters": [
+   "floor-channel",
+   "door-heads"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable runs on it"
+  },
+  "welds": [
+   "uprights",
+   "corner-posts",
+   "level-bars"
+  ],
+  "screens and lights": {
+   "absent": "no lamp or screen; the panes only show the next room"
+  },
+  "back": [
+   "blue-face",
+   "glass-stops"
+  ],
+  "underside": [
+   "floor-channel",
+   "level-bars"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 14500,
+   "keeps": "all walls together: stops, screws near the floor, rounded tubes"
+  },
+  {
+   "triangles": 5200,
+   "keeps": "bars as boxes with bevel in the normal map, stops as texture"
+  },
+  {
+   "triangles": 1900,
+   "keeps": "bars as plain boxes, one pane per wall"
+  },
+  {
+   "triangles": 520,
+   "keeps": "one plane per wall with the grid painted in and a dark see-through texture"
+  }
+ ],
+ "steps": [
+  "Take bar centre lines and openings of every wall from the original frames and keep each spacing.",
+  "Build one tube profile, one level bar and one corner post with bevelled edges and lay them out along the lines.",
+  "Add stops and glazing tape on both sides; screws are geometry only up to 2.5 m above a floor.",
+  "Set panes as single thin boxes with their own small tilt and dirt part.",
+  "Add blue cover sheets on the corridor side and foot channels with sealing line.",
+  "Glass is drawn once for both areas: B1405 equals A678 and B1419, B1406 equals A681, B1407 equals A679.",
+  "Paint edge wear, dust and run marks, then make the four detail levels wall by wall."
+ ],
+ "proof": [
+  "Corner wall seen from the lobby floor, bars in the same places as the original.",
+  "Press wall opening at eye height with foot plate, stops and screws.",
+  "Glass close with hand prints against a lit room behind.",
+  "Corridor wall from its blue side.",
+  "Look along the wall: reflections change from pane to pane.",
+  "Foot channel on the marble floor with soap line."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Steel or aluminium",
+   "chosen": "painted steel tube",
+   "why": "the original bars are black, square and deep without cover caps; aluminium walls of the 1970s show a cap line and gaskets"
+  },
+  {
+   "question": "Leftover panes B1414 to B1416",
+   "chosen": "they are not built",
+   "why": "they are thin glass slivers without a frame and lie inside other walls"
+  },
+  {
+   "question": "Glass colour",
+   "chosen": "dark blue-grey, about a third of light passes",
+   "why": "constant [0.27, 0.31, 0.37] of the original glass material"
+  }
+ ],
+ "open": [],
+ "repeats": "thirteen frames of one kit; each wall keeps its own spacing",
+ "max_distance_to_old_surface_mm": 3,
+ "openings": [
+  {
+   "what": "press wall doors",
+   "place": "A503 x -682.9 z 389.2 to 390.9 and x -680.7 to -679.0 z 397.8",
+   "size_mm": [
+    1735,
+    4080
+   ]
+  },
+  {
+   "what": "mezzanine edge",
+   "place": "A680 A683 stand on the mezzanine floor y 1.46",
+   "size_mm": [
+    16790,
+    9320
+   ]
+  }
+ ],
+ "photo_sources": {
+  "g37-gw-end": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-inside": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-room": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-exit": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/mt0338",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-corner": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g37-cw-sect": {
+   "object": "glass wall",
+   "source": "https://www.kawneer.com/kawneer_files/shared%20files/97911-Arch_Manual/ADMD050EN.pdf (page 11)",
+   "license": "unstated, reference use only"
+  },
+  "g37-pk-lobbydet": {
+   "object": "police hq",
+   "source": "https://www.loc.gov/item/ca4333",
+   "license": "unstated, reference use only"
+  },
+  "g37-cw-corner": {
+   "object": "glass wall",
+   "source": "https://www.kawneer.com/kawneer_files/shared%20files/97911-Arch_Manual/ADMD050EN.pdf (page 13)",
+   "license": "unstated, reference use only"
+  },
+  "g37-cw-door": {
+   "object": "glass wall",
+   "source": "https://www.kawneer.com/kawneer_files/shared%20files/97911-Arch_Manual/ADMD050EN.pdf (page 12)",
+   "license": "unstated, reference use only"
+  },
+  "g37-cw-cut": {
+   "object": "glass wall",
+   "source": "https://www.kawneer.com/kawneer_files/shared%20files/97911-Arch_Manual/ADMD050EN.pdf (page 6)",
+   "license": "unstated, reference use only"
+  },
+  "g4-foodhinge": {
+   "object": "metal door",
+   "source": "https://www.tmhardware.com/Hager-Architectural-Full-Surface-Hvy-Wt-Prison-Pass-Through-Hinge-with-Stop.html",
+   "license": "unstated, reference use only"
+  },
+  "g34-gt-low": {
+   "object": "glass side table",
+   "source": "https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/modernist-black-metal-glass-side-coffee-table-magazine-rack/id-f_18823542",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-bare": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/nj1755",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-base": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 9)",
+   "license": "unstated, reference use only"
+  },
+  "g37-pk-partition": {
+   "object": "police hq",
+   "source": "https://www.loc.gov/item/ca4333",
+   "license": "unstated, reference use only"
+  },
+  "g36-gr-post": {
+   "object": "glass railings",
+   "source": "https://www.viewrail.com/glass-railing/posts/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

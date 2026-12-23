@@ -1,0 +1,425 @@
+{
+ "object": "Icicles and ice lumps on ceiling edges, pipes and floor of the freezer",
+ "slug": "freezer-ice",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   566,
+   2093,
+   2632
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: UltorBall_ice_D_gh [188 201 198] in set all. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it",
+   "pale green white ice",
+   "long icicles with one very long spike",
+   "flat ice skins on ledges",
+   "rounded floor lumps with short spikes",
+   "clear to milky surface",
+   "set spread over the whole freezer room"
+  ],
+  "places": [
+   "World position x, height, z in metres. 4 in sr2_intfamismeatplant: object 370 at -549.7, 6.8, 611.9; object 509 at -541.8, 6.8, 609.9; object 519 at -549.7, 6.8, 611.9; object 748 at -549.7, 6.8, 611.9. Three mesh groups lie over ceiling, pipes and floor of the freezer."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "natural icicles and floor ice from dripping pipes",
+  "why": "The photos show ring waves along icicles, milky cores, drip tips, clustered roots and flow ice with rounded steps.",
+  "sources": [
+   "icicles frozen round a pipe collar - https://www.flickr.com/photos/137757987@N07/27031210038/",
+   "thin icicle row under a pipe on brick wall - https://www.flickr.com/photos/150379803@N05/39697721525/",
+   "thick icicle from a pipe mouth, clear and white zones - https://www.flickr.com/photos/162684392@N05/51826445083/"
+  ],
+  "period": {
+   "introduced": "by 1800",
+   "source": "https://en.wikipedia.org/wiki/Icicle (Wikipedia, Icicle)",
+   "note": "Page opened and the year read there. The page names an accident with an icicle in 1776."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "drip group (566 x 2093 x 2632)",
+   "mm": [
+    566,
+    2093,
+    2632
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "whole ceiling group (10797 x 5213 x 23804)",
+   "mm": [
+    10797,
+    5213,
+    23804
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "floor group (6721 x 5251 x 15393)",
+   "mm": [
+    6721,
+    5251,
+    15393
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "longest icicle",
+   "mm": 1500,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "root width",
+   "mm": 180,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "wave spacing",
+   "mm": 12,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "tip width",
+   "mm": 4,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "floor lump height",
+   "mm": 600,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-ic-row",
+   "g39-ic-pipe"
+  ],
+  "back": [
+   "g39-ic-flow",
+   "g39-ic-row"
+  ],
+  "side": [
+   "g39-ic-pipe",
+   "g39-ic-flow"
+  ],
+  "top": {
+   "none": "no photo looks down on floor ice in a cold room",
+   "tried": [
+    "Flickr tags coldstorage door",
+    "genemco.com collection evaporators",
+    "Flickr tags icicles pipe",
+    "Flickr tags frozen fish",
+    "Commons search cold storage door"
+   ],
+   "instead": "build floor lumps with flat worn top, white scratches and shoe dirt"
+  },
+  "underside": [
+   "g39-ic-row"
+  ]
+ },
+ "parts": [
+  {
+   "id": "icicles",
+   "shape": "Long cones with ring waves, slightly bent, wide joined roots and a clear drop shaped tip.",
+   "size_mm": [
+    180,
+    1500,
+    180
+   ],
+   "joins": "root sheet spreads 60 on ceiling or pipe",
+   "photos": [
+    "g39-ic-row",
+    "g39-ic-pipe"
+   ],
+   "material": "Milky ice",
+   "details": [
+    "ring waves",
+    "double tips",
+    "milky core"
+   ]
+  },
+  {
+   "id": "ledge-ice",
+   "shape": "Flat ice skin on edges with a row of short spikes below. Its lower line is wavy, spikes stand 40 to 200 apart.",
+   "size_mm": [
+    1900,
+    300,
+    120
+   ],
+   "joins": "follows the edge of beam or pipe",
+   "photos": [
+    "g39-ic-pipe",
+    "g39-ic-row"
+   ],
+   "material": "Milky ice",
+   "details": [
+    "thick rounded lip",
+    "air bubbles"
+   ]
+  },
+  {
+   "id": "floor-lumps",
+   "shape": "Rounded lumps built from drops, stepped sides, broad foot that thins to zero.",
+   "size_mm": [
+    900,
+    600,
+    700
+   ],
+   "joins": "foot edge runs into the floor sheet",
+   "photos": [
+    "g39-ic-flow"
+   ],
+   "material": "Milky ice",
+   "details": [
+    "drop rings",
+    "dirt inside",
+    "broken pieces"
+   ]
+  },
+  {
+   "id": "floor-sheet",
+   "shape": "Thin uneven ice sheet round each lump. Highest at the lump foot, with a wavy outer line and small islands.",
+   "size_mm": [
+    1600,
+    8,
+    1300
+   ],
+   "joins": "fades out on the tiles",
+   "photos": [
+    "g39-ic-flow"
+   ],
+   "material": "Thin clear ice",
+   "details": [
+    "cracks",
+    "shoe scratches",
+    "pink water line"
+   ]
+  },
+  {
+   "id": "broken-pieces",
+   "shape": "Loose broken icicle ends beside the lumps. Each is a tapered round stick with one sharp broken face and one melted tip.",
+   "size_mm": [
+    40,
+    40,
+    220
+   ],
+   "joins": "lie on two points on the floor sheet or on the tiles, single closed bodies",
+   "photos": [
+    "g39-ic-row"
+   ],
+   "material": "Milky ice",
+   "details": [
+    "flat break faces",
+    "frost dust"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "none-anchor",
+   "type": "ice root ring instead of a fastener",
+   "head": "flat ring",
+   "drive": "none",
+   "finish": "white frost",
+   "size_mm": [
+    180,
+    6,
+    180
+   ],
+   "count": 1,
+   "where": "each icicle root",
+   "photos": [
+    "g39-ic-pipe"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Milky ice",
+   "scan": [
+    "Ice003",
+    "Snow003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.737,
+    0.788,
+    0.776
+   ],
+   "roughness": [
+    0.05,
+    0.4
+   ],
+   "wear": [
+    {
+     "what": "bubbles",
+     "where": "core of cones and lumps",
+     "how": "white clouds and lines"
+    },
+    {
+     "what": "dark dirt line",
+     "where": "lower lumps",
+     "how": "1 to 8 wide, thickest in the corner"
+    },
+    {
+     "what": "scratches",
+     "where": "upper faces of floor lumps",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "rust water",
+     "where": "two ceiling places",
+     "how": "thin yellow brown core"
+    }
+   ],
+   "uv": "Mapped along the cones at 10.24 px per cm; light passes thin tips"
+  },
+  {
+   "name": "Thin clear ice",
+   "scan": [
+    "Ice002",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.706,
+    0.765,
+    0.765
+   ],
+   "roughness": [
+    0.03,
+    0.3
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "walked zone",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "fine cracks",
+     "where": "from the lumps outward",
+     "how": "dark hair lines 10 to 200 long, branching"
+    },
+    {
+     "what": "dried blood",
+     "where": "one pink edge near the door",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    }
+   ],
+   "uv": "Flat map at 5.12 px per cm with soft alpha edge"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Milky ice",
+   "Thin clear ice"
+  ],
+  "labels and print": {
+   "absent": "plain part without any text in the original"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "ledge-ice"
+  ],
+  "vents and grilles": {
+   "absent": "natural ice"
+  },
+  "hinges and latches": {
+   "absent": "nothing turns"
+  },
+  "feet and casters": [
+   "floor-lumps",
+   "floor-sheet"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "no metal"
+  },
+  "back": [
+   "ledge-ice"
+  ],
+  "underside": [
+   "icicles"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2600,
+   "keeps": "wavy cones 10 sides, lumps, broken pieces"
+  },
+  {
+   "triangles": 1100,
+   "keeps": "cones 6 sides, waves in the normal map"
+  },
+  {
+   "triangles": 320,
+   "keeps": "cones 4 sides, lumps"
+  },
+  {
+   "triangles": 80,
+   "keeps": "flat cut out strips"
+  }
+ ],
+ "steps": [
+  "Trace all roots and lumps on the original points so no ice hangs in free air",
+  "Grow cones with ring waves, double tips and joined roots",
+  "Sculpt four floor lumps and four ledge pieces, vary turn and size",
+  "Bake waves and bubbles for the far levels",
+  "Lay clear floor sheets with soft edges and cracks",
+  "Test clear material before a dark and a light wall"
+ ],
+ "proof": [
+  "Ceiling group beside the original",
+  "Long icicle with ring waves close",
+  "Floor lump with sheet edge",
+  "Root on a pipe from below",
+  "Thin tip against light",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Does water drip?",
+   "chosen": "No, the ice stands frozen",
+   "why": "The original has no drop effect at these points."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-ic-row": {
+   "object": "freezer ice",
+   "source": "https://www.flickr.com/photos/150379803@N05/39697721525/",
+   "license": "unstated, reference use only"
+  },
+  "g39-ic-pipe": {
+   "object": "freezer ice",
+   "source": "https://www.flickr.com/photos/137757987@N07/27031210038/",
+   "license": "unstated, reference use only"
+  },
+  "g39-ic-flow": {
+   "object": "freezer ice",
+   "source": "https://www.flickr.com/photos/162684392@N05/51826445083/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

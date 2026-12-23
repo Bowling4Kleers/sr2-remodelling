@@ -1,0 +1,499 @@
+{
+ "object": "Large torn hanging cloths with blood and one long twisted cloth on the floor",
+ "slug": "torn-bloody-cloths",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   5199,
+   5821,
+   533
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: E09_marquise_ca [109 77 65] in set one, CouchFloral01_ca [144 125 100] in set floor. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: CouchFloral01_ca [144 125 100] looks like [166 152 135] on the faces that use it. Compare the finished model with these second numbers",
+   "grey brown thin cloth hung at two upper corners",
+   "long pointed rags on the lower side",
+   "two big holes that make a face like shape",
+   "heavy blood in the middle strip",
+   "small version 2617 x 2930",
+   "floor cloth in pale beige twisted over 3295 length"
+  ],
+  "places": [
+   "World position x, height, z in metres. 7 in sr2_intfamismeatplant: object 0 at -542.6, 17.0, 554.5; object 1 at -566.4, 17.8, 570.2; object 2 at -566.5, 17.9, 564.0; object 3 at -549.2, 17.9, 564.6; object 203 at -545.2, 14.6, 611.2; object 744 at -545.2, 14.6, 611.2; object 830 at -558.1, 5.0, 605.9. Cloths hang from the frame of the process hall and in the great hall, the twisted one lies on the floor."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "torn cotton canvas sheet",
+  "why": "The ragged blanket and ground sheet photos show frayed holes, hem, tears along the weave, folds and dirt in hollows.",
+  "sources": [
+   "tattered blanket on a line with torn holes - https://commons.wikimedia.org/wiki/File:A_TATTERED_BLANKET_HUNG_ON_A_LINE_IN_FIRECO,_WEST_VIRGINIA_NEAR_BECKLEY,_SYMBOLIZES_THE_DECLINE_IN_THE_AREA_AFTER_THE..._-_NARA_-_556491.jpg",
+   "stained old army canvas ground sheet folded once; printed marks; hem - https://commons.wikimedia.org/wiki/File:Ground-sheet_-_bedroll_(AM_2014.69.7-1).jpg",
+   "back of the same ground sheet with tied flaps and folds - https://commons.wikimedia.org/wiki/File:Ground-sheet_-_bedroll_(AM_2014.69.7-3).jpg",
+   "corner of the ground sheet; hem; torn paper label - https://commons.wikimedia.org/wiki/File:Ground-sheet_-_bedroll_(AM_2014.69.7-4).jpg",
+   "pool outlines at different humidity; pale serum lobes that ran out past the clot - https://www.nature.com/articles/s41598-021-90954-5",
+   "two ruined upholstered panels outdoors; dirt-darkened brown cloth, stains, frayed holes; folded clot - https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%90%86%E9%BB%91%E5%BF%83%E6%B2%99%E5%8F%91_-_panoramio.jpg"
+  ],
+  "period": {
+   "introduced": "before 1808",
+   "source": "https://en.wikipedia.org/wiki/Carpet (Wikipedia, Carpet)",
+   "note": "Page opened and the year read there. The page gives the word history to 1808."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "big cloth (5199 x 5821 x 533)",
+   "mm": [
+    5199,
+    5821,
+    533
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "small cloth (2617 x 2930 x 270)",
+   "mm": [
+    2617,
+    2930,
+    270
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "floor cloth (1162 x 203 x 3295)",
+   "mm": [
+    1162,
+    203,
+    3295
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "cloth thickness",
+   "mm": 1.5,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "hem width",
+   "mm": 25,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "hole width big cloth",
+   "mm": 700,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "thread fringe",
+   "mm": 20,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g24-cb-ragged",
+   "g24-cb-sheet"
+  ],
+  "back": [
+   "g24-cb-sheetback"
+  ],
+  "side": [
+   "g24-cb-ragged"
+  ],
+  "top": [
+   "g24-cb-tarp",
+   "g24-cb-folded"
+  ],
+  "underside": {
+   "none": "cloth is photographed hanging or lying, never from below",
+   "tried": [
+    "Flickr tag tarpaulin",
+    "Flickr tags rug striped",
+    "library search rug, tarp, velvet",
+    "Flickr tags blood floor",
+    "Flickr tag garbagebags"
+   ],
+   "instead": "build both faces with their own dirt, lower rag ends curl by up to 60"
+  }
+ },
+ "parts": [
+  {
+   "id": "sheet",
+   "shape": "Hanging cloth with sag line between the corners and soft vertical folds, built as a thin body with two faces.",
+   "size_mm": [
+    5199,
+    5821,
+    533
+   ],
+   "joins": "tied at two corners with rope",
+   "photos": [
+    "g24-cb-ragged",
+    "g24-cb-sheet"
+   ],
+   "material": "Grey brown canvas",
+   "details": [
+    "folds",
+    "stretched threads at the corners"
+   ]
+  },
+  {
+   "id": "rags",
+   "shape": "Long pointed strips at the lower side, each curled and turned a little, with thread fringe on the edges.",
+   "size_mm": [
+    600,
+    2400,
+    60
+   ],
+   "joins": "part of the sheet, torn along the weave",
+   "photos": [
+    "g24-cb-ragged",
+    "g5-sofa-torn"
+   ],
+   "material": "Grey brown canvas",
+   "details": [
+    "loose threads",
+    "blood heavy tips"
+   ]
+  },
+  {
+   "id": "holes",
+   "shape": "Two large and several small torn holes with rolled rims and crossing threads.",
+   "size_mm": [
+    700,
+    900,
+    20
+   ],
+   "joins": "cut through the sheet",
+   "photos": [
+    "g24-cb-ragged"
+   ],
+   "material": "Grey brown canvas",
+   "details": [
+    "rolled rim",
+    "three threads across"
+   ]
+  },
+  {
+   "id": "corner-ties",
+   "shape": "Gathered corners bound by rope of 14 across that goes round the steel beam.",
+   "size_mm": [
+    14,
+    500,
+    14
+   ],
+   "joins": "two knots each",
+   "photos": [
+    "g24-cb-ragged",
+    "g24-cb-sheetback"
+   ],
+   "material": "Old hemp rope",
+   "details": [
+    "knot",
+    "frayed end",
+    "dark grease"
+   ]
+  },
+  {
+   "id": "hem",
+   "shape": "Folded and stitched hem on the upper side and both upper side ends.",
+   "size_mm": [
+    5000,
+    25,
+    4
+   ],
+   "joins": "stitched with thick thread",
+   "photos": [
+    "g24-cb-sheetcorner",
+    "g24-cb-sheet"
+   ],
+   "material": "Grey brown canvas",
+   "details": [
+    "broken stitches",
+    "two brass eyelets with green rim"
+   ]
+  },
+  {
+   "id": "floor-cloth",
+   "shape": "Long cloth twisted to a rope like body with deep spiral folds and flat ends.",
+   "size_mm": [
+    1162,
+    203,
+    3295
+   ],
+   "joins": "lies on the floor over its whole length",
+   "photos": [
+    "g24-cb-tarp",
+    "g24-cb-folded"
+   ],
+   "material": "Pale dirty cloth",
+   "details": [
+    "flat ends",
+    "wet lower side",
+    "foot print"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "eyelet",
+   "type": "brass eyelet",
+   "head": "ring",
+   "drive": "none",
+   "finish": "green brown brass",
+   "size_mm": [
+    24,
+    2,
+    24
+   ],
+   "count": 2,
+   "where": "upper hem",
+   "photos": [
+    "g24-cb-sheetcorner"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Grey brown canvas",
+   "scan": [
+    "Fabric030",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.427,
+    0.302,
+    0.255
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "dried blood",
+     "where": "middle strip and rag tips, thick to thin upward",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    },
+    {
+     "what": "tears and frays",
+     "where": "lower side and holes",
+     "how": "ragged edge with loose threads 5 to 40 long"
+    },
+    {
+     "what": "brown stains",
+     "where": "upper folds",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    },
+    {
+     "what": "grey dust",
+     "where": "hem",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Pale dirty cloth",
+   "scan": [
+    "Fabric030",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.565,
+    0.49,
+    0.392
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "dark dirt line",
+     "where": "lower side and fold ridges",
+     "how": "1 to 8 wide, thickest in the corner"
+    },
+    {
+     "what": "water marks",
+     "where": "one end",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    },
+    {
+     "what": "dried blood",
+     "where": "three spots",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Old hemp rope",
+   "scan": [
+    "Rope001",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.471,
+    0.392,
+    0.275
+   ],
+   "roughness": [
+    0.8,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "old grease",
+     "where": "round the beam",
+     "how": "brown-black smooth film that catches dust, soft edge"
+    },
+    {
+     "what": "tears and frays",
+     "where": "end",
+     "how": "ragged edge with loose threads 5 to 40 long"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper side",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey brown canvas",
+   "Pale dirty cloth",
+   "Old hemp rope"
+  ],
+  "labels and print": {
+   "absent": "plain part without any text in the original"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "hem"
+  ],
+  "vents and grilles": {
+   "absent": "cloth, no air slots"
+  },
+  "hinges and latches": {
+   "absent": "hangs by rope ties"
+  },
+  "feet and casters": {
+   "absent": "hangs free, the floor cloth lies flat"
+  },
+  "cables and strain relief": {
+   "absent": "rope only, nothing electric"
+  },
+  "welds": {
+   "absent": "cloth and rope"
+  },
+  "back": [
+   "sheet"
+  ],
+  "underside": [
+   "rags",
+   "floor-cloth"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3600,
+   "keeps": "folds, rags with curl, thread fringe strips, ropes"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "folds softer, fringe in the cut out picture"
+  },
+  {
+   "triangles": 420,
+   "keeps": "sheet with main folds"
+  },
+  {
+   "triangles": 80,
+   "keeps": "flat outline sheet"
+  }
+ ],
+ "steps": [
+  "Take the outline with holes and rags from the original front picture",
+  "Simulate hang between two corners, keep the original width and sag",
+  "Curl and turn the rag ends, add fringe cards and hem",
+  "Tie corners round the real beams of the hall",
+  "Simulate the twisted floor cloth on a flat floor",
+  "Paint blood by gravity, dirt in folds, both faces different",
+  "Check that no rag cuts through machines or rail"
+ ],
+ "proof": [
+  "Big and small cloth beside the original",
+  "Hole with rolled rim close",
+  "Corner tie at the beam",
+  "Rear face",
+  "Floor cloth from low",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Do the holes keep the face like look?",
+   "chosen": "Yes, same place and size",
+   "why": "The two holes with rags below look like a ghost face and seem intended."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g24-cb-ragged": {
+   "object": "crumpled blankets",
+   "source": "https://commons.wikimedia.org/wiki/File:A_TATTERED_BLANKET_HUNG_ON_A_LINE_IN_FIRECO,_WEST_VIRGINIA_NEAR_BECKLEY,_SYMBOLIZES_THE_DECLINE_IN_THE_AREA_AFTER_THE..._-_NARA_-_556491.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g24-cb-sheet": {
+   "object": "crumpled blankets",
+   "source": "https://commons.wikimedia.org/wiki/File:Ground-sheet_-_bedroll_(AM_2014.69.7-1).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g24-cb-sheetback": {
+   "object": "crumpled blankets",
+   "source": "https://commons.wikimedia.org/wiki/File:Ground-sheet_-_bedroll_(AM_2014.69.7-3).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g24-cb-tarp": {
+   "object": "crumpled blankets",
+   "source": "https://commons.wikimedia.org/wiki/File:Archaelogical_Site,_Farmlands_Trail,_PEI_(16156390191).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g24-cb-folded": {
+   "object": "crumpled blankets",
+   "source": "https://commons.wikimedia.org/wiki/File:2_Selimut_Kain.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-sofa-torn": {
+   "object": "sofa",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%90%86%E9%BB%91%E5%BF%83%E6%B2%99%E5%8F%91_-_panoramio.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g24-cb-sheetcorner": {
+   "object": "crumpled blankets",
+   "source": "https://commons.wikimedia.org/wiki/File:Ground-sheet_-_bedroll_(AM_2014.69.7-4).jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

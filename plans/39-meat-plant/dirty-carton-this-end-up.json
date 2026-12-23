@@ -1,0 +1,509 @@
+{
+ "object": "Closed brown cartons with tape, label and prints",
+ "slug": "dirty-carton-this-end-up",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   439,
+   438,
+   439
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: cardb01_ca [205 166 116] in set cube, cardb01_ca [193 162 108] in set flat. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: cardb01_ca [205 166 116] looks like [166 141 102] through cardbdecal1_ca*1.00, cardbdecal6_ca*1.00. Compare the finished model with these second numbers",
+   "closed cube carton with brown tape along the top and bottom gap",
+   "grey white address label beside the tape",
+   "THIS END UP with arrow on two faces",
+   "FRAGILE slanted on two faces",
+   "stained board",
+   "flat type 1475 x 721 x 1513 with the same prints"
+  ],
+  "places": [
+   "World position x, height, z in metres. 13 in sr2_intfamismeatplant: object 747 at -546.9, 5.3, 609.3; object 882 at -550.1, 14.7, 565.7; object 936 at -531.2, 7.9, 616.6; object 937 at -531.6, 6.9, 616.6; object 938 at -541.2, 7.9, 618.3; object 940 at -551.5, 7.8, 608.5; object 953 at -539.2, 6.0, 618.0; object 957 at -547.8, 5.1, 608.2; object 964 at -535.3, 7.9, 617.4; object 965 at -534.7, 7.9, 617.2; object 966 at -532.5, 6.9, 616.8; object 974 at -538.7, 5.2, 616.5; object 989 at -532.3, 6.0, 616.8. They stand in the corridor, the hall and near the lockers."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "taped corrugated carton of about 2000",
+  "why": "Photos of used cartons show the tape ends, flute marks, soft corners, stains and label edges.",
+  "sources": [
+   "used cardboard boxes stacked, with tape, labels and dents - https://commons.wikimedia.org/wiki/File:2015-07-18_11.06.13_%EB%B0%95%EC%8A%A4_%EC%84%9C%EB%9E%8D_%EB%93%B1.jpg",
+   "crate corner: boards, clips, nail heads, label - https://www.flickr.com/photos/valleybox/55355664850/",
+   "wood shipping crate with frame boards, clips and stencil - https://www.flickr.com/photos/valleybox/55355664830/",
+   "low open cardboard tray with hand holes - https://commons.wikimedia.org/wiki/File:0g.jpg"
+  ],
+  "period": {
+   "introduced": 1871,
+   "source": "https://en.wikipedia.org/wiki/Corrugated_fiberboard (Wikipedia, Corrugated fiberboard)",
+   "note": "Page opened and the year read there. The page gives 20 December 1871 for the patent of corrugated board for shipping."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "cube (439 x 438 x 439)",
+   "mm": [
+    439,
+    438,
+    439
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "flat (1475 x 721 x 1513)",
+   "mm": [
+    1475,
+    721,
+    1513
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "tape width",
+   "mm": 72,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "label (180 x 70)",
+   "mm": [
+    180,
+    70
+   ],
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "board thickness",
+   "mm": 4,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "corner radius",
+   "mm": 5,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "flap gap",
+   "mm": 3,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g24-fb-used"
+  ],
+  "back": [
+   "g24-fb-used",
+   "g39-cr-corner"
+  ],
+  "side": [
+   "g39-cr-corner",
+   "g39-cr-clip"
+  ],
+  "top": [
+   "g39-cr-clip",
+   "g25-mb-tray"
+  ],
+  "underside": {
+   "none": "no photo shows the lower side of a closed carton",
+   "tried": [
+    "Flickr tag fishcrate",
+    "Flickr tags shrimp market",
+    "Flickr tags clams market",
+    "Flickr tag cardboardbox",
+    "Flickr tag woodencrate",
+    "Flickr tag palletjack"
+   ],
+   "instead": "build two flaps with tape as on the top, dirt ring and no label, like the original lower picture"
+  }
+ },
+ "parts": [
+  {
+   "id": "walls",
+   "shape": "Board box with rounded vertical corners, faint flute lines and one side pushed in by 6.",
+   "size_mm": [
+    439,
+    438,
+    439
+   ],
+   "joins": "one glued lap",
+   "photos": [
+    "g24-fb-used",
+    "g39-cr-corner"
+   ],
+   "material": "Stained brown carton",
+   "details": [
+    "flute lines",
+    "crushed corner",
+    "lap edge"
+   ]
+  },
+  {
+   "id": "top-flaps",
+   "shape": "Two outer flaps that meet with a gap of 3, slightly sunk in the middle.",
+   "size_mm": [
+    439,
+    4,
+    220
+   ],
+   "joins": "fold line and tape",
+   "photos": [
+    "g39-cr-clip"
+   ],
+   "material": "Stained brown carton",
+   "details": [
+    "sag 5",
+    "open slit end"
+   ]
+  },
+  {
+   "id": "bottom-flaps",
+   "shape": "Two outer flaps with tape over the gap, pressed flat by the load.",
+   "size_mm": [
+    439,
+    4,
+    220
+   ],
+   "joins": "fold line and tape",
+   "photos": [
+    "g39-cr-corner",
+    "g24-fb-used"
+   ],
+   "material": "Stained brown carton",
+   "details": [
+    "dirt ring",
+    "scraped board"
+   ]
+  },
+  {
+   "id": "tape",
+   "shape": "Brown tape over top and bottom gap with ends 60 down on the sides.",
+   "size_mm": [
+    72,
+    0,
+    560
+   ],
+   "joins": "glued on the board, 0.1 thick",
+   "photos": [
+    "g24-fb-used"
+   ],
+   "material": "Brown packing tape",
+   "details": [
+    "bubbles",
+    "cut zigzag end",
+    "one lifted edge"
+   ]
+  },
+  {
+   "id": "label",
+   "shape": "Paper address label with bar lines and a torn corner. Thin sheet with a slight bubble in the middle and one lifted corner of 8.",
+   "size_mm": [
+    180,
+    0,
+    70
+   ],
+   "joins": "glued flat beside the tape",
+   "photos": [
+    "g39-cr-clip"
+   ],
+   "material": "Printed paper label",
+   "details": [
+    "bar lines",
+    "pen mark",
+    "dirt edge"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "none-lap",
+   "type": "glued lap",
+   "head": "flat",
+   "drive": "none",
+   "finish": "brown board",
+   "size_mm": [
+    30,
+    438,
+    1
+   ],
+   "count": 1,
+   "where": "one vertical corner",
+   "photos": [
+    "g39-cr-corner"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "up",
+   "text": "This End UP with arrow",
+   "symbol": "",
+   "source": "game texture cardbdecal, original wording",
+   "size_mm": [
+    330,
+    260
+   ],
+   "place": "two faces",
+   "sits": "flat print",
+   "brand": "none",
+   "brand_file": "",
+   "brand_texture": ""
+  },
+  {
+   "id": "fragile",
+   "text": "FRAGILE",
+   "symbol": "",
+   "source": "game texture cardbdecal, original wording, slanted",
+   "size_mm": [
+    380,
+    95
+   ],
+   "place": "two faces",
+   "sits": "flat print",
+   "brand": "none",
+   "brand_file": "",
+   "brand_texture": ""
+  },
+  {
+   "id": "label",
+   "text": "ULTOR SHIPPING with address lines and bars",
+   "symbol": "",
+   "source": "plain ULTOR letters drawn as outline text, the allowed filler company of the game",
+   "size_mm": [
+    170,
+    60
+   ],
+   "place": "top",
+   "sits": "flat print",
+   "brand": "ULTOR",
+   "brand_file": "",
+   "brand_texture": ""
+  }
+ ],
+ "materials": [
+  {
+   "name": "Stained brown carton",
+   "scan": [
+    "Cardboard003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.804,
+    0.651,
+    0.455
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "brown stains",
+     "where": "lower half and one top corner",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    },
+    {
+     "what": "creases",
+     "where": "corners",
+     "how": "sharp fold lines with pale broken colour"
+    },
+    {
+     "what": "dents",
+     "where": "one side",
+     "how": "shallow dished spots 10 to 60 across, seen in the shine"
+    },
+    {
+     "what": "tears and frays",
+     "where": "lap edge",
+     "how": "ragged edge with loose threads 5 to 40 long"
+    },
+    {
+     "what": "grey dust",
+     "where": "top",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Brown packing tape",
+   "scan": [
+    "Plastic012B",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.549,
+    0.384,
+    0.243
+   ],
+   "roughness": [
+    0.2,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "creases",
+     "where": "over the gap",
+     "how": "sharp fold lines with pale broken colour"
+    },
+    {
+     "what": "peeling paint",
+     "where": "one end",
+     "how": "curled flakes 5 to 60 with the older layer showing"
+    },
+    {
+     "what": "grey dust",
+     "where": "sticky edges",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Printed paper label",
+   "scan": [
+    "Paper003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.725,
+    0.714,
+    0.69
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "print",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "brown stains",
+     "where": "one corner",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    },
+    {
+     "what": "tears and frays",
+     "where": "right corner",
+     "how": "ragged edge with loose threads 5 to 40 long"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Stained brown carton",
+   "Brown packing tape",
+   "Printed paper label"
+  ],
+  "labels and print": [
+   "walls",
+   "label"
+  ],
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "walls",
+   "top-flaps"
+  ],
+  "vents and grilles": {
+   "absent": "closed carton"
+  },
+  "hinges and latches": [
+   "top-flaps"
+  ],
+  "feet and casters": [
+   "bottom-flaps"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "board and tape only"
+  },
+  "back": [
+   "walls"
+  ],
+  "underside": [
+   "bottom-flaps"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 420,
+   "keeps": "rounded corners, sunk flaps, tape edge"
+  },
+  {
+   "triangles": 180,
+   "keeps": "box with soft corners"
+  },
+  {
+   "triangles": 48,
+   "keeps": "box with sunk top"
+  },
+  {
+   "triangles": 12,
+   "keeps": "plain closed box"
+  }
+ ],
+ "steps": [
+  "Build cube and flat type with rounded corners and one pushed in side",
+  "Sink the flaps, lay tape and label",
+  "Redraw both prints and the label with sharp letters",
+  "Paint stains by place: floor water low, dust on top",
+  "Make three stain versions and vary the turn of copies",
+  "Check the stacks for contact, no gaps or overlaps"
+ ],
+ "proof": [
+  "Cube and flat type beside the originals",
+  "Top with tape and label",
+  "Corner and lap close",
+  "Lower side",
+  "Stack of copies in low light",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Which sender is on the label?",
+   "chosen": "ULTOR SHIPPING in small print",
+   "why": "The original label has only blurred bars; the game company is the safe filler."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g24-fb-used": {
+   "object": "fragile moving box",
+   "source": "https://commons.wikimedia.org/wiki/File:2015-07-18_11.06.13_%EB%B0%95%EC%8A%A4_%EC%84%9C%EB%9E%8D_%EB%93%B1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g39-cr-clip": {
+   "object": "dry goods shipping crates",
+   "source": "https://www.flickr.com/photos/valleybox/55355664830/",
+   "license": "unstated, reference use only"
+  },
+  "g25-mb-tray": {
+   "object": "moving box",
+   "source": "https://commons.wikimedia.org/wiki/File:0g.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

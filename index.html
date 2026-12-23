@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SR2 remodelling</title>
+<meta name="description" content="Every model of Saints Row 2, remade as the real thing. Plans, pictures, and who works on what.">
+<meta property="og:title" content="SR2 remodelling">
+<meta property="og:description" content="Every model of Saints Row 2, remade as the real thing. Plans, pictures, and who works on what.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23e0a81c' d='M1 1h6v6H1z'/%3E%3Cpath fill='%236d756f' d='M9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z'/%3E%3C/svg%3E">
+<style>
+:root{--ground:#1b1c1c;--raised:#252726;--line:#3b3e3c;--text:#e9e7e0;--soft:#aeb0a8;--enamel:#e0a81c;--ink:#201800;--fixes:#b4632c;--claimed:#58a6c7;--older:#8d8a6a;--planned:#737c76;--none:#373a38;--head:"Bahnschrift","DIN Alternate","Avenir Next Condensed","Franklin Gothic Medium","Arial Narrow",sans-serif;--body:"Segoe UI","Avenir Next","Helvetica Neue",Arial,sans-serif;--mono:"Cascadia Mono","SF Mono",Consolas,"DejaVu Sans Mono",monospace}
+*{box-sizing:border-box}html{color-scheme:dark;scrollbar-gutter:stable}
+body{margin:0;background:var(--ground);color:var(--text);font:16px/1.55 var(--body)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(1.9rem,3vw,2.6rem)}h2{font-size:1.6rem}h3{font-size:1.15rem}
+p{margin:0 0 .9em;max-width:70ch}a{color:var(--enamel);text-underline-offset:3px}a:hover{color:#f3c552}
+:focus-visible{outline:3px solid var(--enamel);outline-offset:2px}
+.soft{color:var(--soft)}.num{font-variant-numeric:tabular-nums}
+header.wrap{padding-top:36px}
+.top{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:end}
+.top p{color:var(--soft);margin:8px 0 0}
+.big{font:600 clamp(2.6rem,5vw,4rem)/1 var(--head);color:var(--enamel);font-variant-numeric:tabular-nums}
+.big small{display:block;font:400 1rem/1.4 var(--body);color:var(--soft);margin-top:6px}
+#wall{display:block;width:100%;margin:26px 0 0;cursor:crosshair;touch-action:manipulation}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;margin:12px 0 0;min-height:1.6em;font-size:.95rem}
+.key button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;padding:5px 0}.key button:hover{text-decoration:underline;text-underline-offset:3px}.key button:focus-visible{outline:3px solid var(--enamel);outline-offset:2px}
+i.d{display:inline-block;width:12px;height:12px;flex:none;border-radius:2px;background:var(--c)}
+#over{color:var(--soft);min-height:1.5em;margin:6px 0 0;font-size:.95rem;max-width:none}
+nav{position:sticky;top:0;z-index:5;background:var(--ground);border-bottom:1px solid var(--line);margin-top:22px}
+nav .wrap{display:flex;gap:4px;overflow-x:auto}
+nav a{font:600 1.08rem/1 var(--head);color:var(--soft);text-decoration:none;padding:17px 14px;border-bottom:3px solid transparent;white-space:nowrap}nav a:first-child{margin-left:-14px}nav a:hover{color:var(--text)}nav a[aria-current]{color:var(--text);border-color:var(--enamel)}
+main.wrap{padding-top:26px;padding-bottom:90px;min-height:80vh}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;align-items:center}
+input[type=search],select{font:inherit;color:var(--text);background:var(--raised);border:1px solid #565a57;border-radius:4px;padding:10px 12px;min-width:0}input[type=search]{flex:1 1 260px}select{max-width:100%}
+.b{display:inline-block;font:600 1rem/1 var(--head);padding:13px 18px;border-radius:4px;text-decoration:none;border:1px solid #565a57;color:var(--text);background:none;cursor:pointer}.b:hover{border-color:var(--soft);color:var(--text)}.b.main{background:var(--enamel);border-color:var(--enamel);color:var(--ink)}.b.main:hover{background:#f3c552;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(216px,1fr));gap:24px 18px}
+.card{all:unset;cursor:pointer;display:flex;flex-direction:column;min-width:0}.card:focus-visible{outline:3px solid var(--enamel);outline-offset:4px}
+.card .im{aspect-ratio:4/3;background:#cfd0cd;border-radius:4px;overflow:hidden;display:flex;align-items:center;justify-content:center}.card .im.no{background:var(--raised);color:var(--soft);font-size:.9rem}
+.card img{width:100%;height:100%;object-fit:contain;display:block}.card img.f{object-fit:cover}
+.card b{font:600 1.05rem/1.25 var(--head);margin-top:10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.card:hover b{color:var(--enamel)}
+.st{display:flex;align-items:center;gap:7px;font-size:.92rem;color:var(--soft);margin-top:4px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:9px 16px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-family:var(--head);font-weight:600;white-space:nowrap}.r{text-align:right}td.r,th.r{font-variant-numeric:tabular-nums;white-space:nowrap}
+td button{all:unset;cursor:pointer;color:var(--text);overflow-wrap:anywhere}td button:hover{color:var(--enamel);text-decoration:underline}td button:focus-visible{outline:3px solid var(--enamel);outline-offset:2px}
+tbody .st{margin:0;white-space:nowrap}
+.more{margin:26px 0;text-align:center}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 56px;align-items:start}
+.code{position:relative;background:var(--raised);border:1px solid var(--line);border-radius:5px;margin:14px 0}.code pre{margin:0;padding:18px 20px;font:14.5px/1.6 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}.code .b{position:absolute;top:10px;right:10px;background:#343736;padding:10px 13px}.code pre::before{content:"";float:right;width:96px;height:34px}
+ol,ul{padding-left:1.25em;margin:0 0 1em}li{margin:.4em 0;max-width:70ch}
+dialog{color:var(--text);background:var(--ground);border:1px solid #565a57;border-radius:6px;padding:0;width:min(1080px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain}dialog::backdrop{background:rgba(10,11,11,.78)}
+.dh{position:sticky;top:0;z-index:2;background:var(--ground);display:flex;gap:18px;justify-content:space-between;align-items:start;padding:20px 26px 14px;border-bottom:1px solid var(--line)}.dh .b{flex:none}
+.db{padding:20px 26px 34px}.db section{margin-top:30px}.db h3{margin-bottom:10px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.pics:empty{display:none}.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px;margin:16px 0}.pics figure{margin:0}.pics img{width:100%;border-radius:4px;display:block;background:#cfd0cd}.pics .one{grid-column:1/-1}.pics .one img{max-height:460px;object-fit:contain}figcaption{font-size:.9rem;color:var(--soft);margin-top:5px}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:7px 22px;margin:0}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+.note{border:1px solid var(--fixes);border-radius:4px;padding:10px 14px;margin:14px 0}
+details{border-top:1px solid var(--line);padding:11px 0}details:last-of-type{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600}details>*:not(summary){margin-top:9px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{font:.88rem/1 var(--mono);color:var(--text);background:var(--raised);border:1px solid var(--line);border-radius:3px;padding:8px 9px;cursor:pointer}.chips button:hover{border-color:var(--soft)}
+[hidden]{display:none!important}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}.hide{display:none}}
+@media(max-width:560px){.wrap{padding:0 16px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.dh,.db{padding-left:16px;padding-right:16px}dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:9px}select{flex:1 1 130px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+ <div class="top">
+  <div><h1>SR2 remodelling</h1><p>Every model of Saints Row 2, remade as the real thing. Pick a free one, claim it, build it with us.</p></div>
+  <div class="big"><span id="pct">…</span><small id="cnt">Counting…</small></div>
+ </div>
+ <canvas id="wall" height="300" role="img" aria-label="One square for every model in the game, colored by how far it is"></canvas>
+ <div class="key" id="key"></div>
+ <p id="over">One square is one model. Point at one or tap it to see which.</p>
+</header>
+<nav><div class="wrap"><a href="#plans">Plans</a><a href="#models">Every model</a><a href="#kinds">Progress</a><a href="#claims">Claims</a><a href="#join">Join</a></div></nav>
+<main class="wrap">
+ <section id="v-plans">
+  <div class="tools"><input type="search" id="pq" placeholder="Search plans: lamp, chair, crane…" aria-label="Search plans"><select id="pg" aria-label="Place"></select><select id="ps" aria-label="Status"></select></div>
+  <p class="soft" id="pn"></p><div class="grid" id="pl"></div><div class="more"><button class="b" id="pm">Show more</button></div>
+ </section>
+ <section id="v-models" hidden>
+  <div class="tools"><input type="search" id="mq" placeholder="Search by name or number: barrel, SR2-00123…" aria-label="Search models"><select id="mk" aria-label="Kind"></select><select id="ma" aria-label="Part of the map"></select><select id="ms" aria-label="Status"></select></div>
+  <p class="soft" id="mn"></p><div class="scroll"><table><thead><tr><th>Number</th><th>Name in the game</th><th class="hide">Kind</th><th class="r hide">Size in mm</th><th class="r hide">Placed</th><th>Status</th></tr></thead><tbody id="ml"></tbody></table></div><div class="more"><button class="b" id="mm">Show more</button></div>
+ </section>
+ <section id="v-kinds" hidden><h2>Progress by kind</h2><p class="soft" style="margin-top:8px">Each model counts once, however often the game uses it.</p><div class="scroll"><table><thead><tr><th>Kind</th><th class="r">Models</th><th class="r">With a plan</th><th class="r">Claimed</th><th class="r">Built</th><th class="r">Finished</th><th class="r">Done</th></tr></thead><tbody id="kl"></tbody></table></div><p class="soft" style="margin-top:18px">“Built” includes models that still have open fixes. “Finished” means every check passes today. Far-away copies and invisible helpers are not counted. <a href="https://github.com/genesisdone/sr2-remodelling#how-the-count-works">How the count works</a></p></section>
+ <section id="v-claims" hidden><h2>Who works on what</h2><p class="soft" id="cn" style="margin-top:8px"></p><div class="scroll"><table><thead><tr><th>What</th><th>Held by</th><th class="hide">Since</th><th>Status</th></tr></thead><tbody id="cl"></tbody></table></div></section>
+ <section id="v-join" hidden>
+  <div class="two">
+   <div><h2>With an AI agent</h2><p style="margin-top:12px">Paste this into Claude Code, Codex or another agent that can run commands and look at pictures. It needs Blender 5.2, Python 3.12, git and a GitHub account.</p>
+    <div class="code"><pre id="prompt">Loading…</pre><button class="b" id="copy">Copy</button></div></div>
+   <div><h2>How a claim works</h2><ol style="margin-top:12px"><li>Find something free and press <b>Claim</b>. That opens a filled-in issue on GitHub. Send it.</li><li>About a minute later the answer says whether it is yours. The oldest claim wins.</li><li>Build it with <a href="https://github.com/genesisdone/realistic-model-remaster">Realistic model remaster</a>.</li><li>Send it as a pull request. After the merge this page and the percentage update by themselves.</li></ol>
+    <p>A claim ends after three weeks without a comment. To give it back earlier, close the issue.</p>
+    <h2 style="margin-top:34px">What we hold to</h2><ul style="margin-top:12px"><li>The original says what a thing is, not how well it was made. The real object decides the shape.</li><li>Everything follows a real product sold before 2008.</li><li>Scanned materials and believable wear. No flat colors, nothing brand new.</li><li>Four detail levels within the triangle limits.</li></ul><p><a href="https://github.com/genesisdone/sr2-remodelling/blob/main/AGENTS.md">All rules and how to hand in</a></p></div>
+  </div>
+ </section>
+ <noscript>This page needs JavaScript. The same data is in the <a href="https://github.com/genesisdone/sr2-remodelling">repository</a>.</noscript>
+</main>
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><div><h2 id="dt"></h2><div class="st" id="ds"></div></div><button class="b" id="dx">Close</button></div><div class="db" id="dbody"></div></dialog>
+<script>
+const REPO='genesisdone/sr2-remodelling',LIVE=location.hostname.endsWith('github.io')?`https://raw.githubusercontent.com/${REPO}/main/data/`:'data/';
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),nf=n=>n.toLocaleString('en-US'),sr=n=>'SR2-'+String(n).padStart(5,'0');
+const KIND={prop:'Props',building:'Buildings and rooms',ground:'Ground, roads and rock',mark:'Marks, stains and light pools',plant:'Plants',weapon:'Weapons',vehicle:'Vehicles',person:'People',clothing:'Clothes, hair and tattoos',far:'Far-away copy',helper:'Invisible helper'};
+const ST={finished:['Finished','--enamel'],fixes:['Built, fixes open','--fixes'],older:['Earlier remake','--older'],claimed:['Claimed','--claimed'],planned:['Planned','--planned'],none:['No plan yet','--none']},ORDER=Object.keys(ST);
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+let M,P,C={},S={},rows=[],byId=new Map,byModel=new Map,skip,wall=[],cols=1,pitch=3,shownP=48,shownM=100,PL=[],ML=[];
+const groupName=g=>{const s=g.replace(/^\d+-/,'').replace(/-/g,' ');return s[0].toUpperCase()+s.slice(1)};
+function planStatus(k){const s=S[k]?.status;if(s==='finished'||s==='fixes')return s;if(C[k]&&C[k].issue)return'claimed';return s||(P[k].plan==='none'?'none':'planned')}
+function modelStatus(id){const own=S[sr(id)]?.status;let best=own||(C[sr(id)]?'claimed':'none');for(const k of byModel.get(id)||[]){const s=planStatus(k);if(ORDER.indexOf(s)<ORDER.indexOf(best))best=s}return best}
+function holder(k,id){if(C[k])return C[k];if(id)for(const q of byModel.get(id)||[])if(C[q])return C[q]}
+const badge=(s,h)=>`<i class="d" style="--c:var(${ST[s][1]})"></i>${ST[s][0]}${h?' · '+esc(h.by):''}`;
+const claimUrl=k=>`https://github.com/${REPO}/issues/new?template=claim.yml&title=${encodeURIComponent('Claim: '+k)}&what=${encodeURIComponent(k)}`;
+async function json(u){const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw Error(u+' '+r.status);return r.json()}
+const live=n=>json(LIVE+n+'?t='+Math.floor(Date.now()/6e4)).catch(()=>json('data/'+n));
+async function refresh(){[C,S]=await Promise.all([live('claims.json'),live('state.json')]);for(const r of rows)r.st=modelStatus(r.id);totals();drawWall();lists()}
+function totals(){
+ const T={},K={};let n=0,done=0;for(const r of rows){if(skip.has(r.k))continue;n++;T[r.st]=(T[r.st]||0)+1;const k=K[r.k]??={n:0,plan:0,cl:0,built:0,fin:0};k.n++;if(r.st!=='none'&&(r.st!=='claimed'||byModel.has(r.id)))k.plan++;if(r.st!=='finished'&&holder(sr(r.id),r.id))k.cl++;if(r.st==='finished'||r.st==='fixes')k.built++;if(r.st==='finished'){k.fin++;done++}}
+ const p=100*done/n;$('pct').textContent=(p<1?p.toFixed(3):p.toFixed(1))+' %';$('cnt').textContent=`finished: ${nf(done)} of ${nf(n)} models`;
+ $('key').innerHTML=ORDER.map(s=>`<button data-s="${s}"><i class="d" style="--c:var(${ST[s][1]})"></i>${ST[s][0]} <span class="soft num">${nf(T[s]||0)}</span></button>`).join('');
+ $('kl').innerHTML=Object.entries(K).sort((a,b)=>b[1].n-a[1].n).map(([k,v])=>`<tr><td><button data-kind="${k}">${KIND[k]}</button></td><td class="r">${nf(v.n)}</td><td class="r">${nf(v.plan)}</td><td class="r">${nf(v.cl)}</td><td class="r">${nf(v.built)}</td><td class="r">${nf(v.fin)}</td><td class="r">${(100*v.fin/v.n).toFixed(2)} %</td></tr>`).join('');
+}
+function drawWall(){
+ const c=$('wall'),w=c.clientWidth,dpr=Math.min(devicePixelRatio||1,2);if(!w||!rows.length)return;
+ wall=rows.filter(r=>!skip.has(r.k)).sort((a,b)=>ORDER.indexOf(a.st)-ORDER.indexOf(b.st)||a.k.localeCompare(b.k)||a.id-b.id);
+ pitch=w>620?2:1.25;cols=Math.floor(w/pitch);const h=Math.ceil(wall.length/cols)*pitch;c.style.height=h+'px';c.width=w*dpr;c.height=h*dpr;const x=c.getContext('2d');x.scale(dpr,dpr);
+ const col=Object.fromEntries(ORDER.map(s=>[s,css(ST[s][1])])),g=pitch-(pitch>1.5?.5:.25);let last;
+ wall.forEach((r,i)=>{if(r.st!==last)x.fillStyle=col[last=r.st];x.fillRect(i%cols*pitch,Math.floor(i/cols)*pitch,g,g)});
+}
+const at=e=>{const b=$('wall').getBoundingClientRect();return wall[Math.floor((e.clientY-b.top)/pitch)*cols+Math.floor((e.clientX-b.left)/pitch)]};
+$('wall').onpointermove=e=>{const r=at(e);if(r)$('over').textContent=`${sr(r.id)}  ${r.n}, ${KIND[r.k].toLowerCase()}, ${ST[r.st][0].toLowerCase()}`};
+$('wall').onclick=e=>{const r=at(e);if(r)location.hash='model/'+r.id};
+$('key').onclick=e=>{const b=e.target.closest('button');if(b){$('ms').value=b.dataset.s;$('mq').value='';$('mk').value=$('ma').value='';location.hash='models';lists(1);document.querySelector('nav').scrollIntoView()}};
+$('kl').onclick=e=>{const b=e.target.closest('button');if(b){$('mk').value=b.dataset.kind;$('ms').value=$('ma').value='';$('mq').value='';location.hash='models';lists(1)}};
+function lists(reset){
+ if(reset){shownP=48;shownM=100}
+ const q=$('pq').value.trim().toLowerCase(),g=$('pg').value,s=$('ps').value;
+ PL=Object.keys(P).filter(k=>(!g||k.startsWith(g+'/'))&&(!s||planStatus(k)===s)&&(!q||(k+' '+P[k].name+' '+P[k].real).toLowerCase().includes(q))).sort((a,b)=>ORDER.indexOf(planStatus(a))-ORDER.indexOf(planStatus(b))||parseInt(a)-parseInt(b)||a.localeCompare(b));
+ $('pn').textContent=PL.length?`${nf(PL.length)} ${PL.length===1?'plan':'plans'}`:'Nothing found. Try a shorter word or all places.';
+ $('pl').innerHTML=PL.slice(0,shownP).map(k=>{const p=P[k],n=p.pics?.[0]?.latest,i=n||p.pic,st=planStatus(k);return`<button class="card" data-p="${esc(k)}"><span class="im${i?'':' no'}">${i?`<img${n?' class="f"':''} src="${esc(i)}" alt="" loading="lazy" decoding="async">`:'No picture'}</span><b>${esc(p.name)}</b><span class="st">${badge(st)}</span></button>`}).join('');
+ $('pm').hidden=PL.length<=shownP;
+ const t=$('mq').value.trim().toLowerCase(),id=/^(sr2-)?0*(\d+)$/.exec(t),k=$('mk').value,a=$('ma').value,m=$('ms').value;
+ ML=rows.filter(r=>(k?r.k===k:!skip.has(r.k)||t)&&(!a||r.a.includes(+a))&&(!m||r.st===m)&&(!t||(id&&r.id===+id[2])||r.low.includes(t)));
+ $('mn').textContent=ML.length?`${nf(ML.length)} ${ML.length===1?'model':'models'}`:'Nothing found. Try a shorter word.';
+ $('ml').innerHTML=ML.slice(0,shownM).map(r=>`<tr><td class="num">${sr(r.id)}</td><td><button data-m="${r.id}">${esc(r.n)}</button></td><td class="hide">${KIND[r.k]}</td><td class="r hide">${r.s.length?r.s.map(nf).join(' × '):''}</td><td class="r hide">${nf(r.u)}</td><td><span class="st">${badge(r.st)}</span></td></tr>`).join('');
+ $('mm').hidden=ML.length<=shownM;
+ const cl=Object.entries(C).sort((x,y)=>(y[1].issue||0)-(x[1].issue||0)||parseInt(x[0])-parseInt(y[0])||x[0].localeCompare(y[0])),others=cl.filter(x=>x[1].issue).length;
+ $('cn').textContent=`${nf(cl.length)} plans or models are held right now, ${nf(others)} of them claimed through GitHub.`;
+ $('cl').innerHTML=cl.map(([k,v])=>`<tr><td><button ${P[k]?`data-p="${esc(k)}"`:`data-m="${+k.slice(4)}"`}>${esc(P[k]?P[k].name:k+' '+(byId.get(+k.slice(4))?.n||''))}</button></td><td>${v.issue?`<a href="https://github.com/${REPO}/issues/${+v.issue}">${esc(v.by)}</a>`:esc(v.by)}</td><td class="hide num">${esc(v.since)}</td><td><span class="st">${badge(P[k]?planStatus(k):modelStatus(+k.slice(4)))}</span></td></tr>`).join('');
+}
+$('pm').onclick=()=>{shownP+=96;lists()};$('mm').onclick=()=>{shownM+=300;lists()};
+let tm;for(const i of['pq','mq'])$(i).oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>lists(1),140)};for(const i of['pg','ps','mk','ma','ms'])$(i).onchange=()=>lists(1);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-p],[data-m]');if(b)location.hash=b.dataset.p?'plan/'+b.dataset.p:'model/'+b.dataset.m});
+const val=v=>v==null||v===''?'':Array.isArray(v)?v.map(x=>typeof x==='object'?val(x):esc(x)).join(v.every(x=>typeof x==='number')?' × ':'<br>'):typeof v==='object'?Object.entries(v).map(([k,x])=>`${esc(k.replace(/_/g,' '))}: ${val(x)}`).join('<br>'):String(v).split(/(https?:\/\/[^\s"'<>]*[^\s"'<>.,;:)])/).map((x,i)=>i%2?`<a href="${esc(x)}" rel="noopener nofollow">${esc(x)}</a>`:esc(x)).join('');
+const dl=o=>'<dl>'+Object.entries(o).filter(([,v])=>v!=null&&v!==''&&!(Array.isArray(v)&&!v.length)).map(([k,v])=>`<dt>${esc(k.replace(/_/g,' '))}</dt><dd>${val(v)}</dd>`).join('')+'</dl>';
+const sec=(t,h)=>h?`<section><h3>${t}</h3>${h}</section>`:'',arr=x=>Array.isArray(x)?x:x&&typeof x==='object'?Object.values(x):x?[x]:[];
+const items=(L,t)=>arr(L).map((x,i)=>typeof x==='object'?`<details><summary>${esc(x[t]||x.id||x.name||x.what||x.question||x.part||'Item '+(i+1))}</summary>${dl(Object.fromEntries(Object.entries(x).filter(([k])=>k!==t)))}</details>`:`<p>${esc(x)}</p>`).join('');
+function claimBox(k,st,h){
+ if(st==='finished')return'';
+ if(h)return`<p>Held by ${h.issue?`<a href="https://github.com/${REPO}/issues/${+h.issue}">${esc(h.by)}</a>`:esc(h.by)} since ${esc(h.since)}.</p>`;
+ return`<div class="acts"><a class="b main" href="${esc(claimUrl(k))}" target="_blank" rel="noopener">Claim this</a></div>`}
+function openPlan(k){
+ const p=P[k];if(!p)return close();const st=planStatus(k),h=C[k],s=S[k]||{},V={original:'In the game',first:'Earlier remake',latest:st==='older'?'Earlier remake':'Now'};let pics='';
+ if(s.folder&&s.pictures)pics+=s.pictures.map(x=>`<figure><img src="${esc(s.folder+'/'+x)}" alt="" loading="lazy"><figcaption>Now</figcaption></figure>`).join('');
+ for(const v of p.pics||[]){pics+='</div><div class="pics">';for(const x of['original','first','latest'])if(v[x])pics+=`<figure><img src="${esc(v[x])}" alt="${esc(V[x])}, ${esc(v.view)}" loading="lazy"><figcaption>${V[x]}, ${esc(v.view)}</figcaption></figure>`}
+ if(p.pic&&!p.pics?.some(v=>v.original))pics+=`<figure class="one"><img src="${esc(p.pic)}" alt="The original in the game"><figcaption>In the game</figcaption></figure>`;
+ $('dt').textContent=p.name;$('ds').innerHTML=badge(st)+' · '+esc(groupName(k.split('/')[0]));
+ $('dbody').innerHTML=`${s.note?`<div class="note">${st==='older'?'':'Open: '}${esc(s.note)}</div>`:''}${p.text?`<p>${esc(p.text)}</p>`:''}${p.added?'<p class="soft">Added by us. It is not one of the game’s own models.</p>':''}${claimBox(k,st,h)}<div class="pics">${pics}</div>
+ ${p.tris?`<p class="soft num">Triangles from near to far: ${p.tris.map(nf).join(', ')}${p.lods?`. Limit in the plan: ${p.lods.map(x=>typeof x==='number'?nf(x):esc(x)).join(', ')}`:''}</p>`:''}
+ ${sec('Models it covers',p.models.length?`<div class="chips">${p.models.map(m=>`<button data-m="${m}" title="${esc(byId.get(m)?.n)}">${sr(m)}</button>`).join('')}</div>`:p.added?'':'<p class="soft">Not matched to a number in the list yet.</p>')}<div id="full">${p.plan==='none'?'':'<p class="soft">Loading the plan…</p>'}</div>`;
+ show();if(p.plan!=='none')json(`plans/${k}.json`).then(d=>{if(location.hash.slice(1)!=='plan/'+k)return;const o=d.original||{},c=d.counterpart||{};
+  $('full').innerHTML=(p.plan==='draft'?'<div class="note">Draft. Measured and researched, but written before the newest rules. Correct it before building.</div>':'')+sec('The original',dl({'size in mm':o.size_mm,features:o.features,places:o.places}))+sec('The real object',typeof c==='object'?dl(c):`<p>${esc(c)}</p>`)+
+  sec('Measurements',arr(d.dimensions).length?'<div class="scroll"><table><tbody>'+arr(d.dimensions).map(x=>typeof x==='object'?`<tr><td>${esc(x.what)}</td><td class="r">${val(x.mm)}</td><td class="soft hide">${val(x.from)}</td></tr>`:`<tr><td>${esc(x)}</td></tr>`).join('')+'</tbody></table></div>':'')+
+  sec('Parts',items(d.parts,'id'))+sec('Screws and joints',items(d.fasteners,'what'))+sec('Labels and signs',items(d.marks,'what'))+sec('Materials and wear',items(d.materials,'name'))+sec('Decisions',items(d.decisions,'question'))+sec('Still open',items(d.open,'what'))+
+  sec('Reference photos',Object.entries(d.photo_sources||{}).length?'<p class="soft">Linked only. They belong to their owners.</p><ul>'+Object.entries(d.photo_sources).map(([i,x])=>`<li>${/^https?:\/\//.test(x.source)?`<a href="${esc(x.source)}" rel="noopener nofollow">${esc(x.object||i)}</a>`:esc(x.object||i)} <span class="soft">${esc(i)}</span></li>`).join('')+'</ul>':'')+`<div class="acts"><a class="b" href="plans/${esc(k)}.json" download>Download the plan</a></div>`}).catch(()=>{$('full').innerHTML='<p>The plan could not be loaded. Check your connection and open it again.</p>'});
+}
+function openModel(id){
+ const r=byId.get(id);if(!r)return close();const ks=byModel.get(id)||[],k=sr(id),h=holder(k,id),s=S[k]||{};$('dt').textContent=r.n;$('ds').innerHTML=badge(r.st)+' · '+k;
+ $('dbody').innerHTML=(s.note?`<div class="note">Open: ${esc(s.note)}</div>`:'')+(skip.has(r.k)?'<p>Not counted: this is '+(r.k==='far'?'a coarse copy shown from far away.':'an invisible helper.')+'</p>':ks.length?'':claimBox(k,r.st,h))+
+ (s.folder?`<div class="pics">${(s.pictures||[]).map(x=>`<figure><img src="${esc(s.folder+'/'+x)}" alt="" loading="lazy"></figure>`).join('')}</div>`:'')+
+ (ks.length?`<section><h3>${ks.length>1?'Plans for it':'Plan for it'}</h3><div class="grid">${ks.map(q=>`<button class="card" data-p="${esc(q)}">${P[q].pic?`<span class="im"><img src="${esc(P[q].pic)}" alt="" loading="lazy"></span>`:''}<b>${esc(P[q].name)}</b><span class="st">${badge(planStatus(q))}</span></button>`).join('')}</div></section>`:'')+
+ sec('About it',dl({kind:KIND[r.k],'size in mm':r.s,triangles:r.t?nf(r.t):'','placed in the game':nf(r.u)+(r.u===1?' time':' times')+(r.o?', only online':''),'parts of the map':r.a.map(a=>M.areas[a]).join(', '),'also called':r.x.join(', ')}));show()}
+const show=()=>{$('dbody').parentElement.open||$('dlg').showModal();$('dlg').scrollTop=0},close=()=>$('dlg').open&&$('dlg').close();
+let tab='plans';$('dx').onclick=()=>$('dlg').close();$('dlg').onclose=()=>{if(/^#(plan|model)\//.test(location.hash))history.replaceState(null,'','#'+tab)};$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+function route(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('plan/'))return openPlan(h.slice(5));if(h.startsWith('model/'))return openModel(+h.slice(6));close();if(['plans','models','kinds','claims','join'].includes(h))tab=h;for(const t of['plans','models','kinds','claims','join'])$('v-'+t).hidden=t!==tab;document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
+addEventListener('hashchange',route);let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(drawWall,150)});
+$('copy').onclick=async()=>{const p=$('prompt');try{await navigator.clipboard.writeText(p.textContent);$('copy').textContent='Copied'}catch{getSelection().selectAllChildren(p);$('copy').textContent='Selected, press Ctrl+C'}setTimeout(()=>$('copy').textContent='Copy',2500)};
+fetch('prompt.txt').then(r=>r.text()).then(t=>$('prompt').textContent=t.trim());
+(async()=>{try{
+ [M,P]=await Promise.all([json('data/models.json'),json('data/plans.json')]);skip=new Set(M.not_counted);
+ rows=M.models.map(r=>({id:r[0],n:r[1],k:M.kinds[r[2]],a:r[3],s:r[4],t:r[5],u:r[6],o:r[7],x:r[8],low:(r[1]+' '+r[8].join(' ')).toLowerCase()}));for(const r of rows)byId.set(r.id,r);
+ for(const[k,p]of Object.entries(P))for(const m of p.models)byModel.has(m)?byModel.get(m).push(k):byModel.set(m,[k]);
+ const opt=(v,t)=>`<option value="${esc(v)}">${esc(t)}</option>`,so=opt('','Any status')+ORDER.map(s=>opt(s,ST[s][0])).join('');$('ps').innerHTML=$('ms').innerHTML=so;$('mk').innerHTML=opt('','Any kind')+M.kinds.map(k=>opt(k,KIND[k])).join('');$('ma').innerHTML=opt('','Anywhere')+M.areas.map((a,i)=>[a,i]).filter(a=>!a[0].endsWith('_al')).map(([a,i])=>opt(i,a)).join('');
+ $('pg').innerHTML=opt('','All places')+[...new Set(Object.keys(P).map(k=>k.split('/')[0]))].sort((a,b)=>parseInt(a)-parseInt(b)).map(g=>opt(g,g.split('-')[0]+'  '+groupName(g))).join('');
+ await refresh();route();setInterval(()=>document.hidden||refresh(),12e4)
+}catch(e){console.error(e);$('cnt').textContent='The list could not be loaded. Reload the page to try again.';$('pct').textContent='–';route()}})();
+</script>
+</body>
+</html>

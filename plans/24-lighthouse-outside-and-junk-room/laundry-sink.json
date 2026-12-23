@@ -1,0 +1,729 @@
+{
+ "object": "Free standing square laundry sink with deck tap, four tapered legs and two rusty pipes behind (PICribLh_JunkSinkA01)",
+ "slug": "laundry-sink",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   622,
+   1216,
+   661
+  ],
+  "features": [
+   "Deep square bowl, wider at the top, with a wide flat rim and a step low on the outside",
+   "Four tapered legs, each cut in a soft curve at the top",
+   "Flat tap block on the rear rim with two thin lever handles and a tall bent spout over the bowl",
+   "One straight thin supply pipe behind and one thicker drain pipe with two bends, both reaching the floor",
+   "Dark drain opening in the bowl floor",
+   "Dirty cream colour with brown cloudy stains, dark rusted metal"
+  ],
+  "places": [
+   "1 copies in sr2_intpicriblighthouse, world position x, height, z in metres: object 76 at 1559.3, 10.7, -1258.1; standing on the lower floor, world height 10.1 m"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Single moulded utility tub on four tapered steel legs, type 19F of 20 x 24 inches, with a three hole deck tap",
+  "why": "The utility tub has the same square flared bowl, rear tap deck with three holes, four tapered legs and drain near the rear; the deck tap has the same flat block and high bent spout.",
+  "sources": [
+   "https://www.mustee.com/catalog/19f-20-utilatub-thermoplastic-laundry-tub",
+   "https://www.finehomebuilding.com/2009/10/15/old-time-utility-sink",
+   "https://commons.wikimedia.org/wiki/Category:Sinks"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://www.mustee.com/catalog/19f-20-utilatub-thermoplastic-laundry-tub for sizes and joints",
+   "note": "A one bowl laundry tub on four tapered legs is a common household and workshop form; the first year of the shown catalog model was not found, so its general build and leg joints are used without a model name."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole sink, width x height x depth",
+   "mm": [
+    622,
+    1216,
+    661
+   ],
+   "from": "measured on the original mesh, PICribLh_JunkSinkA01; foot of the legs is zero"
+  },
+  {
+   "what": "one leg, length x width x depth",
+   "mm": [
+    526,
+    69,
+    68
+   ],
+   "from": "measured on the original mesh, four separate leg pieces"
+  },
+  {
+   "what": "tap block, width x depth x height",
+   "mm": [
+    238,
+    68,
+    25
+   ],
+   "from": "measured on the original mesh, separate piece 238 x 68 x 25"
+  },
+  {
+   "what": "lever handle, length x width x thickness",
+   "mm": [
+    95,
+    64,
+    13
+   ],
+   "from": "measured on the original mesh, two separate pieces, slanted boxes"
+  },
+  {
+   "what": "supply pipe with spout, height x reach x thickness",
+   "mm": [
+    1206,
+    327,
+    25
+   ],
+   "from": "measured on the original mesh, separate piece"
+  },
+  {
+   "what": "drain pipe, height x reach x thickness",
+   "mm": [
+    688,
+    271,
+    68
+   ],
+   "from": "measured on the original mesh, separate piece, box with both bends"
+  },
+  {
+   "what": "rim height above the floor",
+   "mm": [
+    1080
+   ],
+   "from": "scaled from original/PICribLh_JunkSinkA01/px.png against 1216"
+  },
+  {
+   "what": "real tub, width x depth x height",
+   "mm": [
+    508,
+    610,
+    864
+   ],
+   "from": "mustee.com 19F page, 20 x 24 x 34 in"
+  },
+  {
+   "what": "bowl depth inside",
+   "mm": [
+    455
+   ],
+   "from": "scaled from 365 (14 3/8 in, mustee.com) with the ratio 1080 to 864"
+  }
+ ],
+ "views": {
+  "front": [
+   "g24-si-q",
+   "g24-si-old"
+  ],
+  "back": {
+   "none": "No photo of the rear of a free standing laundry tub was found",
+   "tried": [
+    "mustee.com 19F page and its drawing",
+    "library.py find sink",
+    "Wikimedia Commons Category:Sinks",
+    "finehomebuilding.com old utility sink page"
+   ],
+   "instead": "Rear follows the drawing g24-si-side and the original picture: straight bowl wall with 3 degrees slope, step line, two leg pockets, the supply pipe on the middle line and the drain pipe beside it with two wall clips"
+  },
+  "side": [
+   "g24-si-side",
+   "g24-si-old2"
+  ],
+  "top": [
+   "g24-si-top",
+   "g24-si-old4"
+  ],
+  "underside": [
+   "g24-si-legs",
+   "g24-si-drain"
+  ]
+ },
+ "parts": [
+  {
+   "id": "bowl",
+   "shape": "One piece moulded bowl with 5 wall, 3 degrees side slope, 34 radius inner corners, flat rim 40 wide rolled down 30, outer step 12 at two thirds depth, bottom falling 8 to the drain",
+   "size_mm": [
+    622,
+    500,
+    640
+   ],
+   "joins": "Four pockets under the bottom corners take the legs",
+   "photos": [
+    "g24-si-q",
+    "g24-si-top",
+    "g24-si-drain"
+   ],
+   "material": "stained sink plastic",
+   "details": [
+    "rolled rim",
+    "tap deck with three holes",
+    "outer step",
+    "corner pockets",
+    "ribs under the bottom"
+   ]
+  },
+  {
+   "id": "drain-outlet",
+   "shape": "Moulded outlet 90 wide with a three spoke strainer, thread rings and slip nut below the bowl",
+   "size_mm": [
+    90,
+    70,
+    90
+   ],
+   "joins": "Moulded into the bowl floor, slip nut takes the pipe",
+   "photos": [
+    "g24-si-drain",
+    "g24-si-top"
+   ],
+   "material": "stained sink plastic",
+   "details": [
+    "three spokes",
+    "thread rings",
+    "hair and rust in the strainer",
+    "slip nut with ribs"
+   ]
+  },
+  {
+   "id": "legs",
+   "shape": "Four tapered pressed steel legs, L shaped in section, 69 wide at the top and 30 at the foot, 526 long, curved cut at the upper edge, turned foot tab with levelling screw",
+   "size_mm": [
+    69,
+    526,
+    68
+   ],
+   "joins": "Pushed in the corner pockets with a snap tab and one screw",
+   "photos": [
+    "g24-si-legs",
+    "g24-si-q"
+   ],
+   "material": "chalky sink leg paint",
+   "details": [
+    "folded edge",
+    "snap tab hole",
+    "levelling screw",
+    "one leg bent in by 9",
+    "rusted foot tab"
+   ]
+  },
+  {
+   "id": "tap-block",
+   "shape": "Cast tap block 238 long and 68 deep with sloped sides, two valve towers and middle socket for the spout",
+   "size_mm": [
+    238,
+    45,
+    68
+   ],
+   "joins": "Two threaded shanks through the deck with lock nuts",
+   "photos": [
+    "g24-si-faucet"
+   ],
+   "material": "rusted tap metal",
+   "details": [
+    "sloped sides",
+    "valve towers",
+    "packing nuts",
+    "plating left in the corners"
+   ]
+  },
+  {
+   "id": "levers",
+   "shape": "Two flat lever handles 95 long that rise to the outside, one half open as in the original",
+   "size_mm": [
+    95,
+    13,
+    30
+   ],
+   "joins": "Square shaft with a screw on each tower",
+   "photos": [
+    "g24-g3-scrub-faucet",
+    "g24-si-faucet"
+   ],
+   "material": "rusted tap metal",
+   "details": [
+    "rounded lever tips",
+    "handle screws",
+    "one lever bent down 4"
+   ]
+  },
+  {
+   "id": "spout",
+   "shape": "Round tube 25 wide, up 130, bent over with 45 radius and 270 long with a short turned down end and aerator thread",
+   "size_mm": [
+    25,
+    190,
+    300
+   ],
+   "joins": "Swivel nut on the block middle",
+   "photos": [
+    "g24-si-faucet"
+   ],
+   "material": "rusted tap metal",
+   "details": [
+    "swivel nut",
+    "thread at the end",
+    "lime drop",
+    "flat spot on the bend"
+   ]
+  },
+  {
+   "id": "supply-pipe",
+   "shape": "Straight pipe 25 wide from the floor up to the tap block on the middle line, one coupling and one stop valve",
+   "size_mm": [
+    25,
+    1040,
+    25
+   ],
+   "joins": "Threaded coupling under the block, floor collar at the foot",
+   "photos": [
+    "g24-si-old2",
+    "g24-si-old"
+   ],
+   "material": "rusted sink pipe",
+   "details": [
+    "coupling with wrench marks",
+    "stop valve with round handle",
+    "floor collar",
+    "drip line"
+   ]
+  },
+  {
+   "id": "drain-pipe",
+   "shape": "Pipe 48 wide from the outlet down 90, level 230 to the rear, then down to the floor, bends with cast elbow collars and a clean out plug",
+   "size_mm": [
+    68,
+    688,
+    271
+   ],
+   "joins": "Slip nut at the bowl, floor collar at the foot",
+   "photos": [
+    "g24-si-old2",
+    "g24-si-drain"
+   ],
+   "material": "rusted sink pipe",
+   "details": [
+    "two cast elbows",
+    "clean out plug",
+    "seep crust at one joint",
+    "floor collar"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "leg-screws",
+   "type": "hexagon washer head screw",
+   "head": "hexagon 8",
+   "drive": "wrench",
+   "finish": "zinc, rusted",
+   "size_mm": [
+    4.8,
+    16
+   ],
+   "count": 4,
+   "where": "one in each corner pocket",
+   "photos": [
+    "g24-si-legs"
+   ]
+  },
+  {
+   "id": "foot-screws",
+   "type": "levelling screw",
+   "head": "hexagon 10",
+   "drive": "wrench",
+   "finish": "rusted",
+   "size_mm": [
+    8,
+    38
+   ],
+   "count": 4,
+   "where": "one in each foot tab",
+   "photos": [
+    "g24-si-side"
+   ]
+  },
+  {
+   "id": "tap-nuts",
+   "type": "lock nut",
+   "head": "hexagon 27",
+   "drive": "wrench",
+   "finish": "rusted",
+   "size_mm": [
+    21,
+    6
+   ],
+   "count": 2,
+   "where": "below the tap deck",
+   "photos": [
+    "g24-si-faucet"
+   ]
+  },
+  {
+   "id": "lever-screws",
+   "type": "round head screw",
+   "head": "round 6",
+   "drive": "slot",
+   "finish": "rusted",
+   "size_mm": [
+    4,
+    12
+   ],
+   "count": 2,
+   "where": "middle of the levers",
+   "photos": [
+    "g24-si-faucet"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "spout",
+   "travel": "swings 120 degrees over the bowl",
+   "gap_mm": 4
+  },
+  {
+   "part": "levers",
+   "travel": "turn 90 degrees each",
+   "gap_mm": 2
+  },
+  {
+   "part": "stop valve handle",
+   "travel": "turns three circles",
+   "gap_mm": 2
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [
+  {
+   "part": "spout end",
+   "standard": "aerator thread 15/16 inch, 23.8 mm outside",
+   "depth_mm": 10
+  }
+ ],
+ "marks": [
+  {
+   "id": "tap-letters",
+   "text": "H  C",
+   "symbol": "single capitals",
+   "source": "usual hot and cold letters as on the coloured rings of the photographed tap",
+   "size_mm": "letters 6 high",
+   "place": "top of each valve tower",
+   "sits": "cast, sunk .5, dirt filled",
+   "brand": "none",
+   "brand_file": "none",
+   "brand_texture": "none"
+  }
+ ],
+ "materials": [
+  {
+   "name": "stained sink plastic",
+   "scan": [
+    "Plastic013A",
+    "SurfaceImperfections013",
+    "Smear005"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    184,
+    178,
+    152
+   ],
+   "roughness": [
+    0.32,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "brown clouds",
+     "where": "whole outside, denser low",
+     "how": "138,122,88 soft"
+    },
+    {
+     "what": "rust trail",
+     "where": "below spout and round drain",
+     "how": "134,84,46, 20 to 60 wide"
+    },
+    {
+     "what": "scum ring",
+     "where": "90 below the rim inside",
+     "how": "112,106,86"
+    },
+    {
+     "what": "scratches",
+     "where": "bowl floor",
+     "how": "matte, 200,194,174"
+    }
+   ],
+   "uv": "Bowl unfolded on 1024 at 800 px per metre, seams on outer corners"
+  },
+  {
+   "name": "chalky sink leg paint",
+   "scan": [
+    "PaintedMetal010",
+    "Rust003",
+    "Metal041A"
+   ],
+   "finish": "textured",
+   "rgb": [
+    172,
+    164,
+    136
+   ],
+   "roughness": [
+    0.42,
+    0.86
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "foot tab and screw holes",
+     "how": "104,62,36"
+    },
+    {
+     "what": "chips",
+     "where": "fold edge",
+     "how": "primer grey 104,104,100"
+    },
+    {
+     "what": "floor dirt",
+     "where": "lowest 60",
+     "how": "92,80,62"
+    }
+   ],
+   "uv": "Leg strip at 1024 px per metre"
+  },
+  {
+   "name": "rusted tap metal",
+   "scan": [
+    "Metal009",
+    "Rust003",
+    "Metal049B"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    84,
+    66,
+    54
+   ],
+   "roughness": [
+    0.34,
+    0.84
+   ],
+   "wear": [
+    {
+     "what": "brown rust",
+     "where": "block and spout top",
+     "how": "96,60,40"
+    },
+    {
+     "what": "left plating",
+     "where": "under the bend and block corners",
+     "how": "150,148,142 pitted"
+    },
+    {
+     "what": "lime",
+     "where": "nuts and spout end",
+     "how": "196,192,178 crust .5 high"
+    }
+   ],
+   "uv": "Tap on a 512 sheet at 2200 px per metre"
+  },
+  {
+   "name": "rusted sink pipe",
+   "scan": [
+    "rusty_metal_02",
+    "Rust005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    66,
+    50,
+    42
+   ],
+   "roughness": [
+    0.62,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "scale",
+     "where": "lower 200 and elbows",
+     "how": "raised 1, 92,56,36"
+    },
+    {
+     "what": "old cream paint",
+     "where": "upper supply pipe",
+     "how": "168,160,134 flakes"
+    },
+    {
+     "what": "seep crust",
+     "where": "one joint",
+     "how": "186,178,158 and green tint"
+    }
+   ],
+   "uv": "Pipe strip at 1024 px per metre"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "stained sink plastic",
+   "chalky sink leg paint",
+   "rusted tap metal",
+   "rusted sink pipe"
+  ],
+  "labels and print": [
+   "levers"
+  ],
+  "seams and panel gaps": [
+   "bowl",
+   "legs",
+   "drain-pipe"
+  ],
+  "vents and grilles": [
+   "drain-outlet"
+  ],
+  "hinges and latches": [
+   "levers",
+   "spout"
+  ],
+  "feet and casters": [
+   "legs"
+  ],
+  "cables and strain relief": {
+   "absent": "no electric part belongs to a sink"
+  },
+  "welds": [
+   "drain-pipe"
+  ],
+  "screens and lights": {
+   "absent": "nothing lit on the original sink"
+  },
+  "back": [
+   "supply-pipe",
+   "drain-pipe",
+   "bowl"
+  ],
+  "underside": [
+   "bowl",
+   "drain-outlet",
+   "legs"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 11400,
+   "keeps": "bowl 2300, outlet 1100, legs 1600, tap with levers and spout 3700, pipes with valve 2700"
+  },
+  {
+   "triangles": 3700,
+   "keeps": "levers and nuts plain, pipes 8 sides, legs as folded sheet"
+  },
+  {
+   "triangles": 900,
+   "keeps": "bowl with rim and step, tap as four bodies, pipes 6 sides"
+  },
+  {
+   "triangles": 150,
+   "keeps": "open box, four bars, two pipes and spout"
+  }
+ ],
+ "steps": [
+  "Load the original sink as a guide with leg feet at zero",
+  "Build bowl with wall thickness, rim, tap deck, step and bottom slope",
+  "Build the four tapered legs, bend one by 9 and set the foot tabs on the floor",
+  "Build tap block, towers, levers and spout on the original centres",
+  "Run supply and drain pipes along the original paths with couplings, elbows, valve and collars",
+  "Unwrap, bake, paint clouds, rust trail, ring and pipe scale",
+  "Make the four levels and compare with the original pictures"
+ ],
+ "proof": [
+  "Front beside the original and g24-si-q",
+  "Tap close beside g24-si-faucet",
+  "Bowl from above beside g24-si-top",
+  "Underside with legs and drain beside g24-si-legs",
+  "Rear with both pipes beside the original",
+  "Four levels in clay"
+ ],
+ "reuse": [
+  "pipe strip and floor collars can serve the shell group"
+ ],
+ "decisions": [
+  {
+   "question": "Levers or round knobs?",
+   "chosen": "Flat levers as in the original",
+   "why": "The photographed tap has round grips on the same block; levers for this block are common, see g24-g3-scrub-faucet"
+  },
+  {
+   "question": "Rim height of 1080",
+   "chosen": "Keep all original measures",
+   "why": "SR2 leads; the real tub stands 864 high"
+  },
+  {
+   "question": "Brand on the sink",
+   "chosen": "No mark is placed",
+   "why": "No game maker for sinks in library.py brand sink; a blank bowl is normal"
+  },
+  {
+   "question": "Leg colour",
+   "chosen": "Dirty cream like the bowl",
+   "why": "Original shows bowl and legs in one colour"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g24-si-q": {
+   "object": "laundry sink",
+   "source": "https://mustee.com/catalog/19f-20-utilatub-thermoplastic-laundry-tub",
+   "license": "unstated, reference use only"
+  },
+  "g24-si-old": {
+   "object": "laundry sink",
+   "source": "https://www.beneathmyheart.net/?p=22724",
+   "license": "unstated, reference use only"
+  },
+  "g24-si-side": {
+   "object": "laundry sink",
+   "source": "https://mustee.com/catalog/19f-20-utilatub-thermoplastic-laundry-tub",
+   "license": "unstated, reference use only"
+  },
+  "g24-si-old2": {
+   "object": "laundry sink",
+   "source": "https://www.beneathmyheart.net/?p=22724",
+   "license": "unstated, reference use only"
+  },
+  "g24-si-top": {
+   "object": "laundry sink",
+   "source": "https://mustee.com/catalog/19f-20-utilatub-thermoplastic-laundry-tub",
+   "license": "unstated, reference use only"
+  },
+  "g24-si-old4": {
+   "object": "laundry sink",
+   "source": "https://www.beneathmyheart.net/?p=22724",
+   "license": "unstated, reference use only"
+  },
+  "g24-si-legs": {
+   "object": "laundry sink",
+   "source": "https://mustee.com/catalog/19f-20-utilatub-thermoplastic-laundry-tub",
+   "license": "unstated, reference use only"
+  },
+  "g24-si-drain": {
+   "object": "laundry sink",
+   "source": "https://mustee.com/catalog/19f-20-utilatub-thermoplastic-laundry-tub",
+   "license": "unstated, reference use only"
+  },
+  "g24-si-faucet": {
+   "object": "laundry sink",
+   "source": "https://mustee.com/catalog/19f-20-utilatub-thermoplastic-laundry-tub",
+   "license": "unstated, reference use only"
+  }
+ }
+}

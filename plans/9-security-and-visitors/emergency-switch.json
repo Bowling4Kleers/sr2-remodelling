@@ -1,0 +1,668 @@
+{
+ "object": "Wall panel with four meters",
+ "slug": "emergency-switch",
+ "file": "none, no remake exists yet",
+ "original": {
+  "size_mm": [
+   440,
+   150,
+   652
+  ],
+  "features": [
+   "blue-grey steel wall panel with a double edge line",
+   "large eight-sided meter housing in the upper field",
+   "sloped housing with three smaller meters below it and a dark recess strip under them",
+   "dark arc scale with yellow numbers and red needle",
+   "second panel 1200 is the same case with two closed fields"
+  ],
+  "places": [
+   "2 meshes in sr2_intsrmisprison: one with meters, one closed"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake exists; four times the same 64 pixel dial, back side repeats the front fields, housings have no screws or gaps"
+  ],
+  "keep": [
+   "place, turn and outer size of every copy in the game"
+  ]
+ },
+ "counterpart": {
+  "variant": "Weston round switchboard ammeters of the early 20th century in a General Electric style steel panel of about 1940",
+  "why": "The round Weston meter has the same arc window over a plain lower half with a center adjuster as the game dial. The painted steel box follows the General Electric control panel of about 1940 in the Ingenium collection.",
+  "sources": [
+   "Ingenium 1968.0858.001: Weston ammeter, front and back with scale",
+   "Ingenium 1969.0160 and 1969.0161: Weston panel ammeters",
+   "Ingenium 1985.0345.001: round meter from the side",
+   "Ingenium 1987.2157.001: GE control panel, about 1940",
+   "game meshes 1200 and 1202"
+  ],
+  "period": {
+   "introduced": "by 1927",
+   "source": "https://collection.ingenium.ca/en/id/1968.0858.001 (museum record of the Weston ammeter, dated about 1915 to 1927)",
+   "note": "The museum dates the round Weston ammeter to about 1915 to 1927 and the similar 1969.0161 to 1901. The steel panel form follows the General Electric panel of about 1940 in the same museum."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "panel",
+   "mm": [
+    440.0,
+    72.0,
+    652.0
+   ],
+   "note": "440 wide, 72 deep, 652 high",
+   "from": "game mesh"
+  },
+  {
+   "what": "whole depth",
+   "mm": 150,
+   "from": "game mesh 1202"
+  },
+  {
+   "what": "big meter housing",
+   "mm": [
+    256.0,
+    77.0
+   ],
+   "note": "256 from corner to corner, one corner up, 77 deep",
+   "from": "game mesh"
+  },
+  {
+   "what": "lower housing",
+   "mm": [
+    398.0,
+    57.0,
+    229.0
+   ],
+   "note": "398 wide, 57 deep, 229 high",
+   "from": "game mesh"
+  },
+  {
+   "what": "big dial",
+   "mm": 198.0,
+   "note": "about 198",
+   "from": "read from the front picture of the game mesh"
+  },
+  {
+   "what": "small dials",
+   "mm": [
+    118.0,
+    130.0
+   ],
+   "note": "about 118 each, 130 apart",
+   "from": "read from the front picture of the game mesh"
+  },
+  {
+   "what": "meter glass gap",
+   "mm": [
+    4.0,
+    8.0
+   ],
+   "note": "needle 4 over the scale, glass 8 over it",
+   "from": "estimate"
+  },
+  {
+   "what": "real meter",
+   "mm": 160.0,
+   "note": "case about 160 across",
+   "from": "read against the scale in the back view photo, about 10 mm exact"
+  }
+ ],
+ "views": {
+  "front": [
+   "g9-meter-front",
+   "g9-meter-fan"
+  ],
+  "back": [
+   "g9-meter-back"
+  ],
+  "side": [
+   "g9-panel-ge",
+   "g9-meter-side"
+  ],
+  "top": [
+   "g9-meter-side"
+  ],
+  "underside": {
+   "none": "No picture shows a wall panel of this kind from below.",
+   "tried": [
+    "vintage industrial analog panel meter instrument panel octagonal bezel large voltmeter three small meters 1930s control cabinet for sale",
+    "Weston antique switchboard ammeter voltmeter round black dial panel meter front and back photos",
+    "1940s electrical control panel gray enclosure three meters in a row large round meter above instrument panel vintage 1stdibs OR museum back view",
+    "vintage lighthouse OR ship switchboard instrument panel meters gray painted steel box side bottom view for sale"
+   ],
+   "instead": "Lower edge folded 20 back like the visible side of the GE panel, two knockouts 22 across, one with a cable gland; below the lower housing its sloped sheet with the dark recess."
+  }
+ },
+ "parts": [
+  {
+   "id": "case",
+   "shape": "Steel wall case 1.5 thick with rounded 4 edges, a groove 3 wide all round 18 behind the front.",
+   "size_mm": [
+    440,
+    72,
+    652
+   ],
+   "joins": "hangs on two wall screws",
+   "photos": [
+    "g9-panel-ge"
+   ],
+   "material": "Blue-grey enamel",
+   "details": [
+    "groove as the black line of the original",
+    "corner welds ground flat"
+   ]
+  },
+  {
+   "id": "fields",
+   "shape": "Two sheet fields with a 2 gap, upper 390 x 280, lower 390 x 255, set in 1.",
+   "size_mm": [
+    390,
+    2,
+    280
+   ],
+   "joins": "screwed in the case at four corners",
+   "photos": [
+    "g9-panel-ge"
+   ],
+   "material": "Blue-grey enamel",
+   "details": [
+    "closed version 1200 uses both fields plain",
+    "worn pale spot in the middle as in the game"
+   ]
+  },
+  {
+   "id": "meter-housing",
+   "shape": "Eight-sided steel ring 256 from corner to corner at the wall, one corner pointing up, and narrower at the front, wall 3.",
+   "size_mm": [
+    256,
+    77,
+    256
+   ],
+   "joins": "screwed on the upper field from behind",
+   "photos": [
+    "g9-meter-side",
+    "g9-meter-front"
+   ],
+   "material": "Blue-grey enamel",
+   "details": [
+    "kept eight-sided as the original",
+    "front lip 9 wide"
+   ]
+  },
+  {
+   "id": "big-meter",
+   "shape": "Round dial 198 with a black ring, arc window, lower cast half with adjuster screw and plate.",
+   "size_mm": [
+    210,
+    30,
+    210
+   ],
+   "joins": "seated in the ring, 6 below its lip",
+   "photos": [
+    "g9-meter-front",
+    "g9-meter-scale"
+   ],
+   "material": "Grey cast meter case",
+   "details": [
+    "needle as a real strip with red tip",
+    "two side screws as in the game dial"
+   ]
+  },
+  {
+   "id": "lower-housing",
+   "shape": "Sheet housing with sloped ends and a sloped underside with recess strip 355 x 55.",
+   "size_mm": [
+    398,
+    57,
+    229
+   ],
+   "joins": "screwed to the lower field, 2 gap",
+   "photos": [
+    "g9-panel-ge"
+   ],
+   "material": "Blue-grey enamel",
+   "details": [
+    "recess 12 deep and dark",
+    "upper edge dusty"
+   ]
+  },
+  {
+   "id": "small-meters",
+   "shape": "Three round meters 118 across with the same parts as the big one.",
+   "size_mm": [
+    118,
+    24,
+    118
+   ],
+   "joins": "pushed through the sheet, held from behind",
+   "photos": [
+    "g9-meter-front",
+    "g9-meter-fan"
+   ],
+   "material": "Grey cast meter case",
+   "details": [
+    "needles at three different values"
+   ]
+  },
+  {
+   "id": "dials",
+   "shape": "Flat printed scale plates with arc of numbers, yellow, green and blue zones.",
+   "size_mm": [
+    180,
+    1,
+    90
+   ],
+   "joins": "behind the glass at the upper half",
+   "photos": [
+    "g9-meter-scale"
+   ],
+   "material": "Printed dial",
+   "details": [
+    "print follows the colors of the original"
+   ]
+  },
+  {
+   "id": "glass",
+   "shape": "Four clear windows 2 thick with a rounded edge, cut to the arc window of each meter.",
+   "size_mm": [
+    185,
+    2,
+    95
+   ],
+   "joins": "set in the black ring",
+   "photos": [
+    "g9-meter-scale",
+    "g9-meter-front"
+   ],
+   "material": "Meter glass",
+   "details": [
+    "separate surface with own reflections"
+   ]
+  },
+  {
+   "id": "back-side",
+   "shape": "Closed steel back sheet with the same two framed fields as the front, as in the original.",
+   "size_mm": [
+    440,
+    2,
+    652
+   ],
+   "joins": "folded over the case sides, four screws",
+   "photos": [
+    "g9-panel-ge",
+    "g9-meter-back"
+   ],
+   "material": "Blue-grey enamel",
+   "details": [
+    "meter terminals stay hidden inside and are not modeled",
+    "more dust, no hand marks"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "field-screws",
+   "type": "oval head machine screw",
+   "head": "dome 8 across",
+   "drive": "slotted",
+   "finish": "painted, bright slot",
+   "size_mm": [
+    8,
+    8,
+    2
+   ],
+   "count": 8,
+   "where": "corners of both fields, 14 from the edges",
+   "photos": [
+    "g9-panel-ge"
+   ]
+  },
+  {
+   "id": "meter-screws",
+   "type": "round head screw",
+   "head": "dome 7 across",
+   "drive": "slotted",
+   "finish": "brass, brown",
+   "size_mm": [
+    7,
+    7,
+    3
+   ],
+   "count": 12,
+   "where": "three on every meter flange",
+   "photos": [
+    "g9-meter-front"
+   ]
+  },
+  {
+   "id": "adjusters",
+   "type": "flat zero adjuster",
+   "head": "12 across with a slot",
+   "drive": "slotted",
+   "finish": "nickel",
+   "size_mm": [
+    12,
+    12,
+    2
+   ],
+   "count": 4,
+   "where": "middle of every lower half",
+   "photos": [
+    "g9-meter-scale"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "scale",
+   "text": "0 20 40 60 80",
+   "source": "scale of the photographed Weston ammeter 1968.0858.001",
+   "size_mm": [
+    150,
+    40
+   ],
+   "place": "arc of every dial",
+   "sits": "printed, yellow on dark as in the original"
+  },
+  {
+   "id": "brand",
+   "text": "ULTOR",
+   "source": "own brand in place of the maker name on the case",
+   "size_mm": [
+    60,
+    14
+   ],
+   "place": "lower cast half of each meter",
+   "sits": "raised .5"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Blue-grey enamel",
+   "scan": [
+    "PaintedMetal004",
+    "Scratches003",
+    "Fingerprints006",
+    "SurfaceImperfections013"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.3,
+    0.34,
+    0.37
+   ],
+   "roughness": [
+    0.28,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer frame and meter housing",
+     "how": "bare steel lines 1 to 2 mm"
+    },
+    {
+     "what": "hand marks",
+     "where": "lower housing, front lip",
+     "how": "smooth dark film"
+    },
+    {
+     "what": "chips",
+     "where": "around the screws",
+     "how": "grey primer, a little rust"
+    }
+   ],
+   "uv": "panel front and housings flat at 3 px per mm"
+  },
+  {
+   "name": "Printed dial",
+   "scan": [
+    "Paper001",
+    "SurfaceImperfections016"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.1,
+    0.12,
+    0.15
+   ],
+   "roughness": [
+    0.45,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "edge of the scale",
+     "how": "warm tint"
+    },
+    {
+     "what": "dust",
+     "where": "lower rim",
+     "how": "grey line"
+    },
+    {
+     "what": "fading",
+     "where": "red needle side",
+     "how": "paler print"
+    }
+   ],
+   "uv": "each dial an island at 7 px per mm"
+  },
+  {
+   "name": "Meter glass",
+   "scan": [
+    "Scratches002",
+    "Fingerprints009",
+    "SurfaceImperfections014"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.92,
+    0.94,
+    0.94
+   ],
+   "roughness": [
+    0.03,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "hairlines",
+     "where": "middle",
+     "how": "fine arcs from wiping"
+    },
+    {
+     "what": "finger smears",
+     "where": "lower third",
+     "how": "cloudy"
+    },
+    {
+     "what": "dust",
+     "where": "along the rim",
+     "how": "grey"
+    }
+   ],
+   "uv": "one shared round picture at 6 px per mm"
+  },
+  {
+   "name": "Grey cast meter case",
+   "scan": [
+    "PaintedMetal014",
+    "Metal040",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.26,
+    0.26,
+    0.26
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "edge wear",
+     "where": "rim",
+     "how": "brown metal showing"
+    },
+    {
+     "what": "corrosion dots",
+     "where": "lower half",
+     "how": "light grey spots 1 to 3 mm"
+    },
+    {
+     "what": "dust",
+     "where": "raised letters",
+     "how": "grey"
+    }
+   ],
+   "uv": "case ring and flange at 5 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Blue-grey enamel",
+   "Printed dial",
+   "Meter glass",
+   "Grey cast meter case"
+  ],
+  "labels and print": [
+   "dials",
+   "big-meter"
+  ],
+  "seams and panel gaps": [
+   "case",
+   "fields",
+   "lower-housing"
+  ],
+  "vents and grilles": {
+   "absent": "closed panel without openings"
+  },
+  "hinges and latches": {
+   "absent": "fields are screwed, no hinge"
+  },
+  "feet and casters": {
+   "absent": "hangs on the wall"
+  },
+  "cables and strain relief": {
+   "absent": "closed case hides all wires"
+  },
+  "welds": {
+   "absent": "corner welds are ground flat"
+  },
+  "screens and lights": [
+   "dials",
+   "glass"
+  ],
+  "back": [
+   "back-side"
+  ],
+  "underside": [
+   "lower-housing",
+   "case"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 4600,
+   "keeps": "four needles, rings with 32 sides, recess, screws"
+  },
+  {
+   "triangles": 1700,
+   "keeps": "rings with 20 sides, needles flat"
+  },
+  {
+   "triangles": 520,
+   "keeps": "dials as one picture, housings kept"
+  },
+  {
+   "triangles": 120,
+   "keeps": "case, one octagon, one sloped box"
+  }
+ ],
+ "steps": [
+  "Take the outlines of 1200 and 1202.",
+  "Build the case with groove and two fields.",
+  "Build one meter: ring, cast half, dial, needle, glass, adjuster.",
+  "Scale and place it once large and three times small, turn the needles.",
+  "Build ring housing and sloped housing with recess.",
+  "Close the back with a sheet and its two framed fields.",
+  "Make the closed copy from case and fields only.",
+  "Paint worn edges, hand marks on the lower lip.",
+  "Bake, then check that the numbers can be read at 500 mm."
+ ],
+ "proof": [
+  "Front beside the original",
+  "Big meter at 300 mm",
+  "Three meters with needles",
+  "Side with both housings",
+  "Lower recess from below",
+  "Closed version",
+  "Back side"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Black meters as photographed or grey?",
+   "chosen": "Grey cast plates with a dark arc",
+   "why": "The original shows grey plates; only their build comes from the photographed meters."
+  },
+  {
+   "question": "Is there a switch on it?",
+   "chosen": "No, it stays a panel with meters",
+   "why": "The file is named emergency switch, but no lever or button is modeled or painted."
+  },
+  {
+   "question": "White scales as in the photos or dark as in the game?",
+   "chosen": "Dark with yellow numbers",
+   "why": "The dark dial with red needle is the look of the original."
+  },
+  {
+   "question": "Is the lamp behind the dials lit?",
+   "chosen": "No, dials stay unlit",
+   "why": "The original has no light picture for this object."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g9-meter-front": {
+   "object": "emergency switch",
+   "source": "https://collection.ingenium.ca/en/id/1968.0858.001",
+   "license": "unstated, reference use only"
+  },
+  "g9-meter-fan": {
+   "object": "emergency switch",
+   "source": "https://collection.ingenium.ca/en/id/1974.0511.001",
+   "license": "unstated, reference use only"
+  },
+  "g9-meter-back": {
+   "object": "emergency switch",
+   "source": "https://collection.ingenium.ca/en/id/1968.0858.001",
+   "license": "unstated, reference use only"
+  },
+  "g9-panel-ge": {
+   "object": "emergency switch",
+   "source": "https://collection.ingenium.ca/en/id/1987.2157.001",
+   "license": "unstated, reference use only"
+  },
+  "g9-meter-side": {
+   "object": "emergency switch",
+   "source": "https://collection.ingenium.ca/en/id/1985.0345.001",
+   "license": "unstated, reference use only"
+  },
+  "g9-meter-scale": {
+   "object": "emergency switch",
+   "source": "https://collection.ingenium.ca/en/id/1969.0160.001",
+   "license": "unstated, reference use only"
+  }
+ }
+}

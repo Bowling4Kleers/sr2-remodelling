@@ -1,0 +1,855 @@
+{
+ "object": "Dark metal glass entrance doors in carved frames with transoms",
+ "slug": "lobby-outer-doors",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   3456,
+   3506,
+   327
+  ],
+  "features": [
+   "three equal door units side by side at the lobby front",
+   "each has two dark blue-grey metal leaves with an upper and a lower pane, pale level slat lines behind the glass",
+   "between and beside the leaves broad dark brown fluted and beaded trim",
+   "above the doors one long dark blue transom pane 584 high in a sand coloured stone surround",
+   "opposite, three dark transom panes 590 high over the inner openings"
+  ],
+  "places": [
+   "World position x, height, z in metres. 1 in sr2_intdtmiscourt: object 239 at -613.0, 21.5, -899.5. 9 in sr2_intdtmiscourt_lbby: object 51 at -604.6, 19.7, -944.1; object 52 at -606.4, 19.7, -944.6; object 53 at -594.4, 19.7, -941.2; object 54 at -596.2, 19.7, -941.7; object 55 at -601.5, 19.7, -943.2; object 56 at -599.7, 19.7, -942.7; object 160 at -605.5, 20.1, -944.5; object 161 at -600.6, 20.1, -943.1; object 162 at -595.3, 20.1, -941.6. Main entrance of the lobby at both ends of the hall."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "narrow stile metal entrance doors with middle rail in a trimmed opening with transom",
+  "why": "Sections, pivots, lock, closer, threshold and pulls come from maker sheets of 1961 and 2001 and from photos.",
+  "sources": [
+   "entrance with transoms - https://www.glaztech.com/product-pdfs/kawneer-entrances.pdf (page 1)",
+   "inner side - https://www.kawneer.com/products/doors-and-entrances/190-350-500-standard-entrances/",
+   "cut sections - https://dahp.wa.gov/sites/default/files/AcmeStorefrontsEntrances_1961.pdf#page=6",
+   "pivots - https://absupply.net/pdf/Kawneer_2001_Hardware_List.pdf (page 3)",
+   "floor bar - https://absupply.net/pdf/Kawneer_2001_Hardware_List.pdf (page 15)",
+   "held blind - https://www.selectblinds.com/cdn/shop/files/Installation_Guide_Aluminum.pdf (page 3)"
+  ],
+  "period": {
+   "introduced": 1961,
+   "source": "Acme storefronts and entrances catalogue of 1961, PDF opened: https://dahp.wa.gov/sites/default/files/AcmeStorefrontsEntrances_1961.pdf",
+   "note": "Sections, pulls, closers, pivots and thresholds are shown there; pictures g36-gd-*."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "unit (3456 x 3506 x 327)",
+   "mm": [
+    3456,
+    3506,
+    327
+   ],
+   "from": "mesh L160"
+  },
+  {
+   "what": "leaf (1298 x 2641 x 71)",
+   "mm": [
+    1298,
+    2641,
+    71
+   ],
+   "from": "mesh L51"
+  },
+  {
+   "what": "leaf rails (82 low, middle 1346 to 1457, top 2558)",
+   "mm": [
+    82,
+    1346,
+    1457,
+    2558
+   ],
+   "from": "mesh L51"
+  },
+  {
+   "what": "transom bar (2744 to 2833 high)",
+   "mm": [
+    2744,
+    2833
+   ],
+   "from": "mesh L160"
+  },
+  {
+   "what": "transom pane",
+   "mm": 584,
+   "from": "mesh L160 height"
+  },
+  {
+   "what": "inner transom panes (13829 x 590 over three openings)",
+   "mm": [
+    13829,
+    590
+   ],
+   "from": "mesh C239"
+  },
+  {
+   "what": "leaf gap",
+   "mm": 4,
+   "from": "estimate from g36-gd-section"
+  },
+  {
+   "what": "glass thickness",
+   "mm": 6,
+   "from": "estimate from g36-gd-section"
+  },
+  {
+   "what": "threshold height",
+   "mm": 13,
+   "from": "estimate from g36-dr-threshold"
+  }
+ ],
+ "views": {
+  "front": [
+   "g36-dr-front",
+   "g36-gd-1961"
+  ],
+  "back": [
+   "g36-dr-inside",
+   "g36-gd-inside"
+  ],
+  "side": [
+   "g36-gd-brick",
+   "g36-dr-section"
+  ],
+  "top": [
+   "g36-dr-closer",
+   "g36-gd-hardware"
+  ],
+  "underside": [
+   "g36-dr-threshold"
+  ]
+ },
+ "parts": [
+  {
+   "id": "leaves",
+   "shape": "Six metal leaves of hollow bars: stiles 90 wide, high lower rail, middle rail and top rail, clean corner joints.",
+   "size_mm": [
+    1298,
+    2641,
+    45
+   ],
+   "joins": "on pivots at the outer edge",
+   "photos": [
+    "g36-gd-section",
+    "g36-dr-section"
+   ],
+   "material": "Dark blue-grey door metal",
+   "details": [
+    "hair joints at the corners",
+    "scuffed lower rail"
+   ]
+  },
+  {
+   "id": "panes",
+   "shape": "Two clear dark tinted panes per leaf with square glass stops and black seals.",
+   "size_mm": [
+    1118,
+    1190,
+    6
+   ],
+   "joins": "pressed between stops",
+   "photos": [
+    "g36-dr-section",
+    "g36-gd-section"
+   ],
+   "material": "Clear glass",
+   "details": [
+    "hand prints at 1000 to 1400",
+    "wiping arcs",
+    "dust in the lower corners"
+   ]
+  },
+  {
+   "id": "leaf-blinds",
+   "shape": "Closed slat blind 25 wide slats on the inner side of each pane, lower rail held by two clips.",
+   "size_mm": [
+    1100,
+    1180,
+    28
+   ],
+   "joins": "brackets above, hold clips below",
+   "photos": [
+    "g36-wb-rail",
+    "g36-wb-parts"
+   ],
+   "material": "Grey blind slats",
+   "details": [
+    "two bent slats",
+    "dust lines",
+    "cord ladder"
+   ]
+  },
+  {
+   "id": "pulls-and-bars",
+   "shape": "Bent round bar pull outside and flat push bar inside, both bronze worn bright.",
+   "size_mm": [
+    32,
+    300,
+    60
+   ],
+   "joins": "through bolts in the stile",
+   "photos": [
+    "g36-dr-pull",
+    "g36-gd-pulls"
+   ],
+   "material": "Aged bronze",
+   "details": [
+    "bright grip",
+    "dark ends"
+   ]
+  },
+  {
+   "id": "lock-and-pivots",
+   "shape": "Round key cylinder with ring, hook bolt in the stile, offset pivots at top, middle and bottom.",
+   "size_mm": [
+    40,
+    40,
+    20
+   ],
+   "joins": "screwed in stile and frame",
+   "photos": [
+    "g36-dr-lock",
+    "g36-dr-cylinder",
+    "g36-dr-pivot"
+   ],
+   "material": "Aged bronze",
+   "details": [
+    "key scratches",
+    "oil line"
+   ]
+  },
+  {
+   "id": "carved-trim",
+   "shape": "Dark fluted trim with a bead row and egg row, 330 deep, broad middle post between the leaves.",
+   "size_mm": [
+    460,
+    2744,
+    327
+   ],
+   "joins": "over a steel core, base block at the floor",
+   "photos": [
+    "g12-bs-plinth",
+    "g4-miterjoint"
+   ],
+   "material": "Dark carved trim",
+   "details": [
+    "rubbed edges",
+    "dust in beads",
+    "one small chip"
+   ]
+  },
+  {
+   "id": "transom",
+   "shape": "Long dark blue pane in a flat sand stone surround with 40 deep inner edge.",
+   "size_mm": [
+    3100,
+    584,
+    10
+   ],
+   "joins": "in a metal channel with seal",
+   "photos": [
+    "g36-dr-front",
+    "g36-dr-closer"
+   ],
+   "material": "Clear glass",
+   "details": [
+    "rain streaks outside",
+    "dust line inside"
+   ]
+  },
+  {
+   "id": "stone-surround",
+   "shape": "Sand coloured dressed stone round the transom, joints each 1150.",
+   "size_mm": [
+    3456,
+    762,
+    327
+   ],
+   "joins": "anchored to the wall",
+   "photos": [
+    "g36-dr-front"
+   ],
+   "material": "Sand entrance stone",
+   "details": [
+    "joint lines 4 wide",
+    "brown water runs"
+   ]
+  },
+  {
+   "id": "threshold",
+   "shape": "Low ribbed metal floor bar across each opening with sunk screws.",
+   "size_mm": [
+    2700,
+    13,
+    150
+   ],
+   "joins": "screwed in the stone floor",
+   "photos": [
+    "g36-dr-threshold"
+   ],
+   "material": "Dark blue-grey door metal",
+   "details": [
+    "bright middle where people step",
+    "grit in the ribs"
+   ]
+  },
+  {
+   "id": "inner-transoms",
+   "shape": "Three dark panes above the inner openings with the same thin metal frame.",
+   "size_mm": [
+    2740,
+    590,
+    30
+   ],
+   "joins": "in the wall opening",
+   "photos": [
+    "g36-dr-front"
+   ],
+   "material": "Clear glass",
+   "details": [
+    "dust at the lower edge"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "threshold-screw",
+   "type": "machine screw",
+   "head": "flat",
+   "drive": "cross",
+   "finish": "stainless",
+   "size_mm": [
+    11,
+    6,
+    38
+   ],
+   "count": 18,
+   "where": "three thresholds",
+   "photos": [
+    "g36-dr-threshold"
+   ]
+  },
+  {
+   "id": "pivot-screw",
+   "type": "machine screw",
+   "head": "flat",
+   "drive": "cross",
+   "finish": "dull zinc",
+   "size_mm": [
+    10,
+    5,
+    20
+   ],
+   "count": 36,
+   "where": "pivots",
+   "photos": [
+    "g36-dr-pivot"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "leaves",
+   "travel": "open 90 degrees to the outside, closed as in the original",
+   "gap_mm": "4"
+  },
+  {
+   "part": "push bars",
+   "travel": "fixed bars",
+   "gap_mm": "0"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [
+  {
+   "part": "key cylinder",
+   "standard": "mortise cylinder 29 across with a pin key slot",
+   "depth_mm": 25
+  }
+ ],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dark blue-grey door metal",
+   "scan": [
+    "Metal017",
+    "PaintedMetal010",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.2,
+    0.21,
+    0.22
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "hand film",
+     "where": "round pulls and push bars",
+     "how": "cloudy darker field"
+    },
+    {
+     "what": "shoe scuffs",
+     "where": "lower rail and stops",
+     "how": "grey lines"
+    },
+    {
+     "what": "edge wear",
+     "where": "stile edges at 800 to 1200",
+     "how": "bright metal line"
+    },
+    {
+     "what": "salt film",
+     "where": "lowest 60",
+     "how": "pale dry edge"
+    }
+   ],
+   "uv": "Bars on a trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Clear glass",
+   "scan": [
+    "Fingerprints006",
+    "Scratches003",
+    "SurfaceImperfections003"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.78,
+    0.82,
+    0.8
+   ],
+   "roughness": [
+    0.03,
+    0.2
+   ],
+   "wear": [
+    {
+     "what": "finger smears",
+     "where": "around handles and at 900 to 1500 height",
+     "how": "greasy ovals and short wipes, visible in glancing light"
+    },
+    {
+     "what": "dust line",
+     "where": "lowest edge",
+     "how": "grey band 5 to 20 high"
+    },
+    {
+     "what": "hair scratches",
+     "where": "middle",
+     "how": "thin pale arcs from cleaning cloths"
+    }
+   ],
+   "uv": "One flat island per pane, smears and scratches on a tiling mask at 5.12 px per cm"
+  },
+  {
+   "name": "Grey blind slats",
+   "scan": [
+    "PaintedMetal014",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.42,
+    0.43,
+    0.42
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper side of each slat",
+     "how": "grey line"
+    },
+    {
+     "what": "finger marks",
+     "where": "near the wand",
+     "how": "dull ovals"
+    },
+    {
+     "what": "bent slats",
+     "where": "two slats per window",
+     "how": "short kinks"
+    }
+   ],
+   "uv": "Slat strip at 20.48 px per cm with ladder holes"
+  },
+  {
+   "name": "Dark carved trim",
+   "scan": [
+    "dark_wood",
+    "Wood066",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.29,
+    0.25,
+    0.23
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "beads and upper steps",
+     "how": "grey line in the low places"
+    },
+    {
+     "what": "rubbed corners",
+     "where": "at shoulder height",
+     "how": "warm brown wood"
+    },
+    {
+     "what": "cleaner film",
+     "where": "lowest 150",
+     "how": "pale edge"
+    }
+   ],
+   "uv": "Profile runs along a trim strip at 10.24 px per cm, bead rows as shape map"
+  },
+  {
+   "name": "Sand entrance stone",
+   "scan": [
+    "Travertine009",
+    "SurfaceImperfections003",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.48,
+    0.41,
+    0.35
+   ],
+   "roughness": [
+    0.18,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull walked places",
+     "where": "where people walk or lean",
+     "how": "matt band with soft border"
+    },
+    {
+     "what": "dark joint dirt",
+     "where": "joints and inner corners",
+     "how": "brown-grey line 1 to 3 wide"
+    },
+    {
+     "what": "small chips",
+     "where": "outer edges and corners",
+     "how": "2 to 8 wide, paler broken stone"
+    },
+    {
+     "what": "fine scratches",
+     "where": "flat faces",
+     "how": "thin lines from grit and carts"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm with an own offset for each slab; polished floor and wall stone"
+  },
+  {
+   "name": "Aged bronze",
+   "scan": [
+    "Metal008",
+    "Metal048C",
+    "Scratches003",
+    "Fingerprints002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.44,
+    0.31,
+    0.17
+   ],
+   "roughness": [
+    0.3,
+    0.58
+   ],
+   "wear": [
+    {
+     "what": "brown film",
+     "where": "inner corners and lower edges",
+     "how": "dark soft line 1 to 4 wide"
+    },
+    {
+     "what": "bright rubbed places",
+     "where": "outer edges and tops within reach of hands",
+     "how": "lighter gold tone, smoother"
+    },
+    {
+     "what": "fine cleaning scratches",
+     "where": "flat faces",
+     "how": "thin curved lines in all directions"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film"
+    }
+   ],
+   "uv": "Shared bronze sheet, flat faces at 10.24 px per cm, edges on a strip"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.055,
+    0.055,
+    0.057
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey floor dust",
+     "where": "lower half",
+     "how": "fine grey film with rubbed tracks"
+    },
+    {
+     "what": "flattened edge",
+     "where": "floor contact ring",
+     "how": "smoother, 1 to 3 wide"
+    },
+    {
+     "what": "dry pale bloom",
+     "where": "sides",
+     "how": "slightly paler clouds"
+    }
+   ],
+   "uv": "Along the length on a shared strip at 10.24 px per cm"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark blue-grey door metal",
+   "Clear glass",
+   "Dark carved trim",
+   "Sand entrance stone"
+  ],
+  "labels and print": {
+   "absent": "no word or sticker stands on the original doors"
+  },
+  "seams and panel gaps": [
+   "leaves",
+   "stone-surround",
+   "carved-trim"
+  ],
+  "vents and grilles": {
+   "absent": "doors have no grille in the original"
+  },
+  "hinges and latches": [
+   "lock-and-pivots"
+  ],
+  "feet and casters": [
+   "threshold"
+  ],
+  "cables and strain relief": {
+   "absent": "hand opened doors without power"
+  },
+  "welds": [
+   "leaves"
+  ],
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "back": [
+   "pulls-and-bars",
+   "leaf-blinds",
+   "leaves"
+  ],
+  "underside": [
+   "threshold",
+   "leaves"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 9500,
+   "keeps": "per unit: slats single, bead rows, stops, pulls, pivots"
+  },
+  {
+   "triangles": 3600,
+   "keeps": "slats by depth map, profile with fewer steps"
+  },
+  {
+   "triangles": 700,
+   "keeps": "leaves, panes, trim as flat steps"
+  },
+  {
+   "triangles": 110,
+   "keeps": "frame, two dark panes, transom"
+  }
+ ],
+ "steps": [
+  "Set unit, leaves, rails and transom from the meshes",
+  "Build bar sections with stops, seals and real 4 gaps",
+  "Add blinds with slats, ladders and hold clips behind the panes",
+  "Build trim from one profile with bead and flute rows and base blocks",
+  "Add pulls, push bars, lock, pivots, closers hidden in the transom bar and threshold",
+  "Set transom panes and stone joints",
+  "Paint hand prints, scuffs and salt film, different for all six leaves"
+ ],
+ "proof": [
+  "Street side beside the original",
+  "Lobby side with bars and blinds",
+  "Close view of the leaf corner, stop and seal",
+  "Close view of trim beads and base",
+  "Threshold close",
+  "Low sun picture through the slats",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "What are the pale level lines behind the glass?",
+   "chosen": "A real closed slat blind",
+   "why": "The texture is named blinds and shows slats with ladder cords; it is the same picture as on the windows."
+  },
+  {
+   "question": "Are pulls added?",
+   "chosen": "Yes, they are added",
+   "why": "The original leaves have no handle at all, which no real entrance door can miss; pull, bar, lock and pivots come from the maker sheets."
+  },
+  {
+   "question": "Aluminium or bronze?",
+   "chosen": "Dark painted metal as in the original",
+   "why": "The game color is dark blue-grey; bronze is only used for the small parts people touch."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g36-dr-front": {
+   "object": "lobby outer doors",
+   "source": "https://www.glaztech.com/product-pdfs/kawneer-entrances.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g36-dr-inside": {
+   "object": "lobby outer doors",
+   "source": "https://www.kawneer.com/products/doors-and-entrances/190-350-500-standard-entrances/",
+   "license": "unstated, reference use only"
+  },
+  "g36-dr-section": {
+   "object": "lobby outer doors",
+   "source": "https://www.glaztech.com/product-pdfs/kawneer-entrances.pdf (page 2)",
+   "license": "unstated, reference use only"
+  },
+  "g36-dr-closer": {
+   "object": "lobby outer doors",
+   "source": "https://absupply.net/pdf/Kawneer_2001_Hardware_List.pdf (page 12)",
+   "license": "unstated, reference use only"
+  },
+  "g36-dr-threshold": {
+   "object": "lobby outer doors",
+   "source": "https://absupply.net/pdf/Kawneer_2001_Hardware_List.pdf (page 15)",
+   "license": "unstated, reference use only"
+  },
+  "g36-wb-rail": {
+   "object": "window with blind",
+   "source": "https://www.selectblinds.com/cdn/shop/files/Installation_Guide_Aluminum.pdf (page 3)",
+   "license": "unstated, reference use only"
+  },
+  "g36-wb-parts": {
+   "object": "window with blind",
+   "source": "https://sweets.construction.com/swts_content_files/53604/763266.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g36-dr-pull": {
+   "object": "lobby outer doors",
+   "source": "https://absupply.net/pdf/Kawneer_2001_Hardware_List.pdf (page 16)",
+   "license": "unstated, reference use only"
+  },
+  "g36-dr-lock": {
+   "object": "lobby outer doors",
+   "source": "https://absupply.net/pdf/Kawneer_2001_Hardware_List.pdf (page 5)",
+   "license": "unstated, reference use only"
+  },
+  "g36-dr-cylinder": {
+   "object": "lobby outer doors",
+   "source": "https://absupply.net/pdf/Kawneer_2001_Hardware_List.pdf (page 7)",
+   "license": "unstated, reference use only"
+  },
+  "g36-dr-pivot": {
+   "object": "lobby outer doors",
+   "source": "https://absupply.net/pdf/Kawneer_2001_Hardware_List.pdf (page 3)",
+   "license": "unstated, reference use only"
+  },
+  "g12-bs-plinth": {
+   "object": "book shelf",
+   "source": "https://www.antiquestobuy.co.uk/listings/double-fronted-walnut-open-bookcase/",
+   "license": "unstated, reference use only"
+  },
+  "g4-miterjoint": {
+   "object": "door frame",
+   "source": "https://www.familyhandyman.com/list/tips-for-tight-miters-and-coped-joints/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

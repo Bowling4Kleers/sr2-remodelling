@@ -1,0 +1,857 @@
+{
+ "object": "Three-fan cold room cooler with brackets and wind ribbons",
+ "slug": "wall-fan",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   2920,
+   1430,
+   840
+  ],
+  "features": [
+   "long grey sheet metal casing 2815 x 500 x 800 in three bays with yellow triangle signs, rivets and small latches",
+   "three pale square fan frames 614 with round openings, eight straight guard spokes and a cone hub",
+   "four broad paddle blades 434 across behind each guard",
+   "orange-brown coil face on the back",
+   "two rusty angle brackets below the ends",
+   "grey woven ribbons blowing out from the fans"
+  ],
+  "places": [
+   "one assembly in sr2_intsrmisprison at 1637.8, 35.1, -1037.4: casing 102, frames 104, blades 100 101 103, brackets 99, ribbons 98 105 106 107"
+  ],
+  "frame": "x along the length, y depth with the fans toward minus y, z up; the wall plan holds the objects of four queue entries"
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, only the game meshes",
+   "casing is a box with painted detail, coil is a flat picture"
+  ],
+  "keep": [
+   "size, three bays, fan positions, signs, brackets, ribbons"
+  ]
+ },
+ "counterpart": {
+  "variant": "US commercial refrigeration unit cooler, draw-through, three fans, floor-bracket version of a low profile room cooler, about 1985",
+  "why": "A long casing with a finned coil on the back face and square fan plates on the front is the draw-through unit cooler. The published drawings show the same order of parts: coil, casing, fan plates, end covers for pipes and wiring.",
+  "sources": [
+   "https://www.heatcraftrpd.com/dA/f9c3389c2e/NEW-CH-TB-LOP.pdf (page 59, three-fan length 1562, hanger spacing 1251, drain and knock-outs)",
+   "https://assets.danfoss.com/documents/187472/AN378367211987en-US0101.pdf (three-fan length 1857, depth 442)",
+   "https://commons.wikimedia.org/wiki/Category:Refrigerant_evaporators (photographed coolers)"
+  ],
+  "year": "about 1985",
+  "period": {
+   "introduced": "by 1956",
+   "source": "https://patents.google.com/patent/US2773364A/en (US patent 2773364, Cooler unit, granted 1956-12-11); https://patents.google.com/patent/DE921567C/en (ceiling evaporator with two fans, filed 1952, published 1954)",
+   "note": "Unit coolers with coil, casing, fans and drain pan were on sale by the middle of the 1950s, two fans side by side by 1954. No dated page was found for exactly this three fan casing; the size drawings come from newer catalogs of the same plain form."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "casing",
+   "mm": [
+    2815,
+    500,
+    800
+   ],
+   "from": "original mesh 102"
+  },
+  {
+   "what": "fan frame outside",
+   "mm": [
+    614,
+    614,
+    124
+   ],
+   "from": "original mesh 104"
+  },
+  {
+   "what": "fan center spacing",
+   "mm": 840,
+   "from": "original mesh 104"
+  },
+  {
+   "what": "blade circle",
+   "mm": 434,
+   "from": "original mesh 100"
+  },
+  {
+   "what": "guard opening",
+   "mm": 458,
+   "from": "blade circle plus 12 clearance all round"
+  },
+  {
+   "what": "cone hub",
+   "mm": [
+    149,
+    108
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "coil fin spacing, real and drawn",
+   "mm": [
+    4.2,
+    12.7
+   ],
+   "from": "6 fins per inch from the published sheet; drawn wider in the texture so it reads"
+  },
+  {
+   "what": "coil tube outside",
+   "mm": 12.7,
+   "from": "1/2 in tube as in published coils"
+  },
+  {
+   "what": "bracket",
+   "mm": [
+    600,
+    183,
+    6
+   ],
+   "from": "original mesh 99, 2860 apart"
+  },
+  {
+   "what": "ribbon",
+   "mm": [
+    387,
+    103,
+    0.8
+   ],
+   "from": "original mesh 98"
+  },
+  {
+   "what": "sheet steel",
+   "mm": 1.2,
+   "from": "18 gauge casing"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-uc-row",
+   "g10-uc-stack"
+  ],
+  "back": [
+   "g10-uc-bends"
+  ],
+  "side": [
+   "g10-uc-corner"
+  ],
+  "top": {
+   "none": "Units hang under ceilings, so no photo shows the bare top sheet from above.",
+   "tried": [
+    "unit cooler top view",
+    "evaporator cabinet top panel hanger",
+    "walk-in cooler evaporator from above",
+    "Commons category Refrigerant evaporators"
+   ],
+   "instead": "Plain folded top sheet with two cross seams between the bays, eight pan screws per bay and four hanger tabs 47 wide as in the drawing on page 59."
+  },
+  "underside": [
+   "g10-uc-under",
+   "g10-uc-corner"
+  ]
+ },
+ "parts": [
+  {
+   "id": "casing",
+   "shape": "Folded sheet shell in three bays: top, ends and front plate of 1.2 steel, outer edges folded with 3 radius, front edge sloped 40 as in the original. Bays meet in standing seams 14 high with a 2 gap line.",
+   "size_mm": [
+    2815,
+    500,
+    800
+   ],
+   "joins": "stands on both brackets; holds coil, fan plates and pan",
+   "photos": [
+    "g10-uc-corner",
+    "g10-uc-under",
+    "g10-uc-stack"
+   ],
+   "material": "Grey casing paint",
+   "details": [
+    "eight pan screws per bay",
+    "dent 180 across in the right end",
+    "four slotted hanger tabs on top",
+    "knock-outs 22 across on the end"
+   ]
+  },
+  {
+   "id": "coil",
+   "shape": "Finned block 2700 long and 730 high filling the back opening. Fins are a tiled relief with real folded edges on the outline; four rows of tubes end in copper return bends at the left end.",
+   "size_mm": [
+    2700,
+    130,
+    730
+   ],
+   "joins": "sits in the casing frame with a 12 end plate each side",
+   "photos": [
+    "g10-uc-bends",
+    "g10-uc-corner"
+   ],
+   "material": "Coil fins",
+   "details": [
+    "orange-brown stain as on the original",
+    "patches of bent fins",
+    "end plates with raised tube collars",
+    "eight U bends 60 wide"
+   ]
+  },
+  {
+   "id": "fan-plates",
+   "shape": "Three pressed square frames 614 by 614 standing 124 out, sloped rim 38 wide, rolled round opening 458 with a 14 lip.",
+   "size_mm": [
+    614,
+    124,
+    614
+   ],
+   "joins": "each fixed by eight screws over a hole in the casing front",
+   "photos": [
+    "g10-uc-row",
+    "g10-uc-under"
+   ],
+   "material": "Pale fan enamel",
+   "details": [
+    "pressed corner feet",
+    "grime under the lip",
+    "paint chips on lower corners",
+    "gap 1.5 to the casing"
+   ],
+   "count": 3
+  },
+  {
+   "id": "guards",
+   "shape": "Eight straight flat spokes 28 wide and 5 thick between hub ring and outer ring, crossed by two thin wire rings 5 across; cone cap 149 across and 108 deep in the middle.",
+   "size_mm": [
+    480,
+    108,
+    480
+   ],
+   "joins": "outer ring held by four clips on the opening lip",
+   "photos": [
+    "g10-uc-row",
+    "g10-uc-corner"
+   ],
+   "material": "Pale fan enamel",
+   "details": [
+    "weld dots at ring crossings",
+    "one spoke bent 6",
+    "lint hair on the wires"
+   ],
+   "count": 3
+  },
+  {
+   "id": "blades",
+   "shape": "Four pressed paddle blades, 164 long and 123 wide, pitch 24 degrees, riveted to a round spider and bore collar.",
+   "size_mm": [
+    434,
+    48,
+    434
+   ],
+   "joins": "on the motor shaft, 30 behind the guard",
+   "photos": [
+    "g10-uc-row",
+    "g10-uc-corner"
+   ],
+   "material": "Dull blade metal",
+   "details": [
+    "two rivets per blade",
+    "dusty leading edges",
+    "set screw in the collar"
+   ],
+   "count": 3
+  },
+  {
+   "id": "motors",
+   "shape": "Closed round motors 127 across and 150 long on three-arm wire mounts, visible past the blades as dark drums.",
+   "size_mm": [
+    127,
+    150,
+    127
+   ],
+   "joins": "mount arms screwed to the fan plate from behind",
+   "photos": [
+    "g10-uc-under",
+    "g10-uc-row"
+   ],
+   "material": "Dull blade metal",
+   "details": [
+    "cable loop to the casing",
+    "end bell seam",
+    "oil dirt"
+   ]
+  },
+  {
+   "id": "drain-pan",
+   "shape": "Shallow pan under the whole coil with 40 high edge, sloping 20 to the middle, brass drain stub 27 across.",
+   "size_mm": [
+    2790,
+    470,
+    40
+   ],
+   "joins": "hung on hooks along the front, rests on the brackets",
+   "photos": [
+    "g10-uc-under",
+    "g10-uc-bends"
+   ],
+   "material": "Grey casing paint",
+   "details": [
+    "water stain around the stub",
+    "white scale at the lowest edge",
+    "drain stub with 60 of copper pipe"
+   ]
+  },
+  {
+   "id": "pipe-end",
+   "shape": "Copper liquid and suction pipes, 16 and 29 across, leaving the left end with a brazed elbow and 150 of black foam sleeve.",
+   "size_mm": [
+    200,
+    120,
+    260
+   ],
+   "joins": "pass a rubber edged hole in the end cover",
+   "photos": [
+    "g10-uc-bends",
+    "g10-uc-corner"
+   ],
+   "material": "Old copper",
+   "details": [
+    "brazed ring shine",
+    "green spots",
+    "foam torn 40 open"
+   ]
+  },
+  {
+   "id": "brackets",
+   "shape": "Two angles 600 long, legs 183 and 148, 6 thick, with a welded triangular gusset and two slots.",
+   "size_mm": [
+    148,
+    600,
+    183
+   ],
+   "joins": "bolted to the wall, casing stands on the level leg",
+   "photos": [
+    "g10-uc-corner"
+   ],
+   "material": "Rusted angle steel",
+   "details": [
+    "torch cut end",
+    "weld bead 6",
+    "slots 14 by 40",
+    "rust drip to the wall"
+   ],
+   "count": 2
+  },
+  {
+   "id": "streamers",
+   "shape": "Four loose woven ribbons 387 long and 103 wide, curved in the air, narrow stitched hem both long sides, one end tied round a guard spoke.",
+   "size_mm": [
+    103,
+    387,
+    1
+   ],
+   "joins": "knotted on the guard rim at the spots of 98, 105, 106 and 107",
+   "photos": [
+    "g10-uc-row"
+   ],
+   "material": "Grey ribbon cloth",
+   "details": [
+    "frayed free end 12 long",
+    "hem lines as on the original",
+    "dirty tip",
+    "two-sided surface"
+   ],
+   "count": 4
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "casing-screws",
+   "type": "hex washer sheet metal screw No. 10",
+   "head": "8 across flats, washer 11",
+   "drive": "hex",
+   "finish": "zinc, some rusty",
+   "size_mm": [
+    11,
+    11,
+    5
+   ],
+   "count": 52,
+   "where": "eight per bay on top, front edge and ends",
+   "photos": [
+    "g10-uc-under",
+    "g10-uc-corner"
+   ]
+  },
+  {
+   "id": "plate-screws",
+   "type": "pan head screw No. 10",
+   "head": "9 across",
+   "drive": "cross recess",
+   "finish": "painted",
+   "size_mm": [
+    9,
+    9,
+    3
+   ],
+   "count": 24,
+   "where": "eight around each fan plate",
+   "photos": [
+    "g10-uc-under"
+   ]
+  },
+  {
+   "id": "bracket-bolts",
+   "type": "hex bolt 1/2 in with washer",
+   "head": "19 across flats, washer 32",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    19,
+    22,
+    8
+   ],
+   "count": 4,
+   "where": "two through each bracket wall leg",
+   "photos": [
+    "g10-uc-corner"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "blades",
+   "travel": "turn without end round y, 300 turns a minute shown with a light blur, all in the same direction",
+   "gap_mm": "12 to the opening lip, 30 to the guard, 15 to the motor mount"
+  },
+  {
+   "part": "streamers",
+   "travel": "wave from the tied end, 25 degrees up and down at 2 to 3 a second, tip lagging",
+   "gap_mm": "25 free of the pan edge at the lowest point"
+  }
+ ],
+ "marks": [
+  {
+   "id": "volt-triangle",
+   "symbol": "plain warning triangle with a lightning flash, black border on yellow, drawn new after ISO 3864:1984",
+   "source": "Electricity warning of ISO 3864:1984: black border, yellow field, black flash as drawn in IEC 417 sign 5036 (https://en.wikipedia.org/wiki/ISO_3864, https://incompliancemag.com/from-iec-to-iso/)",
+   "size_mm": [
+    110,
+    97
+   ],
+   "place": "one per bay on top and one on each end, as in the original",
+   "sits": "flat printed sticker 0.1 thick, corners slightly lifted by paint"
+  },
+  {
+   "id": "air-arrow",
+   "text": "AIR FLOW",
+   "source": "published drawing page 59, plain words with an arrow",
+   "size_mm": [
+    90,
+    22
+   ],
+   "place": "left end cover, arrow toward the fans",
+   "sits": "flat black stencil"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Grey casing paint",
+   "scan": [
+    "PaintedMetal014",
+    "SurfaceImperfections008",
+    "Rust004"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.4,
+    0.43,
+    0.46
+   ],
+   "roughness": [
+    0.4,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rust lines",
+     "where": "bay seams and screw rows",
+     "how": "thin brown edges with drips 40 long"
+    },
+    {
+     "what": "water marks",
+     "where": "front below the fan plates",
+     "how": "pale vertical runs"
+    },
+    {
+     "what": "dust",
+     "where": "top sheet",
+     "how": "grey layer broken by finger marks"
+    },
+    {
+     "what": "scratches",
+     "where": "right end near the latch",
+     "how": "bright hairlines"
+    }
+   ],
+   "uv": "1.6 px per mm; top, front and ends unique, inside tiled",
+   "scan_use": "PaintedMetal014 for grain with chips under 5 percent"
+  },
+  {
+   "name": "Pale fan enamel",
+   "scan": [
+    "PaintedMetal014",
+    "SurfaceImperfections014",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.62,
+    0.63,
+    0.62
+   ],
+   "roughness": [
+    0.38,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "grime ring",
+     "where": "around the opening lip",
+     "how": "dark greasy fan-shaped smear"
+    },
+    {
+     "what": "chips",
+     "where": "lower corners",
+     "how": "grey steel spots 3 to 10"
+    },
+    {
+     "what": "lint",
+     "where": "wire rings and spokes on the coil side",
+     "how": "short soft hairs"
+    }
+   ],
+   "uv": "2.2 px per mm; the three frames use two texture versions",
+   "scan_use": "PaintedMetal014 for grain only"
+  },
+  {
+   "name": "Coil fins",
+   "scan": [
+    "Metal063",
+    "Metal009",
+    "SurfaceImperfections014"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.36,
+    0.24,
+    0.13
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "orange stain",
+     "where": "whole face, strongest at the tube rows",
+     "how": "warm wash over aluminum"
+    },
+    {
+     "what": "bent fins",
+     "where": "six patches of 60 to 150",
+     "how": "fins lean together in the normal map"
+    },
+    {
+     "what": "lint mat",
+     "where": "lower third",
+     "how": "grey felt between fins"
+    }
+   ],
+   "uv": "fin strip tiles every 203, stain mask covers the full face at 1 px per mm",
+   "scan_use": "Metal009 fin metal, Metal063 colour of the stain"
+  },
+  {
+   "name": "Dull blade metal",
+   "scan": [
+    "Metal009",
+    "Metal027",
+    "SurfaceImperfections014"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.42,
+    0.42,
+    0.4
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "leading edges",
+     "how": "matt grey band 8 wide"
+    },
+    {
+     "what": "oil dirt",
+     "where": "motor drum and hub",
+     "how": "dark brown film"
+    },
+    {
+     "what": "rub marks",
+     "where": "blade tips",
+     "how": "fine arcs"
+    }
+   ],
+   "uv": "2 px per mm, one blade reused four times",
+   "scan_use": "grain and roughness only"
+  },
+  {
+   "name": "Old copper",
+   "scan": [
+    "Metal049B",
+    "SurfaceImperfections013",
+    "Scratches003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.45,
+    0.24,
+    0.14
+   ],
+   "roughness": [
+    0.3,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "brown oxide",
+     "where": "all bends",
+     "how": "darker toward the brazed ends"
+    },
+    {
+     "what": "green spots",
+     "where": "elbow and stub",
+     "how": "small dull dots"
+    },
+    {
+     "what": "heat tint",
+     "where": "brazed rings",
+     "how": "blue-brown band 10 wide"
+    }
+   ],
+   "uv": "3 px per mm along the pipe",
+   "scan_use": "colour comes from rgb"
+  },
+  {
+   "name": "Rusted angle steel",
+   "scan": [
+    "Metal064",
+    "Rust005",
+    "PaintedMetal009"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.27,
+    0.19,
+    0.13
+   ],
+   "roughness": [
+    0.55,
+    0.86
+   ],
+   "wear": [
+    {
+     "what": "rust scale",
+     "where": "lower leg edge",
+     "how": "raised flakes"
+    },
+    {
+     "what": "old primer",
+     "where": "gusset inside",
+     "how": "thin red-brown film"
+    },
+    {
+     "what": "drip",
+     "where": "wall leg below the bolts",
+     "how": "darker vertical streak"
+    }
+   ],
+   "uv": "1.5 px per mm, both brackets share one island",
+   "scan_use": "Metal064 base"
+  },
+  {
+   "name": "Grey ribbon cloth",
+   "scan": [
+    "Fabric030",
+    "Fabric066",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.33,
+    0.34,
+    0.36
+   ],
+   "roughness": [
+    0.78,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "fray",
+     "where": "free end",
+     "how": "loose threads as alpha strip"
+    },
+    {
+     "what": "grey dirt",
+     "where": "middle and tip",
+     "how": "uneven dark tint"
+    },
+    {
+     "what": "crease",
+     "where": "40 from the knot",
+     "how": "soft fold line"
+    }
+   ],
+   "uv": "4 px per mm, weave runs along the ribbon",
+   "scan_use": "Fabric030 gives the weave, tinted to grey"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey casing paint",
+   "Pale fan enamel",
+   "Coil fins",
+   "Dull blade metal",
+   "Old copper",
+   "Rusted angle steel",
+   "Grey ribbon cloth"
+  ],
+  "labels and print": [
+   "casing"
+  ],
+  "seams and panel gaps": [
+   "casing",
+   "fan-plates"
+  ],
+  "vents and grilles": [
+   "guards",
+   "coil"
+  ],
+  "hinges and latches": {
+   "absent": "end covers are screwed, the latches of the game texture are drawn as quarter turn studs"
+  },
+  "feet and casters": [
+   "brackets"
+  ],
+  "cables and strain relief": [
+   "pipe-end",
+   "motors"
+  ],
+  "welds": [
+   "brackets",
+   "guards"
+  ],
+  "screens and lights": {
+   "absent": "the cooler has no lamp"
+  },
+  "back": [
+   "coil"
+  ],
+  "underside": [
+   "drain-pan"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 11500,
+   "keeps": "real openings, guards with rings, blades, motors, return bends, seams, brackets, ribbons with 8 segments"
+  },
+  {
+   "triangles": 4800,
+   "keeps": "guard rings baked to thin strips, bends six-sided, no motor arms"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "guards as alpha discs, blades flat, coil flat"
+  },
+  {
+   "triangles": 350,
+   "keeps": "casing with three frames and blade discs"
+  }
+ ],
+ "steps": [
+  "Place all listed originals together at their world positions and set the frame from casing 102.",
+  "Fold the casing with three bays, sloped front edge and standing seams; leave the back and three fan holes open.",
+  "Fill the back with the coil block, end plates and return bends.",
+  "Build one fan set: plate, opening lip, motor, blades, guard; copy it at 840 spacing with different dirt and blade angle.",
+  "Give each blade set its own object and origin on the shaft axis.",
+  "Add drain pan, stub, pipe end, brackets with gussets and bolts.",
+  "Model one ribbon with eight segments and a knot, copy to the four spots, origin at the knot.",
+  "Lay stickers flat on the sheets, unwrap into two 2048 sheets, one for casing and coil, one for the rest.",
+  "Paint and bake; check that light passes guard and blades but not the coil.",
+  "Make four levels and test the turning fans and moving ribbons from 3 m."
+ ],
+ "proof": [
+  "Front three quarter view beside the joined originals",
+  "Coil side with bends and stain",
+  "Fan at 300: guard, blade, motor, 12 gap",
+  "From below: pan, drain, brackets",
+  "Ribbon knot and free end",
+  "Six frames of turning blades and waving ribbons"
+ ],
+ "decisions": [
+  {
+   "question": "One plan for four queue entries?",
+   "chosen": "Yes, all pieces belong to one cooler",
+   "why": "World positions put them within 3 m and they fit each other exactly."
+  },
+  {
+   "question": "Size against real three-fan units",
+   "chosen": "Keep 2815 although real ones are 1562 to 1857",
+   "why": "The original size leads and the fan spacing fits it."
+  },
+  {
+   "question": "Rust-orange coil",
+   "chosen": "Kept as stained fins",
+   "why": "It is the strongest colour of the original back view and dirty coils do turn brown."
+  },
+  {
+   "question": "Which electricity warning sign fits a time before 2008?",
+   "chosen": "Yellow triangle with black flash after ISO 3864:1984",
+   "why": "The plan first named ISO 7010 W012, a later listing of the same picture. The 1984 sign has the same triangle, colors and flash, so the look of the original label stays."
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "reuse": [],
+ "open": [],
+ "photo_sources": {
+  "g10-uc-row": {
+   "object": "wall fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Evaporador_Inundado_4.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-uc-stack": {
+   "object": "wall fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Cold_Room_Products_-_Mix_-_Door_-_Refrigeration_-_Evaporator_-_Panel.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-uc-bends": {
+   "object": "wall fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Evaporador_aleteado_2.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-uc-corner": {
+   "object": "wall fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Evaporador_aleteado_1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-uc-under": {
+   "object": "wall fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Verdampfer.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,606 @@
+{
+ "object": "Graduated cylinder",
+ "slug": "graduated-cylinder",
+ "file": "InfirmaryKit/game/LOD0/tubeDrugA09.glb",
+ "simple": true,
+ "original": {
+  "size_mm": [
+   130,
+   127,
+   466
+  ],
+  "features": [
+   "Slim straight tube, 67 mm at the lower end, dark clear glass.",
+   "Dark brown foot, about 130 mm wide, with sloped top.",
+   "Brown sleeve 77 mm wide from 26 to 100 mm height.",
+   "Open top without any cap."
+  ],
+  "places": [
+   "On the bench beside the scale; one piece."
+  ]
+ },
+ "current": {
+  "faults": [
+   "Glass is strong teal instead of clear.",
+   "Brown foot is a lumpy block.",
+   "Scale starts at 0 and its spacing does not match the volume.",
+   "No spout or wall thickness at the rim."
+  ],
+  "keep": "Height, tube width and brown foot with sleeve."
+ },
+ "counterpart": {
+  "variant": "Kimble Kimax 20025H cylinder with six-sided plastic base and sleeve, borosilicate glass, drawn up to the 1000 ml size with the scale of ASTM E1272",
+  "why": "The Kimble page of 1999 shows the brown foot and sleeve of the original: a plain glass tube in a six-sided plastic base. Its own sizes end at 100 ml; tube bore and scale of the 1000 ml size follow the glass cylinder CH0341O, because the original is that large.",
+  "sources": [
+   "https://www.calpaclab.com/glass-graduated-cylinder-1000ml-class-b-hexagonal-base-white-graduations-borosilicate-glass/eis-ch0341o",
+   "https://www.avantorsciences.com/ca/en/product/40750925/eisco-glass-graduated-cylinders-with-plastic-hexagonal-base",
+   "https://web.archive.org/web/19990830053951/http://www.kimble-kontes.com:80/html/pg-20025H.html"
+  ],
+  "period": {
+   "introduced": "by 1999",
+   "source": "Kimble-Kontes product page 20025H \"Plastic Base, with Bumper\", copyright 1999, stored 30 August 1999: https://web.archive.org/web/19990830053951/http://www.kimble-kontes.com:80/html/pg-20025H.html",
+   "note": "Form dated by Kimble; that base was sold up to 100 ml. The 1000 ml scale is the one of ASTM E1272, first published in 1989."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Height",
+   "mm": 466,
+   "from": "mesh 123; the real one is 457"
+  },
+  {
+   "what": "Foot across flats and points",
+   "mm": [
+    112,
+    130
+   ],
+   "from": "mesh 123 width and a hexagon"
+  },
+  {
+   "what": "Sleeve",
+   "mm": [
+    78,
+    78,
+    74
+   ],
+   "from": "mesh 123: 26 to 100 mm high"
+  },
+  {
+   "what": "Tube outside",
+   "mm": 67.3,
+   "from": "mesh 123 at 102 mm height"
+  },
+  {
+   "what": "Tube inside",
+   "mm": 63.5,
+   "from": "Eisco product page"
+  },
+  {
+   "what": "Wall",
+   "mm": 1.9,
+   "from": "outside less inside, halved"
+  },
+  {
+   "what": "Inside floor height",
+   "mm": 92,
+   "from": "lets the 1000 line sit 58 mm under the rim"
+  },
+  {
+   "what": "10 mL step",
+   "mm": 3.158,
+   "from": "10000 mm3 divided by the bore area of 3166.9 mm2"
+  },
+  {
+   "what": "Height of the 100 and 1000 lines",
+   "mm": [
+    123.6,
+    407.8
+   ],
+   "from": "floor 92 plus 31.6 and 315.8"
+  },
+  {
+   "what": "Spout reach",
+   "mm": 11,
+   "from": "photo proportion"
+  }
+ ],
+ "views": {
+  "front": [
+   "g3-cyl-kimble",
+   "g3-cyl-print"
+  ],
+  "back": [
+   "g3-cyl-print"
+  ],
+  "side": [
+   "g3-cyl-kimble"
+  ],
+  "top": [
+   "g3-cyl-set"
+  ],
+  "underside": [
+   "g3-cyl-foot"
+  ]
+ },
+ "parts": [
+  {
+   "id": "tube",
+   "shape": "Round borosilicate tube, 67.3 mm outside, 1.9 mm wall, straight within 0.4 mm. Floor inside is domed upward 3 mm with a 6 mm corner radius.",
+   "size_mm": [
+    67.3,
+    67.3,
+    374
+   ],
+   "joins": "Lower end glued into the sleeve",
+   "photos": [
+    "g3-cyl-kimble",
+    "g3-cyl-set"
+   ],
+   "material": "Clear glass",
+   "details": [
+    "Two long draw lines in the wall",
+    "Small seed bubble 1 mm at 260 mm height"
+   ]
+  },
+  {
+   "id": "rim-and-spout",
+   "shape": "Fire-polished bead 2.8 mm thick, flared 1.5 mm. V-shaped spout 22 mm wide, pulled out 11 mm and drooping 3 mm.",
+   "size_mm": [
+    80,
+    70,
+    16
+   ],
+   "joins": "One piece with the tube",
+   "photos": [
+    "g3-cyl-print",
+    "g3-cyl-kimble"
+   ],
+   "material": "Clear glass",
+   "details": [
+    "Chip 3 x 1.5 mm at the rim, 80 degrees from the spout",
+    "Dried run below the spout"
+   ]
+  },
+  {
+   "id": "scale",
+   "shape": "One printed scale: lines every 10 mL from 100 to 1000. Rings for each 100 run three quarters round, 50 lines are 34 mm, 10 lines 22 mm long.",
+   "size_mm": [
+    60,
+    0.05,
+    285
+   ],
+   "joins": "Printed on the outside of the glass",
+   "photos": [
+    "g3-cyl-print",
+    "g3-cyl-kimble"
+   ],
+   "material": "White print",
+   "details": [
+    "Line width 0.4 mm",
+    "Numbers 4.5 mm high, right of the lines",
+    "Lines rubbed off between 520 and 590"
+   ]
+  },
+  {
+   "id": "sleeve",
+   "shape": "Molded cup 78 mm wide, 74 mm high, wall 3 mm, with 1 mm rounded lip and one mold seam on each side.",
+   "size_mm": [
+    78,
+    78,
+    74
+   ],
+   "joins": "Holds the tube in a 0.6 mm glue joint",
+   "photos": [
+    "g3-cyl-kimble"
+   ],
+   "material": "Brown plastic",
+   "details": [
+    "Three thin vertical ribs beside each seam",
+    "Milky glue line at the lip"
+   ]
+  },
+  {
+   "id": "foot",
+   "shape": "Six-sided plate 130 mm over the points, edge 8 mm, top rising in a curve to the sleeve at 26 mm height.",
+   "size_mm": [
+    130,
+    113,
+    26
+   ],
+   "joins": "One molding with the sleeve",
+   "photos": [
+    "g3-cyl-kimble",
+    "g3-cyl-print"
+   ],
+   "material": "Brown plastic",
+   "details": [
+    "Corner radius 5 mm",
+    "One corner worn pale",
+    "Hollow from below, 3 mm wall, six ribs"
+   ]
+  },
+  {
+   "id": "residue",
+   "shape": "Thin amber remainder 9 mm deep on the floor, with curved edge climbing 2 mm, plus a dried ring at 210 mL height.",
+   "size_mm": [
+    63,
+    63,
+    11
+   ],
+   "joins": "Lies inside the tube",
+   "photos": [
+    "g3-cyl-foot"
+   ],
+   "material": "Amber liquid",
+   "details": [
+    "Drying cracks at the edge",
+    "Two dried drops above"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "scale",
+   "source": "scale of the Eisco CH0341O",
+   "size_mm": [
+    14,
+    290
+   ],
+   "place": "right of the lines",
+   "sits": "screen printed white",
+   "text": "100 200 300 400 500 600 700 800 900 1000",
+   "only_here": false
+  },
+  {
+   "id": "block",
+   "source": "print block of the Eisco cylinder with its brand replaced",
+   "size_mm": [
+    38,
+    24
+   ],
+   "place": "18 mm above the 1000 line",
+   "sits": "screen printed white",
+   "text": "ULTOR  1000:10 mL  B  TC 20 °C  ASTM E1272",
+   "only_here": false
+  },
+  {
+   "id": "tape",
+   "source": "hand-written marking tape as used on shared glassware",
+   "size_mm": [
+    42,
+    12
+   ],
+   "place": "round the sleeve, front left",
+   "sits": "felt pen on cream tape, flat",
+   "text": "WARD 2",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Clear glass",
+   "scan": [
+    "Scratches003",
+    "Fingerprints004",
+    "SurfaceImperfections010"
+   ],
+   "finish": "clear",
+   "rgb": [
+    236,
+    242,
+    240
+   ],
+   "roughness": [
+    0.03,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "water spots",
+     "where": "lower half",
+     "how": "round 2 to 6 mm, roughness 0.2"
+    },
+    {
+     "what": "scratches",
+     "where": "lower third",
+     "how": "thin vertical and ring lines"
+    },
+    {
+     "what": "fingerprints",
+     "where": "middle grip zone",
+     "how": "greasy film"
+    },
+    {
+     "what": "haze",
+     "where": "inside above the floor",
+     "how": "grey white ring"
+    }
+   ],
+   "uv": "2048 x 1024 px around the tube, 5 px per mm; IOR 1.47, faint green only at the cut edge"
+  },
+  {
+   "name": "White print",
+   "scan": [
+    "Paint001"
+   ],
+   "finish": "textured",
+   "rgb": [
+    226,
+    225,
+    216
+   ],
+   "roughness": [
+    0.5,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "worn gaps",
+     "where": "520 to 590 mL",
+     "how": "lines broken"
+    },
+    {
+     "what": "pinholes",
+     "where": "large numbers",
+     "how": "0.3 mm"
+    },
+    {
+     "what": "grey dirt",
+     "where": "print edges",
+     "how": "thin rim"
+    }
+   ],
+   "uv": "Vector mask at 16 px per mm on the tube sheet"
+  },
+  {
+   "name": "Brown plastic",
+   "scan": [
+    "Plastic018B",
+    "Scratches004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    72,
+    49,
+    39
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "scuffs",
+     "where": "foot corners",
+     "how": "paler tan"
+    },
+    {
+     "what": "chemical bleach",
+     "where": "one side of the foot",
+     "how": "pale spot 18 mm"
+    },
+    {
+     "what": "dust",
+     "where": "curve and lip",
+     "how": "grey"
+    },
+    {
+     "what": "scratches",
+     "where": "top of the foot",
+     "how": "thin rings"
+    }
+   ],
+   "uv": "1024 sheet, 4 px per mm, base unwrapped as six wedges"
+  },
+  {
+   "name": "Amber liquid",
+   "scan": [
+    "SurfaceImperfections011"
+   ],
+   "finish": "clear",
+   "rgb": [
+    128,
+    70,
+    28
+   ],
+   "roughness": [
+    0.02,
+    0.3
+   ],
+   "wear": [
+    {
+     "what": "drying skin",
+     "where": "surface",
+     "how": "matte patches"
+    },
+    {
+     "what": "dark rim",
+     "where": "edge",
+     "how": "2 mm brown line"
+    },
+    {
+     "what": "crust",
+     "where": "ring at 210 mL",
+     "how": "thin and broken"
+    }
+   ],
+   "uv": "256 sheet on top face, 4 px per mm; absorption gives 50 percent light through 9 mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Clear glass",
+   "Brown plastic",
+   "Amber liquid"
+  ],
+  "labels and print": [
+   "scale"
+  ],
+  "seams and panel gaps": [
+   "sleeve",
+   "rim-and-spout"
+  ],
+  "vents and grilles": {
+   "absent": "open top, nothing to vent"
+  },
+  "hinges and latches": {
+   "absent": "no moving parts"
+  },
+  "feet and casters": [
+   "foot"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "molded and blown, no weld"
+  },
+  "screens and lights": {
+   "absent": "no lamp or screen"
+  },
+  "back": [
+   "tube",
+   "scale"
+  ],
+  "underside": [
+   "foot"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2500,
+   "keeps": "double wall tube, bead and spout, sleeve, curved foot, residue"
+  },
+  {
+   "triangles": 800,
+   "keeps": "tube of 20 sides, spout, sleeve, foot"
+  },
+  {
+   "triangles": 250,
+   "keeps": "tube of 10 sides, sleeve, foot"
+  },
+  {
+   "triangles": 80,
+   "keeps": "tube of 6 sides and foot"
+  }
+ ],
+ "steps": [
+  "Revolve the tube profile with inside and outside surfaces and the domed floor at 92 mm.",
+  "Pull the spout out of the rim ring by 11 mm and droop its tip 3 mm.",
+  "Model foot and sleeve as one hollow molding with seams, ribs and rounded corners.",
+  "Draw the scale from the 3.158 mm step, 100 at 123.6 and 1000 at 407.8 mm, then add numbers and print block.",
+  "Set the residue with curved edge and the dried ring; keep 0.05 mm away from the glass faces.",
+  "Paint spots, scratches, worn print and foot scuffs; add tape.",
+  "Render against dark and light, then bake the simpler versions."
+ ],
+ "proof": [
+  "Same view as Kit_18.png",
+  "Rim and spout close-up showing 1.9 mm wall",
+  "Straight view of the scale with a ruler in the picture",
+  "Foot and sleeve close-up with residue",
+  "Underside with ribs"
+ ],
+ "reuse": [
+  "Clear glass is shared with beaker-b and flask"
+ ],
+ "decisions": [
+  {
+   "question": "Is the brown lower part liquid or a base?",
+   "chosen": "A brown plastic base with sleeve; only 9 mm of residue inside",
+   "why": "Foot and sleeve stand wider than the tube in the original mesh, which liquid cannot do."
+  },
+  {
+   "question": "Keep the yellow bumper ring of the product?",
+   "chosen": "Leave the ring out",
+   "why": "The original has none and it would hide the scale."
+  },
+  {
+   "question": "White or blue scale?",
+   "chosen": "White printed scale",
+   "why": "It matches the white print of the beaker and flask, so the glass reads as one set."
+  },
+  {
+   "question": "Current plastic-base cylinder or an older one?",
+   "chosen": "Base and sleeve after Kimble 20025H of 1999",
+   "why": "The current school cylinder used before has no older date. The Kimble picture shows the same six-sided plastic foot; the size stays that of the original."
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "open": [],
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "tube",
+   "original": "Eight sided bar",
+   "real": "A round glass tube with a thin even wall",
+   "photos": [
+    "g3-cyl-kimble",
+    "g3-cyl-set"
+   ],
+   "build": "Truly round tube of 32 sides near with inner and outer face"
+  },
+  {
+   "feature": "spout",
+   "original": "Missing, the top is cut flat",
+   "real": "A small V spout pulled out of the rim",
+   "photos": [
+    "g3-cyl-print",
+    "g3-cyl-kimble"
+   ],
+   "build": "Bead at the rim with a drawn V spout"
+  },
+  {
+   "feature": "foot",
+   "original": "Eight sided foot with straight slopes",
+   "real": "A moulded six sided foot that rises in a curve to a round sleeve",
+   "photos": [
+    "g3-cyl-kimble"
+   ],
+   "build": "Six sides kept because the real foot has six so that it cannot roll; it curves up to a round sleeve"
+  },
+  {
+   "feature": "scale",
+   "original": "Missing, the glass is bare",
+   "real": "Fine printed lines and numbers",
+   "photos": [
+    "g3-cyl-print",
+    "g3-cyl-set"
+   ],
+   "build": "Printed scale with ring lines, readable near"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a round tube, a clear scale and a brown foot in good contrast",
+   "kept": "Tube, scale and brown foot stay, with clear glass and a smooth foot"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary lab islands",
+   "multiplayer copy of the prison",
+   "mission hospital and a warehouse with the same drug kitchen set"
+  ]
+ },
+ "photo_sources": {
+  "g3-cyl-print": {
+   "object": "graduated cylinder",
+   "source": "https://commons.wikimedia.org/wiki/File:Glass_graduated_cylinder-250ml.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-cyl-set": {
+   "object": "graduated cylinder",
+   "source": "https://commons.wikimedia.org/wiki/File:Glass_graduated_cylinders-set.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-cyl-foot": {
+   "object": "graduated cylinder",
+   "source": "https://commons.wikimedia.org/wiki/File:Pile_of_graduated_cylinders.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

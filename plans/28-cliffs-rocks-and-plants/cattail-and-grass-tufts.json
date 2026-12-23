@@ -1,0 +1,721 @@
+{
+ "original": {
+  "size_mm": [
+   1050,
+   1050,
+   690
+  ],
+  "features": [
+   "525 dry straw tufts (.41,.39,.26) and 121 green ones (.39,.39,.29)",
+   "cattail heads on 82 dry and 59 green tufts, cards 1.94 and 2.26 m high",
+   "fan of thin blades from one point, open at the top, tips bending over",
+   "dry and green tufts stand mixed"
+  ],
+  "places": [
+   "646 tufts along the shore, the dock, the entrance road and the foot of the cliffs in sr2_chunk140 and sr2_chunk151",
+   "names: PI_dockweedTuftA to H, PI140_02weedTuftA and E, PI140_6weedTuftE, PI151_4weedTuftE, F and H, PI151_7weedTuftE and F, PI140_02weedGRP, PI140_08_Weeds, PI151_08_Weeds, PI140_12weeds, PI151_12weeds, PI_PYnewWeeds, PI_entranceweed (some of these also hold bushes)",
+   "the size above is the middle dry tuft; 1 in 10 is under 0.46 m and 1 in 10 over 1.98 m high"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; SR2 uses a few crossed flat cards for each tuft",
+   "blades end in a straight cut line at the ground",
+   "cattail heads are painted flat and vanish from the side"
+  ],
+  "keep": [
+   "place, height, turn and dry or green kind of every tuft",
+   "mean colours"
+  ]
+ },
+ "counterpart": {
+  "variant": "Reed canary grass, Phalaris arundinacea, with broadleaf cattail, Typha latifolia, in the tufts that carry brown heads",
+  "why": "SR2 shows straw fans with some brown sausage shaped heads at the edge of a lake; cattails are the only plant with such heads, and reed canary grass forms the dry clumps beside them on lake margins.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Typha_latifolia (read: 1.5 to 3 m high, leaves 20 to 40 mm wide, male and female flower parts touch on one stalk, grows in water up to 0.8 m deep)",
+   "https://en.wikipedia.org/wiki/Phalaris_arundinacea (read: stems up to 2 m, seed head up to 300 mm, dense stands on lake margins, thick creeping root stems)",
+   "https://www.inaturalist.org/observations/148927335 (photo of a dry stand)",
+   "https://www.inaturalist.org/observations/5088326 (photo of a dry clump)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://en.wikipedia.org/wiki/Typha_latifolia (read: 1.5 to 3 m high, leaves 20 to 40 mm wide, male and female flower parts touch on one stalk, grows in water up to 0.8 m deep)",
+   "note": "Wild shore plants, not products; both are described as growing on northern lake margins."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "middle dry tuft width x height",
+   "mm": [
+    1050,
+    690
+   ],
+   "from": "measured on 525 SR2 tufts, zero is the lowest point of the tuft"
+  },
+  {
+   "what": "dry tuft height from the lowest to the highest tenth",
+   "mm": [
+    460,
+    1980
+   ],
+   "from": "measured on 525 SR2 tufts"
+  },
+  {
+   "what": "middle green tuft width x height",
+   "mm": [
+    1870,
+    1140
+   ],
+   "from": "measured on 121 SR2 tufts"
+  },
+  {
+   "what": "cattail card height",
+   "mm": [
+    1940,
+    2260
+   ],
+   "from": "measured on the SR2 cards"
+  },
+  {
+   "what": "cattail leaf width",
+   "mm": [
+    20,
+    40
+   ],
+   "from": "read on the Wikipedia page Typha latifolia and seen with a ruler in g28-cat-width"
+  },
+  {
+   "what": "cattail head length x thickness",
+   "mm": [
+    150,
+    25
+   ],
+   "from": "estimate from g28-cat-hand beside a hand"
+  },
+  {
+   "what": "reed canary grass seed head",
+   "mm": 300,
+   "from": "greatest length, read on the Wikipedia page Phalaris arundinacea"
+  },
+  {
+   "what": "reed blade width",
+   "mm": [
+    8,
+    18
+   ],
+   "from": "estimate from g28-reed-ligule"
+  },
+  {
+   "what": "new blade strips for each tuft",
+   "mm": [
+    26,
+    60
+   ],
+   "from": "chosen number of strips, not a size"
+  }
+ ],
+ "views": {
+  "front": [
+   "g28-cat-stand",
+   "g28-reed-tuft",
+   "g28-cat-green",
+   "g28-reed-heads"
+  ],
+  "back": [
+   "g28-cat-leaf",
+   "g28-reed-blade"
+  ],
+  "side": [
+   "g28-reed-snow",
+   "g28-cat-clump"
+  ],
+  "top": [
+   "g28-reed-dead",
+   "g28-reed-fan"
+  ],
+  "underside": {
+   "none": "No photo shows a tuft from below; it stands on mud and only the foot can be seen.",
+   "tried": [
+    "Typha latifolia base of stems",
+    "Typha latifolia winter",
+    "Phalaris arundinacea roots",
+    "Phalaris arundinacea winter clump"
+   ],
+   "instead": "Build the foot as in g28-cat-foot: sheathed leaf bases in a tight oval bundle, sunk 60 mm into mud with old blades lying round it."
+  }
+ },
+ "parts": [
+  {
+   "id": "dry-blades",
+   "shape": "Bent double sided strips with a middle fold, 4 segments near, rising from one oval foot and curling over at the tip; a third is broken and hangs.",
+   "size_mm": [
+    14,
+    900,
+    3
+   ],
+   "joins": "start 60 mm under the ground inside the foot bundle",
+   "photos": [
+    "g28-reed-snow",
+    "g28-reed-dead",
+    "g28-reed-blade",
+    "g28-cat-dry"
+   ],
+   "material": "DryBlade",
+   "details": [
+    "three widths",
+    "broken kink at one third height",
+    "loose curled ends"
+   ]
+  },
+  {
+   "id": "green-blades",
+   "shape": "Fresh arching blades of the green tufts, wider and darker at the foot, leaves in two rows along short stems.",
+   "size_mm": [
+    16,
+    1200,
+    3
+   ],
+   "joins": "same foot bundle, mixed with a tenth of dry blades",
+   "photos": [
+    "g28-reed-tuft",
+    "g28-reed-fan",
+    "g28-reed-mixed",
+    "g28-cat-green"
+   ],
+   "material": "GreenBlade",
+   "details": [
+    "blade twists once",
+    "dry tip on one in five",
+    "pale middle line"
+   ]
+  },
+  {
+   "id": "stems",
+   "shape": "Round dry stems with joints and sheaths that stand above the blades and carry seed heads.",
+   "size_mm": [
+    5,
+    1500,
+    5
+   ],
+   "joins": "rise from the foot between blades",
+   "photos": [
+    "g28-reed-joint",
+    "g28-reed-ligule",
+    "g28-reed-heads"
+   ],
+   "material": "DryBlade",
+   "details": [
+    "joint every 150 to 250 mm",
+    "papery sheath",
+    "bent, not straight"
+   ]
+  },
+  {
+   "id": "grass-heads",
+   "shape": "Narrow straw colored seed heads on one third of the dry tufts higher than 1 m.",
+   "size_mm": [
+    25,
+    180,
+    20
+   ],
+   "joins": "end of a stem",
+   "photos": [
+    "g28-reed-heads"
+   ],
+   "material": "GrassHead",
+   "details": [
+    "branches pressed to the stem",
+    "some half empty",
+    "lean with the wind"
+   ]
+  },
+  {
+   "id": "cattail-stalks",
+   "shape": "Stiff round stalks with a brown velvet head and a thin bare spike above it, as real round mesh near.",
+   "size_mm": [
+    25,
+    2100,
+    25
+   ],
+   "joins": "one to four in the 141 tufts that have heads in SR2",
+   "photos": [
+    "g28-cat-hand",
+    "g28-cat-ruler",
+    "g28-cat-burst",
+    "g28-cat-snow",
+    "g28-cat-spots"
+   ],
+   "material": "CattailHead",
+   "details": [
+    "one in four burst with white fluff",
+    "old male spike above",
+    "some broken stalks"
+   ]
+  },
+  {
+   "id": "cattail-leaves",
+   "shape": "Flat strap leaves with a thick spongy base, longer than the heads, folded and twisted when dry.",
+   "size_mm": [
+    28,
+    1700,
+    6
+   ],
+   "joins": "wrap the stalk at the foot",
+   "photos": [
+    "g28-cat-width",
+    "g28-cat-leaf",
+    "g28-cat-dry",
+    "g28-cat-green"
+   ],
+   "material": "DryBlade",
+   "details": [
+    "fine parallel ribs",
+    "sheath open on one side",
+    "split tips"
+   ]
+  },
+  {
+   "id": "foot-litter",
+   "shape": "Broken old blades flat on the ground round the foot, with dark mud between the leaf bases.",
+   "size_mm": [
+    900,
+    900,
+    40
+   ],
+   "joins": "lies on the ground sheet and hides the start of the blades",
+   "photos": [
+    "g28-cat-foot",
+    "g28-cat-clump",
+    "g28-reed-dead"
+   ],
+   "material": "FootLitter",
+   "details": [
+    "crossed lying blades",
+    "grey from age",
+    "wet at the shore"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "dry-blades",
+   "travel": "10 to 60 mm at the tips, stiff",
+   "gap_mm": "none"
+  },
+  {
+   "part": "green-blades",
+   "travel": "20 to 120 mm, waves run over the whole shore from one side",
+   "gap_mm": "none"
+  },
+  {
+   "part": "cattail-stalks",
+   "travel": "15 to 50 mm, slow swing as a rod",
+   "gap_mm": "none"
+  }
+ ],
+ "materials": [
+  {
+   "name": "DryBlade",
+   "scan": [
+    "withered_grass",
+    "reed_roof_03"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.405,
+    0.387,
+    0.257
+   ],
+   "roughness": [
+    0.65,
+    0.92
+   ],
+   "uv": "One 2048 px atlas with 24 blades, stems and sheaths along the grain, 3 px per mm on blades.",
+   "wear": [
+    {
+     "what": "grey mold spots",
+     "where": "old blades",
+     "how": "rows of dark dots as in g28-reed-blade"
+    },
+    {
+     "what": "splits",
+     "where": "tips",
+     "how": "long tears"
+    },
+    {
+     "what": "bleaching",
+     "where": "upper side",
+     "how": "pale straw"
+    },
+    {
+     "what": "brown foot",
+     "where": "lowest 100 mm",
+     "how": "wet dark brown"
+    }
+   ],
+   "scan_use": "library scan gives grain and relief only; the picture is cut from the g28 photos",
+   "scan_to_add": "Atlases to add: ambientCG Foliage005 (dry blades). The ambientCG atlases named here are not in the library catalog yet; their previews were looked at on ambientcg.com.",
+   "light_through": 0.3
+  },
+  {
+   "name": "GreenBlade",
+   "scan": [
+    "Grass004",
+    "leafy_grass"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.389,
+    0.391,
+    0.288
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "uv": "Second half of the same atlas, front and back apart, 3 px per mm.",
+   "wear": [
+    {
+     "what": "dry tips",
+     "where": "one in five",
+     "how": "straw color for 50 to 200 mm"
+    },
+    {
+     "what": "brown spots",
+     "where": "older blades",
+     "how": "thin dashes"
+    },
+    {
+     "what": "dust",
+     "where": "near the road",
+     "how": "grey film"
+    }
+   ],
+   "scan_use": "library scan gives grain and relief only; the picture is cut from the g28 photos",
+   "scan_to_add": "Atlases to add: ambientCG Foliage001 and Foliage006 (green blades). The ambientCG atlases named here are not in the library catalog yet; their previews were looked at on ambientcg.com.",
+   "light_through": 0.45
+  },
+  {
+   "name": "GrassHead",
+   "scan": [
+    "withered_grass"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.55,
+    0.48,
+    0.34
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "uv": "Small cards on the blade atlas at 4 px per mm.",
+   "wear": [
+    {
+     "what": "lost seeds",
+     "where": "upper part",
+     "how": "gaps"
+    },
+    {
+     "what": "grey tint",
+     "where": "old heads",
+     "how": "duller"
+    },
+    {
+     "what": "bend",
+     "where": "whole head",
+     "how": "to one side"
+    }
+   ],
+   "scan_use": "library scan gives grain and relief only; the picture is cut from the g28 photos",
+   "scan_to_add": "Atlas to add: ambientCG Foliage002 (dry seed heads). The ambientCG atlases named here are not in the library catalog yet; their previews were looked at on ambientcg.com.",
+   "light_through": 0.3
+  },
+  {
+   "name": "CattailHead",
+   "scan": [
+    "Moss002",
+    "brown_mud"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.33,
+    0.2,
+    0.12
+   ],
+   "roughness": [
+    0.85,
+    1
+   ],
+   "uv": "Round wrap of the head on a 512 px sheet at 4 px per mm, white fluff on cards.",
+   "wear": [
+    {
+     "what": "burst skin",
+     "where": "one in four",
+     "how": "fluff (.82,.77,.68) hangs out"
+    },
+    {
+     "what": "rubbed tip",
+     "where": "top",
+     "how": "paler brown"
+    },
+    {
+     "what": "rain dark",
+     "where": "lower half",
+     "how": "darker brown"
+    }
+   ],
+   "scan_use": "only the velvet grain; color and fluff come from g28-cat-burst and g28-cat-seed"
+  },
+  {
+   "name": "FootLitter",
+   "scan": [
+    "withered_grass",
+    "brown_mud_leaves_01"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.3,
+    0.26,
+    0.19
+   ],
+   "roughness": [
+    0.8,
+    1
+   ],
+   "uv": "World scale mask layer plus 12 cards of lying blades.",
+   "wear": [
+    {
+     "what": "mud",
+     "where": "between leaf bases",
+     "how": "dark wet film"
+    },
+    {
+     "what": "grey age",
+     "where": "upper blades",
+     "how": "silver grey"
+    },
+    {
+     "what": "green new blade",
+     "where": "rim",
+     "how": "single thin blades"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "DryBlade",
+   "GreenBlade",
+   "GrassHead"
+  ],
+  "labels and print": {
+   "absent": "wild plant without any label"
+  },
+  "seams and panel gaps": [
+   "cattail-leaves",
+   "stems"
+  ],
+  "vents and grilles": {
+   "absent": "wild plant without grilles"
+  },
+  "hinges and latches": {
+   "absent": "stems bend, nothing on hinges"
+  },
+  "feet and casters": [
+   "foot-litter"
+  ],
+  "cables and strain relief": {
+   "absent": "nothing electrical"
+  },
+  "welds": {
+   "absent": "wild plant, no metal"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "dry-blades",
+   "green-blades"
+  ],
+  "underside": [
+   "foot-litter"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 480,
+   "keeps": "one tuft closer than 10 m: 26 to 60 bent strips, round heads"
+  },
+  {
+   "triangles": 170,
+   "keeps": "10 to 25 m: 14 wider strips, six sided heads"
+  },
+  {
+   "triangles": 48,
+   "keeps": "25 to 60 m: 6 bent cards"
+  },
+  {
+   "triangles": 12,
+   "keeps": "60 to 130 m: 3 crossed cards, fades out behind"
+  }
+ ],
+ "steps": [
+  "Read all 646 tuft places with height, width, turn, kind and number of heads from the SR2 meshes.",
+  "Cut blades, stems, sheaths and seed heads from the g28 photos and the atlases into one 2048 px sheet, dry on one half and green on the other.",
+  "Build eight dry and four green tufts from bent strips, three small, three middle and two tall dry ones.",
+  "Model the cattail stalk with round head, spike and three burst states and add it to the tufts that have heads.",
+  "Scale each tuft to the SR2 height and width within 5 percent and turn it at random.",
+  "Sink the foot by 60 mm, add foot litter and match the ground color at the rim.",
+  "Store wind weight 0 at the foot to 1 at the tip and a time shift for each blade; heads move as rods.",
+  "Make four detail levels, draw all copies of one kind together and cross fade the levels."
+ ],
+ "proof": [
+  "one dry, one green and one cattail tuft beside the SR2 cards",
+  "shore stretch at eye height",
+  "close view of head, sheath and blade back",
+  "foot of a tuft at the water line",
+  "view from above",
+  "ten seconds of wind along the shore",
+  "detail levels at their switch distance"
+ ],
+ "reuse": [
+  "the dry tuft is also used on cliffs and on the dock rubble"
+ ],
+ "cost": "646 tufts: 310,000 triangles if all stood near; a shore view with 30 near, 90 middle and 200 far costs about 40,000 (estimate). SR2 uses mostly 32 to 40 triangles for a tuft object.",
+ "decisions": [
+  {
+   "question": "One species or two?",
+   "chosen": "Reed canary grass for plain tufts, cattail where SR2 paints heads",
+   "why": "141 tufts show heads, the others do not"
+  },
+  {
+   "question": "Cattails also stand on dry high ground in SR2, is that right?",
+   "chosen": "Yes, keep every SR2 place",
+   "why": "places come first, even where a cattail would need wet soil; a damp mud patch is put under those"
+  },
+  {
+   "question": "Are tufts cut back beside the paths?",
+   "chosen": "No change, all stay",
+   "why": "players already know the open ways"
+  }
+ ],
+ "leaf_picture_rights": "Photo licenses are in photos.json; many iNaturalist photos are for non commercial use only. Cut the atlas from the CC0, CC BY and public domain ones, the ambientCG atlases or own photos if the model is ever published.",
+ "object": "Shore grass tufts and cattails (525 dry and 121 green tufts)",
+ "slug": "cattail-and-grass-tufts",
+ "file": "none yet",
+ "fasteners": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g28-cat-stand": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/148927335",
+   "license": "unstated, reference use only"
+  },
+  "g28-reed-tuft": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/267765249",
+   "license": "unstated, reference use only"
+  },
+  "g28-cat-green": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/377756291",
+   "license": "unstated, reference use only"
+  },
+  "g28-reed-heads": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/29577927",
+   "license": "unstated, reference use only"
+  },
+  "g28-cat-leaf": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/377756291",
+   "license": "unstated, reference use only"
+  },
+  "g28-reed-blade": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/329134263",
+   "license": "unstated, reference use only"
+  },
+  "g28-reed-snow": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/5088326",
+   "license": "unstated, reference use only"
+  },
+  "g28-cat-clump": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/102311317",
+   "license": "unstated, reference use only"
+  },
+  "g28-reed-dead": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/143598023",
+   "license": "unstated, reference use only"
+  },
+  "g28-reed-fan": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/135669423",
+   "license": "unstated, reference use only"
+  },
+  "g28-cat-dry": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/342201101",
+   "license": "unstated, reference use only"
+  },
+  "g28-reed-mixed": {
+   "object": "cattail and grass tufts",
+   "source": "http://www.inaturalist.org/observations/1862954",
+   "license": "unstated, reference use only"
+  },
+  "g28-reed-joint": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/5088326",
+   "license": "unstated, reference use only"
+  },
+  "g28-reed-ligule": {
+   "object": "cattail and grass tufts",
+   "source": "http://www.inaturalist.org/observations/1862954",
+   "license": "unstated, reference use only"
+  },
+  "g28-cat-hand": {
+   "object": "cattail and grass tufts",
+   "source": "http://inaturalist.ca/observations/2675432",
+   "license": "unstated, reference use only"
+  },
+  "g28-cat-ruler": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/168416470",
+   "license": "unstated, reference use only"
+  },
+  "g28-cat-burst": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/146249950",
+   "license": "unstated, reference use only"
+  },
+  "g28-cat-snow": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/199732026",
+   "license": "unstated, reference use only"
+  },
+  "g28-cat-spots": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/252305816",
+   "license": "unstated, reference use only"
+  },
+  "g28-cat-width": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/299104889",
+   "license": "unstated, reference use only"
+  },
+  "g28-cat-foot": {
+   "object": "cattail and grass tufts",
+   "source": "https://www.inaturalist.org/observations/71740432",
+   "license": "unstated, reference use only"
+  }
+ }
+}

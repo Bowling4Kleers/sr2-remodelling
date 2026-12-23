@@ -1,0 +1,431 @@
+{
+ "object": "White steel sign EMERGENCY EXIT ONLY PLEASE USE FRONT DOOR",
+ "slug": "front-door-exit-sign",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   750,
+   500,
+   7
+  ],
+  "features": [
+   "flat white sign 750 wide and 500 high with a thin red border line",
+   "three red lines of bold letters: EMERGENCY, EXIT ONLY, PLEASE USE FRONT DOOR",
+   "top line faded to pink on the right and covered by grey-brown dirt at the left",
+   "many small dark chips and rust spots",
+   "texture times tint 181,145,142, layers 180,143,140"
+  ],
+  "places": [
+   "sr2_intarmisdome01 D77 to D81 and D93, six more in sr2_intarmisdome_cars, on the walls by the exits on the lower and upper level"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Screen printed enamelled sheet steel safety sign with rolled edge and four corner screws",
+  "why": "chips with dark steel and rust spots in white and red paint are those of an old painted steel plate; the words and their places come from the game picture",
+  "sources": [
+   "library photos g8-sign-white, g8-sign-enamel, g9-sign-back, g9-sign-edge",
+   "plan photo g34-ex-signs: flat exit signs of plastic and metal"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic enamelled steel safety sign; no product page was matched",
+   "note": "printed enamel plates are far older than 2008 (general knowledge, no page opened)"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Sign (750 x 500)",
+   "mm": [
+    750,
+    500
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Depth in the mesh",
+   "mm": 7,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Sheet",
+   "mm": 1.2,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Rolled edge depth",
+   "mm": 7,
+   "from": "same as the depth of the original"
+  },
+  {
+   "what": "Corner radius",
+   "mm": 14,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Border line",
+   "mm": 6,
+   "from": "read from the original texture"
+  },
+  {
+   "what": "Letters line 2",
+   "mm": 122,
+   "from": "read from the original texture"
+  },
+  {
+   "what": "Letters line 3",
+   "mm": 58,
+   "from": "read from the original texture"
+  },
+  {
+   "what": "Screw hole",
+   "mm": 6,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g8-sign-white",
+   "g34-ex-signs"
+  ],
+  "back": [
+   "g9-sign-back"
+  ],
+  "side": [
+   "g9-sign-flat",
+   "g9-sign-edge"
+  ],
+  "top": [
+   "g9-sign-edge"
+  ],
+  "underside": [
+   "g9-sign-edge"
+  ]
+ },
+ "parts": [
+  {
+   "id": "plate",
+   "shape": "Thin steel sheet with all four edges rolled back 7, corners radius 14, slight 3 deep buckle near the lower right screw",
+   "size_mm": [
+    750,
+    500,
+    7
+   ],
+   "joins": "rests with its rolled rim on the wall",
+   "photos": [
+    "g8-sign-white",
+    "g9-sign-edge"
+   ],
+   "material": "White sign enamel",
+   "details": [
+    "chips down to steel at rim and screws",
+    "fine crack net in the enamel"
+   ]
+  },
+  {
+   "id": "red-print",
+   "shape": "Border line and three lines of bold sans letters as flat print, 0.05 thick, never raised",
+   "size_mm": [
+    720,
+    470,
+    1
+   ],
+   "joins": "printed on the plate",
+   "photos": [
+    "g34-ex-signs",
+    "g8-sign-white"
+   ],
+   "material": "White sign enamel",
+   "details": [
+    "right part of line 1 faded pink",
+    "letters broken by chips"
+   ]
+  },
+  {
+   "id": "corner-screws",
+   "shape": "Four round head screws with washers, one replaced by a longer hex screw",
+   "size_mm": [
+    14,
+    14,
+    5
+   ],
+   "joins": "go through the plate into plastic plugs in the wall",
+   "photos": [
+    "g8-sign-enamel",
+    "g9-sign-edge"
+   ],
+   "material": "Rusty screw steel",
+   "details": [
+    "rust run 60 long below each upper screw"
+   ]
+  },
+  {
+   "id": "back-face",
+   "shape": "Plain grey undercoat back with rust along the folded rim, seen at the lifted corner",
+   "size_mm": [
+    736,
+    486,
+    1
+   ],
+   "joins": "turned to the wall, 6 gap",
+   "photos": [
+    "g9-sign-back"
+   ],
+   "material": "White sign enamel",
+   "details": [
+    "rust runs",
+    "overspray of red dots"
+   ]
+  },
+  {
+   "id": "wall-shadow",
+   "shape": "Dirt outline on the wall: clean strip 5 wide at the lower rim and grey streaks under it",
+   "size_mm": [
+    760,
+    90,
+    1
+   ],
+   "joins": "thin transparent decal on the wall below the plate",
+   "photos": [
+    "g9-sign-edge"
+   ],
+   "material": "White sign enamel",
+   "details": [
+    "drip lines start at the two lower screws"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "sign-screws",
+   "type": "round head screw with washer",
+   "head": "round 9",
+   "drive": "slotted",
+   "finish": "rusty steel",
+   "size_mm": [
+    5,
+    40
+   ],
+   "count": 4,
+   "where": "corners, 22 from the edges",
+   "photos": [
+    "g8-sign-enamel"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "sign-text",
+   "text": "EMERGENCY / EXIT ONLY / PLEASE USE FRONT DOOR",
+   "symbol": "none",
+   "source": "original texture B26_exitonly_tm",
+   "size_mm": [
+    720,
+    470
+   ],
+   "place": "whole front",
+   "sits": "printed flat and glossy, worn",
+   "brand": "unbranded",
+   "brand_file": "",
+   "brand_texture": ""
+  }
+ ],
+ "materials": [
+  {
+   "name": "White sign enamel",
+   "scan": [
+    "PaintedMetal004",
+    "Rust007",
+    "Smear005",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.706,
+    0.561,
+    0.549
+   ],
+   "roughness": [
+    0.35,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "chips",
+     "where": "rim, screws, scattered",
+     "how": "dark steel spots 1 to 8 with brown edge"
+    },
+    {
+     "what": "brown film",
+     "where": "upper left",
+     "how": "streaky grey-brown dirt over the first letters"
+    },
+    {
+     "what": "fading",
+     "where": "upper right",
+     "how": "red goes to pink 196,84,120"
+    },
+    {
+     "what": "scratches",
+     "where": "lower half",
+     "how": "thin grey lines"
+    }
+   ],
+   "uv": "front 2048 by 1365 with sharp newly drawn letters, back 512"
+  },
+  {
+   "name": "Rusty screw steel",
+   "scan": [
+    "Rust003",
+    "Metal064"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.384,
+    0.29,
+    0.22
+   ],
+   "roughness": [
+    0.5,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "head slot",
+     "how": "brown"
+    },
+    {
+     "what": "bright edge",
+     "where": "slot",
+     "how": "from the driver"
+    },
+    {
+     "what": "run",
+     "where": "below",
+     "how": "orange streak on the plate"
+    }
+   ],
+   "uv": "64 px area on the front sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "White sign enamel",
+   "Rusty screw steel"
+  ],
+  "labels and print": [
+   "red-print"
+  ],
+  "seams and panel gaps": [
+   "plate"
+  ],
+  "vents and grilles": {
+   "absent": "flat plate"
+  },
+  "hinges and latches": {
+   "absent": "fixed plate"
+  },
+  "feet and casters": {
+   "absent": "hangs on the wall"
+  },
+  "cables and strain relief": {
+   "absent": "the sign is not lit"
+  },
+  "welds": {
+   "absent": "pressed from one sheet"
+  },
+  "screens and lights": {
+   "absent": "it is not a lit sign in the original"
+  },
+  "back": [
+   "back-face"
+  ],
+  "underside": [
+   "plate"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 420,
+   "keeps": "rolled rim, buckle, screw heads"
+  },
+  {
+   "triangles": 140,
+   "keeps": "rim and four screw discs"
+  },
+  {
+   "triangles": 24,
+   "keeps": "thin box with sign picture"
+  },
+  {
+   "triangles": 2,
+   "keeps": "one quad with the sign picture"
+  }
+ ],
+ "steps": [
+  "Make the plate with rolled rim and rounded corners at 750 by 500.",
+  "Set the three text lines new and sharp over the original picture, same line breaks, width and place.",
+  "Print border and letters flat and fade the right end of EMERGENCY to pink.",
+  "Add four screws with plugs, one odd screw, and the small buckle.",
+  "Paint chips, rust, brown film and runs in the places of the original.",
+  "Hang 12 copies with the text facing the hall; three different dirt masks."
+ ],
+ "proof": [
+  "Front beside D77 with equal line places.",
+  "Letters read from left to right on every placed copy.",
+  "Rim and corner close-up.",
+  "Lifted corner shows back and gap.",
+  "D81 and C257 show the exit text, not a billboard."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "D81 and C257 carry a slice of an advert",
+   "chosen": "they get the exit sign picture",
+   "why": "their names and places belong to the row of exit signs and the ten others show the sign; the advert is a slip in the original materials"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g8-sign-white": {
+   "object": "sign",
+   "source": "https://www.1stdibs.com/furniture/folk-art/signs/vintage-spitting-prohibited-prison-sign/id-f_14489922",
+   "license": "unstated, reference use only"
+  },
+  "g34-ex-signs": {
+   "object": "emergency exit lights",
+   "source": "https://www.compliancesigns.com/pd/ceiling-mount-exit-sign-nhe-6740ceiling",
+   "license": "unstated, reference use only"
+  },
+  "g9-sign-back": {
+   "object": "hanging sign",
+   "source": "https://www.1stdibs.com/furniture/folk-art/signs/1960s-green-white-painted-steel-two-hour-parking-street-sign/id-f_28730672",
+   "license": "unstated, reference use only"
+  },
+  "g9-sign-flat": {
+   "object": "hanging sign",
+   "source": "https://www.1stdibs.com/furniture/folk-art/signs/1960s-green-white-painted-steel-two-hour-parking-street-sign/id-f_28730672",
+   "license": "unstated, reference use only"
+  },
+  "g9-sign-edge": {
+   "object": "hanging sign",
+   "source": "https://www.1stdibs.com/furniture/folk-art/signs/1960s-green-white-painted-steel-two-hour-parking-street-sign/id-f_28730672",
+   "license": "unstated, reference use only"
+  },
+  "g8-sign-enamel": {
+   "object": "sign",
+   "source": "https://www.1stdibs.com/furniture/folk-art/signs/vintage-spitting-prohibited-prison-sign/id-f_14489922",
+   "license": "unstated, reference use only"
+  }
+ }
+}

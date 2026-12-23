@@ -1,0 +1,411 @@
+{
+ "object": "Plain side table of dark plywood",
+ "slug": "plywood-side-table",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1370,
+   781,
+   797
+  ],
+  "features": [
+   "flat top 1370 by 797",
+   "height 781",
+   "apron below the top",
+   "four square legs at the corners",
+   "dark stained plywood on all parts (tint.py plywood04 RGB 93,70,47)"
+  ],
+  "places": [
+   "sr2_ug_chunk159_mall_int A649 and A677, each carries an overhead projector"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Shop made plywood work table with apron and solid square legs",
+  "why": "top, apron and square legs are the simplest table joint; sizes are from the mesh",
+  "sources": [
+   "Group 13 plywood photos g13-ply-* (edge layers and faces)",
+   "Group 32 table photos g32-conf-edge"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic plywood table; no product page was matched",
+   "note": "plywood tables have no product year"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Top (1370 x 797)",
+   "mm": [
+    1370,
+    797
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Height",
+   "mm": 781,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Top thickness",
+   "mm": 35,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Apron (1070 x 102 x 14 and 600 x 102 x 14)",
+   "mm": [
+    1070,
+    102,
+    14,
+    600,
+    102,
+    14
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Leg (50 x 45)",
+   "mm": [
+    50,
+    45
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Leg set in (60 at the sides, 110 at the ends)",
+   "mm": [
+    60,
+    110
+   ],
+   "from": "read from the views"
+  }
+ ],
+ "views": {
+  "front": [
+   "g5-fold-mw-front"
+  ],
+  "back": [
+   "g32-conf-edge"
+  ],
+  "side": [
+   "g13-ply-corner"
+  ],
+  "top": [
+   "g13-ply-face-knot"
+  ],
+  "underside": [
+   "g5-fold-underside"
+  ]
+ },
+ "parts": [
+  {
+   "id": "top",
+   "shape": "Plywood sheet 35 thick, corner radius 6, upper edge radius 2, seven layers visible on the edges",
+   "size_mm": [
+    1370,
+    35,
+    797
+   ],
+   "joins": "steel angles and screws from below",
+   "photos": [
+    "g13-ply-corner"
+   ],
+   "material": "Dark stained plywood",
+   "details": [
+    "cup rings",
+    "pale worn front edge",
+    "clean rectangle where a machine stood before"
+   ]
+  },
+  {
+   "id": "aprons",
+   "shape": "Four boards 102 high and 14 thick between the legs, two 1070 and two 600 long, lower edge radius 2",
+   "size_mm": [
+    1070,
+    102,
+    14
+   ],
+   "joins": "tenoned into the legs",
+   "photos": [
+    "g32-conf-edge"
+   ],
+   "material": "Dark stained plywood",
+   "details": [
+    "one apron with a drill hole"
+   ]
+  },
+  {
+   "id": "legs",
+   "shape": "Slim square legs 50 by 45 with edges radius 3 and a slight bevel at the foot",
+   "size_mm": [
+    50,
+    770,
+    45
+   ],
+   "joins": "corner block and bolt inside the apron",
+   "photos": [
+    "g32-conf-edge"
+   ],
+   "material": "Dark stained plywood",
+   "details": [
+    "shoe marks up to 200",
+    "chipped foot"
+   ]
+  },
+  {
+   "id": "corner-blocks",
+   "shape": "Triangular wood blocks behind each corner with a hanger bolt",
+   "size_mm": [
+    70,
+    80,
+    70
+   ],
+   "joins": "screwed to both aprons",
+   "photos": [
+    "g5-fold-underside"
+   ],
+   "material": "Dark stained plywood",
+   "details": [
+    "glue drops",
+    "pencil numbers"
+   ]
+  },
+  {
+   "id": "glides",
+   "shape": "Round steel nail glides 22 across and 5 high with a softly domed face, one driven into the end grain of every leg",
+   "size_mm": [
+    22,
+    5,
+    22
+   ],
+   "joins": "nailed into the leg foot",
+   "photos": [
+    "g5-bench-foot"
+   ],
+   "material": "Zinc plated steel",
+   "details": [
+    "rust and floor wax"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "hanger-bolt",
+   "type": "hex nut on hanger bolt with washer",
+   "head": "hex",
+   "drive": "hex 13",
+   "finish": "zinc",
+   "size_mm": [
+    13,
+    8
+   ],
+   "count": 4,
+   "where": "corner blocks",
+   "photos": [
+    "g5-fold-underside"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dark stained plywood",
+   "scan": [
+    "plywood",
+    "Wood066",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.365,
+    0.275,
+    0.184
+   ],
+   "roughness": [
+    0.42,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "worn varnish",
+     "where": "edges and hand places",
+     "how": "paler dry wood, 5 to 30 wide"
+    },
+    {
+     "what": "splinters and dents",
+     "where": "lower edges and corners",
+     "how": "small torn face layer with light wood below"
+    },
+    {
+     "what": "rings and spots",
+     "where": "level faces",
+     "how": "dull cup rings and dark drops"
+    },
+    {
+     "what": "layer lines",
+     "where": "cut edges",
+     "how": "five to nine thin layers show, dirt in the open ones"
+    }
+   ],
+   "uv": "grain with the long side of each board; 1024 px per m, each board starts elsewhere; edge strip with layers on the trim sheet"
+  },
+  {
+   "name": "Zinc plated steel",
+   "scan": [
+    "Metal049B",
+    "Metal041A",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.52,
+    0.51,
+    0.48
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dull bloom",
+     "where": "flat faces",
+     "how": "chalky grey film"
+    },
+    {
+     "what": "brown rust",
+     "where": "slots and edges",
+     "how": "orange-brown points"
+    },
+    {
+     "what": "driver marks",
+     "where": "slots",
+     "how": "bright burrs"
+    }
+   ],
+   "uv": "one 512 sheet for all small steel parts, 2048 px per m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark stained plywood"
+  ],
+  "labels and print": {
+   "absent": "no words on it"
+  },
+  "seams and panel gaps": [
+   "top",
+   "aprons"
+  ],
+  "vents and grilles": {
+   "absent": "no opening"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens here"
+  },
+  "feet and casters": [
+   "glides"
+  ],
+  "cables and strain relief": {
+   "absent": "the projector brings its own cord"
+  },
+  "welds": {
+   "absent": "wood joints only"
+  },
+  "screens and lights": {
+   "absent": "no lamp on it"
+  },
+  "back": [
+   "aprons"
+  ],
+  "underside": [
+   "corner-blocks",
+   "glides"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 620,
+   "keeps": "edge rounds, blocks, glides"
+  },
+  {
+   "triangles": 260,
+   "keeps": "no blocks or glides"
+  },
+  {
+   "triangles": 84,
+   "keeps": "plain boxes without rounds"
+  },
+  {
+   "triangles": 24,
+   "keeps": "top and four legs"
+  }
+ ],
+ "steps": [
+  "Copy top size, apron height and leg places from A649.",
+  "Build top, aprons and legs with small rounds.",
+  "Add blocks, bolts and glides below.",
+  "Show the plywood layers on all cut edges.",
+  "Paint rings, clean rectangle and worn front edge.",
+  "Turn the second table so its stains differ and set both level on the floor."
+ ],
+ "proof": [
+  "Beside A649 from the front.",
+  "Underside with blocks.",
+  "Edge close with layers.",
+  "Foot with glide on the floor.",
+  "Both tables with projector on top."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Leg material",
+   "chosen": "stained solid wood",
+   "why": "the original uses the plywood picture; a real leg this slim is solid, same color"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g5-fold-mw-front": {
+   "object": "Midwest Folding Products catalog, made 18 March 2002: EF series tables",
+   "source": "https://web.archive.org/web/20060320092013/http://www.midwestfolding.com/hoscat.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g32-conf-edge": {
+   "object": "conference tables",
+   "source": "https://www.1stdibs.com/furniture/tables/conference-tables/antique-french-empire-mahogany-double-pedestal-dining-conference-table/id-f_41715892",
+   "license": "unstated, reference use only"
+  },
+  "g13-ply-corner": {
+   "object": "ply",
+   "source": "https://mbspbs.com/p/34-in-x-4-ft-x-8-ft-cdx-plywood/34CDX",
+   "license": "unstated, reference use only"
+  },
+  "g13-ply-face-knot": {
+   "object": "ply",
+   "source": "https://iveylumber.com/p/treated-cdx-ply-000000025607",
+   "license": "unstated, reference use only"
+  },
+  "g5-fold-underside": {
+   "object": "folding table a",
+   "source": "https://res.katom.com/products/228/228-CF3096PX01/228-CF3096PX01_catalog.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g5-bench-foot": {
+   "object": "weight bench",
+   "source": "https://www.roguefitness.com/rogue-flat-utility-bench-2-0",
+   "license": "unstated, reference use only"
+  }
+ }
+}

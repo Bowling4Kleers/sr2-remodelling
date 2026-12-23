@@ -1,0 +1,17 @@
+name: Claim a model
+description: Reserve plans or models so nobody else starts on them.
+title: "Claim: "
+body:
+  - type: input
+    id: what
+    attributes:
+      label: What do you want to make?
+      description: Up to five plan names or model numbers from the page.
+      placeholder: 32-police-station/desk-lamp, SR2-00123
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Working with
+      description: By hand, or the name of your AI model. Optional.

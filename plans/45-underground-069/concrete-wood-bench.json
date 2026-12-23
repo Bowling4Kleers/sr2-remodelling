@@ -1,0 +1,485 @@
+{
+ "object": "Park bench with thick cast sides and wood boards",
+ "slug": "concrete-wood-bench",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   2511,
+   1184,
+   829
+  ],
+  "features": [
+   "two rough cast concrete side pieces 2511 apart outside, 90 thick, with a stepped seat and high back outline",
+   "three seat boards, four back boards, pale grey-brown, small gaps",
+   "three black flat steel straps behind and below with a bolt at each board",
+   "concrete 131,125,119, boards 152,146,128 with layers"
+  ],
+  "places": [
+   "Great hall, visitor path. 1 in sr2_ug_chunk069_cv (object at x, height, z in metres): 1265 at -1035.6, -83.4, 619.1"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Precast concrete end park bench with painted timber slats and three steel strap stiffeners",
+  "why": "heavy precast ends with boards bolted across them are named as the usual build in the 1988 bench patent; straps are as the original shows",
+  "sources": [
+   "https://patents.google.com/patent/US5649743A/en - vandal resistant bench, filed 1995, published 1997-07-22 (title, dates and figures seen)",
+   "https://patents.google.com/patent/US4717202A/en - outdoor courtesy bench, 1988; its text names precast concrete legs with slats and lag bolts, read in the search result (title, dates and figures seen)",
+   "Wikipedia article Bench, pictures only (own photos g45-bn-niagara, g45-bn-garden)"
+  ],
+  "period": {
+   "introduced": "1988",
+   "source": "https://patents.google.com/patent/US4717202A/en",
+   "note": "patent of 1988 names precast concrete legs with wood slats as common"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole bench (2511 x 1184 x 829)",
+   "mm": [
+    2511,
+    1184,
+    829
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Side piece thickness",
+   "mm": 90,
+   "from": "read from the front picture"
+  },
+  {
+   "what": "Seat height",
+   "mm": 440,
+   "from": "read from the side picture"
+  },
+  {
+   "what": "Seat depth",
+   "mm": 400,
+   "from": "read from the side picture"
+  },
+  {
+   "what": "Seat board (125 x 45)",
+   "mm": [
+    125,
+    45
+   ],
+   "from": "read from the side picture"
+  },
+  {
+   "what": "Back board (140 x 38)",
+   "mm": [
+    140,
+    38
+   ],
+   "from": "read from the front picture"
+  },
+  {
+   "what": "Board gap",
+   "mm": 18,
+   "from": "read from the back picture"
+  },
+  {
+   "what": "Strap (40 x 6)",
+   "mm": [
+    40,
+    6
+   ],
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g45-bn-garden",
+   "g45-bn-niagara"
+  ],
+  "back": [
+   "g4-benchback",
+   "g45-bn-niagara"
+  ],
+  "side": [
+   "g45-bn-pat",
+   "g4-benchside40"
+  ],
+  "top": [
+   "g4-slatpeel2",
+   "g45-bn-garden"
+  ],
+  "underside": [
+   "g45-bn-pat",
+   "g4-slatbolt"
+  ]
+ },
+ "parts": [
+  {
+   "id": "side-pieces",
+   "shape": "Cast slab 90 thick with the measured outline: hollow front foot, level seat step, back leaning 12 degrees; edges radius 10, rough exposed stones",
+   "size_mm": [
+    829,
+    1184,
+    90
+   ],
+   "joins": "stands free on the cave floor; board ends sit in cast steps",
+   "photos": [
+    "g45-bn-niagara",
+    "g4-benchside40"
+   ],
+   "material": "Damp cast concrete",
+   "details": [
+    "broken nose at one foot",
+    "two cast lifting holes"
+   ]
+  },
+  {
+   "id": "seat-boards",
+   "shape": "Three planed boards with rounded upper edges radius 8, slightly dished by use",
+   "size_mm": [
+    2330,
+    45,
+    125
+   ],
+   "joins": "two bolts into each side piece",
+   "photos": [
+    "g4-slatpeel2",
+    "g45-bn-garden"
+   ],
+   "material": "Grey painted slats",
+   "details": [
+    "end checks",
+    "peeled paint near the bolts"
+   ]
+  },
+  {
+   "id": "back-boards",
+   "shape": "Four boards that follow the slanted back, the top one 20 higher in the middle by warp",
+   "size_mm": [
+    2330,
+    140,
+    38
+   ],
+   "joins": "two bolts into each side piece",
+   "photos": [
+    "g4-benchback",
+    "g45-bn-garden"
+   ],
+   "material": "Grey painted slats",
+   "details": [
+    "cut initials",
+    "one repaired lighter board"
+   ]
+  },
+  {
+   "id": "straps",
+   "shape": "Three black flat bars bent round seat and back from behind, 40 wide",
+   "size_mm": [
+    40,
+    950,
+    520
+   ],
+   "joins": "one carriage bolt at each board",
+   "photos": [
+    "g4-benchback",
+    "g45-bn-pat"
+   ],
+   "material": "Black strap steel",
+   "details": [
+    "paint worn at the bend",
+    "rust round nuts"
+   ]
+  },
+  {
+   "id": "bolt-heads",
+   "shape": "Domed bolt heads sunk 3 in the boards with a dark ring of dirt",
+   "size_mm": [
+    20,
+    5,
+    20
+   ],
+   "joins": "through board and strap, nut behind",
+   "photos": [
+    "g4-slatbolt"
+   ],
+   "material": "Black strap steel",
+   "details": [
+    "one missing, open hole"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "board-bolts",
+   "type": "carriage bolt",
+   "head": "round domed 20",
+   "drive": "square neck, hex nut",
+   "finish": "dull black with rust",
+   "size_mm": [
+    10,
+    70
+   ],
+   "count": 35,
+   "where": "every board at both sides and three straps",
+   "photos": [
+    "g4-slatbolt"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Damp cast concrete",
+   "scan": [
+    "Concrete034",
+    "Concrete048",
+    "SurfaceImperfections008",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.514,
+    0.49,
+    0.467
+   ],
+   "roughness": [
+    0.7,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "water stain",
+     "where": "below edges and joints",
+     "how": "dark tongues with a pale lime rim"
+    },
+    {
+     "what": "worn lane",
+     "where": "middle of walking faces",
+     "how": "smoother, stones of the mix showing"
+    },
+    {
+     "what": "chips",
+     "where": "outer edges",
+     "how": "rough pale breaks 10 to 80 across"
+    },
+    {
+     "what": "lime crust",
+     "where": "drip lines",
+     "how": "white-tan raised dots and runs"
+    },
+    {
+     "what": "exposed stones",
+     "where": "whole side face",
+     "how": "pebbles 4 to 10 stand out 1"
+    }
+   ],
+   "uv": "world mapping at 512 px per m on a 4 by 4 m sheet; second UV set at 128 px per m for stains placed by hand"
+  },
+  {
+   "name": "Grey painted slats",
+   "scan": [
+    "Planks021",
+    "Wood026",
+    "Wood066",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.596,
+    0.573,
+    0.502
+   ],
+   "roughness": [
+    0.72,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "raised grey grain",
+     "where": "upper faces",
+     "how": "silver-grey ridges with dark grooves between"
+    },
+    {
+     "what": "end checks",
+     "where": "last 40 to 200 of each board",
+     "how": "black splits 1 to 4 wide"
+    },
+    {
+     "what": "nail stains",
+     "where": "round every nail",
+     "how": "blue-black halo with a run along the grain"
+    },
+    {
+     "what": "damp foot",
+     "where": "lowest 60 to 200",
+     "how": "darker band with a pale salt edge"
+    },
+    {
+     "what": "peeling paint",
+     "where": "bolt zones and front edge",
+     "how": "grey wood with curled paint edges"
+    },
+    {
+     "what": "seat polish",
+     "where": "middle of the seat",
+     "how": "smooth, darker"
+    }
+   ],
+   "uv": "grain runs with each board; one trim sheet with ten different boards at 1024 px per m, each board starts elsewhere; end grain strip on the same sheet"
+  },
+  {
+   "name": "Black strap steel",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal012",
+    "Scratches003",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.149,
+    0.141,
+    0.133
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Damp cast concrete",
+   "Grey painted slats",
+   "Black strap steel"
+  ],
+  "labels and print": {
+   "absent": "no words or labels on the original"
+  },
+  "seams and panel gaps": [
+   "seat-boards",
+   "back-boards"
+  ],
+  "vents and grilles": {
+   "absent": "no openings for air"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": [
+   "side-pieces"
+  ],
+  "cables and strain relief": {
+   "absent": "no electricity in it"
+  },
+  "welds": {
+   "absent": "no welded joint"
+  },
+  "screens and lights": {
+   "absent": "gives no light"
+  },
+  "back": [
+   "straps",
+   "back-boards"
+  ],
+  "underside": [
+   "straps",
+   "seat-boards"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2600,
+   "keeps": "bolts, rounded boards, pebbles in the normal map"
+  },
+  {
+   "triangles": 850,
+   "keeps": "boards with bevel, straps"
+  },
+  {
+   "triangles": 260,
+   "keeps": "boxes for boards"
+  },
+  {
+   "triangles": 60,
+   "keeps": "two sides and two slabs"
+  }
+ ],
+ "steps": [
+  "Trace the side outline from the original and extrude 90 with soft edges.",
+  "Place three seat and four back boards with 18 gaps.",
+  "Bend the three straps from behind and set all bolts.",
+  "Warp the top board and swap one for a lighter repair board.",
+  "Bevel every outer edge that a player can see from 1 m, unwrap by material and bake the fine shapes into the lower detail levels.",
+  "Paint the wear listed with each material from its cause: ceiling drips, hands, feet and damp ground; no even noise.",
+  "Place all copies from the original positions and give each its own turn of wear and drips."
+ ],
+ "proof": [
+  "Front and back beside the original: board count, strap places.",
+  "Seat edge with bolt heads.",
+  "View from below with straps and nuts.",
+  "Close-up from 0.5 m at the joints and fasteners: every part touches or is held by the part named in the plan.",
+  "Back and underside pictures show finished faces without holes or missing sides.",
+  "Same camera and light as the original picture: outline, colour and proportions agree side by side."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Reuse the park bench of group 4?",
+   "chosen": "an own plan is made",
+   "why": "that bench has green cast iron ends; this one has thick concrete sides and three straps, only the wood picture is the same"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g4-benchback": {
+   "object": "park bench",
+   "source": "https://www.1stdibs.com/furniture/building-garden/garden-furniture/neoclassical-style-cast-iron-wood-park-bench/id-f_19174842/",
+   "license": "unstated, reference use only"
+  },
+  "g4-benchside40": {
+   "object": "park bench",
+   "source": "https://www.chairish.com/product/4955998/cast-iron-and-wood-slat-park-bench-newly-restored-ca-1940s",
+   "license": "unstated, reference use only"
+  },
+  "g4-slatpeel2": {
+   "object": "park bench",
+   "source": "https://www.alamy.com/stock-photo/vertical-wood-slats.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-slatbolt": {
+   "object": "park bench",
+   "source": "https://www.istockphoto.com/photo/old-weathered-wooden-bench-slats-fixed-with-eroded-carriage-bolts-vignette-background-gm1494050921-517526077",
+   "license": "unstated, reference use only"
+  }
+ }
+}

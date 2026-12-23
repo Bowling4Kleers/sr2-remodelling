@@ -1,0 +1,1011 @@
+{
+ "object": "Low harbor chain link fence sections D, F, G with dome capped posts and concrete stubs",
+ "slug": "chain-fence",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   118,
+   4212,
+   2387
+  ],
+  "features": [
+   "Waist wide pipes with a dome cap on every post, no barbed wire at all",
+   "Top and bottom pipe only, no middle pipe",
+   "Net on the outer face, 2187 high, nearly touching the ground",
+   "Each section has one post at one end and two free ears at the other end so sections can be chained",
+   "Section G is 3168 long, D 4212 and F 1715"
+  ],
+  "places": [
+   "Two runs in sr2_chunk140 near z -1015: a short one from x 1587 to 1595 and a longer one from x 1604 to 1628, together seven D sections (2367, 2370, 2373, 2375, 2377, 2379, 2386), four F sections (2365, 2369, 2383, 2407), one G section (2385) and twelve concrete stubs; the closing posts 2380 and 2399 are the object knob-fence-post"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the game still shows its 2008 model with painted-on detail"
+  ],
+  "keep": [
+   "three lengths and the way they chain",
+   "height 2387 with cap"
+  ]
+ },
+ "counterpart": {
+  "variant": "Galvanized chain link fence, 7 ft fabric, 4 in terminal posts, 2-3/8 in top and bottom rail, dome post caps, about 2005",
+  "why": "Every fitting of the original exists in the fence drawings: dome cap, brace band with rail cup, tension bar and a bottom rail instead of a tension wire.",
+  "sources": [
+   "https://www.hooverfence.com/chain-link-fence-drawings",
+   "https://www.hooverfence.com/chain-link-male-strap-hinge",
+   "https://commons.wikimedia.org/wiki/File:Centre_Avenue_Bridges;_New_Rochelle,_NY-2.jpg"
+  ],
+  "period": {
+   "introduced": "by 1958",
+   "source": "https://patents.google.com/patent/US2836397/en (US patent 2836397, Chain link fencing, granted 1958-05-27); https://patents.google.com/patent/US3674243/en (US patent 3674243, Rail and brace end coupling, granted 1972-07-04)",
+   "note": "Tubular post and chain link fabric in a patent of 1958, rail and brace cups in 1972. The pictured fittings are current shop parts of the same old form."
+  }
+ },
+ "brand": {
+  "lookup": [
+   "library.py brand fence"
+  ],
+  "result": "No game brand listed for this item",
+  "chosen": "ULTOR",
+  "file": null,
+  "texture": null,
+  "shown": "no mark is placed, because neither the original nor the photographed fences show one"
+ },
+ "dimensions": [
+  {
+   "what": "post pipe",
+   "mm": 101.6,
+   "from": "original mesh 104; 4 in pipe"
+  },
+  {
+   "what": "post height without cap",
+   "mm": 2294,
+   "from": "original mesh 2367"
+  },
+  {
+   "what": "cap",
+   "mm": [
+    117,
+    111,
+    93
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "rails",
+   "mm": 60.3,
+   "from": "original mesh 60 by 67"
+  },
+  {
+   "what": "rail lengths D, G, F",
+   "mm": [
+    3930,
+    2886,
+    1434
+   ],
+   "from": "original meshes 2367, 2385, 2365"
+  },
+  {
+   "what": "net fields D, G, F",
+   "mm": [
+    3846,
+    2803,
+    1349
+   ],
+   "from": "original meshes"
+  },
+  {
+   "what": "net height",
+   "mm": 2187,
+   "from": "original mesh"
+  },
+  {
+   "what": "rail centers above the post foot",
+   "mm": [
+    71,
+    2186
+   ],
+   "from": "original mesh, up -1088 and 1027 against -1159"
+  },
+  {
+   "what": "net wire",
+   "mm": 3.8,
+   "from": "9 gauge wire as in 4-building/fence"
+  },
+  {
+   "what": "stub",
+   "mm": [
+    204,
+    376
+   ],
+   "from": "original mesh 193 by 204 by 376"
+  }
+ ],
+ "views": {
+  "front": [
+   "g16-rz-prison",
+   "g16-cl-walkgate",
+   "g16-cf-railweave"
+  ],
+  "back": [
+   "g4-railend",
+   "g9-fence-braceband"
+  ],
+  "side": [
+   "g4-rustypost",
+   "g4-footing"
+  ],
+  "top": [
+   "g4-railend",
+   "g9-fence-railend"
+  ],
+  "underside": [
+   "g4-bottomwire",
+   "g4-footing"
+  ]
+ },
+ "parts": [
+  {
+   "id": "dock-post",
+   "shape": "Round pipe with a lengthwise weld line, 5 wall, standing in the concrete stub; the section owns only the post on its right end.",
+   "size_mm": [
+    101.6,
+    101.6,
+    2294
+   ],
+   "joins": "rails bolt to it from the left; the next section bolts its free ears on the other side",
+   "photos": [
+    "g9-fence-railend",
+    "g4-rustypost",
+    "g4-footing"
+   ],
+   "material": "Dock fence zinc",
+   "details": [
+    "rust collar at the ground",
+    "pale stripe where an old sign band sat at 1500",
+    "weld line toward the road"
+   ]
+  },
+  {
+   "id": "dome-cap",
+   "shape": "Dome with a straight skirt of 40, thin wall and slightly wavy lower edge.",
+   "size_mm": [
+    117,
+    111,
+    93
+   ],
+   "joins": "slipped over the post with 3 play",
+   "photos": [
+    "g4-railend",
+    "g9-fence-railend",
+    "g16-cl-walkgate"
+   ],
+   "material": "Cast fence fittings",
+   "details": [
+    "turned at random",
+    "dull crown with bird dirt"
+   ]
+  },
+  {
+   "id": "rails",
+   "shape": "Top and bottom pipe. The D length has one swaged joint at 1310 from the post, G and F have none.",
+   "size_mm": [
+    3930,
+    60.3,
+    60.3
+   ],
+   "joins": "right end in a cup at the post, left end in a flat ear for the next post",
+   "photos": [
+    "g4-railend",
+    "g16-cf-railweave",
+    "g9-fence-railend"
+   ],
+   "material": "Dock fence zinc",
+   "details": [
+    "top pipe worn smooth by hands at 2 places",
+    "bottom pipe dented and dusty",
+    "lengths 3930, 2886 and 1434"
+   ],
+   "count": 2
+  },
+  {
+   "id": "rail-cups",
+   "shape": "Cast cup 76 across and 60 deep at the rail end, flattening to an ear that sits on a steel band 29 high round the post.",
+   "size_mm": [
+    214,
+    120,
+    29
+   ],
+   "joins": "carriage bolt through band ears and cup ear",
+   "photos": [
+    "g4-railend",
+    "g9-fence-braceband",
+    "g4-braceband"
+   ],
+   "material": "Cast fence fittings",
+   "details": [
+    "cup not fully pushed on, 6 of rail bare",
+    "casting line",
+    "the band stands 10 off at its ears"
+   ],
+   "count": 4
+  },
+  {
+   "id": "end-pipes",
+   "shape": "Slim upright pipe pressed to 28 thickness at both ends of the net, 60 inside the post.",
+   "size_mm": [
+    41,
+    28,
+    2189
+   ],
+   "joins": "ears 114 by 55 at the foot of the left pipe and 64 by 43 at the right one bolt to the posts",
+   "photos": [
+    "g4-braceband",
+    "g16-cl-walkgate"
+   ],
+   "material": "Dock fence zinc",
+   "details": [
+    "foot rust",
+    "ear bent 4 degrees"
+   ],
+   "count": 2
+  },
+  {
+   "id": "tension-bars",
+   "shape": "Flat bar threaded through the last loops of the net, standing 10 above and 8 below it.",
+   "size_mm": [
+    16,
+    5,
+    2205
+   ],
+   "joins": "pressed to the end pipes by five thin bands each",
+   "photos": [
+    "g9-fence-braceband",
+    "g4-bandstack"
+   ],
+   "material": "Dock fence zinc",
+   "details": [
+    "wire passes in front and behind in turn",
+    "bar tip rusty"
+   ],
+   "count": 2
+  },
+  {
+   "id": "dock-net",
+   "shape": "Woven net as two alpha sheets 4 apart with real twisted points along the top edge at the closest level and folded knuckles at the bottom.",
+   "size_mm": [
+    3846,
+    14,
+    2187
+   ],
+   "joins": "hangs on the outer side of both pipes, tied every 600",
+   "photos": [
+    "g16-cf-weave",
+    "g16-cf-railweave",
+    "g9-fence-rust"
+   ],
+   "material": "Net wire",
+   "details": [
+    "leans outward by 20 in the lower middle",
+    "dead grass woven in at the foot",
+    "repair with thinner wire 180 across in section 2386"
+   ]
+  },
+  {
+   "id": "ties",
+   "shape": "Soft aluminum wire bent round the pipe and hooked into the net with one twist.",
+   "size_mm": [
+    74,
+    74,
+    12
+   ],
+   "joins": "every 600 along both pipes",
+   "photos": [
+    "g4-footing",
+    "g4-railend",
+    "g16-cf-railweave"
+   ],
+   "material": "Cast fence fittings",
+   "details": [
+    "ends point in different ways",
+    "two are broken open"
+   ],
+   "count": 14
+  },
+  {
+   "id": "dock-stub",
+   "shape": "Round concrete foot 204 across, top sloped to one side, edge broken away in places; hole and torn pipe rim for the knocked over state.",
+   "size_mm": [
+    193,
+    204,
+    376
+   ],
+   "joins": "324 below and 52 above the ground plane; the post stands 200 deep in it",
+   "photos": [
+    "g4-footing",
+    "g11-pf-basecr",
+    "g11-pf-base"
+   ],
+   "material": "Dock concrete",
+   "details": [
+    "crack from post to rim",
+    "rust ring",
+    "small stones washed bare"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "band-bolts",
+   "type": "carriage bolt 5/16 by 1-1/4 with nut",
+   "head": "low dome 18 across, 4 high",
+   "drive": "nut 12.7 across flats",
+   "finish": "galvanized with orange ring",
+   "size_mm": [
+    18,
+    18,
+    38
+   ],
+   "count": 18,
+   "where": "four rail cups, two ears and ten tension bands of one section",
+   "photos": [
+    "g4-braceband",
+    "g9-fence-band",
+    "g16-cl-carriage"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dock fence zinc",
+   "scan": [
+    "Metal040",
+    "Metal053C",
+    "Rust005",
+    "SurfaceImperfections010"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.52,
+    0.52,
+    0.49
+   ],
+   "roughness": [
+    0.46,
+    0.76
+   ],
+   "wear": [
+    {
+     "what": "sea bloom",
+     "where": "upper sides",
+     "how": "white chalk patches"
+    },
+    {
+     "what": "ground rust",
+     "where": "lowest 200 of the posts",
+     "how": "brown scale and orange halo"
+    },
+    {
+     "what": "hand polish",
+     "where": "top pipe",
+     "how": "smooth darker grey"
+    },
+    {
+     "what": "drips",
+     "where": "below the cups",
+     "how": "tan lines"
+    }
+   ],
+   "uv": "pipes unrolled with the seam toward the net, 1 px per mm, three rail strips shared by D, F and G"
+  },
+  {
+   "name": "Cast fence fittings",
+   "scan": [
+    "Metal049B",
+    "Metal055A"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.52
+   ],
+   "roughness": [
+    0.42,
+    0.68
+   ],
+   "wear": [
+    {
+     "what": "white dots",
+     "where": "cups",
+     "how": "chalky spots"
+    },
+    {
+     "what": "dents",
+     "where": "cap crowns",
+     "how": "light edges"
+    },
+    {
+     "what": "dirt",
+     "where": "between band and cup",
+     "how": "brown line"
+    }
+   ],
+   "uv": "box projection, 2 px per mm"
+  },
+  {
+   "name": "Net wire",
+   "scan": [
+    "Metal039",
+    "Metal022",
+    "Rust006"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.4,
+    0.38,
+    0.35
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "crossings of the wires and the lowest 400",
+     "how": "orange-brown specks that join into short streaks"
+    },
+    {
+     "what": "dust and soil",
+     "where": "bottom loops",
+     "how": "tan film that kills the shine"
+    },
+    {
+     "what": "rubbed zinc",
+     "where": "at hand height round the free edge of the panel",
+     "how": "slightly brighter grey"
+    }
+   ],
+   "uv": "one 508 by 508 mm repeating net tile at 2 px per mm, shared with 4-building/fence; wear comes from a second panel-wide mask so the repeat is hidden"
+  },
+  {
+   "name": "Dock concrete",
+   "scan": [
+    "Concrete034",
+    "Concrete047A",
+    "SurfaceImperfections010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.47,
+    0.45,
+    0.41
+   ],
+   "roughness": [
+    0.86,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "rust ring",
+     "where": "round the post",
+     "how": "orange-brown stain"
+    },
+    {
+     "what": "broken rim",
+     "where": "two to four places",
+     "how": "fresh lighter grain"
+    },
+    {
+     "what": "soil line",
+     "where": "52 below the top",
+     "how": "dark band"
+    }
+   ],
+   "uv": "box projection, 1 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dock fence zinc",
+   "Net wire",
+   "Dock concrete"
+  ],
+  "labels and print": {
+   "absent": "a plain fence section carries no plate; none on the original"
+  },
+  "seams and panel gaps": [
+   "rails",
+   "dome-cap"
+  ],
+  "vents and grilles": {
+   "absent": "open net only"
+  },
+  "hinges and latches": {
+   "absent": "these sections have no gate"
+  },
+  "feet and casters": [
+   "dock-stub"
+  ],
+  "cables and strain relief": {
+   "absent": "no wiring"
+  },
+  "welds": [
+   "dock-post"
+  ],
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "rail-cups",
+   "end-pipes"
+  ],
+  "underside": [
+   "rails",
+   "dock-stub"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 7200,
+   "keeps": "D length with 16-sided pipes, cups, bands, bolts, real wire edge on top; G 6600, F 5600"
+  },
+  {
+   "triangles": 2300,
+   "keeps": "10-sided pipes, cups as simple solids, bolts as small domes, alpha net"
+  },
+  {
+   "triangles": 520,
+   "keeps": "6-sided post, 4-sided rails, cap as a cone, one alpha sheet"
+  },
+  {
+   "triangles": 70,
+   "keeps": "two flat rails, a 4-sided post and one alpha sheet"
+  }
+ ],
+ "steps": [
+  "Lock the three originals D, F and G and mark the chain points at both ends.",
+  "Make post, cap, cups and end pipes once, then set them at the three lengths.",
+  "Use the shared net tile, cut it to 3846, 2803 and 1349 and add the top points and lower knuckles.",
+  "Thread the tension bars, add bands, bolts and ties with small turns.",
+  "Lean the net, add the repair patch in one D copy and the grass at the foot.",
+  "Cast the stub with the hole version and set it 324 deep.",
+  "Unwrap with shared rail strips, bake, paint ground rust from the world height and sea bloom from above.",
+  "Chain two sections and the closing post and check that ears and bands do not cut into each other.",
+  "Reduce to the four levels and test the net against sky and against the dark road."
+ ],
+ "proof": [
+  "Run of three sections with closing post beside the original",
+  "Post head with cap, cups and band",
+  "Net edge with tension bar at 250 mm",
+  "Joint between two sections from behind",
+  "Post foot with stub and soil",
+  "Net at 15 and 40 m without flicker"
+ ],
+ "reuse": [
+  "net tile, cups, bands and ties from 4-building/fence",
+  "stub is shared with chain-gate-d and knob-fence-post"
+ ],
+ "decisions": [
+  {
+   "question": "Should barbed wire be added?",
+   "chosen": "No barbed wire or coil",
+   "why": "The original low fence has none, only the high prison fences carry it."
+  },
+  {
+   "question": "Is the bottom pipe kept?",
+   "chosen": "Yes, a full pipe",
+   "why": "The original has a pipe of the same size below as above, not a tension wire."
+  },
+  {
+   "question": "Which side does the net hang on?",
+   "chosen": "The outer face, 30 off the pipe center",
+   "why": "The original net planes sit at 27 to 38 on one side only."
+  }
+ ],
+ "placements": [
+  {
+   "piece": "PI140_4FChainF",
+   "area": "sr2_chunk140",
+   "object": 2365,
+   "at_m": [
+    1595.35,
+    26.36,
+    -1016.31
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "PI140_4FChainD",
+   "area": "sr2_chunk140",
+   "object": 2367,
+   "at_m": [
+    1589.23,
+    26.31,
+    -1015.51
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "PI140_4FChainF",
+   "area": "sr2_chunk140",
+   "object": 2369,
+   "at_m": [
+    1587.18,
+    26.36,
+    -1016.3
+   ],
+   "yaw_deg": 90.0
+  },
+  {
+   "piece": "PI140_4FChainD",
+   "area": "sr2_chunk140",
+   "object": 2370,
+   "at_m": [
+    1593.31,
+    26.32,
+    -1015.51
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "PI140_4FChainD",
+   "area": "sr2_chunk140",
+   "object": 2373,
+   "at_m": [
+    1626.25,
+    26.32,
+    -1015.44
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "PI140_4FChainD",
+   "area": "sr2_chunk140",
+   "object": 2375,
+   "at_m": [
+    1622.17,
+    26.32,
+    -1015.44
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "PI140_4FChainD",
+   "area": "sr2_chunk140",
+   "object": 2377,
+   "at_m": [
+    1618.08,
+    26.32,
+    -1015.44
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "PI140_4FChainD",
+   "area": "sr2_chunk140",
+   "object": 2379,
+   "at_m": [
+    1613.99,
+    26.32,
+    -1015.44
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "PI140_4FChainF",
+   "area": "sr2_chunk140",
+   "object": 2383,
+   "at_m": [
+    1604.83,
+    26.36,
+    -1016.23
+   ],
+   "yaw_deg": 90.0
+  },
+  {
+   "piece": "PI140_4FChainG",
+   "area": "sr2_chunk140",
+   "object": 2385,
+   "at_m": [
+    1606.35,
+    26.35,
+    -1015.44
+   ],
+   "yaw_deg": -180.0
+  },
+  {
+   "piece": "PI140_4FChainD",
+   "area": "sr2_chunk140",
+   "object": 2386,
+   "at_m": [
+    1609.92,
+    26.32,
+    -1015.44
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "PI140_4FChainF",
+   "area": "sr2_chunk140",
+   "object": 2407,
+   "at_m": [
+    1628.28,
+    26.36,
+    -1016.25
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "concrete stub",
+   "area": "sr2_chunk140",
+   "object": 2366,
+   "at_m": [
+    1591.26,
+    25.12,
+    -1015.51
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "concrete stub",
+   "area": "sr2_chunk140",
+   "object": 2368,
+   "at_m": [
+    1587.18,
+    25.11,
+    -1015.51
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "concrete stub",
+   "area": "sr2_chunk140",
+   "object": 2371,
+   "at_m": [
+    1587.18,
+    25.15,
+    -1017.1
+   ],
+   "yaw_deg": -180.0
+  },
+  {
+   "piece": "concrete stub",
+   "area": "sr2_chunk140",
+   "object": 2372,
+   "at_m": [
+    1624.21,
+    25.12,
+    -1015.44
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "concrete stub",
+   "area": "sr2_chunk140",
+   "object": 2374,
+   "at_m": [
+    1620.13,
+    25.12,
+    -1015.44
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "concrete stub",
+   "area": "sr2_chunk140",
+   "object": 2376,
+   "at_m": [
+    1616.04,
+    25.12,
+    -1015.44
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "concrete stub",
+   "area": "sr2_chunk140",
+   "object": 2378,
+   "at_m": [
+    1611.95,
+    25.12,
+    -1015.44
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "concrete stub",
+   "area": "sr2_chunk140",
+   "object": 2382,
+   "at_m": [
+    1604.83,
+    25.13,
+    -1017.02
+   ],
+   "yaw_deg": -180.0
+  },
+  {
+   "piece": "concrete stub",
+   "area": "sr2_chunk140",
+   "object": 2384,
+   "at_m": [
+    1604.83,
+    25.12,
+    -1015.44
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "concrete stub",
+   "area": "sr2_chunk140",
+   "object": 2387,
+   "at_m": [
+    1607.87,
+    25.12,
+    -1015.44
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "concrete stub",
+   "area": "sr2_chunk140",
+   "object": 2390,
+   "at_m": [
+    1595.35,
+    25.13,
+    -1015.51
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "concrete stub",
+   "area": "sr2_chunk140",
+   "object": 2405,
+   "at_m": [
+    1628.28,
+    25.13,
+    -1015.45
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "closing post, see knob-fence-post",
+   "area": "sr2_chunk140",
+   "object": 2380,
+   "at_m": [
+    1595.37,
+    26.38,
+    -1017.09
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "closing post, see knob-fence-post",
+   "area": "sr2_chunk140",
+   "object": 2381,
+   "at_m": [
+    1595.37,
+    25.16,
+    -1017.09
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "closing post, see knob-fence-post",
+   "area": "sr2_chunk140",
+   "object": 2396,
+   "at_m": [
+    1628.3,
+    25.16,
+    -1017.03
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "closing post, see knob-fence-post",
+   "area": "sr2_chunk140",
+   "object": 2399,
+   "at_m": [
+    1628.3,
+    26.38,
+    -1017.03
+   ],
+   "yaw_deg": -0.0
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g16-rz-prison": {
+   "object": "razor wire corner",
+   "source": "https://commons.wikimedia.org/wiki/File:Rolls_of_razor_barbed_wire_fence_at_a_prison_correctional_facility.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-cl-walkgate": {
+   "object": "chain gate d",
+   "source": "https://www.hooverfence.com/chain-link-male-strap-hinge",
+   "license": "unstated, reference use only"
+  },
+  "g16-cf-railweave": {
+   "object": "chain fence",
+   "source": "https://commons.wikimedia.org/wiki/File:Centre_Avenue_Bridges;_New_Rochelle,_NY-2.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-railend": {
+   "object": "fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/rail-end.html",
+   "license": "unstated, reference use only"
+  },
+  "g9-fence-braceband": {
+   "object": "indoor chain fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/brace-band.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-rustypost": {
+   "object": "fence",
+   "source": "https://www.alamy.com/close-up-on-a-rusty-metal-pole-rusty-steel-mesh-chain-linkan-old-fence-image396698463.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-footing": {
+   "object": "fence",
+   "source": "https://storage.googleapis.com/dkxnsouwpwldqe/chain-link-fence-footing-detail.html",
+   "license": "unstated, reference use only"
+  },
+  "g9-fence-railend": {
+   "object": "indoor chain fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/rail-end.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-bottomwire": {
+   "object": "fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/brace-band.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-braceband": {
+   "object": "fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/brace-band.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-bandstack": {
+   "object": "fence",
+   "source": "https://www.hooverfence.com/chain-link-fence-installation-manual",
+   "license": "unstated, reference use only"
+  },
+  "g16-cf-weave": {
+   "object": "chain fence",
+   "source": "https://commons.wikimedia.org/wiki/File:Chainlink_fence_Fence_Barrier.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g9-fence-rust": {
+   "object": "indoor chain fence",
+   "source": "https://www.alamy.com/close-up-on-a-rusty-metal-pole-rusty-steel-mesh-chain-linkan-old-fence-image396698463.html",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-basecr": {
+   "object": "yard park fence",
+   "source": "https://www.simplifiedbuilding.com/projects/attaching-railing-to-a-concrete-base-or-wall",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-base": {
+   "object": "yard park fence",
+   "source": "https://info.isescorp.com/blog/building-designs-and-maintainability-working-together-in-harmony",
+   "license": "unstated, reference use only"
+  },
+  "g9-fence-band": {
+   "object": "indoor chain fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/brace-band.html",
+   "license": "unstated, reference use only"
+  },
+  "g16-cl-carriage": {
+   "object": "chain gate d",
+   "source": "https://www.hooverfence.com/chain-link-male-strap-hinge",
+   "license": "unstated, reference use only"
+  }
+ }
+}

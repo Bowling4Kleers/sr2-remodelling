@@ -1,0 +1,564 @@
+{
+ "object": "Grey vertical blinds behind the windows (office_decal01-09, largeblinds01-11)",
+ "slug": "vertical-blinds",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   5355,
+   120,
+   4114
+  ],
+  "features": [
+   "flat pictures of open vertical blinds: dark rail along the top about 50 high, long straight dark grey slats with a soft light middle and dark ends, about 191 from slat to slat, seen widths from 90 to 160 because each is turned differently",
+   "clear gaps between them",
+   "sizes: 5233 x 2907, 4295 x 2384 pieces, 20049 x 3829 row, 7171, 11083 and 13158 x 3463, 5355, 3331 and 1999 x 4114",
+   "thickness 0 in the original"
+  ],
+  "places": [
+   "World position x, height, z in metres. 4 in sr2_intsrmispolice02: object 33 at -619.6, 8.7, 406.8; object 66 at -598.2, 8.7, 412.6; object 113 at -622.1, 8.7, 412.6; object 351 at -619.7, 8.7, 406.8. 11 in sr2_intsrmispolice01: object 7 at -609.9, 8.1, 391.2; object 53 at -610.0, 3.3, 384.6; object 54 at -610.0, 3.3, 405.9; object 55 at -645.1, -0.8, 393.1; object 56 at -645.1, -0.8, 393.1; object 85 at -681.7, -0.6, 398.0; object 86 at -681.7, -0.6, 398.0; object 87 at -675.3, -0.6, 400.6; object 88 at -677.2, -0.6, 398.0; object 89 at -677.2, -0.6, 398.0; object 90 at -675.3, -0.6, 400.6. On window walls of both parts. Wrong list names: office_decal and largeblinds are all the same blind picture."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "commercial vertical blind with cloth vanes, aluminium head rail and bead chain",
+  "why": "Office windows of the time have cloth vanes in a head rail with gears, chain and weights; every one of these parts is on the opened repair pages.",
+  "sources": [
+   "rail, carriers, chain and brackets with names - https://blindparts.com/vertical-blind/",
+   "hanging vanes with wand - https://blindparts.com/vertical-blind/",
+   "head rail from below - https://blindparts.com/vertical-blind/",
+   "single vanes with slot - https://blindparts.com/vertical-blind/"
+  ],
+  "period": {
+   "introduced": "1950",
+   "source": "https://fixmyblinds.com/pages/vertical-blind-repair-guides",
+   "note": "The opened repair page says vertical blinds were invented in 1950 and patented in 1960. A search summary doubts the story, no patent was opened; either way they are far older than 2008."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "largest field (20049 x 3829)",
+   "mm": [
+    20049,
+    3829
+   ],
+   "from": "mesh A7"
+  },
+  {
+   "what": "spacing",
+   "mm": 191,
+   "from": "game picture: 28 slats on 5355"
+  },
+  {
+   "what": "vane width",
+   "mm": 160,
+   "from": "widest slat of the game picture, 10 exact; common real ones are smaller"
+  },
+  {
+   "what": "vane thickness",
+   "mm": 0.6,
+   "from": "estimate"
+  },
+  {
+   "what": "rail (50 high x 45 deep)",
+   "mm": [
+    50,
+    45
+   ],
+   "from": "game picture and photo"
+  },
+  {
+   "what": "weight plate (120 x 60 x 1)",
+   "mm": [
+    120,
+    60,
+    1
+   ],
+   "from": "estimate after photo"
+  },
+  {
+   "what": "lower gap",
+   "mm": 45,
+   "from": "game picture: dark ends stop above the lower line"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-vb-hang"
+  ],
+  "back": [
+   "g32-vb-vanes"
+  ],
+  "side": [
+   "g32-vb-hang",
+   "g32-vb-carrier"
+  ],
+  "top": [
+   "g32-vb-diagram",
+   "g32-vb-bracket"
+  ],
+  "underside": [
+   "g32-vb-rail",
+   "g32-vb-weight"
+  ]
+ },
+ "parts": [
+  {
+   "id": "head-rail",
+   "shape": "Dark aluminium channel 50 x 45, open slot 12 wide below, in lengths up to 5355 with butt joints.",
+   "size_mm": [
+    5355,
+    45,
+    50
+   ],
+   "joins": "clipped in steel brackets",
+   "photos": [
+    "g32-vb-rail",
+    "g32-vb-diagram"
+   ],
+   "material": "Dark rail paint",
+   "details": [
+    "plastic cap at each end"
+   ]
+  },
+  {
+   "id": "vanes",
+   "shape": "Cloth strips 160 wide with a soft bow of 8 in the width, hung at 191, each turned between 20 and 65 degrees.",
+   "size_mm": [
+    160,
+    8,
+    4000
+   ],
+   "joins": "slot at the top on the carrier hook",
+   "photos": [
+    "g32-vb-hang",
+    "g32-vb-vanes"
+   ],
+   "material": "Dark grey vane cloth",
+   "details": [
+    "six models with own turn, bow and slight twist",
+    "two hang crooked"
+   ]
+  },
+  {
+   "id": "hangers",
+   "shape": "Clear plastic hanger plate in a pocket at the top of each vane.",
+   "size_mm": [
+    150,
+    1,
+    24
+   ],
+   "joins": "pushed in the sewn pocket",
+   "photos": [
+    "g32-vb-weight",
+    "g32-vb-carrier"
+   ],
+   "material": "Clear blind plastic",
+   "details": [
+    "only on the near level"
+   ]
+  },
+  {
+   "id": "carriers",
+   "shape": "Small white carriers with a hook stem 25 long that come out of the rail slot.",
+   "size_mm": [
+    14,
+    14,
+    40
+   ],
+   "joins": "run on the toothed rod in the rail",
+   "photos": [
+    "g32-vb-carrier",
+    "g32-vb-rail"
+   ],
+   "material": "Clear blind plastic",
+   "details": [
+    "box with a stem and hook, 14 triangles"
+   ]
+  },
+  {
+   "id": "weights",
+   "shape": "Metal weight plate in the bottom pocket of each vane, shows as a stiff darker lower end.",
+   "size_mm": [
+    120,
+    1,
+    60
+   ],
+   "joins": "in the sewn pocket",
+   "photos": [
+    "g32-vb-weight"
+   ],
+   "material": "Dark grey vane cloth",
+   "details": [
+    "pocket seam 70 above the lower end"
+   ]
+  },
+  {
+   "id": "bottom-chain",
+   "shape": "Thin bead chain that links the lower ends of all vanes on both sides.",
+   "size_mm": [
+    5300,
+    3,
+    3
+   ],
+   "joins": "clipped in the weight plates",
+   "photos": [
+    "g32-vb-diagram"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "card strip with picture",
+    "one link is open at a crooked vane"
+   ]
+  },
+  {
+   "id": "controls",
+   "shape": "Cord loop and bead chain at one end of each blind, down to 1200 above the floor, with a clip on the wall.",
+   "size_mm": [
+    30,
+    30,
+    2600
+   ],
+   "joins": "from the rail end",
+   "photos": [
+    "g32-vb-diagram",
+    "g32-vb-rail"
+   ],
+   "material": "Clear blind plastic",
+   "details": [
+    "two cords 3 thick, bead chain 4.5"
+   ]
+  },
+  {
+   "id": "brackets",
+   "shape": "Steel spring brackets every 1200 that hold the rail to the window head.",
+   "size_mm": [
+    90,
+    30,
+    25
+   ],
+   "joins": "one screw each",
+   "photos": [
+    "g32-vb-bracket"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "seen only from below"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "S1",
+   "type": "pan head screw",
+   "head": "round 8",
+   "drive": "phillips",
+   "finish": "zinc",
+   "size_mm": [
+    8,
+    8,
+    3
+   ],
+   "count": 5,
+   "where": "one bracket each, per 5355 of rail",
+   "photos": [
+    "g32-vb-bracket"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "vanes",
+   "travel": "may swing 3 degrees when a person walks past",
+   "gap_mm": 10
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dark grey vane cloth",
+   "scan": [
+    "Fabric030",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.13,
+    0.13,
+    0.145
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper third and the edges",
+     "how": "paler film"
+    },
+    {
+     "what": "sun fading",
+     "where": "window side",
+     "how": "slightly paler and browner"
+    },
+    {
+     "what": "hand marks",
+     "where": "near the control end",
+     "how": "darker spots at 1000 to 1500 height"
+    }
+   ],
+   "uv": "Along the vane at 10.24 px per cm, own offset per vane; dark upper and lower ends as in the original; light passes a little"
+  },
+  {
+   "name": "Dark rail paint",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.03,
+    0.035,
+    0.03
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "slot edges",
+     "how": "bare metal lines"
+    },
+    {
+     "what": "dust",
+     "where": "top",
+     "how": "thick grey"
+    },
+    {
+     "what": "chips",
+     "where": "ends",
+     "how": "bright metal"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Clear blind plastic",
+   "scan": [
+    "Plastic012B",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.55,
+    0.55,
+    0.5
+   ],
+   "roughness": [
+    0.3,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "all",
+     "how": "warm tone"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "grey"
+    },
+    {
+     "what": "grease",
+     "where": "stems",
+     "how": "dark film"
+    }
+   ],
+   "uv": "Small parts sheet at 20 px per cm"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark grey vane cloth",
+   "Dark rail paint"
+  ],
+  "labels and print": {
+   "absent": "no words in the original"
+  },
+  "seams and panel gaps": [
+   "vanes",
+   "weights"
+  ],
+  "vents and grilles": {
+   "absent": "no openings beside the gaps between the vanes"
+  },
+  "hinges and latches": [
+   "carriers"
+  ],
+  "feet and casters": [
+   "brackets"
+  ],
+  "cables and strain relief": [
+   "controls",
+   "bottom-chain"
+  ],
+  "welds": {
+   "absent": "clipped parts only"
+  },
+  "screens and lights": {
+   "absent": "not lit itself; light comes through the windows behind"
+  },
+  "back": [
+   "vanes"
+  ],
+  "underside": [
+   "head-rail",
+   "weights"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1300,
+   "keeps": "one field of 28 vanes: 8 strips across the bow, hangers, carriers, chain card"
+  },
+  {
+   "triangles": 520,
+   "keeps": "28 vanes with 4 strips, rail, no hangers"
+  },
+  {
+   "triangles": 140,
+   "keeps": "28 vanes with 2 triangles each and rail"
+  },
+  {
+   "triangles": 4,
+   "keeps": "one flat picture with alpha as in the original"
+  }
+ ],
+ "steps": [
+  "Count slats and gaps in the game picture for every field and set the same count",
+  "Build six vanes with bow, twist and turn",
+  "Build one rail section with slot, cap, bracket and joints",
+  "Place vanes at 191 in the order of the wide and narrow ones of the picture",
+  "Add chain, controls and two crooked vanes per large field",
+  "Check that the new depth of 120 touches neither window frame nor furniture",
+  "Compare every view with the original pictures and correct what differs"
+ ],
+ "proof": [
+  "Front view of each size beside the original",
+  "Close view of rail, carrier and vane top from below",
+  "Close view of lower ends with weight pocket and chain",
+  "View from outside through the window",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Vane width: real or game?",
+   "chosen": "160, as the widest one in the game picture",
+   "why": "The look of wide dark strips with gaps comes first; the parts are drawn a little larger to fit."
+  },
+  {
+   "question": "Open or closed?",
+   "chosen": "Half open as in the original",
+   "why": "The gaps show the windows behind; closing them would darken the rooms."
+  },
+  {
+   "question": "Flat picture on the far level?",
+   "chosen": "Yes, with alpha",
+   "why": "It costs four triangles and is exactly what the original does."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g32-vb-hang": {
+   "object": "vertical blinds",
+   "source": "https://blindparts.com/vertical-blind/",
+   "license": "unstated, reference use only"
+  },
+  "g32-vb-vanes": {
+   "object": "vertical blinds",
+   "source": "https://blindparts.com/vertical-blind/",
+   "license": "unstated, reference use only"
+  },
+  "g32-vb-carrier": {
+   "object": "vertical blinds",
+   "source": "https://blindparts.com/vertical-blind/",
+   "license": "unstated, reference use only"
+  },
+  "g32-vb-diagram": {
+   "object": "vertical blinds",
+   "source": "https://blindparts.com/vertical-blind/",
+   "license": "unstated, reference use only"
+  },
+  "g32-vb-bracket": {
+   "object": "vertical blinds",
+   "source": "https://blindparts.com/vertical-blind/",
+   "license": "unstated, reference use only"
+  },
+  "g32-vb-rail": {
+   "object": "vertical blinds",
+   "source": "https://blindparts.com/vertical-blind/",
+   "license": "unstated, reference use only"
+  },
+  "g32-vb-weight": {
+   "object": "vertical blinds",
+   "source": "https://blindparts.com/vertical-blind/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

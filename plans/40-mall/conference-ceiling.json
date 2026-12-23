@@ -1,0 +1,760 @@
+{
+ "object": "Stepped conference ceiling with grey boards, white tiles and pierced metal beams",
+ "slug": "conference-ceiling",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   38636,
+   2380,
+   36347
+  ],
+  "features": [
+   "ceiling steps up from the front door to the stage: front field 8330 by 18270 of white tiles at 4870 above the floor, then four bands each about 310 to 360 higher, last field 10750 by 36350 of grey boards at 6220 (C32_wallbreak tint.py RGB 135,135,135)",
+   "white tiles RGB 179,179,179, joint net 1000",
+   "between the steps hang four long flat beams 2809 wide and 157 high, 27651 to 38636 long: two metal side channels 250 and 140 wide (RGB 82,82,82) and panels with rows of small louvre slots (J07 RGB 88,87,79)",
+   "two to four square openings 2700 long in each beam for the ring lit domes",
+   "low red-brown wood header 4880 wide, 900 deep and 770 high before the front door (RGB 102,51,20)"
+  ],
+  "places": [
+   "sr2_ug_chunk159_mall_int A16 (fields, 4), A18, A88, A92, A160 (beams, 4 each) over both halls"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Lay-in tile ceiling in steps with metal light and air beams of slotted steel panels",
+  "why": "the list name Venting and the slotted panels show that the beams carry air; long flat air beams with lamps in line are usual in halls",
+  "sources": [
+   "Library photos g37-ct-grid, g37-ct-tee, g37-ct-tile, g37-ro-corr, g37-ro-tall, g4-ceilstain, g4-ventfront, g10-du-hang",
+   "Original meshes A16, A18, A88, A92, A160: fields, beams and openings"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic tee bar ceiling and slotted air panels; no product page was matched",
+   "note": "library photos of older offices show the same grid"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Beam (2809 x 157, lengths 27651, 32935 and 38636)",
+   "mm": [
+    2809,
+    157,
+    27651,
+    32935,
+    38636
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Slotted panel width",
+   "mm": 2520,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Side channels (250 and 140 wide)",
+   "mm": [
+    250,
+    140
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Dome opening (2520 x 2700)",
+   "mm": [
+    2520,
+    2700
+   ],
+   "from": "worked out from the panel ends"
+  },
+  {
+   "what": "Grey field (10750 x 36350)",
+   "mm": [
+    10750,
+    36350
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "White field (8330 x 18270)",
+   "mm": [
+    8330,
+    18270
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Step heights (310 to 360)",
+   "mm": [
+    310,
+    360
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Wood header (4880 x 770 x 900)",
+   "mm": [
+    4880,
+    770,
+    900
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Tile module",
+   "mm": 1000,
+   "from": "read from the texture"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-ro-tall",
+   "g37-ro-corr"
+  ],
+  "back": [
+   "g37-ro-ceilhole"
+  ],
+  "side": [
+   "g4-tbargrid",
+   "g37-ct-tee"
+  ],
+  "top": [
+   "g37-ro-ceilhole",
+   "g10-ph-ceiling"
+  ],
+  "underside": [
+   "g37-ct-grid",
+   "g4-ventfront",
+   "g37-lt-track"
+  ]
+ },
+ "parts": [
+  {
+   "id": "ceiling-tiles",
+   "shape": "Flat mineral fibre boards laid in the grid, one per 1000 by 1000 field, 16 thick, square edge resting on the bar flanges; one scored line each way so that a field reads as four smaller tiles; edge visible as a dark 1 line all round",
+   "size_mm": [
+    988,
+    16,
+    988
+   ],
+   "joins": "lies on the flanges of the ceiling bars, 6 play at each side",
+   "photos": [
+    "g37-ct-tile",
+    "g4-fissured",
+    "g4-ceilstain2",
+    "g37-ro-ceilhole"
+   ],
+   "material": "Fissured ceiling tile",
+   "details": [
+    "about one tile in thirty sits 2 to 4 crooked",
+    "cut border tiles at the walls with a rough grey cut edge",
+    "wet tiles hang 3 to 8 in the middle"
+   ]
+  },
+  {
+   "id": "ceiling-bars",
+   "shape": "Pressed steel tee bars, visible face 24 wide with a flat flange; main bars run the long way, cross tees click into slots every 1000; ends of main bars show a splice line",
+   "size_mm": [
+    24,
+    38,
+    3600
+   ],
+   "joins": "cross tees hook into the slots of the main bars; wires every 1200 hold the main bars",
+   "photos": [
+    "g37-ct-grid",
+    "g37-ct-tee",
+    "g4-ceilstain"
+   ],
+   "material": "White ceiling bar",
+   "details": [
+    "splice line every 3600",
+    "cross tee end laps 1 over the main flange",
+    "yellowed paint, brown rust dots near wet tiles"
+   ]
+  },
+  {
+   "id": "wall-angle",
+   "shape": "Pressed steel L strip 24 by 24 nailed level round the room, bars and cut tiles rest on it, mitred or lapped in the corners",
+   "size_mm": [
+    24,
+    24,
+    3050
+   ],
+   "joins": "nailed to the wall every 400, carries the ends of bars and tiles",
+   "photos": [
+    "g37-ct-grid",
+    "g4-tbargrid"
+   ],
+   "material": "White ceiling bar",
+   "details": [
+    "nail heads 6 across",
+    "gap of 1 to 4 against the uneven wall with a dirt line",
+    "lap joint in corners"
+   ]
+  },
+  {
+   "id": "grey-boards",
+   "shape": "Grey smooth ceiling boards 1200 by 2400 with thin open joints 4 wide over the stage half, screwed, edges bevelled 1",
+   "size_mm": [
+    10750,
+    15,
+    36350
+   ],
+   "joins": "screwed to hidden furring",
+   "photos": [
+    "g37-ro-tall",
+    "g4-ceilstain"
+   ],
+   "material": "Grey ceiling board",
+   "details": [
+    "water ring at two places",
+    "screw dots",
+    "patch square of another grey"
+   ]
+  },
+  {
+   "id": "step-faces",
+   "shape": "Upright faces 310 to 360 high at each step, white tile strips with an L angle at the lower edge",
+   "size_mm": [
+    31090,
+    360,
+    20
+   ],
+   "joins": "hung on the grid wires",
+   "photos": [
+    "g37-ct-tee",
+    "g4-tbargrid"
+   ],
+   "material": "White ceiling bar",
+   "details": [
+    "angle joint every 3000",
+    "hand marks at lifted tiles"
+   ]
+  },
+  {
+   "id": "beam-channels",
+   "shape": "Dark brushed metal side channels 157 high, one 250 and one 140 wide, folded edges radius 3, splice plate every 3000",
+   "size_mm": [
+    250,
+    157,
+    38636
+   ],
+   "joins": "rods 10 to the slab every 1500",
+   "photos": [
+    "g10-ph-channel",
+    "g10-du-corner"
+   ],
+   "material": "Dark brushed metal",
+   "details": [
+    "dust line above",
+    "scratches by lift trucks"
+   ]
+  },
+  {
+   "id": "slotted-panels",
+   "shape": "Steel panels 2520 by 600 with rows of pressed louvre slots 60 by 5, slightly crowned, joints 3",
+   "size_mm": [
+    2520,
+    20,
+    600
+   ],
+   "joins": "hang on spring clips in the channels",
+   "photos": [
+    "g4-ventfront",
+    "g4-ventdust"
+   ],
+   "material": "Slotted grey panel",
+   "details": [
+    "soot fans at the slots",
+    "one clip lets a corner sag 4"
+   ]
+  },
+  {
+   "id": "dome-openings",
+   "shape": "Framed square openings with an inner angle ring that takes the ring lit dome of this group",
+   "size_mm": [
+    2520,
+    60,
+    2700
+   ],
+   "joins": "angles bolted to the channels",
+   "photos": [
+    "g10-du-joint"
+   ],
+   "material": "Dark brushed metal",
+   "details": [
+    "bolt heads",
+    "dust in the corner"
+   ]
+  },
+  {
+   "id": "wood-header",
+   "shape": "Wood veneered box header before the front door with rounded lower edges radius 6 and level underside",
+   "size_mm": [
+    900,
+    770,
+    4880
+   ],
+   "joins": "framed to the slab",
+   "photos": [
+    "g37-gw-hearth",
+    "g36-ce-coffer"
+   ],
+   "material": "Red-brown veneer wood",
+   "details": [
+    "hand scuffs",
+    "open mitre 1"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "board-screw",
+   "type": "flat drywall screw",
+   "head": "flat",
+   "drive": "cross slot",
+   "finish": "painted over",
+   "size_mm": [
+    8,
+    0
+   ],
+   "count": 900,
+   "where": "grey boards, shown in the picture only",
+   "photos": [
+    "g4-ceilstain"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "slotted-panels",
+   "travel": "one side drops open 80 degrees for cleaning",
+   "gap_mm": 3
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Fissured ceiling tile",
+   "scan": [
+    "OfficeCeiling001",
+    "OfficeCeiling005",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.702,
+    0.702,
+    0.702
+   ],
+   "roughness": [
+    0.85,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "water rings",
+     "where": "one tile in twelve, in groups of two or three",
+     "how": "tan rings with a darker edge, crossing the bar into the next tile"
+    },
+    {
+     "what": "dust streaks",
+     "where": "round vents and lamps",
+     "how": "soft grey fans 200 to 500 long"
+    },
+    {
+     "what": "sag",
+     "where": "wet tiles and the biggest spans",
+     "how": "middle hangs 3 to 8, thin shadow at the bar"
+    },
+    {
+     "what": "finger dirt",
+     "where": "tiles that were lifted",
+     "how": "grey prints and a crumbled corner 10 to 30"
+    }
+   ],
+   "uv": "tile 1000 by 1000 cells as painted in the original, each cell split by a scored line; 512 px per m, sixteen different tiles; second UV set for rings"
+  },
+  {
+   "name": "White ceiling bar",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal014",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.74,
+    0.735,
+    0.7
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "whole bar",
+     "how": "cream tone, warmer near lamps"
+    },
+    {
+     "what": "rust dots",
+     "where": "near wet tiles and splices",
+     "how": "brown points 1 to 4"
+    },
+    {
+     "what": "finger dirt",
+     "where": "beside lifted tiles",
+     "how": "grey smears"
+    }
+   ],
+   "uv": "trim strip 1024 px per m along the bar, lengths offset"
+  },
+  {
+   "name": "Grey ceiling board",
+   "scan": [
+    "Fabric030",
+    "PaintedPlaster016",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.529,
+    0.529,
+    0.529
+   ],
+   "roughness": [
+    0.88,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "dust veil",
+     "where": "whole face, stronger near openings",
+     "how": "even grey film with cleaner patches where air blows"
+    },
+    {
+     "what": "joint lines",
+     "where": "every 1200",
+     "how": "fine straight shadow, one or two opened to 2"
+    },
+    {
+     "what": "rust dots",
+     "where": "at hidden screws",
+     "how": "brown points 3 to 6 across"
+    }
+   ],
+   "uv": "512 px per m on a 4 by 4 m sheet; second UV set at 64 px per m for dust"
+  },
+  {
+   "name": "Dark brushed metal",
+   "scan": [
+    "Metal009",
+    "Metal049B",
+    "Fingerprints006",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.322,
+    0.322,
+    0.322
+   ],
+   "roughness": [
+    0.28,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "where hands reach, 850 to 1500 above the floor",
+     "how": "darker cloudy prints on the brush lines"
+    },
+    {
+     "what": "fine scratches",
+     "where": "lower half and edges",
+     "how": "short bright lines across the brush direction"
+    },
+    {
+     "what": "dirt in corners",
+     "where": "against frames, screws and joints",
+     "how": "grey-brown line 2 to 6 wide"
+    },
+    {
+     "what": "cleaning runs",
+     "where": "below level edges",
+     "how": "thin pale dried streaks"
+    }
+   ],
+   "uv": "brush lines run with the length of each strip; trim sheet 1024 px per m, every piece starts at another place; second UV set for prints and dirt"
+  },
+  {
+   "name": "Slotted grey panel",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.345,
+    0.341,
+    0.31
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Red-brown veneer wood",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.2,
+    0.078
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed varnish",
+     "where": "hand height and every outer edge",
+     "how": "paler orange-brown wood, dull, 5 to 30 wide"
+    },
+    {
+     "what": "dents and shoe marks",
+     "where": "lowest 200",
+     "how": "black rubber strokes and small pressed dents with bright rims"
+    },
+    {
+     "what": "dust line",
+     "where": "upper ledges and against the wall",
+     "how": "grey film with finger wipes"
+    },
+    {
+     "what": "open joints",
+     "where": "mitres and butt joints",
+     "how": "dark gap 0.5 to 1.5, varnish chipped beside it"
+    }
+   ],
+   "uv": "grain runs with the length of each strip; trim sheet 1024 px per m, every length starts at another place of the sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Fissured ceiling tile",
+   "Grey ceiling board",
+   "Slotted grey panel"
+  ],
+  "labels and print": {
+   "absent": "no words on the ceiling"
+  },
+  "seams and panel gaps": [
+   "ceiling-bars",
+   "grey-boards",
+   "slotted-panels"
+  ],
+  "vents and grilles": [
+   "slotted-panels"
+  ],
+  "hinges and latches": [
+   "slotted-panels"
+  ],
+  "feet and casters": {
+   "absent": "hangs from the slab"
+  },
+  "cables and strain relief": [
+   "dome-openings"
+  ],
+  "welds": {
+   "absent": "clipped and bolted only"
+  },
+  "screens and lights": {
+   "absent": "domes and downlights are own objects of this group"
+  },
+  "back": [
+   "beam-channels"
+  ],
+  "underside": [
+   "ceiling-tiles",
+   "slotted-panels"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 17500,
+   "keeps": "half hall: bars as real tees near the eye, channel folds, panel crown"
+  },
+  {
+   "triangles": 7200,
+   "keeps": "bars flat, slots in the normal map"
+  },
+  {
+   "triangles": 2100,
+   "keeps": "fields and beams as boxes"
+  },
+  {
+   "triangles": 420,
+   "keeps": "flat steps"
+  }
+ ],
+ "steps": [
+  "Copy field heights, steps, beams and openings from A16, A18, A88, A92 and A160.",
+  "Lay the tile grid so cut tiles fall at the walls.",
+  "Screw up the grey boards with joints and patches.",
+  "Build beam channels with rods and hang slotted panels.",
+  "Frame every dome opening and check the fit with ring-lit-ceiling-dome.",
+  "Set the wood header before the front door and close its mitres.",
+  "Paint soot, rings, sagging tiles, unlike in the two halls."
+ ],
+ "proof": [
+  "View along the hall with all steps beside the original.",
+  "Beam from below with slots and one dome opening.",
+  "Step face with angle.",
+  "Wet tile group.",
+  "Wood header over the front door."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Purpose of the beams",
+   "chosen": "air and lamp beams",
+   "why": "name and slots of the original"
+  },
+  {
+   "question": "Slots as geometry or picture",
+   "chosen": "in the normal map and picture",
+   "why": "thousands of slots as geometry would be too costly"
+  }
+ ],
+ "open": [],
+ "repeats": "Repeats are hidden in three ways: sixteen different tiles are turned and the slot soot is drawn per beam; neighbouring pieces start at a different offset; the second UV set carries one-off dirt drawn for this place only.",
+ "max_distance_to_old_surface_mm": 15,
+ "openings": [
+  {
+   "what": "dome openings",
+   "place": "two to four in each beam, in line with the domes",
+   "size_mm": [
+    2520,
+    2700
+   ]
+  }
+ ],
+ "photo_sources": {
+  "g37-ro-tall": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/ca3424",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-ceilhole": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/ca3424",
+   "license": "unstated, reference use only"
+  },
+  "g4-tbargrid": {
+   "object": "ward walls and floor",
+   "source": "https://engineeringdiscoveries.com/how-to-install-a-suspended-ceiling/",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-ceiling": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_sprinkler_victaulic_couplings.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-ventfront": {
+   "object": "return vent",
+   "source": "https://www.grainger.com/product/Filtered-Return-Air-Grille-4MJT8",
+   "license": "unstated, reference use only"
+  },
+  "g37-lt-track": {
+   "object": "lights",
+   "source": "https://commons.wikimedia.org/wiki/File:Track_lighting.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-fissured": {
+   "object": "ward walls and floor",
+   "source": "https://www.grainger.com/product/ARMSTRONG-Ceiling-Tile-Fissured-5NGK3",
+   "license": "unstated, reference use only"
+  },
+  "g4-ceilstain2": {
+   "object": "ward walls and floor",
+   "source": "https://www.istockphoto.com/photos/acoustic-ceiling-photos",
+   "license": "unstated, reference use only"
+  },
+  "g4-ceilstain": {
+   "object": "ward walls and floor",
+   "source": "https://www.uksuspendedceilings.co.uk/ceiling-tiles/replacement-ceiling-tiles-grid/",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-channel": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Building_technologies_(9068735082),_pipe_clamp.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-corner": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Duct_corner_piece.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-ventdust": {
+   "object": "return vent",
+   "source": "https://www.shutterstock.com/search/return-air-grille",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-joint": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Duct_connected_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-hearth": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g36-ce-coffer": {
+   "object": "courtroom",
+   "source": "https://evergreene.com/?p=11570",
+   "license": "unstated, reference use only"
+  }
+ }
+}

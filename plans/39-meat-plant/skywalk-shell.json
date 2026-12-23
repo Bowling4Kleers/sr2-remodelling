@@ -1,0 +1,842 @@
+{
+ "object": "Closed bridge room with blood gutter, long window band and wood door frames",
+ "slug": "skywalk-shell",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   14850,
+   4184,
+   6359
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: I08_metal2bla_me [147 143 140] in set bridge, E02_conbase_dw [153 154 153] in set bridge, B28_roofmetal2_me [113 114 112] in set bridge, TPFA1B_D_gl [94 99 97] in set bridge, J02_parkmetal01_dif [52 52 47] in set bridge, TT_DiamondPlateD_me [118 116 111] in set bridge, B16_groundtest_co [77 82 84] in set gutter, TT_Metal02D_me [210 211 210] in set gutter, ccPaintedWood01D_wo [95 75 58] in set frames, E46_Rust_me [115 97 80] in set opening. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: I08_metal2bla_me [147 143 140] looks like [102 96 88] through I08_roofdirt2_co*1.00, J02_ceiling_dec01*0.90; E02_conbase_dw [153 154 153] looks like [83 75 66] through B28_d_detail*0.80, genBldGrime01*0.80; B28_roofmetal2_me [113 114 112] looks like [98 93 89] through genBldGrime01*0.80; TPFA1B_D_gl [94 99 97] looks like [70 78 81] on the faces that use it; TT_DiamondPlateD_me [118 116 111] looks like [103 99 94] through D36_d_decal*0.80, D36_d_rust*0.30; TT_Metal02D_me [210 211 210] looks like [171 170 171] on the faces that use it; ccPaintedWood01D_wo [95 75 58] looks like [132 104 80] on the faces that use it; E46_Rust_me [115 97 80] looks like [85 72 55] through B28_d_detail*1.00. Compare the finished model with these second numbers",
+   "box room 14.85 m long",
+   "dark green black wall band",
+   "long blue grey window strips on both sides",
+   "brown lower wall sheets",
+   "corrugated roof",
+   "two door openings with worn wood frames at each end",
+   "grey gutter with heavy blood in the middle of the floor"
+  ],
+  "places": [
+   "World position x, height, z in metres. 6 in sr2_intfamismeatplant: object 197 at -557.5, 16.0, 597.1; object 251 at -580.3, 11.6, 608.7; object 400 at -553.0, 7.6, 614.7; object 681 at -545.2, 14.6, 611.2; object 1043 at -555.4, 18.1, 597.0; object 1095 at -540.4, 7.6, 604.7. Between great hall and press loft at a height of 15.7 to 16."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "steel frame factory bridge with corrugated cover",
+  "why": "The bridge photo gives the frame rhythm inside, the perforated walkway photo the lower side; sheet and window photos give laps, bars and panes.",
+  "sources": [
+   "long enclosed frame walkway seen from inside - https://www.flickr.com/photos/137438880@N06/53476957652/",
+   "perforated metal walkway from below - https://www.flickr.com/photos/oculardrafts/53387119290/",
+   "dark corrugated wall with window band under the eaves - http://www.hudsonvalleyruins.org/yasinsac/anon/steel1.html",
+   "small pane steel window with smashed panes in a rusty red corrugated wall, 1994 - https://commons.wikimedia.org/wiki/File:Bariloche,_estaci%C3%B3n_1994_03.jpg",
+   "steel mill window from inside; bars; clear panes - http://www.hudsonvalleyruins.org/yasinsac/anon/steel1.html",
+   "large close-ups of dried pools; crack polygons, wrinkled skin, lifted flakes at the edge - https://www.nature.com/articles/s41598-021-90954-5",
+   "diamond plate close; plate joint; scuffs - https://commons.wikimedia.org/wiki/File:Texture_P7150108.JPG"
+  ],
+  "period": {
+   "introduced": 1829,
+   "source": "https://en.wikipedia.org/wiki/Corrugated_galvanised_iron (Wikipedia, Corrugated galvanised iron)",
+   "note": "Page opened and the year read there. The page gives 1829 for the patent of corrugated sheets."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "bridge (14850 x 4184 x 6359)",
+   "mm": [
+    14850,
+    4184,
+    6359
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "gutter (14828 x 176 x 2065)",
+   "mm": [
+    14828,
+    176,
+    2065
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "door frames (12592 x 2306 x 16536)",
+   "mm": [
+    12592,
+    2306,
+    16536
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "wide opening (10721 x 3279 x 644)",
+   "mm": [
+    10721,
+    3279,
+    644
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "narrow door (1389 x 2305 x 326)",
+   "mm": [
+    1389,
+    2305,
+    326
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "window band height",
+   "mm": 1100,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "lower sheet height",
+   "mm": 950,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "frame board (120 x 60)",
+   "mm": [
+    120,
+    60
+   ],
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-sw-bridge"
+  ],
+  "back": [
+   "g39-sw-bridge",
+   "g23-cw-frame"
+  ],
+  "side": [
+   "g23-mill-corr",
+   "g23-cw-bari"
+  ],
+  "top": {
+   "none": "no photo looks on the roof of such a bridge",
+   "tried": [
+    "Flickr tags abandoned factory windows",
+    "Flickr tags roof truss factory",
+    "Flickr tags steel stairs industrial",
+    "Flickr tags catwalk factory",
+    "Flickr tags factory corridor",
+    "Flickr tags lockerroom abandoned",
+    "Flickr tags staircase wooden abandoned",
+    "Library of Congress item searches for packing plant interiors"
+   ],
+   "instead": "build corrugated sheets with laps, screws and a ridge flashing strip"
+  },
+  "underside": [
+   "g39-sw-perf",
+   "g39-sf-under"
+  ]
+ },
+ "parts": [
+  {
+   "id": "steel-ribs",
+   "shape": "Square steel ribs each 2.4 m round walls and roof, 80 wide, bolted knees.",
+   "size_mm": [
+    80,
+    4184,
+    6359
+   ],
+   "joins": "bolted to the edge beams",
+   "photos": [
+    "g39-sw-bridge"
+   ],
+   "material": "Dark wall steel paint",
+   "details": [
+    "knee plates",
+    "bolt heads"
+   ]
+  },
+  {
+   "id": "wall-sheets",
+   "shape": "Dark painted wall panels between the ribs with cover strips and a brown corrugated lower band.",
+   "size_mm": [
+    2400,
+    3000,
+    40
+   ],
+   "joins": "screws on rails",
+   "photos": [
+    "g23-mill-corr",
+    "g23-cr-lap"
+   ],
+   "material": "Dark wall steel paint",
+   "details": [
+    "strips",
+    "dents",
+    "rust line"
+   ]
+  },
+  {
+   "id": "window-band",
+   "shape": "Long steel sash band with small dirty panes, sill flashing and patch sheets.",
+   "size_mm": [
+    14000,
+    1100,
+    60
+   ],
+   "joins": "bolted to the ribs",
+   "photos": [
+    "g23-cw-bari",
+    "g23-cw-frame"
+   ],
+   "material": "Dirty window glass",
+   "details": [
+    "missing pane",
+    "patches",
+    "putty"
+   ]
+  },
+  {
+   "id": "roof",
+   "shape": "Low roof with corrugated sheets on purlins, seen from below with lap lines.",
+   "size_mm": [
+    14850,
+    300,
+    6359
+   ],
+   "joins": "hook bolts round the purlins",
+   "photos": [
+    "g23-cr-bolt",
+    "g17-sp-alcroof"
+   ],
+   "material": "Grey corrugated roof sheet",
+   "details": [
+    "light pin holes",
+    "rust rings",
+    "the sheet waves stay visible at both open ends"
+   ]
+  },
+  {
+   "id": "floor",
+   "shape": "Diamond plate floor in panels with kerb and drain slot at both ends.",
+   "size_mm": [
+    14850,
+    60,
+    6000
+   ],
+   "joins": "bolted on cross beams",
+   "photos": [
+    "g10-gr-plate",
+    "g10-gr-close"
+   ],
+   "material": "Worn diamond plate",
+   "details": [
+    "panel joints",
+    "bolts",
+    "blood in the pattern"
+   ]
+  },
+  {
+   "id": "gutter",
+   "shape": "Steel lined channel 2191 wide with low edges and a slope to the middle outlet, blood dried in the deep line.",
+   "size_mm": [
+    14828,
+    176,
+    2065
+   ],
+   "joins": "welded in the floor, tile strip at the edge",
+   "photos": [
+    "g3-blood-closeup",
+    "g30-osr-cmu"
+   ],
+   "material": "Bloody gutter steel",
+   "details": [
+    "outlet grate",
+    "thick dry layer",
+    "drag marks"
+   ]
+  },
+  {
+   "id": "door-frames",
+   "shape": "Worn wood frames from 120 x 60 boards with mitred or butt joints, corner blocks and nail heads.",
+   "size_mm": [
+    2100,
+    2306,
+    326
+   ],
+   "joins": "nailed to the ribs",
+   "photos": [
+    "g30-wains-wood",
+    "g13-door-brown"
+   ],
+   "material": "Worn door frame wood",
+   "details": [
+    "nail heads",
+    "cart scrape at 700",
+    "split foot"
+   ]
+  },
+  {
+   "id": "wide-opening",
+   "shape": "Rust brown steel frame round the wide opening of 10.7 m with corner plates.",
+   "size_mm": [
+    10721,
+    3279,
+    644
+   ],
+   "joins": "bolted to columns",
+   "photos": [
+    "g39-sf-column"
+   ],
+   "material": "Rusty opening steel",
+   "details": [
+    "corner plates",
+    "scraped lower part",
+    "closed box section with an open lower end and rust flakes inside"
+   ]
+  },
+  {
+   "id": "lower-beams",
+   "shape": "Two side girders and cross beams below the floor with rust and pipe hangers.",
+   "size_mm": [
+    14850,
+    500,
+    300
+   ],
+   "joins": "seats on both building walls",
+   "photos": [
+    "g39-sf-under",
+    "g39-sw-perf"
+   ],
+   "material": "Rusty opening steel",
+   "details": [
+    "rivets",
+    "drips",
+    "dried blood runs"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "sheet-screw",
+   "type": "roofing screw",
+   "head": "hex washer",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    14,
+    7,
+    14
+   ],
+   "count": 420,
+   "where": "sheets",
+   "photos": [
+    "g23-cr-bolt"
+   ]
+  },
+  {
+   "id": "frame-nail",
+   "type": "round nail",
+   "head": "flat round",
+   "drive": "none",
+   "finish": "rusty",
+   "size_mm": [
+    8,
+    2,
+    8
+   ],
+   "count": 64,
+   "where": "door frames",
+   "photos": [
+    "g30-wains-wood"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "window-band",
+   "color": "cold daylight as in the original",
+   "where": "both window bands"
+  }
+ ],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dark wall steel paint",
+   "scan": [
+    "PaintedMetal010",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.204,
+    0.204,
+    0.184
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "peeling paint",
+     "where": "strips",
+     "how": "curled flakes 5 to 60 with the older layer showing"
+    },
+    {
+     "what": "rust",
+     "where": "lower edge",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "rust runs",
+     "where": "below windows",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    },
+    {
+     "what": "grey dust",
+     "where": "rib tops",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dirty window glass",
+   "scan": [
+    "Fingerprints006",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.369,
+    0.388,
+    0.38
+   ],
+   "roughness": [
+    0.1,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "grey dust",
+     "where": "corners",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "fine cracks",
+     "where": "four panes",
+     "how": "dark hair lines 10 to 200 long, branching"
+    },
+    {
+     "what": "rust runs",
+     "where": "along bars",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Grey corrugated roof sheet",
+   "scan": [
+    "CorrugatedSteel002",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.443,
+    0.447,
+    0.439
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "laps",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "grey dust",
+     "where": "lower side",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "rust runs",
+     "where": "from screws",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Worn diamond plate",
+   "scan": [
+    "DiamondPlate001",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.463,
+    0.455,
+    0.435
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "rubbed bright",
+     "where": "middle lane",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    },
+    {
+     "what": "rust",
+     "where": "edges",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "dried blood",
+     "where": "both sides of the gutter",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Bloody gutter steel",
+   "scan": [
+    "Metal027",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.824,
+    0.827,
+    0.824
+   ],
+   "roughness": [
+    0.2,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dried blood",
+     "where": "middle 6 m thick and dark, thin veil outside",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    },
+    {
+     "what": "water marks",
+     "where": "outlet",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    },
+    {
+     "what": "scratches",
+     "where": "along the hooks path",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    }
+   ],
+   "uv": "10.24 px per cm, blood as own layer 73 12 5"
+  },
+  {
+   "name": "Worn door frame wood",
+   "scan": [
+    "Wood066",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.373,
+    0.294,
+    0.227
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "scuffs",
+     "where": "lower 900",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    },
+    {
+     "what": "hand dirt",
+     "where": "at 1100",
+     "how": "darker greasy patch with single finger ovals 12 to 18 wide"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "edges",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Rusty opening steel",
+   "scan": [
+    "PaintedMetal012",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.451,
+    0.38,
+    0.314
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "joints",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "cart height",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    },
+    {
+     "what": "dried blood",
+     "where": "lower beam runs",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark wall steel paint",
+   "Dirty window glass",
+   "Grey corrugated roof sheet",
+   "Worn diamond plate",
+   "Bloody gutter steel",
+   "Worn door frame wood",
+   "Rusty opening steel",
+   "Dull zinc hardware"
+  ],
+  "labels and print": {
+   "absent": "no words here"
+  },
+  "screens and lights": [
+   "window-band"
+  ],
+  "seams and panel gaps": [
+   "wall-sheets",
+   "floor"
+  ],
+  "vents and grilles": {
+   "absent": "closed room, gutter outlet is a drain"
+  },
+  "hinges and latches": {
+   "absent": "frames without doors, doors have own plans"
+  },
+  "feet and casters": {
+   "absent": "bridge rests on both buildings"
+  },
+  "cables and strain relief": {
+   "absent": "conduits have their own plan"
+  },
+  "welds": [
+   "gutter"
+  ],
+  "back": [
+   "wall-sheets"
+  ],
+  "underside": [
+   "lower-beams"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 16000,
+   "keeps": "ribs, sash bars, gutter form, frames, wave ends"
+  },
+  {
+   "triangles": 7000,
+   "keeps": "sash bars baked, waves in the map"
+  },
+  {
+   "triangles": 2000,
+   "keeps": "room box with ribs and gutter"
+  },
+  {
+   "triangles": 350,
+   "keeps": "closed box with window picture"
+  }
+ ],
+ "steps": [
+  "Trace room, openings and gutter from the original on the building grid",
+  "Build ribs, sheets, window band and roof in this order",
+  "Build floor panels with the gutter let in and real slope to the outlet",
+  "Build door frames and the wide opening with joints",
+  "Build girders and lower side seen from the hall",
+  "Paint blood in layers from the outlet outward, then feet and drag marks",
+  "Check level change to both neighbour floors"
+ ],
+ "proof": [
+  "Inside view beside the original",
+  "Gutter close in low light",
+  "Window band with patches",
+  "Door frame foot and corner",
+  "Lower side from the hall",
+  "Outer side with roof edge",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Is the gutter blood wet?",
+   "chosen": "Dry crust with a wet shine only in the deepest line",
+   "why": "The game layer blood_wa is dark and thick in the middle and thin outside."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-sw-bridge": {
+   "object": "skywalk shell",
+   "source": "https://www.flickr.com/photos/137438880@N06/53476957652/",
+   "license": "unstated, reference use only"
+  },
+  "g23-cw-frame": {
+   "object": "concrete loft windows doors and steps",
+   "source": "http://www.hudsonvalleyruins.org/yasinsac/anon/steel1.html",
+   "license": "unstated, reference use only"
+  },
+  "g23-mill-corr": {
+   "object": "stone hall shell and roof",
+   "source": "http://www.hudsonvalleyruins.org/yasinsac/anon/steel1.html",
+   "license": "unstated, reference use only"
+  },
+  "g23-cw-bari": {
+   "object": "concrete loft windows doors and steps",
+   "source": "https://commons.wikimedia.org/wiki/File:Bariloche,_estaci%C3%B3n_1994_03.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g39-sw-perf": {
+   "object": "skywalk shell",
+   "source": "https://www.flickr.com/photos/oculardrafts/53387119290/",
+   "license": "unstated, reference use only"
+  },
+  "g39-sf-under": {
+   "object": "rust red steel frame",
+   "source": "https://www.flickr.com/photos/deepgreen2009/22657332973/",
+   "license": "unstated, reference use only"
+  },
+  "g23-cr-lap": {
+   "object": "stone hall shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Amager_koblingsstation_hans_chr._hansen_7.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g23-cr-bolt": {
+   "object": "stone hall shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Kaltes_Blech_(87615833).jpeg",
+   "license": "unstated, reference use only"
+  },
+  "g17-sp-alcroof": {
+   "object": "stone tower",
+   "source": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_ROOF_-_Alcatraz,_Sally_Port,_Alcatraz_Island,_San_Francisco_Bay,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-ALCA,1-K-6_(CT).tif",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-plate": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-close": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Texture_P7150108.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g3-blood-closeup": {
+   "object": "blood decal",
+   "source": "https://www.nature.com/articles/s41598-021-90954-5",
+   "license": "unstated, reference use only"
+  },
+  "g30-osr-cmu": {
+   "object": "service corridor and west stair hall",
+   "source": "https://commons.wikimedia.org/wiki/File:Ohio_State_Reformatory-11.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g30-wains-wood": {
+   "object": "administrative office shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Wainscotting_within_the_dining_room_of_the_Southgate-Lewis_House.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g13-door-brown": {
+   "object": "door",
+   "source": "https://www.dreamstime.com/weathered-old-cracked-horizontal-wooden-board-close-up-white-peeling-paint-weathered-old-cracked-horizontal-wooden-board-close-image139298782",
+   "license": "unstated, reference use only"
+  },
+  "g39-sf-column": {
+   "object": "rust red steel frame",
+   "source": "https://www.flickr.com/photos/coplanar/13397002395/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

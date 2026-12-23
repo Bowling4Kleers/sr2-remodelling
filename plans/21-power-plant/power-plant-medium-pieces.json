@@ -1,0 +1,896 @@
+{
+ "object": "helipad safety net, net brackets, deck beams, stair braces and pipe railing (listed as power plant medium pieces)",
+ "slug": "power-plant-medium-pieces",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   44911,
+   26651,
+   5078
+  ],
+  "features": [
+   "fourteen flat square mesh panels that slope up and outward round the deck, wires stick out past the edge",
+   "eight net brackets of I-beam arm, thin sloping strut, upright and short end post",
+   "nine crossing steel beams under the deck",
+   "six small beams under the gangway",
+   "four crossed stair braces with a square plate in the middle",
+   "brown pipe railing with one top rail, one middle rail and rounded top corners"
+  ],
+  "places": [
+   "sr2_chunk140: PI140_HPPI_MDGrate01 to 14, MDPole01 to 08, MDSupport01 and 02, MDStairSupport01 to 04, MDRailing01. Center x 1650.92, z -983.06. Zero is the world height of the game map: nets 23.03 to 23.55, brackets 21.60 to 23.17, deck beams 22.74 to 23.03, railing 21.15 to 26.10."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Fixed perimeter safety net with stanchion arms and struts, welded two-pipe rail with bent corners, rolled deck beams",
+  "why": "The meshes round the deck are nets on arms, not floor grates. The arm, strut and end post of the original are nearly the same triangle as in the 1997 patent drawing, and the 2004 FAA circular asks for such a net on a raised pad. The rail is the common two-pipe steel rail with bent end posts.",
+  "sources": [
+   "US patent 5,653,308, Safety net support array, 5 August 1997, page picture g21-pt-arm",
+   "FAA advisory circular 150/5390-2B, Heliport Design, 30 September 2004, https://www.faa.gov/documentlibrary/media/advisory_circular/150-5390-2b/150_5390_2b_part1.pdf",
+   "29 CFR 1926 Subpart M Appendix B, pipe rails: 1-1/2 inch pipe, posts at most 8 ft apart",
+   "Pipe rail photos of the yard fence plan: g21-pf-pipe, g21-pf-pipe2, g21-pf-tee, g21-pf-basecr"
+  ],
+  "period": {
+   "introduced": 1965,
+   "source": "Chesapeake Light offshore steel tower with helicopter deck, in service September 1965, and Frying Pan Shoals tower of 1964 (photos g21-tt-ches66 and g21-tt-fry-1964); FAA advisory circular 150/5390-2B, Heliport Design, 30 September 2004, https://www.faa.gov/documentlibrary/media/advisory_circular/150-5390-2b/150_5390_2b_part1.pdf",
+   "note": "The tower type with steel legs, braces and landing deck is of 1964 to 1965. Net, lamp and edge layout are in the 2004 FAA text. Photos of decks built after 2008 (Maryland, Ulm, Maine) are used only to see how arms, net and beams join; no newer device is copied from them."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "mesh panel straight and corner",
+   "mm": [
+    3947,
+    2762,
+    5913
+   ],
+   "from": "measured: 3,947 by 2,762 and 5,913 by 2,724"
+  },
+  {
+   "what": "mesh opening",
+   "mm": 200,
+   "from": "measured roughly from the texture repeat, accuracy about 20"
+  },
+  {
+   "what": "arm I-beam",
+   "mm": [
+    207,
+    134,
+    3706
+   ],
+   "from": "measured on MDPole01"
+  },
+  {
+   "what": "strut",
+   "mm": [
+    70,
+    67,
+    3847
+   ],
+   "from": "measured on MDPole01"
+  },
+  {
+   "what": "upright and end post",
+   "mm": [
+    68,
+    804,
+    455
+   ],
+   "from": "measured: upright 804 by 68 by 30, end post 455 by 69 by 61"
+  },
+  {
+   "what": "deck beams long way",
+   "mm": [
+    339,
+    287,
+    19306
+   ],
+   "from": "measured on MDSupport01: three of 19,306 and two of 13,570"
+  },
+  {
+   "what": "deck beams short way",
+   "mm": [
+    198,
+    150,
+    19305
+   ],
+   "from": "measured: two of 19,305 and two of 15,444"
+  },
+  {
+   "what": "gangway beams",
+   "mm": [
+    240,
+    156,
+    6641
+   ],
+   "from": "measured on MDSupport02: two of 6,641 and four of 3,283"
+  },
+  {
+   "what": "stair brace and plate",
+   "mm": [
+    2978,
+    56,
+    180
+   ],
+   "from": "measured: bars 2,978 by 56 by 55, plate 180 by 131 by 100"
+  },
+  {
+   "what": "rail pipe and post height",
+   "mm": [
+    48,
+    1082
+   ],
+   "from": "measured on MDRailing01, posts 1,062 to 1,331"
+  },
+  {
+   "what": "required net width",
+   "mm": 1500,
+   "from": "FAA circular 2004, net at least 5 ft; the game net is 2,800"
+  }
+ ],
+ "views": {
+  "front": [
+   "g21-hd-um-edge",
+   "g21-hd-fri",
+   "g21-pf-pipe"
+  ],
+  "back": [
+   "g21-pf-pipe2",
+   "g21-hd-um-arms"
+  ],
+  "side": [
+   "g21-pt-arm",
+   "g21-faa-224",
+   "g21-hd-hadassa"
+  ],
+  "top": [
+   "g21-hd-heli-top",
+   "g21-hd-heli-hatch",
+   "g21-faa-24"
+  ],
+  "underside": [
+   "g21-hd-um-under",
+   "g21-hd-heli-under",
+   "g21-hd-maineframe"
+  ]
+ },
+ "parts": [
+  {
+   "id": "M1-net-wires",
+   "shape": "Square net of 5 wire, 200 openings, each crossing tied by a clamp or twist; wires run on 40 to 90 past the outer wire as in the original",
+   "size_mm": [
+    5913,
+    2724,
+    30
+   ],
+   "joins": "hooked to the frame of the large piece plan by M2; sags 60 in the middle",
+   "photos": [
+    "g21-hd-heli-hatch",
+    "g21-hd-heli-top",
+    "g21-hd-um-arms"
+   ],
+   "material": "Old net wire",
+   "details": [
+    "two torn openings with curled ends",
+    "five wires bent down",
+    "one old repair with thinner wire",
+    "weed and feather caught in a corner"
+   ]
+  },
+  {
+   "id": "M2-net-lacing",
+   "shape": "Spiral wire 4 thick wound round frame tube and edge wire, one turn each 100, plus hooked clips each 600",
+   "size_mm": [
+    4000,
+    45,
+    45
+   ],
+   "joins": "binds M1 to the net frame L12",
+   "photos": [
+    "g21-hd-heli-hatch",
+    "g21-hd-heli-top"
+   ],
+   "material": "Old net wire",
+   "details": [
+    "loose turns at two corners",
+    "ends twisted three times",
+    "rust at each contact point"
+   ]
+  },
+  {
+   "id": "M3-arm",
+   "shape": "Rolled I-beam 207 by 134 cut square, end plate at the deck edge and seat plate for the net frame",
+   "size_mm": [
+    3706,
+    134,
+    207
+   ],
+   "joins": "end plate bolted to the edge channel D4, carries M5 and M6",
+   "photos": [
+    "g21-hd-um-arms",
+    "g21-hd-heli-under",
+    "g21-hd-crail",
+    "g21-hb-end"
+   ],
+   "material": "Brown painted steel",
+   "details": [
+    "flange 13 and web 8 thick with root radius 15",
+    "end plate 260 by 300 by 16",
+    "two U-bolt holes",
+    "rust line along the web foot"
+   ]
+  },
+  {
+   "id": "M4-strut",
+   "shape": "Square tube 70 by 67 at a slope, flattened lug plates on both ends",
+   "size_mm": [
+    3847,
+    70,
+    67
+   ],
+   "joins": "one bolt to the ring beam L7, one bolt to the arm end",
+   "photos": [
+    "g21-pt-arm",
+    "g21-hd-heli-under",
+    "g21-hd-um-arms"
+   ],
+   "material": "Brown painted steel",
+   "details": [
+    "lugs 10 thick, weld round the tube end",
+    "drain hole 10 at the low end",
+    "bent 15 out of line on one of eight"
+   ]
+  },
+  {
+   "id": "M5-upright",
+   "shape": "Flat bar post between strut and arm about a third out from the deck",
+   "size_mm": [
+    804,
+    68,
+    30
+   ],
+   "joins": "welded to the strut, bolted by one bolt to the arm web plate",
+   "photos": [
+    "g21-pt-arm",
+    "g21-hd-um-frame"
+   ],
+   "material": "Brown painted steel",
+   "details": [
+    "bar edges rolled round 3",
+    "weld bead 8",
+    "rust stripe below the weld"
+   ]
+  },
+  {
+   "id": "M6-end-post",
+   "shape": "Short square post at the arm end that carries the red lamp, cap plate on top",
+   "size_mm": [
+    455,
+    69,
+    61
+   ],
+   "joins": "welded to the arm end with two small ribs; lamp foot bolts to its cap plate",
+   "photos": [
+    "g21-hd-ulm",
+    "g21-ob-flange",
+    "g21-pt-arm"
+   ],
+   "material": "Brown painted steel",
+   "details": [
+    "cap plate 100 by 100 by 10 with four holes",
+    "cable hole 25 with rubber ring",
+    "rib plates 60"
+   ]
+  },
+  {
+   "id": "M7-deck-beams-main",
+   "shape": "Five rolled I-beams the short way across the helipad, heavy section",
+   "size_mm": [
+    19306,
+    339,
+    287
+   ],
+   "joins": "rest on the column heads and upper chords, slab lies on the upper flange",
+   "photos": [
+    "g21-hd-um-under",
+    "g21-hd-maineframe",
+    "g21-ub-stor",
+    "g21-hb-bents"
+   ],
+   "material": "Grey rusted steel",
+   "details": [
+    "stiffeners over every column",
+    "clip angles",
+    "lime stains from the slab joints",
+    "flange edges lifted by rust scale"
+   ]
+  },
+  {
+   "id": "M8-deck-beams-cross",
+   "shape": "Four lighter I-beams the long way, coped and bolted between and under the main beams",
+   "size_mm": [
+    19305,
+    198,
+    150
+   ],
+   "joins": "clip angles with four bolts to M7",
+   "photos": [
+    "g21-hd-maineframe",
+    "g21-ub-aire",
+    "g21-hd-crail"
+   ],
+   "material": "Grey rusted steel",
+   "details": [
+    "coped ends with 20 radius",
+    "bolts with washers",
+    "cable clips along one beam"
+   ]
+  },
+  {
+   "id": "M9-gangway-beams",
+   "shape": "Six small beams under slab and landing: two along the gangway, four across",
+   "size_mm": [
+    6641,
+    240,
+    156
+   ],
+   "joins": "between the riveted gangway frame L9 with end angles",
+   "photos": [
+    "g21-gw-steig",
+    "g21-ub-arl",
+    "g21-ub-stor"
+   ],
+   "material": "Grey rusted steel",
+   "details": [
+    "top flange hidden by the slab",
+    "end angles with six bolts",
+    "hanging rust flakes"
+   ]
+  },
+  {
+   "id": "M10-stair-cross-brace",
+   "shape": "Four crosses of two flat-sided bars with a plate over the crossing",
+   "size_mm": [
+    2512,
+    1738,
+    100
+   ],
+   "joins": "bar ends bolted to the stair posts L10, plate riveted in the middle",
+   "photos": [
+    "g21-ub-stor",
+    "g21-riv-truss",
+    "g21-riv-gusset"
+   ],
+   "material": "Brown painted steel",
+   "details": [
+    "bars cross back to back, 6 gap filled by a washer plate",
+    "plate 180 by 131 with four round heads",
+    "dirt on the plate edge"
+   ]
+  },
+  {
+   "id": "M11-rail-pipes",
+   "shape": "Top rail and middle rail of 48 pipe, corners bent with 150 radius, long runs jointed by inside sleeves",
+   "size_mm": [
+    12390,
+    48,
+    1122
+   ],
+   "joins": "middle rail coped and welded onto M12; ends bend down into the last posts",
+   "photos": [
+    "g21-pf-pipe",
+    "g21-pf-pipe2",
+    "g21-pf-hoop",
+    "g21-pf-rusthoop"
+   ],
+   "material": "Brown rail paint",
+   "details": [
+    "weld bead round each T",
+    "2 wide joint line every 6 m",
+    "slight wave in the long rail",
+    "one middle rail dented"
+   ]
+  },
+  {
+   "id": "M12-rail-posts",
+   "shape": "Pipe posts 1,082 high at the original positions, upright on level and on sloped runs",
+   "size_mm": [
+    48,
+    48,
+    1082
+   ],
+   "joins": "foot stands in the round collar of the small piece plan or in a grouted hole",
+   "photos": [
+    "g21-pf-tee",
+    "g21-pf-basecr",
+    "g21-pf-weldhole",
+    "g21-pf-pipe"
+   ],
+   "material": "Brown rail paint",
+   "details": [
+    "drain hole 8 near the foot",
+    "paint bubbles in the lowest 60",
+    "one post bent outward 30"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "F1-arm-bolts",
+   "type": "bolt M20 with nut",
+   "head": "hex 32 across flats",
+   "drive": "wrench",
+   "finish": "rusted, paint rests",
+   "size_mm": [
+    32,
+    32,
+    50
+   ],
+   "count": 48,
+   "where": "six per arm end plate",
+   "photos": [
+    "g21-hd-um-arms",
+    "g21-hb-bolts"
+   ]
+  },
+  {
+   "id": "F2-strut-bolts",
+   "type": "bolt M16 with nut",
+   "head": "hex 27 across flats",
+   "drive": "wrench",
+   "finish": "rusted",
+   "size_mm": [
+    27,
+    27,
+    90
+   ],
+   "count": 16,
+   "where": "one at each strut end",
+   "photos": [
+    "g21-hd-heli-under",
+    "g21-hb-plate"
+   ]
+  },
+  {
+   "id": "F3-clip-bolts",
+   "type": "bolt M16 with washer",
+   "head": "hex 27 across flats",
+   "drive": "wrench",
+   "finish": "rusted zinc",
+   "size_mm": [
+    27,
+    27,
+    40
+   ],
+   "count": 160,
+   "where": "clip angles of deck and gangway beams, four each",
+   "photos": [
+    "g21-hd-crail",
+    "g21-riv-joint"
+   ]
+  },
+  {
+   "id": "F4-u-bolts",
+   "type": "U-bolt 10 with two nuts",
+   "head": "two hex 17",
+   "drive": "wrench",
+   "finish": "zinc with brown rust",
+   "size_mm": [
+    90,
+    70,
+    10
+   ],
+   "count": 32,
+   "where": "net frame on arm, four per arm",
+   "photos": [
+    "g21-hd-heli-hatch"
+   ]
+  },
+  {
+   "id": "F5-plate-rivets",
+   "type": "round head rivet 16",
+   "head": "button head 27 wide",
+   "drive": "none",
+   "finish": "brown paint",
+   "size_mm": [
+    27,
+    27,
+    10
+   ],
+   "count": 16,
+   "where": "middle plate of the stair braces",
+   "photos": [
+    "g21-riv-heads"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "M1-net-wires",
+   "travel": "outer half swings up to 40 in strong wind, very slow",
+   "gap_mm": "0"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Brown painted steel",
+   "scan": [
+    "Rust004",
+    "rusty_metal_04",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.34,
+    0.31,
+    0.28
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "paint loss",
+     "where": "flange edges, rivet heads and gusset corners",
+     "how": "bare brown rust 3 to 15 wide along edges, paint lip raised 0.2"
+    },
+    {
+     "what": "rust runs",
+     "where": "below every gusset, splice and bolt group",
+     "how": "orange brown streaks 200 to 900 long, fading down"
+    },
+    {
+     "what": "salt bloom and dirt",
+     "where": "top faces of lower chords and ledges",
+     "how": "pale grey crust with dark dust, thickest in inner corners"
+    },
+    {
+     "what": "bird lime",
+     "where": "upper faces of chords and beams under the deck edge",
+     "how": "few white splashes 40 to 150 long"
+    }
+   ],
+   "uv": "Trim sheet with flange strip 440 wide, web strip, plate face; shared rivet and bolt pieces; 5.12 px per cm; unique dirt mask on a second UV set at 1.28 px per cm"
+  },
+  {
+   "name": "Grey rusted steel",
+   "scan": [
+    "rusty_metal_sheet",
+    "rusty_metal_02",
+    "Metal053C"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.4,
+    0.39
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "zinc turned to rust",
+     "where": "tube corners, cut ends and welds",
+     "how": "brown patches 20 to 120 with yellow edge over dull grey"
+    },
+    {
+     "what": "rust runs",
+     "where": "under every bolt and clip",
+     "how": "thin lines 50 to 300 long"
+    },
+    {
+     "what": "white zinc bloom",
+     "where": "sheltered lower faces",
+     "how": "chalky blotches with soft edge"
+    },
+    {
+     "what": "rubbed metal",
+     "where": "edges where nets and boots touch",
+     "how": "smooth brighter grey 5 to 10 wide"
+    }
+   ],
+   "uv": "Trim sheet shared with the net frames, 5.12 px per cm, tint noise per piece in vertex color"
+  },
+  {
+   "name": "Brown rail paint",
+   "scan": [
+    "rusty_metal_04",
+    "Rust004",
+    "Metal041A"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.35,
+    0.3,
+    0.26
+   ],
+   "roughness": [
+    0.4,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "hand polish",
+     "where": "top of the top rail, most at stair ends",
+     "how": "paint worn to smooth dark metal 15 to 25 wide"
+    },
+    {
+     "what": "foot rust",
+     "where": "lowest 60 of every post and round the flange",
+     "how": "bubbled paint, brown stain ring on the concrete 30 to 80 wide"
+    },
+    {
+     "what": "chips",
+     "where": "bends and T joints",
+     "how": "bare spots 3 to 12 with older zinc grey below"
+    }
+   ],
+   "uv": "Cylinder strip, seam at the lower side, 10.24 px per cm, shared by all rail tubes"
+  },
+  {
+   "name": "Old net wire",
+   "scan": [
+    "Metal046A",
+    "Metal041A",
+    "Rust005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.36,
+    0.35,
+    0.33
+   ],
+   "roughness": [
+    0.4,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "zinc gone",
+     "where": "each crossing and hook",
+     "how": "brown rust knots 15 to 30 long"
+    },
+    {
+     "what": "salt crust",
+     "where": "lower third near the outer wire",
+     "how": "pale grey rough film"
+    },
+    {
+     "what": "fresh scratches",
+     "where": "around the torn openings",
+     "how": "thin brighter lines along the wire"
+    }
+   ],
+   "uv": "Fine level: real wires with a 64 by 256 strip at 10.24 px per cm; other levels: cut-out sheet 1024 for a 2 m square with frayed variants"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Brown painted steel",
+   "Grey rusted steel",
+   "Brown rail paint",
+   "Old net wire"
+  ],
+  "labels and print": {
+   "absent": "no print on nets, beams or rails; the maker plate is on the gangway frame"
+  },
+  "seams and panel gaps": [
+   "M11-rail-pipes",
+   "M8-deck-beams-cross"
+  ],
+  "vents and grilles": [
+   "M1-net-wires"
+  ],
+  "hinges and latches": {
+   "absent": "net frames with pins are in the large piece plan"
+  },
+  "feet and casters": [
+   "M12-rail-posts",
+   "M6-end-post"
+  ],
+  "cables and strain relief": [
+   "M8-deck-beams-cross",
+   "M6-end-post"
+  ],
+  "welds": [
+   "M11-rail-pipes",
+   "M5-upright",
+   "M4-strut"
+  ],
+  "screens and lights": {
+   "absent": "lamps are in the small piece plan"
+  },
+  "back": [
+   "M3-arm",
+   "M11-rail-pipes"
+  ],
+  "underside": [
+   "M7-deck-beams-main",
+   "M8-deck-beams-cross",
+   "M9-gangway-beams"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 38000,
+   "keeps": "nets as real 4 sided wires near the stair and gangway side, rest as cut-out sheets; rails 12 sided; I-beams with full section"
+  },
+  {
+   "triangles": 11500,
+   "keeps": "all nets as two crossed cut-out sheets with thickness, rails 8 sided, beams with flanges"
+  },
+  {
+   "triangles": 3300,
+   "keeps": "nets as one cut-out sheet each, rails 5 sided, beams as three plates"
+  },
+  {
+   "triangles": 800,
+   "keeps": "nets as faint cut-out sheets, rails 3 sided, beams as boxes"
+  }
+ ],
+ "steps": [
+  "Lay out nets, brackets, beams and rails on the measured centers of the original objects.",
+  "Model one 2 m square of net with ties, then cut the straight panel and the corner panel with pointed bay from it.",
+  "Give each net its sag of 60 and keep the outer edge at the original height.",
+  "Build one bracket with arm, strut, upright and end post, place it eight times by turning about the center.",
+  "Build the two beam sections and place nine deck beams and six gangway beams with clip angles.",
+  "Bend the rail pipes along the measured lines, cope the middle rail and add weld beads.",
+  "Bake cut-out net sheets with 8 px wire width so that they do not flicker far away.",
+  "Paint polish on top rails, rust at feet and salt on the outer net edge."
+ ],
+ "proof": [
+  "net corner bay from above beside the original",
+  "bracket from the side beside the patent drawing",
+  "view from below: deck beams, brackets and nets",
+  "rail end at the concrete stair with bend and foot",
+  "stair braces with middle plate close",
+  "net edge close with lacing, torn opening and rust knots"
+ ],
+ "reuse": [
+  "pipe rail, T joint and post foot pieces of 11-yard park fence and 17-cranes-towers-and-roofs/steel-platform-and-stairs",
+  "I-beam and clip angle pieces of 17-cranes-towers-and-roofs/metal-bridge",
+  "one bracket for eight places"
+ ],
+ "decisions": [
+  {
+   "question": "Is MDGrate a floor grate?",
+   "chosen": "No, it is the safety net round the deck",
+   "why": "It slopes outward over the brackets and lies in the net frames; nobody walks on it."
+  },
+  {
+   "question": "The nets rise 300 above the deck edge",
+   "chosen": "The SR2 slope is kept as it is",
+   "why": "The 2004 circular says that a net should not stand above the deck, but the raised outline is a main SR2 feature."
+  },
+  {
+   "question": "Wire or rope net?",
+   "chosen": "Steel wire net with 200 openings",
+   "why": "The original texture is a thin square metal grate; the photographed wire nets show the ties and lacing."
+  },
+  {
+   "question": "Railing on the deck stair",
+   "chosen": "Kept, only at the stair and gangway as in the original",
+   "why": "There is no rail on the pad edge itself, which also fits the circular."
+  },
+  {
+   "question": "Railing with one middle rail",
+   "chosen": "Kept with 48 pipe",
+   "why": "Measured size equals common 1-1/2 inch pipe, which is 48.3 outside."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g21-hd-um-edge": {
+   "object": "power plant shell and roof",
+   "source": "https://galvanizeit.org/project-gallery/university-of-maryland-medical-center",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-fri": {
+   "object": "power plant shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC135_T2%2B.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-um-arms": {
+   "object": "power plant shell and roof",
+   "source": "https://galvanizeit.org/project-gallery/university-of-maryland-medical-center",
+   "license": "unstated, reference use only"
+  },
+  "g21-pt-arm": {
+   "object": "power plant medium pieces",
+   "source": "https://patents.google.com/patent/US5653308A/en",
+   "license": "unstated, reference use only"
+  },
+  "g21-faa-224": {
+   "object": "power plant shell and roof",
+   "source": "https://www.faa.gov/documentlibrary/media/advisory_circular/150-5390-2b/150_5390_2b_part1.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-hadassa": {
+   "object": "power plant shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Hadassa_ein_kerem0013.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-heli-top": {
+   "object": "power plant large pieces",
+   "source": "https://www.helitecnica.com/safety-net/",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-heli-hatch": {
+   "object": "power plant large pieces",
+   "source": "https://www.helitecnica.com/safety-net/",
+   "license": "unstated, reference use only"
+  },
+  "g21-faa-24": {
+   "object": "power plant shell and roof",
+   "source": "https://www.faa.gov/documentlibrary/media/advisory_circular/150-5390-2b/150_5390_2b_part1.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-um-under": {
+   "object": "power plant shell and roof",
+   "source": "https://galvanizeit.org/project-gallery/university-of-maryland-medical-center",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-heli-under": {
+   "object": "power plant large pieces",
+   "source": "https://www.helitecnica.com/safety-net/",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-maineframe": {
+   "object": "power plant shell and roof",
+   "source": "https://www.sgh.com/project/maine-medical-center-coulombe-family-tower-expansion/",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-crail": {
+   "object": "power plant shell and roof",
+   "source": "https://www.ideastatica.com/case-studies/digital-engineering-for-a-complex-helicopter-platform-at-a-hospital",
+   "license": "unstated, reference use only"
+  },
+  "g21-hb-end": {
+   "object": "power plant large pieces",
+   "source": "https://commons.wikimedia.org/wiki/File:Balk6.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-um-frame": {
+   "object": "power plant shell and roof",
+   "source": "https://galvanizeit.org/project-gallery/university-of-maryland-medical-center",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-ulm": {
+   "object": "power plant shell and roof",
+   "source": "https://www.sbp.de/en/project/helipad-bundeswehrkrankenhaus-army-hospital-ulm/",
+   "license": "unstated, reference use only"
+  },
+  "g21-ob-flange": {
+   "object": "power plant small pieces",
+   "source": "https://flightlight.com/products/obstruction-lights-controls-faa-l-810/",
+   "license": "unstated, reference use only"
+  },
+  "g21-hb-bents": {
+   "object": "power plant large pieces",
+   "source": "https://commons.wikimedia.org/wiki/File:View_to_southeast_of_underside,_showing_H-beam_bents_of_approach_spans,_with_lally_columns_of_truss_span_visible_beyond._-_Red_Bank_Creek_Bridge,_Spanning_Red_Bank_Creek_at_HAER_CAL,52-REBLU.V,2-18.tif",
+   "license": "unstated, reference use only"
+  },
+  "g21-hb-bolts": {
+   "object": "power plant large pieces",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-06-18_Structural_bolts.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g21-hb-plate": {
+   "object": "power plant large pieces",
+   "source": "https://commons.wikimedia.org/wiki/File:Bolted_joint_bridge.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,829 @@
+{
+ "object": "helipad deck (listed as power plant shell and roof)",
+ "slug": "power-plant-shell-and-roof",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   20006,
+   20006,
+   550
+  ],
+  "features": [
+   "the thing is a landing deck for helicopters, an eight-sided plate 20,006 across flats with no walls or roof",
+   "flat top of dull green grey concrete at height 23.25",
+   "brown steel band about 510 wide flush with the top along all eight edges",
+   "grey rusted lower edge channel set back about 100, 300 high",
+   "big worn white H 7.4 by 6.6 m with thin orange outline",
+   "orange and white ring 15.9 m across",
+   "four white bar marks at four of the eight edges",
+   "dark drag streaks and scuffs across the H"
+  ],
+  "places": [
+   "sr2_chunk140 object 1058 PI140_HPPI_Hull01, center x 1650.92, z -983.06, height 22.70 to 23.25 (zero is the world height of the game map); lowest point of the mesh 22.70 is the underside of the edge channel. It stands on six steel columns over rocks beside the admin building. Far copy in sr2_chunk151."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Raised steel framed helicopter landing deck with concrete top and flush steel edge, type of the 1960s offshore towers, marked with H and circle",
+  "why": "The texture is named Helipad_co, shows an H in a ring, and the neighbors are net frames, edge lamps and a gangway. Offshore towers of 1964 and 1965 show the same mix of steel legs, braces and landing deck; the 1995 roof deck photos show how white marks on concrete wear.",
+  "sources": [
+   "FAA advisory circular 150/5390-2B, Heliport Design, 30 September 2004, https://www.faa.gov/documentlibrary/media/advisory_circular/150-5390-2b/150_5390_2b_part1.pdf",
+   "Chesapeake Light, steel offshore tower with helicopter deck, in service 1965: US Coast Guard history page read as a search result, photos g21-tt-ches66, g21-tt-ches and g21-tt-ches-rust from lighthouse pages",
+   "Dated photos of a rooftop landing deck, 18 August 1995: g21-hd-95a and g21-hd-95b, Wikimedia Commons",
+   "Joint forms only: g21-hd-um-under, g21-hd-um-edge, g21-hd-maineframe, g21-hd-crail"
+  ],
+  "period": {
+   "introduced": 1965,
+   "source": "Chesapeake Light offshore steel tower with helicopter deck, in service September 1965, and Frying Pan Shoals tower of 1964 (photos g21-tt-ches66 and g21-tt-fry-1964); FAA advisory circular 150/5390-2B, Heliport Design, 30 September 2004, https://www.faa.gov/documentlibrary/media/advisory_circular/150-5390-2b/150_5390_2b_part1.pdf",
+   "note": "The tower type with steel legs, braces and landing deck is of 1964 to 1965. Net, lamp and edge layout are in the 2004 FAA text. Photos of decks built after 2008 (Maryland, Ulm, Maine) are used only to see how arms, net and beams join; no newer device is copied from them."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "deck across flats",
+   "mm": 20006,
+   "from": "measured on object 1058"
+  },
+  {
+   "what": "deck slab and edge band thickness",
+   "mm": 250,
+   "from": "measured, height 23.00 to 23.25"
+  },
+  {
+   "what": "edge channel height",
+   "mm": 300,
+   "from": "measured, height 22.70 to 23.00"
+  },
+  {
+   "what": "side length of the octagon",
+   "mm": 8290,
+   "from": "calculated from the corner radius 10,830"
+  },
+  {
+   "what": "edge band width",
+   "mm": 510,
+   "from": "measured: inner corner radius 10,280, outer 10,830, flat to flat"
+  },
+  {
+   "what": "letter H, leg length by total width",
+   "mm": [
+    7400,
+    6600
+   ],
+   "from": "scaled from the straight top view, 24.8 pixels per metre, accuracy about 100"
+  },
+  {
+   "what": "H leg width",
+   "mm": 2580,
+   "from": "scaled from the same top view"
+  },
+  {
+   "what": "ring outer diameter",
+   "mm": 15900,
+   "from": "scaled from the same top view"
+  },
+  {
+   "what": "ring line width",
+   "mm": 300,
+   "from": "scaled from the same top view, accuracy about 60"
+  },
+  {
+   "what": "net and edge rule: net at least 1.5 m wide, lamps at most 51 above the deck",
+   "mm": [
+    1500,
+    51
+   ],
+   "from": "FAA circular 2004, Figure 2-24, photo g21-faa-224"
+  }
+ ],
+ "views": {
+  "front": [
+   "g21-hd-maine",
+   "g21-hd-vessel"
+  ],
+  "back": [
+   "g21-tt-ches",
+   "g21-tt-fry-side"
+  ],
+  "side": [
+   "g21-faa-224",
+   "g21-hd-um-edge",
+   "g21-hd-hadassa"
+  ],
+  "top": [
+   "g21-hd-95a",
+   "g21-hd-95b",
+   "g21-hd-fri",
+   "g21-faa-24"
+  ],
+  "underside": [
+   "g21-hd-um-under",
+   "g21-hd-maineframe",
+   "g21-hd-vessel"
+  ]
+ },
+ "parts": [
+  {
+   "id": "D1-slab-panels",
+   "shape": "Cast concrete deck in 16 panels (two rings of eight wedges cut at radius 5.2 m), top falls 1 in 100 from the center to the edge as shading only so that the outline stays level; arrises broken by 6",
+   "size_mm": [
+    18980,
+    18980,
+    250
+   ],
+   "joins": "cast inside D2; panel joints filled by D3; lies on the deck beams of the large and medium piece plans",
+   "photos": [
+    "g21-hd-95a",
+    "g21-hd-95b",
+    "g21-jt-seal",
+    "g21-faa-24"
+   ],
+   "material": "Stained pad concrete",
+   "details": [
+    "broom marks 2 to 3 apart square to the approach",
+    "two patched square cuts 700 by 900 and 450 by 450",
+    "panel edges lifted up to 3 in the normal map",
+    "the round covers seen in the 1995 photos are left out because SR2 has none"
+   ]
+  },
+  {
+   "id": "D2-flush-edge-band",
+   "shape": "Eight flat steel plates 510 wide with mitred ends, top flush with the concrete, outer face 250 high, outer top corner rounded 6; plate 16 thick bent down over the slab edge",
+   "size_mm": [
+    8290,
+    510,
+    250
+   ],
+   "joins": "welded to D4 from below, slab cast against its anchor straps, mitres closed by D5",
+   "photos": [
+    "g21-hd-um-edge",
+    "g21-faa-224",
+    "g21-hd-ulm"
+   ],
+   "material": "Brown painted steel",
+   "details": [
+    "two butt welds per side ground half flat",
+    "holes for the lamp base in the middle of each side",
+    "row of countersunk bolts near the inner edge",
+    "dents along the outer corner"
+   ]
+  },
+  {
+   "id": "D3-joint-seal",
+   "shape": "Black tar strip sunk 3 to 8 in the panel joints, bulged where it was poured too full",
+   "size_mm": [
+    8,
+    5200,
+    25
+   ],
+   "joins": "lies in the 12 wide gaps of D1 and along the inner edge of D2",
+   "photos": [
+    "g21-jt-seal"
+   ],
+   "material": "Old joint tar",
+   "details": [
+    "missing on 15 percent of the length, there with grit and moss",
+    "three overfilled smears 40 wide"
+   ]
+  },
+  {
+   "id": "D4-edge-channel",
+   "shape": "Eight lengths of rolled channel 300 high, flanges 90 wide turned to the inside, set back about 100 from the deck edge",
+   "size_mm": [
+    7900,
+    90,
+    300
+   ],
+   "joins": "top flange under D2, ends meet at D5; net brackets of the medium pieces bolt through its web",
+   "photos": [
+    "g21-hd-um-frame",
+    "g21-hd-crail",
+    "g21-hd-heli-under"
+   ],
+   "material": "Grey rusted steel",
+   "details": [
+    "web stiffener plates 10 thick behind each net bracket",
+    "four drain holes 20 in the lower flange per side",
+    "mill edge radius 8"
+   ]
+  },
+  {
+   "id": "D5-corner-splices",
+   "shape": "Eight bent splice plates at the 135 degree corners, 10 thick, one inside and one outside of the channel web",
+   "size_mm": [
+    360,
+    360,
+    240
+   ],
+   "joins": "bolted through D4 with twelve bolts each; upper edge welded to D2",
+   "photos": [
+    "g21-hd-crail",
+    "g21-riv-joint",
+    "g21-hd-heli-hatch"
+   ],
+   "material": "Grey rusted steel",
+   "details": [
+    "plate corners cut 25",
+    "gap line of 3 between the channel ends visible",
+    "rust run from each lowest bolt"
+   ]
+  },
+  {
+   "id": "D6-soffit",
+   "shape": "Underside of the slab between the deck beams: bare concrete with level board marks 150 wide and thin fins at the board joints",
+   "size_mm": [
+    18980,
+    18980,
+    6
+   ],
+   "joins": "one face with D1; meets the top flanges of the deck beams with a 5 shadow gap",
+   "photos": [
+    "g21-ub-stor",
+    "g21-cc-board",
+    "g21-co-spall",
+    "g21-hd-um-under"
+   ],
+   "material": "Soffit concrete",
+   "details": [
+    "six spalls with rusted bars",
+    "lime drips along panel joints",
+    "drip groove 20 wide 150 from the edge",
+    "wire stubs"
+   ]
+  },
+  {
+   "id": "D7-paint-marks",
+   "shape": "Paint film of H, ring and four edge bars, 1 thick with broken edge; built as a texture layer with height, not as geometry",
+   "size_mm": [
+    15900,
+    15900,
+    1
+   ],
+   "joins": "lies on D1 and follows its brush marks and cracks",
+   "photos": [
+    "g21-hd-95a",
+    "g21-hd-95b",
+    "g21-hd-maine",
+    "g21-hd-fri"
+   ],
+   "material": "Flaked pad paint",
+   "details": [
+    "older whiter layer under the newer one",
+    "scaled holes 50 to 600 wide",
+    "dark landing-skid drags",
+    "thin orange outline"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "F1-splice-bolts",
+   "type": "high strength bolt M20 with nut and washers",
+   "head": "hex 32 across flats",
+   "drive": "wrench",
+   "finish": "rusted, paint rests",
+   "size_mm": [
+    32,
+    32,
+    45
+   ],
+   "count": 96,
+   "where": "twelve per corner splice",
+   "photos": [
+    "g21-hb-bolts",
+    "g21-hd-crail"
+   ]
+  },
+  {
+   "id": "F2-band-bolts",
+   "type": "countersunk bolt M16",
+   "head": "flat head 32 wide, 8 deep",
+   "drive": "slot, mostly filled with paint",
+   "finish": "rubbed steel and rust",
+   "size_mm": [
+    32,
+    32,
+    8
+   ],
+   "count": 80,
+   "where": "ten per side in the edge band, 60 from its inner edge",
+   "photos": [
+    "g21-hd-um-edge"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "h-mark",
+   "text": "H",
+   "symbol": "",
+   "source": "original texture Helipad_co and FAA circular 2004 for the letter",
+   "size_mm": [
+    7400,
+    6600
+   ],
+   "place": "center of the deck, legs parallel to the long axis of the helipad as in the top view",
+   "sits": "flat worn paint",
+   "brand": "",
+   "brand_file": "",
+   "brand_texture": ""
+  },
+  {
+   "id": "ring",
+   "text": "",
+   "symbol": "plain circle, orange with white core",
+   "source": "original texture Helipad_co; photo g21-hd-maine",
+   "size_mm": [
+    15900,
+    15900
+   ],
+   "place": "around the H, same center",
+   "sits": "flat worn paint",
+   "brand": "",
+   "brand_file": "",
+   "brand_texture": ""
+  },
+  {
+   "id": "edge-bars",
+   "text": "",
+   "symbol": "four white bars with a short stub towards the center",
+   "source": "original top view, made there by the repeat of the texture",
+   "size_mm": [
+    7400,
+    1000
+   ],
+   "place": "edges crossed by the H axes, on the concrete only",
+   "sits": "flat worn paint",
+   "brand": "",
+   "brand_file": "",
+   "brand_texture": ""
+  },
+  {
+   "id": "maker-plate",
+   "text": "ULTOR",
+   "symbol": "",
+   "source": "plain letters, since the brand search for helipad found nothing",
+   "size_mm": [
+    240,
+    90
+   ],
+   "place": "outer face of the edge channel beside the gangway stair",
+   "sits": "stamped plate with four rivets, rust at the corners",
+   "brand": "ULTOR",
+   "brand_file": "",
+   "brand_texture": ""
+  }
+ ],
+ "materials": [
+  {
+   "name": "Stained pad concrete",
+   "scan": [
+    "Concrete042A",
+    "dirty_concrete",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.48,
+    0.49,
+    0.45
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "dark weather film",
+     "where": "whole top, thickest towards the rim and in low spots",
+     "how": "brown black algae film with sharp lobed holes that show grey concrete, as in the 1995 photos"
+    },
+    {
+     "what": "puddle rings",
+     "where": "four low spots 600 to 1800 wide away from the center",
+     "how": "two or three pale tide lines, smoother inside"
+    },
+    {
+     "what": "oil and exhaust",
+     "where": "between the H legs and 2 m around",
+     "how": "round dark drops 10 to 90 and one soft exhaust fan"
+    },
+    {
+     "what": "hair cracks",
+     "where": "from panel corners and along joints",
+     "how": "0.5 to 2 wide, dark, with pale lime edge on the soffit"
+    }
+   ],
+   "uv": "World scale tiling 4 m tile at 5.12 px per cm, second tile turned 90 degrees mixed by mask; deck mask 2048 for the whole 20 m top on UV2"
+  },
+  {
+   "name": "Brown painted steel",
+   "scan": [
+    "Rust004",
+    "rusty_metal_04",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.34,
+    0.31,
+    0.28
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "paint loss",
+     "where": "flange edges, rivet heads and gusset corners",
+     "how": "bare brown rust 3 to 15 wide along edges, paint lip raised 0.2"
+    },
+    {
+     "what": "rust runs",
+     "where": "below every gusset, splice and bolt group",
+     "how": "orange brown streaks 200 to 900 long, fading down"
+    },
+    {
+     "what": "salt bloom and dirt",
+     "where": "top faces of lower chords and ledges",
+     "how": "pale grey crust with dark dust, thickest in inner corners"
+    },
+    {
+     "what": "bird lime",
+     "where": "upper faces of chords and beams under the deck edge",
+     "how": "few white splashes 40 to 150 long"
+    }
+   ],
+   "uv": "Trim sheet with flange strip 440 wide, web strip, plate face; shared rivet and bolt pieces; 5.12 px per cm; unique dirt mask on a second UV set at 1.28 px per cm"
+  },
+  {
+   "name": "Grey rusted steel",
+   "scan": [
+    "rusty_metal_sheet",
+    "rusty_metal_02",
+    "Metal053C"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.4,
+    0.39
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "zinc turned to rust",
+     "where": "tube corners, cut ends and welds",
+     "how": "brown patches 20 to 120 with yellow edge over dull grey"
+    },
+    {
+     "what": "rust runs",
+     "where": "under every bolt and clip",
+     "how": "thin lines 50 to 300 long"
+    },
+    {
+     "what": "white zinc bloom",
+     "where": "sheltered lower faces",
+     "how": "chalky blotches with soft edge"
+    },
+    {
+     "what": "rubbed metal",
+     "where": "edges where nets and boots touch",
+     "how": "smooth brighter grey 5 to 10 wide"
+    }
+   ],
+   "uv": "Trim sheet shared with the net frames, 5.12 px per cm, tint noise per piece in vertex color"
+  },
+  {
+   "name": "Soffit concrete",
+   "scan": [
+    "concrete_layers_02",
+    "concrete_wall_008",
+    "Concrete034"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.44,
+    0.44,
+    0.41
+   ],
+   "roughness": [
+    0.8,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "spalls",
+     "where": "along the edge and over two beams",
+     "how": "broken patches 100 to 500 wide with rusty bars"
+    },
+    {
+     "what": "lime drips",
+     "where": "panel joints",
+     "how": "white crust lines with short stalactites up to 40"
+    },
+    {
+     "what": "rust stains",
+     "where": "beside beam flanges and wire stubs",
+     "how": "brown halo 30 to 200 wide"
+    }
+   ],
+   "uv": "Tiling 4 m tile at 2.56 px per cm, boards along the short beams"
+  },
+  {
+   "name": "Flaked pad paint",
+   "scan": [
+    "painted_concrete_02",
+    "white_rough_plaster"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.8,
+    0.79,
+    0.75
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "scaled off",
+     "where": "H ends and the outer half of the ring",
+     "how": "lobed holes with sharp edge, bare dark concrete seen through, 25 to 35 percent of the area"
+    },
+    {
+     "what": "skid drags",
+     "where": "across both H legs, along the leg direction",
+     "how": "soft dark streak 150 to 250 wide, 4 m long"
+    },
+    {
+     "what": "grey dirt film",
+     "where": "whole paint, darker at brush ridges",
+     "how": "even film that lowers white by a fifth"
+    }
+   ],
+   "uv": "Mask painted at 1 px per cm for the whole deck plus detail break-up tile at 5.12 px per cm; ring orange 0.72 0.50 0.22 as second color in the same mask"
+  },
+  {
+   "name": "Old joint tar",
+   "scan": [
+    "tarred_gravel",
+    "Plastic006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.06,
+    0.06,
+    0.055
+   ],
+   "roughness": [
+    0.5,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "dried cracks",
+     "where": "whole strip",
+     "how": "cross cracks every 10 to 40"
+    },
+    {
+     "what": "grit",
+     "where": "surface of the strip",
+     "how": "sand grains pressed in, dull"
+    },
+    {
+     "what": "moss",
+     "where": "three joints on the shaded side",
+     "how": "dark green tufts 5 to 15 high"
+    }
+   ],
+   "uv": "Strip 32 wide, 10.24 px per cm, repeated every 2 m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Stained pad concrete",
+   "Flaked pad paint",
+   "Brown painted steel",
+   "Grey rusted steel",
+   "Soffit concrete",
+   "Old joint tar"
+  ],
+  "labels and print": [
+   "D7-paint-marks"
+  ],
+  "seams and panel gaps": [
+   "D3-joint-seal",
+   "D5-corner-splices"
+  ],
+  "vents and grilles": {
+   "absent": "no vents: open deck in the air"
+  },
+  "hinges and latches": {
+   "absent": "no doors or hatches in the original deck"
+  },
+  "feet and casters": {
+   "absent": "the deck rests on beams that belong to the large and medium piece plans"
+  },
+  "cables and strain relief": {
+   "absent": "lamp cables belong to the small piece plan and run below the deck"
+  },
+  "welds": [
+   "D2-flush-edge-band"
+  ],
+  "screens and lights": {
+   "absent": "the lamps are separate objects, see power-plant-small-pieces"
+  },
+  "back": [
+   "D4-edge-channel",
+   "D5-corner-splices"
+  ],
+  "underside": [
+   "D6-soffit",
+   "D4-edge-channel"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 6800,
+   "keeps": "panel joints cut in, edge band with bend radius, channel section with stiffeners and splice plates, bolts as 8 sided pieces"
+  },
+  {
+   "triangles": 2200,
+   "keeps": "joints in the normal map, channel section kept, bolts only at corners"
+  },
+  {
+   "triangles": 560,
+   "keeps": "eight-sided plate with band step and simple channel"
+  },
+  {
+   "triangles": 136,
+   "keeps": "the triangle count of the original with paint in the texture"
+  }
+ ],
+ "steps": [
+  "Trace the octagon from object 1058 and check that all eight corners are within 5 mm.",
+  "Cut the top into 16 panels, sink the joints 5 deep and break the arrises by 6.",
+  "Build one side of the edge band and channel, mitre it at 22.5 degrees and place it eight times.",
+  "Add splice plates, stiffeners and the bolt pieces from the shared set.",
+  "Paint the mark mask from the straight top view: H, ring and four edge bars at the measured places.",
+  "Layer concrete, algae film, puddle rings, paint holes, skid drags and oil in that order.",
+  "Make the soffit with board marks, joints, six spalls and lime drips, without any paint marks.",
+  "Set the pivot at the center on height 23.25 and test against beams, brackets and lamp bases."
+ ],
+ "proof": [
+  "straight top view beside the original top picture: H, ring and bars at the same place",
+  "low view across the deck at head height with joints, puddles and paint edges",
+  "close-up of a corner with band, mitre, channel and splice plate",
+  "view from below with soffit, beams and spalls",
+  "view from the sea with the whole helipad in fog light like the original context picture"
+ ],
+ "reuse": [
+  "bolt, rivet and gusset pieces of 17-cranes-towers-and-roofs/metal-bridge",
+  "materials Brown painted steel and Grey rusted steel shared by all four helipad plans"
+ ],
+ "decisions": [
+  {
+   "question": "Is this a power plant building?",
+   "chosen": "No, it is planned as a helicopter landing deck",
+   "why": "Mesh, texture name and lamps all show it; HPPI stands on columns and has no wall, door or roof."
+  },
+  {
+   "question": "What happens with the four white edge bars?",
+   "chosen": "They stay as painted edge marks on the deck",
+   "why": "They come from the repeated texture, but they are strongly visible from above and belong to the SR2 look."
+  },
+  {
+   "question": "What about paint on the underside, the gangway slab and the column casings?",
+   "chosen": "It is left out",
+   "why": "Pieces of H and ring there are only a texture repeat fault and make no sense on a real deck."
+  },
+  {
+   "question": "Which green or red rules for marks?",
+   "chosen": "No weight number or text box is added",
+   "why": "The original shows none; the 2004 circular text would allow more marks, but SR2 leads."
+  },
+  {
+   "question": "Deck drainage",
+   "chosen": "Water runs over the flush edge, no drain covers are drawn",
+   "why": "SR2 shows a plain top. The 1995 photos show one red grating and yellow round covers in that deck; they are left out so that the SR2 marks stay clean."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g21-hd-maine": {
+   "object": "power plant shell and roof",
+   "source": "https://www.sgh.com/project/maine-medical-center-coulombe-family-tower-expansion/",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-vessel": {
+   "object": "power plant shell and roof",
+   "source": "https://galvanizeit.org/project-gallery/university-of-maryland-medical-center",
+   "license": "unstated, reference use only"
+  },
+  "g21-tt-ches": {
+   "object": "power plant shell and roof",
+   "source": "https://cheslights.org/heritage/chlight-towr.htm",
+   "license": "unstated, reference use only"
+  },
+  "g21-tt-fry-side": {
+   "object": "power plant large pieces",
+   "source": "https://www.lighthousefriends.com/light.asp?ID=1632",
+   "license": "unstated, reference use only"
+  },
+  "g21-faa-224": {
+   "object": "power plant shell and roof",
+   "source": "https://www.faa.gov/documentlibrary/media/advisory_circular/150-5390-2b/150_5390_2b_part1.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-um-edge": {
+   "object": "power plant shell and roof",
+   "source": "https://galvanizeit.org/project-gallery/university-of-maryland-medical-center",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-hadassa": {
+   "object": "power plant shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Hadassa_ein_kerem0013.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-95a": {
+   "object": "power plant shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:59-OBO-204-HIS_2819.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-95b": {
+   "object": "power plant shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:59-OBO-204-HIS_2820.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-fri": {
+   "object": "power plant shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC135_T2%2B.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g21-faa-24": {
+   "object": "power plant shell and roof",
+   "source": "https://www.faa.gov/documentlibrary/media/advisory_circular/150-5390-2b/150_5390_2b_part1.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-um-under": {
+   "object": "power plant shell and roof",
+   "source": "https://galvanizeit.org/project-gallery/university-of-maryland-medical-center",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-maineframe": {
+   "object": "power plant shell and roof",
+   "source": "https://www.sgh.com/project/maine-medical-center-coulombe-family-tower-expansion/",
+   "license": "unstated, reference use only"
+  },
+  "g21-jt-seal": {
+   "object": "power plant shell and roof",
+   "source": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/Concrete-Surfaced-Airfields-Distress-Manual.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-ulm": {
+   "object": "power plant shell and roof",
+   "source": "https://www.sbp.de/en/project/helipad-bundeswehrkrankenhaus-army-hospital-ulm/",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-um-frame": {
+   "object": "power plant shell and roof",
+   "source": "https://galvanizeit.org/project-gallery/university-of-maryland-medical-center",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-crail": {
+   "object": "power plant shell and roof",
+   "source": "https://www.ideastatica.com/case-studies/digital-engineering-for-a-complex-helicopter-platform-at-a-hospital",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-heli-under": {
+   "object": "power plant large pieces",
+   "source": "https://www.helitecnica.com/safety-net/",
+   "license": "unstated, reference use only"
+  },
+  "g21-hd-heli-hatch": {
+   "object": "power plant large pieces",
+   "source": "https://www.helitecnica.com/safety-net/",
+   "license": "unstated, reference use only"
+  },
+  "g21-hb-bolts": {
+   "object": "power plant large pieces",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-06-18_Structural_bolts.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

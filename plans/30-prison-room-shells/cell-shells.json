@@ -1,0 +1,854 @@
+{
+ "object": "Concrete cells on two levels: walls, back, ceiling, floor, front openings, gallery brackets",
+ "slug": "cell-shells",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   21413,
+   11240,
+   10500
+  ],
+  "features": [
+   "plain concrete cell boxes in two curved rows, one front opening almost as wide as the cell",
+   "level 2 has a dull red dado up to 1310 with bare grey above",
+   "level 3 has a dirty white dado up to 1230 with a green algae veil at the floor",
+   "stained pale concrete floor with brown spill marks and round dark bed-foot spots",
+   "blue-grey steel threshold strip",
+   "row of triangular steel brackets above the fronts carrying the gallery"
+  ],
+  "places": [
+   "sr2_intsrmisprison: shells 255, 257 and 261 with floor y 36.547 and 36.530, shell 259 with floor y 40.379; 255 and 257 also hold the level 3 cells above, floor y 40.41",
+   "brackets 871, 580, 581 and 582 under the galleries; end wall 292 closes the row at x 1628",
+   "level 2 fronts: five in 255, five in 257, eight in 261; level 3 fronts: five in 255, five in 257 and those of 259",
+   "cell bars, bunks, toilets, sinks and number signs of group 8 stand in these openings"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Cast concrete cell block with painted dado and open bar fronts",
+  "why": "The original walls are seamless grey concrete with a sharp painted dado line and wide openings filled by separate bar fronts. Photos of old cell rows show the same division into concrete or plastered box, painted lower wall and steel front.",
+  "sources": [
+   "inside of a cell: plaster and paint peeling in curled flakes; bunk; toilet; bare lamp - https://commons.wikimedia.org/wiki/File:Ohio_State_Reformatory-14.jpg",
+   "cell row with deeply peeled red-brown and cream paint; steel edge angle and conduit under the galler - https://commons.wikimedia.org/wiki/File:Ohio_State_Reformatory_Mansfield_05.jpg",
+   "cell fronts with bars left, walkway with paint-worn concrete floor and radiators - https://abandonedphotos.com/abandoned-prisons/",
+   "long green cell with peeled vault, pipes on the wall foot, rubble on the floor - https://abandonedphotos.com/abandoned-prisons/",
+   "yellow painted cell wall with dark torn patches, toilet and screen foot - https://urbex.nl/maison-centrale",
+   "JLC, board-formed concrete, page opened and read: https://www.jlconline.com/how-to/interiors/tips-for-building-with-board-form-concrete_o/",
+   "A page with written sizes of a 1930s poured cell block was searched for and not found; all sizes below come from the original mesh."
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "Dated photos of old cell rows and the JLC page read for board marks: https://www.jlconline.com/how-to/interiors/tips-for-building-with-board-form-concrete_o/",
+   "note": "Cast concrete with painted dado has no single first year; the photographed prisons of this kind were built long before 2008."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "level 2 floor to cell ceiling",
+   "mm": 3470,
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "back part of some cells, lower ceiling",
+   "mm": [
+    3160,
+    3180
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "front opening width on the outside face",
+   "mm": 4185,
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "front opening height, level 2",
+   "mm": [
+    2749,
+    2814
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "front opening height, level 3",
+   "mm": 2761,
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "inner face of the opening, width and height",
+   "mm": [
+    4085,
+    2814
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "some openings of shell 261, width and height",
+   "mm": [
+    4160,
+    2858
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "red dado top above floor",
+   "mm": 1310,
+   "from": "original texture bands"
+  },
+  {
+   "what": "white dado top above the level 3 floor",
+   "mm": 1230,
+   "from": "original texture bands, 5.10 less 3.87"
+  },
+  {
+   "what": "threshold strip height above floor",
+   "mm": 10,
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "distance between level 2 and level 3 floors",
+   "mm": 3860,
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "front beam, bottom and top above floor",
+   "mm": [
+    2790,
+    3580
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "bracket height",
+   "mm": 770,
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "cell floor texture width",
+   "mm": 3900,
+   "from": "original texture scale"
+  }
+ ],
+ "views": {
+  "front": [
+   "g30-osr-cellrow",
+   "g30-sch-cellrow"
+  ],
+  "side": [
+   "g30-osr-bluecell",
+   "g30-loos-cell"
+  ],
+  "back": [
+   "g30-esp-cell",
+   "g30-graf-wall"
+  ],
+  "top": [
+   "g30-tile-spatter",
+   "g30-osr-tierfloor"
+  ],
+  "underside": [
+   "g17-cc-alc",
+   "g18-gp-under"
+  ]
+ },
+ "parts": [
+  {
+   "id": "cell-walls",
+   "shape": "Side and back walls as flat faces on the old planes, inner corners with a cement fillet of 6 to 10, outer corners of the front piers with an uneven 8 bevel that breaks into six modelled chips of 20 to 70.",
+   "size_mm": [
+    4400,
+    120,
+    3470
+   ],
+   "joins": "grow out of floor and ceiling slab; end at the front piers",
+   "photos": [
+    "g30-osr-cell",
+    "g30-esp-cell",
+    "g30-loos-cell"
+   ],
+   "material": "Bare grey cell wall plaster",
+   "details": [
+    "hair cracks from the opening corners",
+    "pencil tally marks without readable words",
+    "two filled anchor holes near the bunk",
+    "shoulder shine beside the front"
+   ]
+  },
+  {
+   "id": "red-dado",
+   "shape": "Paint layer on the lower 1310 of all level 2 walls, 0.3 thick, with a masked upper line that waves by 2 and bleeds in eight places. Only colour and normal map, no extra faces.",
+   "size_mm": [
+    4400,
+    0.3,
+    1310
+   ],
+   "joins": "on the cell walls and round the front piers",
+   "photos": [
+    "g30-lor-tier",
+    "g30-dado-white"
+   ],
+   "material": "Dull red dado paint",
+   "details": [
+    "darker lower 250 from mopping",
+    "scrape lines at bunk height 450 and 1500",
+    "flakes that show older cream below"
+   ]
+  },
+  {
+   "id": "white-dado",
+   "shape": "Paint layer on the lower 1230 of the level 3 walls, same line quality as the red one, green algae veil in the lowest 350 as in the original.",
+   "size_mm": [
+    4400,
+    0.3,
+    1230
+   ],
+   "joins": "on the walls of shells 259 and upper part of 255 and 257",
+   "photos": [
+    "g30-dado-white",
+    "g30-dado-bench"
+   ],
+   "material": "Dirty white cell dado",
+   "details": [
+    "drip rows below the sink",
+    "algae strongest where the floor stays wet",
+    "chips to grey at the pier corners"
+   ]
+  },
+  {
+   "id": "front-piers",
+   "shape": "Concrete piers between the openings, 150 to 420 deep, with a set-back stop of 50 for the bar front. Faces stay flat, both upright edges are chipped.",
+   "size_mm": [
+    1100,
+    420,
+    2790
+   ],
+   "joins": "carry the front beam; bar front of group 8 is set between them",
+   "photos": [
+    "g30-osr-cellrow",
+    "g19-al-cell"
+   ],
+   "material": "Bare grey cell wall plaster",
+   "details": [
+    "steel frame print beside the bar front",
+    "rust stain below each hinge place",
+    "key scratches on the lock side at 1000 to 1200"
+   ]
+  },
+  {
+   "id": "front-beam",
+   "shape": "Level concrete beam above the openings, 2790 to 3580, with a chamfer of 15 on the lower outer edge and form board joints every 1200.",
+   "size_mm": [
+    21413,
+    300,
+    790
+   ],
+   "joins": "on the piers; takes the bracket plates and the gallery slab",
+   "photos": [
+    "g17-cc-board",
+    "g30-bf-seam"
+   ],
+   "material": "Bare grey cell wall plaster",
+   "details": [
+    "brown bolt runs",
+    "board seam ridges up to 2",
+    "one patched corner in lighter mortar",
+    "conduit clip holes"
+   ]
+  },
+  {
+   "id": "cell-ceiling",
+   "shape": "Flat concrete underside with form board prints; in the shells with a lower back part a straight step of 290 is kept.",
+   "size_mm": [
+    4400,
+    3600,
+    120
+   ],
+   "joins": "joins the walls with a 5 open shadow crack",
+   "photos": [
+    "g17-cc-alc",
+    "g30-ceil-broken2"
+   ],
+   "material": "Bare grey cell wall plaster",
+   "details": [
+    "lamp soot ring",
+    "damp ring above the toilet",
+    "form nail heads as rust dots",
+    "thin crack along the middle"
+   ]
+  },
+  {
+   "id": "cell-floor",
+   "shape": "Flat cement floor at the old height with a 20 cove at the walls. The drain slope is only a shading change, the surface itself stays level so that bunks and toilets keep their fit.",
+   "size_mm": [
+    4400,
+    3600,
+    5
+   ],
+   "joins": "meets the walls with the cove and the threshold with a dark joint",
+   "photos": [
+    "g30-osr-cell",
+    "g30-tile-spatter"
+   ],
+   "material": "Stained cell floor concrete",
+   "details": [
+    "round dark spots under the four bunk feet",
+    "brown spill marks near the toilet",
+    "polished lane from front to bunk",
+    "grey dirt in the cove"
+   ]
+  },
+  {
+   "id": "threshold",
+   "shape": "Flat blue-grey steel strip 100 wide and 10 high across the whole opening, with a 2 round edge on both sides.",
+   "size_mm": [
+    4185,
+    100,
+    10
+   ],
+   "joins": "countersunk screws into the floor; lower bar of the front stands on it",
+   "photos": [
+    "g13-door-tread",
+    "g9-cellfronts"
+   ],
+   "material": "Dark blue bracket steel",
+   "details": [
+    "centre polished by shoes",
+    "paint left near the piers",
+    "rust at the ends",
+    "one screw replaced by a round head"
+   ]
+  },
+  {
+   "id": "brackets",
+   "shape": "Triangular steel gallery brackets 770 high: wall plate, top flange and a web plate with a cut tip, plate 10 thick as a real solid. Bend and weld edges have a bevel of 2.",
+   "size_mm": [
+    60,
+    1000,
+    770
+   ],
+   "joins": "wall plate bolted to the front beam, top flange under the gallery edge channel",
+   "photos": [
+    "g4-kneebrace",
+    "g10-st-under",
+    "g18-tw-personnel"
+   ],
+   "material": "Dark blue bracket steel",
+   "details": [
+    "four bolt heads per plate",
+    "weld bead along web and plate",
+    "rust runs on the wall below",
+    "dust on the flange"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "bracket-bolts",
+   "type": "hex bolt with nut",
+   "head": "24 across flats",
+   "drive": "hex",
+   "finish": "rusty under dark paint",
+   "size_mm": [
+    16,
+    16,
+    60
+   ],
+   "count": 4,
+   "where": "per bracket in the wall plate",
+   "photos": [
+    "g4-kneebrace",
+    "g18-sb-foot"
+   ]
+  },
+  {
+   "id": "threshold-screws",
+   "type": "countersunk screw",
+   "head": "14 across",
+   "drive": "slot",
+   "finish": "polished steel",
+   "size_mm": [
+    14,
+    14,
+    40
+   ],
+   "count": 8,
+   "where": "per opening, every 550",
+   "photos": [
+    "g13-door-tread"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Bare grey cell wall plaster",
+   "scan": [
+    "painted_plaster_wall",
+    "PaintedPlaster016",
+    "Concrete034",
+    "SurfaceImperfections010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.41,
+    0.41,
+    0.405
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "lost paint skins",
+     "where": "large islands on all upper walls",
+     "how": "edges 0.3 to 0.8 high, lighter inside, 100 to 900 across as in the original"
+    },
+    {
+     "what": "bunk and head grease",
+     "where": "behind bunks at 500 to 1700",
+     "how": "dark smooth clouds"
+    },
+    {
+     "what": "scratched words and counting marks",
+     "where": "beside the bunk",
+     "how": "fine pale lines 0.5 wide, own words of the builder, no copied graffiti"
+    },
+    {
+     "what": "damp shadow",
+     "where": "upper corners",
+     "how": "darker soft triangle 200 to 600"
+    }
+   ],
+   "uv": "1024 px per m on a 4 by 4 m sheet; walls of neighbouring cells use a different quarter; second UV set per cell, five different cell masks"
+  },
+  {
+   "name": "Dull red dado paint",
+   "scan": [
+    "PaintedPlaster016",
+    "painted_plaster_wall",
+    "Scratches002",
+    "SurfaceImperfections010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.25,
+    0.24
+   ],
+   "roughness": [
+    0.4,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "dark mould and mop tide",
+     "where": "lowest 250",
+     "how": "brown-black, soft upper edge, stronger in corners"
+    },
+    {
+     "what": "scrapes",
+     "where": "behind the bunk frame and beside the door",
+     "how": "level lines down to grey plaster"
+    },
+    {
+     "what": "hand-cut upper edge",
+     "where": "whole length",
+     "how": "wanders by up to 6, ridge 0.3, short runs below"
+    },
+    {
+     "what": "flakes",
+     "where": "round pipes and at the front pier",
+     "how": "grey islands 20 to 200"
+    }
+   ],
+   "uv": "1024 px per m, same sheet position as the plaster above so that flakes and cracks run through; second UV set per cell"
+  },
+  {
+   "name": "Dirty white cell dado",
+   "scan": [
+    "PaintedPlaster016",
+    "painted_plaster_wall",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.62,
+    0.61,
+    0.58
+   ],
+   "roughness": [
+    0.5,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "green algae veil",
+     "where": "lower 350 of all level 3 walls, strongest at the back wall",
+     "how": "grey-green veil that fades upward, as in the original"
+    },
+    {
+     "what": "rubbed lane",
+     "where": "beside the bunk at 500 to 900",
+     "how": "smoother and darker, 600 long"
+    },
+    {
+     "what": "chips to grey",
+     "where": "outer corners of the piers",
+     "how": "12 to 60 across with a paint lip"
+    }
+   ],
+   "uv": "walls unwrapped along their run, 1024 px per m on a 4 m sheet, start offset differs in every cell"
+  },
+  {
+   "name": "Stained cell floor concrete",
+   "scan": [
+    "Concrete034",
+    "Concrete046",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.53,
+    0.52,
+    0.455
+   ],
+   "roughness": [
+    0.45,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "oily brown stains",
+     "where": "below the toilet, the basin and one free place per cell",
+     "how": "brown rings and drops 50 to 700, darker rim, as in the original"
+    },
+    {
+     "what": "round dark contact spots",
+     "where": "under bunk and table feet",
+     "how": "80 to 160 across, black-brown with rust ring; places follow the bunk models of group 8"
+    },
+    {
+     "what": "worn lane",
+     "where": "from the door to the bunk and back wall",
+     "how": "smoother, paler, 500 wide"
+    },
+    {
+     "what": "dirt fillet",
+     "where": "along all walls",
+     "how": "grey-black, 10 to 40 wide, thick in corners"
+    }
+   ],
+   "uv": "1024 px per m on a 4 m sheet; five one-off cell masks turned and shared so that no two neighbours match"
+  },
+  {
+   "name": "Dark blue bracket steel",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal012",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.22,
+    0.25,
+    0.27
+   ],
+   "roughness": [
+    0.4,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rust at the wall plate",
+     "where": "upper bolt holes",
+     "how": "brown stain 40 to 150 long down the wall"
+    },
+    {
+     "what": "dust",
+     "where": "top flange",
+     "how": "grey film"
+    },
+    {
+     "what": "chipped edge",
+     "where": "lower tip of the triangle",
+     "how": "bare brown steel 5 to 30"
+    }
+   ],
+   "uv": "flat box layout, 1024 px per m, mirrored copies avoided by three offsets"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Bare grey cell wall plaster",
+   "Dull red dado paint",
+   "Stained cell floor concrete"
+  ],
+  "labels and print": {
+   "absent": "cell numbers and words are the hanging signs of groups 8 and 9"
+  },
+  "seams and panel gaps": [
+   "front-beam",
+   "cell-ceiling",
+   "threshold"
+  ],
+  "vents and grilles": {
+   "absent": "wall vents and pipes are own objects of group 10"
+  },
+  "hinges and latches": {
+   "absent": "the bar doors with hinges belong to 8-cell-block/cell-bars"
+  },
+  "feet and casters": [
+   "threshold",
+   "cell-floor"
+  ],
+  "cables and strain relief": {
+   "absent": "conduits are own objects of group 10"
+  },
+  "welds": [
+   "brackets"
+  ],
+  "screens and lights": {
+   "absent": "no lit surface; cell lamps are own objects"
+  },
+  "back": [
+   "cell-walls"
+  ],
+  "underside": [
+   "cell-ceiling",
+   "front-beam"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1450,
+   "keeps": "per cell: coves, chipped pier edges, stepped ceiling, two brackets with bolts"
+  },
+  {
+   "triangles": 620,
+   "keeps": "per cell: straight edges, brackets without bolts"
+  },
+  {
+   "triangles": 210,
+   "keeps": "per cell: original outline with threshold and flat brackets"
+  },
+  {
+   "triangles": 64,
+   "keeps": "per cell: box with opening, brackets as one triangle each"
+  }
+ ],
+ "steps": [
+  "Lock the four shells and brackets as template, number all front openings from the opening table and note the four corners of each.",
+  "Build three cell modules, one per dado colour and one with the lower back ceiling, and bend nothing: each module is placed with its own turn along the curve.",
+  "Close the small wedges between modules with the piers, whose outer faces follow the template.",
+  "Add the front beam per straight run and set the threshold strip exactly between the piers.",
+  "Place the bar fronts, bunks, toilets and signs of group 8 as a test and correct only the shell where something would sink in.",
+  "Model one bracket, place it at every original place and paint the rust runs on the beam below the plates.",
+  "Give each cell its own decal set for cracks, bunk scrapes, floor spills and algae, then make the four levels."
+ ],
+ "proof": [
+  "one level 2 cell from the front with bars, bunk and toilet in place, beside the original",
+  "one level 3 cell with white dado and algae",
+  "row along the curve with brackets, beam and piers",
+  "close view of a chipped pier edge with threshold and floor cove",
+  "cell ceiling with step from below",
+  "overlay of all front openings with the largest difference in mm",
+  "three neighbour cells side by side that show different wear"
+ ],
+ "reuse": [
+  "8-cell-block/cell-bars fills the openings",
+  "8-cell-block/cell-sign for the numbers 847 to 849",
+  "galleries over and under the cells are in cell-house-halls-and-galleries"
+ ],
+ "decisions": [
+  {
+   "question": "One mesh per row or modules?",
+   "chosen": "Three cell modules placed 18 and more times",
+   "why": "Each cell needs its near level only when the player stands in front of it, and modules keep the texture memory low."
+  },
+  {
+   "question": "Slope the cell floor to a drain?",
+   "chosen": "No, the floor stays level",
+   "why": "The bunks and toilets of group 8 stand on the level original floor and would tilt or float."
+  },
+  {
+   "question": "Readable wall writing?",
+   "chosen": "Only tally strokes and scratches",
+   "why": "The original has no words on the cell walls."
+  }
+ ],
+ "open": [],
+ "repeats": "Repeats are hidden in three ways: the tiling sheet holds at least 3 by 3 m of different boards, tiles or plaster; neighbouring pieces start at a different offset; the second UV set carries one-off dirt drawn for this room only.",
+ "max_distance_to_old_surface_mm": 8,
+ "openings": [
+  {
+   "what": "level 2 fronts, shells 255 and 257",
+   "place": "five per shell along the curve, sill y 36.547",
+   "size_mm": [
+    4185,
+    [
+     2749,
+     2814
+    ]
+   ]
+  },
+  {
+   "what": "level 2 fronts, shell 261",
+   "place": "eight along the curve, sill y 36.530",
+   "size_mm": [
+    [
+     4160,
+     4185
+    ],
+    [
+     2814,
+     2858
+    ]
+   ]
+  },
+  {
+   "what": "level 3 fronts",
+   "place": "above the level 2 fronts, sill y 40.41 and in shell 259 y 40.379",
+   "size_mm": [
+    4185,
+    2761
+   ]
+  }
+ ],
+ "split": [
+  "one module per cell",
+  "front beam per straight run",
+  "brackets as copies"
+ ],
+ "photo_sources": {
+  "g30-osr-cellrow": {
+   "object": "cell shells",
+   "source": "https://commons.wikimedia.org/wiki/File:Ohio_State_Reformatory_Mansfield_05.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g30-sch-cellrow": {
+   "object": "cell house halls and galleries",
+   "source": "https://abandonedphotos.com/abandoned-prisons/",
+   "license": "unstated, reference use only"
+  },
+  "g30-osr-bluecell": {
+   "object": "cell shells",
+   "source": "https://commons.wikimedia.org/wiki/File:Ohio_State_Reformatory-6.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g30-loos-cell": {
+   "object": "cell shells",
+   "source": "https://urbex.nl/maison-centrale",
+   "license": "unstated, reference use only"
+  },
+  "g30-esp-cell": {
+   "object": "cell shells",
+   "source": "https://abandonedphotos.com/abandoned-prisons/",
+   "license": "unstated, reference use only"
+  },
+  "g30-graf-wall": {
+   "object": "cell shells",
+   "source": "https://abandonedphotos.com/abandoned-prisons/",
+   "license": "unstated, reference use only"
+  },
+  "g30-tile-spatter": {
+   "object": "staff lounge and locker room shell",
+   "source": "https://inspectapedia.com/interiors/Age_of_Flooring.php",
+   "license": "unstated, reference use only"
+  },
+  "g30-osr-tierfloor": {
+   "object": "cell shells",
+   "source": "https://commons.wikimedia.org/wiki/File:Ohio_State_Reformatory_Mansfield_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-alc": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Abandoned_Stairways_on_Alcatraz.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g18-gp-under": {
+   "object": "ground panel",
+   "source": "https://commons.wikimedia.org/wiki/File:VIEW_LOOKING_ENE_OF_UNDERSIDE_SHOWING_RIBS_AND_BEAMS._NOTE_SPALLING_ON_NORTHERN_EDGE_AND_EXPOSED_REBAR._-_Morris_Run_Bridge,_Rickert_Road_(TR_417)_spanning_Morris_Run_in_Hilltown_HAER_PA-619-4.tif",
+   "license": "unstated, reference use only"
+  },
+  "g30-osr-cell": {
+   "object": "cell shells",
+   "source": "https://commons.wikimedia.org/wiki/File:Ohio_State_Reformatory-14.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g30-lor-tier": {
+   "object": "cell house halls and galleries",
+   "source": "https://abandonedphotos.com/abandoned-prisons/",
+   "license": "unstated, reference use only"
+  },
+  "g30-dado-white": {
+   "object": "cell shells",
+   "source": "https://urbex.nl/tuchthuis-vilvoorde",
+   "license": "unstated, reference use only"
+  },
+  "g30-dado-bench": {
+   "object": "cell shells",
+   "source": "https://urbex.nl/tuchthuis-vilvoorde",
+   "license": "unstated, reference use only"
+  },
+  "g19-al-cell": {
+   "object": "concrete cell block wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Alcatraz_(14693760410).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-board": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Dingleton_Boiler_House_-_detail_of_board-marked_concrete.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g30-bf-seam": {
+   "object": "visitor and phone hall shell",
+   "source": "https://www.jlconline.com/how-to/interiors/tips-for-building-with-board-form-concrete_o/",
+   "license": "unstated, reference use only"
+  },
+  "g30-ceil-broken2": {
+   "object": "administrative office shell",
+   "source": "https://commons.wikimedia.org/wiki/File:BROKEN_CEILING_TILES_AND_DEBRIS_ON_FLOOR_OF_THE_ECRL_ENGINE_COMPONENTS_RESEARCH_LABORATORY_-_NARA_-_17471191.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g13-door-tread": {
+   "object": "door",
+   "source": "https://www.istockphoto.com/photo/white-peeling-paint-on-diamond-plate-wall-gm949482056-259192972",
+   "license": "unstated, reference use only"
+  },
+  "g9-cellfronts": {
+   "object": "jail bar walls",
+   "source": "https://www.flickr.com/photos/28096801@N05/4332863749",
+   "license": "unstated, reference use only"
+  },
+  "g4-kneebrace": {
+   "object": "transverse beam",
+   "source": "https://naturalbuildingblog.com/tag/knee-brace/",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-under": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_72.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tw-personnel": {
+   "object": "tunnel walls and rock",
+   "source": "https://commons.wikimedia.org/wiki/File:Project_4,_Personnel_Shelters,_Adit_No._1_-_NARA_-_299646.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-foot": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:I-Tr%C3%A4ger_feuerverzinkt_mit_H%C3%A4ngeloch.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

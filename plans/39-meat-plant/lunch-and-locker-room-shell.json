@@ -1,0 +1,934 @@
+{
+ "object": "Lunch room, locker room and hall with white boards, brown wainscot and tile floors",
+ "slug": "lunch-and-locker-room-shell",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   16613,
+   4845,
+   30315
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: woodtrimold_wo [86 64 41] in set lunch, E41_wood_wo [212 212 212] in set lunch, E41_wood_wo [87 65 42] in set lunch, C01_floor01TT_D_co [202 202 203] in set lunch, Ter_Concrete03_co [160 162 151] in set locker, dock_wood1_wo [110 97 80] in set hall, ccPaintedWood01D_wo [95 75 58] in set hall, ccPlank01D_wo [139 132 118] in set hall, J03_floortiles2_co [223 224 216] in set ceiling, Ter_Concrete03_co [160 159 147] in set base. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: E41_wood_wo [212 212 212] looks like [190 190 190] through genIntWall01*0.50; C01_floor01TT_D_co [202 202 203] looks like [153 169 155] on the faces that use it; Ter_Concrete03_co [160 162 151] looks like [112 131 108] on the faces that use it; ccPaintedWood01D_wo [95 75 58] looks like [135 107 82] on the faces that use it; ccPlank01D_wo [139 132 118] looks like [124 118 107] through genIntWall01*0.80; J03_floortiles2_co [223 224 216] looks like [192 191 181] through RLDCSceilingTl_ce*1.00, genIntWall01*0.60; Ter_Concrete03_co [160 159 147] looks like [135 134 125] through genIntWall01*1.00. Compare the finished model with these second numbers",
+   "white grey upright board walls over dark brown wainscot 1.05 m high",
+   "green and white checker tiles laid in diagonal look in the lunch room",
+   "plain green tiles in the locker room",
+   "grey brown planks in the hall",
+   "stained ceiling tiles in white grey with brown rings",
+   "wide openings with wood frames"
+  ],
+  "places": [
+   "World position x, height, z in metres. 32 in sr2_intfamismeatplant: object 120 at -534.9, 15.7, 611.2; object 155 at -540.4, 7.6, 604.7; object 165 at -545.3, 15.2, 611.0; object 166 at -545.2, 14.5, 611.2; object 167 at -545.3, 15.2, 611.0; object 168 at -545.2, 14.5, 611.2; object 169 at -545.3, 15.2, 611.0; object 170 at -545.2, 14.5, 611.2; object 171 at -545.2, 14.5, 611.2; object 172 at -545.2, 14.5, 611.2; object 173 at -545.2, 14.5, 611.2; object 174 at -545.3, 15.2, 611.0; object 175 at -545.2, 14.5, 611.2; object 176 at -545.2, 14.5, 611.2; object 177 at -545.3, 15.2, 611.0; object 178 at -545.3, 15.2, 611.0; object 179 at -545.3, 15.2, 611.0; object 180 at -545.3, 15.2, 611.0; object 181 at -545.3, 15.2, 611.0; object 182 at -545.3, 15.2, 611.0; object 183 at -545.2, 14.5, 611.2; object 562 at -545.2, 10.0, 611.2; object 682 at -545.2, 14.6, 611.2; object 683 at -545.2, 14.6, 611.2; object 735 at -538.5, 10.3, 615.2; object 736 at -545.2, 10.0, 611.2; object 737 at -545.2, 10.0, 611.2; object 740 at -545.3, 15.4, 611.0; object 889 at -545.2, 10.0, 611.2; object 890 at -545.2, 14.6, 611.2; object 892 at -545.2, 10.0, 611.2; object 895 at -545.3, 15.4, 611.0. Below the press loft, lunch room, locker room and hall between them."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "staff rooms of about 1920 to 1950 with board walls and small vinyl tiles",
+  "why": "The board wainscot photos show cap, bead and corner, the tile photos show green and white 12 inch tiles, the ceiling photos show water rings and broken joints.",
+  "sources": [
+   "painted narrow vertical board wainscot under a cap rail, plaster above with peeling paint, worn floo - https://commons.wikimedia.org/wiki/File:Bethel_School_Marion_Co_Kansas_interior.jpg",
+   "stained narrow vertical board wainscot with cap rail and base meeting a corner; white boards above - https://commons.wikimedia.org/wiki/File:Wainscotting_within_the_dining_room_of_the_Southgate-Lewis_House.jpg",
+   "cross section of one tongue and groove board: tongue, groove, bead - https://finehomebuilding.com/2005/09/01/beadboard-wainscot",
+   "white tongue and groove boards meeting in an inside corner, cap rail line - https://finehomebuilding.com/2005/09/01/beadboard-wainscot",
+   "green and white 12 inch vinyl tiles in checker pattern with fine marbling; joints; black scuffs - https://commons.wikimedia.org/wiki/File:Vintage_Vinyl_Tile_Flooring_South_Beach_(45568707481).jpg",
+   "old floor tile being scraped off: broken tile, black adhesive on the sub floor - https://commons.wikimedia.org/wiki/File:US_Navy_090829-N-1783P-003_Chief_Ship%27s_Serviceman_(Sel.)_Tyrone_Nicholas,_assigned_to_Naval_Weapons_Station_Charleston,_scrapes_vinyl_floor_tiling_from_the_cement_floor_of_the_new_Habitat_for_Humanity_ReStore.jpg",
+   "large square painted ceiling boards with cover strips; water rings; one field missing; surface lamp - https://commons.wikimedia.org/wiki/File:BROKEN_CEILING_TILES_AND_DEBRIS_ON_FLOOR_OF_THE_ECRL_ENGINE_COMPONENTS_RESEARCH_LABORATORY_-_NARA_-_17471189.jpg",
+   "ceiling tiles in white bars beside a lit tube light, brown ring stains - https://www.uksuspendedceilings.co.uk/ceiling-tiles/replacement-ceiling-tiles-grid/",
+   "grey worn plank floor running to a door, peeled grey walls, dust along the wall - https://urbex.nl/amtsgerichtsgefangnis-oederan",
+   "old locker room: round wash basin, brown lockers, brown lower wall - https://www.flickr.com/photos/jgurbisz/53397321916/"
+  ],
+  "period": {
+   "introduced": "before 1800",
+   "source": "https://en.wikipedia.org/wiki/Panelling (Wikipedia, Panelling)",
+   "note": "Page opened and the year read there. The page describes wood wainscot of the 18th century."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "lunch room (9553 x 4233 x 17063)",
+   "mm": [
+    9553,
+    4233,
+    17063
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "locker room (7061 x 4233 x 17518)",
+   "mm": [
+    7061,
+    4233,
+    17518
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "hall (16613 x 4845 x 13581)",
+   "mm": [
+    16613,
+    4845,
+    13581
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "ceiling (16613 x 30315)",
+   "mm": [
+    16613,
+    30315
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "trim (9347 x 407 x 31017)",
+   "mm": [
+    9347,
+    407,
+    31017
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "door frame (2918 x 4640 x 274)",
+   "mm": [
+    2918,
+    4640,
+    274
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "wainscot height",
+   "mm": 1050,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "board width",
+   "mm": 90,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "tile (305 x 305)",
+   "mm": [
+    305,
+    305
+   ],
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "ceiling tile (610 x 610)",
+   "mm": [
+    610,
+    610
+   ],
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "plank width",
+   "mm": 140,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g30-wains-school",
+   "g39-lr-wash"
+  ],
+  "back": [
+   "g39-lr-bench"
+  ],
+  "side": [
+   "g30-bead-corner",
+   "g30-bead-section"
+  ],
+  "top": [
+   "g30-vct-greenwhite",
+   "g30-oed-plank"
+  ],
+  "underside": [
+   "g30-ceil-broken",
+   "g4-ceilstain"
+  ]
+ },
+ "parts": [
+  {
+   "id": "upper-walls",
+   "shape": "Upright narrow boards with bead grooves, painted white, joints 3 wide, slightly uneven by 2.",
+   "size_mm": [
+    90,
+    3180,
+    18
+   ],
+   "joins": "nailed on battens, tongue and groove",
+   "photos": [
+    "g30-bead-profile",
+    "g30-bead-corner"
+   ],
+   "material": "White painted wall boards",
+   "details": [
+    "grooves",
+    "open joint",
+    "nail dimples"
+   ]
+  },
+  {
+   "id": "wainscot",
+   "shape": "Dark brown board wainscot with cap rail and base board, panels upright.",
+   "size_mm": [
+    90,
+    1050,
+    20
+   ],
+   "joins": "cap and base nailed over the board ends",
+   "photos": [
+    "g30-wains-wood",
+    "g30-bead-section"
+   ],
+   "material": "Dark brown wainscot paint",
+   "details": [
+    "chair scrape line",
+    "worn cap",
+    "one loose board stands 10 off the wall"
+   ]
+  },
+  {
+   "id": "trims",
+   "shape": "Old wood trims at corners, beams and wall ends with rounded edges.",
+   "size_mm": [
+    407,
+    407,
+    9347
+   ],
+   "joins": "nailed, filled heads",
+   "photos": [
+    "g30-wains-wood"
+   ],
+   "material": "Old brown trim wood",
+   "details": [
+    "split end",
+    "worn edge",
+    "the profile has one round bead and one flat step of 6"
+   ]
+  },
+  {
+   "id": "door-frames",
+   "shape": "Wide worn frames round openings of 2.9 m with butt joints and corner blocks.",
+   "size_mm": [
+    2918,
+    4640,
+    274
+   ],
+   "joins": "nailed to the wall studs",
+   "photos": [
+    "g30-wains-school",
+    "g13-door-brown"
+   ],
+   "material": "Worn door frame wood",
+   "details": [
+    "cart scrape",
+    "nail heads",
+    "worn foot"
+   ]
+  },
+  {
+   "id": "checker-floor",
+   "shape": "Green and white tiles in checker order with joints below 1, some tiles cracked or missing.",
+   "size_mm": [
+    305,
+    3,
+    305
+   ],
+   "joins": "glue on the slab",
+   "photos": [
+    "g30-vct-greenwhite",
+    "g30-vct-scrape"
+   ],
+   "material": "Green and white floor tiles",
+   "details": [
+    "missing tile with black glue",
+    "curled corner",
+    "worn lane"
+   ]
+  },
+  {
+   "id": "green-floor",
+   "shape": "Plain green tiles in the locker room with worn grey lanes before the lockers.",
+   "size_mm": [
+    305,
+    3,
+    305
+   ],
+   "joins": "glue on the slab",
+   "photos": [
+    "g30-vct-greenwhite",
+    "g30-tile-asphalt"
+   ],
+   "material": "Green floor tiles",
+   "details": [
+    "cracks",
+    "grey lane",
+    "rust feet marks",
+    "the joints open to 1.5 near the shower side"
+   ]
+  },
+  {
+   "id": "plank-floor",
+   "shape": "Grey brown planks in the hall with gaps of 2 to 5 and nail pairs.",
+   "size_mm": [
+    140,
+    25,
+    3600
+   ],
+   "joins": "nailed on joists",
+   "photos": [
+    "g30-oed-plank",
+    "g31-fl-ncplank"
+   ],
+   "material": "Grey worn floor planks",
+   "details": [
+    "cupped boards",
+    "nail heads",
+    "dust in gaps"
+   ]
+  },
+  {
+   "id": "base-line",
+   "shape": "Dark concrete base line round both rooms where the floor meets the wall.",
+   "size_mm": [
+    120,
+    40,
+    15994
+   ],
+   "joins": "cast strip, base board stands on it",
+   "photos": [
+    "g30-floor-oldpine"
+   ],
+   "material": "Dark concrete base strip",
+   "details": [
+    "mop line",
+    "crumbs",
+    "the strip follows every wall corner and door cheek without a gap"
+   ]
+  },
+  {
+   "id": "ceiling",
+   "shape": "Ceiling tiles 610 wide in thin white bars with stains, sagging tiles and two open holes.",
+   "size_mm": [
+    610,
+    16,
+    610
+   ],
+   "joins": "laid in tee bars with hanger wires",
+   "photos": [
+    "g4-ceilstain",
+    "g30-ceil-broken",
+    "g37-ct-grid"
+   ],
+   "material": "Stained ceiling tiles",
+   "details": [
+    "brown rings",
+    "sag of 8",
+    "hole with dark space and wires"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "floor-nail",
+   "type": "cut nail",
+   "head": "flat square",
+   "drive": "none",
+   "finish": "rusty",
+   "size_mm": [
+    6,
+    2,
+    3
+   ],
+   "count": 1800,
+   "where": "planks at joists",
+   "photos": [
+    "g30-oed-plank"
+   ]
+  },
+  {
+   "id": "trim-nail",
+   "type": "finishing nail",
+   "head": "small round",
+   "drive": "none",
+   "finish": "filled",
+   "size_mm": [
+    3,
+    1,
+    3
+   ],
+   "count": 620,
+   "where": "trims and frames",
+   "photos": [
+    "g30-wains-wood"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "White painted wall boards",
+   "scan": [
+    "PaintedWood003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.831,
+    0.831,
+    0.831
+   ],
+   "roughness": [
+    0.6,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "brown stains",
+     "where": "grey yellow runs from the ceiling",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    },
+    {
+     "what": "hand dirt",
+     "where": "round doors",
+     "how": "darker greasy patch with single finger ovals 12 to 18 wide"
+    },
+    {
+     "what": "fine cracks",
+     "where": "joints",
+     "how": "dark hair lines 10 to 200 long, branching"
+    },
+    {
+     "what": "peeling paint",
+     "where": "lower edge above the cap",
+     "how": "curled flakes 5 to 60 with the older layer showing"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dark brown wainscot paint",
+   "scan": [
+    "PaintedWood003",
+    "Wood066",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.341,
+    0.255,
+    0.165
+   ],
+   "roughness": [
+    0.4,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "scuffs",
+     "where": "chair line at 750",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    },
+    {
+     "what": "scratches",
+     "where": "door side",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "water marks",
+     "where": "base",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "cap edge",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Old brown trim wood",
+   "scan": [
+    "Wood066",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.337,
+    0.251,
+    0.161
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rubbed bright",
+     "where": "edges",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    },
+    {
+     "what": "scratches",
+     "where": "lower part",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "grey dust",
+     "where": "top side",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Worn door frame wood",
+   "scan": [
+    "Wood066",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.373,
+    0.294,
+    0.227
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "scuffs",
+     "where": "lower 900",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    },
+    {
+     "what": "hand dirt",
+     "where": "at 1100",
+     "how": "darker greasy patch with single finger ovals 12 to 18 wide"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "corners",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Green and white floor tiles",
+   "scan": [
+    "PaintedPlaster001",
+    "SurfaceImperfections003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.792,
+    0.792,
+    0.796
+   ],
+   "roughness": [
+    0.3,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "scuffs",
+     "where": "lanes to counter and door",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    },
+    {
+     "what": "brown stains",
+     "where": "below tables",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    },
+    {
+     "what": "fine cracks",
+     "where": "near the door",
+     "how": "dark hair lines 10 to 200 long, branching"
+    },
+    {
+     "what": "dark dirt line",
+     "where": "joints",
+     "how": "1 to 8 wide, thickest in the corner"
+    }
+   ],
+   "uv": "White tile 202, green tile from the game picture C01_floor01TT; 10.24 px per cm with 24 tile versions"
+  },
+  {
+   "name": "Green floor tiles",
+   "scan": [
+    "PaintedPlaster001",
+    "SurfaceImperfections003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.408,
+    0.51,
+    0.424
+   ],
+   "roughness": [
+    0.35,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "scuffs",
+     "where": "before lockers",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    },
+    {
+     "what": "rust",
+     "where": "locker feet",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "water marks",
+     "where": "one corner",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Grey worn floor planks",
+   "scan": [
+    "Planks023A",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.545,
+    0.518,
+    0.463
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "rubbed bright",
+     "where": "middle lane",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    },
+    {
+     "what": "grey dust",
+     "where": "gaps",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "brown stains",
+     "where": "two dark places",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dark concrete base strip",
+   "scan": [
+    "Concrete034",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.431,
+    0.427,
+    0.396
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "dark dirt line",
+     "where": "whole strip",
+     "how": "1 to 8 wide, thickest in the corner"
+    },
+    {
+     "what": "water marks",
+     "where": "near the sink",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "door corners",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Stained ceiling tiles",
+   "scan": [
+    "OfficeCeiling001",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.875,
+    0.878,
+    0.847
+   ],
+   "roughness": [
+    0.85,
+    0.98
+   ],
+   "wear": [
+    {
+     "what": "brown stains",
+     "where": "brown rings in one third of the tiles",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    },
+    {
+     "what": "soft dents",
+     "where": "six tiles",
+     "how": "shallow pressed hollow with small folds"
+    },
+    {
+     "what": "grime",
+     "where": "round lamps",
+     "how": "dark grey-brown greasy layer 5 to 80 wide, thickest in corners and low places"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "White painted wall boards",
+   "Dark brown wainscot paint",
+   "Old brown trim wood",
+   "Worn door frame wood",
+   "Green and white floor tiles",
+   "Green floor tiles",
+   "Grey worn floor planks",
+   "Dark concrete base strip",
+   "Stained ceiling tiles",
+   "Dull zinc hardware"
+  ],
+  "labels and print": {
+   "absent": "skull mural and signs have their own plans"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "upper-walls",
+   "ceiling"
+  ],
+  "vents and grilles": {
+   "absent": "no grille in the original"
+  },
+  "hinges and latches": {
+   "absent": "openings have frames without doors"
+  },
+  "feet and casters": {
+   "absent": "shell stands on the slab"
+  },
+  "cables and strain relief": {
+   "absent": "lines have their own plan"
+  },
+  "welds": {
+   "absent": "wood, tile and board"
+  },
+  "back": [
+   "wainscot"
+  ],
+  "underside": [
+   "ceiling"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 24000,
+   "keeps": "cap, base, trims, frame profiles, sagging tiles, holes"
+  },
+  {
+   "triangles": 10000,
+   "keeps": "grooves baked, trims square"
+  },
+  {
+   "triangles": 2600,
+   "keeps": "walls with openings, flat floors"
+  },
+  {
+   "triangles": 500,
+   "keeps": "three room boxes"
+  }
+ ],
+ "steps": [
+  "Trace three rooms, openings and ceiling fields from the original",
+  "Build board walls with wainscot, cap and base; end all boards at corners cleanly",
+  "Build frames and trims with joints",
+  "Lay tile floors in the original direction and start line, planks in the hall",
+  "Hang ceiling tiles in bars, open two holes with dark space above",
+  "Paint ceiling water first, then runs on the walls below the same place",
+  "Match lamp, counter and locker places with wear and stains"
+ ],
+ "proof": [
+  "Each room beside the original",
+  "Wall corner with cap and base",
+  "Checker floor with missing tile",
+  "Ceiling ring and hole",
+  "Door frame foot",
+  "Plank floor in low light",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "How big are the tiles?",
+   "chosen": "305 x 305 as an estimate",
+   "why": "Green and white vinyl tiles of this size are the common type in the photos."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g30-wains-school": {
+   "object": "administrative office shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Bethel_School_Marion_Co_Kansas_interior.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g39-lr-wash": {
+   "object": "lunch and locker room shell",
+   "source": "https://www.flickr.com/photos/jgurbisz/53397321916/",
+   "license": "unstated, reference use only"
+  },
+  "g39-lr-bench": {
+   "object": "lunch and locker room shell",
+   "source": "https://www.flickr.com/photos/tumraneedi/55409327295/",
+   "license": "unstated, reference use only"
+  },
+  "g30-bead-corner": {
+   "object": "administrative office shell",
+   "source": "https://finehomebuilding.com/2005/09/01/beadboard-wainscot",
+   "license": "unstated, reference use only"
+  },
+  "g30-bead-section": {
+   "object": "administrative office shell",
+   "source": "https://finehomebuilding.com/2005/09/01/beadboard-wainscot",
+   "license": "unstated, reference use only"
+  },
+  "g30-vct-greenwhite": {
+   "object": "staff lounge and locker room shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Vintage_Vinyl_Tile_Flooring_South_Beach_(45568707481).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g30-oed-plank": {
+   "object": "administrative office shell",
+   "source": "https://urbex.nl/amtsgerichtsgefangnis-oederan",
+   "license": "unstated, reference use only"
+  },
+  "g30-ceil-broken": {
+   "object": "administrative office shell",
+   "source": "https://commons.wikimedia.org/wiki/File:BROKEN_CEILING_TILES_AND_DEBRIS_ON_FLOOR_OF_THE_ECRL_ENGINE_COMPONENTS_RESEARCH_LABORATORY_-_NARA_-_17471189.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-ceilstain": {
+   "object": "ward walls and floor",
+   "source": "https://www.uksuspendedceilings.co.uk/ceiling-tiles/replacement-ceiling-tiles-grid/",
+   "license": "unstated, reference use only"
+  },
+  "g30-bead-profile": {
+   "object": "administrative office shell",
+   "source": "https://finehomebuilding.com/2005/09/01/beadboard-wainscot",
+   "license": "unstated, reference use only"
+  },
+  "g30-wains-wood": {
+   "object": "administrative office shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Wainscotting_within_the_dining_room_of_the_Southgate-Lewis_House.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g13-door-brown": {
+   "object": "door",
+   "source": "https://www.dreamstime.com/weathered-old-cracked-horizontal-wooden-board-close-up-white-peeling-paint-weathered-old-cracked-horizontal-wooden-board-close-image139298782",
+   "license": "unstated, reference use only"
+  },
+  "g30-vct-scrape": {
+   "object": "staff lounge and locker room shell",
+   "source": "https://commons.wikimedia.org/wiki/File:US_Navy_090829-N-1783P-003_Chief_Ship%27s_Serviceman_(Sel.)_Tyrone_Nicholas,_assigned_to_Naval_Weapons_Station_Charleston,_scrapes_vinyl_floor_tiling_from_the_cement_floor_of_the_new_Habitat_for_Humanity_ReStore.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g30-tile-asphalt": {
+   "object": "staff lounge and locker room shell",
+   "source": "https://inspectapedia.com/interiors/Age_of_Flooring.php",
+   "license": "unstated, reference use only"
+  },
+  "g31-fl-ncplank": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/nc0486/",
+   "license": "unstated, reference use only"
+  },
+  "g30-floor-oldpine": {
+   "object": "administrative office shell",
+   "source": "https://inspectapedia.com/interiors/Age_of_Flooring.php",
+   "license": "unstated, reference use only"
+  }
+ }
+}

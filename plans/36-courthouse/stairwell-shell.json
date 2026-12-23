@@ -1,0 +1,1019 @@
+{
+ "object": "Square stairwell with carpeted flights, brown side strips and plaster columns",
+ "slug": "stairwell-shell",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   14670,
+   10266,
+   9107
+  ],
+  "features": [
+   "square stairwell over two storeys, 10.3 m high",
+   "three flights of about ten steps each around an open middle, landings at 2570, 4610 and 6630",
+   "blue carpet on treads with pale side margins",
+   "brown side band under a dark flat cap that carries the steel railing",
+   "dark base 240 high",
+   "walls of pale veined marble with slab joints and plaster corner columns",
+   "flat plaster underside of flights and landings",
+   "two short passages below and above",
+   "white square tile ceiling of 1000 fields"
+  ],
+  "places": [
+   "World position x, height, z in metres. 2 in sr2_intdtmiscourt: object 24 at -628.2, 24.4, -907.1; object 440 at -626.8, 23.4, -906.8. It joins the cafeteria level with chambers and north corridor."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "closed concrete stair round an open well with carpet on the treads and stone clad walls",
+  "why": "Section drawings of a public building show treads, risers, plastered underside and base; photos show wear and undersides.",
+  "sources": [
+   "treads, risers, soffit and base sections - https://www.loc.gov/item/ca4333",
+   "stair hall with turning flights - https://www.loc.gov/item/va1823/",
+   "concrete underside - https://commons.wikimedia.org/wiki/File:Abandoned_Stairways_on_Alcatraz.JPG",
+   "worn stair hall - https://urbex.nl/amtsgerichtsgefangnis-oederan",
+   "carpet edge - https://commons.wikimedia.org/wiki/File:Carpet_detail.JPG",
+   "grid with wires, wall angle and strips - https://pdf.lowes.com/productdocuments/6687e690-7d98-416d-a1de-9f5d70123590/07955711.pdf (page 2)",
+   "strip joint - https://hdsupplysolutions.com/ThdsMroUs/Attachment/images/v8/pdf/Armstrong_drop_ceiling.pdf (page 7)",
+   "aged tiles - https://www.uksuspendedceilings.co.uk/ceiling-tiles/replacement-ceiling-tiles-grid/"
+  ],
+  "period": {
+   "introduced": "by 1974",
+   "source": "https://patents.google.com/patent/US3786605A/en (US patent 3786605, Stone anchor, granted 1974)",
+   "note": "Patent page opened, title and date read there. It shows how thin stone slabs are held to a wall with metal anchors; used here for the marble walls."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "stairwell (14670 x 10266 x 9107)",
+   "mm": [
+    14670,
+    10266,
+    9107
+   ],
+   "from": "mesh C440"
+  },
+  {
+   "what": "columns (7802 high, over 9271 x 9875)",
+   "mm": [
+    7802,
+    9271,
+    9875
+   ],
+   "from": "mesh C24"
+  },
+  {
+   "what": "landings (2570, 4610, 6630)",
+   "mm": [
+    2570,
+    4610,
+    6630
+   ],
+   "from": "mesh C440"
+  },
+  {
+   "what": "rise",
+   "mm": 193,
+   "from": "mesh C440, levels each 190 to 195"
+  },
+  {
+   "what": "dark base",
+   "mm": 240,
+   "from": "mesh C440, 640 to 880"
+  },
+  {
+   "what": "undersides (4120 and 5860)",
+   "mm": [
+    4120,
+    5860
+   ],
+   "from": "mesh C440"
+  },
+  {
+   "what": "ceiling field",
+   "mm": 1000,
+   "from": "texture size on mesh C440"
+  },
+  {
+   "what": "ceiling level",
+   "mm": 10250,
+   "from": "mesh C440"
+  },
+  {
+   "what": "column rings (at 2050 and 4020, about 250 high)",
+   "mm": [
+    2050,
+    4020,
+    250
+   ],
+   "from": "mesh C24"
+  },
+  {
+   "what": "tread depth",
+   "mm": 302,
+   "from": "taken from the grand stair, estimate for this one"
+  },
+  {
+   "what": "carpet thickness",
+   "mm": 8,
+   "from": "estimate from g27-op-seam"
+  }
+ ],
+ "views": {
+  "front": [
+   "g36-pn-stair",
+   "g30-oed-stair"
+  ],
+  "back": [
+   "g17-cc-stair",
+   "g30-stair-steel"
+  ],
+  "side": [
+   "g36-sd-stair",
+   "g20-st-side"
+  ],
+  "top": [
+   "g27-op-seam",
+   "g20-st-worn"
+  ],
+  "underside": [
+   "g17-cc-alc",
+   "g36-cl-tile"
+  ]
+ },
+ "parts": [
+  {
+   "id": "flights",
+   "shape": "Three concrete flights of about ten steps 193 high with 5 radius front edges.",
+   "size_mm": [
+    2600,
+    1930,
+    3000
+   ],
+   "joins": "between landings and walls",
+   "photos": [
+    "g36-sd-stair",
+    "g36-pn-stair"
+   ],
+   "material": "Pale painted step",
+   "details": [
+    "pale margins 200 wide beside the carpet",
+    "scuffed faces",
+    "dirt in the inner angle"
+   ]
+  },
+  {
+   "id": "carpet-runner",
+   "shape": "Dark blue carpet over treads and risers with folded side edges, light blue on the landings.",
+   "size_mm": [
+    2200,
+    8,
+    9300
+   ],
+   "joins": "glued, edges tucked",
+   "photos": [
+    "g27-op-seam",
+    "g25-po-carpetedge",
+    "g25-po-carpetback"
+   ],
+   "material": "Dark blue border carpet",
+   "details": [
+    "flattened front edges",
+    "worn light middle",
+    "loose side 100 long"
+   ]
+  },
+  {
+   "id": "side-band",
+   "shape": "Brown flat band 1000 to 1300 high on the open side that follows the flights.",
+   "size_mm": [
+    9300,
+    1200,
+    160
+   ],
+   "joins": "on the edge of the flights",
+   "photos": [
+    "g36-pn-stair",
+    "g30-ws-string"
+   ],
+   "material": "Brown wall covering",
+   "details": [
+    "hand rubs",
+    "hair joint at each bend",
+    "shoe marks low"
+   ]
+  },
+  {
+   "id": "band-cap",
+   "shape": "Dark flat cap 380 wide and 60 thick on the band with sockets for the railing posts.",
+   "size_mm": [
+    9300,
+    60,
+    380
+   ],
+   "joins": "screwed on the band",
+   "photos": [
+    "g36-sd-stair",
+    "g4-miterjoint"
+   ],
+   "material": "Blue-grey base and frame metal",
+   "details": [
+    "mitred bends",
+    "bright rubbed edge",
+    "dust round the posts"
+   ]
+  },
+  {
+   "id": "marble-walls",
+   "shape": "Pale veined slabs in level rows up to the ceiling, joints 2 wide.",
+   "size_mm": [
+    9100,
+    9370,
+    30
+   ],
+   "joins": "anchored to the wall",
+   "photos": [
+    "g36-ce-lobby",
+    "g27-mw-slabs"
+   ],
+   "material": "Veined wall marble",
+   "details": [
+    "vein changes per slab",
+    "dull hand zone along the steps",
+    "water veil at one corner"
+   ]
+  },
+  {
+   "id": "dark-base",
+   "shape": "Flat dark base 240 high that follows the floor, the slope of the flights and the landings.",
+   "size_mm": [
+    60000,
+    240,
+    16
+   ],
+   "joins": "screwed to the wall",
+   "photos": [
+    "g4-basetrim",
+    "g36-pn-stair"
+   ],
+   "material": "Blue-grey base and frame metal",
+   "details": [
+    "stepped joints at bends",
+    "shoe lines",
+    "dust"
+   ]
+  },
+  {
+   "id": "columns",
+   "shape": "Plaster corner columns with dark foot 380 high and dark ring bands at 2050, 4020 and 7350.",
+   "size_mm": [
+    620,
+    7802,
+    620
+   ],
+   "joins": "boarded round the frame",
+   "photos": [
+    "g4-boxsection",
+    "g36-ro-beam"
+   ],
+   "material": "Sand grey plaster",
+   "details": [
+    "corner bead",
+    "chip with metal showing",
+    "hair joint at rings"
+   ]
+  },
+  {
+   "id": "undersides",
+   "shape": "Smooth plaster on the lower side of flights and landings with crisp bends.",
+   "size_mm": [
+    2600,
+    250,
+    3000
+   ],
+   "joins": "plaster on concrete",
+   "photos": [
+    "g17-cc-alc",
+    "g15-wall-soffit"
+   ],
+   "material": "Sand grey plaster",
+   "details": [
+    "hair crack at the bend",
+    "faint ring stain",
+    "dust web in the inner corner"
+   ]
+  },
+  {
+   "id": "passages",
+   "shape": "Two short passages 3230 high with plaster walls, flat plaster ceiling and carpet floor.",
+   "size_mm": [
+    4100,
+    3230,
+    2200
+   ],
+   "joins": "at floor 640 and at 6630",
+   "photos": [
+    "g4-casedopening",
+    "g36-ro-corr"
+   ],
+   "material": "Sand grey plaster",
+   "details": [
+    "cart rub",
+    "carpet seam",
+    "dark base ends at the frame"
+   ]
+  },
+  {
+   "id": "ceiling-grid",
+   "shape": "Metal strips of an inverted T form: main lines 24 wide at the original places and thinner 15 wide lines that halve every field both ways, wall angle all round.",
+   "size_mm": [
+    9100,
+    38,
+    9107
+   ],
+   "joins": "hung on wires every 1200, cross strips snapped in slots",
+   "photos": [
+    "g36-cl-grid",
+    "g36-cl-tee",
+    "g4-tbargrid"
+   ],
+   "material": "White ceiling metal",
+   "details": [
+    "snap joints with hair gaps",
+    "one strip bent by 2",
+    "small rust spot near a ring stain",
+    "square fields of 1000 as in the original"
+   ]
+  },
+  {
+   "id": "ceiling-tiles",
+   "shape": "Mineral fibre tiles 16 thick with fissured face, each lies loose in its field and is tipped by up to 1 degree.",
+   "size_mm": [
+    9100,
+    16,
+    9107
+   ],
+   "joins": "resting on the strips",
+   "photos": [
+    "g36-cl-tile",
+    "g4-fissured",
+    "g4-ceilstain"
+   ],
+   "material": "White hung ceiling tile",
+   "details": [
+    "one tile pushed up by 6",
+    "ring stains",
+    "cut tiles along the walls",
+    "one stained field over the well"
+   ]
+  },
+  {
+   "id": "door-frames",
+   "shape": "Two openings: flat steel frame sides 100 wide with square joints, 12 deep stop and reveal lining as deep as the wall.",
+   "size_mm": [
+    1350,
+    2800,
+    300
+   ],
+   "joins": "anchored in the wall, foot on the floor",
+   "photos": [
+    "g4-casedopening",
+    "g4-casingsection"
+   ],
+   "material": "Blue-grey base and frame metal",
+   "details": [
+    "shoe scuffs low",
+    "chipped edges",
+    "paint line against the plaster"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Veined wall marble",
+   "scan": [
+    "Marble012",
+    "Marble006",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.53,
+    0.51,
+    0.46
+   ],
+   "roughness": [
+    0.25,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull hand zone",
+     "where": "900 to 1500 above steps",
+     "how": "matt cloud with soft border"
+    },
+    {
+     "what": "joint dirt",
+     "where": "slab joints",
+     "how": "brown-grey line 2 wide"
+    },
+    {
+     "what": "chips",
+     "where": "slab corners",
+     "how": "3 to 10 wide, pale"
+    },
+    {
+     "what": "water veil",
+     "where": "below the ceiling edge",
+     "how": "thin vertical paler runs"
+    }
+   ],
+   "uv": "Slab size mapping at 10.24 px per cm; vein maps are turned and mirrored so no two neighbours match"
+  },
+  {
+   "name": "Sand grey plaster",
+   "scan": [
+    "Plaster001",
+    "Wallpaper001A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.55,
+    0.54,
+    0.5
+   ],
+   "roughness": [
+    0.72,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "hand band",
+     "where": "900 to 1500 above the floor at corners and beside doors",
+     "how": "darker soft smear 100 to 300 long"
+    },
+    {
+     "what": "chair and cart rubs",
+     "where": "700 to 950 above the floor",
+     "how": "grey level lines with flaked paint"
+    },
+    {
+     "what": "dust shadow",
+     "where": "below the cornice and round air leaks",
+     "how": "grey veil 50 to 150 high"
+    },
+    {
+     "what": "hair cracks",
+     "where": "door head corners and long joints",
+     "how": "broken line 0.3 wide"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm, soft grime by vertex colour and masks, no repeat on one wall"
+  },
+  {
+   "name": "Brown wall covering",
+   "scan": [
+    "Fabric030",
+    "Wallpaper001A",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.33,
+    0.29
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "chair rubs",
+     "where": "500 to 900 above the floor behind chairs",
+     "how": "shiny paler lines"
+    },
+    {
+     "what": "dark hand zone",
+     "where": "beside doors",
+     "how": "soft darker oval"
+    },
+    {
+     "what": "open seam",
+     "where": "each 1370",
+     "how": "hair line with a lifted edge 20 long"
+    },
+    {
+     "what": "dust",
+     "where": "upper edge below the rail",
+     "how": "grey thin line"
+    }
+   ],
+   "uv": "Woven texture at world size, 10.24 px per cm, seams each 1370"
+  },
+  {
+   "name": "Dark blue border carpet",
+   "scan": [
+    "Carpet012",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.27,
+    0.32,
+    0.41
+   ],
+   "roughness": [
+    0.85,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "walked lane",
+     "where": "between door, steps and seats",
+     "how": "flat pressed pile, darker, 500 wide with soft border"
+    },
+    {
+     "what": "chair marks",
+     "where": "behind desks and seats",
+     "how": "round dents 40 wide and short arcs"
+    },
+    {
+     "what": "grey soil",
+     "where": "along walls, risers and nosings",
+     "how": "dull band 30 wide"
+    },
+    {
+     "what": "lint",
+     "where": "inner corners",
+     "how": "small pale threads"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm, seams between lanes 3600 wide"
+  },
+  {
+   "name": "Light blue field carpet",
+   "scan": [
+    "Carpet012",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.37,
+    0.44,
+    0.52
+   ],
+   "roughness": [
+    0.85,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "walked lane",
+     "where": "between door, steps and seats",
+     "how": "flat pressed pile, darker, 500 wide with soft border"
+    },
+    {
+     "what": "chair marks",
+     "where": "behind desks and seats",
+     "how": "round dents 40 wide and short arcs"
+    },
+    {
+     "what": "grey soil",
+     "where": "along walls, risers and nosings",
+     "how": "dull band 30 wide"
+    },
+    {
+     "what": "lint",
+     "where": "inner corners",
+     "how": "small pale threads"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm, seams between lanes 3600 wide"
+  },
+  {
+   "name": "Pale painted step",
+   "scan": [
+    "Plaster001",
+    "PaintedMetal014",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.55,
+    0.53,
+    0.49
+   ],
+   "roughness": [
+    0.5,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "shoe scuffs",
+     "where": "risers and margins",
+     "how": "black short lines"
+    },
+    {
+     "what": "worn paint",
+     "where": "front edges of margins",
+     "how": "grey concrete shows 5 to 15 wide"
+    },
+    {
+     "what": "dirt",
+     "where": "inner angles",
+     "how": "brown-grey line"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm"
+  },
+  {
+   "name": "White hung ceiling tile",
+   "scan": [
+    "OfficeCeiling001",
+    "OfficeCeiling003",
+    "OfficeCeiling005",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.6,
+    0.6,
+    0.59
+   ],
+   "roughness": [
+    0.85,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "brown water rings",
+     "where": "one field in about twenty, near joints",
+     "how": "one to three ringed lines, 80 to 300 across"
+    },
+    {
+     "what": "grey dust",
+     "where": "edges beside the metal strips and near lamps",
+     "how": "soft halo 20 to 60 wide"
+    },
+    {
+     "what": "finger dirt",
+     "where": "edge of tiles that were lifted",
+     "how": "grey ovals"
+    },
+    {
+     "what": "broken corner",
+     "where": "one tile per room",
+     "how": "chip 10 to 25 with pale core"
+    }
+   ],
+   "uv": "One tile picture mapped per tile at 10.24 px per cm, turned by 0 or 180 degrees at random"
+  },
+  {
+   "name": "White ceiling metal",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.56,
+    0.57,
+    0.57
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "chips to bare metal",
+     "where": "visible strip faces near lifted tiles",
+     "how": "0.5 to 4 wide, dark steel with a thin rust rim"
+    },
+    {
+     "what": "rubbed dull patches",
+     "where": "at hand height",
+     "how": "smoother and slightly darker, soft border"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper faces",
+     "how": "soft film with wiped tracks"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Blue-grey base and frame metal",
+   "scan": [
+    "PaintedMetal010",
+    "Metal017",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.2,
+    0.21,
+    0.22
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "shoe marks",
+     "where": "lowest 150 of base and frames",
+     "how": "grey and black short lines"
+    },
+    {
+     "what": "chips",
+     "where": "frame edges at 300 to 900",
+     "how": "1 to 5 wide, bare metal or grey primer"
+    },
+    {
+     "what": "hand film",
+     "where": "frame sides at 900 to 1300",
+     "how": "cloudy shine"
+    },
+    {
+     "what": "cleaner film",
+     "where": "lower edge",
+     "how": "pale dried line 10 high"
+    }
+   ],
+   "uv": "Bars and base strips on a trim sheet at 10.24 px per cm"
+  }
+ ],
+ "coverage": {
+  "vents and grilles": {
+   "absent": "the original shows no air grille on this shell"
+  },
+  "hinges and latches": {
+   "absent": "openings only; every door leaf has its own plan"
+  },
+  "cables and strain relief": {
+   "absent": "all wires run inside walls and ceilings; lamps, switches and outlets have their own plans"
+  },
+  "welds": {
+   "absent": "room shell of plaster, wood and stone without welded parts"
+  },
+  "screens and lights": {
+   "absent": "shell without lamps; every lamp has its own plan"
+  },
+  "labels and print": {
+   "absent": "no words or numbers on the shell; wall letters have their own plan"
+  },
+  "materials and aging": [
+   "Veined wall marble",
+   "Dark blue border carpet",
+   "Brown wall covering",
+   "Sand grey plaster"
+  ],
+  "seams and panel gaps": [
+   "marble-walls",
+   "carpet-runner",
+   "band-cap",
+   "ceiling-grid"
+  ],
+  "feet and casters": [
+   "dark-base",
+   "columns"
+  ],
+  "back": [
+   "marble-walls",
+   "passages"
+  ],
+  "underside": [
+   "undersides",
+   "ceiling-tiles"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "steps with rounded front edges, caps, rings, strips"
+  },
+  {
+   "triangles": 2300,
+   "keeps": "steps as plain folds, strips by texture"
+  },
+  {
+   "triangles": 700,
+   "keeps": "flights as 30 folds, walls"
+  },
+  {
+   "triangles": 120,
+   "keeps": "ramps, landings and wall box"
+  }
+ ],
+ "steps": [
+  "Set flights, landings and openings from C440 and C24",
+  "Count steps so that every flight has equal risers between the landing levels",
+  "Build steps, carpet with folded sides, band and cap with post sockets",
+  "Close undersides and landings so nothing is open from below",
+  "Lay marble slabs, base, columns and ceiling",
+  "Paint worn runner, hand zone and scuffs by cause",
+  "Join the steel railing from wall-handrails"
+ ],
+ "proof": [
+  "View down the flight as in room1",
+  "View up the open middle as in room2",
+  "Close view of carpet edge, cap bend and column ring",
+  "Underside from the lower floor",
+  "Walk test from cafeteria level to both upper doors",
+  "Join to north corridor and chambers without a step",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Is the shell one mesh?",
+   "chosen": "No, floor, walls, ceiling and trims are separate meshes per room",
+   "why": "Walls between two rooms are hidden faster and texture sets stay small; outer sides that nobody sees get no faces."
+  },
+  {
+   "question": "What about the very large ceiling fields?",
+   "chosen": "Every field of the original keeps its 24 wide line and is split 2 by 2 with a thinner 15 wide strip",
+   "why": "A tile of more than a square metre would sag; the split gives real board sizes while the original grid lines still show. Both strip widths are estimates of the usual two sizes."
+  },
+  {
+   "question": "Side band: wood or covering?",
+   "chosen": "Brown wall covering on a solid band",
+   "why": "The original uses its brown wall texture here, the same as in the corridors and chambers."
+  },
+  {
+   "question": "Stone on the walls of a side stair?",
+   "chosen": "Yes, the stone is kept",
+   "why": "The mesh uses the same veined slab texture as the grand stair."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g36-pn-stair": {
+   "object": "courtroom a shell",
+   "source": "https://www.loc.gov/item/va1823/",
+   "license": "unstated, reference use only"
+  },
+  "g30-oed-stair": {
+   "object": "stair hall and upper passages",
+   "source": "https://urbex.nl/amtsgerichtsgefangnis-oederan",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-stair": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Concrete_Staircase_-_geograph.org.uk_-_779469.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g30-stair-steel": {
+   "object": "stair hall and upper passages",
+   "source": "https://abandonedphotos.com/abandoned-prisons/",
+   "license": "unstated, reference use only"
+  },
+  "g36-sd-stair": {
+   "object": "courtroom a shell",
+   "source": "https://www.loc.gov/item/ca4333",
+   "license": "unstated, reference use only"
+  },
+  "g20-st-side": {
+   "object": "admin building large pieces",
+   "source": "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/eb4ca13b-ad62-428b-939a-a6c0010a42b3",
+   "license": "unstated, reference use only"
+  },
+  "g27-op-seam": {
+   "object": "oval carpet platform",
+   "source": "https://commons.wikimedia.org/wiki/File:Carpet_detail.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g20-st-worn": {
+   "object": "admin building large pieces",
+   "source": "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/eb4ca13b-ad62-428b-939a-a6c0010a42b3",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-alc": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Abandoned_Stairways_on_Alcatraz.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g36-cl-tile": {
+   "object": "courtroom a shell",
+   "source": "https://hdsupplysolutions.com/ThdsMroUs/Attachment/images/v8/pdf/Armstrong_drop_ceiling.pdf (page 8)",
+   "license": "unstated, reference use only"
+  },
+  "g25-po-carpetedge": {
+   "object": "dance pole stage",
+   "source": "https://www.1stdibs.com/furniture/rugs-carpets/moroccan-rugs/shag-rug-50-x-70/id-f_41348752",
+   "license": "unstated, reference use only"
+  },
+  "g25-po-carpetback": {
+   "object": "dance pole stage",
+   "source": "https://www.1stdibs.com/furniture/rugs-carpets/moroccan-rugs/shag-rug-50-x-70/id-f_41348752",
+   "license": "unstated, reference use only"
+  },
+  "g30-ws-string": {
+   "object": "entrance corridor and wood stair",
+   "source": "https://www.jlconline.com/how-to/interiors/retreading-stairs/",
+   "license": "unstated, reference use only"
+  },
+  "g4-miterjoint": {
+   "object": "door frame",
+   "source": "https://www.familyhandyman.com/list/tips-for-tight-miters-and-coped-joints/",
+   "license": "unstated, reference use only"
+  },
+  "g36-ce-lobby": {
+   "object": "courtroom",
+   "source": "https://evergreene.com/?p=11570",
+   "license": "unstated, reference use only"
+  },
+  "g27-mw-slabs": {
+   "object": "morning set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Slabs_of_granite_(Berlin_2008).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-basetrim": {
+   "object": "ward walls and floor",
+   "source": "https://www.reddit.com/r/paint/comments/1chrh7u/how_to_paint_old_baseboardstrim/",
+   "license": "unstated, reference use only"
+  },
+  "g4-boxsection": {
+   "object": "transverse beam",
+   "source": "https://www.cannondigi.com/box-beam-ceiling-construction-details-and-specifications/",
+   "license": "unstated, reference use only"
+  },
+  "g36-ro-beam": {
+   "object": "lobby shell",
+   "source": "https://www.loc.gov/item/nj1755",
+   "license": "unstated, reference use only"
+  },
+  "g15-wall-soffit": {
+   "object": "garden wall and post",
+   "source": "https://www.bubblyliving.com/stepping-through-history-the-arch-of-titus-in-rome/",
+   "license": "unstated, reference use only"
+  },
+  "g4-casedopening": {
+   "object": "door frame",
+   "source": "https://www.pineandprospecthome.com/1930s-cased-opening-tutorial/",
+   "license": "unstated, reference use only"
+  },
+  "g36-ro-corr": {
+   "object": "courtroom a shell",
+   "source": "https://www.loc.gov/item/ca3424",
+   "license": "unstated, reference use only"
+  },
+  "g36-cl-grid": {
+   "object": "courtroom a shell",
+   "source": "https://pdf.lowes.com/productdocuments/6687e690-7d98-416d-a1de-9f5d70123590/07955711.pdf (page 2)",
+   "license": "unstated, reference use only"
+  },
+  "g36-cl-tee": {
+   "object": "courtroom a shell",
+   "source": "https://hdsupplysolutions.com/ThdsMroUs/Attachment/images/v8/pdf/Armstrong_drop_ceiling.pdf (page 7)",
+   "license": "unstated, reference use only"
+  },
+  "g4-tbargrid": {
+   "object": "ward walls and floor",
+   "source": "https://engineeringdiscoveries.com/how-to-install-a-suspended-ceiling/",
+   "license": "unstated, reference use only"
+  },
+  "g4-fissured": {
+   "object": "ward walls and floor",
+   "source": "https://www.grainger.com/product/ARMSTRONG-Ceiling-Tile-Fissured-5NGK3",
+   "license": "unstated, reference use only"
+  },
+  "g4-ceilstain": {
+   "object": "ward walls and floor",
+   "source": "https://www.uksuspendedceilings.co.uk/ceiling-tiles/replacement-ceiling-tiles-grid/",
+   "license": "unstated, reference use only"
+  },
+  "g4-casingsection": {
+   "object": "door frame",
+   "source": "https://www.windowpartscenter.com/products/ewca27-colonial-3-3-4-inch-casing-trim-moulding",
+   "license": "unstated, reference use only"
+  }
+ }
+}

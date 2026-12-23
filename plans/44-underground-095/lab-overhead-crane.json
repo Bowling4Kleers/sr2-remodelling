@@ -1,0 +1,532 @@
+{
+ "object": "Blue overhead crane with rope hoist and big hook",
+ "slug": "lab-overhead-crane",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   12784,
+   5358,
+   1675
+  ],
+  "features": [
+   "long blue box beam with a trolley, three grey ropes down to a dark hook",
+   "blue 96,121,140, ropes 113,105,90, hook 56",
+   "hook 606 x 947 x 221"
+  ],
+  "places": [
+   "15 objects: sr2_ug_chunk095_ub02 objects 222, 590, 1045, 375, 443, 772, 814, 1243, 1312, 412, 449, 808, 828, 1280, 1326. Over the machine pit in each lab and over the storage hall"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Single girder electric overhead travelling crane with wire rope trolley hoist and swivel hook block",
+  "why": "one girder, trolley on it and a rope block with hook are an overhead travelling crane; five crane photos show end trucks, hoist drum, block and safety latch",
+  "sources": [
+   "Wikimedia Commons photos of overhead cranes opened (g44-oc-hall, g44-oc-two, g44-oc-test)",
+   "Wikimedia Commons photos of hook blocks and a hoist winch opened (g44-oc-hook, g44-oc-hook2, g44-oc-winch)"
+  ],
+  "period": {
+   "introduced": "before 1960",
+   "source": "general knowledge about overhead travelling cranes; old hall photo g44-oc-old has no year read",
+   "note": "box girder cranes are common long before 2008"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole (12784 x 5358 x 1675)",
+   "mm": [
+    12784,
+    5358,
+    1675
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Beam (12784 x 490 x 661)",
+   "mm": [
+    12784,
+    490,
+    661
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Trolley (2408 x 827 x 839)",
+   "mm": [
+    2408,
+    827,
+    839
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Rope (43 x 2471 x 609 for three ropes in the mesh, one rope 16 round)",
+   "mm": [
+    43,
+    2471,
+    609,
+    16
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Hook (606 x 947 x 221)",
+   "mm": [
+    606,
+    947,
+    221
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Sheave (197 x 554 x 554)",
+   "mm": [
+    197,
+    554,
+    554
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Rail wheel (250 round)",
+   "mm": [
+    250
+   ],
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Hook latch gap",
+   "mm": 3,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g44-oc-hall",
+   "g44-oc-test"
+  ],
+  "back": [
+   "g44-oc-two"
+  ],
+  "side": [
+   "g44-oc-winch",
+   "g39-wi-demag"
+  ],
+  "top": [
+   "g44-oc-winch",
+   "g17-cr-mainz"
+  ],
+  "underside": [
+   "g44-oc-hook",
+   "g44-oc-block"
+  ]
+ },
+ "parts": [
+  {
+   "id": "girder",
+   "shape": "Welded box girder with rail strip on top, stiffener lines and bolted end plates",
+   "size_mm": [
+    12784,
+    490,
+    661
+   ],
+   "joins": "bolted on two end trucks",
+   "photos": [
+    "g44-oc-hall",
+    "g17-cr-mainz"
+   ],
+   "material": "Crane blue paint",
+   "details": [
+    "rust at weld lines, dust on the upper face"
+   ]
+  },
+  {
+   "id": "end-trucks",
+   "shape": "Short box beams with two flanged wheels, buffer and gear motor on the wall rail",
+   "size_mm": [
+    1675,
+    400,
+    300
+   ],
+   "joins": "wheels stand on the hall rails",
+   "photos": [
+    "g44-oc-two",
+    "g44-oc-old"
+   ],
+   "material": "Crane blue paint",
+   "details": [
+    "grease round the wheels"
+   ]
+  },
+  {
+   "id": "trolley",
+   "shape": "Frame with rope drum, ribbed motor, gear box and four wheels",
+   "size_mm": [
+    2408,
+    827,
+    839
+   ],
+   "joins": "runs on the girder rail",
+   "photos": [
+    "g44-oc-winch",
+    "g39-wi-shaw",
+    "g39-wi-demag"
+   ],
+   "material": "Crane blue paint",
+   "details": [
+    "oil stains under the gear box"
+   ]
+  },
+  {
+   "id": "ropes",
+   "shape": "Twisted steel ropes, each a true round strand with twisted normal picture, slightly spread at the drum",
+   "size_mm": [
+    16,
+    2471,
+    16
+   ],
+   "joins": "from the drum round the sheaves to the rope anchor",
+   "photos": [
+    "g44-oc-hook",
+    "g44-oc-sheaves"
+   ],
+   "material": "Greasy steel rope",
+   "details": [
+    "dust stuck in grease"
+   ]
+  },
+  {
+   "id": "hook-block",
+   "shape": "Two side plates with sheaves between them, axle bolts and rope guards",
+   "size_mm": [
+    560,
+    554,
+    197
+   ],
+   "joins": "sheaves turn on one axle",
+   "photos": [
+    "g44-oc-block",
+    "g44-oc-sheaves"
+   ],
+   "material": "Dark hook steel",
+   "details": [
+    "paint worn off at the edges"
+   ]
+  },
+  {
+   "id": "hook",
+   "shape": "Round forged hook with thick inner side, turned neck with nut and a spring latch",
+   "size_mm": [
+    606,
+    947,
+    221
+   ],
+   "joins": "swivels in the cross piece of the block",
+   "photos": [
+    "g44-oc-hook2",
+    "g44-oc-hook"
+   ],
+   "material": "Dark hook steel",
+   "details": [
+    "bright saddle inside the curve"
+   ]
+  },
+  {
+   "id": "cable-line",
+   "shape": "Flat cable hanging in loops on small carriers along the girder",
+   "size_mm": [
+    12000,
+    400,
+    20
+   ],
+   "joins": "carriers on a wire, glands at the trolley",
+   "photos": [
+    "g44-oc-hall"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "dust"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [
+  {
+   "part": "hook",
+   "travel": "turns and swings, still in the game",
+   "gap_mm": 3
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [
+  {
+   "part": "cable-line",
+   "standard": "flat cable in glands",
+   "depth_mm": 30,
+   "place": "trolley box and girder end",
+   "each_place": "each crane"
+  }
+ ],
+ "marks": [
+  {
+   "id": "load-plate",
+   "text": "ULTOR 10 T",
+   "symbol": "none",
+   "source": "own load mark in the usual place, brand by the group rule",
+   "size_mm": "300 high",
+   "place": "middle of the girder, both sides",
+   "sits": "painted stencil on the girder",
+   "brand": "ULTOR",
+   "brand_file": "plain stencil letters, no logo file",
+   "brand_texture": "own print"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Crane blue paint",
+   "scan": [
+    "PaintedMetal010",
+    "Metal064",
+    "Scratches003",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.376,
+    0.475,
+    0.549
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Greasy steel rope",
+   "scan": [
+    "Metal064",
+    "Metal041A",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.443,
+    0.412,
+    0.353
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "handling shine",
+     "where": "edges and hand places",
+     "how": "smoother and brighter, 1 to 5 wide"
+    },
+    {
+     "what": "dirt in corners",
+     "where": "joints, screw heads, folds",
+     "how": "grey-brown line 1 to 4 wide"
+    },
+    {
+     "what": "dull oxide",
+     "where": "sheltered faces",
+     "how": "cloudy darker grey film"
+    }
+   ],
+   "uv": "1024 px per m; brush or roll direction along the long side; second UV set for grime"
+  },
+  {
+   "name": "Dark hook steel",
+   "scan": [
+    "Metal064",
+    "Rust003",
+    "Scratches003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.22,
+    0.22,
+    0.22
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "handling shine",
+     "where": "edges and hand places",
+     "how": "smoother and brighter, 1 to 5 wide"
+    },
+    {
+     "what": "dirt in corners",
+     "where": "joints, screw heads, folds",
+     "how": "grey-brown line 1 to 4 wide"
+    },
+    {
+     "what": "dull oxide",
+     "where": "sheltered faces",
+     "how": "cloudy darker grey film"
+    }
+   ],
+   "uv": "1024 px per m; brush or roll direction along the long side; second UV set for grime"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "Scratches003",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.07,
+    0.068,
+    0.065
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "mop haze",
+     "where": "whole face",
+     "how": "grey dried film with level strokes"
+    },
+    {
+     "what": "scuffs",
+     "where": "outer corners",
+     "how": "pale grey rubbed patches"
+    },
+    {
+     "what": "loose ends",
+     "where": "one or two joints",
+     "how": "end stands off 2 to 5 with old brown glue"
+    }
+   ],
+   "uv": "1024 px per m strip, small parts packed on one 512 sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Crane blue paint"
+  ],
+  "labels and print": [
+   "girder"
+  ],
+  "seams and panel gaps": [
+   "girder"
+  ],
+  "vents and grilles": {
+   "absent": "no air openings on this object"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens or turns"
+  },
+  "feet and casters": {
+   "absent": "runs on the wall rails"
+  },
+  "cables and strain relief": [
+   "cable-line"
+  ],
+  "welds": [
+   "girder"
+  ],
+  "screens and lights": {
+   "absent": "no lamp on it"
+  },
+  "back": [
+   "girder",
+   "trolley"
+  ],
+  "underside": [
+   "hook",
+   "trolley"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 9800,
+   "keeps": "round hook, sheaves, ribbed motor, loops, wheels"
+  },
+  {
+   "triangles": 3800,
+   "keeps": "hook with 8 sides, drum, motor as cylinder"
+  },
+  {
+   "triangles": 800,
+   "keeps": "girder, trolley box, flat ropes, hook"
+  },
+  {
+   "triangles": 300,
+   "keeps": "original shape"
+  }
+ ],
+ "steps": [
+  "Weld girder and end trucks on the measured beam.",
+  "Build the trolley with drum, motor and gear box.",
+  "Run ropes tangent to drum and sheaves, all really connected.",
+  "Forge the hook round with latch and neck.",
+  "Hang the cable loops and fix both ends.",
+  "Paint blue, load number, grease and dust."
+ ],
+ "proof": [
+  "Beside B222.",
+  "Ropes touch drum and sheaves.",
+  "Hook section is round and tapers.",
+  "End trucks stand on rails or wall brackets.",
+  "Blue near 96,121,140, hook near 56."
+ ],
+ "reuse": [],
+ "decisions": [],
+ "open": [],
+ "photo_sources": {
+  "g39-wi-demag": {
+   "object": "cable winch",
+   "source": "https://genemco.com/products/mannesmann-demag-10-ton-hoist-tacj10896",
+   "license": "unstated, reference use only"
+  },
+  "g17-cr-mainz": {
+   "object": "large dock crane",
+   "source": "https://commons.wikimedia.org/wiki/File:Container_Crane_Mainz_Port_III.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g39-wi-shaw": {
+   "object": "cable winch",
+   "source": "https://genemco.com/products/shaw-box-cable-hoist-jrw1391",
+   "license": "unstated, reference use only"
+  }
+ }
+}

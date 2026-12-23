@@ -1,0 +1,802 @@
+{
+ "object": "Cream electronic cash register with customer display on a post",
+ "slug": "cash-register",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   438,
+   434,
+   434
+  ],
+  "features": [
+   "low wide case with a steep upper slope and a flatter key slope in front",
+   "cash drawer 107 high in a warm grey wood tone with one lock in the middle",
+   "large dark display on the right of the slope and a receipt window left of it",
+   "four key groups: grey numbers, green and orange function keys, blue-white keys, small key rows",
+   "flat cover fields on top",
+   "rear panel in dark grey with a round fan grille, two long slots and eight round sockets",
+   "square post with a small tilted display box at one rear corner"
+  ],
+  "places": [
+   "World position x, height, z in metres. 2 in sr2_intdtmiscourt: object 200 at -636.0, 20.2, -922.8; object 448 at -623.4, 20.2, -920.0. One stands on the serving counter, one beside it."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "electronic cash register of the 1980s and 1990s with rear display and drawer",
+  "why": "Case, slope, printer cover, key plan and drawer follow the maker drawings in the photo list; all sizes follow the original.",
+  "sources": [
+   "front and rear drawing with part names - https://archive.org/download/manualsonline-id-a69433f4-d032-4bbb-8a31-347f530b3db7/a69433f4-d032-4bbb-8a31-347f530b3db7.pdf (page 6)",
+   "open printer - https://archive.org/download/manualsonline-id-a69433f4-d032-4bbb-8a31-347f530b3db7/a69433f4-d032-4bbb-8a31-347f530b3db7.pdf (page 6)",
+   "key layout - https://archive.org/download/manualsonline-id-a69433f4-d032-4bbb-8a31-347f530b3db7/a69433f4-d032-4bbb-8a31-347f530b3db7.pdf (page 7)",
+   "display digits and drawer lock - https://archive.org/download/manualsonline-id-a69433f4-d032-4bbb-8a31-347f530b3db7/a69433f4-d032-4bbb-8a31-347f530b3db7.pdf (page 8)"
+  ],
+  "period": {
+   "introduced": "by 1986",
+   "source": "https://patents.google.com/patent/US4564904A/en (US patent 4564904, Electronic cash register, granted 1986)",
+   "note": "Patent page opened, title and date read there. Search result text for this page names display, printing section, drawer and keyboard in one case; title and date were read on the page itself."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (438 x 434 x 434)",
+   "mm": [
+    438,
+    434,
+    434
+   ],
+   "from": "mesh C200"
+  },
+  {
+   "what": "case height without post",
+   "mm": 289,
+   "from": "mesh C200"
+  },
+  {
+   "what": "drawer height",
+   "mm": 107,
+   "from": "mesh C200"
+  },
+  {
+   "what": "front edge height",
+   "mm": 156,
+   "from": "mesh C200"
+  },
+  {
+   "what": "display box (107 x 54 x 85)",
+   "mm": [
+    107,
+    54,
+    85
+   ],
+   "from": "mesh C200"
+  },
+  {
+   "what": "display post (21 x 91 x 20)",
+   "mm": [
+    21,
+    91,
+    20
+   ],
+   "from": "mesh C200"
+  },
+  {
+   "what": "number key",
+   "mm": 17,
+   "from": "reckoned from the 128 pixel texture, estimate"
+  },
+  {
+   "what": "key gap",
+   "mm": 2.5,
+   "from": "estimate from g36-cr-keys"
+  },
+  {
+   "what": "drawer joint",
+   "mm": 1.5,
+   "from": "estimate from g36-cr-views"
+  }
+ ],
+ "views": {
+  "front": [
+   "g36-cr-views",
+   "g36-cr-keys"
+  ],
+  "back": [
+   "g36-cr-views"
+  ],
+  "side": [
+   "g36-cr-views"
+  ],
+  "top": [
+   "g36-cr-printer",
+   "g36-cr-keys"
+  ],
+  "underside": {
+   "none": "The manual pages and photos show no lower side of a register.",
+   "tried": [
+    "Sharp XE-A OR Casio PCR OR Sam4s electronic cash register manual pdf rear display pop-up drawer paper cover drawing part names 1990s 2000s",
+    "electronic cash register shop",
+    "cash register customer display"
+   ],
+   "instead": "Flat dark sheet steel floor with folded edges, four rubber feet 24 across, a row of air slots and a paper rating plate without real maker name."
+  }
+ },
+ "parts": [
+  {
+   "id": "case-top",
+   "shape": "Cream moulded upper shell with two slopes, corner radius 6, seam 1 all round above the drawer.",
+   "size_mm": [
+    436,
+    182,
+    434
+   ],
+   "joins": "four screws from below into the drawer frame",
+   "photos": [
+    "g36-cr-views"
+   ],
+   "material": "Cream enclosure plastic",
+   "details": [
+    "yellowed top",
+    "seam line",
+    "hand dirt round the keys"
+   ]
+  },
+  {
+   "id": "drawer",
+   "shape": "Wide steel drawer front with a raised border, 1.5 gap on all sides, round lock in the middle.",
+   "size_mm": [
+    410,
+    90,
+    18
+   ],
+   "joins": "on side rails with a spring catch",
+   "photos": [
+    "g36-cr-views",
+    "g36-cr-display"
+   ],
+   "material": "Warm grey drawer front",
+   "details": [
+    "rubbed left upper edge",
+    "lock with slot and bright ring"
+   ]
+  },
+  {
+   "id": "main-display",
+   "shape": "Dark sloped window with rounded corners and rows of green-yellow figures behind it.",
+   "size_mm": [
+    190,
+    4,
+    90
+   ],
+   "joins": "pressed in from inside",
+   "photos": [
+    "g36-cr-display"
+   ],
+   "material": "Dark display window",
+   "details": [
+    "figures 0.00 glow",
+    "one weaker digit",
+    "wipe streaks"
+   ]
+  },
+  {
+   "id": "receipt-window",
+   "shape": "Small lid with a tear edge and a strip of paper that stands 30 out, slightly curled.",
+   "size_mm": [
+    72,
+    18,
+    90
+   ],
+   "joins": "hinged at the upper edge",
+   "photos": [
+    "g36-cr-printer",
+    "g36-cr-views"
+   ],
+   "material": "Cream enclosure plastic",
+   "details": [
+    "paper with pale print",
+    "tear teeth",
+    "grey dust in the slot"
+   ]
+  },
+  {
+   "id": "keys",
+   "shape": "Four dark key wells with single caps, dished tops, sharp printed signs on top of the caps.",
+   "size_mm": [
+    17,
+    9,
+    15
+   ],
+   "joins": "on posts through the well plate",
+   "photos": [
+    "g36-cr-keys"
+   ],
+   "material": "Key cap plastic",
+   "details": [
+    "caps in grey, green, orange, blue-white",
+    "fading on number 0 and total key",
+    "crumbs in the gaps"
+   ]
+  },
+  {
+   "id": "covers",
+   "shape": "Three long shallow fields and one L shaped printer cover on top with finger notch.",
+   "size_mm": [
+    190,
+    3,
+    170
+   ],
+   "joins": "the L cover lifts off, the others are part of the shell",
+   "photos": [
+    "g36-cr-printer"
+   ],
+   "material": "Cream enclosure plastic",
+   "details": [
+    "0.8 seam round the L cover",
+    "notch with dirt"
+   ]
+  },
+  {
+   "id": "rear-panel",
+   "shape": "Dark inset plate with fan grille of eight blades, two slots, eight round sockets and two square ones.",
+   "size_mm": [
+    390,
+    120,
+    6
+   ],
+   "joins": "six screws",
+   "photos": [
+    "g36-cr-views"
+   ],
+   "material": "Black textured plastic",
+   "details": [
+    "dust in the grille",
+    "one plugged data cable",
+    "scratches round sockets"
+   ]
+  },
+  {
+   "id": "customer-display",
+   "shape": "Tilted small box on a square post with its own dark window, turned toward the guest.",
+   "size_mm": [
+    107,
+    54,
+    85
+   ],
+   "joins": "post plugged in the case corner",
+   "photos": [
+    "g36-cr-views",
+    "g36-cr-display"
+   ],
+   "material": "Cream enclosure plastic",
+   "details": [
+    "seam round the box",
+    "finger marks on the post"
+   ]
+  },
+  {
+   "id": "cord",
+   "shape": "Round three wire power cord 9 across with moulded grounded plug, out of the rear wall through a strain relief, down through the counter hole into the outlet below.",
+   "size_mm": [
+    9,
+    9,
+    1400
+   ],
+   "joins": "strain relief at the machine, plug in the outlet under the counter",
+   "photos": [
+    "g36-pc-cabrear"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "soft bends held by two clips",
+    "dust on the upper side",
+    "both ends joined for each place"
+   ]
+  },
+  {
+   "id": "feet",
+   "shape": "4 round black feet with a flared skirt and a sunk screw, one a little squeezed. They lift the case from the counter.",
+   "size_mm": [
+    34,
+    16,
+    34
+   ],
+   "joins": "screwed into the base plate",
+   "photos": [
+    "g36-cr-views"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "clean ring under each foot and dust between them"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "rear-screw",
+   "type": "machine screw",
+   "head": "pan",
+   "drive": "cross",
+   "finish": "dull zinc",
+   "size_mm": [
+    6,
+    2,
+    8
+   ],
+   "count": 6,
+   "where": "rear panel",
+   "photos": [
+    "g36-cr-views"
+   ]
+  },
+  {
+   "id": "case-screw",
+   "type": "machine screw",
+   "head": "pan",
+   "drive": "cross",
+   "finish": "dull zinc",
+   "size_mm": [
+    8,
+    3,
+    20
+   ],
+   "count": 4,
+   "where": "below into the shell",
+   "photos": [
+    "g36-cr-views"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "drawer",
+   "travel": "330 out, closed in the game",
+   "gap_mm": "1.5"
+  },
+  {
+   "part": "keys",
+   "travel": "4 down when pressed",
+   "gap_mm": "2.5"
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "main-display",
+   "color": "green-yellow figures",
+   "where": "0.00 and one text row"
+  },
+  {
+   "part": "customer-display",
+   "color": "green figures",
+   "where": "0.00"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "outlet under the counter",
+   "standard": "grounded 125 volt 15 amp outlet with two flat slots and a round ground hole",
+   "depth_mm": 17
+  },
+  {
+   "part": "rear data sockets",
+   "standard": "eight pin round DIN sockets 13 across as in the original pattern",
+   "depth_mm": 11
+  }
+ ],
+ "marks": [
+  {
+   "id": "key-signs",
+   "text": "7 8 9 4 5 6 1 2 3 0 00 . and PLU, CASH, CHK, SUBTOTAL, VOID, NO SALE",
+   "symbol": "",
+   "source": "key plan of the maker manual in g36-cr-keys; the game texture has no readable signs",
+   "size_mm": [
+    10,
+    0.1,
+    6
+   ],
+   "place": "top of each cap",
+   "sits": "printed and sealed on the cap",
+   "brand": "ULTOR"
+  },
+  {
+   "id": "badge",
+   "text": "ULTOR",
+   "symbol": "",
+   "source": "brand rule: no game brand for registers was found with library.py brand",
+   "size_mm": [
+    46,
+    1,
+    9
+   ],
+   "place": "left of the display",
+   "sits": "raised badge, 1 proud",
+   "brand": "ULTOR"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Cream enclosure plastic",
+   "scan": [
+    "Plastic012B",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.51,
+    0.5,
+    0.44
+   ],
+   "roughness": [
+    0.42,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "yellowed upper faces",
+     "where": "top and front slope",
+     "how": "warmer and darker tone with soft border"
+    },
+    {
+     "what": "grey hand dirt",
+     "where": "round keys, edges and drawer",
+     "how": "brown-grey film 5 to 20 wide"
+    },
+    {
+     "what": "shiny rubbed places",
+     "where": "front edge and corners",
+     "how": "smoother patch"
+    },
+    {
+     "what": "fine scratches",
+     "where": "top and sides",
+     "how": "short pale lines"
+    }
+   ],
+   "uv": "Shared cream plastic at 10.24 px per cm, seams on the trim sheet"
+  },
+  {
+   "name": "Warm grey drawer front",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.52,
+    0.5,
+    0.47
+   ],
+   "roughness": [
+    0.45,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "rubbed edge",
+     "where": "upper left edge where it is pushed",
+     "how": "bare metal line"
+    },
+    {
+     "what": "coin scratches",
+     "where": "below the lock",
+     "how": "fine lines"
+    },
+    {
+     "what": "hand film",
+     "where": "whole front",
+     "how": "cloudy ovals"
+    }
+   ],
+   "uv": "Front on the shared sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Dark display window",
+   "scan": [
+    "Plastic012B",
+    "Fingerprints002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.09,
+    0.1,
+    0.13
+   ],
+   "roughness": [
+    0.1,
+    0.3
+   ],
+   "wear": [
+    {
+     "what": "wipe streaks",
+     "where": "window face",
+     "how": "thin curved lines"
+    },
+    {
+     "what": "dust",
+     "where": "lower edge",
+     "how": "grey line"
+    },
+    {
+     "what": "fine scratches",
+     "where": "middle",
+     "how": "short pale lines"
+    }
+   ],
+   "uv": "Own island 20 px per cm with sharp figures"
+  },
+  {
+   "name": "Key cap plastic",
+   "scan": [
+    "Plastic012B",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.55,
+    0.56,
+    0.55
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "shine",
+     "where": "middle of used caps",
+     "how": "smooth oval"
+    },
+    {
+     "what": "worn print",
+     "where": "number and total keys",
+     "how": "thin or broken lines"
+    },
+    {
+     "what": "dirt",
+     "where": "cap skirts",
+     "how": "brown line"
+    }
+   ],
+   "uv": "All caps on one sheet at 20 px per cm, colours per group from the game texture"
+  },
+  {
+   "name": "Black textured plastic",
+   "scan": [
+    "Plastic012B",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.06,
+    0.06,
+    0.062
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "shiny touch spots",
+     "where": "where fingers press or hold",
+     "how": "smoother patch with soft border"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper faces and grooves",
+     "how": "thin film, wiped clean where used"
+    },
+    {
+     "what": "pale scuffs",
+     "where": "outer edges",
+     "how": "matte grey lines 5 to 30 long"
+    }
+   ],
+   "uv": "Shared small parts sheet at 10.24 px per cm, islands with own offset"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.055,
+    0.055,
+    0.057
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey floor dust",
+     "where": "lower half",
+     "how": "fine grey film with rubbed tracks"
+    },
+    {
+     "what": "flattened edge",
+     "where": "floor contact ring",
+     "how": "smoother, 1 to 3 wide"
+    },
+    {
+     "what": "dry pale bloom",
+     "where": "sides",
+     "how": "slightly paler clouds"
+    }
+   ],
+   "uv": "Along the length on a shared strip at 10.24 px per cm"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Cream enclosure plastic",
+   "Warm grey drawer front",
+   "Dark display window",
+   "Key cap plastic"
+  ],
+  "labels and print": [
+   "keys",
+   "main-display",
+   "receipt-window"
+  ],
+  "seams and panel gaps": [
+   "case-top",
+   "drawer",
+   "covers"
+  ],
+  "vents and grilles": [
+   "rear-panel"
+  ],
+  "hinges and latches": [
+   "receipt-window"
+  ],
+  "feet and casters": [
+   "feet"
+  ],
+  "cables and strain relief": [
+   "cord",
+   "rear-panel"
+  ],
+  "welds": {
+   "absent": "plastic shell and folded drawer, screwed"
+  },
+  "screens and lights": [
+   "main-display",
+   "customer-display"
+  ],
+  "back": [
+   "rear-panel"
+  ],
+  "underside": [
+   "feet",
+   "case-top"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "single keys, window lids, sockets, screws"
+  },
+  {
+   "triangles": 2100,
+   "keeps": "keys as blocks per row, seams in normal map"
+  },
+  {
+   "triangles": 560,
+   "keeps": "shell, drawer, post box"
+  },
+  {
+   "triangles": 120,
+   "keeps": "two boxes and post"
+  }
+ ],
+ "steps": [
+  "Set both slopes, drawer and post from the mesh",
+  "Lay out key wells, windows and covers from the straight view of the texture",
+  "Model caps with dished tops and put sharp signs from the key plan on them",
+  "Build drawer gap, lock, receipt lid with paper and rear panel with real sockets",
+  "Add customer display with its own figures 0.00",
+  "Run power cord through the counter hole to the outlet below",
+  "Paint yellowing, hand dirt and key wear by use"
+ ],
+ "proof": [
+  "Front, rear and top beside the original",
+  "Close view of keys straight and at a flat angle",
+  "Close view of rear sockets with plugged cable",
+  "Drawer gap and lock close",
+  "Displays in a dark picture",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Which brand is on it?",
+   "chosen": "Small ULTOR badge",
+   "why": "The original has no name; the library lists no game brand for registers."
+  },
+  {
+   "question": "Which side is the customer?",
+   "chosen": "The side of the post display",
+   "why": "The game window of the small box faces the key side; it is kept and gets a second window toward the guest, as real ones have."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g36-cr-views": {
+   "object": "cash register",
+   "source": "https://archive.org/download/manualsonline-id-a69433f4-d032-4bbb-8a31-347f530b3db7/a69433f4-d032-4bbb-8a31-347f530b3db7.pdf (page 6)",
+   "license": "unstated, reference use only"
+  },
+  "g36-cr-keys": {
+   "object": "cash register",
+   "source": "https://archive.org/download/manualsonline-id-a69433f4-d032-4bbb-8a31-347f530b3db7/a69433f4-d032-4bbb-8a31-347f530b3db7.pdf (page 7)",
+   "license": "unstated, reference use only"
+  },
+  "g36-cr-printer": {
+   "object": "cash register",
+   "source": "https://archive.org/download/manualsonline-id-a69433f4-d032-4bbb-8a31-347f530b3db7/a69433f4-d032-4bbb-8a31-347f530b3db7.pdf (page 6)",
+   "license": "unstated, reference use only"
+  },
+  "g36-cr-display": {
+   "object": "cash register",
+   "source": "https://archive.org/download/manualsonline-id-a69433f4-d032-4bbb-8a31-347f530b3db7/a69433f4-d032-4bbb-8a31-347f530b3db7.pdf (page 8)",
+   "license": "unstated, reference use only"
+  },
+  "g36-pc-cabrear": {
+   "object": "popcorn machine",
+   "source": "https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 19)",
+   "license": "unstated, reference use only"
+  }
+ }
+}

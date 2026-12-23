@@ -1,0 +1,683 @@
+{
+ "object": "Tall grey sectional overhead door of the arena vehicle entrances with loose open sections",
+ "slug": "arena-overhead-garage-door",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   97,
+   4867,
+   5125
+  ],
+  "features": [
+   "closed door D163: 5125 wide and 4867 high, nine rows of sections split into four fields by upright ribs",
+   "third row from below has two long dark windows",
+   "second set D164 to D170 plus D413: door 5958 wide, single sections half open with gaps, top one tipped backward 297 into the curve",
+   "small hinge blocks 250 long between sections",
+   "reinforced lower edge",
+   "grey-blue painted steel, texture times tint 144,154,157 and with layers 144,154,158",
+   "hardware 129,132,132 and 115,118,121",
+   "windows 78,66,45 and with layers 36,29,18"
+  ],
+  "places": [
+   "sr2_intarmisdome01 D163 and D164 to D170 with D413, the same in sr2_intarmisdome_cars, 18 objects: one closed door and one half open door per area"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Commercial sectional overhead steel door with pressed fields, end stiles, roller hinges, two side tracks and a torsion spring shaft",
+  "why": "separate sections with hinge blocks at the joints, a tipped top section and a stiff lower edge are exactly a sectional overhead door",
+  "sources": [
+   "https://patents.google.com/patent/US3334681A/en - upwardly acting doors, filed 1964, published 1967 (figure and dates seen)",
+   "https://patents.google.com/patent/US3140508A/en - overhead door hardware, 1964 (figure and dates seen)",
+   "https://literature.clopay.com/pdf_files/INST-0130006_EN.pdf - installation manual for commercial sectional doors (pages 5 to 9 read; date of the edition not found)",
+   "https://sweets.construction.com/swts_content_files/1255/421132.pdf - sectional door installation (pages 4 to 7 read)"
+  ],
+  "period": {
+   "introduced": "1967",
+   "source": "https://patents.google.com/patent/US3334681A/en - upwardly acting doors, filed 1964, published 1967 (figure and dates seen)",
+   "note": "the patent figure shows the same sectional door with track, rollers and spring shaft"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Closed door (97 x 4867 x 5125)",
+   "mm": [
+    97,
+    4867,
+    5125
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Lowest section (97 x 544 x 5125)",
+   "mm": [
+    97,
+    544,
+    5125
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Second section (66 x 523 x 5125)",
+   "mm": [
+    66,
+    523,
+    5125
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Open set section (99 x 500 x 5958)",
+   "mm": [
+    99,
+    500,
+    5958
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Lowest open section (99 x 812 x 5958)",
+   "mm": [
+    99,
+    812,
+    5958
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Hinge block (34 x 31 x 250)",
+   "mm": [
+    34,
+    31,
+    250
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Tipped top section (297 x 449 x 5960)",
+   "mm": [
+    297,
+    449,
+    5960
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Window strips (449 high, 1172 to 1681 long)",
+   "mm": [
+    449,
+    1172,
+    1681
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Track (76 wide track class (3 inch, read in the manual))",
+   "mm": [
+    76,
+    3
+   ],
+   "from": "manual page 4, 3 inch track column"
+  },
+  {
+   "what": "Side jamb (51 x 152)",
+   "mm": [
+    51,
+    152
+   ],
+   "from": "manual page 5"
+  },
+  {
+   "what": "Roller screw size (6 x 19)",
+   "mm": [
+    6,
+    19
+   ],
+   "from": "manual page 8"
+  },
+  {
+   "what": "Steel sheet",
+   "mm": 0.6,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g22-gd-white",
+   "g22-gd-wide"
+  ],
+  "back": [
+   "g43-gd-back",
+   "g43-gd-pat67"
+  ],
+  "side": [
+   "g43-gd-track",
+   "g43-gd-pat64"
+  ],
+  "top": [
+   "g43-gd-spring",
+   "g43-gd-track"
+  ],
+  "underside": [
+   "g43-gd-bottom"
+  ]
+ },
+ "parts": [
+  {
+   "id": "sections",
+   "shape": "Nine flat box sections with pressed sunken fields: field 18 deep, edges bent, tongue at the top edge and groove at the lower edge of the next one; four fields per section between ribs 60 wide",
+   "size_mm": [
+    66,
+    523,
+    5125
+   ],
+   "joins": "tongue sits in the groove of the next section, joint 4 wide",
+   "photos": [
+    "g22-gd-white",
+    "g43-gd-track",
+    "g22-gd-wide"
+   ],
+   "material": "Grey-blue door paint",
+   "details": [
+    "fold line at each field edge",
+    "two dents from bumpers at 500 height"
+   ]
+  },
+  {
+   "id": "window-row",
+   "shape": "Third section with two long openings, each with a pressed frame, wire glass or acrylic sheet 5 thick with real depth and inner stop strips",
+   "size_mm": [
+    66,
+    523,
+    5125
+   ],
+   "joins": "glass between frame and screwed inner strips",
+   "photos": [
+    "g22-gd-white"
+   ],
+   "material": "Dirty door glass",
+   "details": [
+    "one crack taped",
+    "stop strip screws every 300 inside"
+   ]
+  },
+  {
+   "id": "stiles-and-struts",
+   "shape": "Inside: end and middle stiles of bent sheet and level hat struts 75 high across every joint, open to the back",
+   "size_mm": [
+    60,
+    523,
+    5125
+   ],
+   "joins": "screwed to the section edges and hinges",
+   "photos": [
+    "g43-gd-back",
+    "g43-gd-hinge"
+   ],
+   "material": "Grey-blue door paint",
+   "details": [
+    "slots and access holes",
+    "dust on the strut tops"
+   ]
+  },
+  {
+   "id": "hinges-and-rollers",
+   "shape": "Pressed two leaf hinges with round pin; end hinges carry a steel roller 76 across on a stem, higher numbers stand farther out",
+   "size_mm": [
+    250,
+    95,
+    60
+   ],
+   "joins": "screwed over each joint; roller stem in the hinge sleeve",
+   "photos": [
+    "g43-gd-hinge",
+    "g43-gd-pat64"
+   ],
+   "material": "Worn zinc hardware",
+   "details": [
+    "roller with ball ring",
+    "grease with sand",
+    "number stamped 1 to 6"
+   ]
+  },
+  {
+   "id": "side-tracks",
+   "shape": "Two bent steel channel tracks with 380 curve, upright on angle brackets and level under the ceiling on perforated angles",
+   "size_mm": [
+    80,
+    5300,
+    3900
+   ],
+   "joins": "bracket bolts to the jamb; hanger angles to the roof steel",
+   "photos": [
+    "g43-gd-track",
+    "g43-gd-pat67",
+    "g43-gd-under"
+   ],
+   "material": "Worn zinc hardware",
+   "details": [
+    "polished roller line",
+    "bolted joint with splice",
+    "bent flare low on one side"
+   ]
+  },
+  {
+   "id": "spring-shaft",
+   "shape": "Hollow shaft over the opening with two long torsion springs, cable drums at the ends, bearing plates and winding cones",
+   "size_mm": [
+    180,
+    180,
+    5400
+   ],
+   "joins": "bearing plates bolted to the header, drums set screwed to the shaft",
+   "photos": [
+    "g43-gd-spring",
+    "g43-gd-pat67"
+   ],
+   "material": "Worn zinc hardware",
+   "details": [
+    "painted wind line along the spring",
+    "cone set screws",
+    "rust between coils"
+   ]
+  },
+  {
+   "id": "lift-cables",
+   "shape": "Two 5 thick wire ropes from the pins of the bottom brackets up to the drums, two full turns on each drum",
+   "size_mm": [
+    5,
+    4800,
+    5
+   ],
+   "joins": "eye loop with pressed sleeve on the bracket pin; end stop in the drum slot",
+   "photos": [
+    "g43-gd-bottom",
+    "g43-gd-spring"
+   ],
+   "material": "Worn zinc hardware",
+   "details": [
+    "frayed strand near the lower eye",
+    "taut on the closed door, slack curve on none"
+   ]
+  },
+  {
+   "id": "bottom-edge",
+   "shape": "Reinforced lower edge: steel angle, bottom bracket with roller at both ends, rubber loop seal pressed 10 on the floor, step handle",
+   "size_mm": [
+    97,
+    95,
+    5125
+   ],
+   "joins": "riveted to the lowest section, seal in a channel",
+   "photos": [
+    "g43-gd-bottom",
+    "g43-gd-lock",
+    "g43-gd-under"
+   ],
+   "material": "Black rubber seal",
+   "details": [
+    "torn seal 300 long",
+    "yellow-black tape worn off at the ends"
+   ]
+  },
+  {
+   "id": "slide-bolt",
+   "shape": "Inside slide bolt that enters a slot in the track, with a hole for a padlock",
+   "size_mm": [
+    40,
+    60,
+    180
+   ],
+   "joins": "four screws on the end stile",
+   "photos": [
+    "g43-gd-lock"
+   ],
+   "material": "Worn zinc hardware",
+   "details": [
+    "bent bolt tip",
+    "scratched arc on the track"
+   ]
+  },
+  {
+   "id": "open-set",
+   "shape": "Same parts as a half open door 5958 wide: lowest section 812 high hangs at its measured height, the others above with open wedge gaps, top section tipped into the curve",
+   "size_mm": [
+    297,
+    3360,
+    5960
+   ],
+   "joins": "hinges hold the sections at their angles, rollers stay in the track",
+   "photos": [
+    "g43-gd-pat64",
+    "g43-gd-back",
+    "g43-gd-pat67"
+   ],
+   "material": "Grey-blue door paint",
+   "details": [
+    "each joint angle follows D164 to D170"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "hinge-screws",
+   "type": "self drilling hex washer screw",
+   "head": "hex 8 with washer",
+   "drive": "hex",
+   "finish": "zinc",
+   "size_mm": [
+    6,
+    19
+   ],
+   "count": 160,
+   "where": "hinges and struts",
+   "photos": [
+    "g43-gd-screws",
+    "g43-gd-back"
+   ]
+  },
+  {
+   "id": "track-bolts",
+   "type": "track bolt with flanged nut",
+   "head": "flat round",
+   "drive": "slotted",
+   "finish": "zinc",
+   "size_mm": [
+    6,
+    16
+   ],
+   "count": 24,
+   "where": "track joints and brackets",
+   "photos": [
+    "g43-gd-screws"
+   ]
+  },
+  {
+   "id": "jamb-lags",
+   "type": "lag screw",
+   "head": "hex 13",
+   "drive": "hex",
+   "finish": "zinc, rusty",
+   "size_mm": [
+    8,
+    45
+   ],
+   "count": 16,
+   "where": "track brackets to the jamb",
+   "photos": [
+    "g43-gd-screws"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "sections",
+   "travel": "roll up along the track about 4.8 m; in the game both doors keep their pose",
+   "gap_mm": 4
+  },
+  {
+   "part": "slide-bolt",
+   "travel": "slides 40 into the track slot",
+   "gap_mm": 1
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Grey-blue door paint",
+   "scan": [
+    "PaintedMetal014",
+    "Rust007",
+    "Smear005",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.565,
+    0.604,
+    0.62
+   ],
+   "roughness": [
+    0.42,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "grime in the fields",
+     "where": "upper and side edges of each field",
+     "how": "soft dark border as in the original picture"
+    },
+    {
+     "what": "rust pits",
+     "where": "lower section and bumps",
+     "how": "brown points 1 to 6 with runs"
+    },
+    {
+     "what": "scrapes",
+     "where": "300 to 700 above the floor",
+     "how": "level lines with dark rubber"
+    },
+    {
+     "what": "hand grease",
+     "where": "near handle and bolt",
+     "how": "dark shiny marks"
+    }
+   ],
+   "uv": "section sheet 2048 by 256 for three different sections, turned so no two rows above each other are equal"
+  },
+  {
+   "name": "Worn zinc hardware",
+   "scan": [
+    "Metal064",
+    "Metal049A",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.478,
+    0.49,
+    0.494
+   ],
+   "roughness": [
+    0.35,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "grease and sand",
+     "where": "rollers, drums, pins",
+     "how": "black-brown fur"
+    },
+    {
+     "what": "polish",
+     "where": "track inner face",
+     "how": "bright line 15 wide"
+    },
+    {
+     "what": "white rust",
+     "where": "brackets",
+     "how": "pale bloom"
+    }
+   ],
+   "uv": "hardware packed on one 1024 sheet, tracks on a strip"
+  },
+  {
+   "name": "Dirty door glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "Smear005"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.141,
+    0.114,
+    0.071
+   ],
+   "roughness": [
+    0.15,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "brown dust film",
+     "where": "whole pane",
+     "how": "thick at the lower edge"
+    },
+    {
+     "what": "wiped spot",
+     "where": "middle of one",
+     "how": "hand sized clearer oval"
+    },
+    {
+     "what": "scratches",
+     "where": "outside",
+     "how": "level lines"
+    }
+   ],
+   "uv": "both panes 1024 by 256, different halves"
+  },
+  {
+   "name": "Black rubber seal",
+   "scan": [
+    "Rubber004",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.118,
+    0.114,
+    0.11
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "mud",
+     "where": "floor side",
+     "how": "dry brown"
+    },
+    {
+     "what": "cracks",
+     "where": "fold",
+     "how": "fine open lines"
+    },
+    {
+     "what": "tears",
+     "where": "ends",
+     "how": "hanging flap"
+    }
+   ],
+   "uv": "strip 1024 by 64 along the whole seal"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey-blue door paint",
+   "Worn zinc hardware",
+   "Dirty door glass"
+  ],
+  "labels and print": {
+   "absent": "no words on the original door; hinge numbers are only stamped"
+  },
+  "seams and panel gaps": [
+   "sections",
+   "open-set"
+  ],
+  "vents and grilles": {
+   "absent": "closed door"
+  },
+  "hinges and latches": [
+   "hinges-and-rollers",
+   "slide-bolt"
+  ],
+  "feet and casters": [
+   "bottom-edge"
+  ],
+  "cables and strain relief": [
+   "lift-cables"
+  ],
+  "welds": {
+   "absent": "folded, riveted and bolted parts"
+  },
+  "screens and lights": {
+   "absent": "no lamp on the door"
+  },
+  "back": [
+   "stiles-and-struts",
+   "spring-shaft"
+  ],
+  "underside": [
+   "bottom-edge"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 16500,
+   "keeps": "hinges, rollers, cables, spring coils as normal map on round tubes, field edges"
+  },
+  {
+   "triangles": 6200,
+   "keeps": "hinges simple, fields as one step"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "nine sections, two tracks, window recess"
+  },
+  {
+   "triangles": 120,
+   "keeps": "flat door with picture and window recess"
+  }
+ ],
+ "steps": [
+  "Set the nine section heights, the two window openings and all hinge blocks from the original mesh pieces.",
+  "Build one section with tongue, groove, fields and inside stiles; derive window, lowest and top section.",
+  "Model hinge numbers with the roller standoff growing upward as in the manual.",
+  "Lay tracks, curve, hangers, shaft, springs and drums; run both cables from bracket pin to drum.",
+  "Pose the half open set at the measured heights and tilt and check that each roller is inside the track.",
+  "Add seal, handle and slide bolt.",
+  "Paint field grime, rust, scrapes and grease; replace the advert slice in D413 by dirty glass."
+ ],
+ "proof": [
+  "Closed door beside D163 from outside.",
+  "Inside view with hinges, struts, springs and cables.",
+  "Half open door beside D164 to D170 from the side.",
+  "Cable ends at pin and drum close up.",
+  "Low view under the open section: seal, bracket, roller."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "D413 windows carry a red advert picture",
+   "chosen": "dirty brown glass is used",
+   "why": "the closed door D163 has dark brown glass at the same place; the advert is a slip of the original materials"
+  },
+  {
+   "question": "Hardware the original does not show",
+   "chosen": "added on the inside",
+   "why": "a real door of this kind cannot hang without tracks, rollers, cables and springs; the outline from the hall stays the same"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g22-gd-white": {
+   "object": "warden house shell and roof",
+   "source": "https://www.instructables.com/id/Garage-Door-Repair-3",
+   "license": "unstated, reference use only"
+  },
+  "g22-gd-wide": {
+   "object": "warden house shell and roof",
+   "source": "https://inspectandtest.net/guides/garage-door-panel-replacement/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

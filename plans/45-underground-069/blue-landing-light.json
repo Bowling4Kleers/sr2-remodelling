@@ -1,0 +1,474 @@
+{
+ "object": "Small blue dome light on a post with concrete foot",
+ "slug": "blue-landing-light",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   162,
+   779,
+   140
+  ],
+  "features": [
+   "tall dark blue glass dome 125 wide and 165 high on a six sided collar",
+   "collar narrows into a slim grey post about 55 wide",
+   "square-ish pale concrete foot 100 wide and 160 high",
+   "glass 0,30,120, metal 91,91,90, concrete 128,128,120 with layers"
+  ],
+  "places": [
+   "Great hall floor beside the walk. 2 in sr2_ug_chunk069_cv (object at x, height, z in metres): 764 at -1056.0, -70.8, 693.6; 765 at -1056.0, -71.1, 693.6"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Elevated airport taxiway edge light with blue glass dome on a breakable post",
+  "why": "tall blue dome, clamp collar and thin post are exactly the taxiway edge light; used second hand as cave path light",
+  "sources": [
+   "https://patents.google.com/patent/US4499527A/en - airport runway and taxiway edge light fixture, filed 1983, published 1985-02-12 (title, dates and figures seen)",
+   "Wikipedia article Taxiway, pictures only (sheet looked at: blue lights along a taxiway at night)"
+  ],
+  "period": {
+   "introduced": "1985",
+   "source": "https://patents.google.com/patent/US4499527A/en",
+   "note": "taxiway edge light patent published 1985"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole light (162 x 779 x 140)",
+   "mm": [
+    162,
+    779,
+    140
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Dome (125 x 165)",
+   "mm": [
+    125,
+    165
+   ],
+   "from": "read from the side picture"
+  },
+  {
+   "what": "Collar across",
+   "mm": 162,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Post",
+   "mm": 55,
+   "from": "read from the side picture"
+  },
+  {
+   "what": "Concrete foot (100 x 160)",
+   "mm": [
+    100,
+    160
+   ],
+   "from": "read from the side picture"
+  },
+  {
+   "what": "Glass wall",
+   "mm": 4,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Break groove depth",
+   "mm": 3,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g45-tl-sec"
+  ],
+  "back": [
+   "g45-tl-sec"
+  ],
+  "side": [
+   "g45-tl-sec"
+  ],
+  "top": [
+   "g45-tl-top"
+  ],
+  "underside": [
+   "g45-tl-top",
+   "g11-pf-base"
+  ]
+ },
+ "parts": [
+  {
+   "id": "dome",
+   "shape": "Tall blue glass dome with thick rounded top and a bead at the foot, faint upright flutes inside",
+   "size_mm": [
+    125,
+    165,
+    125
+   ],
+   "joins": "bead sits in a gasket and is held by a clamp ring",
+   "photos": [
+    "g45-tl-sec"
+   ],
+   "material": "Blue lamp glass",
+   "details": [
+    "chip on the bead",
+    "seed bubbles"
+   ]
+  },
+  {
+   "id": "clamp-ring",
+   "shape": "Thin steel band with one screw clasp round dome foot and collar",
+   "size_mm": [
+    134,
+    14,
+    134
+   ],
+   "joins": "pulls the glass on the gasket",
+   "photos": [
+    "g45-tl-sec",
+    "g45-tl-top"
+   ],
+   "material": "Weathered grey metal",
+   "details": [
+    "screw head with drips"
+   ]
+  },
+  {
+   "id": "collar",
+   "shape": "Cast six sided cup with rounded corners that narrows to the post",
+   "size_mm": [
+    162,
+    85,
+    140
+   ],
+   "joins": "set screw on the post head",
+   "photos": [
+    "g45-tl-sec",
+    "g45-tl-top"
+   ],
+   "material": "Weathered grey metal",
+   "details": [
+    "casting line",
+    "number plate worn smooth"
+   ]
+  },
+  {
+   "id": "post",
+   "shape": "Slim tube with a break groove 60 above the foot, slightly off upright",
+   "size_mm": [
+    55,
+    380,
+    55
+   ],
+   "joins": "screwed in the foot coupling",
+   "photos": [
+    "g45-tl-sec"
+   ],
+   "material": "Weathered grey metal",
+   "details": [
+    "groove ring",
+    "scrapes"
+   ]
+  },
+  {
+   "id": "concrete-foot",
+   "shape": "Square cast block with chamfered corners, top higher than the cave floor",
+   "size_mm": [
+    100,
+    160,
+    100
+   ],
+   "joins": "post coupling cast in the middle",
+   "photos": [
+    "g11-pf-base",
+    "g11-pf-basecr"
+   ],
+   "material": "Damp cast concrete",
+   "details": [
+    "rust ring round the post"
+   ]
+  },
+  {
+   "id": "lamp",
+   "shape": "Small clear tubular bulb with two pins, standing upright on its holder in the middle of the dome",
+   "size_mm": [
+    30,
+    60,
+    30
+   ],
+   "joins": "plugged into the holder on the collar",
+   "photos": [
+    "g45-tl-sec"
+   ],
+   "material": "Blue lamp glass",
+   "details": [
+    "seen only when close"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "clasp-screw",
+   "type": "machine screw",
+   "head": "round 7",
+   "drive": "slotted",
+   "finish": "dull steel",
+   "size_mm": [
+    4,
+    25
+   ],
+   "count": 1,
+   "where": "clasp of the clamp ring",
+   "photos": [
+    "g45-tl-top"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "dome",
+   "color": "deep blue 0,30,120, steady, dim",
+   "where": "whole dome with brighter core"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "lamp",
+   "standard": "two pin lamp holder",
+   "depth_mm": 12,
+   "place": "middle of the collar",
+   "each_place": "one bulb"
+  }
+ ],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Blue lamp glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "Fingerprints002",
+    "Fingerprints008"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.0,
+    0.118,
+    0.471
+   ],
+   "roughness": [
+    0.03,
+    0.2
+   ],
+   "wear": [
+    {
+     "what": "hand prints",
+     "where": "near edges and handles",
+     "how": "grease prints with wiped arcs"
+    },
+    {
+     "what": "dust edge",
+     "where": "lower 30 and corners",
+     "how": "grey film with a scalloped edge from the cloth"
+    },
+    {
+     "what": "scratches",
+     "where": "lower half",
+     "how": "fine curved lines seen only against the light"
+    },
+    {
+     "what": "dust cap",
+     "where": "top of the dome",
+     "how": "grey film with a finger mark"
+    }
+   ],
+   "uv": "512 px per m, every pane takes its own part of a 4096 dirt sheet; free edges green-black"
+  },
+  {
+   "name": "Weathered grey metal",
+   "scan": [
+    "PaintedMetal012",
+    "Metal030",
+    "Rust003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.357,
+    0.357,
+    0.353
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    },
+    {
+     "what": "mineral drip film",
+     "where": "below ceiling drips, upper faces and one flank",
+     "how": "pale grey-tan crust in thin runs and dots, dull against the paint"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Damp cast concrete",
+   "scan": [
+    "Concrete034",
+    "Concrete048",
+    "SurfaceImperfections008",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.502,
+    0.502,
+    0.471
+   ],
+   "roughness": [
+    0.7,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "water stain",
+     "where": "below edges and joints",
+     "how": "dark tongues with a pale lime rim"
+    },
+    {
+     "what": "worn lane",
+     "where": "middle of walking faces",
+     "how": "smoother, stones of the mix showing"
+    },
+    {
+     "what": "chips",
+     "where": "outer edges",
+     "how": "rough pale breaks 10 to 80 across"
+    },
+    {
+     "what": "lime crust",
+     "where": "drip lines",
+     "how": "white-tan raised dots and runs"
+    }
+   ],
+   "uv": "world mapping at 512 px per m on a 4 by 4 m sheet; second UV set at 128 px per m for stains placed by hand"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Blue lamp glass",
+   "Weathered grey metal"
+  ],
+  "labels and print": {
+   "absent": "no words or labels on the original"
+  },
+  "seams and panel gaps": [
+   "clamp-ring",
+   "collar"
+  ],
+  "vents and grilles": {
+   "absent": "no openings for air"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": [
+   "concrete-foot"
+  ],
+  "cables and strain relief": {
+   "absent": "cable comes up inside the post from the ground"
+  },
+  "welds": {
+   "absent": "no welded joint"
+  },
+  "screens and lights": [
+   "lamp",
+   "dome"
+  ],
+  "back": [
+   "collar",
+   "post"
+  ],
+  "underside": [
+   "collar",
+   "concrete-foot"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1500,
+   "keeps": "clasp, groove, glass wall, bulb"
+  },
+  {
+   "triangles": 500,
+   "keeps": "dome, collar, post with 16 sides"
+  },
+  {
+   "triangles": 150,
+   "keeps": "8 sided stack"
+  },
+  {
+   "triangles": 40,
+   "keeps": "four sided stack"
+  }
+ ],
+ "steps": [
+  "Turn dome, bead and post from the side picture of the original.",
+  "Cast the six sided collar with soft corners and add the clamp ring.",
+  "Cut the break groove and lean the post by 1 degree.",
+  "Sink the block in the cave floor and add the inner lamp.",
+  "Bevel every outer edge that a player can see from 1 m, unwrap by material and bake the fine shapes into the lower detail levels.",
+  "Paint the wear listed with each material from its cause: ceiling drips, hands, feet and damp ground; no even noise.",
+  "Place all copies from the original positions and give each its own turn of wear and drips."
+ ],
+ "proof": [
+  "Side beside the original: proportions of dome, collar, post, foot.",
+  "Lit dome in the dark: deep blue, brighter core.",
+  "Clamp ring close-up.",
+  "Close-up from 0.5 m at the joints and fasteners: every part touches or is held by the part named in the plan.",
+  "Back and underside pictures show finished faces without holes or missing sides.",
+  "Same camera and light as the original picture: outline, colour and proportions agree side by side."
+ ],
+ "reuse": [],
+ "decisions": [],
+ "open": [],
+ "photo_sources": {
+  "g11-pf-base": {
+   "object": "yard park fence",
+   "source": "https://info.isescorp.com/blog/building-designs-and-maintainability-working-together-in-harmony",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-basecr": {
+   "object": "yard park fence",
+   "source": "https://www.simplifiedbuilding.com/projects/attaching-railing-to-a-concrete-base-or-wall",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,1493 @@
+{
+ "object": "Wooden power pole with two crossarms, in versions B and C",
+ "slug": "utility-pole",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   5000,
+   1141,
+   17875
+  ],
+  "features": [
+   "Thick grey-green weathered pole, 17 m high, standing in a round concrete collar filled with gravel",
+   "Two wide crossarms, the upper 5000 and the lower 4000 long, with four pins each",
+   "A half pipe runs up the pole over the cable, held off by three concrete blocks",
+   "Version B: arms on opposite sides of the pole and a rusty steel side arm with two pins",
+   "Version C: both arms on one side and two rusty hanger brackets lower down"
+  ],
+  "places": [
+   "33 poles along the roads: version C 14 times in sr2_chunk140 and 6 times in sr2_chunk151, version B 10 times in sr2_chunk140 and 3 times in sr2_chunk151; power lines run from pin to pin"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the game still shows its 2008 model with painted-on detail"
+  ],
+  "keep": [
+   "pole height and all pin places, because the power lines end there",
+   "two versions and the bracket for the transformer"
+  ]
+ },
+ "counterpart": {
+  "variant": "55 ft class treated pine distribution pole with double level wood crossarms, porcelain pin insulators, steel braces, cable riser guard, set about 1955",
+  "why": "The photos show the same dark poles with two or more wooden arms, pins, flat braces and bolts; the riser guard on standoffs is the usual cable cover.",
+  "sources": [
+   "https://tcimag.tcia.org (electrical hazards series, part 3)",
+   "https://www.tpub.com/ceb/40.htm",
+   "https://www.hubbell.com (crossarm braces)",
+   "https://en.wikipedia.org/wiki/Utility_pole"
+  ],
+  "period": {
+   "introduced": "before 1956",
+   "source": "https://patents.google.com/patent/US1184963A/en (US patent 1,184,963, insulator pin, granted 1916-05-30); https://en.wikipedia.org/wiki/Utility_pole",
+   "note": "Wood poles with crossarms and pin insulators were common long before 1955, the year chosen for this pole; the insulator pin is in a patent of 1916."
+  }
+ },
+ "brand": {
+  "lookup": [
+   "library.py brand utility pole"
+  ],
+  "result": "Rhombus, which does not fit a power company",
+  "chosen": "ULTOR",
+  "file": null,
+  "texture": null,
+  "shown": "ULTOR POWER in plain letters on a small plate"
+ },
+ "dimensions": [
+  {
+   "what": "pole",
+   "mm": [
+    500,
+    17000
+   ],
+   "from": "original mesh, same width from foot to top"
+  },
+  {
+   "what": "remake taper, foot and top",
+   "mm": [
+    500,
+    380
+   ],
+   "from": "estimate: real poles taper about 100 to 130 over this height; top stays thick for the arms"
+  },
+  {
+   "what": "upper arm",
+   "mm": [
+    5000,
+    187,
+    375
+   ],
+   "from": "original mesh, up 16250 to 16625"
+  },
+  {
+   "what": "lower arm",
+   "mm": [
+    4000,
+    187,
+    375
+   ],
+   "from": "original mesh, up 15250 to 15625"
+  },
+  {
+   "what": "pin places from the middle",
+   "mm": [
+    1000,
+    1750
+   ],
+   "from": "original mesh, both sides of both arms"
+  },
+  {
+   "what": "pin with insulator",
+   "mm": [
+    162,
+    141,
+    500
+   ],
+   "from": "original mesh, 125 of it beside the arm"
+  },
+  {
+   "what": "collar",
+   "mm": [
+    1000,
+    1125,
+    1000
+   ],
+   "from": "original mesh, 125 above and 875 below ground"
+  },
+  {
+   "what": "riser guard C and B",
+   "mm": [
+    13960,
+    15500
+   ],
+   "from": "original meshes, 144 by 125"
+  },
+  {
+   "what": "standoff heights",
+   "mm": [
+    5000,
+    9000,
+    13000
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "bracket heights C and B",
+   "mm": [
+    13380,
+    14375
+   ],
+   "from": "original meshes, lower edge, 164 by 312 by 375"
+  },
+  {
+   "what": "steel side arm B",
+   "mm": [
+    2195,
+    282,
+    375
+   ],
+   "from": "original mesh, up 14125, x 180 to 2375"
+  },
+  {
+   "what": "side arm pins",
+   "mm": [
+    1000,
+    1750
+   ],
+   "from": "original mesh, 252 high"
+  }
+ ],
+ "views": {
+  "front": [
+   "g16-up-arms",
+   "g16-up-deadend",
+   "g16-up-route"
+  ],
+  "back": [
+   "g16-up-secondary",
+   "g16-up-arm"
+  ],
+  "side": [
+   "g16-up-gains",
+   "g16-up-sf",
+   "g16-up-arms"
+  ],
+  "top": {
+   "none": "The found pole photos were taken from the road below, none shows the arm tops or the pole top from above.",
+   "tried": [
+    "Commons category: Utility poles in the United States",
+    "web search: utility pole hardware crossarm brace pin insulator through bolt pole step ground wire",
+    "Commons category: Pole-mounted transformers",
+    "web search: tapered steel light pole curved davit arm anchor base plate hand hole"
+   ],
+   "instead": "Pole top cut with a slope of 10 degrees, deep drying cracks to the middle, bird dirt; arms 187 deep with rounded upper edges and the pin row in their middle."
+  },
+  "underside": [
+   "g16-up-34",
+   "g16-up-arms",
+   "g16-up-cut"
+  ]
+ },
+ "parts": [
+  {
+   "id": "pole",
+   "shape": "Round trunk with a slight natural bend of 60, taper from 500 to 380, long drying cracks 4 to 14 wide, bolt holes and knots.",
+   "size_mm": [
+    500,
+    500,
+    17000
+   ],
+   "joins": "stands in the collar and carries all arms",
+   "photos": [
+    "g16-up-nails",
+    "g16-up-tags",
+    "g16-up-brand",
+    "g16-up-arms"
+   ],
+   "material": "Weathered pole wood",
+   "details": [
+    "spiral grain",
+    "cracks longer at the sun side",
+    "climbing spur cuts from 2000 up",
+    "old staples",
+    "tar drops below 3000"
+   ]
+  },
+  {
+   "id": "pole-top",
+   "shape": "Sloped saw cut with ring pattern and a star of cracks, covered by a small sheet cap on every third pole.",
+   "size_mm": [
+    380,
+    380,
+    120
+   ],
+   "joins": "end of the pole above the upper arm",
+   "photos": [
+    "g16-up-cut",
+    "g16-up-deadend"
+   ],
+   "material": "Weathered pole wood",
+   "details": [
+    "grey soft wood",
+    "bird dirt",
+    "cap nailed with four nails"
+   ]
+  },
+  {
+   "id": "upper-arm",
+   "shape": "Sawn beam 5000 long, upper edges beveled by 15, ends cut square and cracked; the original height of 375 is kept.",
+   "size_mm": [
+    5000,
+    187,
+    375
+   ],
+   "joins": "sits in a flat notch of the pole, one through bolt and two braces",
+   "photos": [
+    "g16-up-pin",
+    "g16-up-arm",
+    "g16-up-arms"
+   ],
+   "material": "Split arm wood",
+   "details": [
+    "end cracks 200 deep",
+    "lichen on top",
+    "bow of 25 down at both ends"
+   ]
+  },
+  {
+   "id": "lower-arm",
+   "shape": "Second beam of the same section, on the same side in version C and on the other side in version B.",
+   "size_mm": [
+    4000,
+    187,
+    375
+   ],
+   "joins": "notch, through bolt and two braces",
+   "photos": [
+    "g16-up-post",
+    "g16-up-secondary",
+    "g16-up-arms"
+   ],
+   "material": "Split arm wood",
+   "details": [
+    "one replaced arm browner than the pole",
+    "bolt square sunk 5"
+   ]
+  },
+  {
+   "id": "arm-braces",
+   "shape": "Flat strap 38 by 6 with rounded drilled ends, going from the arm at 600 from the middle down to the pole.",
+   "size_mm": [
+    1050,
+    8,
+    38
+   ],
+   "joins": "two per arm, joined at the pole by one lag screw",
+   "photos": [
+    "g16-up-arm",
+    "g16-up-secondary",
+    "g16-up-hardware"
+   ],
+   "material": "Rusty line steel",
+   "details": [
+    "one bent",
+    "rust run on the pole",
+    "zinc left in the drilled ends"
+   ],
+   "count": 4
+  },
+  {
+   "id": "pins",
+   "shape": "Forged side pin: a flat foot 60 wide and 250 high lies on the arm face, bends out 70 and turns up to a round pin of 25 with a wide shoulder and a threaded lead head.",
+   "size_mm": [
+    60,
+    95,
+    430
+   ],
+   "joins": "two bolts each through the arm at 1000 and 1750 from the middle, on the outer face as in the original",
+   "photos": [
+    "g16-up-pin",
+    "g16-up-hardware"
+   ],
+   "material": "Rusty line steel",
+   "details": [
+    "lean of up to 5 degrees",
+    "rust run on the arm face"
+   ],
+   "count": 8
+  },
+  {
+   "id": "insulators",
+   "shape": "Porcelain body with two skirts, side groove for the tie wire and a top groove for the line.",
+   "size_mm": [
+    162,
+    162,
+    200
+   ],
+   "joins": "screwed on the pin head; line lies in the top groove",
+   "photos": [
+    "g16-up-pin",
+    "g16-up-labelled",
+    "g16-up-arms",
+    "g16-up-post"
+   ],
+   "material": "Brown insulator glaze",
+   "details": [
+    "one skirt broken",
+    "glaze shine",
+    "white bird marks"
+   ],
+   "count": 8
+  },
+  {
+   "id": "tie-wires",
+   "shape": "Soft wire wound twice round the neck and four times along the line on both sides.",
+   "size_mm": [
+    190,
+    190,
+    24
+   ],
+   "joins": "holds the power line, whose end point stays where the game has it",
+   "photos": [
+    "g16-up-pin",
+    "g16-up-labelled"
+   ],
+   "material": "Rusty line steel",
+   "details": [
+    "ends stick out 30",
+    "green-grey skin"
+   ],
+   "count": 8
+  },
+  {
+   "id": "riser-guard",
+   "shape": "Half round steel cover in lengths of 3000 that overlap 60, flanges with holes, open at the top where three cables leave in a loop.",
+   "size_mm": [
+    144,
+    125,
+    13960
+   ],
+   "joins": "stands on three standoffs beside the pole; its foot goes into the collar",
+   "photos": [
+    "g16-up-gains",
+    "g16-up-secondary",
+    "g16-up-34"
+   ],
+   "material": "Rusty line steel",
+   "details": [
+    "dent at 700",
+    "joint steps",
+    "rust line at the flanges",
+    "version B 15500 long"
+   ]
+  },
+  {
+   "id": "standoffs",
+   "shape": "Cast block with a rounded back that follows the pole and a groove for the guard, held by a steel band.",
+   "size_mm": [
+    188,
+    221,
+    125
+   ],
+   "joins": "at 5000, 9000 and 13000",
+   "photos": [
+    "g16-up-gains",
+    "g16-up-34"
+   ],
+   "material": "Grey standoff concrete",
+   "details": [
+    "band rusty",
+    "corner chipped",
+    "rust drip on the pole"
+   ],
+   "count": 3
+  },
+  {
+   "id": "hanger-brackets",
+   "shape": "Channel bracket 312 wide with two hook slots and gusset sides; version C has one on both sides, version B one on the left.",
+   "size_mm": [
+    164,
+    312,
+    375
+   ],
+   "joins": "two through bolts in the pole; the transformer hooks in here",
+   "photos": [
+    "g16-tr-hanger",
+    "g16-up-arm",
+    "g16-tr-back"
+   ],
+   "material": "Rusty line steel",
+   "details": [
+    "empty slots worn bright",
+    "rust runs 800 long"
+   ],
+   "count": 2
+  },
+  {
+   "id": "steel-side-arm",
+   "shape": "Version B only: angle steel arm 2195 long with a sloped strut and two pins, tip slightly lifted.",
+   "size_mm": [
+    2195,
+    282,
+    375
+   ],
+   "joins": "plate with two through bolts at 14125",
+   "photos": [
+    "g16-up-gains",
+    "g16-up-hardware",
+    "g16-up-secondary"
+   ],
+   "material": "Rusty line steel",
+   "details": [
+    "strut bolt loose",
+    "two small insulators of 130",
+    "paint remains"
+   ]
+  },
+  {
+   "id": "ground-wire",
+   "shape": "Bare copper wire stapled down the pole, covered by a wood molding on the lowest 2400.",
+   "size_mm": [
+    8,
+    8,
+    16000
+   ],
+   "joins": "from the arm bolts to the collar",
+   "photos": [
+    "g16-up-nails",
+    "g16-up-tags",
+    "g16-up-brand"
+   ],
+   "material": "Green copper wire",
+   "details": [
+    "loops between staples",
+    "molding cracked"
+   ]
+  },
+  {
+   "id": "tags",
+   "shape": "Yellow and bare metal number plates, a round date nail and a burned brand mark.",
+   "size_mm": [
+    70,
+    2,
+    120
+   ],
+   "joins": "nailed at 1600 to 2000 on the road side",
+   "photos": [
+    "g16-up-tags",
+    "g16-up-cut",
+    "g16-up-brand",
+    "g16-up-nails"
+   ],
+   "material": "Pole tag metal",
+   "details": [
+    "one plate bent",
+    "staples around"
+   ],
+   "count": 3
+  },
+  {
+   "id": "collar",
+   "shape": "Round concrete sleeve with a wall of 120, filled with grey gravel up to 30 below its rim, wider at the guard side.",
+   "size_mm": [
+    1000,
+    1125,
+    1000
+   ],
+   "joins": "125 above the ground, pole in the middle",
+   "photos": [
+    "g16-lb-crack",
+    "g16-up-nails"
+   ],
+   "material": "Yard cement ring",
+   "details": [
+    "rim chips",
+    "weeds",
+    "tar ring on the pole at gravel height"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "through-bolts",
+   "type": "square head machine bolt 5/8 by 22",
+   "head": "square head 24 across",
+   "drive": "square nut 27 with curved washer 76 square",
+   "finish": "rusty zinc",
+   "size_mm": [
+    76,
+    76,
+    560
+   ],
+   "count": 6,
+   "where": "two arms, brackets and side arm",
+   "photos": [
+    "g16-up-post",
+    "g16-up-arm",
+    "g16-up-hardware"
+   ]
+  },
+  {
+   "id": "lag-screws",
+   "type": "lag screw 1/2 by 4",
+   "head": "square head 19 across",
+   "drive": "square",
+   "finish": "rusty",
+   "size_mm": [
+    19,
+    19,
+    100
+   ],
+   "count": 4,
+   "where": "lower ends of the braces, standoff bands",
+   "photos": [
+    "g16-up-hardware",
+    "g16-up-arm"
+   ]
+  },
+  {
+   "id": "staples",
+   "type": "fence staple",
+   "head": "flat crown 14 wide",
+   "drive": "driven",
+   "finish": "rusty or copper",
+   "size_mm": [
+    14,
+    4,
+    40
+   ],
+   "count": 40,
+   "where": "ground wire every 400",
+   "photos": [
+    "g16-up-nails",
+    "g16-up-tags"
+   ]
+  },
+  {
+   "id": "tag-nails",
+   "type": "round nail 3",
+   "head": "flat head 7 across",
+   "drive": "driven",
+   "finish": "aluminum and rust",
+   "size_mm": [
+    7,
+    7,
+    40
+   ],
+   "count": 10,
+   "where": "number plates and date nail",
+   "photos": [
+    "g16-up-tags",
+    "g16-up-nails"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "pole-number",
+   "text": "U 3107",
+   "source": "own number, last two digits count 01 to 33 over the poles",
+   "size_mm": [
+    70,
+    120
+   ],
+   "place": "road side, 1800 high",
+   "sits": "pressed digits on a yellow metal plate"
+  },
+  {
+   "id": "brand-burn",
+   "text": "SP 55-3",
+   "source": "way of marking shown in photo g16-up-brand: wood type and length class",
+   "size_mm": [
+    90,
+    110
+   ],
+   "place": "road side, 1500 high",
+   "sits": "burned 2 into the wood"
+  },
+  {
+   "id": "owner-plate",
+   "text": "ULTOR POWER",
+   "source": "plain brand name; library lookup \"utility pole\" gives only Rhombus, a gang name that does not fit",
+   "size_mm": [
+    110,
+    30
+   ],
+   "place": "below the number plate",
+   "sits": "flat printed plate"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Weathered pole wood",
+   "scan": [
+    "Bark007",
+    "Wood049",
+    "Planks021",
+    "wood_peeling_paint_weathered"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.29,
+    0.28,
+    0.23
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "cracks",
+     "where": "sun side",
+     "how": "black lines with grey lips"
+    },
+    {
+     "what": "tar",
+     "where": "lowest 3000",
+     "how": "dark brown shine"
+    },
+    {
+     "what": "spur cuts",
+     "where": "2000 to 14000",
+     "how": "small pale slits"
+    },
+    {
+     "what": "rust runs",
+     "where": "below steel parts",
+     "how": "black-brown stains"
+    }
+   ],
+   "uv": "pole unrolled in six lengths of 2900 at 0.6 px per mm, mirrored for half of the copies; lowest 2900 at 1.2 px per mm"
+  },
+  {
+   "name": "Split arm wood",
+   "scan": [
+    "Wood049",
+    "wooden_rough_planks"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.34,
+    0.32,
+    0.27
+   ],
+   "roughness": [
+    0.78,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "end cracks",
+     "where": "last 300",
+     "how": "dark splits"
+    },
+    {
+     "what": "lichen",
+     "where": "top edge",
+     "how": "grey-green crust"
+    },
+    {
+     "what": "water stain",
+     "where": "below bolts",
+     "how": "black"
+    }
+   ],
+   "uv": "each beam as four strips at 0.8 px per mm"
+  },
+  {
+   "name": "Rusty line steel",
+   "scan": [
+    "Rust004",
+    "rusty_metal_03",
+    "Metal053C"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.36,
+    0.24,
+    0.15
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "all steel",
+     "how": "orange-brown with blue-grey zinc rests as in the texture"
+    },
+    {
+     "what": "polish",
+     "where": "hook slots",
+     "how": "dark bright steel"
+    },
+    {
+     "what": "scale",
+     "where": "guard foot",
+     "how": "flakes"
+    }
+   ],
+   "uv": "strips at 0.8 px per mm"
+  },
+  {
+   "name": "Brown insulator glaze",
+   "scan": [
+    "Porcelain002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.2,
+    0.09,
+    0.05
+   ],
+   "roughness": [
+    0.06,
+    0.25
+   ],
+   "wear": [
+    {
+     "what": "broken skirt",
+     "where": "one in eight",
+     "how": "raw cream edge"
+    },
+    {
+     "what": "dust",
+     "where": "top groove",
+     "how": "grey"
+    },
+    {
+     "what": "bird marks",
+     "where": "top",
+     "how": "white"
+    }
+   ],
+   "uv": "turned body as a strip at 2 px per mm"
+  },
+  {
+   "name": "Grey standoff concrete",
+   "scan": [
+    "Concrete034"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.44,
+    0.43,
+    0.4
+   ],
+   "roughness": [
+    0.85,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "band edge",
+     "how": "brown"
+    },
+    {
+     "what": "chips",
+     "where": "corners",
+     "how": "light"
+    },
+    {
+     "what": "soot",
+     "where": "lower side",
+     "how": "dark"
+    }
+   ],
+   "uv": "box projection at 1 px per mm"
+  },
+  {
+   "name": "Green copper wire",
+   "scan": [
+    "Metal034",
+    "Metal009"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.23,
+    0.33,
+    0.27
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "patina",
+     "where": "exposed side",
+     "how": "green"
+    },
+    {
+     "what": "dark skin",
+     "where": "under staples",
+     "how": "brown"
+    },
+    {
+     "what": "rubbed copper",
+     "where": "two places",
+     "how": "reddish"
+    }
+   ],
+   "uv": "strip along the wire at 2 px per mm"
+  },
+  {
+   "name": "Pole tag metal",
+   "scan": [
+    "PaintedMetal007",
+    "Metal049A"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.62,
+    0.47,
+    0.12
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "fading",
+     "where": "yellow plate",
+     "how": "pale"
+    },
+    {
+     "what": "rust",
+     "where": "nail holes",
+     "how": "brown"
+    },
+    {
+     "what": "scratches",
+     "where": "digits",
+     "how": "metal shows"
+    }
+   ],
+   "uv": "planar at 3 px per mm"
+  },
+  {
+   "name": "Yard cement ring",
+   "scan": [
+    "Concrete047A",
+    "Gravel022",
+    "Moss001"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.42,
+    0.41,
+    0.38
+   ],
+   "roughness": [
+    0.85,
+    0.97
+   ],
+   "wear": [
+    {
+     "what": "moss",
+     "where": "shaded rim",
+     "how": "green"
+    },
+    {
+     "what": "chips",
+     "where": "rim",
+     "how": "light"
+    },
+    {
+     "what": "tar",
+     "where": "gravel next to the pole",
+     "how": "black stones"
+    }
+   ],
+   "uv": "ring wall unrolled, gravel planar at 1 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Weathered pole wood",
+   "Split arm wood",
+   "Rusty line steel"
+  ],
+  "labels and print": [
+   "tags"
+  ],
+  "seams and panel gaps": [
+   "riser-guard"
+  ],
+  "vents and grilles": {
+   "absent": "open structure without housings"
+  },
+  "hinges and latches": {
+   "absent": "nothing turns"
+  },
+  "feet and casters": [
+   "collar"
+  ],
+  "cables and strain relief": [
+   "riser-guard",
+   "ground-wire",
+   "tie-wires"
+  ],
+  "welds": [
+   "hanger-brackets",
+   "steel-side-arm"
+  ],
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "hanger-brackets",
+   "standoffs"
+  ],
+  "underside": [
+   "upper-arm",
+   "lower-arm",
+   "insulators",
+   "collar"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 13500,
+   "keeps": "version C 12400, version B 13500: pole 24 sides with modeled large cracks near the ground, insulators, braces, bolts"
+  },
+  {
+   "triangles": 4300,
+   "keeps": "pole 14 sides, insulators 10 sides, bolts and staples in the shading"
+  },
+  {
+   "triangles": 950,
+   "keeps": "pole 8 sides, insulators as cones, guard as half box"
+  },
+  {
+   "triangles": 170,
+   "keeps": "pole 5 sides, two beams, eight small blocks"
+  }
+ ],
+ "steps": [
+  "Load 2241 and 2304 as guides; mark each pin top as a fixed point for the power lines.",
+  "Shape the pole with taper and small bend, but keep its middle line inside the original at arm height.",
+  "Cut notches, set both arms, braces and through bolts; for version B put the lower arm on the other side.",
+  "Place pins, insulators and tie wires so that the line groove lies on the old pin top.",
+  "Run guard, standoffs, cable loop and ground wire down the pole.",
+  "Add the brackets: two for version C, one on the left side and the steel arm for version B.",
+  "Make collar and gravel and sink them 875 into the ground.",
+  "Hang the plan object pole-transformer on 2304, 2309 and 2313 and check the hook slots.",
+  "Bake cracks, paint tar from below and rust runs under steel, then the tags with one number per pole.",
+  "Reduce to four levels and compare versions B and C with the originals against the sky."
+ ],
+ "proof": [
+  "Version C whole beside the original",
+  "Version B whole with side arm and transformer",
+  "Arm middle with bolt, braces and notch",
+  "Insulator with tie wire at 400 mm",
+  "Foot with collar, tags and guard",
+  "Pole row with power lines from the road"
+ ],
+ "reuse": [
+  "hanger bracket fits the hooks of pole-transformer"
+ ],
+ "decisions": [
+  {
+   "question": "Keep 500 for the pole foot?",
+   "chosen": "Yes, with a taper to 380",
+   "why": "A real pole of this length is 330 to 420 at the ground; the original looks massive and carries wide arms."
+  },
+  {
+   "question": "Do the insulator tops move?",
+   "chosen": "No, they stay fixed",
+   "why": "Power lines are separate objects and end at the old pin tops."
+  },
+  {
+   "question": "Why standoffs of concrete?",
+   "chosen": "Kept as cast blocks",
+   "why": "The original gives them the concrete texture and photos only show steel ones; the original wins."
+  },
+  {
+   "question": "Do pins go through the arm?",
+   "chosen": "No, they are bolted to its outer face",
+   "why": "The original pins stand 70 in front of the arm and the power lines end exactly there; pins through the beam would miss the lines."
+  },
+  {
+   "question": "Are versions A or others missing?",
+   "chosen": "Only B and C are placed",
+   "why": "The object list of both areas has no other power pole."
+  },
+  {
+   "question": "Is the guard pipe closed?",
+   "chosen": "Half round and open to the pole",
+   "why": "The mesh shows a flat back side and riser covers are made this way."
+  }
+ ],
+ "placements": [
+  {
+   "piece": "PI140_3utilityPoleC",
+   "area": "sr2_chunk140",
+   "object": 2241,
+   "at_m": [
+    1530.7,
+    4.5,
+    -1073.58
+   ],
+   "yaw_deg": -9.5
+  },
+  {
+   "piece": "PI140_3utilityPoleC",
+   "area": "sr2_chunk140",
+   "object": 2242,
+   "at_m": [
+    1537.57,
+    9.46,
+    -1092.78
+   ],
+   "yaw_deg": -10.5
+  },
+  {
+   "piece": "PI140_3utilityPoleC",
+   "area": "sr2_chunk140",
+   "object": 2302,
+   "at_m": [
+    1516.3,
+    -1.12,
+    -1053.46
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI140_3utilityPoleB",
+   "area": "sr2_chunk140",
+   "object": 2304,
+   "at_m": [
+    1525.85,
+    -0.94,
+    -1025.61
+   ],
+   "yaw_deg": -8.3
+  },
+  {
+   "piece": "PI140_3utilityPoleB",
+   "area": "sr2_chunk140",
+   "object": 2309,
+   "at_m": [
+    1511.76,
+    -1.06,
+    -1003.85
+   ],
+   "yaw_deg": 8.7
+  },
+  {
+   "piece": "PI140_3utilityPoleB",
+   "area": "sr2_chunk140",
+   "object": 2313,
+   "at_m": [
+    1488.3,
+    -0.9,
+    -978.9
+   ],
+   "yaw_deg": -3.8
+  },
+  {
+   "piece": "PI140_3utilityPoleC",
+   "area": "sr2_chunk140",
+   "object": 2318,
+   "at_m": [
+    1493.02,
+    -0.97,
+    -944.47
+   ],
+   "yaw_deg": 177.3
+  },
+  {
+   "piece": "PI140_3utilityPoleC",
+   "area": "sr2_chunk140",
+   "object": 2320,
+   "at_m": [
+    1483.16,
+    -1.25,
+    -930.55
+   ],
+   "yaw_deg": -7.2
+  },
+  {
+   "piece": "PI140_2utilityPoleC",
+   "area": "sr2_chunk140",
+   "object": 2323,
+   "at_m": [
+    1503.07,
+    3.24,
+    -906.93
+   ],
+   "yaw_deg": 45.3
+  },
+  {
+   "piece": "PI140_2utilityPoleC",
+   "area": "sr2_chunk140",
+   "object": 2324,
+   "at_m": [
+    1518.18,
+    7.33,
+    -886.8
+   ],
+   "yaw_deg": 28.7
+  },
+  {
+   "piece": "PI140_2utilityPoleC",
+   "area": "sr2_chunk140",
+   "object": 2327,
+   "at_m": [
+    1530.38,
+    12.46,
+    -869.02
+   ],
+   "yaw_deg": 47.0
+  },
+  {
+   "piece": "PI140_2utilityPoleB",
+   "area": "sr2_chunk140",
+   "object": 2329,
+   "at_m": [
+    1544.64,
+    15.7,
+    -864.26
+   ],
+   "yaw_deg": 90.3
+  },
+  {
+   "piece": "PI140_2utilityPoleB",
+   "area": "sr2_chunk140",
+   "object": 2331,
+   "at_m": [
+    1560.64,
+    22.38,
+    -869.33
+   ],
+   "yaw_deg": 135.7
+  },
+  {
+   "piece": "PI140_2utilityPoleC",
+   "area": "sr2_chunk140",
+   "object": 2335,
+   "at_m": [
+    1569.41,
+    23.61,
+    -887.78
+   ],
+   "yaw_deg": -65.7
+  },
+  {
+   "piece": "PI140_2utilityPoleC",
+   "area": "sr2_chunk140",
+   "object": 2336,
+   "at_m": [
+    1549.74,
+    22.84,
+    -893.13
+   ],
+   "yaw_deg": 27.8
+  },
+  {
+   "piece": "PI140_1utilityPoleB",
+   "area": "sr2_chunk140",
+   "object": 2342,
+   "at_m": [
+    1554.34,
+    25.2,
+    -917.02
+   ],
+   "yaw_deg": 164.4
+  },
+  {
+   "piece": "PI140_1utilityPoleB",
+   "area": "sr2_chunk140",
+   "object": 2343,
+   "at_m": [
+    1563.59,
+    26.23,
+    -980.85
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI140_4utilityPoleC",
+   "area": "sr2_chunk140",
+   "object": 2350,
+   "at_m": [
+    1577.02,
+    24.81,
+    -1000.05
+   ],
+   "yaw_deg": -176.5
+  },
+  {
+   "piece": "PI140_4utilityPoleB",
+   "area": "sr2_chunk140",
+   "object": 2357,
+   "at_m": [
+    1572.26,
+    24.7,
+    -1015.5
+   ],
+   "yaw_deg": 16.0
+  },
+  {
+   "piece": "PI140_4utilityPoleC",
+   "area": "sr2_chunk140",
+   "object": 2363,
+   "at_m": [
+    1576.55,
+    23.47,
+    -1038.48
+   ],
+   "yaw_deg": -22.5
+  },
+  {
+   "piece": "PI140_4utilityPoleB",
+   "area": "sr2_chunk140",
+   "object": 2443,
+   "at_m": [
+    1577.68,
+    13.13,
+    -1103.98
+   ],
+   "yaw_deg": 58.5
+  },
+  {
+   "piece": "PI140_4utilityPoleC",
+   "area": "sr2_chunk140",
+   "object": 2444,
+   "at_m": [
+    1587.74,
+    15.0,
+    -1092.35
+   ],
+   "yaw_deg": -159.5
+  },
+  {
+   "piece": "PI140_4utilityPoleB",
+   "area": "sr2_chunk140",
+   "object": 2445,
+   "at_m": [
+    1589.27,
+    18.19,
+    -1072.01
+   ],
+   "yaw_deg": -13.5
+  },
+  {
+   "piece": "PI140_4utilityPoleC",
+   "area": "sr2_chunk140",
+   "object": 2446,
+   "at_m": [
+    1583.66,
+    21.79,
+    -1054.82
+   ],
+   "yaw_deg": 155.7
+  },
+  {
+   "piece": "PI151_12utilityPoleB",
+   "area": "sr2_chunk151",
+   "object": 1254,
+   "at_m": [
+    1549.92,
+    15.35,
+    -1212.61
+   ],
+   "yaw_deg": -40.4
+  },
+  {
+   "piece": "PI151_12utilityPoleB",
+   "area": "sr2_chunk151",
+   "object": 1306,
+   "at_m": [
+    1537.26,
+    16.51,
+    -1168.19
+   ],
+   "yaw_deg": 30.2
+  },
+  {
+   "piece": "PI151_12utilityPoleB",
+   "area": "sr2_chunk151",
+   "object": 1307,
+   "at_m": [
+    1559.67,
+    10.94,
+    -1244.74
+   ],
+   "yaw_deg": 4.4
+  },
+  {
+   "piece": "PI151_12utilityPoleC",
+   "area": "sr2_chunk151",
+   "object": 1309,
+   "at_m": [
+    1559.05,
+    13.52,
+    -1225.38
+   ],
+   "yaw_deg": 170.6
+  },
+  {
+   "piece": "PI151_12utilityPoleC",
+   "area": "sr2_chunk151",
+   "object": 1310,
+   "at_m": [
+    1537.4,
+    16.31,
+    -1201.81
+   ],
+   "yaw_deg": 140.1
+  },
+  {
+   "piece": "PI151_12utilityPoleC",
+   "area": "sr2_chunk151",
+   "object": 1311,
+   "at_m": [
+    1533.1,
+    16.35,
+    -1186.53
+   ],
+   "yaw_deg": 174.6
+  },
+  {
+   "piece": "PI151_12utilityPoleC",
+   "area": "sr2_chunk151",
+   "object": 1312,
+   "at_m": [
+    1545.61,
+    15.68,
+    -1143.48
+   ],
+   "yaw_deg": -172.7
+  },
+  {
+   "piece": "PI151_12utilityPoleC",
+   "area": "sr2_chunk151",
+   "object": 1313,
+   "at_m": [
+    1542.58,
+    13.32,
+    -1120.73
+   ],
+   "yaw_deg": -151.5
+  },
+  {
+   "piece": "PI151_4utilityPoleC",
+   "area": "sr2_chunk151",
+   "object": 1350,
+   "at_m": [
+    1563.32,
+    11.66,
+    -1108.38
+   ],
+   "yaw_deg": -96.0
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g16-up-arms": {
+   "object": "utility pole",
+   "source": "https://commons.wikimedia.org/wiki/File:Utility_pole_1637574.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-deadend": {
+   "object": "utility pole",
+   "source": "https://commons.wikimedia.org/wiki/File:Dead-end_pole.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-route": {
+   "object": "utility pole",
+   "source": "https://en.wikipedia.org/wiki/Utility_pole",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-secondary": {
+   "object": "utility pole",
+   "source": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-arm": {
+   "object": "utility pole",
+   "source": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-gains": {
+   "object": "utility pole",
+   "source": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-sf": {
+   "object": "utility pole",
+   "source": "https://en.wikipedia.org/wiki/Utility_pole",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-34": {
+   "object": "utility pole",
+   "source": "https://commons.wikimedia.org/wiki/File:Endmast_Masttrafo.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-cut": {
+   "object": "utility pole",
+   "source": "https://en.wikipedia.org/wiki/Utility_pole",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-nails": {
+   "object": "utility pole",
+   "source": "https://commons.wikimedia.org/wiki/File:Pole-and-Nails-4756.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-tags": {
+   "object": "utility pole",
+   "source": "https://en.wikipedia.org/wiki/Utility_pole",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-brand": {
+   "object": "utility pole",
+   "source": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-pin": {
+   "object": "utility pole",
+   "source": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-post": {
+   "object": "utility pole",
+   "source": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-hardware": {
+   "object": "utility pole",
+   "source": "https://www.tpub.com/ceb/40.htm",
+   "license": "unstated, reference use only"
+  },
+  "g16-up-labelled": {
+   "object": "utility pole",
+   "source": "https://en.wikipedia.org/wiki/Utility_pole",
+   "license": "unstated, reference use only"
+  },
+  "g16-tr-hanger": {
+   "object": "pole transformer",
+   "source": "https://maddox.com/products-and-services/polemount",
+   "license": "unstated, reference use only"
+  },
+  "g16-tr-back": {
+   "object": "pole transformer",
+   "source": "https://maddox.com/products-and-services/polemount",
+   "license": "unstated, reference use only"
+  },
+  "g16-lb-crack": {
+   "object": "street lamp post",
+   "source": "https://www.ledlightingsupply.com/blog/the-complete-guide-to-light-pole-maintenance",
+   "license": "unstated, reference use only"
+  }
+ }
+}

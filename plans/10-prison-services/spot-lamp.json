@@ -1,0 +1,794 @@
+{
+ "object": "Guard booth searchlight on a yoke",
+ "slug": "spot-lamp",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   685,
+   571,
+   700
+  ],
+  "features": [
+   "long round can 520 long with a larger front ring 571 across and 160 deep",
+   "domed back with a ring of holes",
+   "fork yoke 504 wide with arms tapering toward the top",
+   "two stacked round base discs, 275 and 115 across",
+   "grey metal, pale reflector picture behind the front"
+  ],
+  "places": [
+   "bases 701 702 709 in sr2_intsrmisprison, heads 483 484 in sr2_intsrmisprison02, on the roof edge of the glazed guard booth near 1645.8, 43.3, -1085.5; light bank 710 stands on base 709"
+  ],
+  "frame": "x along the beam, y across the yoke, z up; origin at the lower base face"
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, only the game meshes",
+   "head and yoke do not touch, no glass, pivot, cable or lamp inside"
+  ],
+  "keep": [
+   "can and ring outline, yoke shape, two base discs, hole ring on the back"
+  ]
+ },
+ "counterpart": {
+  "variant": "US 18 in marine and prison type incandescent searchlight, 1000 watt, drum body with deep front ring, trunnion yoke and pedestal disc, 1940s to 1960s",
+  "why": "The photographed searchlights have the same deep ring, straight fork with side clamps, round base and bolted back. A front of 571 with a lens opening of 457 is the 18 in class.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Searchlights (photographed drum searchlights)",
+   "https://commons.wikimedia.org/wiki/File:Dunree_Fort_Search_Light_2014_09_12.jpg (bolted back and body rings)"
+  ],
+  "year": "about 1950",
+  "period": {
+   "introduced": "by 1928",
+   "source": "https://patents.google.com/patent/US1675720/en (US patent 1675720, Searchlight, granted 1928-07-03); https://patents.google.com/patent/US2281047/en (US patent 2281047, Control mechanism for searchlight, granted 1942-04-28)",
+   "note": "Sperry (1928) and Westinghouse (1942) searchlight patents show the drum body on trunnions in a yoke. The lamp is an incandescent bulb."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "head length and front width",
+   "mm": [
+    685,
+    571
+   ],
+   "from": "original mesh p02 483"
+  },
+  {
+   "what": "body across",
+   "mm": 480,
+   "from": "original mesh, 10-sided, 84 percent of the ring"
+  },
+  {
+   "what": "front ring depth",
+   "mm": 160,
+   "from": "original mesh"
+  },
+  {
+   "what": "glass across",
+   "mm": 457,
+   "from": "18 in class"
+  },
+  {
+   "what": "yoke",
+   "mm": [
+    78,
+    504,
+    402
+   ],
+   "from": "original mesh 701"
+  },
+  {
+   "what": "base discs",
+   "mm": [
+    275,
+    52
+   ],
+   "from": "original mesh 701, small one 115 by 44"
+  },
+  {
+   "what": "side pivot clearance",
+   "mm": 12,
+   "from": "504 inside yoke minus 480 body, half each side"
+  },
+  {
+   "what": "light bank",
+   "mm": [
+    552,
+    456,
+    1252
+   ],
+   "from": "original mesh 710"
+  },
+  {
+   "what": "lamp bulb",
+   "mm": [
+    178,
+    280
+   ],
+   "from": "1000 watt G56 class bulb 7 in across"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-sl-ship",
+   "g10-sl-ship2"
+  ],
+  "back": [
+   "g10-sl-back",
+   "g10-sl-old"
+  ],
+  "side": [
+   "g10-sl-ship",
+   "g10-sl-old2",
+   "g10-sl-stand"
+  ],
+  "top": [
+   "g10-sl-stand",
+   "g10-sl-ship"
+  ],
+  "underside": [
+   "g10-sl-old"
+  ]
+ },
+ "parts": [
+  {
+   "id": "drum",
+   "shape": "Rolled sheet drum 480 across and 440 long of 2 sheet, lap seam below, two pressed body rings, low vent hood 300 by 110 by 45 on top.",
+   "size_mm": [
+    440,
+    480,
+    525
+   ],
+   "joins": "riveted to front ring and back cover",
+   "photos": [
+    "g10-sl-stand",
+    "g10-sl-old2",
+    "g10-sl-back"
+   ],
+   "material": "Grey lamp paint",
+   "details": [
+    "lap seam rivets",
+    "vent slots under the hood",
+    "burnt paint above the bulb"
+   ]
+  },
+  {
+   "id": "front-ring",
+   "shape": "Spun ring 571 across and 160 deep with a 14 rolled front edge, inner step at 60 depth holding the glass.",
+   "size_mm": [
+    160,
+    571,
+    571
+   ],
+   "joins": "slides over the drum by 40, held by three clamps",
+   "photos": [
+    "g10-sl-ship",
+    "g10-sl-ship2"
+   ],
+   "material": "Grey lamp paint",
+   "details": [
+    "inside painted black",
+    "dent below",
+    "drip edge"
+   ]
+  },
+  {
+   "id": "front-glass",
+   "shape": "Clear flat glass 470 across and 5 thick with a black rubber seat and three clips.",
+   "size_mm": [
+    8,
+    470,
+    470
+   ],
+   "joins": "sits on the inner step 60 behind the front edge",
+   "photos": [
+    "g10-sl-ship",
+    "g10-sl-ship2",
+    "g10-sl-old2"
+   ],
+   "material": "Clear lamp glass",
+   "details": [
+    "dirt crescent at the bottom",
+    "two scratches",
+    "rubber 6 wide"
+   ]
+  },
+  {
+   "id": "ring-clamps",
+   "shape": "Three swing screws 10 across with round knurled heads 24 across, each in a cast ear 40 long with a slot, spaced 120 degrees round the ring.",
+   "size_mm": [
+    52,
+    24,
+    40
+   ],
+   "joins": "ears riveted to the ring, screws bite on the drum",
+   "photos": [
+    "g10-sl-ship",
+    "g10-sl-ship2"
+   ],
+   "material": "Worn cast metal",
+   "details": [
+    "ears worn bright",
+    "one screw at another angle"
+   ],
+   "count": 3
+  },
+  {
+   "id": "back-cover",
+   "shape": "Domed back 480 across and 95 deep with a flat middle 210 across, ring of twelve holes 22 across and eight bolts.",
+   "size_mm": [
+    95,
+    480,
+    480
+   ],
+   "joins": "bolted to the drum edge",
+   "photos": [
+    "g10-sl-back",
+    "g10-sl-old"
+   ],
+   "material": "Grey lamp paint",
+   "details": [
+    "hole edges rolled",
+    "lamp socket housing 90 across in the middle",
+    "cable gland"
+   ]
+  },
+  {
+   "id": "reflector",
+   "shape": "Bowl mirror 440 across and 150 deep, open 80 in the middle, silver face.",
+   "size_mm": [
+    150,
+    440,
+    440
+   ],
+   "joins": "three springs hold it inside the drum",
+   "photos": [
+    "g10-sl-ship2",
+    "g10-sl-stand"
+   ],
+   "material": "Mirror silver",
+   "details": [
+    "cloudy edge",
+    "small brown spots",
+    "light ring reflections"
+   ]
+  },
+  {
+   "id": "bulb",
+   "shape": "Round clear bulb 178 across with grid filament and a large screw base in a porcelain holder.",
+   "size_mm": [
+    280,
+    178,
+    178
+   ],
+   "joins": "screwed into the holder on the back cover axis",
+   "photos": [
+    "g10-sl-ship2"
+   ],
+   "material": "Clear lamp glass",
+   "details": [
+    "darkened top of the bulb",
+    "filament as eight short bars"
+   ]
+  },
+  {
+   "id": "yoke",
+   "shape": "Forged fork 504 wide and 402 high, flat arms 78 wide at the bend and 48 at the top, 10 thick, soft bend 120 radius, round pivot eyes.",
+   "size_mm": [
+    78,
+    504,
+    402
+   ],
+   "joins": "turns on the base pin, carries the drum on two pivots",
+   "photos": [
+    "g10-sl-ship2",
+    "g10-sl-old2",
+    "g10-sl-stand"
+   ],
+   "material": "Worn cast metal",
+   "details": [
+    "arm edges rounded 2",
+    "angle marks near one eye",
+    "rust below the eyes"
+   ]
+  },
+  {
+   "id": "pivot-knobs",
+   "shape": "Two pivots 32 across with washers; star knob 78 across on the left, hex nut on the right.",
+   "size_mm": [
+    60,
+    78,
+    78
+   ],
+   "joins": "through yoke eye into a riveted pad on the drum",
+   "photos": [
+    "g10-sl-ship",
+    "g10-sl-ship2"
+   ],
+   "material": "Worn cast metal",
+   "details": [
+    "six-lobe knob",
+    "friction washer",
+    "paint rubbed in a ring"
+   ],
+   "count": 2
+  },
+  {
+   "id": "light-bank",
+   "shape": "Second head for base 709: folded steel cabinet 1252 high, 552 deep and 456 wide with sloped upper and lower front, eight funnel cells in two columns and four rows, side rail 1027 long and 40 out.",
+   "size_mm": [
+    552,
+    456,
+    1252
+   ],
+   "joins": "two pivot pads take the same yoke; bolted through the eyes",
+   "photos": [
+    "g10-sl-cast",
+    "g10-sl-stand"
+   ],
+   "material": "Grey lamp paint",
+   "details": [
+    "eight pressed reflectors 210 square with a bulb stub 60 across",
+    "rail on two feet",
+    "lower two rows of the slope closed plate as in the original"
+   ]
+  },
+  {
+   "id": "base",
+   "shape": "Lower disc 275 across and 52 high with 6 edge radius and four bolt holes, upper turning disc 115 across and 44 high with a lock screw.",
+   "size_mm": [
+    275,
+    275,
+    96
+   ],
+   "joins": "bolted to the booth roof; upper disc turns on a pin",
+   "photos": [
+    "g10-sl-stand",
+    "g10-sl-old"
+   ],
+   "material": "Worn cast metal",
+   "details": [
+    "cast surface",
+    "bolt bosses",
+    "water ring",
+    "hand lock lever 60 long"
+   ]
+  },
+  {
+   "id": "cable",
+   "shape": "Rubber cable 14 across from the back gland in a loop of 160 to a hole in the base edge.",
+   "size_mm": [
+    300,
+    60,
+    420
+   ],
+   "joins": "gland on the back cover, grommet at the base",
+   "photos": [
+    "g10-sl-ship",
+    "g10-sl-old"
+   ],
+   "material": "Black rubber cable",
+   "details": [
+    "two ties on the yoke arm",
+    "dust",
+    "small cut"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "back-bolts",
+   "type": "hex bolt 5/16 in",
+   "head": "12.7 across flats, 6 high",
+   "drive": "hex",
+   "finish": "painted",
+   "size_mm": [
+    13,
+    15,
+    6
+   ],
+   "count": 8,
+   "where": "edge ring of the back cover",
+   "photos": [
+    "g10-sl-back"
+   ]
+  },
+  {
+   "id": "base-bolts",
+   "type": "hex bolt 1/2 in with washer",
+   "head": "19 across flats, washer 32",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    32,
+    32,
+    12
+   ],
+   "count": 4,
+   "where": "lower base disc on a 220 circle",
+   "photos": [
+    "g10-sl-old"
+   ]
+  },
+  {
+   "id": "body-rivets",
+   "type": "button head rivet 3/16 in",
+   "head": "8 across, 2.5 high",
+   "drive": "none",
+   "finish": "painted",
+   "size_mm": [
+    8,
+    8,
+    2.5
+   ],
+   "count": 20,
+   "where": "lap seam and vent hood",
+   "photos": [
+    "g10-sl-stand",
+    "g10-sl-back"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "head on yoke pivots",
+   "travel": "tilt 35 up to 50 down",
+   "gap_mm": "12 each side to the arms, 26 between drum and yoke bend"
+  },
+  {
+   "part": "yoke on base",
+   "travel": "turns 340 degrees round z, cable loop sets the limit",
+   "gap_mm": "1 between both discs"
+  }
+ ],
+ "glow": [
+  {
+   "part": "bulb",
+   "color": [
+    1.0,
+    0.9,
+    0.74
+   ],
+   "where": "filament and bulb, 3000 K, 18000 lumens; narrow beam of 9 degrees along the head axis with a soft outer cone of 40"
+  },
+  {
+   "part": "front-glass",
+   "color": [
+    1.0,
+    0.93,
+    0.8
+   ],
+   "where": "weak even shine on the glass from the lit reflector"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Grey lamp paint",
+   "scan": [
+    "PaintedMetal014",
+    "PaintedMetal011",
+    "Rust004",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.36,
+    0.39,
+    0.4
+   ],
+   "roughness": [
+    0.4,
+    0.68
+   ],
+   "wear": [
+    {
+     "what": "chips",
+     "where": "ring edge and clamps",
+     "how": "grey steel spots with thin rust border"
+    },
+    {
+     "what": "heat browning",
+     "where": "vent hood and drum top",
+     "how": "matt warm patch"
+    },
+    {
+     "what": "dust",
+     "where": "upper half",
+     "how": "soft grey layer"
+    },
+    {
+     "what": "rust streak",
+     "where": "below the lap seam",
+     "how": "thin brown run"
+    }
+   ],
+   "uv": "2 px per mm, drum as one strip",
+   "scan_use": "fine paint grain, chips under 5 percent"
+  },
+  {
+   "name": "Worn cast metal",
+   "scan": [
+    "Metal018",
+    "Metal009",
+    "Rust002",
+    "SurfaceImperfections014"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.33,
+    0.34,
+    0.34
+   ],
+   "roughness": [
+    0.42,
+    0.72
+   ],
+   "wear": [
+    {
+     "what": "rub ring",
+     "where": "around pivots and between discs",
+     "how": "bright smooth arcs"
+    },
+    {
+     "what": "rust",
+     "where": "bolt holes and arm bend",
+     "how": "orange-brown soft patches"
+    },
+    {
+     "what": "oil dirt",
+     "where": "turning disc",
+     "how": "dark fill at the edge"
+    }
+   ],
+   "uv": "2 px per mm, yoke and discs unwrapped apart",
+   "scan_use": "Metal018 for cast grain"
+  },
+  {
+   "name": "Mirror silver",
+   "scan": [
+    "Metal009",
+    "SurfaceImperfections013",
+    "Scratches005"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.85,
+    0.85,
+    0.83
+   ],
+   "roughness": [
+    0.04,
+    0.18
+   ],
+   "wear": [
+    {
+     "what": "cloud",
+     "where": "outer 40",
+     "how": "milky edge"
+    },
+    {
+     "what": "spots",
+     "where": "lower half",
+     "how": "brown dots under 2"
+    },
+    {
+     "what": "wipe marks",
+     "where": "middle",
+     "how": "fine arcs"
+    }
+   ],
+   "uv": "2 px per mm round island",
+   "scan_use": "almost smooth, grain only faint"
+  },
+  {
+   "name": "Clear lamp glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "Fingerprints008",
+    "Scratches003"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.95,
+    0.97,
+    0.96
+   ],
+   "roughness": [
+    0.03,
+    0.2
+   ],
+   "wear": [
+    {
+     "what": "dirt crescent",
+     "where": "lower edge",
+     "how": "brown-grey film"
+    },
+    {
+     "what": "finger marks",
+     "where": "near the clamps",
+     "how": "greasy prints"
+    },
+    {
+     "what": "scratches",
+     "where": "middle",
+     "how": "two long hairlines"
+    }
+   ],
+   "uv": "1.5 px per mm, front one flat island",
+   "scan_use": "maps used in roughness and opacity only"
+  },
+  {
+   "name": "Black rubber cable",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections014",
+    "Scratches003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "roughness": [
+    0.6,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "grey film"
+    },
+    {
+     "what": "cut",
+     "where": "loop",
+     "how": "pale slit 9 long"
+    },
+    {
+     "what": "paint specks",
+     "where": "near the gland",
+     "how": "grey dots"
+    }
+   ],
+   "uv": "2 px per mm along the cable",
+   "scan_use": "fine rubber grain"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey lamp paint",
+   "Worn cast metal",
+   "Mirror silver",
+   "Clear lamp glass",
+   "Black rubber cable"
+  ],
+  "labels and print": {
+   "absent": "no print in the original and none added"
+  },
+  "seams and panel gaps": [
+   "drum",
+   "front-ring"
+  ],
+  "vents and grilles": [
+   "drum",
+   "back-cover"
+  ],
+  "hinges and latches": [
+   "ring-clamps",
+   "pivot-knobs"
+  ],
+  "feet and casters": [
+   "base"
+  ],
+  "cables and strain relief": [
+   "cable"
+  ],
+  "welds": [
+   "drum"
+  ],
+  "screens and lights": [
+   "front-glass",
+   "bulb"
+  ],
+  "back": [
+   "back-cover"
+  ],
+  "underside": [
+   "base",
+   "drum"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 7800,
+   "keeps": "48-sided ring, real holes, reflector, bulb with filament, yoke, knobs, cable"
+  },
+  {
+   "triangles": 2900,
+   "keeps": "24 sides, holes baked, simple bulb"
+  },
+  {
+   "triangles": 850,
+   "keeps": "14 sides, no inside but lit disc behind glass"
+  },
+  {
+   "triangles": 200,
+   "keeps": "ten-sided can, flat yoke, lit front; the light bank uses 2600, 1000, 300 and 80 at the same levels"
+  }
+ ],
+ "steps": [
+  "Join base 701 and head 483 at their world places and read the head tilt.",
+  "Spin drum, ring, back cover and reflector on the head axis over the original outline, with round sections.",
+  "Cut the twelve back holes and the vent slots; add bolts and hood.",
+  "Fit glass, clips, bulb and holder; check the bulb filament sits at the mirror focus.",
+  "Shape the yoke from the original side view, then pivots, knob and pads with 12 clearance.",
+  "Build both base discs, pin, lock lever and bolts, then the cable loop.",
+  "Fold the light bank with eight funnel cells and the side rail over original 710 and set it on base 709.",
+  "Parent head to yoke and yoke to base with origins on the two axes.",
+  "Unwrap into one 2048 sheet, paint, bake; set glow, beam and glass shine.",
+  "Reduce to four levels and test a full sweep and tilt against the booth roof."
+ ],
+ "proof": [
+  "Three quarter front lit beside the joined original",
+  "Back with holes and socket housing",
+  "Side with yoke, pivot and tilt range",
+  "Glass, mirror and bulb with light off",
+  "Base discs and cable at 200",
+  "Light bank beside original 710",
+  "Night view with beam from the hall floor"
+ ],
+ "decisions": [
+  {
+   "question": "Two queue names, one object?",
+   "chosen": "Yes, head and base form one searchlight",
+   "why": "They stand at the same three places and the head width fits the yoke."
+  },
+  {
+   "question": "What stands on the third base 709?",
+   "chosen": "The eight-cell light bank 710",
+   "why": "Object 710 has the same place as base 709 and shows eight funnel cells with a small lamp stub in each and a side rail."
+  },
+  {
+   "question": "Which heads are lit?",
+   "chosen": "Both searchlights lit, light bank dark",
+   "why": "The front picture shows a bright reflector and the guard booth is in use; the bank has only plain metal pictures."
+  }
+ ],
+ "cushions": [],
+ "sockets": [],
+ "marks": [],
+ "reuse": [],
+ "open": [],
+ "photo_sources": {
+  "g10-sl-ship": {
+   "object": "spot lamp",
+   "source": "https://commons.wikimedia.org/wiki/File:2014-07-16_DGzRS_Bremen_by_Olaf_Kosinsky-137.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sl-ship2": {
+   "object": "spot lamp",
+   "source": "https://commons.wikimedia.org/wiki/File:2014-07-16_DGzRS_Bremen_by_Olaf_Kosinsky-235.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sl-back": {
+   "object": "spot lamp",
+   "source": "https://commons.wikimedia.org/wiki/File:Dunree_Fort_Search_Light_2014_09_12.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sl-old": {
+   "object": "spot lamp",
+   "source": "https://commons.wikimedia.org/wiki/File:20251130_xl_1129-DDR-Scheinwerfer_am_ehemaligen_Tastomat_in_Eggersdorf_(46539).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sl-old2": {
+   "object": "spot lamp",
+   "source": "https://commons.wikimedia.org/wiki/File:20251130_xl_1129-DDR-Scheinwerfer_am_ehemaligen_Tastomat_in_Eggersdorf_(84636).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sl-stand": {
+   "object": "spot lamp",
+   "source": "https://commons.wikimedia.org/wiki/File:Artillerimagasinet_-_Gravprojekt%C3%B8r.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

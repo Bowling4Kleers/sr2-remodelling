@@ -1,0 +1,776 @@
+{
+ "object": "Wall exhaust fan of the garage in a concrete shaft box",
+ "slug": "garage-exhaust-fan",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1610,
+   2500,
+   2500
+  ],
+  "features": [
+   "open concrete box 2500 wide and high and 1500 deep (tint.py RGB 96,96,91) that holds the fan",
+   "square steel plate 2500 with one round opening about 2000 across and a second plate 2400 behind it, dull grey-green paint with rust runs at the rivets (B28_generator RGB 124,124,120 and 98,104,93)",
+   "ten slanted steel louvre blades 2300 long and 250 deep on the room side",
+   "six flat pitched blades each about 1050 by 550 on a wheel 1998 across with a hub shaft 220 thick and 1270 long",
+   "square motor and gear box 550 by 810 by 810 held by one upright post 100 square",
+   "two loose hanging cables",
+   "tiny lit points deep in the shaft"
+  ],
+  "places": [
+   "sr2_ug_chunk158_mall_int: 25 wheels B129, 25 frames B130, boxes B131 (27), B407 (4), B408 (2), B413 and light points B201 (4), along the garage walls on all levels"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Six blade 78 in propeller panel fan, class of the Aerovent type R wheel, with fixed louvres and close coupled motor",
+  "why": "the Aerovent catalog 168 of January 1999 lists parking garages as a use, six flat blade type R wheels of 24 to 96 inches and square panels; 1998 mm is 78.7 inches and lies inside that range",
+  "sources": [
+   "Aerovent Catalog 168, January 1999 (PDF opened): pages with panel fans, ring fans, shutters, wheel types and dimension drawings",
+   "Commons photos g40-fn-haer, g40-fn-motor, g40-fn-dayton, g40-fn-dust"
+  ],
+  "period": {
+   "introduced": "before 1999",
+   "source": "Aerovent Catalog 168, January 1999, opened as a PDF",
+   "note": "large panel fans are older; the catalog proves the type before 2008"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Front plate (2500 x 2500 x 100)",
+   "mm": [
+    2500,
+    2500,
+    100
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Inner plate (2400 x 2400 x 106)",
+   "mm": [
+    2400,
+    2400,
+    106
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Louvre (250 x 85 x 2300, ten pieces)",
+   "mm": [
+    250,
+    85,
+    2300
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Louvre step",
+   "mm": 220,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Wheel across",
+   "mm": 1998,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Shaft (1270 long, 220 across)",
+   "mm": [
+    1270,
+    220
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Motor box (550 x 810 x 810)",
+   "mm": [
+    550,
+    810,
+    810
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Post (100 x 2340 x 100)",
+   "mm": [
+    100,
+    2340,
+    100
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Concrete box (1500 x 2500 x 2500)",
+   "mm": [
+    1500,
+    2500,
+    2500
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Blade gap to the ring",
+   "mm": 10,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g40-fn-shut",
+   "g40-fn-panel"
+  ],
+  "back": [
+   "g40-fn-ring",
+   "g40-fn-motor"
+  ],
+  "side": [
+   "g40-fn-draw"
+  ],
+  "top": [
+   "g40-fn-shutdraw"
+  ],
+  "underside": [
+   "g40-fn-dust",
+   "g40-fn-haer"
+  ]
+ },
+ "parts": [
+  {
+   "id": "shaft-box",
+   "shape": "Cast concrete box with 120 thick walls, open to the louvres, board joints and round tie holes, a dark air slot at the rear top",
+   "size_mm": [
+    1500,
+    2500,
+    2500
+   ],
+   "joins": "part of the garage wall",
+   "photos": [
+    "g40-fn-haer",
+    "g35-ra-col"
+   ],
+   "material": "Garage concrete",
+   "details": [
+    "black soot fans from the opening",
+    "water run in one lower corner",
+    "dust drift on the floor"
+   ]
+  },
+  {
+   "id": "louvres",
+   "shape": "Ten slanted blades of folded sheet 3 thick, 250 deep, front edge rolled down 15, held in two side channels, 220 apart",
+   "size_mm": [
+    250,
+    2300,
+    2300
+   ],
+   "joins": "riveted to the side channels",
+   "photos": [
+    "g40-fn-shut",
+    "g4-ventdust"
+   ],
+   "material": "Grey-green fan paint",
+   "details": [
+    "lint beards on the lower edges",
+    "one blade bent",
+    "rust at the rivets"
+   ]
+  },
+  {
+   "id": "front-plate",
+   "shape": "Square plate 2500 with folded rim 100 deep and a truly round opening with a spun inlet lip radius 40, stiffening folds in the corners",
+   "size_mm": [
+    100,
+    2500,
+    2500
+   ],
+   "joins": "eight anchors into the concrete, mastic bead",
+   "photos": [
+    "g40-fn-panel",
+    "g40-fn-draw"
+   ],
+   "material": "Grey-green fan paint",
+   "details": [
+    "rust runs below bolts",
+    "soot ring round the hole"
+   ]
+  },
+  {
+   "id": "fan-ring",
+   "shape": "Second plate with a round sheet ring 106 deep that closes round the blade tips, 10 gap",
+   "size_mm": [
+    106,
+    2400,
+    2400
+   ],
+   "joins": "bolted to the front plate with spacers",
+   "photos": [
+    "g40-fn-ring",
+    "g40-fn-dayton"
+   ],
+   "material": "Grey-green fan paint",
+   "details": [
+    "polished rub line at one place",
+    "weld seam"
+   ]
+  },
+  {
+   "id": "wheel",
+   "shape": "Six flat blades 550 wide with rounded corners, pitched 24 degrees, each with a middle stiffening rib and riveted to a hub plate; wheel truly balanced round the shaft",
+   "size_mm": [
+    170,
+    1998,
+    1998
+   ],
+   "joins": "blade arms bolted to the hub with four bolts each",
+   "photos": [
+    "g40-fn-prop",
+    "g40-fn-haer"
+   ],
+   "material": "Grey-green fan paint",
+   "details": [
+    "dust thick on the leading edges",
+    "chipped tips",
+    "balance weight clip on one blade"
+   ]
+  },
+  {
+   "id": "hub-shaft",
+   "shape": "Round hub cap 220 across, shaft in a round guard tube 1000 long to the motor box with a split clamp",
+   "size_mm": [
+    1270,
+    220,
+    220
+   ],
+   "joins": "key and set screws at the hub, coupling inside the box",
+   "photos": [
+    "g40-fn-prop",
+    "g40-fn-motor"
+   ],
+   "material": "Grey-green fan paint",
+   "details": [
+    "grease fling lines",
+    "clamp bolts"
+   ]
+  },
+  {
+   "id": "motor-box",
+   "shape": "Square motor and belt housing with rounded folds radius 12, slotted sides, a hinged side cover with two latches and a data plate",
+   "size_mm": [
+    550,
+    810,
+    810
+   ],
+   "joins": "bolted to the post and to two hidden rails",
+   "photos": [
+    "g40-fn-motor",
+    "g10-vf-industrial"
+   ],
+   "material": "Grey-green fan paint",
+   "details": [
+    "oil dirt below the seam",
+    "warm air soot at the slots",
+    "scratched plate"
+   ]
+  },
+  {
+   "id": "post",
+   "shape": "Square tube post 100 by 100 from the box floor to the top with foot and head plate and two diagonal flat braces",
+   "size_mm": [
+    100,
+    2340,
+    100
+   ],
+   "joins": "four anchors in each plate",
+   "photos": [
+    "g40-fn-panel",
+    "g10-ph-strut"
+   ],
+   "material": "Grey-green fan paint",
+   "details": [
+    "weld beads",
+    "rust foot"
+   ]
+  },
+  {
+   "id": "cables",
+   "shape": "Two armoured cables 22 across that hang in free bows from the box ceiling to glands in the motor box",
+   "size_mm": [
+    22,
+    1100,
+    870
+   ],
+   "joins": "gland nuts at the motor, junction box at the ceiling",
+   "photos": [
+    "g9-rust-box",
+    "g10-pb-conduits"
+   ],
+   "material": "Black cable cover",
+   "details": [
+    "dust on the upper side",
+    "one tie strap hangs loose"
+   ]
+  },
+  {
+   "id": "lamp-points",
+   "shape": "Small round amber lamp behind the wheel on the rear wall, 47 across in a wire guard, as the lit points of the original",
+   "size_mm": [
+    47,
+    47,
+    40
+   ],
+   "joins": "screwed to the rear wall box",
+   "photos": [
+    "g37-el-entr"
+   ],
+   "material": "Lit lens",
+   "details": [
+    "brown edge from heat",
+    "dust on the guard"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "anchor",
+   "type": "hex nut on stud with washer",
+   "head": "hex",
+   "drive": "hex 24",
+   "finish": "rusty zinc",
+   "size_mm": [
+    24,
+    12
+   ],
+   "count": 16,
+   "where": "plate rim and post plates",
+   "photos": [
+    "g10-ph-bolt"
+   ]
+  },
+  {
+   "id": "blade-bolt",
+   "type": "hex bolt with lock washer",
+   "head": "hex",
+   "drive": "hex 19",
+   "finish": "dull zinc",
+   "size_mm": [
+    19,
+    8
+   ],
+   "count": 24,
+   "where": "hub plate, four per blade",
+   "photos": [
+    "g40-fn-prop"
+   ]
+  },
+  {
+   "id": "louvre-rivet",
+   "type": "round head rivet",
+   "head": "dome",
+   "drive": "none",
+   "finish": "painted",
+   "size_mm": [
+    10,
+    3
+   ],
+   "count": 40,
+   "where": "side channels",
+   "photos": [
+    "g4-ventscrews"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "wheel",
+   "travel": "turns without end; some fans stand still",
+   "gap_mm": 10
+  },
+  {
+   "part": "motor-box",
+   "travel": "side cover opens 0 to 100 degrees",
+   "gap_mm": 2
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "lamp-points",
+   "color": "amber RGB 255,190,100 estimated",
+   "where": "rear wall behind the wheel, steady; the wheel throws a passing shadow"
+  }
+ ],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "data-plate",
+   "text": "ULTOR AIR 78 IN 6 BLADE  HP 7.5  RPM 350",
+   "symbol": "",
+   "source": "name from the library brand list, numbers are estimates",
+   "size_mm": [
+    120,
+    70
+   ],
+   "place": "cover of the motor box, upper left",
+   "sits": "stamped 1 deep in an alloy plate with four drive pins",
+   "brand": "ULTOR",
+   "brand_file": "cut/ultor-security.png",
+   "brand_texture": "brand texture from library.py brand ULTOR"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Grey-green fan paint",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal014",
+    "Rust003",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.431,
+    0.443,
+    0.416
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    },
+    {
+     "what": "rust runs",
+     "where": "below rivets and seams",
+     "how": "red-brown tears 50 to 400 long"
+    },
+    {
+     "what": "soot",
+     "where": "air side",
+     "how": "black-brown film in flow direction"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Garage concrete",
+   "scan": [
+    "Concrete034",
+    "Concrete046",
+    "SurfaceImperfections010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.376,
+    0.376,
+    0.357
+   ],
+   "roughness": [
+    0.65,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "all level faces",
+     "how": "grey soft layer with foot marks and wiped lines"
+    },
+    {
+     "what": "pour marks",
+     "where": "undersides and faces",
+     "how": "fine board or sheet joint every 1200, small air holes 2 to 8"
+    },
+    {
+     "what": "water stains",
+     "where": "round pipe holes and edges",
+     "how": "brown-black rims 100 to 500 across"
+    },
+    {
+     "what": "chips",
+     "where": "outer edges",
+     "how": "lighter breaks 10 to 40"
+    }
+   ],
+   "uv": "512 px per m on a 4 by 4 m sheet; second UV set for stains"
+  },
+  {
+   "name": "Black cable cover",
+   "scan": [
+    "Rubber004",
+    "Scratches003",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.07,
+    0.068,
+    0.065
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "mop haze",
+     "where": "whole face",
+     "how": "grey dried film with level strokes"
+    },
+    {
+     "what": "scuffs",
+     "where": "outer corners",
+     "how": "pale grey rubbed patches"
+    },
+    {
+     "what": "loose ends",
+     "where": "one or two joints",
+     "how": "end stands off 2 to 5 with old brown glue"
+    }
+   ],
+   "uv": "1024 px per m strip, small parts packed on one 512 sheet"
+  },
+  {
+   "name": "Lit lens",
+   "scan": [
+    "SurfaceImperfections003"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.95,
+    0.75,
+    0.4
+   ],
+   "roughness": [
+    0.2,
+    0.4
+   ],
+   "wear": [
+    {
+     "what": "heat edge",
+     "where": "rim",
+     "how": "brown"
+    },
+    {
+     "what": "dust",
+     "where": "top",
+     "how": "grey"
+    },
+    {
+     "what": "dead flies",
+     "where": "lower edge",
+     "how": "small dark spots"
+    }
+   ],
+   "uv": "one 128 px round map with glow map"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey-green fan paint",
+   "Garage concrete"
+  ],
+  "labels and print": [
+   "motor-box"
+  ],
+  "seams and panel gaps": [
+   "fan-ring",
+   "motor-box"
+  ],
+  "vents and grilles": [
+   "louvres",
+   "motor-box"
+  ],
+  "hinges and latches": [
+   "motor-box"
+  ],
+  "feet and casters": [
+   "post"
+  ],
+  "cables and strain relief": [
+   "cables"
+  ],
+  "welds": [
+   "fan-ring",
+   "post"
+  ],
+  "screens and lights": [
+   "lamp-points"
+  ],
+  "back": [
+   "motor-box",
+   "hub-shaft"
+  ],
+  "underside": [
+   "louvres",
+   "wheel"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 6200,
+   "keeps": "round opening 64 sided, blades with ribs and bolts, louvre lips"
+  },
+  {
+   "triangles": 2600,
+   "keeps": "32 sided opening, bolts in the normal map"
+  },
+  {
+   "triangles": 760,
+   "keeps": "16 sided opening, no cables"
+  },
+  {
+   "triangles": 130,
+   "keeps": "plate with louvre picture"
+  }
+ ],
+ "steps": [
+  "Read plate, ring, louvres, motor box and post positions from B130 and the wheel from B129.",
+  "Make the opening, ring and hub truly round.",
+  "Shape one blade with rib and pitch and copy it six times.",
+  "Fold louvres with lips and place ten in side channels.",
+  "Add anchors, bolts, glands, latches and data plate.",
+  "Spin the wheel in one piece round the shaft and check the 10 gap at every angle.",
+  "Lay soot in flow direction and rust below each bolt."
+ ],
+ "proof": [
+  "Room side through the louvres beside the original.",
+  "Motor side with post and cables.",
+  "Blade tip gap close.",
+  "Wheel turning: no wobble, no touch.",
+  "Shaft box from the open side."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Round opening",
+   "chosen": "64 sided round with spun lip",
+   "why": "a fan ring must be round for the blades to turn"
+  },
+  {
+   "question": "Which fans turn",
+   "chosen": "about two in three, slowly",
+   "why": "fan rooms run by need; the original wheels are separate objects so they can turn"
+  },
+  {
+   "question": "Number of blades",
+   "chosen": "six blades are kept",
+   "why": "six in the mesh and in the type R wheel of the catalog"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g40-fn-shut": {
+   "object": "garage exhaust fan",
+   "source": "https://www.aerovent.com/wp-content/uploads/2018/12/Panel-Ring-Fans-Model-BR-BRRC-BRRF-BRRV-DDR-DDRRC-DDRRF-DDRRV-BP-BPRC-BPRF-BPRV-DDP-DDPRC-DDPRF-DDPRV-Catalog-168.pdf (page 7)",
+   "license": "unstated, reference use only"
+  },
+  "g40-fn-panel": {
+   "object": "garage exhaust fan",
+   "source": "https://www.aerovent.com/wp-content/uploads/2018/12/Panel-Ring-Fans-Model-BR-BRRC-BRRF-BRRV-DDR-DDRRC-DDRRF-DDRRV-BP-BPRC-BPRF-BPRV-DDP-DDPRC-DDPRF-DDPRV-Catalog-168.pdf (page 4)",
+   "license": "unstated, reference use only"
+  },
+  "g40-fn-ring": {
+   "object": "garage exhaust fan",
+   "source": "https://www.aerovent.com/wp-content/uploads/2018/12/Panel-Ring-Fans-Model-BR-BRRC-BRRF-BRRV-DDR-DDRRC-DDRRF-DDRRV-BP-BPRC-BPRF-BPRV-DDP-DDPRC-DDPRF-DDPRV-Catalog-168.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g40-fn-motor": {
+   "object": "garage exhaust fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Fabriko_de_Sichuan_Jinxing_Compressor_Manufacturing_Co.,_Ltd_13.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g40-fn-draw": {
+   "object": "garage exhaust fan",
+   "source": "https://www.aerovent.com/wp-content/uploads/2018/12/Panel-Ring-Fans-Model-BR-BRRC-BRRF-BRRV-DDR-DDRRC-DDRRF-DDRRV-BP-BPRC-BPRF-BPRV-DDP-DDPRC-DDPRF-DDPRV-Catalog-168.pdf (page 26)",
+   "license": "unstated, reference use only"
+  },
+  "g40-fn-shutdraw": {
+   "object": "garage exhaust fan",
+   "source": "https://www.aerovent.com/wp-content/uploads/2018/12/Panel-Ring-Fans-Model-BR-BRRC-BRRF-BRRV-DDR-DDRRC-DDRRF-DDRRV-BP-BPRC-BPRF-BPRV-DDP-DDPRC-DDPRF-DDPRV-Catalog-168.pdf (page 34)",
+   "license": "unstated, reference use only"
+  },
+  "g40-fn-dust": {
+   "object": "garage exhaust fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Fan_-_panoramio_(2).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g35-ra-col": {
+   "object": "hospital shell",
+   "source": "https://www.loc.gov/item/ia0524/",
+   "license": "unstated, reference use only"
+  },
+  "g4-ventdust": {
+   "object": "return vent",
+   "source": "https://www.shutterstock.com/search/return-air-grille",
+   "license": "unstated, reference use only"
+  },
+  "g40-fn-dayton": {
+   "object": "garage exhaust fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Dayton_circular_fan.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g40-fn-prop": {
+   "object": "garage exhaust fan",
+   "source": "https://www.aerovent.com/wp-content/uploads/2018/12/Panel-Ring-Fans-Model-BR-BRRC-BRRF-BRRV-DDR-DDRRC-DDRRF-DDRRV-BP-BPRC-BPRF-BPRV-DDP-DDPRC-DDPRF-DDPRV-Catalog-168.pdf (page 3)",
+   "license": "unstated, reference use only"
+  },
+  "g10-vf-industrial": {
+   "object": "ventilation fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Industrial_Exhaust_Fan.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-strut": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Static_Detonation_Chamber_1200_(52730006567),_pipe_clamp.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g9-rust-box": {
+   "object": "main power door",
+   "source": "https://www.ecmweb.com/violations/illustrated-catastrophes-rusty-box-and-exposed-live-parts",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-conduits": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Conduit_busduct.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-el-entr": {
+   "object": "elevator doors",
+   "source": "https://cfm.va.gov/cfm/til/sDetail/Div14ConveyEquip/SD142100-08.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bolt": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Bolt_Nice_Light.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-ventscrews": {
+   "object": "return vent",
+   "source": "https://www.amazon.com/Howeall-Opening-Return-Ceiling-Sidewall/dp/B0CDL2F53D",
+   "license": "unstated, reference use only"
+  }
+ }
+}

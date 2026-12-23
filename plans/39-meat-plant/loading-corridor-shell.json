@@ -1,0 +1,805 @@
+{
+ "object": "L shaped loading corridor with brick walls, steel posts, shaft and striped guard",
+ "slug": "loading-corridor-shell",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   16758,
+   4663,
+   21285
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: tw_brix4_co [232 231 231] in set walls, TPFA1B_D_gl [94 99 97] in set walls, I08_metal2bla_me [147 143 140] in set floor, E02_conbase_dw [153 154 153] in set floor, Ter_Concrete03_co [160 159 147] in set ceiling, TT_Metal01D_me [141 139 135] in set posts, TT_DiamondPlateD_me [118 116 111] in set posts. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: tw_brix4_co [232 231 231] looks like [152 150 144] on the faces that use it; TPFA1B_D_gl [94 99 97] looks like [69 78 81] on the faces that use it; I08_metal2bla_me [147 143 140] looks like [102 96 89] through I08_roofdirt2_co*1.00, J02_ceiling_dec01*0.90; E02_conbase_dw [153 154 153] looks like [89 82 74] through B28_d_detail*0.80, genBldGrime01*0.80; Ter_Concrete03_co [160 159 147] looks like [126 125 117] through CautionStrpYelw_co*1.00, genIntWall01*1.00; TT_DiamondPlateD_me [118 116 111] looks like [103 97 91] through D36_d_decal*0.80, D36_d_rust*0.30. Compare the finished model with these second numbers",
+   "corridor in L form with white brick above and grey green below",
+   "dark blue grey sash windows",
+   "brown stained concrete floor",
+   "stained concrete ceiling",
+   "grey H posts with diamond plate",
+   "dark brown box shaft",
+   "concrete block with yellow black stripes"
+  ],
+  "places": [
+   "World position x, height, z in metres. 11 in sr2_intfamismeatplant: object 93 at -553.3, 9.8, 612.1; object 256 at -578.9, 4.1, 617.4; object 257 at -572.5, 4.1, 616.3; object 258 at -566.1, 4.1, 615.1; object 259 at -561.1, 4.1, 614.3; object 608 at -545.3, 15.4, 611.0; object 896 at -545.2, 10.0, 611.2; object 995 at -545.2, 10.0, 611.2; object 996 at -545.2, 14.6, 611.2; object 1014 at -553.4, 6.8, 613.9; object 1094 at -553.0, 7.6, 614.7. 1 in sr2_intfamismeatplant02: object 79 at -585.4, 4.1, 618.5. Round the freezer room, x -561 to -530 and z 602 to 622."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "service corridor of a packing house",
+  "why": "The corridor photos show dirty floor, wall foot, windows and guards; steel post, plate and duct photos give the parts.",
+  "sources": [
+   "plain factory corridor with double swing doors and dirty floor - https://www.flickr.com/photos/transvestitestallion/55377896589/",
+   "dark dado and white wall behind a bench under two openings; layers of flaked limewash - https://urbex.nl/tuchthuis-vilvoorde",
+   "brick outer wall with tall steel sash windows and grilles, peeled paint on brick - https://commons.wikimedia.org/wiki/File:Ohio_State_Reformatory_Mansfield_02.jpg",
+   "whole grey steel column in a room, dark paint - https://inspectapedia.com/structure/Steel-Column-Rust-Damage.php",
+   "base plate with anchors on concrete - https://homesmsp.com/2022/03/inspecting-adjustable-steel-columns.html",
+   "old rusty elbow flange with bolts - https://commons.wikimedia.org/wiki/File:Detail_einer_Abluftanlage.jpg",
+   "chipped yellow and black striped pipe - https://www.flickr.com/photos/bassikgrooove/49839966898/",
+   "board-marked concrete wall with raised seams, tie holes and recess, Dingleton boiler house of 1977 - https://commons.wikimedia.org/wiki/File:Dingleton_Boiler_House_-_detail_of_board-marked_concrete.jpg",
+   "sixty year old concrete slabs with open cracks and lost corner - https://commons.wikimedia.org/wiki/File:2023-04-26_14_26_46_60-year_old_concrete_driveway_severely_cracked_and_buckled_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg"
+  ],
+  "period": {
+   "introduced": "by 1910",
+   "source": "https://en.wikipedia.org/wiki/Slaughterhouse (Wikipedia, Slaughterhouse)",
+   "note": "Page opened and the year read there. The page describes slaughterhouses of 1810 to 1910 and their carcass halls."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "corridor (16758 x 4663 x 21285)",
+   "mm": [
+    16758,
+    4663,
+    21285
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "ceiling (16613 x 21011)",
+   "mm": [
+    16613,
+    21011
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "posts (9628 x 4663 x 19267)",
+   "mm": [
+    9628,
+    4663,
+    19267
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "shaft (1719 x 6166 x 12595)",
+   "mm": [
+    1719,
+    6166,
+    12595
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "guard (665 x 1113 x 593)",
+   "mm": [
+    665,
+    1113,
+    593
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "post section (300 x 300)",
+   "mm": [
+    300,
+    300
+   ],
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "window (2100 x 1500)",
+   "mm": [
+    2100,
+    1500
+   ],
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "corridor width (4900 and 5600)",
+   "mm": [
+    4900,
+    5600
+   ],
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "stripe width",
+   "mm": 170,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-lo-hall",
+   "g30-dado-bench"
+  ],
+  "back": [
+   "g39-lo-hall"
+  ],
+  "side": [
+   "g30-osr-winwall",
+   "g30-dado-white"
+  ],
+  "top": [
+   "g29-co-old"
+  ],
+  "underside": [
+   "g21-pw-stain",
+   "g17-cc-board"
+  ]
+ },
+ "parts": [
+  {
+   "id": "walls",
+   "shape": "Brick walls painted white above and grey green below, dark soot lines at posts and beams.",
+   "size_mm": [
+    300,
+    4663,
+    21285
+   ],
+   "joins": "mortared, meets ceiling with a small gap line",
+   "photos": [
+    "g30-osr-winwall",
+    "g30-dado-white"
+   ],
+   "material": "Painted white grey brick",
+   "details": [
+    "flaked paint",
+    "cart scrape",
+    "patched hole"
+   ]
+  },
+  {
+   "id": "windows",
+   "shape": "Dirty sash windows in reveals with sloped sill and steel lintel.",
+   "size_mm": [
+    2100,
+    1500,
+    120
+   ],
+   "joins": "steel frame in putty",
+   "photos": [
+    "g39-bw-panes",
+    "g30-osr-winwall"
+   ],
+   "material": "Dirty window glass",
+   "details": [
+    "broken panes",
+    "tin patch",
+    "sill dirt",
+    "the bars divide each window in small upright panes"
+   ]
+  },
+  {
+   "id": "floor",
+   "shape": "Concrete floor with joints, worn lanes and brown stain, steel edge at door sills.",
+   "size_mm": [
+    16758,
+    120,
+    21285
+   ],
+   "joins": "cast on the ground",
+   "photos": [
+    "g29-co-old",
+    "g39-lo-hall"
+   ],
+   "material": "Brown stained hall floor",
+   "details": [
+    "joint fill",
+    "oil lane",
+    "cracks"
+   ]
+  },
+  {
+   "id": "ceiling",
+   "shape": "Flat concrete ceiling with dark edges, stains and board lines.",
+   "size_mm": [
+    16613,
+    200,
+    21011
+   ],
+   "joins": "cast slab on the walls",
+   "photos": [
+    "g21-pw-stain",
+    "g17-cc-board"
+   ],
+   "material": "Old concrete ceiling",
+   "details": [
+    "water rings",
+    "hair cracks",
+    "pipe hole"
+   ]
+  },
+  {
+   "id": "steel-posts",
+   "shape": "H posts with base plate and level beams between, plate cover on the lower part.",
+   "size_mm": [
+    300,
+    4663,
+    300
+   ],
+   "joins": "base plates with four anchors, bolted beam seats",
+   "photos": [
+    "g34-bc-whole",
+    "g34-bc-plate"
+   ],
+   "material": "Grey worn post steel",
+   "details": [
+    "scraped cover",
+    "crusted foot",
+    "bolts"
+   ]
+  },
+  {
+   "id": "box-shaft",
+   "shape": "Tall closed sheet shaft along the wall with seams, stiffening folds and concrete foot.",
+   "size_mm": [
+    1719,
+    6166,
+    12595
+   ],
+   "joins": "flanged joints with bolts, angle frame",
+   "photos": [
+    "g10-du-joint",
+    "g10-du-rust"
+   ],
+   "material": "Dark rusty shaft sheet",
+   "details": [
+    "bolted seams",
+    "dents",
+    "rust runs"
+   ]
+  },
+  {
+   "id": "guard",
+   "shape": "Concrete guard block with cut edges of 30, yellow black slanted stripes on the lower half.",
+   "size_mm": [
+    665,
+    1113,
+    593
+   ],
+   "joins": "cast on the floor",
+   "photos": [
+    "g39-fl-post",
+    "g39-fl-tape"
+   ],
+   "material": "Striped guard concrete",
+   "details": [
+    "broken corner",
+    "tyre rub",
+    "worn stripes"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "flange-bolt",
+   "type": "hex bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    15,
+    10,
+    15
+   ],
+   "count": 210,
+   "where": "shaft joints",
+   "photos": [
+    "g10-du-rust"
+   ]
+  },
+  {
+   "id": "anchor",
+   "type": "anchor bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    24,
+    20,
+    24
+   ],
+   "count": 32,
+   "where": "post plates",
+   "photos": [
+    "g34-bc-plate"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "windows",
+   "color": "cold daylight as in the original",
+   "where": "window row"
+  }
+ ],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Painted white grey brick",
+   "scan": [
+    "PaintedBricks001",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.91,
+    0.906,
+    0.906
+   ],
+   "roughness": [
+    0.65,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "peeling paint",
+     "where": "foot and sills",
+     "how": "curled flakes 5 to 60 with the older layer showing"
+    },
+    {
+     "what": "soot and grime",
+     "where": "ceiling edge",
+     "how": "black-grey soft shading 20 to 200 wide"
+    },
+    {
+     "what": "scuffs",
+     "where": "900 to 1300",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    },
+    {
+     "what": "water marks",
+     "where": "lowest 250",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    }
+   ],
+   "uv": "2.56 px per cm with detail map at 10.24"
+  },
+  {
+   "name": "Dirty window glass",
+   "scan": [
+    "Fingerprints006",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.369,
+    0.388,
+    0.38
+   ],
+   "roughness": [
+    0.1,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "grey dust",
+     "where": "corners",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "fine cracks",
+     "where": "five panes",
+     "how": "dark hair lines 10 to 200 long, branching"
+    },
+    {
+     "what": "rust runs",
+     "where": "bars",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Brown stained hall floor",
+   "scan": [
+    "Concrete048",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.576,
+    0.561,
+    0.549
+   ],
+   "roughness": [
+    0.4,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "scuffs",
+     "where": "truck lanes",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    },
+    {
+     "what": "oil weeping",
+     "where": "drop line",
+     "how": "dark wet looking stain spreading down 20 to 200"
+    },
+    {
+     "what": "rust",
+     "where": "near posts",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "water marks",
+     "where": "freezer door",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Old concrete ceiling",
+   "scan": [
+    "Concrete046",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.627,
+    0.624,
+    0.576
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "brown stains",
+     "where": "rings",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    },
+    {
+     "what": "fine cracks",
+     "where": "corner of the L",
+     "how": "dark hair lines 10 to 200 long, branching"
+    },
+    {
+     "what": "soot and grime",
+     "where": "edges",
+     "how": "black-grey soft shading 20 to 200 wide"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Grey worn post steel",
+   "scan": [
+    "Metal041A",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.553,
+    0.545,
+    0.529
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "cart height",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "rust",
+     "where": "foot",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "rust runs",
+     "where": "bolts",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dark rusty shaft sheet",
+   "scan": [
+    "PaintedMetal012",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.443,
+    0.392,
+    0.353
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "seams",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "rust runs",
+     "where": "from bolts",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper edge",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "dents",
+     "where": "lower 1500",
+     "how": "shallow dished spots 10 to 60 across, seen in the shine"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Striped guard concrete",
+   "scan": [
+    "Concrete034",
+    "PaintedMetal014",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.627,
+    0.624,
+    0.576
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "chips to bare steel",
+     "where": "edges",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    },
+    {
+     "what": "scuffs",
+     "where": "tyre height black",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    },
+    {
+     "what": "faded colour",
+     "where": "stripes on the aisle side",
+     "how": "paler, chalky tone with soft border"
+    }
+   ],
+   "uv": "10.24 px per cm, stripes from CautionStrpYelw redrawn"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Painted white grey brick",
+   "Dirty window glass",
+   "Brown stained hall floor",
+   "Old concrete ceiling",
+   "Grey worn post steel",
+   "Dark rusty shaft sheet",
+   "Striped guard concrete",
+   "Dull zinc hardware"
+  ],
+  "labels and print": {
+   "absent": "stripes only, no words"
+  },
+  "screens and lights": [
+   "windows"
+  ],
+  "seams and panel gaps": [
+   "box-shaft"
+  ],
+  "vents and grilles": {
+   "absent": "shaft is closed here"
+  },
+  "hinges and latches": {
+   "absent": "doors have their own plans"
+  },
+  "feet and casters": [
+   "steel-posts",
+   "guard"
+  ],
+  "cables and strain relief": {
+   "absent": "lines have their own plan"
+  },
+  "welds": [
+   "steel-posts"
+  ],
+  "back": [
+   "walls"
+  ],
+  "underside": [
+   "ceiling"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 17000,
+   "keeps": "reveals, H sections, shaft flanges, guard edges"
+  },
+  {
+   "triangles": 7200,
+   "keeps": "bars baked, flanges simple"
+  },
+  {
+   "triangles": 2000,
+   "keeps": "walls with openings, square posts"
+  },
+  {
+   "triangles": 380,
+   "keeps": "L shaped box"
+  }
+ ],
+ "steps": [
+  "Trace L plan, openings, posts and shaft from the original",
+  "Build walls with reveals and windows, then floor and ceiling",
+  "Build posts, beams, plate covers and base plates",
+  "Build shaft with flanged joints and concrete foot",
+  "Build the guard with broken corner and slanted stripes in the original direction",
+  "Paint cart scrapes at one height through the whole corridor",
+  "Check doors to freezer, hall and process hall"
+ ],
+ "proof": [
+  "Both legs beside the original",
+  "Post foot with anchors",
+  "Shaft joint close",
+  "Guard stripes and broken corner",
+  "Window with sill",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Is the shaft an air duct?",
+   "chosen": "Built as an old closed air shaft",
+   "why": "The original shows only a dark sheet box from floor band to over the ceiling, its use is my reading."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-lo-hall": {
+   "object": "loading corridor shell",
+   "source": "https://www.flickr.com/photos/transvestitestallion/55377896589/",
+   "license": "unstated, reference use only"
+  },
+  "g30-dado-bench": {
+   "object": "cell shells",
+   "source": "https://urbex.nl/tuchthuis-vilvoorde",
+   "license": "unstated, reference use only"
+  },
+  "g30-osr-winwall": {
+   "object": "mess hall brick atrium",
+   "source": "https://commons.wikimedia.org/wiki/File:Ohio_State_Reformatory_Mansfield_02.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g30-dado-white": {
+   "object": "cell shells",
+   "source": "https://urbex.nl/tuchthuis-vilvoorde",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-old": {
+   "object": "harbour apron",
+   "source": "https://commons.wikimedia.org/wiki/File:2023-04-26_14_26_46_60-year_old_concrete_driveway_severely_cracked_and_buckled_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g21-pw-stain": {
+   "object": "power yard other pieces",
+   "source": "https://commons.wikimedia.org/wiki/File:._-_Flickr_-_Blandine_G%C3%A9neau.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-board": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Dingleton_Boiler_House_-_detail_of_board-marked_concrete.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g39-bw-panes": {
+   "object": "boarded windows",
+   "source": "https://www.flickr.com/photos/david-farreny/4534156562/",
+   "license": "unstated, reference use only"
+  },
+  "g34-bc-whole": {
+   "object": "basement column",
+   "source": "https://inspectapedia.com/structure/Steel-Column-Rust-Damage.php",
+   "license": "unstated, reference use only"
+  },
+  "g34-bc-plate": {
+   "object": "basement column",
+   "source": "https://homesmsp.com/2022/03/inspecting-adjustable-steel-columns.html",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-joint": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Duct_connected_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-rust": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Detail_einer_Abluftanlage.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g39-fl-post": {
+   "object": "blood and floor marks",
+   "source": "https://www.flickr.com/photos/bassikgrooove/49839966898/",
+   "license": "unstated, reference use only"
+  },
+  "g39-fl-tape": {
+   "object": "blood and floor marks",
+   "source": "https://www.flickr.com/photos/37615986@N04/53667391763/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

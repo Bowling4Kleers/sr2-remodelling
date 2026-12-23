@@ -1,0 +1,473 @@
+{
+ "object": "Envelope",
+ "slug": "envelope",
+ "file": "PrisonNext/102_LOD0.glb",
+ "simple": true,
+ "original": {
+  "size_mm": [
+   246,
+   315,
+   13
+  ],
+  "features": [
+   "Large light brown envelope lying with its back up, flap at a short side.",
+   "Straight flap with slanted ends, middle seam, fold at the lower side.",
+   "Filled: 13 mm thick in the middle, about 6 mm at the sides.",
+   "Front, facing down, carries two blocks of dark print."
+  ],
+  "places": [
+   "On the ward desk."
+  ]
+ },
+ "current": {
+  "faults": [
+   "Edges look torn and orange.",
+   "Thickness is a flat slab, paper is too dark.",
+   "Flap and seam are only painted."
+  ],
+  "keep": "Size, place and which side faces up."
+ },
+ "counterpart": {
+  "variant": "Brown kraft open end catalog envelope 10 x 13 in, 28 lb, gummed flap and middle seam",
+  "why": "The size of 254 x 330 mm, the flap on the short side and the middle seam match the picture of the original.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Kraft.jpg",
+   "https://commons.wikimedia.org/wiki/File:Kraftpaper.jpg"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "plain form, see the note",
+   "note": "Plain brown kraft envelope with gummed flap and middle seam; no maker, no printed year, used unchanged for many decades."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Closed size",
+   "mm": [
+    246,
+    315,
+    13
+   ],
+   "from": "mesh 121 measured"
+  },
+  {
+   "what": "Thickness at the sides",
+   "mm": 6.5,
+   "from": "mesh 121"
+  },
+  {
+   "what": "Flap height",
+   "mm": 40,
+   "from": "original picture: 13 percent of the length"
+  },
+  {
+   "what": "Flap end slant",
+   "mm": 12,
+   "from": "original picture"
+  },
+  {
+   "what": "Middle seam overlap",
+   "mm": 19,
+   "from": "usual envelope make; estimate"
+  },
+  {
+   "what": "Lower fold flap",
+   "mm": 33,
+   "from": "original picture"
+  },
+  {
+   "what": "Paper",
+   "mm": 0.12,
+   "from": "28 lb kraft is about 105 g per square meter"
+  },
+  {
+   "what": "Paper stack inside",
+   "mm": [
+    210,
+    280,
+    9
+   ],
+   "from": "letter sheets, fills the measured middle"
+  }
+ ],
+ "views": {
+  "front": [
+   "g3-envelope"
+  ],
+  "back": [
+   "g3-envelope"
+  ],
+  "top": [
+   "g3-envelope"
+  ],
+  "side": [
+   "g3-kraft"
+  ],
+  "underside": [
+   "g3-envelope"
+  ]
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "Two paper skins swelling over the contents: 13 mm in the middle, 6.5 at the long sides, 2 mm at the corners, soft ridges from the stack edges.",
+   "size_mm": [
+    246,
+    315,
+    13
+   ],
+   "joins": "Folded from one sheet",
+   "photos": [
+    "g3-envelope"
+   ],
+   "material": "Kraft paper",
+   "details": [
+    "Stack corners press through",
+    "Two long bends 0.8 mm high",
+    "Lower left corner blunted"
+   ]
+  },
+  {
+   "id": "flap",
+   "shape": "Straight flap 40 mm high with 12 mm slanted ends and 3 mm round corners, lifted 1.5 mm at the right end.",
+   "size_mm": [
+    246,
+    40,
+    0.6
+   ],
+   "joins": "Gummed to the back",
+   "photos": [
+    "g3-envelope"
+   ],
+   "material": "Kraft paper",
+   "details": [
+    "Wavy glue line 9 mm from the edge",
+    "Paper fibers torn where it was opened once"
+   ]
+  },
+  {
+   "id": "seam",
+   "shape": "Middle seam as an overlap 19 mm wide with an edge step of 0.12 mm and tiny puckers.",
+   "size_mm": [
+    19,
+    275,
+    0.3
+   ],
+   "joins": "Glued, runs under the flap and lower fold",
+   "photos": [
+    "g3-envelope"
+   ],
+   "material": "Kraft paper",
+   "details": [
+    "Edge shadow line",
+    "Glue stain 6 mm long"
+   ]
+  },
+  {
+   "id": "lower-fold",
+   "shape": "Lower closing flap 33 mm high with slanted ends, glued flat over the seam.",
+   "size_mm": [
+    246,
+    33,
+    0.3
+   ],
+   "joins": "Glued to the body",
+   "photos": [
+    "g3-envelope"
+   ],
+   "material": "Kraft paper",
+   "details": [
+    "Corner lifted 0.7 mm"
+   ]
+  },
+  {
+   "id": "contents",
+   "shape": "Stack of about 85 white sheets, seen as a 2 mm pale line at the open right end of the flap.",
+   "size_mm": [
+    210,
+    280,
+    9
+   ],
+   "joins": "Loose inside",
+   "photos": [
+    "g3-kraft"
+   ],
+   "material": "White paper",
+   "details": [
+    "Top sheets shifted 3 mm"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "return",
+   "source": "sender block at the place of the small dark print in the original texture",
+   "size_mm": [
+    62,
+    16
+   ],
+   "place": "front side, upper left",
+   "sits": "dark brown offset print",
+   "text": "ULTOR  STILWATER PENITENTIARY  MEDICAL RECORDS",
+   "only_here": false
+  },
+  {
+   "id": "address",
+   "source": "receiver block at the place of the large dark print; own neutral wording",
+   "size_mm": [
+    92,
+    30
+   ],
+   "place": "front side, middle",
+   "sits": "typed on a white label, flat",
+   "text": "CENTRAL RECORDS  ROOM 114  CONFIDENTIAL",
+   "only_here": false
+  },
+  {
+   "id": "size",
+   "source": "small size line as in g3-envelope",
+   "size_mm": [
+    20,
+    2
+   ],
+   "place": "back, beside the lower fold",
+   "sits": "grey print 1.5 mm high",
+   "text": "10 x 13 28 LB",
+   "only_here": false
+  },
+  {
+   "id": "note",
+   "source": "hand note naming one patient of the ward log",
+   "size_mm": [
+    86,
+    14
+   ],
+   "place": "back, right above the seam middle",
+   "sits": "blue ball-pen, slight slant",
+   "text": "DUNN - X-RAY 3/13",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Kraft paper",
+   "scan": [
+    "Paper004",
+    "Paper006",
+    "SurfaceImperfections006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    196,
+    163,
+    117
+   ],
+   "roughness": [
+    0.75,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "creases",
+     "where": "along contents and corners",
+     "how": "pale lines"
+    },
+    {
+     "what": "soft edges",
+     "where": "all folds",
+     "how": "lighter fibers"
+    },
+    {
+     "what": "finger grime",
+     "where": "flap middle",
+     "how": "grey brown"
+    },
+    {
+     "what": "cup ring",
+     "where": "left lower back",
+     "how": "half ring 78 mm"
+    }
+   ],
+   "uv": "2048 x 2560 px for back and front each, 8 px per mm, fine ribs across the width"
+  },
+  {
+   "name": "White paper",
+   "scan": [
+    "Paper001"
+   ],
+   "finish": "textured",
+   "rgb": [
+    224,
+    222,
+    213
+   ],
+   "roughness": [
+    0.7,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "grey edge",
+     "where": "stack",
+     "how": "thin lines"
+    },
+    {
+     "what": "bend",
+     "where": "one corner",
+     "how": "4 mm"
+    },
+    {
+     "what": "yellowing",
+     "where": "edges",
+     "how": "4 percent"
+    }
+   ],
+   "uv": "512 x 64 px strip along the open flap end, 2 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Kraft paper"
+  ],
+  "labels and print": [
+   "body"
+  ],
+  "seams and panel gaps": [
+   "flap",
+   "seam",
+   "lower-fold"
+  ],
+  "vents and grilles": {
+   "absent": "closed paper envelope"
+  },
+  "hinges and latches": {
+   "absent": "flap is glued shut"
+  },
+  "feet and casters": {
+   "absent": "lies on its front"
+  },
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "glued paper"
+  },
+  "screens and lights": {
+   "absent": "no light"
+  },
+  "back": [
+   "body",
+   "flap"
+  ],
+  "underside": [
+   "body"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 480,
+   "keeps": "swollen body, flap with lifted end, seam and pale paper line"
+  },
+  {
+   "triangles": 150,
+   "keeps": "body and flap"
+  },
+  {
+   "triangles": 40,
+   "keeps": "flat box with soft middle"
+  },
+  {
+   "triangles": 12,
+   "keeps": "one flat closed box"
+  }
+ ],
+ "steps": [
+  "Model the stack, then drape two paper skins over it to the measured heights.",
+  "Lay on seam, lower fold and flap as separate thin sheets with their own edges.",
+  "Lift the flap end and corner, push in the blunt corner and long bends.",
+  "Unwrap front and back flat and lay the ribbed paper across the width.",
+  "Add print, label and the hand note; leave them flat.",
+  "Paint soft folds, grime and the half ring, then bake simpler versions."
+ ],
+ "proof": [
+  "Same view as Kit_27.png",
+  "Low side light over the back: swell, seam, flap",
+  "Flap end close-up with stack line",
+  "Hand note readable",
+  "Front side turned up"
+ ],
+ "decisions": [
+  {
+   "question": "Metal clasp or plain gum?",
+   "chosen": "Plain gummed flap",
+   "why": "The original shows no clasp or eyelet."
+  },
+  {
+   "question": "How brown is the paper?",
+   "chosen": "Light kraft, RGB 196 163 117",
+   "why": "It lies between the pale original and the orange texture and is a real kraft tone."
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "reuse": [],
+ "open": [],
+ "class": "sheet",
+ "limits": [
+  {
+   "feature": "body",
+   "original": "A stiff board of even thickness",
+   "real": "Paper skin swelling softly over the sheets inside",
+   "photos": [
+    "g3-envelope"
+   ],
+   "build": "Soft swelling from 13 in the middle to 2 at the corners"
+  },
+  {
+   "feature": "flap",
+   "original": "A line in the picture",
+   "real": "A gummed flap folded over the end",
+   "photos": [
+    "g3-envelope"
+   ],
+   "build": "Own flap sheet lying on the body with one end slightly lifted"
+  },
+  {
+   "feature": "paper",
+   "original": "Even beige color",
+   "real": "Kraft paper with fibres, creases and rubbed corners",
+   "photos": [
+    "g3-kraft",
+    "g3-envelope"
+   ],
+   "build": "Kraft from the scan with creases and rubbed corners"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a warm honey color that shows up on the grey desk",
+   "kept": "The paper keeps that warm clear kraft color"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary desk",
+   "multiplayer copy of the prison"
+  ]
+ },
+ "photo_sources": {
+  "g3-envelope": {
+   "object": "envelope",
+   "source": "https://commons.wikimedia.org/wiki/File:Kraft.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-kraft": {
+   "object": "envelope",
+   "source": "https://commons.wikimedia.org/wiki/File:Kraftpaper.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

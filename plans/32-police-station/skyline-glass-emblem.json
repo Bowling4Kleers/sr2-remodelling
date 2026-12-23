@@ -1,0 +1,600 @@
+{
+ "object": "Blue glass skyline inside the ring statue (SRPS_StatueA02)",
+ "slug": "skyline-glass-emblem",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   4675,
+   166,
+   4415
+  ],
+  "features": [
+   "flat blue-grey half clear glass picture of the city inside the ring of the hall statue: upper piece with one very tall tower with slanted top, slope at its right side and low house blocks left and right, 4675 wide and 3302 high",
+   "lower piece as a round segment 4055 wide and 1063 high that follows the ring",
+   "clear gap of 50 between both",
+   "three small bronze pieces 60 to 95 long at the figures",
+   "glass sheets 70 thick",
+   "no words"
+  ],
+  "places": [
+   "World position x, height, z in metres. 2 in sr2_intsrmispolice02: object 924 at -635.1, 3.7, 377.2; object 1094 at -635.1, 1.3, 383.3. Inside the ring of ring-statue, behind and between the two figures. Object 02-924 is only its painted shadow and is not built."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "cut and sandblasted plate glass picture held by metal clamps",
+  "why": "Glass studios sandblast pictures into thick plate glass with fields of different depth. The photos show frosted and clear fields, the bright cut edge and round metal holders.",
+  "sources": [
+   "sandblasted fields of different depth - https://sanssoucie.com/frosted-glass/signs/wall-signs/",
+   "frosted plate with thick edge - https://sanssoucie.com/frosted-glass/signs/wall-signs/",
+   "plate with metal holders - https://sanssoucie.com/frosted-glass/signs/wall-signs/",
+   "deep carved round glass sign - https://sanssoucie.com/frosted-glass/signs/wall-signs/"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://sanssoucie.com/frosted-glass/signs/wall-signs/",
+   "note": "The opened page shows works of a glass studio without years. Sandblasted glass signs are older than 2008 by my own knowledge."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (4675 x 166 x 4415)",
+   "mm": [
+    4675,
+    166,
+    4415
+   ],
+   "from": "mesh B1094"
+  },
+  {
+   "what": "upper glass (4675 x 70 x 3302)",
+   "mm": [
+    4675,
+    70,
+    3302
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "lower glass (4055 x 70 x 1063)",
+   "mm": [
+    4055,
+    70,
+    1063
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "gap between both",
+   "mm": 50,
+   "from": "mesh"
+  },
+  {
+   "what": "ring inner width (about 5000)",
+   "mm": [
+    5000
+   ],
+   "from": "from the ring of 5299 with band 150"
+  },
+  {
+   "what": "clamp",
+   "mm": 120,
+   "from": "own choice"
+  },
+  {
+   "what": "glass sheets (three of 23 with two clear layers)",
+   "mm": [
+    23
+   ],
+   "from": "own split of the measured 70"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-ge-line",
+   "g32-ge-sign"
+  ],
+  "back": [
+   "g32-ge-etched"
+  ],
+  "side": [
+   "g32-ge-frost"
+  ],
+  "top": {
+   "none": "No photo from above onto the edge of such a glass picture was found.",
+   "tried": [
+    "sandblasted glass sculpture top edge",
+    "laminated plate glass edge polished close",
+    "cut glass skyline sculpture top view",
+    "thick glass panel edge green"
+   ],
+   "instead": "Polished edge 70 thick with two thin layer lines, dust on the flat roofs of the houses; seen from the upper floor."
+  },
+  "underside": [
+   "g32-ge-sign"
+  ]
+ },
+ "parts": [
+  {
+   "id": "upper-glass",
+   "shape": "Upper glass with the skyline outline traced from the original, 70 thick, edges with polished bevel 4.",
+   "size_mm": [
+    4675,
+    70,
+    3302
+   ],
+   "joins": "six clamps to the ring and two on the gap bar",
+   "photos": [
+    "g32-ge-line",
+    "g32-ge-frost"
+   ],
+   "material": "Blue frosted plate glass",
+   "details": [
+    "all roof steps of the original kept as real cuts"
+   ]
+  },
+  {
+   "id": "lower-glass",
+   "shape": "Lower round segment as water, 70 thick, outer edge parallel to the ring.",
+   "size_mm": [
+    4055,
+    70,
+    1063
+   ],
+   "joins": "five clamps to the ring",
+   "photos": [
+    "g32-ge-etched"
+   ],
+   "material": "Blue frosted plate glass",
+   "details": [
+    "slightly greyer than the city as in the original"
+   ]
+  },
+  {
+   "id": "window-field",
+   "shape": "Rows of small clear windows and floor lines blasted 0.5 deep in the towers.",
+   "size_mm": [
+    4600,
+    1,
+    3200
+   ],
+   "joins": "part of the glass face",
+   "photos": [
+    "g32-ge-line"
+   ],
+   "material": "Blue frosted plate glass",
+   "details": [
+    "only in the normal and roughness maps, very soft so the flat blue look stays"
+   ]
+  },
+  {
+   "id": "water-lines",
+   "shape": "Six long wavy clear lines across the lower glass, 6 to 14 wide, softly fading out at both ends like calm water.",
+   "size_mm": [
+    3900,
+    1,
+    800
+   ],
+   "joins": "part of the glass face",
+   "photos": [
+    "g32-ge-line"
+   ],
+   "material": "Blue frosted plate glass",
+   "details": [
+    "only in the texture"
+   ]
+  },
+  {
+   "id": "glass-edge",
+   "shape": "Bright blue-green cut edge all round with two layer lines and fine chips.",
+   "size_mm": [
+    4675,
+    70,
+    4415
+   ],
+   "joins": "part of both glasses, polished",
+   "photos": [
+    "g32-ge-frost",
+    "g32-ge-etched"
+   ],
+   "material": "Polished glass edge",
+   "details": [
+    "own material strip",
+    "chips 2 to 6 at three house corners"
+   ]
+  },
+  {
+   "id": "gap-bar",
+   "shape": "Thin flat steel bar 18 high and 60 deep in the gap that carries the upper glass, with a rubber strip on top.",
+   "size_mm": [
+    4055,
+    60,
+    18
+   ],
+   "joins": "welded to the ring on both sides",
+   "photos": [
+    "g32-ge-sign"
+   ],
+   "material": "Clamp steel",
+   "details": [
+    "14 lower than the gap so that light still passes"
+   ]
+  },
+  {
+   "id": "clamps",
+   "shape": "Round steel clamps 120 across with rubber ring and one middle bolt, both sides of the glass.",
+   "size_mm": [
+    120,
+    130,
+    120
+   ],
+   "joins": "stems 40 thick welded to the ring",
+   "photos": [
+    "g32-ge-sign"
+   ],
+   "material": "Clamp steel",
+   "details": [
+    "thirteen pieces"
+   ]
+  },
+  {
+   "id": "bronze-pieces",
+   "shape": "Three small bronze plates of the original at the bow line and the hand of the figure.",
+   "size_mm": [
+    95,
+    164,
+    95
+   ],
+   "joins": "part of the figure group",
+   "photos": [
+    "g32-let-bronze"
+   ],
+   "material": "Dull bronze band",
+   "details": [
+    "kept at their places, joined to the shot line of ring-statue"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "B1",
+   "type": "domed bolt",
+   "head": "22 across",
+   "drive": "hex socket",
+   "finish": "steel",
+   "size_mm": [
+    22,
+    22,
+    12
+   ],
+   "count": 13,
+   "where": "middle of every clamp",
+   "photos": [
+    "g32-ge-sign"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Blue frosted plate glass",
+   "scan": [
+    "Fingerprints006",
+    "Scratches003",
+    "SurfaceImperfections003"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.2,
+    0.28,
+    0.38
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "finger smears",
+     "where": "below 2000 height",
+     "how": "greasy ovals and wipes"
+    },
+    {
+     "what": "dust",
+     "where": "ledges and gap",
+     "how": "grey line"
+    },
+    {
+     "what": "cleaning streaks",
+     "where": "large fields",
+     "how": "soft upright arcs"
+    }
+   ],
+   "uv": "World-size mapping 5.12 px per cm, own mask for clear lines, about half see-through"
+  },
+  {
+   "name": "Polished glass edge",
+   "scan": [
+    "Fingerprints006",
+    "Scratches003"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.3,
+    0.48,
+    0.52
+   ],
+   "roughness": [
+    0.05,
+    0.15
+   ],
+   "wear": [
+    {
+     "what": "chips",
+     "where": "house corners",
+     "how": "small shell-shaped breaks"
+    },
+    {
+     "what": "dust",
+     "where": "flat roofs",
+     "how": "grey film"
+    },
+    {
+     "what": "layer lines",
+     "where": "whole edge",
+     "how": "two thin darker lines"
+    }
+   ],
+   "uv": "Strip at 10.24 px per cm"
+  },
+  {
+   "name": "Clamp steel",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.32,
+    0.33,
+    0.34
+   ],
+   "roughness": [
+    0.3,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "finger marks",
+     "where": "lower clamps",
+     "how": "dull ovals"
+    },
+    {
+     "what": "dust",
+     "where": "upper sides",
+     "how": "grey film"
+    },
+    {
+     "what": "wrench marks",
+     "where": "bolts",
+     "how": "bright corners"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Dull bronze band",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.42,
+    0.27,
+    0.13
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "dark film",
+     "where": "inner edges",
+     "how": "brown lines 2 to 6 wide"
+    },
+    {
+     "what": "wiped places",
+     "where": "middle of the flat faces",
+     "how": "brighter gold"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "grey film"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.055,
+    0.055,
+    0.057
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey floor dust",
+     "where": "lower half",
+     "how": "fine grey film with rubbed tracks"
+    },
+    {
+     "what": "flattened edge",
+     "where": "floor contact ring",
+     "how": "smoother, 1 to 3 wide"
+    },
+    {
+     "what": "dry pale bloom",
+     "where": "sides",
+     "how": "slightly paler clouds"
+    }
+   ],
+   "uv": "Along the length on a shared strip at 10.24 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Blue frosted plate glass",
+   "Polished glass edge"
+  ],
+  "labels and print": {
+   "absent": "no words in the original"
+  },
+  "seams and panel gaps": [
+   "glass-edge",
+   "gap-bar"
+  ],
+  "vents and grilles": {
+   "absent": "no openings"
+  },
+  "hinges and latches": {
+   "absent": "nothing moves"
+  },
+  "feet and casters": [
+   "clamps"
+  ],
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": [
+   "gap-bar",
+   "clamps"
+  ],
+  "screens and lights": {
+   "absent": "not lit itself; statue-flood-light shines through it"
+  },
+  "back": [
+   "upper-glass",
+   "lower-glass"
+  ],
+  "underside": [
+   "lower-glass",
+   "clamps"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1500,
+   "keeps": "full outline with bevel, round clamps, bar"
+  },
+  {
+   "triangles": 700,
+   "keeps": "outline without bevel, clamps with 10 sides"
+  },
+  {
+   "triangles": 220,
+   "keeps": "main roof steps only, clamps as disks"
+  },
+  {
+   "triangles": 40,
+   "keeps": "picture on two flat pieces"
+  }
+ ],
+ "steps": [
+  "Trace the skyline and the lower segment exactly from the original front view",
+  "Cut both glasses 70 thick with one small bevel",
+  "Place clamps and gap bar on the ring of ring-statue and check that no figure is hit",
+  "Make the mask for soft windows and water lines",
+  "Set glass colour in the real hall light, in front of the wall behind it",
+  "Chips, smears at hand height and dust on the roofs",
+  "Compare every view with the original pictures and correct what differs"
+ ],
+ "proof": [
+  "Front, rear and side view together with ring-statue beside the original",
+  "Close view of roof steps and polished edge",
+  "Close view of clamp and rubber ring",
+  "View from the upper floor",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Own object or part of the statue?",
+   "chosen": "Own plan, built together with ring-statue",
+   "why": "It is an own object in the game, but its place and clamps depend on the ring."
+  },
+  {
+   "question": "Flat blue without any drawing?",
+   "chosen": "Very soft clear lines added",
+   "why": "Flat color alone would look like plastic; the lines stay so soft that from the floor the blue city keeps its flat look."
+  },
+  {
+   "question": "The glass floats in the original",
+   "chosen": "Clamps and one bar",
+   "why": "Glass of this size needs a hold; the photographed sign shows round holders."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g32-ge-line": {
+   "object": "skyline glass emblem",
+   "source": "https://sanssoucie.com/frosted-glass/signs/wall-signs/",
+   "license": "unstated, reference use only"
+  },
+  "g32-ge-sign": {
+   "object": "skyline glass emblem",
+   "source": "https://sanssoucie.com/frosted-glass/signs/wall-signs/",
+   "license": "unstated, reference use only"
+  },
+  "g32-ge-etched": {
+   "object": "skyline glass emblem",
+   "source": "https://sanssoucie.com/frosted-glass/signs/wall-signs/",
+   "license": "unstated, reference use only"
+  },
+  "g32-ge-frost": {
+   "object": "skyline glass emblem",
+   "source": "https://sanssoucie.com/frosted-glass/signs/wall-signs/",
+   "license": "unstated, reference use only"
+  },
+  "g32-let-bronze": {
+   "object": "raised letters",
+   "source": "https://masterworkplaques.squarespace.com/blog/tag/rosettes",
+   "license": "unstated, reference use only"
+  }
+ }
+}

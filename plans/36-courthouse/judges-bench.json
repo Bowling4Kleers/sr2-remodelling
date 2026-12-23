@@ -1,0 +1,885 @@
+{
+ "object": "Judge bench with clerk or witness side box on its stepped platform, two versions (A and B)",
+ "slug": "judges-bench",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   5411,
+   2808,
+   1359
+  ],
+  "features": [
+   "long raised bench with ribbed front panels between smooth end blocks",
+   "sloped cap ledge over the ribs and a higher work surround behind",
+   "square posts with bronze caps and bronze feet",
+   "low side box with two ribbed walls and two low posts beside the bench",
+   "ribbed partition between judge seat and box",
+   "worktop lower than the front cap",
+   "platform 600 high with three steps, grey tile risers and wood nosings in courtroom A, blue carpet only in courtroom B"
+  ],
+  "places": [
+   "World position x, height, z in metres. 4 in sr2_intdtmiscourt: object 475 at -632.3, 24.0, -931.8; object 494 at -632.3, 24.8, -931.7; object 512 at -580.4, 26.0, -908.7; object 515 at -581.3, 25.1, -909.0. Bench and platform share one place in each courtroom; the front looks at the public."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "fixed hardwood judge bench of an American courtroom",
+  "why": "The original has raised platform, high front cap, lower worktop and a side box for witness or clerk. That is the arrangement of the 1997 design guide.",
+  "sources": [
+   "U.S. Courts Design Guide of 19 December 1997, pages 141 to 154, courtroom sizes and finishes (opened and read) - https://www.wbdg.org/FFC/GSA/ARCHIVES/courts1997.pdf",
+   "judge bench and jury seats - https://commons.wikimedia.org/wiki/File:East_courtroom,_Judge%27s_bench_and_Jury_box,_Howard_M._Metzenbaum_U.S._Courthouse,_Cleveland,_Ohio_LCCN2010719484.tif",
+   "dark bench with steps and side stand - https://commons.wikimedia.org/wiki/File:Pike_County_Courthouse_(Arkansas)_009.jpg",
+   "federal bench from the front - https://www.justice.gov/usao/justice-101/courtroom-image-gallery",
+   "courtroom plan 1997 - https://www.wbdg.org/FFC/GSA/ARCHIVES/courts1997.pdf (page 110)"
+  ],
+  "period": {
+   "introduced": 1997,
+   "source": "U.S. Courts Design Guide, 19 December 1997, https://www.wbdg.org/FFC/GSA/ARCHIVES/courts1997.pdf",
+   "note": "The guide was opened and read. It asks for hardwood veneer panels with solid hardwood edges, stained and sealed clear, for the fixed courtroom furniture."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "bench with side box (5411 x 2808 x 1359)",
+   "mm": [
+    5411,
+    2808,
+    1359
+   ],
+   "from": "mesh C494"
+  },
+  {
+   "what": "platform A (6212 x 3047 x 600)",
+   "mm": [
+    6212,
+    3047,
+    600
+   ],
+   "from": "mesh C475"
+  },
+  {
+   "what": "step height",
+   "mm": 200,
+   "from": "mesh, three steps in 600"
+  },
+  {
+   "what": "worktop above the platform",
+   "mm": 735,
+   "from": "mesh reading; guide gives 725 to 750"
+  },
+  {
+   "what": "worktop depth",
+   "mm": 760,
+   "from": "guide: 30 inches"
+  },
+  {
+   "what": "front cap above the platform",
+   "mm": 1010,
+   "from": "mesh, own reading"
+  },
+  {
+   "what": "rib pitch",
+   "mm": 32,
+   "from": "texture on the mesh, own reading"
+  },
+  {
+   "what": "post cap",
+   "mm": 150,
+   "from": "mesh, own reading"
+  },
+  {
+   "what": "witness box step",
+   "mm": 300,
+   "from": "guide: two steps, 12 inches; the original has the box floor on the platform"
+  }
+ ],
+ "views": {
+  "front": [
+   "g36-ct-dojfull",
+   "g36-ct-pike",
+   "g36-ct-boone"
+  ],
+  "back": {
+   "none": "No photo of the judge side of a bench with its shelves was found.",
+   "tried": [
+    "courthouse courtroom millwork judge's bench jury box photos back side of bench shelves drawers casework",
+    "courtroom bench platform framing construction photos judge's bench under construction casework rear knee space shelves",
+    "view from judge's bench courtroom"
+   ],
+   "instead": "Build the rear from the original mesh: open knee space 2600 wide between two closed blocks, smooth oak faces, one shelf in each block at 400, cable hole 60 wide in the worktop; construction as in the open rear of counter photo g25-kc-oakopen."
+  },
+  "side": [
+   "g36-ct-witness",
+   "g36-ct-dojwitness"
+  ],
+  "top": [
+   "g36-ct-plan",
+   "g36-ct-dojtable"
+  ],
+  "underside": {
+   "none": "The bench stands on its platform and no photo from below was found.",
+   "tried": [
+    "courthouse courtroom millwork judge's bench jury box photos back side of bench shelves drawers casework",
+    "courtroom bench platform framing construction photos judge's bench under construction casework rear knee space shelves",
+    "view from judge's bench courtroom"
+   ],
+   "instead": "Worktop underside as in photo g25-kc-oakopen: unfinished paler boards, front rail and corner blocks, cable clips. The platform has no visible underside."
+  }
+ },
+ "parts": [
+  {
+   "id": "front-panels",
+   "shape": "Ribbed oak field between a base rail 140 high and a top rail 110 high, ribs 24 wide on a pitch of 32, 10 high.",
+   "size_mm": [
+    3650,
+    60,
+    760
+   ],
+   "joins": "between the posts, screwed from behind",
+   "photos": [
+    "g36-tb-face",
+    "g36-tb-corner"
+   ],
+   "material": "Ribbed oak panel",
+   "details": [
+    "groove dust",
+    "joint every 1220",
+    "kick marks near the witness side"
+   ]
+  },
+  {
+   "id": "front-cap",
+   "shape": "Moulded board 60 thick that stands 90 over the ribbed front, upper edge rounded 10, lower edge with a small cove.",
+   "size_mm": [
+    3900,
+    210,
+    60
+   ],
+   "joins": "glued and screwed on the front frame",
+   "photos": [
+    "g36-ct-metz",
+    "g36-ct-dojtable"
+   ],
+   "material": "Stained oak boards",
+   "details": [
+    "hand film",
+    "butt joint in the middle",
+    "two shallow dents"
+   ]
+  },
+  {
+   "id": "surround",
+   "shape": "Higher smooth wood wall behind the ledge that hides papers, with flat top 180 wide on both end blocks.",
+   "size_mm": [
+    4100,
+    180,
+    240
+   ],
+   "joins": "stands on the worktop frame",
+   "photos": [
+    "g36-ct-dojfull",
+    "g36-ct-pike"
+   ],
+   "material": "Stained oak boards",
+   "details": [
+    "grain runs level",
+    "mitred corners with a joint 0.3 wide"
+   ]
+  },
+  {
+   "id": "worktop",
+   "shape": "Flat judge worktop 40 thick with solid front edge rounded 6, open knee space below.",
+   "size_mm": [
+    2650,
+    760,
+    40
+   ],
+   "joins": "on the two blocks and a rear rail",
+   "photos": [
+    "g36-ct-dojtable",
+    "g25-kc-oakopen"
+   ],
+   "material": "Stained oak boards",
+   "details": [
+    "glass marks, pen scratches, worn front edge",
+    "cable hole with black grommet"
+   ]
+  },
+  {
+   "id": "blocks",
+   "shape": "Two closed oak boxes left and right of the knee space with flush sides, a shelf and a plinth 80 high.",
+   "size_mm": [
+    760,
+    900,
+    900
+   ],
+   "joins": "screwed to platform and front frame",
+   "photos": [
+    "g25-kc-oakopen",
+    "g25-kc-oakend"
+   ],
+   "material": "Stained oak boards",
+   "details": [
+    "shelf edge band",
+    "heel marks on the plinth"
+   ]
+  },
+  {
+   "id": "posts",
+   "shape": "Square posts 130 wide with a bronze stepped cap 150 wide and a bronze foot 150 wide and 110 high; two high posts at the bench and two low ones at the box.",
+   "size_mm": [
+    150,
+    150,
+    1359
+   ],
+   "joins": "fixed to the platform, panels screwed to them",
+   "photos": [
+    "g36-ct-dojwitness",
+    "g36-ct-button"
+   ],
+   "material": "Stained oak boards",
+   "details": [
+    "eased corners 5",
+    "line of dirt under the cap"
+   ]
+  },
+  {
+   "id": "post-metal",
+   "shape": "Bronze cap with two steps and a flat pyramid top, and the bronze foot sleeve with a chamfer of 8.",
+   "size_mm": [
+    150,
+    150,
+    70
+   ],
+   "joins": "pinned over the post end",
+   "photos": [
+    "g36-ct-button",
+    "g32-let-bronze"
+   ],
+   "material": "Aged bronze",
+   "details": [
+    "rubbed edges on top",
+    "dark line at the wood"
+   ]
+  },
+  {
+   "id": "side-box",
+   "shape": "Lower ribbed enclosure 1015 high beside the bench with a front wall and an outer side wall, own cap rail, open behind.",
+   "size_mm": [
+    1350,
+    1500,
+    1015
+   ],
+   "joins": "joined to the end post of the bench",
+   "photos": [
+    "g36-ct-witness",
+    "g36-ct-dojwitness"
+   ],
+   "material": "Ribbed oak panel",
+   "details": [
+    "small shelf 250 deep inside",
+    "microphone hole with cover"
+   ]
+  },
+  {
+   "id": "rear-partition",
+   "shape": "Ribbed screen between judge seat and side box, running back from the bench block, with plain rail above and below.",
+   "size_mm": [
+    60,
+    1700,
+    1015
+   ],
+   "joins": "one end on the bench block, the other end free on the platform",
+   "photos": [
+    "g36-tb-corner",
+    "g36-ct-dojwitness"
+   ],
+   "material": "Ribbed oak panel",
+   "details": [
+    "both faces ribbed",
+    "scuffs on the lower rail"
+   ]
+  },
+  {
+   "id": "platform-a",
+   "shape": "Platform of courtroom A: three risers of grey tile with oak nosings 45 thick, top covered in blue carpet.",
+   "size_mm": [
+    6212,
+    3047,
+    600
+   ],
+   "joins": "on the room floor, carpet turned under the nosing",
+   "photos": [
+    "g36-ct-pike",
+    "g36-ct-dojlectern"
+   ],
+   "material": "Grey riser tile",
+   "details": [
+    "tile joints every 300",
+    "carpet strip edge",
+    "nosing worn pale in the middle"
+   ]
+  },
+  {
+   "id": "platform-b",
+   "shape": "Platform of courtroom B with steps and top in one blue carpet, edges rounded 12 by the bent carpet.",
+   "size_mm": [
+    6212,
+    3047,
+    600
+   ],
+   "joins": "on the room floor",
+   "photos": [
+    "g27-op-office",
+    "g27-op-seam"
+   ],
+   "material": "Blue court carpet",
+   "details": [
+    "pile flat on the step edges",
+    "seam lines at the inner corners"
+   ]
+  },
+  {
+   "id": "lining",
+   "shape": "Thin dark board behind the front panels up to the worktop, the protective lining asked for in the guide.",
+   "size_mm": [
+    3900,
+    20,
+    1000
+   ],
+   "joins": "screwed behind the front frame, seen from the knee space",
+   "photos": [
+    "g25-kc-oakopen"
+   ],
+   "material": "Stained oak boards",
+   "details": [
+    "painted dark",
+    "row of screw heads"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "panel-screw",
+   "type": "wood screw",
+   "head": "flat",
+   "drive": "slotted",
+   "finish": "dull zinc",
+   "size_mm": [
+    9,
+    3,
+    40
+   ],
+   "count": 36,
+   "where": "rear side of the front frame and lining",
+   "photos": [
+    "g9-bench-under"
+   ]
+  },
+  {
+   "id": "cap-pin",
+   "type": "round pin",
+   "head": "flush",
+   "drive": "none",
+   "finish": "bronze",
+   "size_mm": [
+    4,
+    1,
+    30
+   ],
+   "count": 16,
+   "where": "two sides of each bronze cap",
+   "photos": [
+    "g36-ct-button"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [
+  {
+   "part": "worktop",
+   "standard": "round cable grommet, 60 opening with a 30 slot for the cord",
+   "depth_mm": 45
+  }
+ ],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Stained oak boards",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.45,
+    0.25,
+    0.15
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "rubbed corners",
+     "where": "outer corners and top edges",
+     "how": "paler bare wood 2 to 8 wide with a soft border"
+    },
+    {
+     "what": "hand film",
+     "where": "where people lean or grip",
+     "how": "darker, slightly shiny patches 40 to 120 wide"
+    },
+    {
+     "what": "short scratches",
+     "where": "lower third and edges",
+     "how": "pale lines 10 to 80 long, along and across the grain"
+    },
+    {
+     "what": "dust in joints",
+     "where": "inner corners and grooves",
+     "how": "grey line 1 to 3 wide"
+    },
+    {
+     "what": "dull lane",
+     "where": "along seat and hand edges",
+     "how": "sealer worn off, matt and lighter, soft border"
+    }
+   ],
+   "uv": "Grain follows the long side of every board; own offset per board; 10.24 px per cm, edges on the trim sheet"
+  },
+  {
+   "name": "Ribbed oak panel",
+   "scan": [
+    "Wood066",
+    "dark_wood",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.36,
+    0.22,
+    0.16
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dust in the grooves",
+     "where": "lower third of every groove",
+     "how": "grey line 1 to 2 wide"
+    },
+    {
+     "what": "rubbed ribs",
+     "where": "600 to 900 above the floor, where knees and hands pass",
+     "how": "paler tops, soft border"
+    },
+    {
+     "what": "kick marks",
+     "where": "lowest 150",
+     "how": "dark short lines and two chipped ribs per long panel"
+    }
+   ],
+   "uv": "Grain runs along each rib; one strip of eight different ribs, shifted per rib, 10.24 px per cm"
+  },
+  {
+   "name": "Aged bronze",
+   "scan": [
+    "Metal008",
+    "Metal048C",
+    "Scratches003",
+    "Fingerprints002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.44,
+    0.31,
+    0.17
+   ],
+   "roughness": [
+    0.3,
+    0.58
+   ],
+   "wear": [
+    {
+     "what": "brown film",
+     "where": "inner corners and lower edges",
+     "how": "dark soft line 1 to 4 wide"
+    },
+    {
+     "what": "bright rubbed places",
+     "where": "outer edges and tops within reach of hands",
+     "how": "lighter gold tone, smoother"
+    },
+    {
+     "what": "fine cleaning scratches",
+     "where": "flat faces",
+     "how": "thin curved lines in all directions"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film"
+    }
+   ],
+   "uv": "Shared bronze sheet, flat faces at 10.24 px per cm, edges on a strip"
+  },
+  {
+   "name": "Blue court carpet",
+   "scan": [
+    "Carpet012",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.27,
+    0.32,
+    0.41
+   ],
+   "roughness": [
+    0.85,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "walked lane",
+     "where": "between door, steps and seats",
+     "how": "flat pressed pile, darker, 500 wide with soft border"
+    },
+    {
+     "what": "chair marks",
+     "where": "behind desks and seats",
+     "how": "round dents 40 wide and short arcs"
+    },
+    {
+     "what": "grey soil",
+     "where": "along walls, risers and nosings",
+     "how": "dull band 30 wide"
+    },
+    {
+     "what": "lint",
+     "where": "inner corners",
+     "how": "small pale threads"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm, seams between lanes 3600 wide"
+  },
+  {
+   "name": "Grey riser tile",
+   "scan": [
+    "Tiles143",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.4,
+    0.36,
+    0.31
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "shoe marks",
+     "where": "middle of each riser",
+     "how": "black lines 20 to 60 long"
+    },
+    {
+     "what": "joint dirt",
+     "where": "joints and lower edge",
+     "how": "brown-grey line 2 wide"
+    },
+    {
+     "what": "dull film",
+     "where": "whole face",
+     "how": "cloudy cleaning haze"
+    }
+   ],
+   "uv": "World size at 10.24 px per cm, joints in line with the steps"
+  },
+  {
+   "name": "Black cable grommet",
+   "scan": [
+    "Plastic012B",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.06,
+    0.06,
+    0.062
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "shiny touch spots",
+     "where": "where fingers press or hold",
+     "how": "smoother patch with soft border"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper faces and grooves",
+     "how": "thin film, wiped clean where used"
+    },
+    {
+     "what": "pale scuffs",
+     "where": "outer edges",
+     "how": "matte grey lines 5 to 30 long"
+    }
+   ],
+   "uv": "Shared small parts sheet at 10.24 px per cm, islands with own offset"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Stained oak boards",
+   "Ribbed oak panel",
+   "Aged bronze",
+   "Blue court carpet"
+  ],
+  "labels and print": {
+   "absent": "no words or labels on the bench; the seal hangs on the wall and has its own plan"
+  },
+  "seams and panel gaps": [
+   "front-panels",
+   "surround",
+   "platform-a"
+  ],
+  "vents and grilles": {
+   "absent": "no vents in the wood front"
+  },
+  "hinges and latches": {
+   "absent": "no doors in the original bench"
+  },
+  "feet and casters": [
+   "blocks",
+   "posts"
+  ],
+  "cables and strain relief": [
+   "worktop",
+   "side-box"
+  ],
+  "welds": {
+   "absent": "wood joinery; bronze caps are cast"
+  },
+  "screens and lights": {
+   "absent": "not lit itself"
+  },
+  "back": [
+   "blocks",
+   "worktop",
+   "lining"
+  ],
+  "underside": [
+   "worktop",
+   "lining"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 14800,
+   "keeps": "real ribs, caps, mouldings, shelves, nosings"
+  },
+  {
+   "triangles": 5200,
+   "keeps": "ribs in the normal texture, all caps and rails kept"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "plain boards, posts with simple caps, three steps"
+  },
+  {
+   "triangles": 260,
+   "keeps": "outline block with steps"
+  }
+ ],
+ "steps": [
+  "Overlay the plan of the mesh and fix posts, panels, side box and platform on its lines",
+  "Build the post with cap and foot once and set the two high ones at the bench and the two low ones at the side box",
+  "Fill the frames with the rib strip from court-bench and add base rails, top rails and the moulded cap",
+  "Build the judge side: worktop, knee space, two blocks with shelf, lining and cable hole",
+  "Build both platforms: tile risers and nosings for A, bent carpet for B",
+  "Give every board an own grain offset, then paint hand film, dust and walked places",
+  "Compare bench A and bench B with C494 and C512 and keep each small difference"
+ ],
+ "proof": [
+  "Front view of bench A and B beside the original",
+  "View from the judge seat over the worktop",
+  "Close view of cap, post and bronze foot",
+  "Steps from low down with tile, nosing and carpet edge",
+  "Top view with the outline of the mesh",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [
+  "rib strip and oak sheet from court-bench",
+  "post with bronze cap also in jury-box and courtroom-bar-rail"
+ ],
+ "decisions": [
+  {
+   "question": "What is the side box?",
+   "chosen": "Witness or clerk box without a chair inside",
+   "why": "The mesh has a low ribbed box at the end of the bench; chairs in it are separate objects."
+  },
+  {
+   "question": "Steps in the guide are four, here three",
+   "chosen": "Keep three steps of 200",
+   "why": "The shape and height of the original come first."
+  },
+  {
+   "question": "Microphones on the bench?",
+   "chosen": "None added",
+   "why": "The original has none and an added device would change the room."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g36-ct-dojfull": {
+   "object": "courtroom",
+   "source": "https://www.justice.gov/usao/justice-101/courtroom-image-gallery",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-pike": {
+   "object": "courtroom",
+   "source": "https://commons.wikimedia.org/wiki/File:Pike_County_Courthouse_(Arkansas)_009.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-boone": {
+   "object": "courtroom",
+   "source": "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_courtroom_front.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-witness": {
+   "object": "courtroom",
+   "source": "https://commons.wikimedia.org/wiki/File:Witness_stand_in_a_courtroom.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-dojwitness": {
+   "object": "courtroom",
+   "source": "https://www.justice.gov/usao/justice-101/courtroom-image-gallery",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-plan": {
+   "object": "courtroom",
+   "source": "https://www.wbdg.org/FFC/GSA/ARCHIVES/courts1997.pdf (page 110)",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-dojtable": {
+   "object": "courtroom",
+   "source": "https://www.justice.gov/usao/justice-101/courtroom-image-gallery",
+   "license": "unstated, reference use only"
+  },
+  "g36-tb-face": {
+   "object": "ribbed wood",
+   "source": "https://www.vandykes.com/half-round-red-oak-tambour/p/205854/",
+   "license": "unstated, reference use only"
+  },
+  "g36-tb-corner": {
+   "object": "ribbed wood",
+   "source": "https://andorwillow.com/products/super-flexible-ribbed-wood-panels",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-metz": {
+   "object": "courtroom",
+   "source": "https://commons.wikimedia.org/wiki/File:East_courtroom,_Judge%27s_bench_and_Jury_box,_Howard_M._Metzenbaum_U.S._Courthouse,_Cleveland,_Ohio_LCCN2010719484.tif",
+   "license": "unstated, reference use only"
+  },
+  "g25-kc-oakopen": {
+   "object": "kitchen cabinets and bar",
+   "source": "https://www.1stdibs.com/furniture/storage-case-pieces/cabinets/monumental-antique-oak-general-store-mercantile-counter/id-f_50788542",
+   "license": "unstated, reference use only"
+  },
+  "g25-kc-oakend": {
+   "object": "kitchen cabinets and bar",
+   "source": "https://www.1stdibs.com/furniture/storage-case-pieces/cabinets/monumental-antique-oak-general-store-mercantile-counter/id-f_50788542",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-button": {
+   "object": "courtroom",
+   "source": "https://www.urbanremainschicago.com/three-matching-original-historically-important-cast-bronze-cook-county-courts-building-interior-courtroom-bronze-plaques.html",
+   "license": "unstated, reference use only"
+  },
+  "g32-let-bronze": {
+   "object": "raised letters",
+   "source": "https://masterworkplaques.squarespace.com/blog/tag/rosettes",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-dojlectern": {
+   "object": "courtroom",
+   "source": "https://www.justice.gov/usao/justice-101/courtroom-image-gallery",
+   "license": "unstated, reference use only"
+  },
+  "g27-op-office": {
+   "object": "oval carpet platform",
+   "source": "https://commons.wikimedia.org/wiki/File:BP1_IS1_Carpeting.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g27-op-seam": {
+   "object": "oval carpet platform",
+   "source": "https://commons.wikimedia.org/wiki/File:Carpet_detail.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g9-bench-under": {
+   "object": "police bench",
+   "source": "https://www.1stdibs.com/furniture/seating/benches/large-oak-jury-bench-att-to-gunlocke/id-f_46715932",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+name: Check a remake
+on:
+  pull_request:
+    paths: ['remakes/**']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          BY: ${{ github.event.pull_request.user.login }}
+        run: |
+          git checkout -q "$BASE" -- tools data
+          mapfile -t F < <(git diff --name-only "$BASE"...HEAD -- 'remakes/*status.json' | xargs -r -d '\n' -n1 dirname)
+          [ ${#F[@]} -gt 0 ] || { echo "No status.json in this pull request"; exit 1; }
+          python3 tools/check_remake.py "${F[@]}" --by "$BY"

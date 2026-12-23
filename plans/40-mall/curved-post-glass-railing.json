@@ -1,0 +1,563 @@
+{
+ "object": "Glass railing with bowed steel end posts, short and long",
+ "slug": "curved-post-glass-railing",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   5520,
+   1208,
+   190
+  ],
+  "features": [
+   "height 1208",
+   "short piece 1776 long, long piece about 5520",
+   "at each end a flat grey steel post bowed like a bracket sign, about 100 wide in a 164 deep curve (tint.py RGB 105,105,105), with an upright pale flat post 78 by 133 inside it (RGB 187,188,187)",
+   "two square clamp arms per end that hold the glass",
+   "dark smoked glass panel with darker edges (picture H11_darkdecal2, black with soft alpha)",
+   "pale round top tube on short stubs, not touching the glass",
+   "long version stands on two foot plates"
+  ],
+  "places": [
+   "sr2_ug_chunk158_mall_int B53, B54, B57 and one more (short), B55, B56 with their foot plates (long); edges of the lobby steps"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Post mounted glass guard with laser cut curved plate posts, square glass clamps and round top rail",
+  "why": "posts of cut steel plate with clamped glass and a separate tube rail are a common shop and lobby guard; the bow shape is the original one",
+  "sources": [
+   "US patent 4,054,268, glass railing, 1977 (figures seen, saved as g40-cg-pat1 and -pat2)",
+   "Group 37 photos g37-gr-*: posts, clamps, foot plates of a railing maker"
+  ],
+  "period": {
+   "introduced": 1977,
+   "source": "US patent 4,054,268 of 18 October 1977 (figures seen)",
+   "note": "frameless glass guards with clamped panes and a tube on top are on record from that year"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Height",
+   "mm": 1208,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Short length",
+   "mm": 1776,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Long length",
+   "mm": 5520,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Bowed post (220 x 1160 x 164)",
+   "mm": [
+    220,
+    1160,
+    164
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Inner post (133 x 1208 x 78)",
+   "mm": [
+    133,
+    1208,
+    78
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Glass short (1250 x 900 x 12)",
+   "mm": [
+    1250,
+    900,
+    12
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Glass long (4990 x 900 x 12)",
+   "mm": [
+    4990,
+    900,
+    12
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Top tube",
+   "mm": 55,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Clamp (56 x 62 x 138)",
+   "mm": [
+    56,
+    62,
+    138
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Foot plate (300 x 21 x 188)",
+   "mm": [
+    300,
+    21,
+    188
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Glass thickness",
+   "mm": 12,
+   "from": "g37-gr-clamp sheet, 12 to 14 clamps"
+  }
+ ],
+ "views": {
+  "front": [
+   "g40-cg-pat2",
+   "g37-gr-whole"
+  ],
+  "back": [
+   "g37-gr-posts"
+  ],
+  "side": [
+   "g40-cg-pat1",
+   "g37-gr-fascia"
+  ],
+  "top": [
+   "g37-gr-rail"
+  ],
+  "underside": [
+   "g37-gr-base"
+  ]
+ },
+ "parts": [
+  {
+   "id": "bowed-posts",
+   "shape": "Flat steel box in the shape of a shallow bow, 164 wide with a long slot in the middle for the upright post, front and rear plates 12 thick, edges ground with radius 1",
+   "size_mm": [
+    220,
+    1160,
+    164
+   ],
+   "joins": "welded or bolted to the foot plate",
+   "photos": [
+    "g37-gr-whole",
+    "g37-gr-posts"
+   ],
+   "material": "Grey post steel",
+   "details": [
+    "rubbed paint at knee height",
+    "grind marks on the edges"
+   ]
+  },
+  {
+   "id": "inner-post",
+   "shape": "Straight rectangular tube 133 by 78 with a flat cap, runs through the slot of the bow and shows in front and behind it",
+   "size_mm": [
+    133,
+    1208,
+    78
+   ],
+   "joins": "welded to the foot plate and to the bow at two places",
+   "photos": [
+    "g37-gr-posts"
+   ],
+   "material": "Brushed pale steel",
+   "details": [
+    "cap joint line",
+    "prints near the top"
+   ]
+  },
+  {
+   "id": "clamp-arms",
+   "shape": "Square bars 56 by 62, 138 long, with a split clamp and 3 black gasket at the glass; two per end",
+   "size_mm": [
+    56,
+    62,
+    138
+   ],
+   "joins": "bolted through the post",
+   "photos": [
+    "g37-gr-clamp"
+   ],
+   "material": "Grey post steel",
+   "details": [
+    "two hex socket screws per clamp",
+    "gasket edge squeezed out 1"
+   ]
+  },
+  {
+   "id": "glass",
+   "shape": "Smoked safety glass 12 thick, corners radius 20, polished edges, clamped 25 deep; long piece in two panes with a 10 gap and a middle clamp pair on a slim post",
+   "size_mm": [
+    1250,
+    900,
+    12
+   ],
+   "joins": "held only by the clamps",
+   "photos": [
+    "g37-gr-clamp",
+    "g35-gs-pin",
+    "g36-gr-post"
+   ],
+   "material": "Smoked glass",
+   "details": [
+    "hand and knee prints",
+    "child finger marks low",
+    "dust along the clamps"
+   ]
+  },
+  {
+   "id": "top-tube",
+   "shape": "Round tube 55 across with end caps, one sleeve joint in the long version",
+   "size_mm": [
+    5230,
+    55,
+    55
+   ],
+   "joins": "saddles on the inner posts",
+   "photos": [
+    "g37-gr-rail",
+    "g37-gr-saddle"
+   ],
+   "material": "Brushed pale steel",
+   "details": [
+    "polished by hands",
+    "tiny scratches from rings"
+   ]
+  },
+  {
+   "id": "foot-plates",
+   "shape": "Steel plate 300 by 188 and 21 thick with rounded corners 8 and four anchor bolts",
+   "size_mm": [
+    300,
+    21,
+    188
+   ],
+   "joins": "anchors in the floor slab",
+   "photos": [
+    "g37-gr-base"
+   ],
+   "material": "Grey post steel",
+   "details": [
+    "mop dirt line",
+    "one bolt cap missing"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "clamp-screw",
+   "type": "hex socket screw",
+   "head": "round",
+   "drive": "hex socket 5",
+   "finish": "dull steel",
+   "size_mm": [
+    10,
+    0
+   ],
+   "count": 16,
+   "where": "clamps",
+   "photos": [
+    "g37-gr-clamp"
+   ]
+  },
+  {
+   "id": "anchor",
+   "type": "hex bolt with washer",
+   "head": "hex",
+   "drive": "hex 17",
+   "finish": "dull zinc",
+   "size_mm": [
+    17,
+    12
+   ],
+   "count": 8,
+   "where": "foot plates",
+   "photos": [
+    "g37-gr-base"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Grey post steel",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal012",
+    "Scratches003",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.412,
+    0.412,
+    0.412
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Brushed pale steel",
+   "scan": [
+    "Metal009",
+    "Metal049B",
+    "Fingerprints006",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.733,
+    0.737,
+    0.733
+   ],
+   "roughness": [
+    0.28,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "where hands reach, 850 to 1500 above the floor",
+     "how": "darker cloudy prints on the brush lines"
+    },
+    {
+     "what": "fine scratches",
+     "where": "lower half and edges",
+     "how": "short bright lines across the brush direction"
+    },
+    {
+     "what": "dirt in corners",
+     "where": "against frames, screws and joints",
+     "how": "grey-brown line 2 to 6 wide"
+    },
+    {
+     "what": "cleaning runs",
+     "where": "below level edges",
+     "how": "thin pale dried streaks"
+    }
+   ],
+   "uv": "brush lines run with the length of each strip; trim sheet 1024 px per m, every piece starts at another place; second UV set for prints and dirt"
+  },
+  {
+   "name": "Smoked glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "Fingerprints002",
+    "Fingerprints008"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.18,
+    0.18,
+    0.188
+   ],
+   "roughness": [
+    0.03,
+    0.2
+   ],
+   "wear": [
+    {
+     "what": "hand prints",
+     "where": "near edges and handles",
+     "how": "grease prints with wiped arcs"
+    },
+    {
+     "what": "dust edge",
+     "where": "lower 30 and corners",
+     "how": "grey film with a scalloped edge from the cloth"
+    },
+    {
+     "what": "scratches",
+     "where": "lower half",
+     "how": "fine curved lines seen only against the light"
+    },
+    {
+     "what": "dark edge",
+     "where": "edges and clamps",
+     "how": "soft darker border as the picture H11_darkdecal2 draws it"
+    }
+   ],
+   "uv": "512 px per m, every pane takes its own part of a 4096 dirt sheet; free edges green-black"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey post steel",
+   "Smoked glass",
+   "Brushed pale steel"
+  ],
+  "labels and print": {
+   "absent": "no words on it"
+  },
+  "seams and panel gaps": [
+   "glass",
+   "top-tube"
+  ],
+  "vents and grilles": {
+   "absent": "open gaps only"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens here"
+  },
+  "feet and casters": [
+   "foot-plates"
+  ],
+  "cables and strain relief": {
+   "absent": "no wire on it"
+  },
+  "welds": [
+   "bowed-posts",
+   "inner-post"
+  ],
+  "screens and lights": {
+   "absent": "no lamp on it"
+  },
+  "back": [
+   "clamp-arms",
+   "glass"
+  ],
+  "underside": [
+   "foot-plates"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3400,
+   "keeps": "plates with curve 24 steps, clamps with screws, round tube"
+  },
+  {
+   "triangles": 1400,
+   "keeps": "curve 12 steps, tube 8 sided"
+  },
+  {
+   "triangles": 380,
+   "keeps": "curve 6 steps, clamps as boxes"
+  },
+  {
+   "triangles": 60,
+   "keeps": "glass plane and two posts"
+  }
+ ],
+ "steps": [
+  "Trace the bow from B53 and smooth it.",
+  "Build one end with bow, inner post, clamps and foot plate.",
+  "Mirror it for the other end and set both lengths.",
+  "Cut glass with round corners and a middle support for the long one.",
+  "Set the top tube on its saddles above the posts.",
+  "Paint hand polish, prints and mop dirt."
+ ],
+ "proof": [
+  "Short and long version beside B53 and B56 with B55.",
+  "End view with the bow.",
+  "Clamp and gasket close.",
+  "Foot plate on the lobby floor without gap.",
+  "Glass from a flat angle with prints."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Long glass in one sheet",
+   "chosen": "two panes with a middle post",
+   "why": "a 5 m sheet on four clamps would bend; the added slim post stays behind the glass line"
+  },
+  {
+   "question": "Glass darkness",
+   "chosen": "smoked with darker edge",
+   "why": "the only picture on it is a black soft sheet, no clear glass"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g40-cg-pat2": {
+   "object": "curved post glass railing",
+   "source": "https://patents.google.com/patent/US4054268A/en",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-whole": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-posts": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 2)",
+   "license": "unstated, reference use only"
+  },
+  "g40-cg-pat1": {
+   "object": "curved post glass railing",
+   "source": "https://patents.google.com/patent/US4054268A/en",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-fascia": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 10)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-rail": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 4)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-base": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 9)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-clamp": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 14)",
+   "license": "unstated, reference use only"
+  },
+  "g36-gr-post": {
+   "object": "glass railings",
+   "source": "https://www.viewrail.com/glass-railing/posts/",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-saddle": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 12)",
+   "license": "unstated, reference use only"
+  }
+ }
+}

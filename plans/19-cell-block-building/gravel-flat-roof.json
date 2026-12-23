@@ -1,0 +1,564 @@
+{
+ "object": "Flat tar and gravel roof of the cell block with patches, drains and the broken roof edge (Hull01 roof faces and gravel edge pieces)",
+ "slug": "gravel-flat-roof",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   61370,
+   48000,
+   74020
+  ],
+  "features": [
+   "Large flat grey brown gravel field in three levels: main roof, lower brick wing roof and lower bay roof",
+   "big soft black moss and wet stains, strongest beside skylights and along the edge",
+   "tyre and foot free, no paths marked",
+   "round pale patch under the round skylight",
+   "square white spots where the original mesh has holes for hatches",
+   "at the broken edges the gravel layer hangs over rubble",
+   "roof is a walkable place with towers, skylights and guardhouse"
+  ],
+  "places": [
+   "roof faces of object 564 in sr2_chunk140 at heights 47.6 (main), 44.1 (brick wing) and 43.6 (bay), together 2992 square metres"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Built up tar and gravel roof: four felt layers in hot tar with loose and set gravel, the standard flat roof of American institutions since the 1870s",
+  "why": "The original texture is gravel with dark wet stains between low parapets. Photos show gravel fields with vents and metal edges, drawings show felt layers, curb and wall outlets.",
+  "sources": [
+   "https://inspectapedia.com/roof/Built-Up_Roofing.php",
+   "https://www.iko.com/comm/why-put-gravel-on-flat-roofs/",
+   "https://iibec.org/publication-post/2009-09-slusher/"
+  ],
+  "period": {
+   "introduced": "before 1880",
+   "source": "Search result text of the IIBEC article 2009-09-slusher dates built up roofs to the 1870s; Park Service roofing pages name tar and gravel in the 1870s (only seen in the search result, the page itself no longer opens)",
+   "note": "quite sure for the decade; the page text was read through the search result, not on the page"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "roof outline",
+   "mm": [
+    61370,
+    74020
+   ],
+   "from": "measured on object 564"
+  },
+  {
+   "what": "main roof height",
+   "mm": 47600,
+   "from": "measured on object 564"
+  },
+  {
+   "what": "brick wing roof height",
+   "mm": 44100,
+   "from": "measured from the foot of object 527 and object 265"
+  },
+  {
+   "what": "gravel texture repeat",
+   "mm": 5500,
+   "from": "measured from the texture coordinates of object 564"
+  },
+  {
+   "what": "stain texture repeat",
+   "mm": 20000,
+   "from": "measured from the texture coordinates of object 564"
+  },
+  {
+   "what": "gravel stone",
+   "mm": [
+    6,
+    16
+   ],
+   "from": "usual roofing gravel size, checked against the shovel in g19-gr-pour"
+  },
+  {
+   "what": "gravel layer",
+   "mm": 25,
+   "from": "estimate from g19-gr-layers and g19-gr-pour"
+  },
+  {
+   "what": "felt width",
+   "mm": 914,
+   "from": "36 inch felt from drawing g19-ro-ply"
+  },
+  {
+   "what": "patch disc",
+   "mm": 3600,
+   "from": "estimate from the pale round spot in the picture parapet.png against the round skylight"
+  }
+ ],
+ "views": {
+  "front": [
+   "g19-gr-field",
+   "g19-ro-esp"
+  ],
+  "back": [
+   "g19-ro-nyc",
+   "g19-ro-wet"
+  ],
+  "side": [
+   "g19-gr-edge",
+   "g19-gr-pour"
+  ],
+  "top": [
+   "g19-gr-pour",
+   "g19-ro-esp",
+   "g19-ro-sky"
+  ],
+  "underside": {
+   "none": "The underside of this roof is a closed concrete slab that no camera can reach in the scene.",
+   "tried": [
+    "Commons category Flat roofs",
+    "tar and gravel built-up roof photos gravel surface bare spots"
+   ],
+   "instead": "Only the slab edge in the broken bites is modeled, from g4-lintelspall and g19-co-corner"
+  }
+ },
+ "parts": [
+  {
+   "id": "gravel-field",
+   "shape": "Roof sheet with a gentle fall of 1 in 80 to the drains, 2 metre grid, stones from height blend; low drifts 30 high against curbs and parapets",
+   "size_mm": "whole roof, 2992 square metres",
+   "joins": "Meets parapet felt, skylight curbs and tower feet",
+   "photos": [
+    "g19-gr-field",
+    "g19-gr-pour",
+    "g19-ro-nyc"
+   ],
+   "material": "tar and gravel surface",
+   "details": [
+    "stones 6 to 16",
+    "drifts",
+    "wind bare streaks near corners"
+   ]
+  },
+  {
+   "id": "loose-stones",
+   "shape": "Sets of real loose stones in three densities, laid along paths, at drifts and round feet",
+   "size_mm": "patches of 1500 x 1500, stones 6 to 22",
+   "joins": "Lie on the sheet, sunk half",
+   "photos": [
+    "g19-gr-pour",
+    "g19-gr-field"
+   ],
+   "material": "tar and gravel surface",
+   "details": [
+    "one 60-stone cluster in 4 turns",
+    "bigger stones at edges"
+   ]
+  },
+  {
+   "id": "bare-felt",
+   "shape": "Fourteen spots where wind and feet have pushed the gravel away, showing lapped felt lines and shiny tar blisters",
+   "size_mm": "400 to 3000 wide",
+   "joins": "Cut in the gravel layer with a ragged edge",
+   "photos": [
+    "g19-gr-layers",
+    "g19-ro-ply",
+    "g19-ro-sky"
+   ],
+   "material": "bare felt and tar",
+   "details": [
+    "lap lines every 300",
+    "five blisters 200 wide, 20 high",
+    "cracked tar"
+   ]
+  },
+  {
+   "id": "felt-upturn",
+   "shape": "Felt collar that turns up 200 at skylights, stair room, guardhouse and pipes with a slanted strip below and tar brushed over the edge",
+   "size_mm": "200 high, 90 slant",
+   "joins": "Stuck on curb faces, gravel stops at its foot",
+   "photos": [
+    "g19-gr-layers",
+    "g19-ro-sky",
+    "g10-sk-curb"
+   ],
+   "material": "bare felt and tar",
+   "details": [
+    "three open corners",
+    "brush edge",
+    "old bucket ring"
+   ]
+  },
+  {
+   "id": "drains",
+   "shape": "Seven roof drains with cast domed strainers in shallow bowls, wet black ring and leaves",
+   "size_mm": "340 round, 130 high",
+   "joins": "Bowl let into the sheet at the low points beside the wall pipes",
+   "photos": [
+    "g19-gr-layers",
+    "g19-ro-wet"
+   ],
+   "material": "cast drain iron",
+   "details": [
+    "one strainer missing",
+    "leaf ring",
+    "standing water disc"
+   ]
+  },
+  {
+   "id": "scuppers",
+   "shape": "Rectangular outlets through the parapet with sheet lining and drip lip",
+   "size_mm": "220 x 120 x 620",
+   "joins": "Cut in the parapet of concrete-wall-kit, over the downpipes",
+   "photos": [
+    "g19-gr-layers",
+    "g19-gr-edge"
+   ],
+   "material": "cast drain iron",
+   "details": [
+    "bent lip",
+    "algae trail on the wall below"
+   ]
+  },
+  {
+   "id": "gravel-edge-break",
+   "shape": "Broken roof edge pieces: felt torn and hanging, gravel spilled over rubble, slab face with two bars",
+   "size_mm": "up to 3600 x 900",
+   "joins": "Joins the bite pieces of concrete-wall-kit on the east edge and south west corner",
+   "photos": [
+    "g19-co-corner",
+    "g4-lintelspall"
+   ],
+   "material": "bare felt and tar",
+   "details": [
+    "felt tongues of 100 to 400",
+    "stones on the ledge below"
+   ]
+  },
+  {
+   "id": "repairs",
+   "shape": "Old square felt patches, one with fresh black tar, and two boards left as walkway beside the skylights",
+   "size_mm": "900 x 900 to 1800 x 900",
+   "joins": "Lie on felt, tar bead round the edge",
+   "photos": [
+    "g19-gr-patch",
+    "g19-ro-ply"
+   ],
+   "material": "bare felt and tar",
+   "details": [
+    "patch corners lifted",
+    "tar drips",
+    "footmarks"
+   ]
+  },
+  {
+   "id": "dome-floor-ring",
+   "shape": "Raised round curb with felt collar in place of the pale painted disc, so the round skylight has a real opening below",
+   "size_mm": "3700 round, 180 high",
+   "joins": "Under the round light of roof-skylights",
+   "photos": [
+    "g10-sk-curb",
+    "g19-ro-sky"
+   ],
+   "material": "bare felt and tar",
+   "details": [
+    "lead collar",
+    "old water line"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "strainer-screws",
+   "type": "slotted round head screw",
+   "head": "round 14",
+   "drive": "slot",
+   "finish": "rusted",
+   "size_mm": [
+    8,
+    30
+   ],
+   "count": 21,
+   "where": "strainer rings, three each",
+   "photos": [
+    "g19-gr-layers"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "tar and gravel surface",
+   "scan": [
+    "tarred_gravel",
+    "gravel_floor",
+    "Gravel023",
+    "Moss002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    120,
+    114,
+    104
+   ],
+   "roughness": [
+    0.8,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "black damp moss",
+     "where": "north sides of skylights, low places and along the parapet, at the original stain spots",
+     "how": "clouds of 1 to 5 metres, 46,48,40 at 70 percent, soft edge"
+    },
+    {
+     "what": "light dusty stones",
+     "where": "centre of the fields",
+     "how": "156,150,138, tops only"
+    },
+    {
+     "what": "foot path",
+     "where": "from stair to hatch to guardhouse",
+     "how": "stones pressed in, 500 wide, slightly darker"
+    },
+    {
+     "what": "rust stain",
+     "where": "round the tower feet and below duct boxes",
+     "how": "orange brown 300 wide"
+    }
+   ],
+   "uv": "Tiling 4 x 4 metres at 1024 px per metre in two copies turned 90 degrees, blended by a 7 metre noise; stain map of the whole roof at 50 px per metre; bare spots by height blend"
+  },
+  {
+   "name": "bare felt and tar",
+   "scan": [
+    "Asphalt033",
+    "asphalt_pit_lane",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    52,
+    50,
+    48
+   ],
+   "roughness": [
+    0.35,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "sun cracks",
+     "where": "upper face of felt",
+     "how": "net of 20 to 60 wide cells, 1 wide"
+    },
+    {
+     "what": "grey dust",
+     "where": "lap lines",
+     "how": "104,100,92 at 35 percent"
+    },
+    {
+     "what": "shiny tar",
+     "where": "patches and upturn edge",
+     "how": "roughness .35 with brush marks"
+    }
+   ],
+   "uv": "Tiling 2 x 2 metres at 1024 px per metre, lap lines along v"
+  },
+  {
+   "name": "cast drain iron",
+   "scan": [
+    "rusty_metal_03",
+    "Rust004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    84,
+    68,
+    56
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "scale rust",
+     "where": "strainer ribs",
+     "how": "flakes 5 to 15"
+    },
+    {
+     "what": "black mud",
+     "where": "bowl",
+     "how": "36,32,26, wet roughness .3"
+    },
+    {
+     "what": "algae",
+     "where": "outlet lip and below",
+     "how": "70,80,44, 150 wide"
+    }
+   ],
+   "uv": "One 1024 sheet for strainer, bowl and outlet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "tar and gravel surface",
+   "bare felt and tar"
+  ],
+  "labels and print": {
+   "absent": "nothing is printed on the roof surface"
+  },
+  "seams and panel gaps": [
+   "bare-felt",
+   "repairs"
+  ],
+  "vents and grilles": [
+   "drains"
+  ],
+  "hinges and latches": {
+   "absent": "the roof hatch belongs to group 17"
+  },
+  "feet and casters": [
+   "felt-upturn"
+  ],
+  "cables and strain relief": {
+   "absent": "lamp cable runs belong to roof-lamp-arms"
+  },
+  "welds": {
+   "absent": "no steel joint in the roof surface"
+  },
+  "screens and lights": {
+   "absent": "no lamp on the surface itself"
+  },
+  "back": [
+   "gravel-edge-break"
+  ],
+  "underside": [
+   "gravel-edge-break"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 39000,
+   "keeps": "roof sheet, drifts, blisters, drains, 4,800 loose stones shared as clusters"
+  },
+  {
+   "triangles": 9500,
+   "keeps": "sheet with drifts, drains as discs, stones only in the height map"
+  },
+  {
+   "triangles": 2100,
+   "keeps": "flat levels with upturn strips"
+  },
+  {
+   "triangles": 320,
+   "keeps": "original roof faces with one baked map"
+  }
+ ],
+ "steps": [
+  "Take the three roof levels from object 564 and close the two hole spots with the hatch openings",
+  "Lay the fall to seven drain points near the existing downpipes",
+  "Paint the stain map after the original picture so the black clouds stay in place",
+  "Blend gravel copies, wind streaks, paths and bare felt",
+  "Model upturns, drains, scuppers and repairs and place them at every curb and foot",
+  "Fit the torn edge pieces to the wall bites",
+  "Scatter stone clusters by drift map and check for repeats from the guardhouse stair and from the air",
+  "Make detail levels and one baked map for the far level"
+ ],
+ "proof": [
+  "Black stain clouds lie at the original places in a top view",
+  "No repeat visible from the tower ladder height of 20 metres",
+  "Gravel never cuts through skylight curbs or doors",
+  "Drains sit at the lowest points and above a pipe",
+  "Close picture of a bare spot shows felt laps and stone edge",
+  "Holes of the original are closed or filled by a hatch"
+ ],
+ "reuse": [
+  "Parapet faces and copings from concrete-wall-kit",
+  "17-cranes-towers-and-roofs/roof-hatch fills the hole near world x 1647, z -1046"
+ ],
+ "decisions": [
+  {
+   "question": "Close the white holes of the original?",
+   "chosen": "Yes, with hatch and plain roof",
+   "why": "They are mesh holes seen as white squares; one lies under the group 17 roof hatch, the other on the east side becomes wall"
+  },
+  {
+   "question": "Real stones or height map?",
+   "chosen": "Both, stones only in clusters near the player",
+   "why": "2992 square metres of real stones would cost millions of triangles"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g19-gr-field": {
+   "object": "gravel roof",
+   "source": "https://www.iko.com/comm/why-put-gravel-on-flat-roofs/",
+   "license": "unstated, reference use only"
+  },
+  "g19-ro-esp": {
+   "object": "flat roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_-_Eastern_State_Penitentiary,_2125_Fairmount_Avenue,_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,354-170_(CT).tif",
+   "license": "unstated, reference use only"
+  },
+  "g19-ro-nyc": {
+   "object": "flat roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Azul_Rooftop_Bar_2.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-ro-wet": {
+   "object": "flat roof",
+   "source": "https://inspectapedia.com/roof/Built-Up_Roofing.php",
+   "license": "unstated, reference use only"
+  },
+  "g19-gr-edge": {
+   "object": "gravel roof",
+   "source": "https://www.iko.com/comm/why-put-gravel-on-flat-roofs/",
+   "license": "unstated, reference use only"
+  },
+  "g19-gr-pour": {
+   "object": "gravel roof",
+   "source": "https://www.iko.com/comm/why-put-gravel-on-flat-roofs/",
+   "license": "unstated, reference use only"
+  },
+  "g19-ro-sky": {
+   "object": "flat roof",
+   "source": "https://inspectapedia.com/roof/Built-Up_Roofing.php",
+   "license": "unstated, reference use only"
+  },
+  "g19-gr-layers": {
+   "object": "gravel roof",
+   "source": "https://www.hometips.com/repair-fix/built-up-flat-roof.html",
+   "license": "unstated, reference use only"
+  },
+  "g19-ro-ply": {
+   "object": "flat roof",
+   "source": "https://inspectapedia.com/roof/Built-Up_Roofing.php",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-curb": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Coulton_Skylight_NOLA.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-co-corner": {
+   "object": "concrete",
+   "source": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g4-lintelspall": {
+   "object": "entrance surround",
+   "source": "https://www.richardsonandstarling.co.uk/blog/concrete-lintel-repair-falkirk/",
+   "license": "unstated, reference use only"
+  },
+  "g19-gr-patch": {
+   "object": "gravel roof",
+   "source": "https://www.hometips.com/repair-fix/built-up-flat-roof.html",
+   "license": "unstated, reference use only"
+  }
+ }
+}

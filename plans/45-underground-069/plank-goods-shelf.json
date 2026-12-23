@@ -1,0 +1,479 @@
+{
+ "object": "Rough plank shelves: kiosk goods shelf and store rack",
+ "slug": "plank-goods-shelf",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   7958,
+   2570,
+   1268
+  ],
+  "features": [
+   "grey square posts with level bars, planks laid across",
+   "kiosk shelf 4297 wide with three levels and a lower L wing of two levels at one end",
+   "store rack 7958 wide with three wide shelves and three pairs of posts that stand above the top shelf",
+   "plank tops warm brown 106,91,74, posts grey 91,89,84 with layers"
+  ],
+  "places": [
+   "Snack kiosk in the great hall and store corner of the theatre room. 2 in sr2_ug_chunk069_cv (object at x, height, z in metres): 934 at -1040.7, -82.6, 614.7; 3028 at -1136.8, -36.5, 761.0"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Site built timber stock shelving from square posts, bearers and loose planks",
+  "why": "post pairs with cross bearers and planks laid on top are ordinary carpenter shelving",
+  "sources": [
+   "photo page of library id g24-lp-top (plank)",
+   "photo page of library id g15-rail-top (boards on posts)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic timber shelf; no product page was matched",
+   "note": "plain carpentry; the form has stayed the same for decades because it is joined by hand from ordinary stock material"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Store rack (7958 x 2570 x 1268)",
+   "mm": [
+    7958,
+    2570,
+    1268
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Kiosk shelf (4297 x 1065 x 1868)",
+   "mm": [
+    4297,
+    1065,
+    1868
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Store shelf levels (300, 1270, 2470)",
+   "mm": [
+    300,
+    1270,
+    2470
+   ],
+   "from": "read from the end picture"
+  },
+  {
+   "what": "Kiosk levels (130, 560, 1040)",
+   "mm": [
+    130,
+    560,
+    1040
+   ],
+   "from": "read from the end picture"
+  },
+  {
+   "what": "Post (140 x 140)",
+   "mm": [
+    140,
+    140
+   ],
+   "from": "read from the end picture of the store rack"
+  },
+  {
+   "what": "Kiosk post (75 x 75)",
+   "mm": [
+    75,
+    75
+   ],
+   "from": "read from the end picture"
+  },
+  {
+   "what": "Plank thickness",
+   "mm": 38,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Plank width",
+   "mm": 190,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g15-rail-top",
+   "g24-lp-front"
+  ],
+  "back": [
+   "g24-lp-back"
+  ],
+  "side": [
+   "g15-rail-bolts",
+   "g24-lp-end"
+  ],
+  "top": [
+   "g24-lp-top",
+   "g15-rail-top"
+  ],
+  "underside": [
+   "g24-lp-back",
+   "g14-pal-broken"
+  ]
+ },
+ "parts": [
+  {
+   "id": "posts",
+   "shape": "Square sawn posts with chamfered arrises 4 and flat rough ends",
+   "size_mm": [
+    140,
+    2570,
+    140
+   ],
+   "joins": "stand on the floor, bolted to the bearers",
+   "photos": [
+    "g15-rail-bolts",
+    "g24-lp-end"
+   ],
+   "material": "Grey posts and bars",
+   "details": [
+    "long drying cracks",
+    "saw rings on the ends"
+   ]
+  },
+  {
+   "id": "cross-bearers",
+   "shape": "Level bars 90 by 60 between front and back post at each level",
+   "size_mm": [
+    1268,
+    90,
+    60
+   ],
+   "joins": "one bolt through each post",
+   "photos": [
+    "g15-rail-bolts"
+   ],
+   "material": "Grey posts and bars",
+   "details": [
+    "ends stand 40 past the posts"
+   ]
+  },
+  {
+   "id": "long-bars",
+   "shape": "Front and back bars under the plank edges, 90 by 45, joined over a post",
+   "size_mm": [
+    3980,
+    90,
+    45
+   ],
+   "joins": "nailed on the bearers",
+   "photos": [
+    "g24-lp-edge",
+    "g24-lp-batten"
+   ],
+   "material": "Grey posts and bars",
+   "details": [
+    "half lap joint at the middle posts"
+   ]
+  },
+  {
+   "id": "shelf-planks",
+   "shape": "Six planks 190 wide side by side per level, gaps 3 to 12, ends not in line",
+   "size_mm": [
+    3980,
+    38,
+    190
+   ],
+   "joins": "loose on the bars, every third one nailed",
+   "photos": [
+    "g24-lp-top",
+    "g15-rail-top"
+   ],
+   "material": "Brown shelf planks",
+   "details": [
+    "cupped 3",
+    "dark rings of cans",
+    "one plank slid 60 out"
+   ]
+  },
+  {
+   "id": "low-wing",
+   "shape": "Kiosk only: L wing with two lower levels 850 and 520 high that joins the main shelf",
+   "size_mm": [
+    1100,
+    560,
+    1250
+   ],
+   "joins": "rests on the first post pair and on two short legs behind",
+   "photos": [
+    "g15-rail-top",
+    "g24-lp-end"
+   ],
+   "material": "Brown shelf planks",
+   "details": [
+    "short legs added below the free end"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "post-bolts",
+   "type": "carriage bolt",
+   "head": "round domed 22",
+   "drive": "square neck, hex nut",
+   "finish": "brown rust",
+   "size_mm": [
+    10,
+    220
+   ],
+   "count": 36,
+   "where": "bearer to post",
+   "photos": [
+    "g15-rail-bolts"
+   ]
+  },
+  {
+   "id": "plank-nails",
+   "type": "wire nail",
+   "head": "flat round 9",
+   "drive": "hammered",
+   "finish": "brown rust",
+   "size_mm": [
+    4,
+    90
+   ],
+   "count": 40,
+   "where": "every third plank",
+   "photos": [
+    "g24-lp-batten"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Brown shelf planks",
+   "scan": [
+    "Planks021",
+    "Wood026",
+    "Wood066",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.416,
+    0.357,
+    0.29
+   ],
+   "roughness": [
+    0.72,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "raised grey grain",
+     "where": "upper faces",
+     "how": "silver-grey ridges with dark grooves between"
+    },
+    {
+     "what": "end checks",
+     "where": "last 40 to 200 of each board",
+     "how": "black splits 1 to 4 wide"
+    },
+    {
+     "what": "nail stains",
+     "where": "round every nail",
+     "how": "blue-black halo with a run along the grain"
+    },
+    {
+     "what": "damp foot",
+     "where": "lowest 60 to 200",
+     "how": "darker band with a pale salt edge"
+    },
+    {
+     "what": "clean squares",
+     "where": "where cartons stood",
+     "how": "lighter dust free fields"
+    }
+   ],
+   "uv": "grain runs with each board; one trim sheet with ten different boards at 1024 px per m, each board starts elsewhere; end grain strip on the same sheet"
+  },
+  {
+   "name": "Grey posts and bars",
+   "scan": [
+    "Planks021",
+    "Wood026",
+    "Wood066",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.357,
+    0.349,
+    0.329
+   ],
+   "roughness": [
+    0.72,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "raised grey grain",
+     "where": "upper faces",
+     "how": "silver-grey ridges with dark grooves between"
+    },
+    {
+     "what": "end checks",
+     "where": "last 40 to 200 of each board",
+     "how": "black splits 1 to 4 wide"
+    },
+    {
+     "what": "nail stains",
+     "where": "round every nail",
+     "how": "blue-black halo with a run along the grain"
+    },
+    {
+     "what": "damp foot",
+     "where": "lowest 60 to 200",
+     "how": "darker band with a pale salt edge"
+    }
+   ],
+   "uv": "grain runs with each board; one trim sheet with ten different boards at 1024 px per m, each board starts elsewhere; end grain strip on the same sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Brown shelf planks",
+   "Grey posts and bars"
+  ],
+  "labels and print": {
+   "absent": "no words or labels on the original"
+  },
+  "seams and panel gaps": [
+   "shelf-planks",
+   "long-bars"
+  ],
+  "vents and grilles": {
+   "absent": "no openings for air"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": [
+   "posts"
+  ],
+  "cables and strain relief": {
+   "absent": "no electricity in it"
+  },
+  "welds": {
+   "absent": "no welded joint"
+  },
+  "screens and lights": {
+   "absent": "gives no light"
+  },
+  "back": [
+   "cross-bearers",
+   "long-bars"
+  ],
+  "underside": [
+   "shelf-planks",
+   "long-bars"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2400,
+   "keeps": "single planks with cupping, bolts"
+  },
+  {
+   "triangles": 800,
+   "keeps": "planks with straight edges"
+  },
+  {
+   "triangles": 250,
+   "keeps": "one slab per level, posts"
+  },
+  {
+   "triangles": 80,
+   "keeps": "slabs and two posts"
+  }
+ ],
+ "steps": [
+  "Cut posts, bearers and bars from the trim sheet at the measured heights.",
+  "Lay six planks per level with own gaps and end offsets.",
+  "Build the kiosk version with L wing and add its two hidden legs.",
+  "Add the post bolts with washers and the blue-black nail stains.",
+  "Bevel every outer edge that a player can see from 1 m, unwrap by material and bake the fine shapes into the lower detail levels.",
+  "Paint the wear listed with each material from its cause: ceiling drips, hands, feet and damp ground; no even noise.",
+  "Place all copies from the original positions and give each its own turn of wear and drips."
+ ],
+ "proof": [
+  "Long view of both shelves beside the original.",
+  "Shelf from below with bars and plank gaps.",
+  "Post foot on the floor and bolt close-up.",
+  "Close-up from 0.5 m at the joints and fasteners: every part touches or is held by the part named in the plan.",
+  "Back and underside pictures show finished faces without holes or missing sides.",
+  "Same camera and light as the original picture: outline, colour and proportions agree side by side."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Free hanging wing",
+   "chosen": "two short legs added behind",
+   "why": "the wing of the original floats at its free end; the legs stand out of sight and nothing else changes"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g15-rail-top": {
+   "object": "garden rail",
+   "source": "https://www.stainlesscablerailing.com/galleries/cable-railing-hardware-lusby-md/",
+   "license": "unstated, reference use only"
+  },
+  "g24-lp-front": {
+   "object": "loose planks and sticks",
+   "source": "https://www.1stdibs.com/furniture/building-garden/architectural-elements/19th-century-french-wood-plank-panel-whitewashed-antique-charm/id-f_52014452/",
+   "license": "unstated, reference use only"
+  },
+  "g24-lp-back": {
+   "object": "loose planks and sticks",
+   "source": "https://www.1stdibs.com/furniture/building-garden/architectural-elements/19th-century-french-wood-plank-panel-whitewashed-antique-charm/id-f_52014452/",
+   "license": "unstated, reference use only"
+  },
+  "g15-rail-bolts": {
+   "object": "garden rail",
+   "source": "https://www.alamy.com/stock-photo-rusty-bolts-and-bands-on-old-pier-piling-19133728.html",
+   "license": "unstated, reference use only"
+  },
+  "g24-lp-end": {
+   "object": "loose planks and sticks",
+   "source": "https://www.1stdibs.com/furniture/seating/benches/19th-c-swedish-long-rustic-iron-wood-plank-bench/id-f_48049972/",
+   "license": "unstated, reference use only"
+  },
+  "g24-lp-top": {
+   "object": "loose planks and sticks",
+   "source": "https://www.1stdibs.com/furniture/seating/benches/19th-c-swedish-long-rustic-iron-wood-plank-bench/id-f_48049972/",
+   "license": "unstated, reference use only"
+  },
+  "g14-pal-broken": {
+   "object": "wood pallet",
+   "source": "https://commons.wikimedia.org/wiki/File:BrokenPallet.jpeg",
+   "license": "unstated, reference use only"
+  },
+  "g24-lp-edge": {
+   "object": "loose planks and sticks",
+   "source": "https://www.1stdibs.com/furniture/building-garden/architectural-elements/19th-century-french-wood-plank-panel-whitewashed-antique-charm/id-f_52014452/",
+   "license": "unstated, reference use only"
+  },
+  "g24-lp-batten": {
+   "object": "loose planks and sticks",
+   "source": "https://www.1stdibs.com/furniture/building-garden/architectural-elements/19th-century-french-wood-plank-panel-whitewashed-antique-charm/id-f_52014452/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

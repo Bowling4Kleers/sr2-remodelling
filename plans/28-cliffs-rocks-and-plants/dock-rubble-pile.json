@@ -1,0 +1,753 @@
+{
+ "original": {
+  "size_mm": [
+   12900,
+   10200,
+   2900
+  ],
+  "features": [
+   "low wide heap of brown earth, 10.5 x 10 x 2.6 m, with 32 pieces in and around it",
+   "tilted grey slabs about 1.4 x 1.5 m and 0.25 to 0.55 m thick, blunt boulders, one big brown block of 2.1 x 2.6 x 1.3 m",
+   "mossy dark spots on the earth",
+   "22 more grey slabs and tilted boxes of 0.9 to 1.9 m lie beside it as poopile03chunks and poopile07chunks"
+  ],
+  "places": [
+   "PI140_03poopile05 in sr2_chunk140, y -1.6 to 1.3, with the slab groups PI140_03poopile03chunks and 07chunks",
+   "three rough slopes of the same rubble under water, PI140_03poopile, 01 and 02, each 7.4 x 11.1 x 12.7 m, y -17 to -3.3"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; slabs are plain boxes with a brick wall texture",
+   "the earth is a smooth bump of few triangles",
+   "under water slopes have 32 triangles each"
+  ],
+  "keep": [
+   "outline and height of the heap, since players climb it",
+   "place and tilt of the slabs and the brown block",
+   "slab colour (.364,.386,.395)"
+  ]
+ },
+ "counterpart": {
+  "variant": "Dumped demolition rubble of reinforced concrete floor slabs and earth, used as shore fill",
+  "why": "SR2 shows tilted grey slab pieces, a brown block, boulders and earth in one heap by the dock and going down into the water; broken floor slabs and earth tipped at a shore give the same shapes and sizes.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Moscow%2C_Durova_Street%2C_paving%2C_heap_of_dirt%2C_Sept_2025_01.jpg (photo of earth with broken slabs)",
+   "https://commons.wikimedia.org/wiki/File:Grush%C3%B6g%2C_rivningsh%C3%B6g_nedanf%C3%B6r_Ramberget%2C_S4025398.jpg (photo of a rubble heap)",
+   "https://commons.wikimedia.org/wiki/File:Beach_at_Sant_Adri%C3%A0_de_Bes%C3%B2s_08.jpg (photo of blocks at a shore)",
+   "Library photo g16-ws-broken (broken concrete with loose stone)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "g28-heap-slabs and g28-heap-cone, photos of rubble heaps",
+   "note": "Waste heap without a maker. Steel reinforced concrete slabs were in common use long before 2008, and the heap is planned without any plastic or part made after 2007."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "heap with outer pieces width x depth x height",
+   "mm": [
+    12900,
+    10200,
+    2900
+   ],
+   "from": "measured on the SR2 mesh, zero is its lowest point at y -1.6"
+  },
+  {
+   "what": "earth body",
+   "mm": [
+    10500,
+    10000,
+    2600
+   ],
+   "from": "measured on the SR2 mesh"
+  },
+  {
+   "what": "slab pieces width x depth",
+   "mm": [
+    1400,
+    1500
+   ],
+   "from": "measured on the SR2 mesh"
+  },
+  {
+   "what": "slab thickness in the heap",
+   "mm": [
+    250,
+    550
+   ],
+   "from": "measured on the SR2 mesh, tilted boxes"
+  },
+  {
+   "what": "separate slabs beside it",
+   "mm": [
+    900,
+    1900
+   ],
+   "from": "measured on 22 boxes"
+  },
+  {
+   "what": "brown block",
+   "mm": [
+    2100,
+    2600,
+    1300
+   ],
+   "from": "measured on the SR2 mesh"
+  },
+  {
+   "what": "steel bars in the slabs",
+   "mm": [
+    12,
+    16
+   ],
+   "from": "estimate, common bar size, not read from a source"
+  },
+  {
+   "what": "stone grains in the concrete",
+   "mm": [
+    8,
+    32
+   ],
+   "from": "estimate from g28-heap-close and g16-ws-broken"
+  },
+  {
+   "what": "largest move of the new surface",
+   "mm": 80,
+   "from": "chosen so players still climb the same way"
+  }
+ ],
+ "views": {
+  "front": [
+   "g28-heap-cone",
+   "g28-heap-weeds"
+  ],
+  "back": [
+   "g28-heap-back"
+  ],
+  "side": [
+   "g28-heap-slabs",
+   "g28-heap-shore",
+   "g28-heap-stone"
+  ],
+  "top": [
+   "g28-heap-top",
+   "g28-heap-close"
+  ],
+  "underside": [
+   "g4-lintelspall"
+  ]
+ },
+ "parts": [
+  {
+   "id": "earth-body",
+   "shape": "Bumpy heap of brown earth with stones, steeper on the land side, washed channels 50 to 150 mm deep and small slides at the foot.",
+   "size_mm": [
+    10500,
+    10000,
+    2600
+   ],
+   "joins": "lies on the ground sheet of group 29 and runs out in crumbs over 0.6 m",
+   "photos": [
+    "g28-heap-cone",
+    "g28-heap-slabs",
+    "g28-heap-top"
+   ],
+   "material": "RubbleEarth",
+   "details": [
+    "slope of about 30 to 35 degrees",
+    "stones 20 to 120 mm in the surface",
+    "washed channels"
+   ]
+  },
+  {
+   "id": "floor-slabs",
+   "shape": "Broken plates of cast concrete with one smooth and one rough face, straight cast edge on one side and jagged breaks on the others.",
+   "size_mm": [
+    1500,
+    1400,
+    250
+   ],
+   "joins": "stick in the earth at the SR2 tilt, lower third buried",
+   "photos": [
+    "g28-heap-slabs",
+    "g28-heap-back",
+    "g16-ws-broken"
+   ],
+   "material": "BrokenConcrete",
+   "details": [
+    "cast edge with 15 mm bevel",
+    "stones stand out in the break",
+    "one corner cracked through"
+   ]
+  },
+  {
+   "id": "double-slabs",
+   "shape": "Thicker pieces for the 0.55 m boxes: a slab with a broken beam stub below it, so the box shape stays filled.",
+   "size_mm": [
+    1500,
+    1400,
+    550
+   ],
+   "joins": "sit on the earth and on other slabs",
+   "photos": [
+    "g28-heap-back",
+    "g4-lintelspall",
+    "g16-ws-broken"
+   ],
+   "material": "BrokenConcrete",
+   "details": [
+    "beam stub 250 mm wide",
+    "board marks on the beam side",
+    "broken end with bent bars"
+   ]
+  },
+  {
+   "id": "steel-bars",
+   "shape": "Ribbed round bars that stick out of six broken faces, bent down, rusty, 100 to 500 mm long.",
+   "size_mm": [
+    14,
+    500,
+    14
+   ],
+   "joins": "cast into the slabs, pale rust ring at the exit",
+   "photos": [
+    "g16-ws-broken",
+    "g4-lintelspall"
+   ],
+   "material": "RustySteel",
+   "details": [
+    "ribs across every 10 mm",
+    "ends cut or torn",
+    "two bars still joined by tie wire"
+   ]
+  },
+  {
+   "id": "brown-block",
+   "shape": "Large block of cast concrete stained brown by earth and rust, as a piece of an old foundation with a step on one side.",
+   "size_mm": [
+    2100,
+    2600,
+    1300
+   ],
+   "joins": "half sunk into the foot of the heap",
+   "photos": [
+    "g28-heap-slabs",
+    "g4-streaks"
+   ],
+   "material": "StainedBlock",
+   "details": [
+    "board lines every 140 mm",
+    "worn corners",
+    "soil line around the foot"
+   ]
+  },
+  {
+   "id": "boulders",
+   "shape": "Natural grey boulders between the slabs, copies of the nine cliff blocks at 0.6 to 1.5 m.",
+   "size_mm": [
+    1500,
+    1200,
+    900
+   ],
+   "joins": "pressed into the earth and lean on slabs",
+   "photos": [
+    "g28-heap-shore",
+    "g28-heap-blocks",
+    "g28-heap-stone"
+   ],
+   "material": "RubbleStone",
+   "details": [
+    "earth stuck on the lower half",
+    "dry pale tops",
+    "no two the same way round"
+   ]
+  },
+  {
+   "id": "small-rubble",
+   "shape": "Fist sized pieces of concrete, brick and stone that rolled to the foot and fill the gaps.",
+   "size_mm": [
+    160,
+    120,
+    80
+   ],
+   "joins": "lie loose on earth and ground up to 1.5 m from the heap",
+   "photos": [
+    "g28-heap-close",
+    "g28-heap-cone",
+    "g28-heap-top"
+   ],
+   "material": "BrokenConcrete",
+   "details": [
+    "one in twelve is red brick",
+    "larger pieces lie farther out",
+    "dust below them"
+   ]
+  },
+  {
+   "id": "weeds-and-moss",
+   "shape": "Moss on the damp shaded side where SR2 shows dark spots, and a few dry grass tufts in the earth.",
+   "size_mm": [
+    500,
+    400,
+    120
+   ],
+   "joins": "grow in earth pockets, not on fresh breaks",
+   "photos": [
+    "g28-heap-weeds",
+    "g28-heap-cone"
+   ],
+   "material": "RubbleMoss",
+   "details": [
+    "moss patches 0.2 to 0.6 m",
+    "six dry tufts",
+    "roots in the slides"
+   ]
+  },
+  {
+   "id": "under-water-slopes",
+   "shape": "Three rough slopes of blocks and slabs under the water, covered by brown film, built from the same pieces on a bumpy base.",
+   "size_mm": [
+    7400,
+    11100,
+    12700
+   ],
+   "joins": "start under the dock edge and end in the gravel at y -17",
+   "photos": [
+    "g28-heap-shore",
+    "g28-heap-blocks",
+    "g28-rub-under"
+   ],
+   "material": "UnderwaterRubble",
+   "details": [
+    "slabs mostly on the upper third",
+    "silt on flat faces",
+    "green hair near the surface"
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "RubbleEarth",
+   "scan": [
+    "brown_mud",
+    "Ground003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.36,
+    0.32,
+    0.26
+   ],
+   "roughness": [
+    0.85,
+    1
+   ],
+   "uv": "World scale from above and from the sides, repeats of 2.0 m and 4.7 m mixed by noise.",
+   "wear": [
+    {
+     "what": "rain channels",
+     "where": "slopes",
+     "how": "lighter washed lines with small stones"
+    },
+    {
+     "what": "damp foot",
+     "where": "lowest 300 mm",
+     "how": "darker by a third"
+    },
+    {
+     "what": "dry crust",
+     "where": "top",
+     "how": "pale with fine cracks"
+    }
+   ],
+   "scan_to_add": "PolyHaven brown_mud is in the catalog and still has to be downloaded"
+  },
+  {
+   "name": "BrokenConcrete",
+   "scan": [
+    "concrete_debris",
+    "Concrete034",
+    "broken_wall"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.364,
+    0.386,
+    0.395
+   ],
+   "roughness": [
+    0.75,
+    0.97
+   ],
+   "uv": "Every slab has its own place on two 2048 px sheets at 1 px per mm; broken faces and cast faces are mapped apart and each copy takes another part of the scan.",
+   "wear": [
+    {
+     "what": "rough break with stones",
+     "where": "all broken faces",
+     "how": "height detail of 5 to 15 mm"
+    },
+    {
+     "what": "rust runs",
+     "where": "below bars",
+     "how": "brown streaks 100 to 400 mm"
+    },
+    {
+     "what": "dirt line",
+     "where": "where it enters the earth",
+     "how": "brown band 50 to 150 mm"
+    },
+    {
+     "what": "lichen spots",
+     "where": "old upper faces",
+     "how": "grey and orange dots 10 to 40 mm"
+    }
+   ],
+   "scan_use": "concrete_debris and broken_wall for breaks, Concrete034 for cast faces"
+  },
+  {
+   "name": "StainedBlock",
+   "scan": [
+    "Concrete048",
+    "Concrete034"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.36,
+    0.31
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "uv": "Every slab has its own place on two 2048 px sheets at 1 px per mm; broken faces and cast faces are mapped apart and each copy takes another part of the scan.",
+   "wear": [
+    {
+     "what": "brown stain",
+     "where": "lower two thirds",
+     "how": "uneven earth wash"
+    },
+    {
+     "what": "worn corners",
+     "where": "upper edges",
+     "how": "round with visible stones"
+    },
+    {
+     "what": "white salt",
+     "where": "upper cracks",
+     "how": "thin pale lines"
+    }
+   ]
+  },
+  {
+   "name": "RustySteel",
+   "scan": [
+    "Metal055A"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.3,
+    0.18,
+    0.12
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "uv": "Strip mapping along the bar at 4 px per mm.",
+   "wear": [
+    {
+     "what": "deep rust",
+     "where": "whole bar",
+     "how": "flaky brown skin"
+    },
+    {
+     "what": "rubbed spots",
+     "where": "bends",
+     "how": "dark metal shows"
+    },
+    {
+     "what": "pale ring",
+     "where": "exit from the concrete",
+     "how": "rust colored halo 20 mm"
+    }
+   ]
+  },
+  {
+   "name": "RubbleStone",
+   "scan": [
+    "Rock051",
+    "Rock028"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.31,
+    0.31,
+    0.3
+   ],
+   "roughness": [
+    0.65,
+    0.93
+   ],
+   "uv": "Sheets of the nine blocks from cliff-boulders with a random scan shift for each copy.",
+   "wear": [
+    {
+     "what": "earth crust",
+     "where": "lower half",
+     "how": "brown clods and dust"
+    },
+    {
+     "what": "scratches",
+     "where": "edges",
+     "how": "pale lines from dumping"
+    },
+    {
+     "what": "black film",
+     "where": "old tops",
+     "how": "thin dark patches"
+    }
+   ]
+  },
+  {
+   "name": "RubbleMoss",
+   "scan": [
+    "Moss002",
+    "withered_grass"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.25,
+    0.28,
+    0.15
+   ],
+   "roughness": [
+    0.9,
+    1
+   ],
+   "uv": "Mask over the earth in world size plus cushion cards on a shared 1024 px sheet.",
+   "wear": [
+    {
+     "what": "dry tips",
+     "where": "sunny rim",
+     "how": "yellow brown"
+    },
+    {
+     "what": "torn patches",
+     "where": "near the climbing way",
+     "how": "bare earth between"
+    },
+    {
+     "what": "dust",
+     "where": "cushion tops",
+     "how": "grey brown film"
+    }
+   ]
+  },
+  {
+   "name": "UnderwaterRubble",
+   "scan": [
+    "Rock058",
+    "low_tide_rocks"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.2,
+    0.21,
+    0.17
+   ],
+   "roughness": [
+    0.25,
+    0.6
+   ],
+   "uv": "World scale mapping with 3 m repeat, one 1024 px mask for each slope.",
+   "wear": [
+    {
+     "what": "silt",
+     "where": "upward faces",
+     "how": "pale brown film up to 10 mm"
+    },
+    {
+     "what": "green hair",
+     "where": "upper 1.5 m",
+     "how": "cards 20 to 150 mm"
+    },
+    {
+     "what": "brown film",
+     "where": "deeper than 1 m",
+     "how": "matt olive brown"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "BrokenConcrete",
+   "RubbleEarth"
+  ],
+  "labels and print": {
+   "absent": "waste heap without labels"
+  },
+  "seams and panel gaps": [
+   "floor-slabs",
+   "double-slabs"
+  ],
+  "vents and grilles": {
+   "absent": "no openings in rubble"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": {
+   "absent": "lies on the ground"
+  },
+  "cables and strain relief": {
+   "absent": "no cables planned in the heap"
+  },
+  "welds": {
+   "absent": "bars are tied with wire, not welded"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "earth-body",
+   "brown-block"
+  ],
+  "underside": [
+   "floor-slabs",
+   "under-water-slopes"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 18000,
+   "keeps": "heap with all slabs, bars, small pieces, closer than 20 m"
+  },
+  {
+   "triangles": 6500,
+   "keeps": "20 to 55 m: slabs, boulders and big pieces, bars as two sided strips"
+  },
+  {
+   "triangles": 2200,
+   "keeps": "55 to 140 m: earth body with slab outlines"
+  },
+  {
+   "triangles": 500,
+   "keeps": "farther than 140 m: one joined shape"
+  }
+ ],
+ "steps": [
+  "Read the place, tilt and size of the 32 pieces and 22 separate slabs from the three SR2 meshes.",
+  "Model four thin slabs, two slabs with beam stub, the brown block and eight small pieces with real broken faces.",
+  "Shape the earth body over the SR2 bump within 80 mm, with channels and slides that do not lift the climbing way.",
+  "Set slabs into the same tilt and place, bury the lower third and leave no floating corner.",
+  "Add bent bars to six breaks that face the dock and keep them above 0.4 m from the climbing way.",
+  "Fill gaps with nine-block boulders and small rubble that rolls out up to 1.5 m.",
+  "Build the three under water slopes from the same pieces on a bumpy base inside the SR2 outline.",
+  "Paint moss where the SR2 dark spots sit, add six dry tufts, bake and make four detail levels."
+ ],
+ "proof": [
+  "heap from the dock beside the original",
+  "top view with SR2 slab outlines drawn over it",
+  "close view of a break with stones and a bar",
+  "climbing test path over the heap",
+  "under water view of the slopes",
+  "far view from the yard"
+ ],
+ "reuse": [
+  "boulders from cliff-boulders",
+  "dry tufts from cattail-and-grass-tufts",
+  "moss cushions from island-cliffs"
+ ],
+ "cost": "One heap at 18,000 triangles near, 22 slabs beside it at about 5,000 together, three under water slopes at 3,000 each; SR2 total is about 3,000.",
+ "decisions": [
+  {
+   "question": "What is the poopile?",
+   "chosen": "A heap of broken concrete, earth and stone",
+   "why": "slabs, a block and boulders are in the mesh, nothing like droppings"
+  },
+  {
+   "question": "Brick wall texture on the slabs?",
+   "chosen": "Cast grey concrete in the same average color",
+   "why": "SR2 put a grey brick picture on flat boxes; tilted boxes of 1.4 x 1.5 m are slabs, not brick walls"
+  },
+  {
+   "question": "Steel bars, which SR2 does not show?",
+   "chosen": "Few, only out of broken faces, away from the climbing way",
+   "why": "real broken floor slabs show them"
+  }
+ ],
+ "object": "Heap of broken concrete, earth and stone by the dock (PI140_03poopile)",
+ "slug": "dock-rubble-pile",
+ "file": "none yet",
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g28-heap-cone": {
+   "object": "dock rubble pile",
+   "source": "https://commons.wikimedia.org/wiki/File:Grush%C3%B6g%2C_rivningsh%C3%B6g_nedanf%C3%B6r_Ramberget%2C_S4025398.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-heap-weeds": {
+   "object": "dock rubble pile",
+   "source": "https://commons.wikimedia.org/wiki/File:Igreja_Velha%2C_S%C3%A3o_Roque%2C_Funchal_-_26_Jan_2012_-_SDC15381.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g28-heap-back": {
+   "object": "dock rubble pile",
+   "source": "https://commons.wikimedia.org/wiki/File:Moscow%2C_Durova_Street%2C_paving%2C_heap_of_dirt%2C_Sept_2025_02.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-heap-slabs": {
+   "object": "dock rubble pile",
+   "source": "https://commons.wikimedia.org/wiki/File:Moscow%2C_Durova_Street%2C_paving%2C_heap_of_dirt%2C_Sept_2025_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-heap-shore": {
+   "object": "dock rubble pile",
+   "source": "https://commons.wikimedia.org/wiki/File:Beach_at_Sant_Adri%C3%A0_de_Bes%C3%B2s_08.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-heap-stone": {
+   "object": "dock rubble pile",
+   "source": "https://commons.wikimedia.org/wiki/File:Moscow%2C_view_from_Shelepikhinsky_bridge_-_demolition%2C_May_2025_11.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-heap-top": {
+   "object": "dock rubble pile",
+   "source": "https://commons.wikimedia.org/wiki/File:Construction_waste_HK.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-heap-close": {
+   "object": "dock rubble pile",
+   "source": "https://commons.wikimedia.org/wiki/File:Meander_Rubble.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g4-lintelspall": {
+   "object": "entrance surround",
+   "source": "https://www.richardsonandstarling.co.uk/blog/concrete-lintel-repair-falkirk/",
+   "license": "unstated, reference use only"
+  },
+  "g16-ws-broken": {
+   "object": "parking block",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-08-01_Demolished_turtarrier.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-streaks": {
+   "object": "entrance surround",
+   "source": "https://forum.nachi.org/t/brown-streaks-on-basement-walls/122816",
+   "license": "unstated, reference use only"
+  },
+  "g28-heap-blocks": {
+   "object": "dock rubble pile",
+   "source": "https://commons.wikimedia.org/wiki/File:Closer_shot_of_culvert_on_slope_with_riprap_around_the_base_of_pipe_in_Shasta-Trinity_National_Forest.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,466 @@
+{
+ "object": "Dirty grey green tarpaulin thrown over goods with a long floor part",
+ "slug": "green-tarpaulin",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   3810,
+   1711,
+   5257
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: E09_marquise_ca [96 118 92] in set tarp. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: E09_marquise_ca [96 118 92] looks like [70 78 57] through B28_d_detail*1.00. Compare the finished model with these second numbers",
+   "stiff grey green cloth",
+   "high part over a block shaped load with sloped sides",
+   "long flat part on the floor in front",
+   "uneven outer line",
+   "dark dirt over the folds"
+  ],
+  "places": [
+   "World position x, height, z in metres. 1 in sr2_intfamismeatplant: object 791 at -556.5, 16.6, 619.6. In the hall beside the press, it covers a stack."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "coated woven tarpaulin with eyelets",
+  "why": "The tarp photos show green coating, woven grid, hem with eyelets, long folds and dirt in the hollows.",
+  "sources": [
+   "green tarpaulin thrown over a heap: folds, dirt, eyelet hem - https://www.flickr.com/photos/7786842@N02/55691141471/",
+   "tarpaulin cloth close: woven grid under shiny coating - https://www.flickr.com/photos/204564744@N07/55710458422/",
+   "dark green tarps hung on a fence - https://www.flickr.com/photos/bartholmy/55696214617/",
+   "crumpled tarp lying on the ground, deep folds and dirt in the hollows - https://commons.wikimedia.org/wiki/File:Archaelogical_Site,_Farmlands_Trail,_PEI_(16156390191).jpg"
+  ],
+  "period": {
+   "introduced": "by 1959",
+   "source": "https://en.wikipedia.org/wiki/Oilcloth (Wikipedia, Oilcloth)",
+   "note": "Page opened and the year read there. The page says oilcloth became a word for vinyl on cloth by the late 1950s."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (3810 x 1711 x 5257)",
+   "mm": [
+    3810,
+    1711,
+    5257
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "covered block top (2000 x 1500)",
+   "mm": [
+    2000,
+    1500
+   ],
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "floor part length",
+   "mm": 3000,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "cloth thickness",
+   "mm": 0.6,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "hem width",
+   "mm": 40,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "eyelet across",
+   "mm": 22,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "eyelet spacing",
+   "mm": 500,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-tp-green"
+  ],
+  "back": [
+   "g39-tp-fence",
+   "g39-tp-green"
+  ],
+  "side": [
+   "g24-cb-tarp",
+   "g39-tp-green"
+  ],
+  "top": [
+   "g24-cb-tarp"
+  ],
+  "underside": {
+   "none": "photos show only the outer face of tarps",
+   "tried": [
+    "Flickr tag tarpaulin",
+    "Flickr tags rug striped",
+    "library search rug, tarp, velvet",
+    "Flickr tags blood floor",
+    "Flickr tag garbagebags"
+   ],
+   "instead": "build a closed cloth with a second darker face at raised edges and a dark block body below"
+  }
+ },
+ "parts": [
+  {
+   "id": "cover",
+   "shape": "Cloth over the block with tight lines from the corners, dished top and hanging sides.",
+   "size_mm": [
+    3000,
+    1711,
+    2200
+   ],
+   "joins": "lies on the hidden block",
+   "photos": [
+    "g39-tp-green",
+    "g39-tp-fence"
+   ],
+   "material": "Grey green coated cloth",
+   "details": [
+    "corner folds",
+    "dust pool in the dished top"
+   ]
+  },
+  {
+   "id": "floor-part",
+   "shape": "Long flat part on the floor with rolled folds up to 40 high and shoe prints.",
+   "size_mm": [
+    3810,
+    60,
+    3000
+   ],
+   "joins": "part of the same cloth",
+   "photos": [
+    "g24-cb-tarp"
+   ],
+   "material": "Grey green coated cloth",
+   "details": [
+    "rolled folds",
+    "dirt in hollows",
+    "the edge line is uneven and lies flat at most places"
+   ]
+  },
+  {
+   "id": "hem",
+   "shape": "Folded and welded hem with brass eyelets each 500, two torn out.",
+   "size_mm": [
+    40,
+    2,
+    14000
+   ],
+   "joins": "heat welded seam",
+   "photos": [
+    "g39-tp-pvc",
+    "g39-tp-green"
+   ],
+   "material": "Grey green coated cloth",
+   "details": [
+    "eyelet with green rim",
+    "torn hole with threads"
+   ]
+  },
+  {
+   "id": "rope",
+   "shape": "Loose thin rope through three eyelets with a knot, end on the floor.",
+   "size_mm": [
+    8,
+    8,
+    2600
+   ],
+   "joins": "knotted at one eyelet",
+   "photos": [
+    "g39-tp-fence",
+    "g39-tp-green"
+   ],
+   "material": "Grey plastic rope",
+   "details": [
+    "frayed end",
+    "soft loops",
+    "the rope lies on the floor over most of its length"
+   ]
+  },
+  {
+   "id": "covered-stack",
+   "shape": "Dark crate shaped body that is seen only below the raised rear edge.",
+   "size_mm": [
+    1900,
+    1450,
+    1300
+   ],
+   "joins": "stands on the floor",
+   "photos": [
+    "g37-cr-frame"
+   ],
+   "material": "Old dark crate boards",
+   "details": [
+    "board edges",
+    "shadow gap",
+    "two skids below and a board gap of 5"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "eyelet",
+   "type": "brass eyelet",
+   "head": "ring",
+   "drive": "none",
+   "finish": "green brown brass",
+   "size_mm": [
+    22,
+    2,
+    22
+   ],
+   "count": 26,
+   "where": "hem",
+   "photos": [
+    "g39-tp-pvc"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Grey green coated cloth",
+   "scan": [
+    "Fabric019",
+    "Plastic012B",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.376,
+    0.463,
+    0.361
+   ],
+   "roughness": [
+    0.4,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "grey dust",
+     "where": "top and folds",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "dark dirt line",
+     "where": "hollows and floor part",
+     "how": "1 to 8 wide, thickest in the corner"
+    },
+    {
+     "what": "creases",
+     "where": "pale lines along old folds",
+     "how": "sharp fold lines with pale broken colour"
+    },
+    {
+     "what": "tears and frays",
+     "where": "two eyelets and one corner",
+     "how": "ragged edge with loose threads 5 to 40 long"
+    },
+    {
+     "what": "water marks",
+     "where": "dished top as ring",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Grey plastic rope",
+   "scan": [
+    "Rope001",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.549,
+    0.541,
+    0.494
+   ],
+   "roughness": [
+    0.6,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "dark dirt line",
+     "where": "floor length",
+     "how": "1 to 8 wide, thickest in the corner"
+    },
+    {
+     "what": "tears and frays",
+     "where": "end",
+     "how": "ragged edge with loose threads 5 to 40 long"
+    },
+    {
+     "what": "rubbed bright",
+     "where": "knot",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Old dark crate boards",
+   "scan": [
+    "Planks023A",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.361,
+    0.298,
+    0.227
+   ],
+   "roughness": [
+    0.7,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey dust",
+     "where": "upper edges",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "dents",
+     "where": "corners",
+     "how": "shallow dished spots 10 to 60 across, seen in the shine"
+    },
+    {
+     "what": "water marks",
+     "where": "lower edge",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey green coated cloth",
+   "Grey plastic rope",
+   "Old dark crate boards"
+  ],
+  "labels and print": {
+   "absent": "no words on the tarp"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "hem"
+  ],
+  "vents and grilles": {
+   "absent": "cloth cover"
+  },
+  "hinges and latches": {
+   "absent": "loose cloth"
+  },
+  "feet and casters": [
+   "covered-stack"
+  ],
+  "cables and strain relief": {
+   "absent": "rope only"
+  },
+  "welds": {
+   "absent": "hem is heat welded cloth, no metal"
+  },
+  "back": [
+   "cover"
+  ],
+  "underside": [
+   "covered-stack"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3400,
+   "keeps": "folds, rolled hem, eyelets, rope"
+  },
+  {
+   "triangles": 1400,
+   "keeps": "folds baked, hem flat"
+  },
+  {
+   "triangles": 420,
+   "keeps": "main folds and floor part"
+  },
+  {
+   "triangles": 90,
+   "keeps": "block shape with flat front"
+  }
+ ],
+ "steps": [
+  "Put a block below and simulate the cloth to the original outline",
+  "Keep high block, slope and long floor part at the original sizes",
+  "Add the welded hem, brass eyelets and the loose rope",
+  "Bake fine wrinkles and the woven grid to the normal map",
+  "Paint dirt in hollows, pale crease lines and dust on top",
+  "Check contact on the floor, no hanging edge without reason"
+ ],
+ "proof": [
+  "Four sides beside the original",
+  "Corner fold close",
+  "Hem with eyelet and rope",
+  "Floor part in low light",
+  "Raised rear edge with dark stack",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "What is below the tarp?",
+   "chosen": "A dark crate stack, hardly seen",
+   "why": "The original has only the cloth, so a simple body closes the view below the edge."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-tp-green": {
+   "object": "green tarpaulin",
+   "source": "https://www.flickr.com/photos/7786842@N02/55691141471/",
+   "license": "unstated, reference use only"
+  },
+  "g39-tp-fence": {
+   "object": "green tarpaulin",
+   "source": "https://www.flickr.com/photos/bartholmy/55696214617/",
+   "license": "unstated, reference use only"
+  },
+  "g24-cb-tarp": {
+   "object": "crumpled blankets",
+   "source": "https://commons.wikimedia.org/wiki/File:Archaelogical_Site,_Farmlands_Trail,_PEI_(16156390191).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g39-tp-pvc": {
+   "object": "green tarpaulin",
+   "source": "https://www.flickr.com/photos/204564744@N07/55710458422/",
+   "license": "unstated, reference use only"
+  },
+  "g37-cr-frame": {
+   "object": "crates",
+   "source": "https://commons.wikimedia.org/wiki/File:240_MM_gun_shipping_crate_-_DPLA_-_c69e2dc78c4a527343cda41a17bc496a.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

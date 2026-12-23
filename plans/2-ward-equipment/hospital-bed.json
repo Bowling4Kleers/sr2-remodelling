@@ -1,0 +1,1239 @@
+{
+ "object": "Hospital bed",
+ "slug": "hospital-bed",
+ "file": "Ward02/game/LOD0/Bed.glb",
+ "original": {
+  "features": [
+   "Off-white frame with a deep long side beam and a closed pan below the mattress",
+   "Head and foot boards: tube frame with one wide wood panel and a smaller wood block above it",
+   "Four half side rails with cut-corner outline and two inner bars; on one side raised, on the other side hanging down",
+   "Pale grey-white bedding: mattress with rounded edges, raised head end, a folded sheet band across, one pillow",
+   "Four big single casters on short forks under cross boxes",
+   "A central box at the head end below the frame",
+   "Low dents and folds in the bedding shape"
+  ],
+  "places": [
+   "hospital_bed_A04 at x 1633.42, y 1069.06",
+   "row A02 to A06 along the ward, turned 45 degrees, each under a reading light",
+   "seen from both sides, the ends and from above"
+  ],
+  "size_mm": [
+   3046.4,
+   1423.4,
+   1263.8
+  ],
+  "game_mesh": "hospital_bed_A04",
+  "game_triangles": 1952
+ },
+ "current": {
+  "faults": [
+   "Blanket and sheet are not in the game bed; the game shows one pale sheet with a fold band",
+   "Rails are bright metal tube; in the game they are off-white with cut corners",
+   "All rails are up, the game has one side lowered",
+   "Mattress underside, motor and pan are missing",
+   "Bedding looks new: no stains, thin pilling or pressed hollows"
+  ],
+  "keep": "Board layout with the two wood parts, frame color, caster form",
+  "picture": "hospital-bed.jpg"
+ },
+ "counterpart": {
+  "variant": "Hill-Rom Centra 850, light painted version with oak-pattern end panels, c.1985 to 1995",
+  "why": "The only bed line found with all points of the game bed: off-white frame, framed wood panel boards, four half rails that drop below the frame, deep base beams and single big casters. Used Centra and Century photos show wear on all sides.",
+  "sources": [
+   "https://www.dotmed.com/listing/hospital-bed/hill-rom/850-centra/713080",
+   "https://activerain.com/blogsview/3650481/hill-rom-840-used-electric-hospital-beds-for-sale-san-diego (foot end)",
+   "https://www.directbids.com/medical-equipment-auctions/hill-rom-century-hospital-bed-refurbished-wj80i0sz (head end, worn side)",
+   "https://www.allsurplus.com/asset/3226/8907 (side, one rail down)",
+   "https://bid.centurionservice.com/lot-details/index/catalog/691/lot/920315/HILL-ROM-HOSPITAL-BED (deck)",
+   "https://heritagepropsla.com/products/hill-rom-century-hospital-bed"
+  ],
+  "period": {
+   "introduced": "before 1993",
+   "source": "US FDA device report 673 received 9 June 1992 for a bed CENTRA 850 of Hill-Rom Co., Inc. (public record, https://api.fda.gov/device/event.json?search=device.brand_name:centra+AND+device.manufacturer_d_name:hill&sort=date_received:asc)",
+   "note": "High confidence that the 850 was in hospital use by June 1992. The first sales year was not found. A film prop house lists a bed of the same family (Century) as 1980s."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "overall length, width, height",
+   "mm": [
+    3046,
+    1423,
+    1264
+   ],
+   "from": "game mesh measured, kept because the ward is built for it"
+  },
+  {
+   "what": "scale to the real bed",
+   "mm": [
+    1.33,
+    1.33,
+    1.33
+   ],
+   "from": "real length about 2290 mm by the listed 84 x 39 inch class; small parts below use the real size times 1.15 to stay readable"
+  },
+  {
+   "what": "mattress",
+   "mm": [
+    2830,
+    1290,
+    190
+   ],
+   "from": "game mesh top and side view"
+  },
+  {
+   "what": "mattress top height",
+   "mm": [
+    840,
+    900
+   ],
+   "from": "game mesh side view, foot and head end"
+  },
+  {
+   "what": "end board height above the frame",
+   "mm": [
+    540,
+    690
+   ],
+   "from": "game mesh, foot and head"
+  },
+  {
+   "what": "board tube",
+   "mm": [
+    46,
+    46
+   ],
+   "from": "game mesh end view"
+  },
+  {
+   "what": "wide wood panel",
+   "mm": [
+    1160,
+    200
+   ],
+   "from": "game mesh end view"
+  },
+  {
+   "what": "upper wood block",
+   "mm": [
+    650,
+    118
+   ],
+   "from": "game mesh end view"
+  },
+  {
+   "what": "side rail outline",
+   "mm": [
+    840,
+    240
+   ],
+   "from": "game mesh side view"
+  },
+  {
+   "what": "rail tube",
+   "mm": 28,
+   "from": "game mesh; real tube 25"
+  },
+  {
+   "what": "side beam height",
+   "mm": [
+    40,
+    120
+   ],
+   "from": "game mesh side view"
+  },
+  {
+   "what": "caster wheel",
+   "mm": [
+    185,
+    42
+   ],
+   "from": "game mesh side view; real one 127 to 150"
+  }
+ ],
+ "views": {
+  "front": [
+   "g2-hospital-bed-foot",
+   "g2-hospital-bed-centra",
+   "g2-hospital-bed-heritage"
+  ],
+  "back": [
+   "g2-hospital-bed-head"
+  ],
+  "side": [
+   "g2-hospital-bed-side",
+   "g2-hospital-bed-used"
+  ],
+  "top": [
+   "g2-hospital-bed-deck",
+   "g2-hospital-bed-stack",
+   "g2-hospital-bed-sheet"
+  ],
+  "underside": [
+   "g2-hospital-bed-drawing",
+   "g2-hospital-bed-actuator",
+   "g2-hospital-bed-springs"
+  ]
+ },
+ "parts": [
+  {
+   "id": "base-frame",
+   "shape": "Base with two long beams 60 x 90 mm, slightly bowed up, and two cross boxes 120 x 130 mm above the casters, welded.",
+   "size_mm": [
+    2300,
+    1060,
+    220
+   ],
+   "joins": "Carries four casters and the two lift arms",
+   "photos": [
+    "g2-hospital-bed-centra",
+    "g2-hospital-bed-used",
+    "g2-hospital-bed-side"
+   ],
+   "material": "Off-white enamel",
+   "details": [
+    "weld beads 5 mm",
+    "rounded beam corners 8",
+    "pedal shaft hole",
+    "drip marks"
+   ]
+  },
+  {
+   "id": "lift-arms",
+   "shape": "Two pairs of parallel arms 50 x 30 mm, inclined 35 degrees, with cross tube and pivot sleeves.",
+   "size_mm": [
+    620,
+    900,
+    260
+   ],
+   "joins": "Pins with cotter clips in base and upper frame",
+   "photos": [
+    "g2-hospital-bed-centra",
+    "g2-hospital-bed-side",
+    "g2-hospital-bed-used"
+   ],
+   "material": "Off-white enamel",
+   "details": [
+    "pivot sleeves 44 mm",
+    "grease ring",
+    "pin heads"
+   ]
+  },
+  {
+   "id": "upper-frame",
+   "shape": "Frame of 40 x 80 mm side beam in the deep step shape of the game, end cross beams with board sockets.",
+   "size_mm": [
+    2990,
+    1230,
+    120
+   ],
+   "joins": "Rests on the lift arms, boards plug in the ends",
+   "photos": [
+    "g2-hospital-bed-used",
+    "g2-hospital-bed-head",
+    "g2-hospital-bed-centra"
+   ],
+   "material": "Off-white enamel",
+   "details": [
+    "step along the beam",
+    "board sockets",
+    "roller bumpers 60 mm at the head end"
+   ]
+  },
+  {
+   "id": "deck",
+   "shape": "Four deck plates with rolled edge 25 mm: head, seat, knee, foot, rows of holes 24 mm, head plate raised 6 degrees.",
+   "size_mm": [
+    2800,
+    1230,
+    30
+   ],
+   "joins": "Hinged to each other with sleeves and pins",
+   "photos": [
+    "g2-hospital-bed-deck",
+    "g2-hospital-bed-stack",
+    "g2-hospital-bed-used"
+   ],
+   "material": "Off-white enamel",
+   "details": [
+    "2 rows of holes",
+    "hinge gap 12",
+    "rust patch at the middle",
+    "straps for the mattress"
+   ]
+  },
+  {
+   "id": "under-pan",
+   "shape": "Closed pan below the deck as in the game mesh, folded sheet with one cross joint and six slots.",
+   "size_mm": [
+    2700,
+    1180,
+    45
+   ],
+   "joins": "Screwed to the upper frame",
+   "photos": [
+    "g2-hospital-bed-drawing",
+    "g2-hospital-bed-actuator"
+   ],
+   "material": "Off-white enamel",
+   "details": [
+    "cross joint at the middle",
+    "slots 6 x 60",
+    "dust streaks"
+   ]
+  },
+  {
+   "id": "motor-box",
+   "shape": "Housing at the head end below the frame as in the game: 380 x 300 x 190 mm with motor and gear, two actuators in front.",
+   "size_mm": [
+    380,
+    300,
+    190
+   ],
+   "joins": "Bolted under the upper frame",
+   "photos": [
+    "g2-hospital-bed-drawing",
+    "g2-hospital-bed-actuator"
+   ],
+   "material": "Dark motor plastic",
+   "details": [
+    "vent slots",
+    "warning label",
+    "cable bundle with clips"
+   ]
+  },
+  {
+   "id": "head-board",
+   "shape": "Tube frame 46 mm with corner radius 60, wide wood-pattern panel 1160 x 200 and upper block 650 x 118 mm.",
+   "size_mm": [
+    1423,
+    60,
+    690
+   ],
+   "joins": "Two steel posts plug 120 mm in the frame sockets",
+   "photos": [
+    "g2-hospital-bed-head",
+    "g2-hospital-bed-foot"
+   ],
+   "material": "Oak pattern laminate",
+   "details": [
+    "3 mm edge band",
+    "panel sunk 6 mm",
+    "two brackets on the back",
+    "scratches in a fan"
+   ]
+  },
+  {
+   "id": "foot-board",
+   "shape": "Same form, 540 mm high, with a lower control door 300 x 70 mm and plates.",
+   "size_mm": [
+    1423,
+    60,
+    540
+   ],
+   "joins": "Two steel posts plug in the frame sockets",
+   "photos": [
+    "g2-hospital-bed-foot",
+    "g2-hospital-bed-heritage",
+    "g2-hospital-bed-stack"
+   ],
+   "material": "Oak pattern laminate",
+   "details": [
+    "control door 1.5 mm gap",
+    "red number plate",
+    "rubbed lower edge"
+   ]
+  },
+  {
+   "id": "side-rails",
+   "shape": "Four half rails, tube 28 mm, outline 840 x 240 mm with cut corners, two inner bars, brushed arms below; two up and two hanging 330 mm lower.",
+   "size_mm": [
+    840,
+    40,
+    560
+   ],
+   "joins": "Two flat arms per rail on pivots with latch at the side beam",
+   "photos": [
+    "g2-hospital-bed-side",
+    "g2-hospital-bed-deck",
+    "g2-hospital-bed-used"
+   ],
+   "material": "Off-white enamel",
+   "details": [
+    "latch knob 30 mm",
+    "arm pivots 32",
+    "paint worn at the grip side",
+    "one bar bent 4 mm"
+   ]
+  },
+  {
+   "id": "mattress",
+   "shape": "Foam mattress 2830 x 1290 x 190 mm in a sheet, rounded edges 45 mm, follows the raised head end.",
+   "size_mm": [
+    2830,
+    1290,
+    190
+   ],
+   "joins": "Lies on the deck between the rails, 30 mm to the boards",
+   "photos": [
+    "g2-hospital-bed-side",
+    "g2-hospital-bed-heritage",
+    "g2-hospital-bed-centra"
+   ],
+   "material": "Used white cotton",
+   "details": [
+    "welt seam around the edge",
+    "hollow where a person lies",
+    "corner pleats"
+   ]
+  },
+  {
+   "id": "sheet",
+   "shape": "Bottom sheet pulled over, tucked in, with a loose top sheet turned down as a 250 mm band across the bed as in the game.",
+   "size_mm": [
+    2840,
+    1340,
+    4
+   ],
+   "joins": "Over the mattress, tucked 60 mm under it",
+   "photos": [
+    "g2-hospital-bed-sheet",
+    "g2-hospital-bed-pillow"
+   ],
+   "material": "Used white cotton",
+   "details": [
+    "hem 25 mm with stitch row",
+    "18 tension folds from the corners",
+    "band edge lifted 12 mm"
+   ]
+  },
+  {
+   "id": "pillow",
+   "shape": "Pillow 650 x 420 x 130 mm with an open-end slip, one corner pushed in, slightly turned.",
+   "size_mm": [
+    420,
+    650,
+    130
+   ],
+   "joins": "Lies on the raised head end",
+   "photos": [
+    "g2-hospital-bed-pillow",
+    "g2-hospital-bed-sheet"
+   ],
+   "material": "Used white cotton",
+   "details": [
+    "hollow from a head",
+    "slip hem 40 mm",
+    "side seam rope",
+    "two ears at the open end"
+   ]
+  },
+  {
+   "id": "casters",
+   "shape": "Four single casters 185 mm, 42 mm wide, fork 5 mm sheet, dished wheel, two with brake pedals.",
+   "size_mm": [
+    200,
+    120,
+    235
+   ],
+   "joins": "Stem in the cross boxes",
+   "photos": [
+    "g2-hospital-bed-centra",
+    "g2-hospital-bed-foot",
+    "g2-hospital-bed-used"
+   ],
+   "material": "Grey caster rubber",
+   "details": [
+    "axle bolt",
+    "thread guard",
+    "hair round the axle"
+   ]
+  },
+  {
+   "id": "pedal",
+   "shape": "Brake and steer pedal with one red and one grey pad on a bent bar at the middle of one side.",
+   "size_mm": [
+    60,
+    420,
+    120
+   ],
+   "joins": "On the shaft through the base beam",
+   "photos": [
+    "g2-hospital-bed-used",
+    "g2-hospital-bed-side",
+    "g2-hospital-bed-deck"
+   ],
+   "material": "Red pedal plastic",
+   "details": [
+    "ribbed pad",
+    "worn middle",
+    "bar 14 mm"
+   ]
+  },
+  {
+   "id": "power-cord",
+   "shape": "Grey cord 9 mm from the motor box to the wall behind the head, plug at an outlet, one loop on a hook.",
+   "size_mm": [
+    9,
+    9,
+    2600
+   ],
+   "joins": "Strain relief at the motor box, plug in the wall outlet",
+   "photos": [
+    "g2-hospital-bed-deck",
+    "g2-hospital-bed-used"
+   ],
+   "material": "Grey cord",
+   "details": [
+    "hook at the head board",
+    "floor grime at the lowest part"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "pivot-pin",
+   "type": "clevis pin 12 mm with clip",
+   "head": "domed",
+   "drive": "clip",
+   "finish": "zinc",
+   "size_mm": [
+    20,
+    20,
+    6
+   ],
+   "count": 16,
+   "where": "lift arms and rail arms",
+   "photos": [
+    "g2-hospital-bed-side",
+    "g2-hospital-bed-used"
+   ]
+  },
+  {
+   "id": "panel-screw",
+   "type": "sheet screw 4 mm",
+   "head": "oval with cup washer",
+   "drive": "Phillips",
+   "finish": "nickel",
+   "size_mm": [
+    11,
+    11,
+    3
+   ],
+   "count": 16,
+   "where": "wood panels from the back",
+   "photos": [
+    "g2-hospital-bed-head"
+   ]
+  },
+  {
+   "id": "socket-bolt",
+   "type": "hex bolt M10",
+   "head": "hex",
+   "drive": "17 mm wrench",
+   "finish": "zinc",
+   "size_mm": [
+    17,
+    17,
+    7
+   ],
+   "count": 8,
+   "where": "board brackets at the head end",
+   "photos": [
+    "g2-hospital-bed-head"
+   ]
+  },
+  {
+   "id": "pan-screw",
+   "type": "sheet screw 5 mm",
+   "head": "hex washer",
+   "drive": "8 mm wrench",
+   "finish": "zinc",
+   "size_mm": [
+    11,
+    11,
+    5
+   ],
+   "count": 14,
+   "where": "edge of the lower pan",
+   "photos": [
+    "g2-hospital-bed-drawing"
+   ]
+  },
+  {
+   "id": "axle",
+   "type": "axle bolt M12 with lock nut",
+   "head": "hex",
+   "drive": "19 mm wrench",
+   "finish": "zinc",
+   "size_mm": [
+    19,
+    70,
+    19
+   ],
+   "count": 4,
+   "where": "casters",
+   "photos": [
+    "g2-hospital-bed-foot"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "side-rails",
+   "travel": "swing down 330 mm in an arc along the bed",
+   "gap_mm": "14 to the side beam, 22 to the mattress"
+  },
+  {
+   "part": "deck",
+   "travel": "head plate 0 to 60 degrees, now 6",
+   "gap_mm": "12 at the hinges"
+  },
+  {
+   "part": "lift-arms",
+   "travel": "height 150 mm",
+   "gap_mm": "10 to the base beams"
+  },
+  {
+   "part": "casters",
+   "travel": "swivel 360",
+   "gap_mm": "6 in the fork, 25 to the frame"
+  },
+  {
+   "part": "pedal",
+   "travel": "20 degrees",
+   "gap_mm": "9 to the beam"
+  }
+ ],
+ "cushions": [
+  {
+   "part": "mattress",
+   "crown_mm": 14,
+   "sag_mm": 22,
+   "creases": "hollow 1250 x 480 mm in the middle, 22 mm deep, deepest 900 mm from the head end; edge rolled down 9 mm where people sit; three cross folds at the bend of the head end 6 to 10 mm",
+   "seams": "welt 6 mm at top and bottom edge, cover seam at the corners, visible as a soft line under the sheet"
+  },
+  {
+   "part": "pillow",
+   "crown_mm": 58,
+   "sag_mm": 26,
+   "creases": "head hollow 260 x 200 mm off the middle, folds running to the corners 3 to 9 mm deep",
+   "seams": "side seam as a 4 mm rope, slip hem with double stitch, corner points sticking out 25 mm"
+  }
+ ],
+ "glow": [],
+ "sockets": [
+  {
+   "part": "power-cord",
+   "standard": "mains plug with three blades in a wall outlet, shared part",
+   "depth_mm": 17
+  }
+ ],
+ "marks": [
+  {
+   "id": "name",
+   "text": "ULTOR",
+   "source": "name plate on the foot door in g2-hospital-bed-foot; name replaced",
+   "size_mm": [
+    92,
+    16
+   ],
+   "place": "left end of the lower band of the foot board",
+   "sits": "foil 0.4 mm, light sheen, scratched",
+   "only_here": false
+  },
+  {
+   "id": "number",
+   "text": "INF-04",
+   "source": "bed number plate as the red P-502 plate in g2-hospital-bed-foot, other number per bed",
+   "size_mm": [
+    60,
+    22
+   ],
+   "place": "middle of the control door",
+   "sits": "separate removable plate, 1.5 mm engraved red plastic, its own small part so that each bed gets its own number",
+   "only_here": true
+  },
+  {
+   "id": "caution",
+   "text": "CAUTION  KEEP HANDS CLEAR WHEN LOWERING BED",
+   "source": "own wording in the way of the small dark label on g2-hospital-bed-foot",
+   "size_mm": [
+    80,
+    34
+   ],
+   "place": "right of the number plate",
+   "sits": "sticker 0.2 mm, two corners rubbed",
+   "only_here": false
+  },
+  {
+   "id": "rail-warning",
+   "symbol": "arrow up",
+   "source": "red arrow sticker in g2-hospital-bed-springs",
+   "size_mm": [
+    44,
+    40
+   ],
+   "place": "inner side of the frame at the rail latch",
+   "sits": "sticker, faded",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Off-white enamel",
+   "scan": [
+    "PaintedMetal012",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    196,
+    195,
+    186
+   ],
+   "roughness": [
+    0.38,
+    0.6
+   ],
+   "uv": "Beams as strips, 3 px per mm at the visible side",
+   "wear": [
+    {
+     "what": "chips",
+     "where": "rails, beam corners, pedal",
+     "how": "grey primer and steel spots 2 to 12 mm"
+    },
+    {
+     "what": "rust",
+     "where": "deck middle, caster boxes",
+     "how": "brown soft patch as in the used photo"
+    },
+    {
+     "what": "yellowed",
+     "where": "head end",
+     "how": "slight, uneven"
+    },
+    {
+     "what": "tape residue",
+     "where": "side beam",
+     "how": "dirty strip 60 mm"
+    }
+   ]
+  },
+  {
+   "name": "Oak pattern laminate",
+   "scan": [
+    "european_walnut_veneer_05",
+    "Scratches003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    134,
+    84,
+    54
+   ],
+   "roughness": [
+    0.3,
+    0.52
+   ],
+   "uv": "Panels flat, grain across the bed, 4 px per mm",
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "back of the head board",
+     "how": "white fan of lines from the wall"
+    },
+    {
+     "what": "edge wear",
+     "where": "band corners",
+     "how": "dark core shows"
+    },
+    {
+     "what": "wipe haze",
+     "where": "front",
+     "how": "cloudy arcs"
+    },
+    {
+     "what": "chip",
+     "where": "lower edge",
+     "how": "two spots 8 mm"
+    }
+   ]
+  },
+  {
+   "name": "Used white cotton",
+   "scan": [
+    "Fabric032",
+    "cotton_jersey"
+   ],
+   "finish": "textured",
+   "rgb": [
+    201,
+    200,
+    193
+   ],
+   "roughness": [
+    0.82,
+    0.96
+   ],
+   "uv": "Bedding unfolded, weave 14 threads per mm in the small normal, 4 px per mm",
+   "wear": [
+    {
+     "what": "yellowed",
+     "where": "hollow and pillow middle",
+     "how": "pale uneven"
+    },
+    {
+     "what": "old stain rings",
+     "where": "near the band",
+     "how": "three washed-out rims 40 to 110 mm"
+    },
+    {
+     "what": "pilling",
+     "where": "middle",
+     "how": "small knots"
+    },
+    {
+     "what": "grey hem",
+     "where": "edges that touch the rails",
+     "how": "thin line"
+    }
+   ]
+  },
+  {
+   "name": "Dark motor plastic",
+   "scan": [
+    "Plastic012B",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    62,
+    64,
+    64
+   ],
+   "roughness": [
+    0.5,
+    0.72
+   ],
+   "uv": "Box unfolded, 3 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "thick grey"
+    },
+    {
+     "what": "grease",
+     "where": "actuator rods",
+     "how": "dark"
+    },
+    {
+     "what": "scuffs",
+     "where": "lower edge",
+     "how": "pale"
+    }
+   ]
+  },
+  {
+   "name": "Grey caster rubber",
+   "scan": [
+    "Rubber002",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    104,
+    107,
+    106
+   ],
+   "roughness": [
+    0.6,
+    0.85
+   ],
+   "uv": "Tread strip and side disc, 4 px per mm",
+   "wear": [
+    {
+     "what": "flat worn",
+     "where": "tread",
+     "how": "smooth"
+    },
+    {
+     "what": "lint",
+     "where": "axle",
+     "how": "grey-brown"
+    },
+    {
+     "what": "scuffs",
+     "where": "side",
+     "how": "black lines"
+    }
+   ]
+  },
+  {
+   "name": "Red pedal plastic",
+   "scan": [
+    "Plastic018B",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    128,
+    44,
+    36
+   ],
+   "roughness": [
+    0.45,
+    0.7
+   ],
+   "uv": "Small islands, 6 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "worn",
+     "where": "middle of the pad",
+     "how": "smooth and lighter"
+    },
+    {
+     "what": "dirt",
+     "where": "ribs",
+     "how": "dark"
+    },
+    {
+     "what": "faded",
+     "where": "edge",
+     "how": "dull"
+    }
+   ]
+  },
+  {
+   "name": "Grey cord",
+   "scan": [
+    "Plastic018B"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    150,
+    149,
+    143
+   ],
+   "roughness": [
+    0.5,
+    0.7
+   ],
+   "uv": "Strip, 4 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "grime",
+     "where": "lowest loop",
+     "how": "dark"
+    },
+    {
+     "what": "kink",
+     "where": "hook",
+     "how": "lighter line"
+    },
+    {
+     "what": "paint touch",
+     "where": "wall end",
+     "how": "matt spot"
+    }
+   ]
+  },
+  {
+   "name": "Bare zinc steel",
+   "scan": [
+    "Metal041A",
+    "Rust002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    150,
+    148,
+    141
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "uv": "Small islands, 6 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "rust",
+     "where": "pins",
+     "how": "brown"
+    },
+    {
+     "what": "grease",
+     "where": "pivots",
+     "how": "dark ring"
+    },
+    {
+     "what": "tool marks",
+     "where": "bolt heads",
+     "how": "bright"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "sheet",
+   "head-board",
+   "side-rails",
+   "base-frame"
+  ],
+  "labels and print": [
+   "foot-board"
+  ],
+  "seams and panel gaps": [
+   "mattress",
+   "pillow",
+   "deck"
+  ],
+  "vents and grilles": [
+   "motor-box",
+   "under-pan"
+  ],
+  "hinges and latches": [
+   "deck",
+   "side-rails",
+   "lift-arms"
+  ],
+  "feet and casters": [
+   "casters"
+  ],
+  "cables and strain relief": [
+   "power-cord"
+  ],
+  "welds": [
+   "base-frame",
+   "upper-frame"
+  ],
+  "screens and lights": {
+   "absent": "No lamp in the game bed or in the real one from this side"
+  },
+  "back": [
+   "head-board"
+  ],
+  "underside": [
+   "under-pan",
+   "motor-box",
+   "base-frame"
+  ]
+ },
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 26000,
+   "keeps": "all parts, simulated bedding folds"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 9000,
+   "keeps": "folds in the normal map, motor simple"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 2400,
+   "keeps": "frame, boards, rails 6 sided, bedding"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 450,
+   "keeps": "frame block, boards, mattress, rails as strips"
+  }
+ ],
+ "steps": [
+  "Set the game bed as guide; keep length, width, board heights, rail places and caster places.",
+  "Build base, lift arms, upper frame and deck plates with the head end up 6 degrees.",
+  "Add the lower pan, motor box, two actuators and cable bundle.",
+  "Build both boards with tube frame, sunk panel, upper block, sockets and brackets on the back.",
+  "Bend the half rails with cut corners; set one side up, the other side hanging as in the game.",
+  "Sculpt the mattress with crown, person hollow and seat edge; run a cloth settle for sheet, turned band and tucks.",
+  "Sculpt the pillow with head hollow, seam rope and open slip end.",
+  "Add casters, pedal, latches, pins, screws, plates and cord to the outlet.",
+  "Unwrap: bedding 2048, frame 2048, boards 1024.",
+  "Paint enamel, laminate and cotton from the scans; then chips, rust, old stains, scratches behind the head board.",
+  "Make three bedding variants (hollow and pillow place) and own bed numbers for the row A02 to A06.",
+  "Check rail and caster movement against frame and mattress, make lower levels."
+ ],
+ "proof": [
+  "Front corner beside the game picture at the same angle",
+  "Other side with lowered rails",
+  "Top view of bedding with hollow, band and pillow",
+  "Head board from behind beside g2-hospital-bed-head",
+  "Foot board with plates beside g2-hospital-bed-foot",
+  "View from below: pan, motor box, base",
+  "Close view of cloth weave, hem and stain"
+ ],
+ "reuse": [
+  "plug and outlet from the shared cables",
+  "caster fork shared in form with gurney",
+  "cotton material shared with ward linen"
+ ],
+ "decisions": [
+  {
+   "question": "Real size or game size",
+   "chosen": "Game size 3046 mm long",
+   "why": "The reading lights, screens and row spacing are built around the big bed; a real-size bed would leave gaps"
+  },
+  {
+   "question": "Blanket of the current model",
+   "chosen": "Removed, pale sheet with folded band only",
+   "why": "The original mesh and texture show no blanket"
+  },
+  {
+   "question": "Rails up or down",
+   "chosen": "One long side up, the other side lowered",
+   "why": "That is how the original mesh has them"
+  },
+  {
+   "question": "Which bed maker look",
+   "chosen": "Hill-Rom Centra in light paint",
+   "why": "Matches framed wood boards, half rails and deep beams; name replaced by ULTOR"
+  }
+ ],
+ "open": [],
+ "class": "complex",
+ "budget_why": "The largest thing in the ward and seen from every side: four rails, lift frame, motors, two framed boards, four casters and soft bedding. Five stand in one row, so the second version is held at 9,000.",
+ "limits": [
+  {
+   "feature": "side rails",
+   "original": "Outline with straight cut corners from few pieces",
+   "real": "Tube bent smoothly at every corner",
+   "photos": [
+    "g2-hospital-bed-side",
+    "g2-hospital-bed-deck",
+    "g2-hospital-bed-used"
+   ],
+   "build": "Round tube with smooth bends of 60 radius and two inner bars"
+  },
+  {
+   "feature": "mattress and sheet",
+   "original": "Low bumps on a slab with painted folds",
+   "real": "A soft thick mattress under a tucked sheet with real folds",
+   "photos": [
+    "g2-hospital-bed-sheet",
+    "g2-hospital-bed-pillow",
+    "g2-hospital-bed-side"
+   ],
+   "build": "Crowned mattress, tucked corners, a turned band with thickness and a full pillow"
+  },
+  {
+   "feature": "end boards",
+   "original": "Flat boards with a wood picture",
+   "real": "Framed panel with a tube frame and rounded corners",
+   "photos": [
+    "g2-hospital-bed-head",
+    "g2-hospital-bed-foot",
+    "g2-hospital-bed-heritage"
+   ],
+   "build": "Tube frame with 60 radius corners round a set in wood pattern panel"
+  },
+  {
+   "feature": "casters",
+   "original": "Few sided dark discs",
+   "real": "Dished round wheels in a pressed fork with brake",
+   "photos": [
+    "g2-hospital-bed-centra",
+    "g2-hospital-bed-foot"
+   ],
+   "build": "Four round 185 wheels with a dished face, fork and two brakes"
+  },
+  {
+   "feature": "underside",
+   "original": "One flat plate",
+   "real": "Holed deck plates, lift arms, motors and cables",
+   "photos": [
+    "g2-hospital-bed-deck",
+    "g2-hospital-bed-drawing",
+    "g2-hospital-bed-actuator"
+   ],
+   "build": "Deck plates, lift arms, motor box, actuators and the cord"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has warm wood boards and clean pale bedding with a clear fold band",
+   "kept": "Boards keep a warm clear oak color and the bedding stays white with soft shadow in the folds"
+  },
+  {
+   "better": "The rebuilt version has soft bedding, real rails and a full frame below",
+   "kept": "Bedding, rails and frame are kept as built"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary, five beds in a row",
+   "downtown mission hospital",
+   "18 beds of this mesh and more made of separate halves"
+  ]
+ },
+ "photo_sources": {
+  "g2-hospital-bed-foot": {
+   "object": "hospital bed",
+   "source": "https://activerain.com/blogsview/3650481/hill-rom-840-used-electric-hospital-beds-for-sale-san-diego",
+   "license": "unstated, reference use only"
+  },
+  "g2-hospital-bed-centra": {
+   "object": "hospital bed",
+   "source": "https://www.dotmed.com/listing/hospital-bed/hill-rom/850-centra/713080",
+   "license": "unstated, reference use only"
+  },
+  "g2-hospital-bed-heritage": {
+   "object": "hospital bed",
+   "source": "https://heritagepropsla.com/products/hill-rom-century-hospital-bed",
+   "license": "unstated, reference use only"
+  },
+  "g2-hospital-bed-head": {
+   "object": "hospital bed",
+   "source": "https://www.directbids.com/medical-equipment-auctions/hill-rom-century-hospital-bed-refurbished-wj80i0sz",
+   "license": "unstated, reference use only"
+  },
+  "g2-hospital-bed-side": {
+   "object": "hospital bed",
+   "source": "https://www.allsurplus.com/asset/3226/8907",
+   "license": "unstated, reference use only"
+  },
+  "g2-hospital-bed-used": {
+   "object": "hospital bed",
+   "source": "https://www.directbids.com/medical-equipment-auctions/hill-rom-century-hospital-bed-refurbished-wj80i0sz",
+   "license": "unstated, reference use only"
+  },
+  "g2-hospital-bed-deck": {
+   "object": "hospital bed",
+   "source": "https://bid.centurionservice.com/lot-details/index/catalog/691/lot/920315/HILL-ROM-HOSPITAL-BED",
+   "license": "unstated, reference use only"
+  },
+  "g2-hospital-bed-stack": {
+   "object": "hospital bed",
+   "source": "https://www.directbids.com/medical-equipment-auctions/lot-of-2-hill-rom-hospital-beds-century-h835-xjnrreiz",
+   "license": "unstated, reference use only"
+  },
+  "g2-hospital-bed-sheet": {
+   "object": "hospital bed",
+   "source": "https://www.shutterstock.com/image-photo/messy-white-blanket-on-empty-patient-1477354421",
+   "license": "unstated, reference use only"
+  },
+  "g2-hospital-bed-drawing": {
+   "object": "hospital bed",
+   "source": "https://seniorsmobility.org/bedroom/hospital-beds/how-to-set-up-a-hospital-bed/",
+   "license": "unstated, reference use only"
+  },
+  "g2-hospital-bed-actuator": {
+   "object": "hospital bed",
+   "source": "https://seniorsmobility.org/bedroom/hospital-beds/drive-hospital-bed-assembly/",
+   "license": "unstated, reference use only"
+  },
+  "g2-hospital-bed-springs": {
+   "object": "hospital bed",
+   "source": "https://www.vitalitymedical.com/semi-electric-hospital-bed-ultra-light-plus-by-drive.html",
+   "license": "unstated, reference use only"
+  },
+  "g2-hospital-bed-pillow": {
+   "object": "hospital bed",
+   "source": "https://www.dreamstime.com/white-pillow-patient-bed-ward-room-hospital-closeup-image174286001",
+   "license": "unstated, reference use only"
+  }
+ }
+}

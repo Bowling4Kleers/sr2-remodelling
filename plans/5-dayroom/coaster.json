@@ -1,0 +1,373 @@
+{
+ "object": "Coaster",
+ "slug": "coaster",
+ "file": "PrisonNext/Review/game/LOD0/1077.glb",
+ "simple": true,
+ "original": {
+  "size_mm": [
+   129,
+   129,
+   3
+  ],
+  "features": [
+   "round white board drawn with eight sides",
+   "black ring around the print",
+   "words Crash Landing in old black-letter writing, joined in the middle",
+   "a martini glass whose stem forms the L of Landing",
+   "same print on the underside"
+  ],
+  "places": [
+   "prison interior, sr2_intsrmisprison"
+  ]
+ },
+ "current": {
+  "faults": [
+   "the print reads Crehanning, a misread of Crash Landing",
+   "the glass stem crosses the letters where the L should be and has no foot",
+   "underside is blank although the original prints both sides",
+   "no paper fiber, wear or water ring"
+  ],
+  "keep": [
+   "round shape and size",
+   "white board with one dark ink",
+   "ring around the print"
+  ]
+ },
+ "counterpart": {
+  "variant": "Round one-color pulpboard bar coaster, 80 point heavyweight",
+  "why": "The original is a white board disc with one black print and a ring, which is how bar coasters are printed. 80 point is the thickest common grade and so the closest to the 3 mm of the game.",
+  "sources": [
+   "https://www.coasterfactory.com/faqs",
+   "https://commons.wikimedia.org/wiki/File:Bierkaartje_Woeste_-_GUDUL-008.jpg"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "",
+   "note": "A plain round disc of white pulp board with one black print has been a usual bar coaster for generations. It has no maker, model or feature that belongs to a later year; the photos are recent and only show board, print and wear."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "diameter",
+   "mm": 129,
+   "from": "original mesh 1077"
+  },
+  {
+   "what": "thickness",
+   "mm": 3,
+   "from": "original mesh 1077; real 80 point board is 2.0 mm (Coaster Factory FAQ)"
+  },
+  {
+   "what": "ring outside diameter",
+   "mm": 108,
+   "from": "measured on the underside view of the original, 0.83 of the width"
+  },
+  {
+   "what": "ring line width",
+   "mm": 3,
+   "from": "original texture: 4 of 64 texels blurred, true line taken as half"
+  },
+  {
+   "what": "width of the words",
+   "mm": 100,
+   "from": "original texture: words reach from ring to ring"
+  },
+  {
+   "what": "martini glass and stem height",
+   "mm": 47,
+   "from": "original texture, 28 percent of its width"
+  },
+  {
+   "what": "cut edge rounding",
+   "mm": 0.6,
+   "from": "estimate from the soft edge in g5-coaster-print"
+  }
+ ],
+ "views": {
+  "front": [
+   "g5-coaster-pile"
+  ],
+  "back": [
+   "g5-coaster-pile"
+  ],
+  "side": [
+   "g5-coaster-pile"
+  ],
+  "top": [
+   "g5-coaster-belikin",
+   "g5-coaster-print"
+  ],
+  "underside": [
+   "g5-coaster-tally"
+  ]
+ },
+ "parts": [
+  {
+   "id": "board",
+   "shape": "Flat pressed pulp disc, warped so one side lifts 0.8 mm. Upper cut edge rounded 0.6 mm by the cutting tool, lower edge with a tiny raised burr. One spot has split into two layers.",
+   "size_mm": [
+    129,
+    129,
+    3
+   ],
+   "joins": "Single loose piece that lies on the table on three points",
+   "photos": [
+    "g5-coaster-belikin",
+    "g5-coaster-print",
+    "g5-coaster-pile"
+   ],
+   "material": "PulpBoard",
+   "details": [
+    "layer split 14 mm long and 1 mm wide at the edge",
+    "two edge nicks 2 to 4 mm wide",
+    "shallow ring dent 0.15 mm deep and 78 mm wide from a glass"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "logo-top",
+   "text": "Crash Landing",
+   "source": "original texture i13_coaster_diff_co: black-letter C, r, a, s, h, then the martini glass as the capital L, then a, n, d, i, n, g",
+   "size_mm": [
+    100,
+    47
+   ],
+   "place": "centered on the top; the glass is an open triangle 26 mm wide standing on a stem 5 mm wide with a foot turning right, so it reads as L",
+   "sits": "flat black ink soaked into the board",
+   "only_here": false
+  },
+  {
+   "id": "logo-bottom",
+   "text": "Crash Landing",
+   "source": "original mesh uses the same texture on the underside",
+   "size_mm": [
+    100,
+    47
+   ],
+   "place": "centered on the underside, turned 90 degrees as in the original",
+   "sits": "flat black ink",
+   "only_here": false
+  },
+  {
+   "id": "ring",
+   "symbol": "plain black circle line",
+   "source": "original texture i13_coaster_diff_co",
+   "size_mm": [
+    108,
+    108
+   ],
+   "place": "around the print on both sides",
+   "sits": "flat black ink",
+   "only_here": false
+  },
+  {
+   "id": "tally",
+   "symbol": "seven short pen strokes in two groups, one group crossed through",
+   "source": "photo g5-coaster-tally",
+   "size_mm": [
+    30,
+    14
+   ],
+   "place": "underside, near the edge outside the words",
+   "sits": "drawn on a separate thin layer used only for the coaster in the prison",
+   "only_here": true
+  }
+ ],
+ "materials": [
+  {
+   "name": "PulpBoard",
+   "scan": [
+    "PaintedPlaster016",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    229,
+    227,
+    221
+   ],
+   "roughness": [
+    0.8,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "tan drink ring",
+     "where": "top, off center toward the right, 78 mm wide",
+     "how": "thin darker outer line, broken over a quarter of the circle"
+    },
+    {
+     "what": "swollen fibers",
+     "where": "inside the drink ring",
+     "how": "height noise 0.05 mm, ink slightly paler"
+    },
+    {
+     "what": "grey dirty edge",
+     "where": "all around the cut edge",
+     "how": "soft grey darkening 1 to 3 mm inward"
+    },
+    {
+     "what": "worn ink",
+     "where": "raised side of the warp and the ring line there",
+     "how": "fine light fibers through the black, as in g5-coaster-print"
+    }
+   ],
+   "uv": "Top and underside each one round island at 14 px per mm, edge as one strip"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "board"
+  ],
+  "labels and print": [
+   "board"
+  ],
+  "seams and panel gaps": [
+   "board"
+  ],
+  "vents and grilles": {
+   "absent": "solid paper disc"
+  },
+  "hinges and latches": {
+   "absent": "one piece"
+  },
+  "feet and casters": {
+   "absent": "lies flat on the table"
+  },
+  "cables and strain relief": {
+   "absent": "nothing electrical"
+  },
+  "welds": {
+   "absent": "one piece of pressed paper pulp"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "board"
+  ],
+  "underside": [
+   "board"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 480,
+   "keeps": "round disc of 48 points with warp and rounded edge"
+  },
+  {
+   "triangles": 160,
+   "keeps": "round disc of 32 points"
+  },
+  {
+   "triangles": 48,
+   "keeps": "disc of 12 points"
+  },
+  {
+   "triangles": 12,
+   "keeps": "small flat disc"
+  }
+ ],
+ "steps": [
+  "Make the 129 by 3 mm disc with 96 sides, rounded upper edge and small lower burr.",
+  "Bend it so one side lifts 0.8 mm and the disc still touches the table at three points.",
+  "Cut the two nicks and the layer split, press in the glass ring.",
+  "Redraw the logo from the enlarged original texture; compare letter by letter that it reads Crash Landing with the glass as the L.",
+  "Put the logo on both sides, then add pen strokes, drink ring, grey edge and worn ink.",
+  "Make the four distance levels, import them again and render the proof pictures."
+ ],
+ "proof": [
+  "top view beside the enlarged original texture: Crash Landing readable, glass forms the L",
+  "underside with the second logo and pen strokes",
+  "edge close-up beside g5-coaster-print: soft cut, fibers, layer split",
+  "low side light: warp, glass dent and fiber texture visible",
+  "beside the mug to check that the drink ring fits its foot"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "What do the letters say?",
+   "chosen": "Crash Landing, with the glass as the L",
+   "why": "The 64 px texture shows C, r, a, s, h, a stem with a foot, then a, n, d, i, n, g. The glass as an L is the only reading that gives words."
+  },
+  {
+   "question": "3 mm is thicker than real board. Keep it?",
+   "chosen": "Keep 3 mm as in the original",
+   "why": "The original leads on size, and the layer split makes the thickness believable."
+  }
+ ],
+ "open": [],
+ "class": "sheet",
+ "limits": [
+  {
+   "feature": "outline",
+   "original": "Eight straight sides",
+   "real": "Round board punched from pulp",
+   "photos": [
+    "g5-coaster-belikin",
+    "g5-coaster-print"
+   ],
+   "build": "Truly round disc of 48 points"
+  },
+  {
+   "feature": "print",
+   "original": "Letters blurred until unreadable",
+   "real": "Sharp dark ink print",
+   "photos": [
+    "g5-coaster-belikin",
+    "g5-coaster-print"
+   ],
+   "build": "Words and glass drawn again sharply in old lettering"
+  },
+  {
+   "feature": "board",
+   "original": "A flat plain face",
+   "real": "Pressed pulp with warp and split edge",
+   "photos": [
+    "g5-coaster-pile",
+    "g5-coaster-belikin"
+   ],
+   "build": "Slight warp, fibre, water ring and split layers at the edge"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake is truly round with a clear dark print",
+   "kept": "Round outline and dark clear print stay, with the right words"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison office building",
+   "bars and other rooms, 14 in 6 parts of the game"
+  ]
+ },
+ "photo_sources": {
+  "g5-coaster-pile": {
+   "object": "coaster",
+   "source": "https://commons.wikimedia.org/wiki/File:Bunch_of_beer_coasters_(6).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-coaster-belikin": {
+   "object": "coaster",
+   "source": "https://commons.wikimedia.org/wiki/File:Belikin_Belize_City.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-coaster-print": {
+   "object": "coaster",
+   "source": "https://commons.wikimedia.org/wiki/File:Bierkaartje_Woeste_-_GUDUL-008.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-coaster-tally": {
+   "object": "coaster",
+   "source": "https://commons.wikimedia.org/wiki/File:Deckel-koeln.png",
+   "license": "unstated, reference use only"
+  }
+ }
+}

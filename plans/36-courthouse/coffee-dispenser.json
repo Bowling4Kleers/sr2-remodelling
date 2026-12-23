@@ -1,0 +1,794 @@
+{
+ "object": "Dark red coffee machine Crapped Out Coffee",
+ "slug": "coffee-dispenser",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   617,
+   1108,
+   701
+  ],
+  "features": [
+   "tall box with small rounded vertical corners, very dark red",
+   "on the front a curved forward bulging picture panel in grey tones with a cup and the words Crapped Out Coffee, Spew a Brew TODAY!",
+   "right of it a small white framed display and three dark wide buttons coffee, More coffee, Even More coffee",
+   "below an open niche with three black round spouts with pale tips",
+   "white curved tray with round holes low in front"
+  ],
+  "places": [
+   "World position x, height, z in metres. 1 in sr2_intdtmiscourt: object 94 at -636.8, 20.1, -919.6. Stands on the cafeteria counter."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "counter powder coffee dispenser with three spouts and lit door",
+  "why": "Maker drawings show body, door with picture and lamp, hoppers, whipper chambers, spouts, splash plate and drip tray of the same size class.",
+  "sources": [
+   "front with spouts - https://www.partstown.com/modelManual/GM-GB8MP-10-LD-U_spm.pdf (page 3)",
+   "front and side drawing - https://www.partstown.com/modelManual/GM-GB8MP-10-LD-U_spm.pdf (page 4)",
+   "body exploded with rear - https://www.partstown.com/modelManual/GM-GB8MP-10-LD-U_spm.pdf (page 14)",
+   "door parts - https://www.partstown.com/modelManual/GM-GB8MP-10-LD-U_spm.pdf (page 15)",
+   "spout parts - https://www.partstown.com/modelManual/GM-GB8MP-10-LD-U_spm.pdf (page 13)"
+  ],
+  "period": {
+   "introduced": "by 1971",
+   "source": "https://patents.google.com/patent/US3568887A/en (US patent 3568887, Hot beverage dispenser, granted 1971)",
+   "note": "Patent page opened, title and date read there. The text read there names powder pot and heater of a counter machine."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (617 x 1108 x 701)",
+   "mm": [
+    617,
+    1108,
+    701
+   ],
+   "from": "mesh C94"
+  },
+  {
+   "what": "display (161 x 166 x 22)",
+   "mm": [
+    161,
+    166,
+    22
+   ],
+   "from": "mesh C94"
+  },
+  {
+   "what": "button (161 x 63 x 22)",
+   "mm": [
+    161,
+    63,
+    22
+   ],
+   "from": "mesh C94"
+  },
+  {
+   "what": "button heights (675, 754, 831)",
+   "mm": [
+    675,
+    754,
+    831
+   ],
+   "from": "mesh C94"
+  },
+  {
+   "what": "spout (40 x 151 across 80 with tip 258 to 319)",
+   "mm": [
+    40,
+    151,
+    80,
+    258,
+    319
+   ],
+   "from": "mesh C94"
+  },
+  {
+   "what": "tray (581 x 20 x 217 at 70 high)",
+   "mm": [
+    581,
+    20,
+    217,
+    70
+   ],
+   "from": "mesh C94"
+  },
+  {
+   "what": "corner radius",
+   "mm": 28,
+   "from": "mesh C94, first height and side steps, own reading"
+  },
+  {
+   "what": "door seam",
+   "mm": 2,
+   "from": "estimate from g36-co-door"
+  }
+ ],
+ "views": {
+  "front": [
+   "g36-co-model",
+   "g36-co-dims"
+  ],
+  "back": [
+   "g36-co-body"
+  ],
+  "side": [
+   "g36-co-dims"
+  ],
+  "top": [
+   "g36-co-hopper"
+  ],
+  "underside": [
+   "g36-co-body"
+  ]
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "Painted sheet steel cabinet with rounded vertical edges and a separate rear panel.",
+   "size_mm": [
+    617,
+    1108,
+    560
+   ],
+   "joins": "folded and screwed to the rear panel",
+   "photos": [
+    "g36-co-body",
+    "g36-co-dims"
+   ],
+   "material": "Dark coffee red enamel",
+   "details": [
+    "coffee runs",
+    "edge chips",
+    "dust on top"
+   ]
+  },
+  {
+   "id": "door",
+   "shape": "Front door over the full upper part with a 2 seam, lock on the left and hinge on the right.",
+   "size_mm": [
+    617,
+    700,
+    40
+   ],
+   "joins": "pin hinge at the right edge",
+   "photos": [
+    "g36-co-door"
+   ],
+   "material": "Dark coffee red enamel",
+   "details": [
+    "rubbed edge at the lock",
+    "seam with dirt"
+   ]
+  },
+  {
+   "id": "picture",
+   "shape": "Forward curved picture panel in a thin dark frame, lit from behind.",
+   "size_mm": [
+    380,
+    640,
+    30
+   ],
+   "joins": "snaps into the door frame",
+   "photos": [
+    "g36-co-lamp",
+    "g36-co-door"
+   ],
+   "material": "Crapped Out coffee sheet",
+   "details": [
+    "brighter middle",
+    "two scratches",
+    "coffee dots"
+   ]
+  },
+  {
+   "id": "display",
+   "shape": "Small dark window with a white raised frame and a green upper band.",
+   "size_mm": [
+    161,
+    166,
+    22
+   ],
+   "joins": "pressed through the door",
+   "photos": [
+    "g36-co-dims"
+   ],
+   "material": "Dark display window",
+   "details": [
+    "one green text row",
+    "finger film"
+   ]
+  },
+  {
+   "id": "buttons",
+   "shape": "Three wide push plates with rounded edges and pale raised printing on dark fields.",
+   "size_mm": [
+    161,
+    63,
+    22
+   ],
+   "joins": "through the door on two pins each",
+   "photos": [
+    "g36-co-model",
+    "g36-co-dims"
+   ],
+   "material": "Black textured plastic",
+   "details": [
+    "worn middle of the first one",
+    "brown rim dirt"
+   ]
+  },
+  {
+   "id": "spouts",
+   "shape": "Three black cups with six grip ribs and a pale inner tube below.",
+   "size_mm": [
+    40,
+    151,
+    80
+   ],
+   "joins": "quarter turn on the whipper chamber",
+   "photos": [
+    "g36-co-whip",
+    "g36-co-model"
+   ],
+   "material": "Black textured plastic",
+   "details": [
+    "dry coffee crust",
+    "one hanging drop"
+   ]
+  },
+  {
+   "id": "niche",
+   "shape": "Open lower bay with a removable splash plate, brown dirt behind the spouts.",
+   "size_mm": [
+    560,
+    300,
+    140
+   ],
+   "joins": "plate hooks in the body",
+   "photos": [
+    "g36-co-body"
+   ],
+   "material": "Dark coffee red enamel",
+   "details": [
+    "brown splashes",
+    "wiping arcs"
+   ]
+  },
+  {
+   "id": "drip-tray",
+   "shape": "White tray with rounded front corners, twelve round holes and a pull-out pan below.",
+   "size_mm": [
+    581,
+    20,
+    217
+   ],
+   "joins": "lies on the pan, two hooks",
+   "photos": [
+    "g36-co-body"
+   ],
+   "material": "White stained tray",
+   "details": [
+    "brown rings",
+    "stains in holes"
+   ]
+  },
+  {
+   "id": "cord",
+   "shape": "Round three wire power cord 9 across with moulded grounded plug, out of the rear wall through a strain relief, down through the counter hole into the outlet below.",
+   "size_mm": [
+    9,
+    9,
+    1400
+   ],
+   "joins": "strain relief at the machine, plug in the outlet under the counter",
+   "photos": [
+    "g36-pc-cabrear"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "soft bends held by two clips",
+    "dust on the upper side",
+    "both ends joined for each place"
+   ]
+  },
+  {
+   "id": "feet",
+   "shape": "4 round black feet with a flared skirt and a sunk screw, one a little squeezed. They lift the case from the counter.",
+   "size_mm": [
+    34,
+    16,
+    34
+   ],
+   "joins": "screwed into the base plate",
+   "photos": [
+    "g36-co-body"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "clean ring under each foot and dust between them"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "rear-screw",
+   "type": "sheet metal screw",
+   "head": "pan",
+   "drive": "cross",
+   "finish": "dull zinc",
+   "size_mm": [
+    8,
+    3,
+    12
+   ],
+   "count": 10,
+   "where": "rear panel",
+   "photos": [
+    "g36-co-body"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "buttons",
+   "travel": "3 in",
+   "gap_mm": "0.7"
+  },
+  {
+   "part": "door",
+   "travel": "opens 120 degrees, closed in the game",
+   "gap_mm": "2"
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "picture",
+   "color": "cool white behind the print",
+   "where": "curved panel"
+  },
+  {
+   "part": "display",
+   "color": "green, weak",
+   "where": "one text row"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "outlet under the counter",
+   "standard": "grounded 125 volt 15 amp outlet with two flat slots and a round ground hole",
+   "depth_mm": 17
+  }
+ ],
+ "marks": [
+  {
+   "id": "picture",
+   "text": "Crapped Out Coffee, Spew a Brew TODAY!",
+   "symbol": "white cup with coffee",
+   "source": "logo crapped-out-coffee in the library, game texture CoffeeLabel_A01",
+   "size_mm": [
+    350,
+    600,
+    0
+   ],
+   "place": "curved panel",
+   "sits": "printed sheet",
+   "brand": "Crapped Out Coffee"
+  },
+  {
+   "id": "buttons",
+   "text": "coffee; More coffee; Even More coffee",
+   "symbol": "",
+   "source": "game texture CoffeeDec_A",
+   "size_mm": [
+    120,
+    30,
+    0.4
+   ],
+   "place": "middle of each button",
+   "sits": "raised pale print, stands 0.4 proud",
+   "brand": "words of the game"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Dark coffee red enamel",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.31,
+    0.012,
+    0.012
+   ],
+   "roughness": [
+    0.2,
+    0.45
+   ],
+   "wear": [
+    {
+     "what": "coffee runs",
+     "where": "below the spouts and door seam",
+     "how": "thin brown lines"
+    },
+    {
+     "what": "edge chips",
+     "where": "lower corners",
+     "how": "dark primer spots 1 to 4 wide"
+    },
+    {
+     "what": "finger film",
+     "where": "door edge",
+     "how": "cloudy ovals"
+    },
+    {
+     "what": "dust",
+     "where": "top",
+     "how": "grey layer with box marks"
+    }
+   ],
+   "uv": "10.24 px per cm; the smeared words on sides and top of the original are left out"
+  },
+  {
+   "name": "Crapped Out coffee sheet",
+   "scan": [
+    "Paper001",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.4,
+    0.4,
+    0.38
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "fine scratches",
+     "where": "lower half",
+     "how": "thin pale lines 5 to 40 long"
+    },
+    {
+     "what": "grey dirt",
+     "where": "round edges and buttons",
+     "how": "soft dark border 2 to 5 wide"
+    },
+    {
+     "what": "faded colour",
+     "where": "upper part near the lamp",
+     "how": "slightly paler"
+    }
+   ],
+   "uv": "Printed areas on one sheet redrawn from the game texture at 20 px per cm"
+  },
+  {
+   "name": "Dark display window",
+   "scan": [
+    "Plastic012B",
+    "Fingerprints002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.12,
+    0.09,
+    0.12
+   ],
+   "roughness": [
+    0.1,
+    0.3
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "middle",
+     "how": "ovals"
+    },
+    {
+     "what": "dust",
+     "where": "frame corner",
+     "how": "grey line"
+    },
+    {
+     "what": "scratches",
+     "where": "lower edge",
+     "how": "short lines"
+    }
+   ],
+   "uv": "Own island at 20 px per cm"
+  },
+  {
+   "name": "White stained tray",
+   "scan": [
+    "Plastic012B",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.8,
+    0.8,
+    0.77
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "coffee rings",
+     "where": "round the holes",
+     "how": "brown circles"
+    },
+    {
+     "what": "scratches",
+     "where": "front edge",
+     "how": "grey lines"
+    },
+    {
+     "what": "yellowing",
+     "where": "rear edge",
+     "how": "warm tone"
+    }
+   ],
+   "uv": "Flat island at 10.24 px per cm"
+  },
+  {
+   "name": "Black textured plastic",
+   "scan": [
+    "Plastic012B",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.06,
+    0.06,
+    0.062
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "shiny touch spots",
+     "where": "where fingers press or hold",
+     "how": "smoother patch with soft border"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper faces and grooves",
+     "how": "thin film, wiped clean where used"
+    },
+    {
+     "what": "pale scuffs",
+     "where": "outer edges",
+     "how": "matte grey lines 5 to 30 long"
+    }
+   ],
+   "uv": "Shared small parts sheet at 10.24 px per cm, islands with own offset"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.055,
+    0.055,
+    0.057
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey floor dust",
+     "where": "lower half",
+     "how": "fine grey film with rubbed tracks"
+    },
+    {
+     "what": "flattened edge",
+     "where": "floor contact ring",
+     "how": "smoother, 1 to 3 wide"
+    },
+    {
+     "what": "dry pale bloom",
+     "where": "sides",
+     "how": "slightly paler clouds"
+    }
+   ],
+   "uv": "Along the length on a shared strip at 10.24 px per cm"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark coffee red enamel",
+   "Crapped Out coffee sheet",
+   "White stained tray"
+  ],
+  "labels and print": [
+   "picture",
+   "buttons",
+   "display"
+  ],
+  "seams and panel gaps": [
+   "body",
+   "door"
+  ],
+  "vents and grilles": [
+   "body"
+  ],
+  "hinges and latches": [
+   "door"
+  ],
+  "feet and casters": [
+   "feet"
+  ],
+  "cables and strain relief": [
+   "cord"
+  ],
+  "welds": [
+   "body"
+  ],
+  "screens and lights": [
+   "picture",
+   "display"
+  ],
+  "back": [
+   "body",
+   "cord"
+  ],
+  "underside": [
+   "feet",
+   "drip-tray"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "curved panel, ribbed spouts, buttons, tray holes, vents"
+  },
+  {
+   "triangles": 2000,
+   "keeps": "spouts eight sided, holes by depth map"
+  },
+  {
+   "triangles": 500,
+   "keeps": "box, panel, spouts, tray"
+  },
+  {
+   "triangles": 110,
+   "keeps": "box with picture"
+  }
+ ],
+ "steps": [
+  "Set body, rounded edges and curved panel from the mesh",
+  "Use the coffee logo and picture from the game texture, enlarged with the same words",
+  "Build door seam, hinge, lock and rear panel with an air grille of ten slots",
+  "Build buttons with raised words, display and spouts with ribs and pale tips",
+  "Build niche, splash plate and tray with twelve holes",
+  "Run cord to the outlet below the counter",
+  "Light picture and display and paint coffee runs"
+ ],
+ "proof": [
+  "Front beside the original",
+  "Picture sheet beside the texture",
+  "Close view of buttons at a flat angle",
+  "Close view of spouts and tray",
+  "Rear with cord and grille",
+  "Lit front in a dark picture",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Smeared letters on sides and top?",
+   "chosen": "Left out completely",
+   "why": "They come from a stretched side of the same small texture and are plainly a mapping fault."
+  },
+  {
+   "question": "Round fan mark on the top and floor?",
+   "chosen": "Becomes a round fan grille at the rear",
+   "why": "The game texture has a dark ring there; real machines of this kind draw air at the rear."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g36-co-model": {
+   "object": "coffee dispenser",
+   "source": "https://www.partstown.com/modelManual/GM-GB8MP-10-LD-U_spm.pdf (page 3)",
+   "license": "unstated, reference use only"
+  },
+  "g36-co-dims": {
+   "object": "coffee dispenser",
+   "source": "https://www.partstown.com/modelManual/GM-GB8MP-10-LD-U_spm.pdf (page 4)",
+   "license": "unstated, reference use only"
+  },
+  "g36-co-body": {
+   "object": "coffee dispenser",
+   "source": "https://www.partstown.com/modelManual/GM-GB8MP-10-LD-U_spm.pdf (page 14)",
+   "license": "unstated, reference use only"
+  },
+  "g36-co-hopper": {
+   "object": "coffee dispenser",
+   "source": "https://www.partstown.com/modelManual/GM-GB8MP-10-LD-U_spm.pdf (page 12)",
+   "license": "unstated, reference use only"
+  },
+  "g36-co-door": {
+   "object": "coffee dispenser",
+   "source": "https://www.partstown.com/modelManual/GM-GB8MP-10-LD-U_spm.pdf (page 15)",
+   "license": "unstated, reference use only"
+  },
+  "g36-co-lamp": {
+   "object": "coffee dispenser",
+   "source": "https://www.partstown.com/modelManual/GM-GB8MP-10-LD-U_spm.pdf (page 9)",
+   "license": "unstated, reference use only"
+  },
+  "g36-co-whip": {
+   "object": "coffee dispenser",
+   "source": "https://www.partstown.com/modelManual/GM-GB8MP-10-LD-U_spm.pdf (page 13)",
+   "license": "unstated, reference use only"
+  },
+  "g36-pc-cabrear": {
+   "object": "popcorn machine",
+   "source": "https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 19)",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,721 @@
+{
+ "object": "Loose black cables of the prison, each fixed at both ends",
+ "slug": "loose-black-cables",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   39800,
+   64100,
+   15000
+  ],
+  "features": [
+   "thin black cables under vaults and slabs, strung in sagging lengths from ceiling point to ceiling point",
+   "seven parallel wires held by seven loops on the west wall of the high hall",
+   "thin device cables in the control office between switch cabinets, consoles, power strips and one wall socket",
+   "cables between three security cameras",
+   "one television cable",
+   "no words"
+  ],
+  "places": [
+   "sr2_intsrmisprison objects 565, 566, 568, 567, 564, 323, 335, 316, the eleven cable pieces inside object 698, 1144, 1197, 1199, 1201 and 989",
+   "each of the 98 pieces with both end points, length and fitting: cables.md; all bend points: cables.json",
+   "objects 884 and 885 of the order are fan bodies on long rods, not cables: see long-rod-fan-bodies"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Black rubber jacketed portable cord of type SO, hung between old cast iron outlet boxes with cord grips",
+  "why": "The original cables are black, round, about 22 thick and hang free between ceiling points beside fire sprinklers. Later prisons run extra circuits this way: a rubber cord, a cast round box at every fixed point and a grip that takes the pull. All these parts are common before 2008.",
+  "sources": [
+   "Old Crouse-Hinds cast iron box, page read: cast iron, about 4 1/4 by 2 3/4 by 2 inches, hub about 3/4 inch, no date given: https://laurelleaffarm.com/products/vintage-CrouseHinds-explosion-proof-enclosure-industrial-iron-push-button-switch-box-Laurel-Leaf-Farm-item-no-s611151.htm",
+   "round cast junction box with screw cover and side hubs - https://gescan.com/products/15-enclosures-boxes/02-boxes/01-metallic-boxes/11-round-boxes/p-QVBQQktYRDNC-egs-1-inch-appleton-bkxd-round-junction-box-with-cover-and-gasket-gray-iron",
+   "cord grip with wire mesh sleeve over a black cable; nut and body - https://ulegroup.com/products/kellems-wire-management-deluxe-cord-grips-straight-male-1-125-1-250-1-with-mesh",
+   "two old armored cables entering a steel box through clamps - https://inspectapedia.com/electric/Old_Electrical_Wiring.php",
+   "old cables on a board held by one-hole straps - https://inspectapedia.com/electric/BX-Wiring-Guide.php",
+   "Wikipedia, knob-and-tube wiring, page read (surface wiring on ceilings from the 1880s): https://en.wikipedia.org/wiki/Knob-and-tube_wiring",
+   "Kellems mesh grip of 1927 and cord sizes (12/3 cord 15.1 thick): known only from search results of hubbell.com, mcmaster.com and automationdirect.com, pages not opened"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://laurelleaffarm.com/products/vintage-CrouseHinds-explosion-proof-enclosure-industrial-iron-push-button-switch-box-Laurel-Leaf-Farm-item-no-s611151.htm",
+   "note": "Rubber cord, cast outlet boxes and mesh grips are standard electrical parts. The Hubbell search result gives 1927 for the mesh grip; the photographed cast box is called vintage without a year."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "thick cable, outside",
+   "mm": 22,
+   "from": "original mesh: flat-sided cable of 20 to 25, taken as a true circle"
+  },
+  {
+   "what": "thin cable, outside",
+   "mm": 15,
+   "from": "original mesh 14 to 15; 12/3 cord of 15.1 from a search result"
+  },
+  {
+   "what": "round box, width, height",
+   "mm": [
+    105,
+    62
+   ],
+   "from": "estimate from g35-cab-roundbox against its 1 inch hub"
+  },
+  {
+   "what": "box hub outside, inside",
+   "mm": [
+    34,
+    26
+   ],
+   "from": "estimate, 3/4 inch hub"
+  },
+  {
+   "what": "cord grip, body diameter, length with mesh",
+   "mm": [
+    34,
+    150
+   ],
+   "from": "estimate from g35-cab-grip"
+  },
+  {
+   "what": "one-hole strap, width, length, sheet",
+   "mm": [
+    14,
+    46,
+    1.5
+   ],
+   "from": "estimate from g35-cab-straps"
+  },
+  {
+   "what": "longest free sag below the straight line",
+   "mm": [
+    60,
+    540
+   ],
+   "from": "original mesh, read per piece from cables.json"
+  },
+  {
+   "what": "smallest bend radius, centre line",
+   "mm": 66,
+   "from": "three times the cable thickness, chosen"
+  },
+  {
+   "what": "three pin plug body",
+   "mm": [
+    38,
+    28,
+    48
+   ],
+   "from": "original mesh, object 1201 with plug of 28 by 48 by 36"
+  },
+  {
+   "what": "greatest move of a cable from the original centre line",
+   "mm": 40,
+   "from": "limit chosen; only the last 300 before a box may bend more"
+  }
+ ],
+ "views": {
+  "front": [
+   "g35-cab-castbox",
+   "g35-cab-roundbox"
+  ],
+  "side": [
+   "g35-cab-grip",
+   "g35-cab-straps"
+  ],
+  "back": [
+   "g35-cab-castback"
+  ],
+  "top": [
+   "g35-cab-sheaths",
+   "crt7"
+  ],
+  "underside": [
+   "g35-cab-knobs",
+   "g35-cab-bxbox"
+  ]
+ },
+ "parts": [
+  {
+   "id": "cable-thick",
+   "shape": "Round rubber cable 22 across, swept along the measured centre line; free lengths follow a smooth hanging curve through the original low point, no angular bends. Near level 10 sides, cable ends pass 25 into the grip.",
+   "size_mm": [
+    22,
+    22,
+    16440
+   ],
+   "joins": "both ends sit inside a cord grip or a clamp, see cables.md",
+   "photos": [
+    "g35-cab-sheaths",
+    "g35-cab-grip"
+   ],
+   "material": "Dusty black rubber cord",
+   "details": [
+    "slight flat twist every 1.5 m",
+    "two old bends from the reel",
+    "cream paint touch beside boxes",
+    "one taped splice of 90 long on 566-1"
+   ]
+  },
+  {
+   "id": "cable-thin",
+   "shape": "Same cable 15 across for the office, camera, television and wall wires. Tight bends at devices have radius 45; floor lengths lie in contact with the floor with 0 to 2 air.",
+   "size_mm": [
+    15,
+    15,
+    13820
+   ],
+   "joins": "plugged or gripped at both ends",
+   "photos": [
+    "crt7",
+    "g27-cb-floor"
+   ],
+   "material": "Dusty black rubber cord",
+   "details": [
+    "loops on the floor as in the original",
+    "chair caster dent",
+    "two cable ties on 1199-11",
+    "dust line where it lies on the floor"
+   ]
+  },
+  {
+   "id": "round-box",
+   "shape": "Cast round box 105 across and 62 high with flat screw cover, four side bosses and one or two open hubs turned toward the arriving cables; unused hubs carry a flat iron plug. One box per node.",
+   "size_mm": [
+    105,
+    105,
+    62
+   ],
+   "joins": "two screws through ears into the ceiling or wall; edge touches the surface with 0.5 gap",
+   "photos": [
+    "g35-cab-roundbox",
+    "g35-cab-castbox",
+    "g35-cab-casthub"
+   ],
+   "material": "Grey painted cast iron box",
+   "details": [
+    "casting skin of 0.3 relief",
+    "four slotted cover screws, one replaced",
+    "gasket line 1",
+    "chipped paint at the hub",
+    "no maker name"
+   ]
+  },
+  {
+   "id": "cord-grip",
+   "shape": "Threaded body with knurled nut and a mesh sleeve 110 long woven round the cable; the mesh is 8 crossing wires as alpha card on the near level and paint on the others.",
+   "size_mm": [
+    34,
+    34,
+    150
+   ],
+   "joins": "screws 14 deep into the hub; cable leaves in the direction of the original piece",
+   "photos": [
+    "g35-cab-grip"
+   ],
+   "material": "Dull zinc clamp steel",
+   "details": [
+    "two spanner marks on the nut",
+    "dust in the weave",
+    "a loose wire end on every fourth one"
+   ]
+  },
+  {
+   "id": "one-hole-strap",
+   "shape": "Bent steel strap 14 wide that wraps half of the cable, flat foot with one hole and a rib along the bend; the cable is pressed 0.5 oval at the strap.",
+   "size_mm": [
+    46,
+    14,
+    24
+   ],
+   "joins": "one screw into ceiling or wall at each clamp point of cables.json",
+   "photos": [
+    "g35-cab-straps",
+    "g9-wall-boxes"
+   ],
+   "material": "Dull zinc clamp steel",
+   "details": [
+    "screw slightly turned",
+    "rust line",
+    "paint bridge to the wall",
+    "one strap missing its screw on 566-1"
+   ]
+  },
+  {
+   "id": "beam-clamp",
+   "shape": "Small malleable clamp with set screw on the beam flange or grille bar, strap below it for the cable; used where the original line touches steel instead of a ceiling.",
+   "size_mm": [
+    42,
+    30,
+    36
+   ],
+   "joins": "gripped on the steel edge, set screw from the side",
+   "photos": [
+    "g35-cab-casthub",
+    "g9-wall-boxes"
+   ],
+   "material": "Grey painted cast iron box",
+   "details": [
+    "bite mark of the screw",
+    "rust",
+    "ceiling paint on one side"
+   ]
+  },
+  {
+   "id": "three-pin-plug",
+   "shape": "Moulded black plug 38 by 28 by 48 with ribs for the fingers, stepped strain relief 32 long, blades fully in the socket so only a 0.5 line is seen.",
+   "size_mm": [
+    38,
+    28,
+    48
+   ],
+   "joins": "in the slots of power strips 1209 and 1210 and of wall socket 1208, earth pin in the round hole",
+   "photos": [
+    "crt7",
+    "strip-pr610n"
+   ],
+   "material": "Dusty black rubber cord",
+   "details": [
+    "scuffed edges",
+    "dust in ribs",
+    "grey wear on the grip",
+    "the used socket is chosen by the nearest hole"
+   ]
+  },
+  {
+   "id": "panel-grommet",
+   "shape": "Black rubber ring in a round hole of the console, cabinet, camera plate or desk; 34 outside, 6 thick lip, cable off centre by 2.",
+   "size_mm": [
+    34,
+    34,
+    12
+   ],
+   "joins": "hole cut in the back or underside of the device at the end point of the cable",
+   "photos": [
+    "g1-campan-gland",
+    "g12-mc-gland"
+   ],
+   "material": "Dusty black rubber cord",
+   "details": [
+    "lip pushed out at one side",
+    "dust ring",
+    "pull mark on the paint"
+   ]
+  },
+  {
+   "id": "wall-sleeves",
+   "shape": "Seven steel sleeves 25 across, 6 proud of the side wall, for the seven parallel wires of the west wall. The seven original loops 568-0 to 568-6 become one-hole straps at the same places.",
+   "size_mm": [
+    25,
+    25,
+    6
+   ],
+   "joins": "set in the side wall at x 1656.78, heights 41.68 to 42.85, z -1091.67",
+   "photos": [
+    "g35-cab-bxbox"
+   ],
+   "material": "Dull zinc clamp steel",
+   "details": [
+    "grey sealant ring with a crack",
+    "rust stain 80 long under two sleeves",
+    "wire touches the lower edge"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cover-screw",
+   "type": "flat fillister screw",
+   "head": "9 across",
+   "drive": "slot",
+   "finish": "dark rusty steel",
+   "size_mm": [
+    9,
+    9,
+    3
+   ],
+   "count": 312,
+   "where": "four on each round box cover",
+   "photos": [
+    "g35-cab-castbox",
+    "g35-cab-roundbox"
+   ]
+  },
+  {
+   "id": "strap-screw",
+   "type": "round head screw",
+   "head": "10 across",
+   "drive": "slot",
+   "finish": "dull zinc",
+   "size_mm": [
+    10,
+    10,
+    4
+   ],
+   "count": 333,
+   "where": "one per strap",
+   "photos": [
+    "g35-cab-straps"
+   ]
+  },
+  {
+   "id": "box-screw",
+   "type": "round head screw",
+   "head": "11 across",
+   "drive": "slot",
+   "finish": "painted over",
+   "size_mm": [
+    11,
+    11,
+    4
+   ],
+   "count": 156,
+   "where": "two ears of each round box",
+   "photos": [
+    "g35-cab-roundbox"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [
+  {
+   "part": "three-pin-plug",
+   "standard": "NEMA 5-15, plug side: blades 6.4 by 1.5, round earth pin 4.8",
+   "depth_mm": 17,
+   "note": "openings belong to the plans of socket and strip; the plug blades go fully in"
+  }
+ ],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dusty black rubber cord",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003",
+    "Plastic012A"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.115,
+    0.11,
+    0.105
+   ],
+   "roughness": [
+    0.55,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey dust",
+     "where": "upper side of every level or sagging part",
+     "how": "felt grey film that ends in a soft line at half height, thicker near vents"
+    },
+    {
+     "what": "paint overspray",
+     "where": "within 60 of clamps and boxes on painted ceilings",
+     "how": "cream paint specks and a painted-over side, because walls were painted with the cable in place"
+    },
+    {
+     "what": "rubber cracks",
+     "where": "tight bends at boxes and plugs",
+     "how": "fine cross cracks 0.3 wide, dull grey edges"
+    },
+    {
+     "what": "hand wear",
+     "where": "office cables below 1200 above the floor",
+     "how": "smooth, shinier strip, a few cuts 5 to 15 long"
+    }
+   ],
+   "uv": "strip map along the cable: 2048 px per m of length by 256 px round it; each run starts at another offset"
+  },
+  {
+   "name": "Grey painted cast iron box",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal003",
+    "Rust003",
+    "Metal041A"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.44,
+    0.45,
+    0.42
+   ],
+   "roughness": [
+    0.55,
+    0.88
+   ],
+   "wear": [
+    {
+     "what": "hub rust",
+     "where": "round each threaded hub and under the cover",
+     "how": "orange-brown halo 5 to 20 wide as on the old photographed box"
+    },
+    {
+     "what": "ceiling paint",
+     "where": "edge that touches the ceiling",
+     "how": "cream brush marks 5 to 15 up the side"
+    },
+    {
+     "what": "dust",
+     "where": "cover rim and screw slots",
+     "how": "grey-brown fill"
+    }
+   ],
+   "uv": "1024 px per m on one 1024 by 1024 sheet for box, cover, clamp and grip; three dirt masks for all boxes"
+  },
+  {
+   "name": "Dull zinc clamp steel",
+   "scan": [
+    "Metal041A",
+    "Rust003",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.45,
+    0.45,
+    0.43
+   ],
+   "roughness": [
+    0.4,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "white zinc bloom",
+     "where": "bend of the strap",
+     "how": "pale matt patches"
+    },
+    {
+     "what": "rust run",
+     "where": "below the screw",
+     "how": "thin brown line 20 to 60 long"
+    },
+    {
+     "what": "screwdriver slips",
+     "where": "round the slot",
+     "how": "two or three bright scratches"
+    }
+   ],
+   "uv": "on the sheet of the box"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dusty black rubber cord",
+   "Grey painted cast iron box"
+  ],
+  "labels and print": {
+   "absent": "no words on the original cables; the maker field of the photographed box is left off and jacket print is worn away"
+  },
+  "seams and panel gaps": [
+   "round-box",
+   "cord-grip"
+  ],
+  "vents and grilles": {
+   "absent": "closed boxes and cables have no air openings"
+  },
+  "hinges and latches": {
+   "absent": "covers are screwed, nothing swings"
+  },
+  "feet and casters": [
+   "one-hole-strap",
+   "beam-clamp"
+  ],
+  "cables and strain relief": [
+   "cable-thick",
+   "cable-thin",
+   "cord-grip",
+   "three-pin-plug"
+  ],
+  "welds": {
+   "absent": "cast and threaded parts, nothing is welded"
+  },
+  "screens and lights": {
+   "absent": "no lamp or screen on cables or boxes"
+  },
+  "back": [
+   "round-box",
+   "wall-sleeves"
+  ],
+  "underside": [
+   "round-box",
+   "one-hole-strap"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1500,
+   "keeps": "per 5 m run: 10 sided cable, box with hubs, plugs and screws, grip mesh as alpha card, straps with screw"
+  },
+  {
+   "triangles": 620,
+   "keeps": "8 sided cable, box as cylinder with hubs, grip as one tapered tube"
+  },
+  {
+   "triangles": 210,
+   "keeps": "5 sided cable, box as 10 sided cylinder, straps only in the texture"
+  },
+  {
+   "triangles": 60,
+   "keeps": "3 sided cable with fewer bend points, box as one block"
+  }
+ ],
+ "steps": [
+  "Load cables.json and make one curve per piece from its path points; smooth it so that no point moves more than 40.",
+  "Join pieces that share a node and place one fitting per node as named in cables.md, turned to the given surface direction.",
+  "Pull the last 300 of each curve into the hub, plug, grommet or sleeve and keep the bend radius.",
+  "Sweep the cables with 22 or 15 thickness, add twist, dents at straps and the taped splice.",
+  "Set straps at all clamp points and beam clamps on steel; the sag between them stays as measured.",
+  "Plug the office cables: strips 1209 and 1210, socket 1208, devices 1200, 1205, 1206, 1216, 1234; cut matching holes in those models.",
+  "Paint dust by the up direction in world space, overspray only near ceilings, wear only in the office.",
+  "Check by script: both ends of every cable lie inside a fitting and no cable passes through a beam, duct or lamp.",
+  "Make four detail levels per room, one mesh per room and object number."
+ ],
+ "proof": [
+  "script list of all pieces with distance between cable end and fitting, all below 1",
+  "ceiling chain 565 and 566 from the floor beside the original view",
+  "round box with two grips close, screws and rust",
+  "power strip and wall socket with plugs from the side, no gap",
+  "back of console 1234 with grommets",
+  "seven wires with straps and sleeves on the west wall",
+  "camera chain 1197 with the three cameras",
+  "power box 289 with its three cables"
+ ],
+ "reuse": [
+  "power strip, wall socket, security camera, power box and fire sprinkler plans: only the cable entry is added",
+  "1-office/tv-bracket cable tie for cable 989",
+  "the same box, grip and strap for loose cables in the hospital"
+ ],
+ "decisions": [
+  {
+   "question": "What do cables that end at the bare ceiling belong to?",
+   "chosen": "A lamp and alarm circuit from box to box",
+   "why": "The ends stand beside sprinklers and ceiling lamps but touch neither. A box at each point gives every end a real fixing without claiming a device that is not there."
+  },
+  {
+   "question": "Fix cables to the sprinkler heads?",
+   "chosen": "No, 140 beside them",
+   "why": "Nothing may hang on sprinkler parts in a real building; the original end lies within 0 to 30 of the sprinkler rose, so the box is moved by that much."
+  },
+  {
+   "question": "Pieces 568-0 to 568-6",
+   "chosen": "Straps, not cables",
+   "why": "They are closed loops of 8 thickness round the seven wires; as straps they do the same job."
+  },
+  {
+   "question": "Objects 884 and 885",
+   "chosen": "Moved to long-rod-fan-bodies",
+   "why": "They are the ceiling canopy, long rod, motor shells and two stays of three-blade fans; the blades hang at the same place in three other areas."
+  },
+  {
+   "question": "Keep the free sag?",
+   "chosen": "Yes, as measured per piece",
+   "why": "The original hangs up to 540 low and it gives the run-down look; only the angular corners go."
+  }
+ ],
+ "open": [],
+ "cable_table": "cables.md",
+ "cable_data": "cables.json",
+ "counts": {
+  "pieces": 98,
+  "fittings": {
+   "ROUND-BOX": 105,
+   "CLAMP": 25,
+   "GLAND-BOX": 10,
+   "STAPLE": 21,
+   "SLEEVE": 7,
+   "GLAND-CAMERA": 5,
+   "GROMMET": 12,
+   "PLUG": 11
+  },
+  "clamps": 333,
+  "round_boxes": 78
+ },
+ "max_distance_to_old_surface_mm": 40,
+ "photo_sources": {
+  "g35-cab-castbox": {
+   "object": "loose black cables",
+   "source": "https://laurelleaffarm.com/products/vintage-CrouseHinds-explosion-proof-enclosure-industrial-iron-push-button-switch-box-Laurel-Leaf-Farm-item-no-s611151.htm",
+   "license": "unstated, reference use only"
+  },
+  "g35-cab-roundbox": {
+   "object": "loose black cables",
+   "source": "https://gescan.com/products/15-enclosures-boxes/02-boxes/01-metallic-boxes/11-round-boxes/p-QVBQQktYRDNC-egs-1-inch-appleton-bkxd-round-junction-box-with-cover-and-gasket-gray-iron",
+   "license": "unstated, reference use only"
+  },
+  "g35-cab-grip": {
+   "object": "loose black cables",
+   "source": "https://ulegroup.com/products/kellems-wire-management-deluxe-cord-grips-straight-male-1-125-1-250-1-with-mesh",
+   "license": "unstated, reference use only"
+  },
+  "g35-cab-straps": {
+   "object": "loose black cables",
+   "source": "https://inspectapedia.com/electric/BX-Wiring-Guide.php",
+   "license": "unstated, reference use only"
+  },
+  "g35-cab-castback": {
+   "object": "loose black cables",
+   "source": "https://laurelleaffarm.com/products/vintage-CrouseHinds-explosion-proof-enclosure-industrial-iron-push-button-switch-box-Laurel-Leaf-Farm-item-no-s611151.htm",
+   "license": "unstated, reference use only"
+  },
+  "g35-cab-sheaths": {
+   "object": "loose black cables",
+   "source": "https://inspectapedia.com/electric/Old_Electrical_Wiring.php",
+   "license": "unstated, reference use only"
+  },
+  "crt7": {
+   "object": "Beige IEC power cord, coiled",
+   "source": "https://woo.gordogato.com/wp-content/uploads/2026/06/monitor_CRT_Dell_M780_1999_08-416x296.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g35-cab-knobs": {
+   "object": "loose black cables",
+   "source": "https://www.wikipedia.com/wiki/Knob_and_tube",
+   "license": "unstated, reference use only"
+  },
+  "g35-cab-bxbox": {
+   "object": "loose black cables",
+   "source": "https://inspectapedia.com/electric/Old_Electrical_Wiring.php",
+   "license": "unstated, reference use only"
+  },
+  "g27-cb-floor": {
+   "object": "studio floor cables",
+   "source": "https://commons.wikimedia.org/wiki/File:Audio_cables_-_School_of_NoisSchool_of_Noise,_2015-03-28_15.42.56_(by_Steve_Bowbrick)_(16336159444).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g35-cab-casthub": {
+   "object": "loose black cables",
+   "source": "https://laurelleaffarm.com/products/vintage-CrouseHinds-explosion-proof-enclosure-industrial-iron-push-button-switch-box-Laurel-Leaf-Farm-item-no-s611151.htm",
+   "license": "unstated, reference use only"
+  },
+  "g9-wall-boxes": {
+   "object": "main power door",
+   "source": "https://www.pakutaso.com/en/20230547130post-46120.html",
+   "license": "unstated, reference use only"
+  },
+  "strip-pr610n": {
+   "object": "Wiremold PR610N 6-outlet surge strip",
+   "source": "https://www.legrand.us/wiring-devices/outlets-and-receptacles/power-strips/plug-in-outlet-center-unit-120v-15a-6-o-l-lighted-switch-6-cord-value-grade-surge/p/pr610n",
+   "license": "unstated, reference use only"
+  },
+  "g1-campan-gland": {
+   "object": "camera bracket",
+   "source": "https://commons.wikimedia.org/wiki/File:M16_cable_gland.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g12-mc-gland": {
+   "object": "copier",
+   "source": "https://termnex.com/blogs/cable-gland/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,429 @@
+{
+ "object": "Red plastic milk crate (3CrateMilk)",
+ "slug": "milk-crate",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   300,
+   300,
+   300
+  ],
+  "features": [
+   "Red square crate, equal in all three directions",
+   "Hand opening with cut upper corners near the top of all four sides",
+   "Closed walls with raised ribs: one large cross in the middle field, narrow crosses in the side fields, a row of small crosses along the foot",
+   "Square grid floor",
+   "Dirty worn plastic with darker corners"
+  ],
+  "places": [
+   "3 copies in sr2_chunk140_props, world position x, height, z in metres: object 190 at 1470.1, -1.3, -958.5; object 191 at 1467.7, -1.3, -958.6; object 192 at 1470.2, -1.3, -963.1"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Square 16 quart dairy crate in red polyethylene, type sold since the 1960s",
+  "why": "Square dairy crate with hand holes in all four walls, ribbed walls, stack step and grid floor; the maker page shows all sides, inside and bottom. The rib layout itself follows the original, not the diamond lattice of the maker.",
+  "sources": [
+   "https://www.milkcratesdirect.com/red-square-milk-crate",
+   "https://www.webstaurantstore.com/red-16-qt-square-milk-crate-13-x-13-x-11/227MC16RED.html"
+  ],
+  "period": {
+   "introduced": "by 1968",
+   "source": "https://patents.google.com/patent/US3390808/en (US patent 3390808, Milk crate, granted 1968-07-02); https://patents.google.com/patent/US3419182/en (US patent 3419182, Reinforced milk crate, granted 1968-12-31)",
+   "note": "Molded milk crates with open grid and hand holes, first replacing wire crates in the 1960s."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole crate",
+   "mm": [
+    300,
+    300,
+    300
+   ],
+   "from": "measured on the original mesh, object 190"
+  },
+  {
+   "what": "real crate",
+   "mm": [
+    330,
+    330,
+    279
+   ],
+   "from": "maker text, 13 x 13 x 11 inches"
+  },
+  {
+   "what": "hand opening",
+   "mm": [
+    165,
+    46
+   ],
+   "from": "read from the original side view, 80 of 146 px width and 22 px height"
+  },
+  {
+   "what": "foot row with small crosses",
+   "mm": 62,
+   "from": "read from the original side view, 30 of 146 px"
+  },
+  {
+   "what": "wall rib, thick and deep",
+   "mm": [
+    4,
+    9
+   ],
+   "from": "estimate from photo g14-crate-corner against the band height"
+  },
+  {
+   "what": "floor grid pitch",
+   "mm": 34,
+   "from": "eight holes counted in the original floor texture over the 280 wide floor"
+  }
+ ],
+ "views": {
+  "front": [
+   "g14-crate-front",
+   "g14-crate-photo"
+  ],
+  "back": [
+   "g14-crate-front",
+   "g14-crate-corner"
+  ],
+  "side": [
+   "g14-crate-corner",
+   "g14-crate-photo"
+  ],
+  "top": [
+   "g14-crate-top"
+  ],
+  "underside": [
+   "g14-crate-under"
+  ]
+ },
+ "parts": [
+  {
+   "id": "corner-posts",
+   "shape": "Four L shaped corner posts, each a pair of flat strips 34 wide with five short cross ribs and slots between them, outer edge rounded 6",
+   "size_mm": [
+    38,
+    38,
+    300
+   ],
+   "joins": "Moulded in one piece with all walls",
+   "photos": [
+    "g14-crate-corner",
+    "g14-crate-photo"
+   ],
+   "material": "worn red crate plastic",
+   "details": [
+    "five ladder ribs",
+    "slots 9 deep",
+    "scuffed outer edge"
+   ]
+  },
+  {
+   "id": "wall-ribs",
+   "shape": "Thin closed wall 3 thick with ribs standing 9 out in the layout of the original: two vertical ribs, one horizontal rib through the middle, one large cross in the middle field and one narrow cross in each side field",
+   "size_mm": [
+    232,
+    12,
+    170
+   ],
+   "joins": "Between the foot row and the hand opening on each side",
+   "photos": [
+    "g14-crate-front",
+    "g14-crate-corner"
+   ],
+   "material": "worn red crate plastic",
+   "details": [
+    "rounded rib edges",
+    "one broken rib with 12 gap",
+    "one crack through the thin wall 60 long"
+   ]
+  },
+  {
+   "id": "hand-rails",
+   "shape": "Slot opening with slanted upper corners on each side with a smooth thickened tube edge 12 across, set 38 below the rim, short angled ribs on both sides of it",
+   "size_mm": [
+    165,
+    14,
+    46
+   ],
+   "joins": "In the upper part of each wall",
+   "photos": [
+    "g14-crate-front",
+    "g14-crate-photo"
+   ],
+   "material": "worn red crate plastic",
+   "details": [
+    "thick grip edge",
+    "angled ribs",
+    "grip polished"
+   ]
+  },
+  {
+   "id": "top-rim",
+   "shape": "Double rim: two strips 5 thick with 7 between them and small ribs across every 22, corners rounded 14",
+   "size_mm": [
+    300,
+    300,
+    24
+   ],
+   "joins": "Joins posts and walls at the top",
+   "photos": [
+    "g14-crate-top",
+    "g14-crate-corner"
+   ],
+   "material": "worn red crate plastic",
+   "details": [
+    "ladder ribs",
+    "bruised corner pushed in 4"
+   ]
+  },
+  {
+   "id": "lower-band",
+   "shape": "Foot row 62 high that steps in by 5 so that crates stack, split by short vertical ribs into fields with one small cross each as in the original, two sides with a flat framed field in the middle for the letters",
+   "size_mm": [
+    290,
+    290,
+    62
+   ],
+   "joins": "Under the lattice, carries the floor",
+   "photos": [
+    "g14-crate-front",
+    "g14-crate-corner",
+    "g14-crate-photo"
+   ],
+   "material": "worn red crate plastic",
+   "details": [
+    "small crosses",
+    "frame line 1 high",
+    "stack step"
+   ]
+  },
+  {
+   "id": "floor-grid",
+   "shape": "Flat floor with an grid of about eight by eight of square holes as in the original, ribs 5 wide and 10 deep, foot rim 6 high round the edge below",
+   "size_mm": [
+    280,
+    280,
+    16
+   ],
+   "joins": "Moulded to the lower band",
+   "photos": [
+    "g14-crate-under",
+    "g14-crate-top"
+   ],
+   "material": "worn red crate plastic",
+   "details": [
+    "dirt in the rib corners",
+    "foot rim",
+    "gate mark in the middle"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "warning",
+   "text": "WARNING: USE BY OTHER THAN REGISTERED OWNER IS PUNISHABLE BY LAW",
+   "symbol": "plain raised capitals in two lines between two dots",
+   "source": "wording on the band in photo g14-crate-front",
+   "size_mm": "letter height 7, width 150",
+   "place": "framed field of the foot row, one side",
+   "sits": "moulded, raised 0.6",
+   "brand": "none, trade wording without company name",
+   "brand_file": "none",
+   "brand_texture": "none"
+  },
+  {
+   "id": "owner",
+   "text": "ULTOR",
+   "symbol": "plain raised capitals",
+   "source": "library.py brand milk and brand crate give no game mark, so the rule leads to ULTOR",
+   "size_mm": "letter height 16",
+   "place": "empty framed field on the opposite side",
+   "sits": "moulded, raised 0.8",
+   "brand": "ULTOR",
+   "brand_file": "none, plain text",
+   "brand_texture": "none"
+  }
+ ],
+ "materials": [
+  {
+   "name": "worn red crate plastic",
+   "scan": [
+    "Plastic013A",
+    "Plastic006",
+    "Scratches003",
+    "SurfaceImperfections007"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    158,
+    44,
+    40
+   ],
+   "roughness": [
+    0.35,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "sun bleaching to pale pink red",
+     "where": "upper half and one outer side",
+     "how": "28 percent toward 206,112,98, soft edge"
+    },
+    {
+     "what": "white stress lines",
+     "where": "around the broken rib, corners and hand slot",
+     "how": "lines 1 to 3 wide, 214,150,140"
+    },
+    {
+     "what": "grey black dirt",
+     "where": "rib corners, floor grid and stack step",
+     "how": "mask from corners, 46,40,36 at 60 percent"
+    },
+    {
+     "what": "scuffed edges",
+     "where": "foot rim, corner posts and rim",
+     "how": "fine cross scratches, roughness .8"
+    }
+   ],
+   "uv": "One wall unwrapped with thickness and used four times with a second dirt layer; floor grid gets its own quarter used four times"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "worn red crate plastic"
+  ],
+  "labels and print": [
+   "lower-band"
+  ],
+  "seams and panel gaps": [
+   "corner-posts",
+   "lower-band"
+  ],
+  "vents and grilles": [
+   "hand-rails",
+   "floor-grid"
+  ],
+  "hinges and latches": {
+   "absent": "one moulded piece"
+  },
+  "feet and casters": [
+   "floor-grid"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "moulded plastic"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "wall-ribs",
+   "hand-rails"
+  ],
+  "underside": [
+   "floor-grid"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2600,
+   "keeps": "all wall ribs as raised bars, real floor grid, double rim, ladder posts"
+  },
+  {
+   "triangles": 900,
+   "keeps": "flat walls with ribs in the normal map, real hand slots and rim"
+  },
+  {
+   "triangles": 260,
+   "keeps": "flat walls, hand slots as holes, floor as cut-out picture"
+  },
+  {
+   "triangles": 28,
+   "keeps": "box with hand slots in the cut-out picture"
+  }
+ ],
+ "steps": [
+  "Load object 190 as guide, keep 300 in all directions",
+  "Build one corner post, the band and the double rim as an L and turn it four times",
+  "Build one wall as thin sheet with the ribs, crosses and hand slot of the original, thick grip edge",
+  "Build the floor with the 8 by 8 holes and the foot rim",
+  "Break one rib, push one corner in and twist the whole crate by 1 degree",
+  "Bake the ribs to the flat walls of the lower levels",
+  "Paint bleaching, dirt, stress lines and scuffs; the three copies turn the bleached side differently",
+  "Add the raised text to the normal map and check it can be read at 1 m"
+ ],
+ "proof": [
+  "Front beside g14-crate-front and original q1",
+  "Inside from above beside g14-crate-top",
+  "Bottom beside g14-crate-under",
+  "Broken rib close-up",
+  "Three copies stacked with the stack step fitting",
+  "Four levels in clay"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Open diamond lattice or closed ribbed walls?",
+   "chosen": "Closed thin walls with the large crosses of the original",
+   "why": "The photographed crate has open diamonds, but the original wall is closed with one large cross; the original shape wins"
+  },
+  {
+   "question": "Diamond or square floor?",
+   "chosen": "Square grid floor",
+   "why": "The original floor is a square grid"
+  },
+  {
+   "question": "Height 300 instead of 254?",
+   "chosen": "Keep the cube of 300",
+   "why": "The original is an exact cube"
+  },
+  {
+   "question": "Ribs as geometry?",
+   "chosen": "Only in the nearest level",
+   "why": "There are three copies, but the holes make the outline when seen against the light"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g14-crate-front": {
+   "object": "milk crate",
+   "source": "https://www.milkcratesdirect.com/red-square-milk-crate",
+   "license": "unstated, reference use only"
+  },
+  "g14-crate-photo": {
+   "object": "milk crate",
+   "source": "https://www.webstaurantstore.com/red-16-qt-square-milk-crate-13-x-13-x-11/227MC16RED.html",
+   "license": "unstated, reference use only"
+  },
+  "g14-crate-corner": {
+   "object": "milk crate",
+   "source": "https://www.milkcratesdirect.com/red-square-milk-crate",
+   "license": "unstated, reference use only"
+  },
+  "g14-crate-top": {
+   "object": "milk crate",
+   "source": "https://www.milkcratesdirect.com/red-square-milk-crate",
+   "license": "unstated, reference use only"
+  },
+  "g14-crate-under": {
+   "object": "milk crate",
+   "source": "https://www.milkcratesdirect.com/red-square-milk-crate",
+   "license": "unstated, reference use only"
+  }
+ }
+}

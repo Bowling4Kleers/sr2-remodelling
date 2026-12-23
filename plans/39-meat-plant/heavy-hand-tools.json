@@ -1,0 +1,534 @@
+{
+ "object": "Wrenches, wheel cross and sledge hammer",
+ "slug": "heavy-hand-tools",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   503,
+   57,
+   503
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: wrenches_me [157 156 156] in set open, H17_wheelcr_me [97 83 70] in set cross, H19_hammer_wo [103 91 71] in set hammer. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: wrenches_me [157 156 156] looks like [171 170 171] on the faces that use it; H17_wheelcr_me [97 83 70] looks like [109 101 92] on the faces that use it. Compare the finished model with these second numbers",
+   "bright grey combination wrench 364 long and double ring wrench 367 long",
+   "brown rusty wheel nut cross with four sockets",
+   "short sledge hammer with black head and light wood handle"
+  ],
+  "places": [
+   "World position x, height, z in metres. 4 in sr2_intfamismeatplant: object 796 at -560.2, 5.9, 566.9; object 797 at -560.1, 6.0, 566.4; object 798 at -559.8, 6.0, 566.2; object 799 at -560.4, 5.9, 566.8. On workbenches and floor near the press and the bench."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "drop forged hand tools",
+  "why": "The rusty wrench photo shows forged beam and jaws, the wheel wrench photo the four sockets; the hammer head form follows the original because no fitting photo was found.",
+  "sources": [
+   "rusty open end wrench on old steel, forged beam and jaws - https://www.flickr.com/photos/201415580@N03/54086125246/",
+   "four way wheel wrench beside a red jack and tyres - https://www.flickr.com/photos/26344495@N05/49999201361/",
+   "flange bolts and nuts with a wrench - https://commons.wikimedia.org/wiki/File:170503-A-JH002-027_(33715795864).jpg",
+   "worn steel workbench full of parts, lower shelf, angle legs - https://genemco.com/products/steel-workbench-aanf308"
+  ],
+  "period": {
+   "introduced": "by 1900",
+   "source": "https://en.wikipedia.org/wiki/Wrench (Wikipedia, Wrench)",
+   "note": "Page opened and the year read there. The page says the oldest recorded use dates to 1794, so it is older than the limit."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "combination wrench (364 x 14 x 70)",
+   "mm": [
+    364,
+    14,
+    70
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "ring wrench (367 x 14 x 52)",
+   "mm": [
+    367,
+    14,
+    52
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "wheel cross (503 x 57 x 503)",
+   "mm": [
+    503,
+    57,
+    503
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "hammer (478 x 60 x 209)",
+   "mm": [
+    478,
+    60,
+    209
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "hammer head (64 x 60 x 209)",
+   "mm": [
+    64,
+    60,
+    209
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "hammer handle (426 x 32 x 52)",
+   "mm": [
+    426,
+    32,
+    52
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "jaw opening",
+   "mm": 36,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "socket across",
+   "mm": 57,
+   "from": "measured on the game mesh"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-tl-old",
+   "g39-tl-cross"
+  ],
+  "back": [
+   "g39-tl-old"
+  ],
+  "side": {
+   "none": "tools lie flat in the photos and no side view was found",
+   "tried": [
+    "Flickr tag sledgehammer",
+    "Flickr tags wrench rusty",
+    "Flickr tag lugwrench",
+    "Flickr tags workbench old",
+    "Flickr tag palletjack"
+   ],
+   "instead": "build beam thickness 9 with raised middle panel, ring heads 14 thick and set off by 15 degrees"
+  },
+  "top": [
+   "g39-tl-old",
+   "g39-tl-cross"
+  ],
+  "underside": {
+   "none": "the lower side of the lying tools is not visible in any photo",
+   "tried": [
+    "Flickr tag sledgehammer",
+    "Flickr tags wrench rusty",
+    "Flickr tag lugwrench",
+    "Flickr tags workbench old",
+    "Flickr tag palletjack"
+   ],
+   "instead": "build the same forged panel on the lower side, with rust where it touched the wet floor"
+  }
+ },
+ "parts": [
+  {
+   "id": "combination-wrench",
+   "shape": "Forged wrench with open jaw turned by 15 degrees at one end and twelve point ring at the other, sunk panel in the beam.",
+   "size_mm": [
+    364,
+    14,
+    70
+   ],
+   "joins": "one forged piece",
+   "photos": [
+    "g39-tl-old"
+   ],
+   "material": "Worn tool steel",
+   "details": [
+    "size stamp",
+    "jaw nicks",
+    "parting line"
+   ]
+  },
+  {
+   "id": "ring-wrench",
+   "shape": "Forged wrench with two twelve point rings of different size and flat beam with sunk panel.",
+   "size_mm": [
+    367,
+    14,
+    52
+   ],
+   "joins": "one forged piece",
+   "photos": [
+    "g39-tl-old"
+   ],
+   "material": "Worn tool steel",
+   "details": [
+    "ring teeth",
+    "stamp",
+    "dirt in the panel"
+   ]
+  },
+  {
+   "id": "wheel-cross",
+   "shape": "Two round bars crossed and welded in the middle with four hex sockets of different size.",
+   "size_mm": [
+    503,
+    57,
+    503
+   ],
+   "joins": "weld ring in the middle, sockets forged on",
+   "photos": [
+    "g39-tl-cross"
+   ],
+   "material": "Brown rusty tool steel",
+   "details": [
+    "socket hollow 30 deep",
+    "weld bead",
+    "bent arm"
+   ]
+  },
+  {
+   "id": "hammer-head",
+   "shape": "Black forged head with one flat face with bevel and one wedge end, eye for the handle.",
+   "size_mm": [
+    209,
+    60,
+    64
+   ],
+   "joins": "wedged on the handle",
+   "photos": [
+    "g39-tl-old"
+   ],
+   "material": "Black hammer steel",
+   "details": [
+    "mushroomed face edge",
+    "nicks",
+    "forge scale",
+    "bevel of 5 round the face"
+   ]
+  },
+  {
+   "id": "hammer-handle",
+   "shape": "Oval ash handle, thicker at the end, with visible end grain and a steel wedge in the eye.",
+   "size_mm": [
+    52,
+    426,
+    32
+   ],
+   "joins": "pressed through the eye, wedge",
+   "photos": [
+    "g39-wb-front"
+   ],
+   "material": "Light tool handle wood",
+   "details": [
+    "hand polish",
+    "split near the head",
+    "tape remains"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "wedge",
+   "type": "steel wedge",
+   "head": "flat",
+   "drive": "none",
+   "finish": "dull steel",
+   "size_mm": [
+    24,
+    2,
+    5
+   ],
+   "count": 1,
+   "where": "end of the hammer eye",
+   "photos": [
+    "g39-tl-old"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "size",
+   "text": "36 and 32",
+   "symbol": "",
+   "source": "usual size stamp for this jaw width",
+   "size_mm": [
+    14,
+    6
+   ],
+   "place": "sunk beam panel",
+   "sits": "stamped 0.3 deep",
+   "brand": "none",
+   "brand_file": "",
+   "brand_texture": ""
+  }
+ ],
+ "materials": [
+  {
+   "name": "Worn tool steel",
+   "scan": [
+    "Metal009",
+    "Scratches003",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.616,
+    0.612,
+    0.612
+   ],
+   "roughness": [
+    0.25,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "rubbed bright",
+     "where": "jaws and rings",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    },
+    {
+     "what": "old grease",
+     "where": "sunk panel",
+     "how": "brown-black smooth film that catches dust, soft edge"
+    },
+    {
+     "what": "rust",
+     "where": "edges and teeth",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "scratches",
+     "where": "whole beam",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Brown rusty tool steel",
+   "scan": [
+    "Metal013",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.38,
+    0.325,
+    0.275
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "whole cross",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "rubbed bright",
+     "where": "arm middle",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    },
+    {
+     "what": "old grease",
+     "where": "sockets",
+     "how": "brown-black smooth film that catches dust, soft edge"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Black hammer steel",
+   "scan": [
+    "PaintedMetal010",
+    "Metal013",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.188,
+    0.184,
+    0.18
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "chips to bare steel",
+     "where": "face rim",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    },
+    {
+     "what": "rubbed bright",
+     "where": "face centre",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    },
+    {
+     "what": "rust",
+     "where": "eye edge",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Light tool handle wood",
+   "scan": [
+    "Wood066",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.627,
+    0.478,
+    0.298
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "hand dirt",
+     "where": "lower half darker",
+     "how": "darker greasy patch with single finger ovals 12 to 18 wide"
+    },
+    {
+     "what": "scratches",
+     "where": "upper third",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "fine cracks",
+     "where": "near the head",
+     "how": "dark hair lines 10 to 200 long, branching"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Worn tool steel",
+   "Brown rusty tool steel",
+   "Black hammer steel",
+   "Light tool handle wood"
+  ],
+  "labels and print": [
+   "combination-wrench"
+  ],
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": {
+   "absent": "forged in one piece"
+  },
+  "vents and grilles": {
+   "absent": "solid tools"
+  },
+  "hinges and latches": {
+   "absent": "no moving joint"
+  },
+  "feet and casters": {
+   "absent": "tools lie on the bench or floor"
+  },
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": [
+   "wheel-cross"
+  ],
+  "back": [
+   "ring-wrench"
+  ],
+  "underside": [
+   "combination-wrench",
+   "ring-wrench"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1900,
+   "keeps": "all four tools with ring teeth, sockets, bevels"
+  },
+  {
+   "triangles": 820,
+   "keeps": "teeth baked, jaws as cut"
+  },
+  {
+   "triangles": 240,
+   "keeps": "flat beams with heads, cross 5 sides"
+  },
+  {
+   "triangles": 60,
+   "keeps": "four simple bars"
+  }
+ ],
+ "steps": [
+  "Trace all four outlines from the original top pictures",
+  "Cut jaws, rings and sockets as real openings",
+  "Bevel edges and add sunk panels, weld and wedge",
+  "Bake size stamps and forge scale",
+  "Paint rubbed work faces, rust and hand marks",
+  "Lay each tool on real contact points, not flat in the air"
+ ],
+ "proof": [
+  "All tools from above beside the original",
+  "Ring teeth and jaw close",
+  "Hammer face and eye close",
+  "Wheel cross weld and socket",
+  "Low view of contact with the bench",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Which brand is on the tools?",
+   "chosen": "None, only the size stamp",
+   "why": "The tool brand of the game is printed on trucks and was not on these tools."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-tl-old": {
+   "object": "heavy hand tools",
+   "source": "https://www.flickr.com/photos/201415580@N03/54086125246/",
+   "license": "unstated, reference use only"
+  },
+  "g39-tl-cross": {
+   "object": "heavy hand tools",
+   "source": "https://www.flickr.com/photos/26344495@N05/49999201361/",
+   "license": "unstated, reference use only"
+  },
+  "g39-wb-front": {
+   "object": "steel leg workbench",
+   "source": "https://genemco.com/products/steel-workbench-aanf308",
+   "license": "unstated, reference use only"
+  }
+ }
+}

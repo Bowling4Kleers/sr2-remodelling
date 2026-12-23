@@ -1,0 +1,811 @@
+{
+ "object": "Three loose old panel doors with two glass panes, leaning and lying against junk (PICribLh_door01 to 03)",
+ "slug": "old-panel-doors",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1331,
+   2635,
+   140
+  ],
+  "features": [
+   "Heavy double leaf look: two tall blue grey panes above, two raised panels below, thick middle bar between",
+   "Letter slot in one lower panel",
+   "Dark red brown wood with fine frames round panes and panels",
+   "Grey metal sheet along the foot",
+   "White and brown stains running over the upper part",
+   "Plain boarded rear side",
+   "One door stands leaning, two lie tilted on their long side"
+  ],
+  "places": [
+   "3 copies in sr2_intpicriblighthouse, world position x, height, z in metres: object 73 at 1565.0, 11.8, -1257.3; object 120 at 1576.8, 10.8, -1257.3; object 162 at 1566.4, 10.8, -1259.9; world height of the lower floor 10.1 m, of the upper floor 14.1 m"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Large late Victorian front door with two glazed upper lights and two raised lower panels, letter plate and mortise lock",
+  "why": "The blue painted door has exactly two tall panes over two raised panels; the pine door shows a letter slot; the brown and white doors show back, edges, lock holes, worn foot and rebates.",
+  "sources": [
+   "https://www.1stdibs.com/furniture/building-garden/doors-gates/",
+   "https://www.1stdibs.com/furniture/building-garden/doors-gates/id-f_26165682/",
+   "https://www.1stdibs.com/furniture/building-garden/doors-gates/id-f_44677032/"
+  ],
+  "period": {
+   "introduced": "1890",
+   "source": "1stdibs listing id-f_26165682 of an antique panel door, dated circa 1890",
+   "note": "A second listing, id-f_44677032, is dated 19th century and is 34.25 x 73.5 x 1.125 in."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "one door, width x height x thickness",
+   "mm": [
+    1331,
+    2635,
+    140
+   ],
+   "from": "measured on the original mesh, PICribLh_door03 along its own faces, doors 01 and 02 equal"
+  },
+  {
+   "what": "leaning door, box",
+   "mm": [
+    636,
+    2614,
+    1337
+   ],
+   "from": "measured on the original mesh, PICribLh_door03"
+  },
+  {
+   "what": "low door, box",
+   "mm": [
+    548,
+    1343,
+    2656
+   ],
+   "from": "measured on the original mesh, PICribLh_door01"
+  },
+  {
+   "what": "second low door, box",
+   "mm": [
+    2093,
+    1262,
+    2570
+   ],
+   "from": "measured on the original mesh, PICribLh_door02"
+  },
+  {
+   "what": "one pane, width x height",
+   "mm": [
+    400,
+    1230
+   ],
+   "from": "scaled from the original texture E33_door_wo, 45 x 125 of 144 x 256 on 1331 x 2635"
+  },
+  {
+   "what": "one lower panel, width x height",
+   "mm": [
+    430,
+    760
+   ],
+   "from": "scaled from the same texture"
+  },
+  {
+   "what": "letter slot",
+   "mm": [
+    330,
+    60
+   ],
+   "from": "scaled from the same texture"
+  },
+  {
+   "what": "foot sheet height",
+   "mm": [
+    130
+   ],
+   "from": "scaled from the same texture"
+  },
+  {
+   "what": "real door",
+   "mm": [
+    870,
+    1867,
+    29
+   ],
+   "from": "listing id-f_44677032"
+  },
+  {
+   "what": "new door leaf thickness",
+   "mm": [
+    58
+   ],
+   "from": "chosen: 140 is the box of the original mesh, real front doors are 44 to 60 thick; the free 82 are used by frame mouldings and lean distance"
+  }
+ ],
+ "views": {
+  "front": [
+   "g24-od-blue",
+   "g24-od-front",
+   "g24-od-brown",
+   "g24-od-slot"
+  ],
+  "back": [
+   "g24-od-white",
+   "g24-od-brownback",
+   "g24-od-back"
+  ],
+  "side": [
+   "g24-od-edge",
+   "g24-od-knobhole"
+  ],
+  "top": [
+   "g24-od-top",
+   "g24-od-rebate"
+  ],
+  "underside": [
+   "g24-od-foot"
+  ]
+ },
+ "parts": [
+  {
+   "id": "leaf-frame",
+   "shape": "Two side posts 150 wide, middle bar 160, top rail 140, lock rail 240 and foot rail 260, all 58 thick, joined with wedged tenons; one joint open by 3",
+   "size_mm": [
+    1331,
+    2635,
+    58
+   ],
+   "joins": "Wedged tenon joints seen on the edges",
+   "photos": [
+    "g24-od-blue",
+    "g24-od-low",
+    "g24-od-mortise"
+   ],
+   "material": "dark red brown door wood",
+   "details": [
+    "tenon ends on the edges",
+    "open joint",
+    "pegs",
+    "hinge pockets on one edge"
+   ]
+  },
+  {
+   "id": "front-mouldings",
+   "shape": "Raised mouldings 45 wide and 38 proud round panes and panels with mitred corners, two carved drop blocks below the panes as in the picture",
+   "size_mm": [
+    1200,
+    2300,
+    40
+   ],
+   "joins": "Nailed in the rebates",
+   "photos": [
+    "g24-od-slotq",
+    "g24-od-blue"
+   ],
+   "material": "dark red brown door wood",
+   "details": [
+    "mitres",
+    "one strip missing 420 long",
+    "drop blocks",
+    "paint in the corners"
+   ]
+  },
+  {
+   "id": "lower-panels",
+   "shape": "Two raised panels 430 x 760 with a slanted border 55 wide and flat middle, one split along the grain",
+   "size_mm": [
+    430,
+    760,
+    26
+   ],
+   "joins": "Loose in grooves of the frame, 2 play",
+   "photos": [
+    "g24-od-low",
+    "g24-od-blue",
+    "g24-od-white"
+   ],
+   "material": "dark red brown door wood",
+   "details": [
+    "slanted border",
+    "split 380 long",
+    "shrink gap with bare wood line"
+   ]
+  },
+  {
+   "id": "panes",
+   "shape": "Two glass panes 400 x 1230 x 4: one whole but cracked, one with a hole of 260 and sharp fields left in the putty; third door has one pane missing",
+   "size_mm": [
+    400,
+    1230,
+    4
+   ],
+   "joins": "In putty rebates with small nails",
+   "photos": [
+    "g24-od-rebate",
+    "g24-od-top",
+    "g24-od-backlock"
+   ],
+   "material": "dusty blue grey door glass",
+   "details": [
+    "crack star",
+    "putty line with gaps",
+    "glass pieces in the lower rebate"
+   ]
+  },
+  {
+   "id": "letter-plate",
+   "shape": "Brass letter plate 330 x 60 with flap and spring over a slot 250 x 38 through the panel, one door has only the open slot with two screw holes",
+   "size_mm": [
+    330,
+    60,
+    16
+   ],
+   "joins": "Two bolts through the panel",
+   "photos": [
+    "g24-od-slot",
+    "g24-od-slotq"
+   ],
+   "material": "tarnished door brass",
+   "details": [
+    "flap with rolled edge",
+    "spring",
+    "slot edge worn by letters",
+    "dark brush rest"
+   ]
+  },
+  {
+   "id": "lock-and-plate",
+   "shape": "Mortise lock face 200 x 22 in the edge, key hole with cover, empty knob hole with ring mark and a long brass plate 150 x 420 hanging by one screw",
+   "size_mm": [
+    150,
+    420,
+    20
+   ],
+   "joins": "Screwed on the lock rail and edge",
+   "photos": [
+    "g24-od-knobhole",
+    "g24-od-backlock",
+    "g24-od-lock",
+    "g24-od-edge"
+   ],
+   "material": "tarnished door brass",
+   "details": [
+    "bolt half out",
+    "key hole",
+    "ring mark",
+    "hanging plate"
+   ]
+  },
+  {
+   "id": "foot-sheet",
+   "shape": "Grey zinc sheet 130 high over the foot rail on the front, nails along the upper edge, bent corner",
+   "size_mm": [
+    1331,
+    130,
+    2
+   ],
+   "joins": "Nailed over the foot rail along its upper edge",
+   "photos": [
+    "g24-od-foot"
+   ],
+   "material": "zinc foot sheet",
+   "details": [
+    "nail row",
+    "bent corner",
+    "white bloom",
+    "scratches"
+   ]
+  },
+  {
+   "id": "rear-face",
+   "shape": "Rear with the same frame but flat panels with small strips, four hinge leaf marks, old bolt keeper and paint drips; upper pane strips visible",
+   "size_mm": [
+    1331,
+    2635,
+    20
+   ],
+   "joins": "Back of the same leaf",
+   "photos": [
+    "g24-od-white",
+    "g24-od-brownback",
+    "g24-od-back"
+   ],
+   "material": "dark red brown door wood",
+   "details": [
+    "flat panels",
+    "hinge marks",
+    "bolt keeper",
+    "number 3 in chalk"
+   ]
+  },
+  {
+   "id": "spill",
+   "shape": "White plaster and paint run over the upper half as in the original, up to 1.5 thick, with drip ends turned to the original direction",
+   "size_mm": [
+    900,
+    1200,
+    2
+   ],
+   "joins": "Dried on wood and glass",
+   "photos": [
+    "g24-od-back",
+    "g24-od-lock"
+   ],
+   "material": "white paint spill",
+   "details": [
+    "drip ends",
+    "flaked places",
+    "thin veil over glass"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plate-screws",
+   "type": "slotted oval head screw",
+   "head": "oval 8",
+   "drive": "slot",
+   "finish": "tarnished brass",
+   "size_mm": [
+    3.5,
+    20
+   ],
+   "count": 5,
+   "where": "long plate and lock face, one plate screw left",
+   "photos": [
+    "g24-od-knobhole"
+   ]
+  },
+  {
+   "id": "sheet-nails",
+   "type": "flat head nail",
+   "head": "flat 6",
+   "drive": "hammer",
+   "finish": "rusted",
+   "size_mm": [
+    1.8,
+    20
+   ],
+   "count": 18,
+   "where": "upper edge of the foot sheet",
+   "photos": [
+    "g24-od-foot"
+   ]
+  },
+  {
+   "id": "glazing-nails",
+   "type": "headless wire nail",
+   "head": "round 1",
+   "drive": "hammer",
+   "finish": "rusted",
+   "size_mm": [
+    1,
+    14
+   ],
+   "count": 24,
+   "where": "rebates of the panes, visible at broken glass",
+   "photos": [
+    "g24-od-rebate"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "letter flap",
+   "travel": "swings in by 70 degrees",
+   "gap_mm": 1.5
+  },
+  {
+   "part": "lock bolt",
+   "travel": "stands 9 out, fixed",
+   "gap_mm": 1
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [
+  {
+   "part": "key hole on the lock rail",
+   "standard": "lever mortise key hole, 8 mm round with 4 x 12 slot",
+   "depth_mm": 32
+  }
+ ],
+ "marks": [
+  {
+   "id": "chalk-number",
+   "text": "3",
+   "symbol": "hand written chalk figure",
+   "source": "own small mark, a usual sign on salvaged doors; estimate without source photo",
+   "size_mm": "90 high",
+   "place": "rear lock rail of one door",
+   "sits": "chalk, half wiped",
+   "brand": "none",
+   "brand_file": "none",
+   "brand_texture": "none"
+  }
+ ],
+ "materials": [
+  {
+   "name": "dark red brown door wood",
+   "scan": [
+    "Wood051",
+    "PaintedWood005",
+    "wood_cabinet_worn_long"
+   ],
+   "finish": "textured",
+   "rgb": [
+    82,
+    38,
+    28
+   ],
+   "roughness": [
+    0.45,
+    0.86
+   ],
+   "wear": [
+    {
+     "what": "grey worn",
+     "where": "foot and edges",
+     "how": "118,96,80"
+    },
+    {
+     "what": "flaked varnish",
+     "where": "upper rails",
+     "how": "126,76,50 matte"
+    },
+    {
+     "what": "damp",
+     "where": "lower 200 or lying side",
+     "how": "44,26,22"
+    },
+    {
+     "what": "knocks",
+     "where": "side posts",
+     "how": "fresh wood 150,112,78, 5 to 30"
+    }
+   ],
+   "uv": "Rails and posts on a 2048 wood trim at 800 px per metre, grain along each part"
+  },
+  {
+   "name": "dusty blue grey door glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "Fingerprints002",
+    "Smear001"
+   ],
+   "finish": "clear",
+   "rgb": [
+    104,
+    120,
+    130
+   ],
+   "roughness": [
+    0.05,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "whole pane",
+     "how": "grey veil 50 percent"
+    },
+    {
+     "what": "white runs",
+     "where": "upper half",
+     "how": "200,198,188"
+    },
+    {
+     "what": "cracks",
+     "where": "one pane",
+     "how": "bright edges"
+    },
+    {
+     "what": "cobweb",
+     "where": "lower corners",
+     "how": "thin grey"
+    }
+   ],
+   "uv": "Panes at 700 px per metre"
+  },
+  {
+   "name": "tarnished door brass",
+   "scan": [
+    "Metal048C",
+    "Metal009"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    116,
+    92,
+    48
+   ],
+   "roughness": [
+    0.3,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "brown tarnish",
+     "where": "whole",
+     "how": "78,58,36"
+    },
+    {
+     "what": "green",
+     "where": "screws",
+     "how": "84,122,96"
+    },
+    {
+     "what": "rub shine",
+     "where": "flap edge and key hole",
+     "how": "178,146,84"
+    }
+   ],
+   "uv": "Small brass sheet at 2000 px per metre"
+  },
+  {
+   "name": "white paint spill",
+   "scan": [
+    "Plaster003",
+    "PaintedPlaster016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    196,
+    190,
+    176
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "flakes",
+     "where": "thick edges",
+     "how": "wood shows"
+    },
+    {
+     "what": "brown stain",
+     "where": "middle",
+     "how": "134,104,70 with orange spots"
+    },
+    {
+     "what": "dust",
+     "where": "upper sides",
+     "how": "160,152,138"
+    }
+   ],
+   "uv": "Mask layer in the door sheet at 800 px per metre"
+  },
+  {
+   "name": "zinc foot sheet",
+   "scan": [
+    "Metal049B",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    116,
+    122,
+    122
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "white bloom",
+     "where": "lower edge",
+     "how": "176,180,176"
+    },
+    {
+     "what": "scratches",
+     "where": "middle",
+     "how": "pale, across"
+    },
+    {
+     "what": "rust",
+     "where": "nails",
+     "how": "110,66,42"
+    }
+   ],
+   "uv": "Strip at 1000 px per metre"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "dark red brown door wood",
+   "dusty blue grey door glass",
+   "tarnished door brass",
+   "white paint spill",
+   "zinc foot sheet"
+  ],
+  "labels and print": [
+   "rear-face"
+  ],
+  "seams and panel gaps": [
+   "leaf-frame",
+   "lower-panels"
+  ],
+  "vents and grilles": [
+   "letter-plate"
+  ],
+  "hinges and latches": [
+   "letter-plate",
+   "rear-face"
+  ],
+  "feet and casters": [
+   "foot-sheet"
+  ],
+  "cables and strain relief": {
+   "absent": "nothing electric"
+  },
+  "welds": {
+   "absent": "wood, glass and nailed metal"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "rear-face"
+  ],
+  "underside": [
+   "foot-sheet",
+   "leaf-frame"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 6900,
+   "keeps": "frame 1200, mouldings 1900, panels 500, panes and putty 700, letter plate and lock 1900, rear 700"
+  },
+  {
+   "triangles": 2300,
+   "keeps": "mouldings two steps, brass parts simple"
+  },
+  {
+   "triangles": 420,
+   "keeps": "frame relief with one step, panes as own faces"
+  },
+  {
+   "triangles": 12,
+   "keeps": "box with pictures as in the original"
+  }
+ ],
+ "steps": [
+  "Load the three doors as guides with their lean",
+  "Build the leaf from posts, rails, panels and mouldings at the measures of the original picture",
+  "Cut slot, lock pocket, hinge pockets and rebates",
+  "Add glass, putty, letter plate, lock parts and foot sheet",
+  "Build the rear face with its marks",
+  "Make three versions: whole with crack, broken pane, missing pane and open slot",
+  "Paint wood, then the white runs in the original direction, then dust from above for the real lying position",
+  "Place them, close contact gaps, make four levels and compare"
+ ],
+ "proof": [
+  "Leaning door front beside the original and g24-od-blue",
+  "Rear beside g24-od-white",
+  "Low door beside the original",
+  "Letter plate and lock close",
+  "Edge with tenons and lock beside g24-od-edge",
+  "Four levels in clay"
+ ],
+ "reuse": [
+  "wood trim and brass sheet shared with other old doors of this island"
+ ],
+ "decisions": [
+  {
+   "question": "Door of 1331 x 2635",
+   "chosen": "Keep the original size",
+   "why": "SR2 leads; it reads as a wide old main door"
+  },
+  {
+   "question": "Thickness of 140",
+   "chosen": "Leaf 58 thick, outer box kept by mouldings and lean",
+   "why": "No real wood door is 140 thick; the change is flagged for the user"
+  },
+  {
+   "question": "House windows Window_01 to 04",
+   "chosen": "Not in this plan",
+   "why": "They are fixed in the walls and go with the shell group; frame types exist in lighthouse-doors-and-windows"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g24-od-blue": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/victorian-stained-glass-front-door/id-f_24965082/",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-front": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/reclaimed-19th-century-2-lite-painted-french-door/id-f_44677032",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-brown": {
+   "object": "old panel doors",
+   "source": "https://www.rbxhub.com/products/antique-half-lite-entry-door-with-two-pane-glass-and-raised-panel",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-slot": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/reclaimed-exterior-glazed-door/id-f_26165682",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-white": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/victorian-stained-glass-front-door/id-f_24965082/",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-brownback": {
+   "object": "old panel doors",
+   "source": "https://www.rbxhub.com/products/antique-half-lite-entry-door-with-two-pane-glass-and-raised-panel",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-back": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/reclaimed-19th-century-2-lite-painted-french-door/id-f_44677032",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-edge": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/reclaimed-19th-century-2-lite-painted-french-door/id-f_44677032",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-knobhole": {
+   "object": "old panel doors",
+   "source": "https://www.rbxhub.com/products/antique-half-lite-entry-door-with-two-pane-glass-and-raised-panel",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-top": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/reclaimed-19th-century-2-lite-painted-french-door/id-f_44677032",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-rebate": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/reclaimed-19th-century-2-lite-painted-french-door/id-f_44677032",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-foot": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/reclaimed-19th-century-2-lite-painted-french-door/id-f_44677032",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-low": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/reclaimed-19th-century-2-lite-painted-french-door/id-f_44677032",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-mortise": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/antique-exterior-glazed-door/id-f_26166222",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-slotq": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/reclaimed-exterior-glazed-door/id-f_26165682",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-backlock": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/reclaimed-19th-century-2-lite-painted-french-door/id-f_44677032",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-lock": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/reclaimed-19th-century-2-lite-painted-french-door/id-f_44677032",
+   "license": "unstated, reference use only"
+  },
+  "3": {
+   "object": "skylight",
+   "source": "https://solarinnovations.com/our-products/aluminum-structures/canopies",
+   "license": "unstated, reference use only"
+  }
+ }
+}

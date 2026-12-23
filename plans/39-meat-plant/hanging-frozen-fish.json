@@ -1,0 +1,544 @@
+{
+ "object": "Large frozen tuna that hangs head down on a steel rod",
+ "slug": "hanging-frozen-fish",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   419,
+   2908,
+   467
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: PunchBag_d [76 60 63] in set fish, FrozenFish_d [95 93 102] in set fish. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: PunchBag_d [76 60 63] looks like [75 75 77] on the faces that use it; FrozenFish_d [95 93 102] looks like [58 63 73] on the faces that use it. Compare the finished model with these second numbers",
+   "dark blue grey tuna 1500 long, tail up and head down with open mouth",
+   "fins stand off",
+   "steel rod from the tail to a shallow bloody metal cup at the ceiling",
+   "a few cups hang without fish"
+  ],
+  "places": [
+   "World position x, height, z in metres. 3 in sr2_intfamismeatplant: object 928 at -549.0, 7.5, 608.8; object 929 at -549.0, 9.5, 608.8; object 930 at -549.0, 9.5, 608.8. Rows hang in the freezer room."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "whole frozen yellowfin class tuna",
+  "why": "The market photos show the dark back, silver belly, small yellow finlets, gill cover, cut tail and white frost on real frozen tuna.",
+  "sources": [
+   "rows of whole frozen tuna on a market floor - https://www.flickr.com/photos/iancowe/55125502009/",
+   "whole tuna on a slab with cut pieces - https://www.flickr.com/photos/denmartin/16598052719/",
+   "tuna cut faces and dark skin - https://www.flickr.com/photos/onemoreshotrog/15653175022/",
+   "gill and skin of a large fish - https://www.flickr.com/photos/uitzandvoortnl/13934577617/",
+   "stuffed marine fish, right side - https://www.1stdibs.com/furniture/decorative-objects/sculptures/natural-specimens/taxidermy-marine-specimen-sickle-pomfret-fish-italy-1870/id-f_41105932"
+  ],
+  "period": {
+   "introduced": "by 1861",
+   "source": "https://en.wikipedia.org/wiki/Frozen_food (Wikipedia, Frozen food)",
+   "note": "Page opened and the year read there. The page names freezing works of 1861."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole with rod (419 x 2908 x 467)",
+   "mm": [
+    419,
+    2908,
+    467
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "fish length",
+   "mm": 1560,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "ceiling cup (167 x 72 x 167)",
+   "mm": [
+    167,
+    72,
+    167
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "rod across",
+   "mm": 18,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "tail fin width",
+   "mm": 300,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "mouth opening",
+   "mm": 90,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "finlet length",
+   "mm": 25,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "ice skin",
+   "mm": 2,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-fi-whole",
+   "g39-fi-gill"
+  ],
+  "back": [
+   "g39-fi-whole"
+  ],
+  "side": [
+   "g25-fi-side",
+   "g39-fi-tuna"
+  ],
+  "top": [
+   "g39-fi-tuna",
+   "g39-fi-cut"
+  ],
+  "underside": [
+   "g25-fi-head",
+   "g39-fi-gill"
+  ]
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "Smooth spindle body, thick behind the head and thin at the tail, slight side line and keels at the tail root.",
+   "size_mm": [
+    419,
+    1300,
+    360
+   ],
+   "joins": "one skin with the head",
+   "photos": [
+    "g39-fi-whole",
+    "g39-fi-tuna"
+   ],
+   "material": "Frozen tuna skin",
+   "details": [
+    "dark back to silver belly",
+    "side line",
+    "frost"
+   ]
+  },
+  {
+   "id": "head",
+   "shape": "Pointed head with open mouth, small teeth line, round sunken eye and gill cover with an open edge.",
+   "size_mm": [
+    220,
+    330,
+    260
+   ],
+   "joins": "one skin with the body",
+   "photos": [
+    "g39-fi-gill",
+    "g25-fi-head"
+   ],
+   "material": "Frozen tuna skin",
+   "details": [
+    "dull white eye",
+    "gill slit with dark red inside"
+   ]
+  },
+  {
+   "id": "fins",
+   "shape": "Tail half moon, two back fins, breast fins and rows of small finlets as thin closed blades.",
+   "size_mm": [
+    300,
+    300,
+    8
+   ],
+   "joins": "root sunk 4 in the body",
+   "photos": [
+    "g39-fi-tuna",
+    "g25-fi-side"
+   ],
+   "material": "Frozen tuna skin",
+   "details": [
+    "torn fin edge",
+    "yellow tips",
+    "ice on the edge"
+   ]
+  },
+  {
+   "id": "rod",
+   "shape": "Straight steel rod 18 across with an eye bent round the tail root.",
+   "size_mm": [
+    60,
+    1330,
+    60
+   ],
+   "joins": "eye closed with a bolt, upper end threaded in the cup",
+   "photos": [
+    "g39-rl-trolley",
+    "g39-rl-scale2"
+   ],
+   "material": "Cold rod steel",
+   "details": [
+    "frost sleeve",
+    "thread",
+    "blood at the eye"
+   ]
+  },
+  {
+   "id": "cup",
+   "shape": "Shallow round steel cup as ceiling plate with a folded bracket below.",
+   "size_mm": [
+    167,
+    72,
+    167
+   ],
+   "joins": "screwed to the ceiling, rod nut in the bracket",
+   "photos": [
+    "g39-rl-scale",
+    "g39-vt-ins"
+   ],
+   "material": "Bloody cup steel",
+   "details": [
+    "rolled rim",
+    "blood stain",
+    "three screws"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cup-screw",
+   "type": "hex screw",
+   "head": "hex washer",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    12,
+    8,
+    12
+   ],
+   "count": 3,
+   "where": "ceiling side of the cup",
+   "photos": [
+    "g39-rl-scale2"
+   ]
+  },
+  {
+   "id": "eye-bolt",
+   "type": "hex bolt and nut",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    13,
+    40,
+    13
+   ],
+   "count": 1,
+   "where": "eye at the tail root",
+   "photos": [
+    "g39-rl-trolley"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Frozen tuna skin",
+   "scan": [
+    "Leather026",
+    "Ice003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.298,
+    0.235,
+    0.247
+   ],
+   "roughness": [
+    0.25,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "white frost",
+     "where": "back, fins and upper sides",
+     "how": "fine crystal film, thickest in inner corners"
+    },
+    {
+     "what": "dried blood",
+     "where": "gill edge and mouth",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    },
+    {
+     "what": "skin tears",
+     "where": "belly",
+     "how": "pale lines 20 to 80 long"
+    },
+    {
+     "what": "ice patches",
+     "where": "random over the body",
+     "how": "thin glassy fields"
+    }
+   ],
+   "uv": "Two side islands at 10.24 px per cm, head at double density; fish pattern of the game texture as base"
+  },
+  {
+   "name": "Cold rod steel",
+   "scan": [
+    "Metal009",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.373,
+    0.365,
+    0.4
+   ],
+   "roughness": [
+    0.3,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "white frost",
+     "where": "upper half",
+     "how": "fine crystal film, thickest in inner corners"
+    },
+    {
+     "what": "dried blood",
+     "where": "eye",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    },
+    {
+     "what": "rust",
+     "where": "thread",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Bloody cup steel",
+   "scan": [
+    "Metal027",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.576,
+    0.608,
+    0.62
+   ],
+   "roughness": [
+    0.3,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "dried blood",
+     "where": "whole lower face in soft clouds",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    },
+    {
+     "what": "rust",
+     "where": "screw holes",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "white frost",
+     "where": "rim",
+     "how": "fine crystal film, thickest in inner corners"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Frozen tuna skin",
+   "Cold rod steel",
+   "Bloody cup steel",
+   "Dull zinc hardware"
+  ],
+  "labels and print": {
+   "absent": "plain part without any text in the original"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "body",
+   "head"
+  ],
+  "vents and grilles": [
+   "head"
+  ],
+  "hinges and latches": {
+   "absent": "fixed rod without hinge"
+  },
+  "feet and casters": {
+   "absent": "hangs from the ceiling"
+  },
+  "cables and strain relief": {
+   "absent": "no wire or cable"
+  },
+  "welds": [
+   "cup"
+  ],
+  "back": [
+   "body"
+  ],
+  "underside": [
+   "head"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3000,
+   "keeps": "open mouth, gill slit, all fins and finlets, round rod"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "finlets as one strip, mouth as dent"
+  },
+  {
+   "triangles": 420,
+   "keeps": "body 8 sides with flat fins"
+  },
+  {
+   "triangles": 100,
+   "keeps": "body 4 sides and rod strip"
+  }
+ ],
+ "steps": [
+  "Model the fish in the original length, head down and mouth open",
+  "Add gill slit, eye, fins and finlets from the photos",
+  "Bake skin and frost, lay the silver belly to the body underside",
+  "Build rod with eye and bolt and the cup with bracket",
+  "Make a second skin with other frost and tears",
+  "Hang at the original points, turn by a few degrees and check the ceiling contact"
+ ],
+ "proof": [
+  "Fish side and front beside the original",
+  "Close view of head, gill and eye",
+  "Tail with rod eye and bolt",
+  "Ceiling cup from below",
+  "Row in the freezer",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Which fish is it?",
+   "chosen": "A tuna, dark back and moon shaped tail",
+   "why": "The original texture is called FrozenFish; its shape with finlets fits a tuna best."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-fi-whole": {
+   "object": "hanging frozen fish",
+   "source": "https://www.flickr.com/photos/denmartin/16598052719/",
+   "license": "unstated, reference use only"
+  },
+  "g39-fi-gill": {
+   "object": "hanging frozen fish",
+   "source": "https://www.flickr.com/photos/uitzandvoortnl/13934577617/",
+   "license": "unstated, reference use only"
+  },
+  "g25-fi-side": {
+   "object": "mounted fish and rods",
+   "source": "https://www.1stdibs.com/furniture/decorative-objects/sculptures/natural-specimens/taxidermy-marine-specimen-sickle-pomfret-fish-italy-1870/id-f_41105932",
+   "license": "unstated, reference use only"
+  },
+  "g39-fi-tuna": {
+   "object": "hanging frozen fish",
+   "source": "https://www.flickr.com/photos/iancowe/55125502009/",
+   "license": "unstated, reference use only"
+  },
+  "g39-fi-cut": {
+   "object": "hanging frozen fish",
+   "source": "https://www.flickr.com/photos/onemoreshotrog/15653175022/",
+   "license": "unstated, reference use only"
+  },
+  "g25-fi-head": {
+   "object": "mounted fish and rods",
+   "source": "https://www.1stdibs.com/furniture/decorative-objects/sculptures/natural-specimens/taxidermy-marine-specimen-sickle-pomfret-fish-italy-1870/id-f_41105932",
+   "license": "unstated, reference use only"
+  },
+  "g39-rl-trolley": {
+   "object": "green overhead rail",
+   "source": "https://waltons.com/categories/trollies-rails",
+   "license": "unstated, reference use only"
+  },
+  "g39-rl-scale2": {
+   "object": "green overhead rail",
+   "source": "https://waltons.com/categories/trollies-rails",
+   "license": "unstated, reference use only"
+  },
+  "g39-rl-scale": {
+   "object": "green overhead rail",
+   "source": "https://waltons.com/categories/trollies-rails",
+   "license": "unstated, reference use only"
+  },
+  "g39-vt-ins": {
+   "object": "round meat vat",
+   "source": "https://genemco.com/products/insulated-tub-and-more-swvf104",
+   "license": "unstated, reference use only"
+  }
+ }
+}

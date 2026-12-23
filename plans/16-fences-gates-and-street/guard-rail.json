@@ -1,0 +1,3318 @@
+{
+ "object": "Galvanized two-wave crash rail on steel posts, all road runs",
+ "slug": "guard-rail",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   12356,
+   11626,
+   44297
+  ],
+  "features": [
+   "Long bands with two waves that follow the bends and slopes of the harbor and coal roads",
+   "Upright posts behind the rail, tops 65 above the rail edge",
+   "Ends that flatten out, bend outward and in some places dive toward the ground",
+   "Four bolt heads in a column at each end of a rail length",
+   "Blue-grey cloudy zinc, hardly any rust"
+  ],
+  "places": [
+   "37 pieces: 12 in sr2_chunk140 and 25 in sr2_chunk151 along the mountain road, the dock road and the coal road; the run table lists every post"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the game still shows its 2008 model with painted-on detail"
+  ],
+  "keep": [
+   "run lines, slopes and post positions",
+   "rail height of 470 with two waves",
+   "flared ends only where the original has them"
+  ]
+ },
+ "counterpart": {
+  "variant": "W-beam guardrail, 12 gauge galvanized, steel I posts with steel blockouts, 5/8 in button head splice bolts, flared end sections, 1980s to 1990s",
+  "why": "The original shows the two-wave rail with bolt columns and grey posts; photographed worn mountain rails have the same steel posts with blocks. The game rail is taller than the real 312, everything else fits.",
+  "sources": [
+   "https://patents.google.com/patent/US3214142/en",
+   "https://www.roadsafellc.com/Field_Manual3b.pdf",
+   "FHWA standard 617 drawing",
+   "https://www.cisco-eagle.com/product/166356 (flared end piece)",
+   "https://wiki.safe7y.com/2008-fhwa_wbeam_repair.pdf (FHWA-SA-08-002) - only for its drawing of the older steel block type"
+  ],
+  "period": {
+   "introduced": "by 1965",
+   "source": "https://patents.google.com/patent/US3214142/en (US patent 3214142, Highway barrier structures, granted 1965-10-26)",
+   "note": "The patent of 1965 calls the two-wave rail on wood or steel posts already well known. The photos come from a repair manual of about 2016 and show older worn rails."
+  }
+ },
+ "brand": {
+  "lookup": [
+   "library.py brand guardrail"
+  ],
+  "result": "No game brand listed for this item",
+  "chosen": "ULTOR",
+  "file": null,
+  "texture": null,
+  "shown": "no mark; neither the original nor the photos show one on the rail"
+ },
+ "dimensions": [
+  {
+   "what": "rail height",
+   "mm": 470,
+   "from": "original meshes: 65 to 535 below the post tops"
+  },
+  {
+   "what": "rail depth over both waves",
+   "mm": 125,
+   "from": "real 83 scaled with the height of 470 against 312"
+  },
+  {
+   "what": "sheet",
+   "mm": 2.7,
+   "from": "12 gauge, real"
+  },
+  {
+   "what": "rail length between joints",
+   "mm": 5940,
+   "from": "two post spaces of the original; real 3810 or 7620"
+  },
+  {
+   "what": "post spacing",
+   "mm": 2970,
+   "from": "measured on all runs, range 2800 to 3100"
+  },
+  {
+   "what": "post length",
+   "mm": 1400,
+   "from": "original meshes"
+  },
+  {
+   "what": "post top above ground",
+   "mm": [
+    900,
+    1200
+   ],
+   "from": "measured against the nearest surface at most posts; a few 400 to 600"
+  },
+  {
+   "what": "post section",
+   "mm": [
+    209,
+    152
+   ],
+   "from": "original outline 268 by 209 includes the block; real W6 post is 152 deep"
+  },
+  {
+   "what": "block",
+   "mm": [
+    116,
+    152,
+    360
+   ],
+   "from": "depth from the outline, height as the real 14 in block"
+  },
+  {
+   "what": "joint overlap",
+   "mm": 318,
+   "from": "12-1/2 in lap with eight bolts"
+  },
+  {
+   "what": "flared end",
+   "mm": [
+    690,
+    610
+   ],
+   "from": "27 by 24 in class part, scaled to 470 rail height"
+  },
+  {
+   "what": "splice bolt head",
+   "mm": 33,
+   "from": "5/8 in button head, real size"
+  }
+ ],
+ "views": {
+  "front": [
+   "g16-gr-run",
+   "g16-gr-longrun",
+   "g16-gr-splicefront"
+  ],
+  "back": [
+   "g16-gr-rear",
+   "g16-gr-postfoot"
+  ],
+  "side": [
+   "g16-gr-48",
+   "g16-gr-curve",
+   "g16-gr-lot"
+  ],
+  "top": [
+   "g16-gr-steelpost",
+   "g16-gr-splice"
+  ],
+  "underside": [
+   "g16-gr-postfoot",
+   "g16-gr-rear"
+  ]
+ },
+ "parts": [
+  {
+   "id": "rail-length",
+   "shape": "Sheet 2.7 thick rolled to two waves with a flat valley between, edges curled back 12. Upper and lower wave 150 high each, valley 90, bends with 25 radius.",
+   "size_mm": [
+    5940,
+    125,
+    470
+   ],
+   "joins": "laps 318 over the next length in driving direction, bolted to a block at every post",
+   "photos": [
+    "g16-gr-run",
+    "g16-gr-longrun",
+    "g16-gr-curve",
+    "g16-gr-splicefront"
+   ],
+   "material": "Cloudy road zinc",
+   "details": [
+    "long dent of 40 depth in 1 of 5 lengths",
+    "scrape band on the lower wave",
+    "edge kinks",
+    "wave filled with dust on the upper side"
+   ]
+  },
+  {
+   "id": "lap-joint",
+   "shape": "Two rail ends lying in each other with a step of 2.7 at the front edge and long bolt slots, a dark line of dirt in the lap.",
+   "size_mm": [
+    318,
+    132,
+    470
+   ],
+   "joins": "eight bolts through both layers, right over a post",
+   "photos": [
+    "g16-gr-splice",
+    "g16-gr-splicefront",
+    "g16-gr-tear",
+    "g16-gr-pat65"
+   ],
+   "material": "Cloudy road zinc",
+   "details": [
+    "front end lifted 4 at one corner",
+    "one bolt torn out with a rusty tear on two joints of the island",
+    "lichen dots"
+   ]
+  },
+  {
+   "id": "post",
+   "shape": "Rolled I section 152 deep, 102 wide, flange 5.5 and web 4.3, top cut square with a rough edge, two hole columns in the front flange.",
+   "size_mm": [
+    152,
+    102,
+    1400
+   ],
+   "joins": "300 to 500 in the ground; the block is bolted to its front flange",
+   "photos": [
+    "g16-gr-steelpost",
+    "g16-gr-drawsteel",
+    "g16-gr-postfoot",
+    "g16-gr-rear",
+    "g16-gr-pat65"
+   ],
+   "material": "Dull post zinc",
+   "details": [
+    "top hammered by the driving machine",
+    "leans up to 4 degrees",
+    "rust ring at the ground",
+    "grass scratches"
+   ]
+  },
+  {
+   "id": "blockout",
+   "shape": "Short piece of the same I section between rail and post, its top 40 below the rail edge.",
+   "size_mm": [
+    116,
+    102,
+    360
+   ],
+   "joins": "two bolts to the post, one long bolt to the rail",
+   "photos": [
+    "g16-gr-steelpost",
+    "g16-gr-drawsteel",
+    "g16-gr-run"
+   ],
+   "material": "Dull post zinc",
+   "details": [
+    "turned by 3 degrees at some posts",
+    "open web holds leaves",
+    "paint number"
+   ]
+  },
+  {
+   "id": "flared-end",
+   "shape": "End piece where both waves run out into a flat plate like long fingers, the plate then curls outward with 200 radius and a rounded outer edge.",
+   "size_mm": [
+    690,
+    160,
+    470
+   ],
+   "joins": "laps under the last rail with eight bolts; bolted to the last post",
+   "photos": [
+    "g16-gr-end",
+    "g16-gr-lot",
+    "g16-gr-woodpost"
+   ],
+   "material": "Cloudy road zinc",
+   "details": [
+    "dents and scratches",
+    "folded edge",
+    "striped sheet remains on two road ends"
+   ]
+  },
+  {
+   "id": "dive-end",
+   "shape": "Last length twisted a little and led down to 200 above the ground as on object 1249.",
+   "size_mm": [
+    2970,
+    125,
+    470
+   ],
+   "joins": "ends in a flared piece close to the ground",
+   "photos": [
+    "g16-gr-turndown",
+    "g16-gr-frank"
+   ],
+   "material": "Cloudy road zinc",
+   "details": [
+    "mud on the lower wave",
+    "grass through the gap",
+    "torn sheet corner"
+   ]
+  },
+  {
+   "id": "post-foot",
+   "shape": "Small heap or hollow of gravel round the post, one side washed out by rain.",
+   "size_mm": [
+    420,
+    360,
+    60
+   ],
+   "joins": "covers the entry of the post; blends into the ground",
+   "photos": [
+    "g16-gr-postfoot",
+    "g16-gr-rear"
+   ],
+   "material": "Road shoulder soil",
+   "details": [
+    "gravel 5 to 30",
+    "dry grass",
+    "rust tint next to the steel"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "splice-bolts",
+   "type": "button head guardrail bolt 5/8 by 1-1/4",
+   "head": "round head 33 across, 8 high, no slot",
+   "drive": "oval shoulder, hex nut 27 behind",
+   "finish": "zinc, brown ring",
+   "size_mm": [
+    33,
+    33,
+    45
+   ],
+   "count": 8,
+   "where": "each lap joint: two columns of four",
+   "photos": [
+    "g16-gr-splice",
+    "g16-gr-splicefront",
+    "g16-gr-bolt"
+   ]
+  },
+  {
+   "id": "rail-post-bolt",
+   "type": "button head bolt 5/8 by 10",
+   "head": "round head 33 across, no washer",
+   "drive": "hex nut 27 with washer behind",
+   "finish": "zinc",
+   "size_mm": [
+    33,
+    33,
+    265
+   ],
+   "count": 1,
+   "where": "in the valley at each post, slot of 19 by 64",
+   "photos": [
+    "g16-gr-splicefront",
+    "g16-gr-bolt",
+    "g16-gr-drawsteel"
+   ]
+  },
+  {
+   "id": "block-bolts",
+   "type": "hex bolt 5/8 by 1-1/2",
+   "head": "27 across flats, 10 high",
+   "drive": "hex",
+   "finish": "zinc, rusty thread",
+   "size_mm": [
+    27,
+    27,
+    48
+   ],
+   "count": 2,
+   "where": "block to front flange of each post",
+   "photos": [
+    "g16-gr-steelpost",
+    "g16-gr-drawsteel"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Cloudy road zinc",
+   "scan": [
+    "Metal040",
+    "Metal046A",
+    "SurfaceImperfections010",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.5,
+    0.53,
+    0.55
+   ],
+   "roughness": [
+    0.35,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "cloudy oxide",
+     "where": "whole face",
+     "how": "soft lighter and darker blue-grey patches as in the texture"
+    },
+    {
+     "what": "scrapes",
+     "where": "lower wave",
+     "how": "long fine lines and black rubber"
+    },
+    {
+     "what": "rust",
+     "where": "tears and bolt holes",
+     "how": "orange streak"
+    },
+    {
+     "what": "road dirt",
+     "where": "valley and lower edge",
+     "how": "brown splash"
+    },
+    {
+     "what": "lichen",
+     "where": "top wave, 1 length in 6",
+     "how": "pale green dots"
+    }
+   ],
+   "uv": "unrolled wave strip of 5940 by 640 at 0.7 px per mm; three strips are spread over all runs by a fixed pattern of 1-3-2-1-2"
+  },
+  {
+   "name": "Dull post zinc",
+   "scan": [
+    "Metal053C",
+    "Metal040",
+    "Rust005"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.42,
+    0.43,
+    0.42
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "ground rust",
+     "where": "lowest 150 above soil",
+     "how": "brown crust"
+    },
+    {
+     "what": "hammer marks",
+     "where": "top edge",
+     "how": "bright bent rim"
+    },
+    {
+     "what": "drips",
+     "where": "below bolts",
+     "how": "tan lines"
+    }
+   ],
+   "uv": "I section unrolled at 0.7 px per mm"
+  },
+  {
+   "name": "Road shoulder soil",
+   "scan": [
+    "Ground037",
+    "Ground048"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.27,
+    0.23,
+    0.18
+   ],
+   "roughness": [
+    0.9,
+    0.99
+   ],
+   "wear": [
+    {
+     "what": "washed gravel",
+     "where": "low side",
+     "how": "lighter clean stones"
+    },
+    {
+     "what": "rust tint",
+     "where": "round the post",
+     "how": "orange"
+    },
+    {
+     "what": "dry grass",
+     "where": "high side",
+     "how": "straw tufts"
+    }
+   ],
+   "uv": "planar at 0.5 px per mm, border fades out"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Cloudy road zinc",
+   "Dull post zinc"
+  ],
+  "labels and print": {
+   "absent": "the original has no reflector or sign; the photographed rails show none on the rail itself"
+  },
+  "seams and panel gaps": [
+   "lap-joint"
+  ],
+  "vents and grilles": {
+   "absent": "open wave profile only"
+  },
+  "hinges and latches": {
+   "absent": "nothing moves"
+  },
+  "feet and casters": [
+   "post",
+   "post-foot"
+  ],
+  "cables and strain relief": {
+   "absent": "no wiring"
+  },
+  "welds": {
+   "absent": "everything is bolted"
+  },
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "post",
+   "blockout",
+   "rail-length"
+  ],
+  "underside": [
+   "post-foot",
+   "post"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3400,
+   "keeps": "per 5940 length with two posts: 14 points across the wave, lap steps, round bolt heads, I posts with thickness"
+  },
+  {
+   "triangles": 1100,
+   "keeps": "10 points across, bolts as low domes, posts as flat I shape"
+  },
+  {
+   "triangles": 300,
+   "keeps": "6 points across, bolts painted, posts as boxes"
+  },
+  {
+   "triangles": 60,
+   "keeps": "rail as 4 point fold, posts as 3 sided sticks from the original"
+  }
+ ],
+ "steps": [
+  "Take the run table and the 37 originals; draw one curve per run on the middle of the rail with its slope.",
+  "Model one straight length, the lap, the post with block, the flared end and the dive end.",
+  "Bend copies along each curve, joints always on every second post, lap in driving direction.",
+  "Set the posts on the listed points, upright, and check each foot against the ground, sinking those with a gap.",
+  "Place flared ends only at the pieces with a count of 1 or 2 in the table.",
+  "Add damage by a list: dents at outer curves, two torn joints, leaning posts near the coal gate.",
+  "Join neighbor pieces so that no doubled post stands where two objects meet, but keep one export per original object.",
+  "Bake one wave strip set, paint cloudy zinc first, then scrapes, then splash dirt from the ground.",
+  "Reduce to four levels and compare long runs with the original from the road and the sea."
+ ],
+ "proof": [
+  "Run 1249 with both ends beside the original",
+  "Joint with eight bolts at 500 mm",
+  "Rear with post, block and nuts",
+  "Flared end from the road side",
+  "Long run 795 from above",
+  "Torn joint close",
+  "Foot in washed out soil"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Real height of 312 or the original 470?",
+   "chosen": "The original 470",
+   "why": "The rail is a big shape along all roads; a third less would open a visible gap and change the silhouette."
+  },
+  {
+   "question": "Which way do the waves scale?",
+   "chosen": "Height and depth together, bolts stay real size",
+   "why": "Stretched bolts would look like toys, while waves only need the same proportion."
+  },
+  {
+   "question": "Steel or wood posts?",
+   "chosen": "Steel posts with steel blocks",
+   "why": "The original post texture is the same zinc as the rail."
+  },
+  {
+   "question": "One model per run or a kit?",
+   "chosen": "A kit bent on curves, exported as 37 objects",
+   "why": "The game loads the runs by area, and the shared parts save texture memory."
+  },
+  {
+   "question": "Reflectors?",
+   "chosen": "None are added",
+   "why": "The original has none and only the bolts break the face."
+  }
+ ],
+ "placements": [
+  {
+   "piece": "PI140_4guardRails02a",
+   "area": "sr2_chunk140",
+   "object": 795,
+   "at_m": [
+    1570.58,
+    16.76,
+    -1069.82
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI140_12guardrail05b",
+   "area": "sr2_chunk140",
+   "object": 805,
+   "at_m": [
+    1535.49,
+    4.76,
+    -1072.79
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI140_12guardrail05a",
+   "area": "sr2_chunk140",
+   "object": 806,
+   "at_m": [
+    1540.64,
+    9.36,
+    -1093.46
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI140_12guardrail",
+   "area": "sr2_chunk140",
+   "object": 897,
+   "at_m": [
+    1527.39,
+    0.43,
+    -1057.09
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI140_4guardRails",
+   "area": "sr2_chunk140",
+   "object": 1139,
+   "at_m": [
+    1627.75,
+    25.6,
+    -1008.82
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI140_4guardRails",
+   "area": "sr2_chunk140",
+   "object": 1140,
+   "at_m": [
+    1566.42,
+    23.16,
+    -1023.84
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI140_4guardRails",
+   "area": "sr2_chunk140",
+   "object": 1141,
+   "at_m": [
+    1604.95,
+    25.54,
+    -995.98
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI140_02guardRailA",
+   "area": "sr2_chunk140",
+   "object": 1249,
+   "at_m": [
+    1540.74,
+    13.26,
+    -880.1
+   ],
+   "yaw_deg": 76.9
+  },
+  {
+   "piece": "PI140_02guardRailA",
+   "area": "sr2_chunk140",
+   "object": 1250,
+   "at_m": [
+    1564.47,
+    20.16,
+    -884.72
+   ],
+   "yaw_deg": -19.7
+  },
+  {
+   "piece": "PI140_02guardRailA",
+   "area": "sr2_chunk140",
+   "object": 1251,
+   "at_m": [
+    1555.29,
+    17.92,
+    -870.35
+   ],
+   "yaw_deg": -51.4
+  },
+  {
+   "piece": "PI140_02guardRailA",
+   "area": "sr2_chunk140",
+   "object": 1252,
+   "at_m": [
+    1539.58,
+    14.52,
+    -866.15
+   ],
+   "yaw_deg": -102.7
+  },
+  {
+   "piece": "PI140_02guardRailA",
+   "area": "sr2_chunk140",
+   "object": 1253,
+   "at_m": [
+    1524.96,
+    10.58,
+    -875.3
+   ],
+   "yaw_deg": -146.0
+  },
+  {
+   "piece": "PI151_12guardrail06c",
+   "area": "sr2_chunk151",
+   "object": 436,
+   "at_m": [
+    1621.69,
+    15.31,
+    -1175.79
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail06b",
+   "area": "sr2_chunk151",
+   "object": 440,
+   "at_m": [
+    1610.29,
+    13.66,
+    -1188.52
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail06a",
+   "area": "sr2_chunk151",
+   "object": 443,
+   "at_m": [
+    1597.9,
+    11.21,
+    -1200.51
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail04b",
+   "area": "sr2_chunk151",
+   "object": 453,
+   "at_m": [
+    1592.77,
+    7.27,
+    -1259.38
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail03a",
+   "area": "sr2_chunk151",
+   "object": 454,
+   "at_m": [
+    1603.22,
+    -2.74,
+    -1255.32
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail03b",
+   "area": "sr2_chunk151",
+   "object": 457,
+   "at_m": [
+    1603.05,
+    -2.21,
+    -1276.27
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail03c",
+   "area": "sr2_chunk151",
+   "object": 464,
+   "at_m": [
+    1590.34,
+    -1.19,
+    -1294.65
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail04c",
+   "area": "sr2_chunk151",
+   "object": 469,
+   "at_m": [
+    1588.35,
+    3.53,
+    -1277.11
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail03d",
+   "area": "sr2_chunk151",
+   "object": 470,
+   "at_m": [
+    1569.69,
+    -0.44,
+    -1303.18
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail04a",
+   "area": "sr2_chunk151",
+   "object": 488,
+   "at_m": [
+    1582.55,
+    10.57,
+    -1242.64
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail01a",
+   "area": "sr2_chunk151",
+   "object": 489,
+   "at_m": [
+    1557.77,
+    11.57,
+    -1243.83
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail01b",
+   "area": "sr2_chunk151",
+   "object": 496,
+   "at_m": [
+    1558.31,
+    13.55,
+    -1224.39
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail01c",
+   "area": "sr2_chunk151",
+   "object": 501,
+   "at_m": [
+    1545.24,
+    15.58,
+    -1204.19
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail02a",
+   "area": "sr2_chunk151",
+   "object": 505,
+   "at_m": [
+    1511.4,
+    3.47,
+    -1239.36
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail02b",
+   "area": "sr2_chunk151",
+   "object": 511,
+   "at_m": [
+    1507.97,
+    5.21,
+    -1217.1
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail02d",
+   "area": "sr2_chunk151",
+   "object": 516,
+   "at_m": [
+    1512.9,
+    11.24,
+    -1174.98
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail02c",
+   "area": "sr2_chunk151",
+   "object": 517,
+   "at_m": [
+    1508.52,
+    7.86,
+    -1194.92
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail02d",
+   "area": "sr2_chunk151",
+   "object": 521,
+   "at_m": [
+    1522.85,
+    14.58,
+    -1157.24
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail07a",
+   "area": "sr2_chunk151",
+   "object": 531,
+   "at_m": [
+    1543.06,
+    11.98,
+    -1112.6
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail",
+   "area": "sr2_chunk151",
+   "object": 635,
+   "at_m": [
+    1537.12,
+    16.44,
+    -1180.39
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail",
+   "area": "sr2_chunk151",
+   "object": 636,
+   "at_m": [
+    1539.32,
+    16.05,
+    -1144.08
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail",
+   "area": "sr2_chunk151",
+   "object": 708,
+   "at_m": [
+    1547.27,
+    0.2,
+    -1293.88
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail",
+   "area": "sr2_chunk151",
+   "object": 709,
+   "at_m": [
+    1570.29,
+    0.2,
+    -1286.89
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail",
+   "area": "sr2_chunk151",
+   "object": 797,
+   "at_m": [
+    1545.56,
+    14.14,
+    -1127.77
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI151_12guardrail",
+   "area": "sr2_chunk151",
+   "object": 800,
+   "at_m": [
+    1636.13,
+    16.47,
+    -1168.56
+   ],
+   "yaw_deg": -0.0
+  }
+ ],
+ "open": [],
+ "run_table": [
+  {
+   "area": "sr2_chunk140",
+   "object": 795,
+   "name": "PI140_4guardRails02a",
+   "size_mm": [
+    12356,
+    11626,
+    44297
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1573.97,
+     "top": 13.64,
+     "z": -1088.71,
+     "rail_dir_deg": 57
+    },
+    {
+     "x": 1571.91,
+     "top": 13.02,
+     "z": -1090.63,
+     "rail_dir_deg": 31
+    },
+    {
+     "x": 1565.55,
+     "top": 22.13,
+     "z": -1050.44,
+     "rail_dir_deg": 24
+    },
+    {
+     "x": 1566.77,
+     "top": 21.73,
+     "z": -1053.15,
+     "rail_dir_deg": 114
+    },
+    {
+     "x": 1567.98,
+     "top": 21.37,
+     "z": -1055.86,
+     "rail_dir_deg": 84
+    },
+    {
+     "x": 1569.14,
+     "top": 20.81,
+     "z": -1058.56,
+     "rail_dir_deg": 85
+    },
+    {
+     "x": 1570.3,
+     "top": 20.24,
+     "z": -1061.27,
+     "rail_dir_deg": 85
+    },
+    {
+     "x": 1576.15,
+     "top": 16.39,
+     "z": -1077.74,
+     "rail_dir_deg": 87
+    },
+    {
+     "x": 1575.52,
+     "top": 17.06,
+     "z": -1074.91,
+     "rail_dir_deg": 89
+    },
+    {
+     "x": 1574.66,
+     "top": 17.73,
+     "z": -1072.13,
+     "rail_dir_deg": 90
+    },
+    {
+     "x": 1573.66,
+     "top": 18.32,
+     "z": -1069.4,
+     "rail_dir_deg": 179
+    },
+    {
+     "x": 1571.47,
+     "top": 19.68,
+     "z": -1063.98,
+     "rail_dir_deg": 85
+    },
+    {
+     "x": 1576.51,
+     "top": 15.78,
+     "z": -1080.62,
+     "rail_dir_deg": 87
+    },
+    {
+     "x": 1576.34,
+     "top": 15.03,
+     "z": -1083.46,
+     "rail_dir_deg": 86
+    },
+    {
+     "x": 1575.44,
+     "top": 14.29,
+     "z": -1086.19,
+     "rail_dir_deg": 88
+    },
+    {
+     "x": 1572.58,
+     "top": 19.03,
+     "z": -1066.69,
+     "rail_dir_deg": 177
+    },
+    {
+     "x": 1569.25,
+     "top": 12.34,
+     "z": -1091.66,
+     "rail_dir_deg": 18
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk140",
+   "object": 805,
+   "name": "PI140_12guardrail05b",
+   "size_mm": [
+    7411,
+    6440,
+    19289
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1538.44,
+     "top": 7.02,
+     "z": -1079.32,
+     "rail_dir_deg": 125
+    },
+    {
+     "x": 1537.65,
+     "top": 6.05,
+     "z": -1076.6,
+     "rail_dir_deg": 36
+    },
+    {
+     "x": 1534.29,
+     "top": 3.66,
+     "z": -1068.62,
+     "rail_dir_deg": 40
+    },
+    {
+     "x": 1533.09,
+     "top": 2.94,
+     "z": -1065.96,
+     "rail_dir_deg": 41
+    },
+    {
+     "x": 1535.46,
+     "top": 4.43,
+     "z": -1071.27,
+     "rail_dir_deg": 40
+    },
+    {
+     "x": 1536.65,
+     "top": 5.19,
+     "z": -1073.92,
+     "rail_dir_deg": 40
+    },
+    {
+     "x": 1538.94,
+     "top": 7.98,
+     "z": -1082.12,
+     "rail_dir_deg": 35
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk140",
+   "object": 806,
+   "name": "PI140_12guardrail05a",
+   "size_mm": [
+    3452,
+    4082,
+    23080
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1541.76,
+     "top": 11.02,
+     "z": -1102.64,
+     "rail_dir_deg": 48
+    },
+    {
+     "x": 1541.3,
+     "top": 10.53,
+     "z": -1099.72,
+     "rail_dir_deg": 96
+    },
+    {
+     "x": 1539.61,
+     "top": 8.72,
+     "z": -1084.96,
+     "rail_dir_deg": 42
+    },
+    {
+     "x": 1540.98,
+     "top": 10.21,
+     "z": -1096.76,
+     "rail_dir_deg": 96
+    },
+    {
+     "x": 1540.66,
+     "top": 10.04,
+     "z": -1093.78,
+     "rail_dir_deg": 96
+    },
+    {
+     "x": 1540.38,
+     "top": 9.72,
+     "z": -1090.82,
+     "rail_dir_deg": 48
+    },
+    {
+     "x": 1540.08,
+     "top": 9.23,
+     "z": -1087.88,
+     "rail_dir_deg": 52
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk140",
+   "object": 897,
+   "name": "PI140_12guardrail05",
+   "size_mm": [
+    9253,
+    3692,
+    12988
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1527.1,
+     "top": 0.73,
+     "z": -1055.83,
+     "rail_dir_deg": 120
+    },
+    {
+     "x": 1523.51,
+     "top": -0.02,
+     "z": -1051.14,
+     "rail_dir_deg": 133
+    },
+    {
+     "x": 1531.79,
+     "top": 2.28,
+     "z": -1063.35,
+     "rail_dir_deg": 122
+    },
+    {
+     "x": 1530.27,
+     "top": 1.71,
+     "z": -1060.84,
+     "rail_dir_deg": 124
+    },
+    {
+     "x": 1528.61,
+     "top": 1.21,
+     "z": -1058.38,
+     "rail_dir_deg": 34
+    },
+    {
+     "x": 1525.54,
+     "top": 0.29,
+     "z": -1053.32,
+     "rail_dir_deg": 133
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk140",
+   "object": 1139,
+   "name": "PI140_4guardRails01",
+   "size_mm": [
+    4015,
+    1483,
+    12424
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1626.02,
+     "top": 26.24,
+     "z": -1003.12,
+     "rail_dir_deg": 26
+    },
+    {
+     "x": 1629.45,
+     "top": 26.34,
+     "z": -1014.61,
+     "rail_dir_deg": 14
+    },
+    {
+     "x": 1628.3,
+     "top": 26.25,
+     "z": -1008.7,
+     "rail_dir_deg": 108
+    },
+    {
+     "x": 1628.89,
+     "top": 26.29,
+     "z": -1011.66,
+     "rail_dir_deg": 11
+    },
+    {
+     "x": 1627.33,
+     "top": 26.26,
+     "z": -1005.84,
+     "rail_dir_deg": 26
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk140",
+   "object": 1140,
+   "name": "PI140_4guardRails02",
+   "size_mm": [
+    18032,
+    3796,
+    48107
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1564.33,
+     "top": 22.64,
+     "z": -1047.73,
+     "rail_dir_deg": 24
+    },
+    {
+     "x": 1574.99,
+     "top": 25.03,
+     "z": -1000.03,
+     "rail_dir_deg": 5
+    },
+    {
+     "x": 1571.98,
+     "top": 24.87,
+     "z": -1000.19,
+     "rail_dir_deg": 7
+    },
+    {
+     "x": 1569.02,
+     "top": 24.86,
+     "z": -1000.65,
+     "rail_dir_deg": 9
+    },
+    {
+     "x": 1557.99,
+     "top": 24.87,
+     "z": -1009.78,
+     "rail_dir_deg": 69
+    },
+    {
+     "x": 1559.15,
+     "top": 24.86,
+     "z": -1006.97,
+     "rail_dir_deg": 144
+    },
+    {
+     "x": 1561.01,
+     "top": 24.87,
+     "z": -1004.59,
+     "rail_dir_deg": 44
+    },
+    {
+     "x": 1566.09,
+     "top": 24.87,
+     "z": -1001.4,
+     "rail_dir_deg": 106
+    },
+    {
+     "x": 1557.28,
+     "top": 24.86,
+     "z": -1015.77,
+     "rail_dir_deg": 89
+    },
+    {
+     "x": 1557.42,
+     "top": 24.86,
+     "z": -1012.75,
+     "rail_dir_deg": 171
+    },
+    {
+     "x": 1557.35,
+     "top": 24.74,
+     "z": -1018.77,
+     "rail_dir_deg": 2
+    },
+    {
+     "x": 1557.65,
+     "top": 24.48,
+     "z": -1021.75,
+     "rail_dir_deg": 96
+    },
+    {
+     "x": 1563.35,
+     "top": 24.86,
+     "z": -1002.68,
+     "rail_dir_deg": 30
+    },
+    {
+     "x": 1559.42,
+     "top": 23.5,
+     "z": -1033.6,
+     "rail_dir_deg": 14
+    },
+    {
+     "x": 1558.83,
+     "top": 23.68,
+     "z": -1030.65,
+     "rail_dir_deg": 10
+    },
+    {
+     "x": 1558.33,
+     "top": 23.92,
+     "z": -1027.68,
+     "rail_dir_deg": 6
+    },
+    {
+     "x": 1557.99,
+     "top": 24.22,
+     "z": -1024.72,
+     "rail_dir_deg": 96
+    },
+    {
+     "x": 1563.21,
+     "top": 22.98,
+     "z": -1044.96,
+     "rail_dir_deg": 21
+    },
+    {
+     "x": 1562.14,
+     "top": 23.3,
+     "z": -1042.18,
+     "rail_dir_deg": 21
+    },
+    {
+     "x": 1561.06,
+     "top": 23.4,
+     "z": -1039.38,
+     "rail_dir_deg": 21
+    },
+    {
+     "x": 1560.16,
+     "top": 23.43,
+     "z": -1036.5,
+     "rail_dir_deg": 14
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk140",
+   "object": 1141,
+   "name": "PI140_4guardRails03",
+   "size_mm": [
+    35698,
+    1447,
+    4602
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1617.3,
+     "top": 26.23,
+     "z": -994.69,
+     "rail_dir_deg": 67
+    },
+    {
+     "x": 1622.33,
+     "top": 26.21,
+     "z": -997.95,
+     "rail_dir_deg": 54
+    },
+    {
+     "x": 1611.32,
+     "top": 26.24,
+     "z": -993.77,
+     "rail_dir_deg": 89
+    },
+    {
+     "x": 1614.32,
+     "top": 26.24,
+     "z": -994.08,
+     "rail_dir_deg": 169
+    },
+    {
+     "x": 1619.99,
+     "top": 26.22,
+     "z": -996.02,
+     "rail_dir_deg": 64
+    },
+    {
+     "x": 1599.39,
+     "top": 26.25,
+     "z": -995.0,
+     "rail_dir_deg": 13
+    },
+    {
+     "x": 1602.32,
+     "top": 26.25,
+     "z": -994.35,
+     "rail_dir_deg": 103
+    },
+    {
+     "x": 1605.31,
+     "top": 26.24,
+     "z": -993.99,
+     "rail_dir_deg": 5
+    },
+    {
+     "x": 1608.3,
+     "top": 26.25,
+     "z": -993.7,
+     "rail_dir_deg": 95
+    },
+    {
+     "x": 1593.53,
+     "top": 26.26,
+     "z": -996.3,
+     "rail_dir_deg": 13
+    },
+    {
+     "x": 1596.46,
+     "top": 26.26,
+     "z": -995.65,
+     "rail_dir_deg": 13
+    },
+    {
+     "x": 1590.59,
+     "top": 26.26,
+     "z": -996.81,
+     "rail_dir_deg": 8
+    },
+    {
+     "x": 1587.63,
+     "top": 26.25,
+     "z": -997.24,
+     "rail_dir_deg": 4
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk140",
+   "object": 1249,
+   "name": "PI140_02guardRailA05",
+   "size_mm": [
+    5236,
+    1917,
+    16071
+   ],
+   "flared_ends": 2,
+   "posts": [
+    {
+     "x": 1535.34,
+     "top": 13.74,
+     "z": -881.65,
+     "rail_dir_deg": 0
+    },
+    {
+     "x": 1537.7,
+     "top": 13.71,
+     "z": -879.79,
+     "rail_dir_deg": 4
+    },
+    {
+     "x": 1540.31,
+     "top": 13.7,
+     "z": -878.19,
+     "rail_dir_deg": 88
+    },
+    {
+     "x": 1543.27,
+     "top": 13.86,
+     "z": -877.69,
+     "rail_dir_deg": 159
+    },
+    {
+     "x": 1546.0,
+     "top": 13.98,
+     "z": -878.18,
+     "rail_dir_deg": 54
+    },
+    {
+     "x": 1548.22,
+     "top": 14.22,
+     "z": -879.66,
+     "rail_dir_deg": 37
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk140",
+   "object": 1250,
+   "name": "PI140_02guardRailA02",
+   "size_mm": [
+    932,
+    1476,
+    19022
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1566.63,
+     "top": 20.86,
+     "z": -890.5,
+     "rail_dir_deg": 5
+    },
+    {
+     "x": 1565.78,
+     "top": 20.9,
+     "z": -887.68,
+     "rail_dir_deg": 0
+    },
+    {
+     "x": 1564.83,
+     "top": 20.86,
+     "z": -884.86,
+     "rail_dir_deg": 0
+    },
+    {
+     "x": 1563.54,
+     "top": 20.84,
+     "z": -882.03,
+     "rail_dir_deg": 89
+    },
+    {
+     "x": 1562.27,
+     "top": 20.82,
+     "z": -879.2,
+     "rail_dir_deg": 0
+    },
+    {
+     "x": 1561.34,
+     "top": 20.88,
+     "z": -876.38,
+     "rail_dir_deg": 95
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk140",
+   "object": 1251,
+   "name": "PI140_02guardRailA01",
+   "size_mm": [
+    2264,
+    1592,
+    17471
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1559.86,
+     "top": 18.53,
+     "z": -874.07,
+     "rail_dir_deg": 168
+    },
+    {
+     "x": 1558.0,
+     "top": 18.66,
+     "z": -871.78,
+     "rail_dir_deg": 86
+    },
+    {
+     "x": 1556.08,
+     "top": 18.66,
+     "z": -869.71,
+     "rail_dir_deg": 1
+    },
+    {
+     "x": 1553.6,
+     "top": 18.67,
+     "z": -867.88,
+     "rail_dir_deg": 8
+    },
+    {
+     "x": 1550.98,
+     "top": 18.68,
+     "z": -866.44,
+     "rail_dir_deg": 11
+    },
+    {
+     "x": 1548.42,
+     "top": 18.58,
+     "z": -865.35,
+     "rail_dir_deg": 17
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk140",
+   "object": 1252,
+   "name": "PI140_02guardRailA03",
+   "size_mm": [
+    2570,
+    1543,
+    18283
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1545.72,
+     "top": 15.28,
+     "z": -864.56,
+     "rail_dir_deg": 81
+    },
+    {
+     "x": 1542.67,
+     "top": 15.29,
+     "z": -864.68,
+     "rail_dir_deg": 93
+    },
+    {
+     "x": 1539.45,
+     "top": 15.24,
+     "z": -864.99,
+     "rail_dir_deg": 3
+    },
+    {
+     "x": 1536.57,
+     "top": 15.14,
+     "z": -865.91,
+     "rail_dir_deg": 11
+    },
+    {
+     "x": 1533.77,
+     "top": 15.25,
+     "z": -867.27,
+     "rail_dir_deg": 108
+    },
+    {
+     "x": 1531.09,
+     "top": 15.17,
+     "z": -868.94,
+     "rail_dir_deg": 118
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk140",
+   "object": 1253,
+   "name": "PI140_02guardRailA04",
+   "size_mm": [
+    3941,
+    1831,
+    18345
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1529.19,
+     "top": 11.5,
+     "z": -870.42,
+     "rail_dir_deg": 84
+    },
+    {
+     "x": 1527.22,
+     "top": 11.39,
+     "z": -872.72,
+     "rail_dir_deg": 84
+    },
+    {
+     "x": 1525.54,
+     "top": 11.28,
+     "z": -875.22,
+     "rail_dir_deg": 0
+    },
+    {
+     "x": 1523.85,
+     "top": 11.24,
+     "z": -877.7,
+     "rail_dir_deg": 0
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 436,
+   "name": "PI151_12guardrail06c",
+   "size_mm": [
+    14015,
+    3008,
+    10782
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1626.04,
+     "top": 16.68,
+     "z": -1171.43,
+     "rail_dir_deg": 28
+    },
+    {
+     "x": 1623.44,
+     "top": 16.73,
+     "z": -1172.85,
+     "rail_dir_deg": 126
+    },
+    {
+     "x": 1621.03,
+     "top": 16.38,
+     "z": -1174.59,
+     "rail_dir_deg": 167
+    },
+    {
+     "x": 1619.01,
+     "top": 15.93,
+     "z": -1176.69,
+     "rail_dir_deg": 78
+    },
+    {
+     "x": 1616.95,
+     "top": 15.49,
+     "z": -1178.82,
+     "rail_dir_deg": 131
+    },
+    {
+     "x": 1614.89,
+     "top": 15.21,
+     "z": -1180.95,
+     "rail_dir_deg": 60
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 440,
+   "name": "PI151_12guardrail06b",
+   "size_mm": [
+    9064,
+    2978,
+    15313
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1611.43,
+     "top": 14.86,
+     "z": -1185.83,
+     "rail_dir_deg": 72
+    },
+    {
+     "x": 1613.35,
+     "top": 14.92,
+     "z": -1183.51,
+     "rail_dir_deg": 49
+    },
+    {
+     "x": 1607.87,
+     "top": 13.62,
+     "z": -1193.84,
+     "rail_dir_deg": 57
+    },
+    {
+     "x": 1605.91,
+     "top": 13.57,
+     "z": -1195.94,
+     "rail_dir_deg": 127
+    },
+    {
+     "x": 1610.54,
+     "top": 14.42,
+     "z": -1188.66,
+     "rail_dir_deg": 75
+    },
+    {
+     "x": 1609.32,
+     "top": 13.9,
+     "z": -1191.26,
+     "rail_dir_deg": 86
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 443,
+   "name": "PI151_12guardrail06a",
+   "size_mm": [
+    15908,
+    4593,
+    9469
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1595.22,
+     "top": 11.91,
+     "z": -1200.96,
+     "rail_dir_deg": 53
+    },
+    {
+     "x": 1600.77,
+     "top": 12.85,
+     "z": -1198.7,
+     "rail_dir_deg": 21
+    },
+    {
+     "x": 1590.54,
+     "top": 10.31,
+     "z": -1204.45,
+     "rail_dir_deg": 56
+    },
+    {
+     "x": 1592.73,
+     "top": 11.05,
+     "z": -1202.55,
+     "rail_dir_deg": 146
+    },
+    {
+     "x": 1603.44,
+     "top": 13.2,
+     "z": -1197.51,
+     "rail_dir_deg": 67
+    },
+    {
+     "x": 1597.96,
+     "top": 12.6,
+     "z": -1199.65,
+     "rail_dir_deg": 18
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 453,
+   "name": "PI151_12guardrail04b",
+   "size_mm": [
+    5286,
+    4330,
+    19646
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1594.88,
+     "top": 7.39,
+     "z": -1260.41,
+     "rail_dir_deg": 3
+    },
+    {
+     "x": 1590.32,
+     "top": 9.43,
+     "z": -1249.77,
+     "rail_dir_deg": 49
+    },
+    {
+     "x": 1595.3,
+     "top": 6.5,
+     "z": -1266.29,
+     "rail_dir_deg": 179
+    },
+    {
+     "x": 1595.14,
+     "top": 6.92,
+     "z": -1263.35,
+     "rail_dir_deg": 11
+    },
+    {
+     "x": 1592.16,
+     "top": 9.08,
+     "z": -1252.07,
+     "rail_dir_deg": 33
+    },
+    {
+     "x": 1594.4,
+     "top": 7.98,
+     "z": -1257.49,
+     "rail_dir_deg": 7
+    },
+    {
+     "x": 1593.49,
+     "top": 8.64,
+     "z": -1254.75,
+     "rail_dir_deg": 18
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 454,
+   "name": "PI151_12guardrail03a",
+   "size_mm": [
+    7141,
+    1826,
+    19894
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1600.05,
+     "top": -1.84,
+     "z": -1246.2,
+     "rail_dir_deg": 37
+    },
+    {
+     "x": 1605.64,
+     "top": -2.2,
+     "z": -1256.58,
+     "rail_dir_deg": 9
+    },
+    {
+     "x": 1606.35,
+     "top": -2.26,
+     "z": -1259.4,
+     "rail_dir_deg": 11
+    },
+    {
+     "x": 1606.55,
+     "top": -2.17,
+     "z": -1262.39,
+     "rail_dir_deg": 11
+    },
+    {
+     "x": 1603.4,
+     "top": -1.92,
+     "z": -1251.14,
+     "rail_dir_deg": 10
+    },
+    {
+     "x": 1604.81,
+     "top": -2.12,
+     "z": -1253.78,
+     "rail_dir_deg": 10
+    },
+    {
+     "x": 1601.83,
+     "top": -1.83,
+     "z": -1248.62,
+     "rail_dir_deg": 37
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 457,
+   "name": "PI151_12guardrail03b",
+   "size_mm": [
+    7590,
+    2476,
+    22270
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1604.02,
+     "top": -1.44,
+     "z": -1279.92,
+     "rail_dir_deg": 11
+    },
+    {
+     "x": 1604.78,
+     "top": -1.64,
+     "z": -1277.1,
+     "rail_dir_deg": 2
+    },
+    {
+     "x": 1606.59,
+     "top": -2.05,
+     "z": -1265.29,
+     "rail_dir_deg": 107
+    },
+    {
+     "x": 1601.21,
+     "top": -1.09,
+     "z": -1285.08,
+     "rail_dir_deg": 146
+    },
+    {
+     "x": 1602.74,
+     "top": -1.19,
+     "z": -1282.66,
+     "rail_dir_deg": 10
+    },
+    {
+     "x": 1606.18,
+     "top": -1.77,
+     "z": -1268.25,
+     "rail_dir_deg": 106
+    },
+    {
+     "x": 1605.79,
+     "top": -1.69,
+     "z": -1271.28,
+     "rail_dir_deg": 83
+    },
+    {
+     "x": 1605.45,
+     "top": -1.8,
+     "z": -1274.26,
+     "rail_dir_deg": 173
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 464,
+   "name": "PI151_12guardrail03c",
+   "size_mm": [
+    18596,
+    2246,
+    14825
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1597.32,
+     "top": -0.68,
+     "z": -1289.63,
+     "rail_dir_deg": 47
+    },
+    {
+     "x": 1599.4,
+     "top": -0.91,
+     "z": -1287.43,
+     "rail_dir_deg": 47
+    },
+    {
+     "x": 1591.37,
+     "top": -0.52,
+     "z": -1296.2,
+     "rail_dir_deg": 42
+    },
+    {
+     "x": 1583.79,
+     "top": -0.25,
+     "z": -1300.76,
+     "rail_dir_deg": 26
+    },
+    {
+     "x": 1586.42,
+     "top": -0.42,
+     "z": -1299.41,
+     "rail_dir_deg": 118
+    },
+    {
+     "x": 1595.56,
+     "top": -0.6,
+     "z": -1292.02,
+     "rail_dir_deg": 49
+    },
+    {
+     "x": 1593.6,
+     "top": -0.63,
+     "z": -1294.2,
+     "rail_dir_deg": 42
+    },
+    {
+     "x": 1589.06,
+     "top": -0.44,
+     "z": -1297.99,
+     "rail_dir_deg": 29
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 469,
+   "name": "PI151_12guardrail04c",
+   "size_mm": [
+    12580,
+    4861,
+    16468
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1593.44,
+     "top": 5.29,
+     "z": -1271.82,
+     "rail_dir_deg": 171
+    },
+    {
+     "x": 1586.92,
+     "top": 3.04,
+     "z": -1281.47,
+     "rail_dir_deg": 74
+    },
+    {
+     "x": 1582.21,
+     "top": 2.5,
+     "z": -1285.07,
+     "rail_dir_deg": 4
+    },
+    {
+     "x": 1592.14,
+     "top": 4.62,
+     "z": -1274.41,
+     "rail_dir_deg": 67
+    },
+    {
+     "x": 1590.64,
+     "top": 4.24,
+     "z": -1276.96,
+     "rail_dir_deg": 2
+    },
+    {
+     "x": 1588.87,
+     "top": 3.77,
+     "z": -1279.34,
+     "rail_dir_deg": 145
+    },
+    {
+     "x": 1584.69,
+     "top": 2.73,
+     "z": -1283.41,
+     "rail_dir_deg": 39
+    },
+    {
+     "x": 1594.5,
+     "top": 5.96,
+     "z": -1269.12,
+     "rail_dir_deg": 73
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 470,
+   "name": "PI151_12guardrail03d",
+   "size_mm": [
+    23301,
+    1922,
+    3084
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1566.61,
+     "top": 0.32,
+     "z": -1304.28,
+     "rail_dir_deg": 83
+    },
+    {
+     "x": 1563.8,
+     "top": 0.37,
+     "z": -1303.57,
+     "rail_dir_deg": 162
+    },
+    {
+     "x": 1581.11,
+     "top": 0.0,
+     "z": -1302.09,
+     "rail_dir_deg": 116
+    },
+    {
+     "x": 1572.48,
+     "top": 0.44,
+     "z": -1304.18,
+     "rail_dir_deg": 9
+    },
+    {
+     "x": 1569.52,
+     "top": 0.38,
+     "z": -1304.52,
+     "rail_dir_deg": 6
+    },
+    {
+     "x": 1560.94,
+     "top": 0.49,
+     "z": -1302.62,
+     "rail_dir_deg": 75
+    },
+    {
+     "x": 1578.36,
+     "top": 0.27,
+     "z": -1303.01,
+     "rail_dir_deg": 14
+    },
+    {
+     "x": 1575.44,
+     "top": 0.52,
+     "z": -1303.72,
+     "rail_dir_deg": 9
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 488,
+   "name": "PI151_12guardrail04a",
+   "size_mm": [
+    15408,
+    4326,
+    14756
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1575.27,
+     "top": 12.65,
+     "z": -1236.01,
+     "rail_dir_deg": 33
+    },
+    {
+     "x": 1583.49,
+     "top": 11.39,
+     "z": -1244.63,
+     "rail_dir_deg": 49
+    },
+    {
+     "x": 1585.45,
+     "top": 10.45,
+     "z": -1246.51,
+     "rail_dir_deg": 39
+    },
+    {
+     "x": 1587.99,
+     "top": 9.81,
+     "z": -1247.94,
+     "rail_dir_deg": 22
+    },
+    {
+     "x": 1579.35,
+     "top": 12.13,
+     "z": -1240.35,
+     "rail_dir_deg": 41
+    },
+    {
+     "x": 1581.53,
+     "top": 11.88,
+     "z": -1242.39,
+     "rail_dir_deg": 47
+    },
+    {
+     "x": 1576.9,
+     "top": 12.37,
+     "z": -1238.51,
+     "rail_dir_deg": 33
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 489,
+   "name": "PI151_12guardrail01a",
+   "size_mm": [
+    7667,
+    2773,
+    19611
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1554.6,
+     "top": 11.57,
+     "z": -1253.11,
+     "rail_dir_deg": 136
+    },
+    {
+     "x": 1560.79,
+     "top": 11.96,
+     "z": -1242.86,
+     "rail_dir_deg": 4
+    },
+    {
+     "x": 1560.73,
+     "top": 12.27,
+     "z": -1239.92,
+     "rail_dir_deg": 86
+    },
+    {
+     "x": 1561.11,
+     "top": 12.64,
+     "z": -1237.01,
+     "rail_dir_deg": 170
+    },
+    {
+     "x": 1558.48,
+     "top": 11.56,
+     "z": -1248.47,
+     "rail_dir_deg": 58
+    },
+    {
+     "x": 1560.06,
+     "top": 11.71,
+     "z": -1245.91,
+     "rail_dir_deg": 149
+    },
+    {
+     "x": 1556.7,
+     "top": 11.57,
+     "z": -1250.91,
+     "rail_dir_deg": 143
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 496,
+   "name": "PI151_12guardrail01b",
+   "size_mm": [
+    6594,
+    3856,
+    19584
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1559.91,
+     "top": 14.49,
+     "z": -1222.24,
+     "rail_dir_deg": 6
+    },
+    {
+     "x": 1561.37,
+     "top": 13.02,
+     "z": -1233.99,
+     "rail_dir_deg": 179
+    },
+    {
+     "x": 1556.88,
+     "top": 15.2,
+     "z": -1217.06,
+     "rail_dir_deg": 28
+    },
+    {
+     "x": 1558.34,
+     "top": 14.86,
+     "z": -1219.56,
+     "rail_dir_deg": 43
+    },
+    {
+     "x": 1561.06,
+     "top": 13.39,
+     "z": -1231.02,
+     "rail_dir_deg": 3
+    },
+    {
+     "x": 1560.51,
+     "top": 14.13,
+     "z": -1225.08,
+     "rail_dir_deg": 17
+    },
+    {
+     "x": 1561.1,
+     "top": 13.74,
+     "z": -1228.06,
+     "rail_dir_deg": 91
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 501,
+   "name": "PI151_12guardrail01c",
+   "size_mm": [
+    19791,
+    2874,
+    21575
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1550.48,
+     "top": 16.14,
+     "z": -1210.75,
+     "rail_dir_deg": 136
+    },
+    {
+     "x": 1552.65,
+     "top": 15.88,
+     "z": -1212.75,
+     "rail_dir_deg": 51
+    },
+    {
+     "x": 1543.03,
+     "top": 16.72,
+     "z": -1205.69,
+     "rail_dir_deg": 147
+    },
+    {
+     "x": 1536.05,
+     "top": 17.02,
+     "z": -1196.29,
+     "rail_dir_deg": 116
+    },
+    {
+     "x": 1537.31,
+     "top": 17.0,
+     "z": -1198.92,
+     "rail_dir_deg": 41
+    },
+    {
+     "x": 1539.27,
+     "top": 16.99,
+     "z": -1201.22,
+     "rail_dir_deg": 130
+    },
+    {
+     "x": 1548.07,
+     "top": 16.34,
+     "z": -1208.9,
+     "rail_dir_deg": 147
+    },
+    {
+     "x": 1545.55,
+     "top": 16.53,
+     "z": -1207.27,
+     "rail_dir_deg": 57
+    },
+    {
+     "x": 1540.86,
+     "top": 16.86,
+     "z": -1203.76,
+     "rail_dir_deg": 42
+    },
+    {
+     "x": 1554.95,
+     "top": 15.55,
+     "z": -1214.72,
+     "rail_dir_deg": 41
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 505,
+   "name": "PI151_12guardrail02a",
+   "size_mm": [
+    5840,
+    2792,
+    20969
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1514.1,
+     "top": 3.48,
+     "z": -1248.98,
+     "rail_dir_deg": 9
+    },
+    {
+     "x": 1510.85,
+     "top": 4.41,
+     "z": -1237.52,
+     "rail_dir_deg": 19
+    },
+    {
+     "x": 1509.89,
+     "top": 4.43,
+     "z": -1234.68,
+     "rail_dir_deg": 19
+    },
+    {
+     "x": 1509.03,
+     "top": 4.59,
+     "z": -1231.82,
+     "rail_dir_deg": 62
+    },
+    {
+     "x": 1512.7,
+     "top": 4.07,
+     "z": -1243.21,
+     "rail_dir_deg": 21
+    },
+    {
+     "x": 1511.69,
+     "top": 4.22,
+     "z": -1240.39,
+     "rail_dir_deg": 16
+    },
+    {
+     "x": 1513.63,
+     "top": 3.87,
+     "z": -1246.04,
+     "rail_dir_deg": 9
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 511,
+   "name": "PI151_12guardrail02b",
+   "size_mm": [
+    1420,
+    3398,
+    23963
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1507.76,
+     "top": 5.75,
+     "z": -1217.0,
+     "rail_dir_deg": 49
+    },
+    {
+     "x": 1508.47,
+     "top": 4.94,
+     "z": -1228.91,
+     "rail_dir_deg": 11
+    },
+    {
+     "x": 1507.63,
+     "top": 6.63,
+     "z": -1208.06,
+     "rail_dir_deg": 175
+    },
+    {
+     "x": 1507.46,
+     "top": 6.31,
+     "z": -1211.04,
+     "rail_dir_deg": 2
+    },
+    {
+     "x": 1507.57,
+     "top": 6.08,
+     "z": -1214.03,
+     "rail_dir_deg": 2
+    },
+    {
+     "x": 1508.11,
+     "top": 4.91,
+     "z": -1225.93,
+     "rail_dir_deg": 6
+    },
+    {
+     "x": 1508.1,
+     "top": 5.06,
+     "z": -1222.94,
+     "rail_dir_deg": 179
+    },
+    {
+     "x": 1508.05,
+     "top": 5.31,
+     "z": -1219.95,
+     "rail_dir_deg": 49
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 516,
+   "name": "PI151_12guardrail02d",
+   "size_mm": [
+    7477,
+    4860,
+    19440
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1511.18,
+     "top": 11.45,
+     "z": -1178.94,
+     "rail_dir_deg": 141
+    },
+    {
+     "x": 1510.28,
+     "top": 10.83,
+     "z": -1181.72,
+     "rail_dir_deg": 141
+    },
+    {
+     "x": 1509.38,
+     "top": 10.22,
+     "z": -1184.49,
+     "rail_dir_deg": 163
+    },
+    {
+     "x": 1513.9,
+     "top": 12.74,
+     "z": -1170.47,
+     "rail_dir_deg": 49
+    },
+    {
+     "x": 1515.03,
+     "top": 13.32,
+     "z": -1167.76,
+     "rail_dir_deg": 63
+    },
+    {
+     "x": 1511.94,
+     "top": 11.98,
+     "z": -1176.08,
+     "rail_dir_deg": 74
+    },
+    {
+     "x": 1512.82,
+     "top": 12.38,
+     "z": -1173.25,
+     "rail_dir_deg": 159
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 517,
+   "name": "PI151_12guardrail02c",
+   "size_mm": [
+    2112,
+    4578,
+    20694
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1507.88,
+     "top": 6.98,
+     "z": -1205.09,
+     "rail_dir_deg": 85
+    },
+    {
+     "x": 1508.43,
+     "top": 9.29,
+     "z": -1193.4,
+     "rail_dir_deg": 87
+    },
+    {
+     "x": 1508.93,
+     "top": 9.86,
+     "z": -1187.46,
+     "rail_dir_deg": 81
+    },
+    {
+     "x": 1507.66,
+     "top": 7.51,
+     "z": -1202.14,
+     "rail_dir_deg": 57
+    },
+    {
+     "x": 1507.69,
+     "top": 8.19,
+     "z": -1199.23,
+     "rail_dir_deg": 60
+    },
+    {
+     "x": 1508.0,
+     "top": 8.88,
+     "z": -1196.33,
+     "rail_dir_deg": 167
+    },
+    {
+     "x": 1508.6,
+     "top": 9.53,
+     "z": -1190.42,
+     "rail_dir_deg": 87
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 521,
+   "name": "PI151_12guardrail02d01",
+   "size_mm": [
+    13214,
+    4457,
+    16328
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1516.48,
+     "top": 13.75,
+     "z": -1165.17,
+     "rail_dir_deg": 51
+    },
+    {
+     "x": 1518.25,
+     "top": 14.24,
+     "z": -1162.81,
+     "rail_dir_deg": 56
+    },
+    {
+     "x": 1527.04,
+     "top": 16.66,
+     "z": -1150.95,
+     "rail_dir_deg": 41
+    },
+    {
+     "x": 1519.87,
+     "top": 14.62,
+     "z": -1160.32,
+     "rail_dir_deg": 57
+    },
+    {
+     "x": 1521.52,
+     "top": 15.18,
+     "z": -1157.88,
+     "rail_dir_deg": 47
+    },
+    {
+     "x": 1523.36,
+     "top": 15.8,
+     "z": -1155.59,
+     "rail_dir_deg": 140
+    },
+    {
+     "x": 1525.2,
+     "top": 16.24,
+     "z": -1153.27,
+     "rail_dir_deg": 53
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 531,
+   "name": "PI151_12guardrail07a",
+   "size_mm": [
+    2079,
+    3653,
+    15198
+   ],
+   "flared_ends": 0,
+   "posts": [
+    {
+     "x": 1542.24,
+     "top": 11.56,
+     "z": -1105.55,
+     "rail_dir_deg": 93
+    },
+    {
+     "x": 1542.44,
+     "top": 11.91,
+     "z": -1108.52,
+     "rail_dir_deg": 135
+    },
+    {
+     "x": 1542.67,
+     "top": 12.51,
+     "z": -1111.45,
+     "rail_dir_deg": 44
+    },
+    {
+     "x": 1542.93,
+     "top": 12.94,
+     "z": -1114.4,
+     "rail_dir_deg": 7
+    },
+    {
+     "x": 1543.38,
+     "top": 13.36,
+     "z": -1117.33,
+     "rail_dir_deg": 51
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 635,
+   "name": "PI151_12guardrail01",
+   "size_mm": [
+    5869,
+    1630,
+    26409
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1534.69,
+     "top": 17.02,
+     "z": -1178.69,
+     "rail_dir_deg": 79
+    },
+    {
+     "x": 1539.7,
+     "top": 17.24,
+     "z": -1167.99,
+     "rail_dir_deg": 61
+    },
+    {
+     "x": 1538.38,
+     "top": 17.14,
+     "z": -1170.65,
+     "rail_dir_deg": 66
+    },
+    {
+     "x": 1536.91,
+     "top": 17.07,
+     "z": -1173.31,
+     "rail_dir_deg": 146
+    },
+    {
+     "x": 1534.76,
+     "top": 17.02,
+     "z": -1187.52,
+     "rail_dir_deg": 100
+    },
+    {
+     "x": 1534.5,
+     "top": 17.02,
+     "z": -1184.58,
+     "rail_dir_deg": 3
+    },
+    {
+     "x": 1534.38,
+     "top": 17.02,
+     "z": -1181.58,
+     "rail_dir_deg": 2
+    },
+    {
+     "x": 1535.53,
+     "top": 17.04,
+     "z": -1175.87,
+     "rail_dir_deg": 70
+    },
+    {
+     "x": 1535.34,
+     "top": 17.02,
+     "z": -1193.45,
+     "rail_dir_deg": 103
+    },
+    {
+     "x": 1535.18,
+     "top": 17.02,
+     "z": -1190.53,
+     "rail_dir_deg": 1
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 636,
+   "name": "PI151_12guardrail02",
+   "size_mm": [
+    20384,
+    1657,
+    10263
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1529.31,
+     "top": 16.88,
+     "z": -1149.0,
+     "rail_dir_deg": 131
+    },
+    {
+     "x": 1549.15,
+     "top": 16.61,
+     "z": -1139.71,
+     "rail_dir_deg": 179
+    },
+    {
+     "x": 1537.64,
+     "top": 16.66,
+     "z": -1145.48,
+     "rail_dir_deg": 13
+    },
+    {
+     "x": 1540.47,
+     "top": 16.6,
+     "z": -1144.9,
+     "rail_dir_deg": 100
+    },
+    {
+     "x": 1543.67,
+     "top": 16.66,
+     "z": -1144.6,
+     "rail_dir_deg": 172
+    },
+    {
+     "x": 1548.56,
+     "top": 16.65,
+     "z": -1142.72,
+     "rail_dir_deg": 148
+    },
+    {
+     "x": 1531.97,
+     "top": 16.88,
+     "z": -1147.63,
+     "rail_dir_deg": 26
+    },
+    {
+     "x": 1534.72,
+     "top": 16.8,
+     "z": -1146.45,
+     "rail_dir_deg": 109
+    },
+    {
+     "x": 1546.47,
+     "top": 16.81,
+     "z": -1144.51,
+     "rail_dir_deg": 114
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 708,
+   "name": "PI151_12guardrail03",
+   "size_mm": [
+    21812,
+    2726,
+    16362
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1558.04,
+     "top": 0.52,
+     "z": -1301.85,
+     "rail_dir_deg": 166
+    },
+    {
+     "x": 1537.12,
+     "top": 1.47,
+     "z": -1286.04,
+     "rail_dir_deg": 19
+    },
+    {
+     "x": 1539.61,
+     "top": 1.19,
+     "z": -1287.69,
+     "rail_dir_deg": 39
+    },
+    {
+     "x": 1541.62,
+     "top": 0.86,
+     "z": -1289.85,
+     "rail_dir_deg": 45
+    },
+    {
+     "x": 1543.53,
+     "top": 0.61,
+     "z": -1292.17,
+     "rail_dir_deg": 37
+    },
+    {
+     "x": 1545.58,
+     "top": 0.41,
+     "z": -1294.25,
+     "rail_dir_deg": 48
+    },
+    {
+     "x": 1547.78,
+     "top": 0.23,
+     "z": -1296.18,
+     "rail_dir_deg": 145
+    },
+    {
+     "x": 1550.23,
+     "top": 0.3,
+     "z": -1297.9,
+     "rail_dir_deg": 145
+    },
+    {
+     "x": 1552.66,
+     "top": 0.44,
+     "z": -1299.64,
+     "rail_dir_deg": 54
+    },
+    {
+     "x": 1555.14,
+     "top": 0.55,
+     "z": -1301.09,
+     "rail_dir_deg": 76
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 709,
+   "name": "PI151_12guardrail04",
+   "size_mm": [
+    23755,
+    4472,
+    3964
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1579.57,
+     "top": 2.22,
+     "z": -1286.46,
+     "rail_dir_deg": 1
+    },
+    {
+     "x": 1559.31,
+     "top": -0.65,
+     "z": -1287.36,
+     "rail_dir_deg": 38
+    },
+    {
+     "x": 1562.2,
+     "top": 0.0,
+     "z": -1287.64,
+     "rail_dir_deg": 149
+    },
+    {
+     "x": 1568.01,
+     "top": 0.93,
+     "z": -1288.59,
+     "rail_dir_deg": 142
+    },
+    {
+     "x": 1565.16,
+     "top": 0.3,
+     "z": -1287.93,
+     "rail_dir_deg": 124
+    },
+    {
+     "x": 1573.94,
+     "top": 1.6,
+     "z": -1288.28,
+     "rail_dir_deg": 79
+    },
+    {
+     "x": 1570.97,
+     "top": 1.34,
+     "z": -1288.61,
+     "rail_dir_deg": 163
+    },
+    {
+     "x": 1576.75,
+     "top": 1.72,
+     "z": -1287.32,
+     "rail_dir_deg": 67
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 797,
+   "name": "PI151_12guardrail07",
+   "size_mm": [
+    3789,
+    3322,
+    15492
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1547.22,
+     "top": 15.75,
+     "z": -1134.73,
+     "rail_dir_deg": 13
+    },
+    {
+     "x": 1545.89,
+     "top": 15.17,
+     "z": -1128.9,
+     "rail_dir_deg": 14
+    },
+    {
+     "x": 1545.15,
+     "top": 14.8,
+     "z": -1126.03,
+     "rail_dir_deg": 15
+    },
+    {
+     "x": 1544.42,
+     "top": 14.41,
+     "z": -1123.15,
+     "rail_dir_deg": 51
+    },
+    {
+     "x": 1546.56,
+     "top": 15.46,
+     "z": -1131.82,
+     "rail_dir_deg": 13
+    },
+    {
+     "x": 1543.9,
+     "top": 13.88,
+     "z": -1120.24,
+     "rail_dir_deg": 141
+    }
+   ]
+  },
+  {
+   "area": "sr2_chunk151",
+   "object": 800,
+   "name": "PI151_12guardrail06",
+   "size_mm": [
+    15252,
+    1969,
+    4545
+   ],
+   "flared_ends": 1,
+   "posts": [
+    {
+     "x": 1642.96,
+     "top": 17.43,
+     "z": -1166.61,
+     "rail_dir_deg": 116
+    },
+    {
+     "x": 1631.74,
+     "top": 17.31,
+     "z": -1170.16,
+     "rail_dir_deg": 108
+    },
+    {
+     "x": 1628.73,
+     "top": 16.89,
+     "z": -1170.6,
+     "rail_dir_deg": 48
+    },
+    {
+     "x": 1636.99,
+     "top": 17.45,
+     "z": -1169.01,
+     "rail_dir_deg": 11
+    },
+    {
+     "x": 1634.76,
+     "top": 17.37,
+     "z": -1169.3,
+     "rail_dir_deg": 104
+    },
+    {
+     "x": 1640.86,
+     "top": 17.42,
+     "z": -1167.64,
+     "rail_dir_deg": 32
+    }
+   ]
+  }
+ ],
+ "photo_sources": {
+  "g16-gr-run": {
+   "object": "guard rail",
+   "source": "https://www.cisco-eagle.com/product/166356/highway-style-guardrail-end-flared-27l-x-16h-x-9d",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-longrun": {
+   "object": "guard rail",
+   "source": "https://www.roadsafellc.com/Field_Manual3b.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-splicefront": {
+   "object": "guard rail",
+   "source": "https://www.roadsafellc.com/Field_Manual3b.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-rear": {
+   "object": "guard rail",
+   "source": "https://www.roadsafellc.com/Field_Manual3b.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-postfoot": {
+   "object": "guard rail",
+   "source": "https://www.roadsafellc.com/Field_Manual3b.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-48": {
+   "object": "guard rail",
+   "source": "https://commons.wikimedia.org/wiki/File:A9_Armco_%5E_ICTFC_-_geograph.org.uk_-_4718421.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-curve": {
+   "object": "guard rail",
+   "source": "https://commons.wikimedia.org/wiki/File:2013-10-03_SH22,_Albania_0570.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-lot": {
+   "object": "guard rail",
+   "source": "https://www.cisco-eagle.com/product/166356/highway-style-guardrail-end-flared-27l-x-16h-x-9d",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-steelpost": {
+   "object": "guard rail",
+   "source": "https://www.roadsafellc.com/Field_Manual3b.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-splice": {
+   "object": "guard rail",
+   "source": "https://www.roadsafellc.com/Field_Manual3b.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-tear": {
+   "object": "guard rail",
+   "source": "https://www.roadsafellc.com/Field_Manual3b.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-pat65": {
+   "object": "guard rail",
+   "source": "https://patents.google.com/patent/US3214142/en",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-drawsteel": {
+   "object": "guard rail",
+   "source": "https://wiki.safe7y.com/2008-fhwa_wbeam_repair.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-end": {
+   "object": "guard rail",
+   "source": "https://www.cisco-eagle.com/product/166356/highway-style-guardrail-end-flared-27l-x-16h-x-9d",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-woodpost": {
+   "object": "guard rail",
+   "source": "https://en.wikipedia.org/wiki/Traffic_barrier",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-turndown": {
+   "object": "guard rail",
+   "source": "https://en.wikipedia.org/wiki/Traffic_barrier",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-frank": {
+   "object": "guard rail",
+   "source": "https://commons.wikimedia.org/wiki/File:Airport_Frankfurt_-_Fraport_-_Flughafen_Frankfurt_-_fence_with_barbed_wire_and_unfinished_crash_barrier_-_Zaun_mit_Stacheldraht_und_unfertiger_Leitplanke.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-gr-bolt": {
+   "object": "guard rail",
+   "source": "https://www.roadsafellc.com/Field_Manual3b.pdf",
+   "license": "unstated, reference use only"
+  }
+ }
+}

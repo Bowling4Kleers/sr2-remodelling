@@ -1,0 +1,717 @@
+{
+ "object": "Hall roof: concrete deck, green lattice trusses, concrete beam grid and high window strips",
+ "slug": "roof-deck-and-trusses",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   37300,
+   31000,
+   1950
+  ],
+  "features": [
+   "flat grey concrete roof deck 15 m above the ground floor",
+   "long shallow lattice trusses in chipped green paint with zigzag webs that hang directly below the deck",
+   "heavier grey concrete beam grid with ducts beside the west wall",
+   "rusty level band with cream flaking edge near y 44",
+   "low window strips under the roof in the south-east walls"
+  ],
+  "places": [
+   "sr2_intsrmisprison: decks 1338, 541, 1471, 1348 and 1464 at y 47.0",
+   "trusses 780, 1453, 1454, 1455 at y 46.21 to 47.03 and flat green beams 1459",
+   "concrete beam grids 1341 and 517, y 45.1 to 47.0; rusty bands 872 and 873 at y 43.9 to 44.2; high window sheets 1451 at y 43.9 to 44.8",
+   "wall anchor collars 868, 869 and 870 at y 45.5 to 46.9; skylights 87 and 88 belong to 10-prison-services/roof-skylight"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Welded and riveted steel lattice joists below a cast concrete deck",
+  "why": "The original trusses have two equal chords and a simple zigzag web, are only 820 deep and stand close together. That is the picture of light lattice joists under a flat roof, here in old green paint.",
+  "sources": [
+   "attic of a prison with timber and iron truss, purlins, broken cover boards - https://urbex.nl/tuchthuis-vilvoorde",
+   "saw tooth roof trusses from inside; glazing bars; corrugated sheet from below - Library photo g23-st-inside",
+   "riveted gusset joint - Library photo g17-riv-truss",
+   "gusset plate - Library photo g17-riv-gusset",
+   "Alcatraz concrete stair from below, rust stain, broken plaster, barred window - Library photo g17-cc-alc",
+   "No page with a dated drawing of a prison roof truss of this size was read; all sizes come from the original mesh."
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "attic of a prison with timber and iron truss, purlins, broken cover boards - https://urbex.nl/tuchthuis-vilvoorde",
+   "note": "Riveted lattice roof members belong to the nineteenth and early twentieth century picture shown in the photos; no page with a first year was read."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "deck underside height above the ground floor",
+   "mm": 14970,
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "truss depth",
+   "mm": 820,
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "chord height, top and bottom",
+   "mm": 160,
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "web zone above the lower chord edge",
+   "mm": [
+    160,
+    660
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "concrete beam grid depth",
+   "mm": 1900,
+   "from": "original mesh, measured in world space, y 45.1 to 47.0"
+  },
+  {
+   "what": "rusty band, height range in y m",
+   "mm": [
+    "43.9",
+    "44.2"
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "high window strip, width and height",
+   "mm": [
+    4570,
+    908
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "deck texture width of the original",
+   "mm": 4000,
+   "from": "original texture scale"
+  },
+  {
+   "what": "chord plate thickness",
+   "mm": 10,
+   "from": "estimate, no source read"
+  },
+  {
+   "what": "web flat bar",
+   "mm": [
+    60,
+    10
+   ],
+   "from": "estimate from the drawn line width of the original mesh"
+  }
+ ],
+ "views": {
+  "front": [
+   "g17-riv-truss",
+   "g30-vil-roof"
+  ],
+  "side": [
+   "g23-st-inside",
+   "g17-riv-joint"
+  ],
+  "back": {
+   "none": "The rear of these surfaces lies inside the building, no game camera ever gets behind it, and no photo of the rear side of this exact build-up was found.",
+   "tried": [
+    "photo search upper side of lattice joist under deck",
+    "g23-st-inside shows both sides of open trusses"
+   ],
+   "instead": "Leave the rear open: no faces behind the visible skin. Close only the edges of openings to the full reveal depth given in the opening table."
+  },
+  "top": {
+   "none": "The roof is closed and cannot be seen from above from any inside place; the outer roof belongs to 19-cell-block-building.",
+   "tried": [
+    "lattice joist top chord below concrete deck",
+    "roof deck from above"
+   ],
+   "instead": "Leave the deck open at the top and close only the edges at the skylights with a 200 deep face."
+  },
+  "underside": [
+   "g23-st-inside2",
+   "g17-cc-alc",
+   "g18-gp-under"
+  ]
+ },
+ "parts": [
+  {
+   "id": "deck",
+   "shape": "Flat concrete underside at y 47.0, one face per bay, with form board seams, joint lines every 4000 and the skylight holes of group 10 left open.",
+   "size_mm": [
+    25700,
+    20700,
+    150
+   ],
+   "joins": "rests on trusses, wall heads and concrete beams",
+   "photos": [
+    "g17-cc-alc",
+    "g18-gp-under",
+    "g30-bf-seam"
+   ],
+   "material": "Cast grey concrete",
+   "details": [
+    "brown water rings round the skylights",
+    "dark streaks along joints",
+    "lamp soot",
+    "two bare rebar places with rust"
+   ]
+  },
+  {
+   "id": "truss-chords",
+   "shape": "Upper and lower chord as double angle look: a box 160 high and 90 wide with a slot line in the middle, bevel 4, in lengths as in the original.",
+   "size_mm": [
+    24000,
+    90,
+    160
+   ],
+   "joins": "upper chord touches the deck, ends sit in wall pockets",
+   "photos": [
+    "g17-riv-truss",
+    "g17-riv-rows"
+   ],
+   "material": "Chipped green structural paint",
+   "details": [
+    "riveted splice every 6000",
+    "paint flakes on the lower face",
+    "dust ridge on top",
+    "old wire wraps"
+   ]
+  },
+  {
+   "id": "truss-web",
+   "shape": "Zigzag web of flat members 60 wide and 10 thick as solid thin boxes with single gusset plates at each node on the near level.",
+   "size_mm": [
+    60,
+    10,
+    640
+   ],
+   "joins": "meets the chords at gusset plates",
+   "photos": [
+    "g17-riv-gusset",
+    "g17-riv-joint",
+    "g23-st-inside"
+   ],
+   "material": "Chipped green structural paint",
+   "details": [
+    "one bent member per long truss",
+    "rust at the gussets",
+    "rivet heads"
+   ]
+  },
+  {
+   "id": "truss-ends",
+   "shape": "Bearing plates and wall pockets at the truss ends, plate 300 by 250 by 20.",
+   "size_mm": [
+    300,
+    250,
+    20
+   ],
+   "joins": "lies in the brick or concrete wall head",
+   "photos": [
+    "g18-tw-brickspall",
+    "g17-riv-heads"
+   ],
+   "material": "Chipped green structural paint",
+   "details": [
+    "rust run on the wall below",
+    "mortar crumbs",
+    "crack beside the pocket"
+   ]
+  },
+  {
+   "id": "concrete-grid",
+   "shape": "Concrete beams of the west part with 15 chamfers and flat undersides, 1900 deep in the original outline.",
+   "size_mm": [
+    34000,
+    600,
+    1900
+   ],
+   "joins": "join the west wall, roof deck and duct openings",
+   "photos": [
+    "g17-cc-alc",
+    "g4-corbelpaint"
+   ],
+   "material": "Cast grey concrete",
+   "details": [
+    "form seams",
+    "duct hanger plates",
+    "crack at the support",
+    "dust line"
+   ]
+  },
+  {
+   "id": "rusty-bands",
+   "shape": "Level steel band with cream flaking edge and rusty faces, 280 high, the same section as the gallery edge.",
+   "size_mm": [
+    25000,
+    300,
+    280
+   ],
+   "joins": "runs along both hall sides above level 3, with thin ribs below",
+   "photos": [
+    "g30-sch-tier",
+    "g10-st-rust"
+   ],
+   "material": "Flaking cream edge steel",
+   "details": [
+    "splice plates",
+    "drip marks",
+    "bird dirt",
+    "one lifted rust scale"
+   ]
+  },
+  {
+   "id": "high-windows",
+   "shape": "Dull translucent panes in the five high openings of 4570 by 908, thin rusty frame 40 wide with six upright bars.",
+   "size_mm": [
+    4570,
+    40,
+    908
+   ],
+   "joins": "set in the high openings of mess-hall-brick-atrium",
+   "photos": [
+    "g22-ws-leblond",
+    "g23-ss-leblond"
+   ],
+   "material": "Dirty wire-free safety glass",
+   "details": [
+    "dust and rain lines",
+    "two broken corners",
+    "soot below the sill"
+   ]
+  },
+  {
+   "id": "wall-anchors",
+   "shape": "Short slanted cement collars, 200 across and 350 long, where hanger bars enter the wall; five-sided in the original, made truly round with 16 segments at the near level, with a rusty steel socket in the end face.",
+   "size_mm": [
+    350,
+    200,
+    200
+   ],
+   "joins": "cast into the wall under the roof, twelve in object 868; the slanted flat bar of the gallery hanger ends in it",
+   "photos": [
+    "g17-riv-gusset",
+    "g19-al-corner"
+   ],
+   "material": "Cast grey concrete",
+   "details": [
+    "rust fan at the socket as in the original",
+    "cracked rim",
+    "brown run on the wall below"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "gusset-rivets",
+   "type": "round head rivet",
+   "head": "26 across",
+   "drive": "none",
+   "finish": "green, flaked, rusty rim",
+   "size_mm": [
+    26,
+    26,
+    14
+   ],
+   "count": 1400,
+   "where": "six per node, normal map except the near level",
+   "photos": [
+    "g17-riv-heads",
+    "g17-riv-gusset"
+   ]
+  },
+  {
+   "id": "splice-rivets",
+   "type": "round head rivet",
+   "head": "26 across",
+   "drive": "none",
+   "finish": "green, flaked",
+   "size_mm": [
+    26,
+    26,
+    14
+   ],
+   "count": 320,
+   "where": "two rows per chord splice",
+   "photos": [
+    "g17-riv-rows"
+   ]
+  },
+  {
+   "id": "bearing-bolts",
+   "type": "hex bolt with nut",
+   "head": "30 across flats",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    20,
+    20,
+    120
+   ],
+   "count": 72,
+   "where": "two per end plate",
+   "photos": [
+    "g18-sb-foot"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Cast grey concrete",
+   "scan": [
+    "Concrete034",
+    "Concrete048",
+    "Concrete036",
+    "SurfaceImperfections010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.5,
+    0.5,
+    0.48
+   ],
+   "roughness": [
+    0.65,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "air bubbles and casting lines",
+     "where": "whole surface, joints at sheet edges",
+     "how": "holes 1 to 8, casting ridge 0.5 to 2 high"
+    },
+    {
+     "what": "rust runs",
+     "where": "below bolts, brackets and embedded steel",
+     "how": "orange-brown, 3 to 20 wide, 100 to 900 long"
+    },
+    {
+     "what": "water stains",
+     "where": "upper third and undersides",
+     "how": "grey-black clouds with pale lime edge"
+    },
+    {
+     "what": "broken edges",
+     "where": "outer corners up to 1500",
+     "how": "chips 10 to 60 with visible gravel"
+    }
+   ],
+   "uv": "1024 px per m on a 4 by 4 m sheet; offsets per piece; second UV set for runs"
+  },
+  {
+   "name": "Chipped green structural paint",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "Rust003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.36,
+    0.47,
+    0.37
+   ],
+   "roughness": [
+    0.4,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "large flakes",
+     "where": "edges and lower faces",
+     "how": "brown-grey fields 30 to 300 with thin rust rims"
+    },
+    {
+     "what": "rust line",
+     "where": "inner lower corner where water stands",
+     "how": "orange-brown 5 to 30 wide"
+    },
+    {
+     "what": "dust",
+     "where": "all top faces",
+     "how": "grey-brown film"
+    }
+   ],
+   "uv": "strip layout along each member, 1024 px per m, eight different strips, offset per piece"
+  },
+  {
+   "name": "Flaking cream edge steel",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.6,
+    0.53,
+    0.42
+   ],
+   "roughness": [
+    0.45,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "flaked paint",
+     "where": "whole web, strongest at the lower lip",
+     "how": "cream islands 10 to 200 with rust-brown edges, original pattern"
+    },
+    {
+     "what": "rust runs",
+     "where": "below every joint and bolt",
+     "how": "orange-brown, up to the full height"
+    },
+    {
+     "what": "bright rub",
+     "where": "upper edge beside the cell doors",
+     "how": "grey metal line 2 to 6 wide"
+    }
+   ],
+   "uv": "strip sheet 2048 px per 2 m; eight strips, offset per piece"
+  },
+  {
+   "name": "Dirty wire-free safety glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "SurfaceImperfections008",
+    "Fingerprints002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.1,
+    0.12,
+    0.13
+   ],
+   "roughness": [
+    0.05,
+    0.3
+   ],
+   "wear": [
+    {
+     "what": "dust and rain edge",
+     "where": "lower 60 and corners of each pane",
+     "how": "grey-brown film with a scalloped edge"
+    },
+    {
+     "what": "finger marks",
+     "where": "1100 to 1700 above the floor",
+     "how": "grease prints and a wiped arc"
+    },
+    {
+     "what": "putty smear",
+     "where": "along the bars",
+     "how": "pale line 2 to 8 wide"
+    }
+   ],
+   "uv": "1024 px per m, each pane gets its own part of one 2048 dirt sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Chipped green structural paint",
+   "Cast grey concrete"
+  ],
+  "labels and print": {
+   "absent": "no words are on the original roof"
+  },
+  "seams and panel gaps": [
+   "deck",
+   "truss-chords"
+  ],
+  "vents and grilles": {
+   "absent": "ducts and vents are own objects of group 10"
+  },
+  "hinges and latches": {
+   "absent": "the high panes are fixed in the original"
+  },
+  "feet and casters": [
+   "truss-ends"
+  ],
+  "cables and strain relief": {
+   "absent": "lamp cords are own objects"
+  },
+  "welds": [
+   "truss-web",
+   "rusty-bands"
+  ],
+  "screens and lights": {
+   "absent": "lamps are own objects; skylights and high panes only pass sky light"
+  },
+  "back": [
+   "truss-chords"
+  ],
+  "underside": [
+   "deck",
+   "truss-chords",
+   "concrete-grid"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 26000,
+   "keeps": "all trusses with solid webs, gussets, splice plates; used only from the level 3 galleries"
+  },
+  {
+   "triangles": 11000,
+   "keeps": "webs as thin boxes without gussets"
+  },
+  {
+   "triangles": 4200,
+   "keeps": "webs as crossed flat strips"
+  },
+  {
+   "triangles": 900,
+   "keeps": "each truss as two chords and one alpha strip"
+  }
+ ],
+ "steps": [
+  "Copy chord lines, web points and deck outlines from the template, truss by truss.",
+  "Model one bay of web with gussets and repeat it along every chord, mirrored in turns.",
+  "Fit end plates into the wall heads of the brick and concrete shells.",
+  "Lay the deck between them and leave the skylight holes of group 10 exactly open.",
+  "Add concrete grid, rusty bands, hanger pieces and the panes of the high windows.",
+  "Paint water marks from skylights and deck joints downward onto trusses and walls.",
+  "Make four levels and check from the mess hall floor that levels 3 and 4 keep the zigzag picture."
+ ],
+ "proof": [
+  "truss field from the mess hall floor beside the original",
+  "truss from the level 3 gallery with gusset and rivets",
+  "deck with skylight edge and water ring",
+  "west part with concrete grid and duct",
+  "rusty band with splice",
+  "truss lines from below as overlay with distance in mm"
+ ],
+ "reuse": [
+  "edge section of cell-house-halls-and-galleries",
+  "10-prison-services/roof-skylight for 87 and 88",
+  "green paint sheet shared with west-steel-windows",
+  "window section shared with mess-hall-brick-atrium"
+ ],
+ "decisions": [
+  {
+   "question": "Riveted or welded trusses?",
+   "chosen": "Riveted nodes in the near level, texture elsewhere",
+   "why": "The rest of the steel in this building is riveted in the photos chosen for group 17 and 18, and the original gives no node detail."
+  },
+  {
+   "question": "Add an outer roof?",
+   "chosen": "No, only the inside",
+   "why": "The outside of the roof is planned in 19-cell-block-building."
+  }
+ ],
+ "open": [],
+ "repeats": "Truss bays alternate between four paint strips and every second bay is mirrored; the deck has one large dirt mask per bay.",
+ "max_distance_to_old_surface_mm": 6,
+ "not_examined_closely": "The flat green beams 1459 were identified from place, size and material only, not from a close picture. The collars 868 and the band 872 were looked at close; 869, 870 and 873 share their material and size class.",
+ "photo_sources": {
+  "g17-riv-truss": {
+   "object": "steel guard tower",
+   "source": "https://commons.wikimedia.org/wiki/File:Hubbr%C3%BCcke_(Magdeburg).Ostteil.Tragwerk.Detail.1.ajb.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g30-vil-roof": {
+   "object": "roof deck and trusses",
+   "source": "https://urbex.nl/tuchthuis-vilvoorde",
+   "license": "unstated, reference use only"
+  },
+  "g23-st-inside": {
+   "object": "stone hall shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Detail_view_of_saw_tooth_truss_roof_of_main_section,_looking_west._-_College_Heights_Lemon_Packing_House,_519-532_West_First_Street,_Claremont,_Los_Angeles_County,_CA_HAER_CA-318-16.tif",
+   "license": "unstated, reference use only"
+  },
+  "g17-riv-joint": {
+   "object": "steel guard tower",
+   "source": "https://commons.wikimedia.org/wiki/File:Waisenhornsteg_Liesing_Detail_Nietverbindung_Br%C3%BCcke3.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g23-st-inside2": {
+   "object": "stone hall shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Detail_view_of_saw_tooth_truss_roof_in_mezzanine,_looking_northeast._-_College_Heights_Lemon_Packing_House,_519-532_West_First_Street,_Claremont,_Los_Angeles_County,_CA_HAER_CA-318-19.tif",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-alc": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Abandoned_Stairways_on_Alcatraz.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g18-gp-under": {
+   "object": "ground panel",
+   "source": "https://commons.wikimedia.org/wiki/File:VIEW_LOOKING_ENE_OF_UNDERSIDE_SHOWING_RIBS_AND_BEAMS._NOTE_SPALLING_ON_NORTHERN_EDGE_AND_EXPOSED_REBAR._-_Morris_Run_Bridge,_Rickert_Road_(TR_417)_spanning_Morris_Run_in_Hilltown_HAER_PA-619-4.tif",
+   "license": "unstated, reference use only"
+  },
+  "g30-bf-seam": {
+   "object": "visitor and phone hall shell",
+   "source": "https://www.jlconline.com/how-to/interiors/tips-for-building-with-board-form-concrete_o/",
+   "license": "unstated, reference use only"
+  },
+  "g17-riv-rows": {
+   "object": "steel guard tower",
+   "source": "https://commons.wikimedia.org/wiki/File:N%C3%BDty_-_Pet%C5%99%C3%ADnsk%C3%A1_rozhledna.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-riv-gusset": {
+   "object": "steel guard tower",
+   "source": "https://commons.wikimedia.org/wiki/File:Gusset.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tw-brickspall": {
+   "object": "tunnel walls and rock",
+   "source": "https://commons.wikimedia.org/wiki/File:Spalling.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-riv-heads": {
+   "object": "large dock crane",
+   "source": "https://commons.wikimedia.org/wiki/File:Niet01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-corbelpaint": {
+   "object": "transverse beam",
+   "source": "https://www.antiques.com/classified/Antiques/Antiques/Antique-Antique-Wood-Corbels-with-White-Crackled-Paint--c--1880----s-NPC22-RW",
+   "license": "unstated, reference use only"
+  },
+  "g30-sch-tier": {
+   "object": "cell house halls and galleries",
+   "source": "https://abandonedphotos.com/abandoned-prisons/",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-rust": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:2016-05-01_15-00-52_JST_0232.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g22-ws-leblond": {
+   "object": "barracks shell and roof",
+   "source": "https://www.loc.gov/item/oh1728/",
+   "license": "unstated, reference use only"
+  },
+  "g23-ss-leblond": {
+   "object": "stone hall shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:DETAIL,_THIRD_FLOOR_STEEL_WINDOW_SASH._-_R._K._LeBlond_Machine_Tool_Company,_Front_Office_Block,_2980_Madison_Road,_Norwood,_Hamilton_County,_OH_HAER_OH-71-B-18.tif",
+   "license": "unstated, reference use only"
+  },
+  "g19-al-corner": {
+   "object": "concrete cell block wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Alcatraz_(14880073072).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-foot": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:I-Tr%C3%A4ger_feuerverzinkt_mit_H%C3%A4ngeloch.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

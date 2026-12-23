@@ -1,0 +1,641 @@
+{
+ "object": "Chain net guard fences along the cell tower",
+ "slug": "indoor-chain-fence",
+ "file": "none, no remake exists yet",
+ "original": {
+  "size_mm": [
+   29812,
+   10739,
+   7900
+  ],
+  "features": [
+   "tall chain net panels in front of the tier walkways, two floors high",
+   "curved runs made of flat bays",
+   "top net leaning out at 45 degrees",
+   "brown-grey round posts with dark square blocks at head and foot",
+   "straight and corner pieces with two to five level rails"
+  ],
+  "places": [
+   "9 kinds in sr2_intsrmisprison around the cell tower and halls"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake exists; net is a cut picture drawn twice, pipes have six sides, rails end inside posts, curved nets have no wire ends at their edges"
+  ],
+  "keep": [
+   "place, turn and outer size of every copy in the game"
+  ]
+ },
+ "counterpart": {
+  "variant": "US galvanized chain link of 4 inch posts and 2-3/8 inch rails, 2 inch net of 9 gauge wire, used indoors as fall guard",
+  "why": "The pipe sizes of the game mesh, 104, 60 and 40, fit 4, 2-3/8 and 1-5/8 inch fence pipe. The outdoor fence of group 4 already uses these parts; indoor runs add head and foot blocks and curved bays.",
+  "sources": [
+   "photos and drawing of chain link parts from group 4, looked at again",
+   "abandoned prison photo set: tier walkway with pipe rail",
+   "game meshes 425, 442, 307, 305"
+  ],
+  "period": {
+   "introduced": "by 1958",
+   "source": "https://patents.google.com/patent/US2836397/en (US patent 2836397, Chain link fencing, granted 1958-05-27)",
+   "note": "US Steel patent of 1958 shows the galvanized net, terminal post, tension band and rail end used here. The same fittings are still sold in this form."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "straight pair 425",
+   "mm": [
+    7126.0,
+    3295.0,
+    6942.0
+   ],
+   "note": "7126 long, 3295 between the outer sides, 6942 high",
+   "from": "game mesh"
+  },
+  {
+   "what": "corner 442",
+   "mm": [
+    7497.0,
+    2691.0,
+    3838.0
+   ],
+   "note": "7497 x 2691 x 3838",
+   "from": "game mesh"
+  },
+  {
+   "what": "post",
+   "mm": 101.6,
+   "from": "4 inch fence pipe; game mesh 104"
+  },
+  {
+   "what": "rail",
+   "mm": 60.3,
+   "from": "2-3/8 inch pipe; game mesh 60"
+  },
+  {
+   "what": "net side bar pipe",
+   "mm": 42.2,
+   "from": "1-5/8 inch pipe; game mesh 40"
+  },
+  {
+   "what": "rail heights of 442",
+   "mm": [
+    434.0,
+    2090.0,
+    3449.0
+   ],
+   "note": "434, 2090 and 3449, lower edges",
+   "from": "game mesh"
+  },
+  {
+   "what": "rail heights of 425",
+   "mm": [
+    307.0,
+    1963.0,
+    3377.0,
+    4826.0,
+    6407.0
+   ],
+   "note": "307, 1963, 3377, 4826 and 6407, lower edges",
+   "from": "game mesh"
+  },
+  {
+   "what": "net bay",
+   "mm": [
+    2450.0,
+    3098.0,
+    2.0,
+    3822.0
+   ],
+   "note": "about 2450 wide and 3098 high, two tiers from 2 and 3822",
+   "from": "game mesh 307"
+  },
+  {
+   "what": "leaning top net",
+   "mm": [
+    902.0,
+    45.0
+   ],
+   "note": "rises 902 at 45 degrees",
+   "from": "game mesh 307"
+  },
+  {
+   "what": "head and foot blocks",
+   "mm": [
+    199.0,
+    188.0,
+    259.0,
+    115.0,
+    442.0
+   ],
+   "note": "199 x 188, foot 259, head 115 high in 442",
+   "from": "game mesh"
+  },
+  {
+   "what": "net opening",
+   "mm": 50.8,
+   "from": "2 inch mesh, as in plan fence of group 4"
+  },
+  {
+   "what": "net wire",
+   "mm": 3.8,
+   "from": "9 gauge, as in plan fence of group 4"
+  }
+ ],
+ "views": {
+  "front": [
+   "g9-fence-draw",
+   "g9-tier-rail"
+  ],
+  "back": [
+   "g9-fence-braceband"
+  ],
+  "side": [
+   "g9-fence-arm"
+  ],
+  "top": [
+   "g9-fence-railend"
+  ],
+  "underside": [
+   "g9-fence-band",
+   "g9-fence-draw"
+  ]
+ },
+ "parts": [
+  {
+   "id": "posts",
+   "shape": "Round pipe posts 101.6 with 6 wall, from foot block to head block.",
+   "size_mm": [
+    101.6,
+    101.6,
+    3533
+   ],
+   "joins": "bolted into the blocks",
+   "photos": [
+    "g9-fence-railend",
+    "g9-fence-rust"
+   ],
+   "material": "Weathered fence zinc",
+   "details": [
+    "length per piece as the original",
+    "weld seam line on the back"
+   ]
+  },
+  {
+   "id": "blocks",
+   "shape": "Square cast blocks 199 x 188 with 6 edge radius and a round socket; foot 259 and head 115 high.",
+   "size_mm": [
+    199,
+    188,
+    259
+   ],
+   "joins": "fixed to floor and ceiling edge with two bolts",
+   "photos": [
+    "g9-fence-rust",
+    "g9-fence-draw"
+   ],
+   "material": "Dark cast post blocks",
+   "details": [
+    "collar 8 high round the pipe",
+    "no exact photo; form of the game kept"
+   ]
+  },
+  {
+   "id": "rails",
+   "shape": "Round pipe rails 60.3 across with 4 wall, closed by pressed steel cups at both ends.",
+   "size_mm": [
+    7158,
+    60.3,
+    60.3
+   ],
+   "joins": "cups bolted to post bands",
+   "photos": [
+    "g9-fence-railend",
+    "g9-fence-braceband"
+   ],
+   "material": "Weathered fence zinc",
+   "details": [
+    "sleeve joint every 6400",
+    "heights from the original"
+   ]
+  },
+  {
+   "id": "side-pipes",
+   "shape": "Upright round pipes 42.2 across with capped ends, standing at both edges of every net.",
+   "size_mm": [
+    42.2,
+    42.2,
+    3089
+   ],
+   "joins": "held by flat clamps 84 x 25 x 55 at each rail",
+   "photos": [
+    "g9-fence-draw"
+   ],
+   "material": "Weathered fence zinc",
+   "details": [
+    "24 deep flattened in the original, now round"
+   ]
+  },
+  {
+   "id": "net",
+   "shape": "Woven wire net 3.8 with 50.8 openings, twisted ends at the top edge.",
+   "size_mm": [
+    7071,
+    8,
+    3092
+   ],
+   "joins": "tied to rails, edges on tension bars",
+   "photos": [
+    "g9-fence-draw",
+    "g9-fence-rust"
+   ],
+   "material": "Net wire",
+   "details": [
+    "real wires within 1.5 m of the viewer, cut picture beyond",
+    "one bulge of 40 at chest height"
+   ]
+  },
+  {
+   "id": "curved-bays",
+   "shape": "Flat net bays of 2450 on the curve of the walkway, two tiers with thin angle frames 25.",
+   "size_mm": [
+    2458,
+    25,
+    3098
+   ],
+   "joins": "between the walkway edges, bay to bay with 4 gap",
+   "photos": [
+    "g9-tier-rail",
+    "g9-fence-arm"
+   ],
+   "material": "Net wire",
+   "details": [
+    "drawn once with both sides, not twice as in the original"
+   ]
+  },
+  {
+   "id": "leaning-top",
+   "shape": "Net bays 1275 along the slope, 45 degrees toward the open hall.",
+   "size_mm": [
+    2641,
+    902,
+    902
+   ],
+   "joins": "on sloped flat bar arms at each bay edge",
+   "photos": [
+    "g9-fence-arm"
+   ],
+   "material": "Net wire",
+   "details": [
+    "arms 40 x 8"
+   ]
+  },
+  {
+   "id": "bands-ties",
+   "shape": "Steel bands 22 wide round the posts and aluminum ties every 300 on the rails.",
+   "size_mm": [
+    118,
+    140,
+    22
+   ],
+   "joins": "carriage bolt with nut",
+   "photos": [
+    "g9-fence-band",
+    "g9-fence-braceband"
+   ],
+   "material": "Zinc clamps and ties",
+   "details": [
+    "three ties missing per run"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "band-bolts",
+   "type": "carriage bolt with nut",
+   "head": "dome 16 across",
+   "drive": "none",
+   "finish": "zinc with rust",
+   "size_mm": [
+    16,
+    30,
+    16
+   ],
+   "count": 24,
+   "where": "one in each band and rail cup",
+   "photos": [
+    "g9-fence-band",
+    "g9-fence-railend"
+   ]
+  },
+  {
+   "id": "block-bolts",
+   "type": "hexagon bolt",
+   "head": "19 across",
+   "drive": "hexagon",
+   "finish": "rusty",
+   "size_mm": [
+    19,
+    19,
+    10
+   ],
+   "count": 16,
+   "where": "two on each head and foot block",
+   "photos": [
+    "g9-fence-rust"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Weathered fence zinc",
+   "scan": [
+    "Metal040",
+    "Metal053C",
+    "Rust005",
+    "SurfaceImperfections010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.33,
+    0.32,
+    0.3
+   ],
+   "roughness": [
+    0.5,
+    0.78
+   ],
+   "wear": [
+    {
+     "what": "rust breaking through",
+     "where": "rail ends and band seats",
+     "how": "brown patches 10 to 60 mm"
+    },
+    {
+     "what": "white bloom",
+     "where": "upper rails",
+     "how": "chalky spots"
+    },
+    {
+     "what": "hand polish",
+     "where": "rail at 1000 to 1200 mm",
+     "how": "smooth and darker"
+    },
+    {
+     "what": "scrapes",
+     "where": "posts at trolley height",
+     "how": "bright lines"
+    }
+   ],
+   "uv": "pipes unrolled as strips at 1.2 px per mm, three rust versions"
+  },
+  {
+   "name": "Net wire",
+   "scan": [
+    "Metal039",
+    "Rust005",
+    "SurfaceImperfections016"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.32,
+    0.32,
+    0.31
+   ],
+   "roughness": [
+    0.45,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "lower three rows and at ties",
+     "how": "brown"
+    },
+    {
+     "what": "polish",
+     "where": "leaned zone",
+     "how": "bright on the crossings"
+    },
+    {
+     "what": "dirt knots",
+     "where": "crossings",
+     "how": "dark"
+    }
+   ],
+   "uv": "one net tile of 203 x 203 mm with cut picture at 5 px per mm"
+  },
+  {
+   "name": "Dark cast post blocks",
+   "scan": [
+    "Metal041A",
+    "Rust006",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.075,
+    0.07,
+    0.062
+   ],
+   "roughness": [
+    0.55,
+    0.82
+   ],
+   "wear": [
+    {
+     "what": "red rust",
+     "where": "lower half and one side",
+     "how": "patches as in the original"
+    },
+    {
+     "what": "dirt",
+     "where": "floor line",
+     "how": "grey crust"
+    },
+    {
+     "what": "paint rests",
+     "where": "upper edge",
+     "how": "black flakes"
+    }
+   ],
+   "uv": "head and foot block share one island at 2 px per mm"
+  },
+  {
+   "name": "Zinc clamps and ties",
+   "scan": [
+    "Metal049B",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.42,
+    0.42,
+    0.41
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "bolt ends",
+     "how": "brown"
+    },
+    {
+     "what": "scratches",
+     "where": "outer faces",
+     "how": "fine"
+    },
+    {
+     "what": "grime",
+     "where": "inner edge",
+     "how": "dark"
+    }
+   ],
+   "uv": "one island at 4 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Weathered fence zinc",
+   "Net wire",
+   "Dark cast post blocks",
+   "Zinc clamps and ties"
+  ],
+  "labels and print": {
+   "absent": "no signs on the original fence"
+  },
+  "seams and panel gaps": [
+   "rails"
+  ],
+  "vents and grilles": {
+   "absent": "the net itself is open"
+  },
+  "hinges and latches": {
+   "absent": "fixed runs without a gate"
+  },
+  "feet and casters": [
+   "blocks"
+  ],
+  "cables and strain relief": {
+   "absent": "no wiring"
+  },
+  "welds": [
+   "blocks"
+  ],
+  "screens and lights": {
+   "absent": "no lamp or screen here"
+  },
+  "back": [
+   "net",
+   "bands-ties"
+  ],
+  "underside": [
+   "blocks"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 14000,
+   "keeps": "largest run: round pipes with 12 sides, bands, real wire only near the viewer"
+  },
+  {
+   "triangles": 5200,
+   "keeps": "pipes with 8 sides, net as cut picture"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "pipes with 6 sides, no bands"
+  },
+  {
+   "triangles": 260,
+   "keeps": "pipes with 4 sides, net sheets"
+  }
+ ],
+ "steps": [
+  "Take post, rail, cup, band and net tile from the outdoor fence of group 4.",
+  "Measure each of the nine originals and list posts, rails and bays.",
+  "Build head and foot block with sockets.",
+  "Assemble 442 first, then 425 with five rails.",
+  "Build one curved net bay with angle frame and set it along the paths of 307, 305, 306, 308, 1460 and 1463.",
+  "Add leaning top bays with arms.",
+  "Keep one net sheet with two visible sides so that nothing flickers.",
+  "Paint rust at bands, foot blocks and lower rows; polish the leaned zone.",
+  "Test the net picture at 2, 5 and 15 m for shimmer."
+ ],
+ "proof": [
+  "442 beside the original",
+  "425 from the walkway",
+  "Curved run with leaning top",
+  "Post head and foot at 500 mm",
+  "Net edge with side pipe and band",
+  "Net at 5 and 15 m",
+  "Whole tower view"
+ ],
+ "reuse": [
+  "4-building/fence: posts, rails, cups, bands, net tile, zinc material",
+  "lamp b502 of this family belongs to the lamp plans"
+ ],
+ "decisions": [
+  {
+   "question": "Net opening of the game or real size?",
+   "chosen": "Real 50.8 mm",
+   "why": "The game picture shows about 100 mm because of its few pixels; the fence of group 4 also uses the real size."
+  },
+  {
+   "question": "Curved nets bent or flat?",
+   "chosen": "Flat bays along the curve",
+   "why": "The original is made of flat bays about 2450 wide."
+  },
+  {
+   "question": "Concrete or metal blocks?",
+   "chosen": "Dark cast metal",
+   "why": "The original picture is a stained metal block and sits at the ceiling too."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g9-fence-draw": {
+   "object": "indoor chain fence",
+   "source": "https://www.hooverfence.com/chain-link-fence-schematics",
+   "license": "unstated, reference use only"
+  },
+  "g9-tier-rail": {
+   "object": "indoor chain fence",
+   "source": "https://fran-sacchetta-wbdp.squarespace.com/blog/2023/2/3/exploring-abandoned-prison-with-power",
+   "license": "unstated, reference use only"
+  },
+  "g9-fence-braceband": {
+   "object": "indoor chain fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/brace-band.html",
+   "license": "unstated, reference use only"
+  },
+  "g9-fence-arm": {
+   "object": "indoor chain fence",
+   "source": "https://storage.googleapis.com/dcwqkizadjgsie/t-post-barbed-wire-arm.html",
+   "license": "unstated, reference use only"
+  },
+  "g9-fence-railend": {
+   "object": "indoor chain fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/rail-end.html",
+   "license": "unstated, reference use only"
+  },
+  "g9-fence-band": {
+   "object": "indoor chain fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/brace-band.html",
+   "license": "unstated, reference use only"
+  },
+  "g9-fence-rust": {
+   "object": "indoor chain fence",
+   "source": "https://www.alamy.com/close-up-on-a-rusty-metal-pole-rusty-steel-mesh-chain-linkan-old-fence-image396698463.html",
+   "license": "unstated, reference use only"
+  }
+ }
+}

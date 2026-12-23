@@ -1,0 +1,574 @@
+{
+ "object": "Glass railing with thin square steel posts and edge beam",
+ "slug": "glass-railing",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   3200,
+   1500,
+   150
+  ],
+  "features": [
+   "clear blue-grey panes 3060 long and 1150 high, 18 thick, with free top edge standing above the rail",
+   "thin flat hand rail bar 42 by 30 on the outer side, 150 below the glass top",
+   "square posts 30 by 42 that run down past the floor edge",
+   "grey edge beam 195 high and 80 deep along the slab",
+   "two short flat clamps 145 long hold each pane to the rail",
+   "game colors, 0 to 255 on screen: refGenericInside: glass, bb-glass3_s | TT_Metal02D_me: tint.py 155,156,155 (seen on the faces with its layers 131,131,130) | refGenericInside: glass, bb-glass3_s | TT_Metal02D_me: tint.py 155,156,155 (seen on the faces with its layers 132,132,131)"
+  ],
+  "places": [
+   "about 125 pane objects and the rail run B1392 plus A204 on all stair and hall edges of mezzanine and upper floor of the two police areas; every object number stands in list.md"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Fascia mounted square bar guard with clamped 18 mm glass, shop made, 1970s to 1990s",
+  "why": "the guard sheets that were read fix glass with clamps to posts in front of the slab edge; the original draws the same order: edge beam, post, thin rail, free glass",
+  "sources": [
+   "CRL post railing manual: clamp glass 12 and 14 mm, post spacing up to 48 or 60 in (read)",
+   "HABS CA-2923 stair sheet (seen)",
+   "VA stair guard detail SD055100-01, dated 03/01/23 (drawing seen)"
+  ],
+  "period": {
+   "introduced": "before 2008",
+   "source": "original game mesh of 2008; the CRL manual was read but its print year was not noted",
+   "note": "square bar guards with clamped glass; no exact first year was found, bolts, flat bars and flat clamps are older stock parts"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Pane (3060 x 1150 x 18)",
+   "mm": [
+    3060,
+    1150,
+    18
+   ],
+   "from": "original A205"
+  },
+  {
+   "what": "Post (30 x 42 x 1480)",
+   "mm": [
+    30,
+    42,
+    1480
+   ],
+   "from": "original A204"
+  },
+  {
+   "what": "Hand rail bar (30 x 42)",
+   "mm": [
+    30,
+    42
+   ],
+   "from": "original A204"
+  },
+  {
+   "what": "Edge beam (195 x 80)",
+   "mm": [
+    195,
+    80
+   ],
+   "from": "original A204"
+  },
+  {
+   "what": "Clamp (145 x 45 x 19)",
+   "mm": [
+    145,
+    45,
+    19
+   ],
+   "from": "original A204"
+  },
+  {
+   "what": "Pane gap",
+   "mm": 140,
+   "from": "original: bay 3200 less pane 3060"
+  },
+  {
+   "what": "Glass top above floor",
+   "mm": 1250,
+   "from": "original: y 1.59 + 1.15 over 1.49"
+  },
+  {
+   "what": "Rail top above floor",
+   "mm": 1110,
+   "from": "original: y 2.60 over 1.49"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-gr-whole",
+   "g35-gs-stair"
+  ],
+  "back": [
+   "g36-gr-post",
+   "g37-gr-rail"
+  ],
+  "side": [
+   "g37-gr-fascia",
+   "g35-gs-pin"
+  ],
+  "top": [
+   "g37-gr-rail"
+  ],
+  "underside": [
+   "g37-gr-fascia",
+   "g37-gr-saddle"
+  ]
+ },
+ "parts": [
+  {
+   "id": "edge-beam",
+   "shape": "Closed flat box 195 high and 80 deep in front of the slab, ends butted with a 2 gap, edges radius 3",
+   "size_mm": [
+    3200,
+    195,
+    80
+   ],
+   "joins": "bolted to the slab channel from inside, joints at every second post",
+   "photos": [
+    "g37-gr-fascia",
+    "g37-pk-stairdet"
+   ],
+   "material": "Dull grey steel",
+   "details": [
+    "dust on top",
+    "shoe polish on the edge",
+    "paint drip",
+    "joint step"
+   ]
+  },
+  {
+   "id": "posts",
+   "shape": "Flat square bars 30 by 42 standing in front of the beam, lower end 200 under the floor, cap ground round by 2; one per bay plus one at each corner",
+   "size_mm": [
+    30,
+    1480,
+    42
+   ],
+   "joins": "two bolts through the edge beam with 6 spacer",
+   "photos": [
+    "g37-gr-posts",
+    "g37-gr-fascia"
+   ],
+   "material": "Dull grey steel",
+   "details": [
+    "bright wear at 1000",
+    "ring of dirt behind the spacer",
+    "one post bent by 5"
+   ]
+  },
+  {
+   "id": "hand-rail",
+   "shape": "Flat bar 42 high and 30 deep with rounded edges radius 4, mitred and ground at corners",
+   "size_mm": [
+    3200,
+    42,
+    30
+   ],
+   "joins": "countersunk screw from the post top",
+   "photos": [
+    "g37-gr-rail",
+    "g36-gr-post"
+   ],
+   "material": "Dull grey steel",
+   "details": [
+    "hand polish along the upper edge",
+    "weld grind marks at corners",
+    "ring scratches"
+   ]
+  },
+  {
+   "id": "clamps",
+   "shape": "Flat U shaped clips 145 long and 45 high with a black rubber lining, two per pane",
+   "size_mm": [
+    145,
+    45,
+    19
+   ],
+   "joins": "two screws each into the rail",
+   "photos": [
+    "g37-gr-clamp",
+    "g37-gr-whole"
+   ],
+   "material": "Dull grey steel",
+   "details": [
+    "rubber squeezed out 1",
+    "one screw with a torn slot"
+   ]
+  },
+  {
+   "id": "pane",
+   "shape": "One flat clear pane with ground edges, 1 bevel, corner radius 8",
+   "size_mm": [
+    3060,
+    1150,
+    18
+   ],
+   "joins": "stands on two hidden ledges at the edge beam, clipped to the rail",
+   "photos": [
+    "g37-gr-whole",
+    "g35-gs-pin"
+   ],
+   "material": "Blue-grey tinted glass",
+   "details": [
+    "finger and forehead prints",
+    "bag scratches at 300",
+    "dry cleaner streaks",
+    "green edge"
+   ]
+  },
+  {
+   "id": "ledges",
+   "shape": "Small angles 60 by 40 by 5 behind the beam top with a rubber pad, under each pane end",
+   "size_mm": [
+    60,
+    40,
+    40
+   ],
+   "joins": "welded to the edge beam",
+   "photos": [
+    "g37-gr-saddle",
+    "g37-gr-base"
+   ],
+   "material": "Dull grey steel",
+   "details": [
+    "dust nest and lost paper clips"
+   ]
+  },
+  {
+   "id": "stair-rail-pieces",
+   "shape": "Sloped rail lengths beside the hall flights with the same bars, mitred at slope changes",
+   "size_mm": [
+    10920,
+    4210,
+    950
+   ],
+   "joins": "same bolts, ends plugged",
+   "photos": [
+    "g36-gr-stair",
+    "g36-gr-stair2"
+   ],
+   "material": "Dull grey steel",
+   "details": [
+    "mitre ground flat",
+    "hand wear stronger than on the level rail"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "post-bolt",
+   "type": "round head bolt",
+   "head": "dome",
+   "drive": "none",
+   "finish": "dull grey",
+   "size_mm": [
+    20,
+    10
+   ],
+   "count": 2,
+   "where": "per post through the edge beam",
+   "photos": [
+    "g37-gr-fascia"
+   ]
+  },
+  {
+   "id": "clamp-screw",
+   "type": "countersunk screw",
+   "head": "flat",
+   "drive": "slotted",
+   "finish": "dull steel",
+   "size_mm": [
+    8,
+    0
+   ],
+   "count": 4,
+   "where": "two per clamp, per bay",
+   "photos": [
+    "g37-gr-clamp"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dull grey steel",
+   "scan": [
+    "Metal048C",
+    "Metal049B",
+    "Scratches002",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    131,
+    131,
+    130
+   ],
+   "roughness": [
+    0.34,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "finger polish",
+     "where": "900 to 1400",
+     "how": "smoother, darker with prints"
+    },
+    {
+     "what": "scratches",
+     "where": "lowest 600 and round the locks",
+     "how": "fine bright lines in all directions"
+    },
+    {
+     "what": "brown corners",
+     "where": "welded corners and floor ends",
+     "how": "thin rust film 10 to 40 wide"
+    },
+    {
+     "what": "run marks",
+     "where": "below level bars",
+     "how": "thin pale streaks from cleaning"
+    },
+    {
+     "what": "hand polish",
+     "where": "upper face of the rail",
+     "how": "smoother brighter strip with grease shade beside it"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m, brushed direction along the bar; second UV set for grime as in genGrdGrime01"
+  },
+  {
+   "name": "Blue-grey tinted glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "Fingerprints002",
+    "Fingerprints008"
+   ],
+   "finish": "clear",
+   "rgb": [
+    38,
+    46,
+    55
+   ],
+   "roughness": [
+    0.03,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "hand prints",
+     "where": "900 to 1600 at doors and rails",
+     "how": "grease prints and wiped arcs"
+    },
+    {
+     "what": "dust edge",
+     "where": "lower 40 and corners",
+     "how": "grey film with a scalloped edge from cleaning"
+    },
+    {
+     "what": "dry runs",
+     "where": "from the upper frame",
+     "how": "thin pale drops 100 to 400 long"
+    },
+    {
+     "what": "small scratches",
+     "where": "lower half",
+     "how": "fine curved lines, seen only in the light"
+    }
+   ],
+   "uv": "512 px per m, every pane takes its own part of a 4096 dirt sheet; glass 6 thick with green-black edge where an edge is free"
+  },
+  {
+   "name": "Black rubber pads",
+   "scan": [
+    "Rubber004",
+    "Scratches003",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    18,
+    17,
+    17
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "mop haze",
+     "where": "whole face",
+     "how": "grey dried film with level strokes"
+    },
+    {
+     "what": "scuffs",
+     "where": "outer corners",
+     "how": "pale grey rubbed patches"
+    },
+    {
+     "what": "loose ends",
+     "where": "one or two joints",
+     "how": "end stands off 2 to 5 with old brown glue"
+    }
+   ],
+   "uv": "1024 px per m strip, joints every 1220"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dull grey steel",
+   "Blue-grey tinted glass",
+   "Black rubber pads"
+  ],
+  "labels and print": {
+   "absent": "no words on it"
+  },
+  "seams and panel gaps": [
+   "edge-beam",
+   "pane",
+   "hand-rail"
+  ],
+  "vents and grilles": {
+   "absent": "open gap 90 between beam and glass foot"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": [
+   "ledges",
+   "posts"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": [
+   "hand-rail",
+   "ledges"
+  ],
+  "screens and lights": {
+   "absent": "no lamp in the railing"
+  },
+  "back": [
+   "edge-beam",
+   "posts"
+  ],
+  "underside": [
+   "ledges",
+   "edge-beam"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 880,
+   "keeps": "rounded bars, clamps with rubber, bolts, glass bevel, for one bay"
+  },
+  {
+   "triangles": 360,
+   "keeps": "one bevel per bar, clamps as boxes"
+  },
+  {
+   "triangles": 130,
+   "keeps": "plain bars and one pane"
+  },
+  {
+   "triangles": 30,
+   "keeps": "two flat strips and one glass plane"
+  }
+ ],
+ "steps": [
+  "Measure one bay A204 with A205 and build post, beam, rail, clamps and pane.",
+  "Make bays of the other original lengths by moving the ends, never by stretching clamps or bolts.",
+  "Make corner bays with mitred rail and sloped bays for the stairs.",
+  "Place bays along B1392 in both areas and keep each pane once where the areas double it.",
+  "Give the panes eight dirt pictures and turn them so neighbours differ.",
+  "Check height and position against the original and the slab edges of the shell families."
+ ],
+ "proof": [
+  "One bay from inside and outside beside the original.",
+  "Clamp with rubber and screws close.",
+  "Post foot at the edge beam from below.",
+  "Corner with mitred rail.",
+  "Long run in the upper hall with different dirt on each pane."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Group 36 glass-railings not reused",
+   "chosen": "own plan is needed",
+   "why": "the courthouse railing has fan shaped braces and a wood rail, a different mesh"
+  },
+  {
+   "question": "Glass top edge without cap",
+   "chosen": "kept 150 above the rail",
+   "why": "the original pane stands higher than the bar"
+  }
+ ],
+ "open": [],
+ "repeats": "about 125 bays of eleven lengths",
+ "max_distance_to_old_surface_mm": 5,
+ "openings": [],
+ "photo_sources": {
+  "g37-gr-whole": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g36-gr-post": {
+   "object": "glass railings",
+   "source": "https://www.viewrail.com/glass-railing/posts/",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-rail": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 4)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-fascia": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 10)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-saddle": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 12)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-posts": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 2)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-clamp": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 14)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-base": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 9)",
+   "license": "unstated, reference use only"
+  },
+  "g36-gr-stair": {
+   "object": "glass railings",
+   "source": "https://www.viewrail.com/glass-railing/posts/",
+   "license": "unstated, reference use only"
+  },
+  "g36-gr-stair2": {
+   "object": "glass railings",
+   "source": "https://www.viewrail.com/glass-railing/posts/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

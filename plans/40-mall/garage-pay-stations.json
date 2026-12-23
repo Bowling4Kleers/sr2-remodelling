@@ -1,0 +1,980 @@
+{
+ "object": "Pair of garage pay stations hung on yellow pipes",
+ "slug": "garage-pay-stations",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   200,
+   3085,
+   1970
+  ],
+  "features": [
+   "two boxes 500 wide, 750 high and 200 deep, 1470 apart, slanted top",
+   "blue-grey painted cabinet front with a dark window strip above, lit red OUT OF SERVICE, white slot plates with arrows, a large blue field with a white arrow to the right, a red round push button, round button and key lock, small speaker slots, two small white labels",
+   "labels read PUSH BUTTON TO START and a second small line",
+   "each box hangs on a yellow pipe 54 across that goes up 2360 to the ceiling, one level yellow pipe joins both (tint.py pipes RGB 241,185,44)",
+   "the orange and yellow fields on the backs are only a texture bleed of the 2008 mesh"
+  ],
+  "places": [
+   "sr2_ug_chunk158_mall_int B214, 8 pairs: x -200.7, z -1497.4 and -1486.7 on the four garage levels"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Pay-on-foot ticket machine heads of the late 1990s in a blue-grey steel cabinet, pipe hung",
+  "why": "the front follows the original picture field by field; the way slots, chute, lock and printer sit in a machine of that age is shown by the patent of 1998 to 2003",
+  "sources": [
+   "US 6,505,774 (priority 1998, published 14 January 2003), opened: pay station with ticket chute, door, locks and printer",
+   "US 3,775,593 (27 November 1973), opened: parking fee system with ticket",
+   "Commons photos g40-pm-parkeon, g40-pm-whole, g40-pm-hels, g40-pm-brok, g40-pm-paypark, g40-pm-back",
+   "F26_PayMachine_me.tga in the SR2 install (seen)"
+  ],
+  "period": {
+   "introduced": 1998,
+   "source": "US 6,505,774, priority 1998, published 14 January 2003, opened as a PDF",
+   "note": "paying for parking at a machine with a ticket is older: US 3,775,593 of 27 November 1973"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Box (200 x 750 x 500)",
+   "mm": [
+    200,
+    750,
+    500
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Distance of the boxes",
+   "mm": 1470,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Pipe (54 round, 2360 high)",
+   "mm": [
+    54,
+    2360
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Cross pipe (54 round, 1670 long)",
+   "mm": [
+    54,
+    1670
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Screen (124 x 210)",
+   "mm": [
+    124,
+    210
+   ],
+   "from": "read from the texture at 500 mm width"
+  },
+  {
+   "what": "Push button (30 round)",
+   "mm": [
+    30
+   ],
+   "from": "read from the texture"
+  },
+  {
+   "what": "Door gap",
+   "mm": 2,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g40-pm-parkeon",
+   "g40-pm-pat1"
+  ],
+  "back": [
+   "g40-pm-back"
+  ],
+  "side": [
+   "g40-pm-hels",
+   "g40-pm-pat3"
+  ],
+  "top": [
+   "g40-pm-pat3"
+  ],
+  "underside": {
+   "none": "No photo of this underside was found; the lower plate is described from the patent drawing",
+   "tried": [
+    "library search underside",
+    "Wikimedia Commons categories named in the sources"
+   ],
+   "instead": "plain folded sheet with four screws, a cable gland and drain slots as the patent section g40-pm-pat3 suggests"
+  }
+ },
+ "parts": [
+  {
+   "id": "cabinet",
+   "shape": "Folded steel box 2 thick with a roof slanted toward the front by 15 degrees, corners radius 6, plain blue-grey sides and rear sheet in one colour",
+   "size_mm": [
+    200,
+    750,
+    500
+   ],
+   "joins": "rear clamps on the pipe",
+   "photos": [
+    "g40-pm-hels",
+    "g40-pm-back"
+   ],
+   "material": "Blue-grey cabinet paint",
+   "details": [
+    "scraped corners",
+    "sticker rests",
+    "key scratches"
+   ]
+  },
+  {
+   "id": "door",
+   "shape": "Front door sheet 2 thick with a 2 gap all round, hidden hinge on the left, lock cylinder on the right, rubber seal behind",
+   "size_mm": [
+    4,
+    720,
+    470
+   ],
+   "joins": "hinged in the cabinet",
+   "photos": [
+    "g40-pm-pat2",
+    "g40-pm-parkeon"
+   ],
+   "material": "Blue-grey cabinet paint",
+   "details": [
+    "dirty finger zone round the slots",
+    "pry dents beside the lock"
+   ]
+  },
+  {
+   "id": "display-window",
+   "shape": "Dark clear window 210 by 95 set 3 deep, behind it a red LED text field",
+   "size_mm": [
+    210,
+    95,
+    6
+   ],
+   "joins": "clamped in the door with a black seal",
+   "photos": [
+    "g6-sv-display",
+    "g40-pm-brok"
+   ],
+   "material": "Dark window",
+   "details": [
+    "scratched field",
+    "dust edge"
+   ]
+  },
+  {
+   "id": "ticket-plate",
+   "shape": "White plate with a level ticket slot 86 by 4 with funnel edges and a raised arrow above, left of the window",
+   "size_mm": [
+    100,
+    60,
+    10
+   ],
+   "joins": "two screws from inside",
+   "photos": [
+    "g40-pm-pat3",
+    "g40-pm-parkeon"
+   ],
+   "material": "White plastic trim",
+   "details": [
+    "edges yellowed",
+    "paper dust in the slot"
+   ]
+  },
+  {
+   "id": "bill-slot",
+   "shape": "Bill mouth 72 by 5 with rounded guide lips and green point lamps under a smoked strip",
+   "size_mm": [
+    110,
+    80,
+    25
+   ],
+   "joins": "screwed in the door",
+   "photos": [
+    "g6-sv-billface",
+    "g6-sv-bill"
+   ],
+   "material": "Black plastic trim",
+   "details": [
+    "worn lips",
+    "grime in the corners"
+   ]
+  },
+  {
+   "id": "screen",
+   "shape": "Large blue screen 124 by 210 in a black frame 8 wide, white arrow to the right on its upper part",
+   "size_mm": [
+    124,
+    210,
+    12
+   ],
+   "joins": "set 6 deep behind clear cover",
+   "photos": [
+    "g40-pm-brok",
+    "g36-at-panel"
+   ],
+   "material": "Blue screen glass",
+   "details": [
+    "finger prints",
+    "scratch cross",
+    "faint darker lower rim"
+   ]
+  },
+  {
+   "id": "buttons",
+   "shape": "Red push button 30 across with a steel ring, two white round buttons 24 across, all standing 6 above their rings",
+   "size_mm": [
+    40,
+    40,
+    20
+   ],
+   "joins": "nuts behind the door",
+   "photos": [
+    "g37-el-entr",
+    "g1-disp-alarm"
+   ],
+   "material": "Red button plastic",
+   "details": [
+    "symbol half rubbed away",
+    "dirt ring"
+   ]
+  },
+  {
+   "id": "speaker-slots",
+   "shape": "Three rows of six upright slots 3 by 14 with rounded ends, cloth behind, and a card slot plate below",
+   "size_mm": [
+    70,
+    80,
+    4
+   ],
+   "joins": "cut into the door",
+   "photos": [
+    "g34-ic-ir151",
+    "g34-ic-hss400"
+   ],
+   "material": "Blue-grey cabinet paint",
+   "details": [
+    "dust in the slots",
+    "one label edge over them"
+   ]
+  },
+  {
+   "id": "take-out-bowl",
+   "shape": "Black bowl for change and receipt with a swinging clear flap on the lower left",
+   "size_mm": [
+    95,
+    110,
+    55
+   ],
+   "joins": "screwed from inside",
+   "photos": [
+    "g40-pm-parkeon"
+   ],
+   "material": "Black plastic trim",
+   "details": [
+    "scratched flap",
+    "a crumpled receipt inside"
+   ]
+  },
+  {
+   "id": "pipes",
+   "shape": "Two upright pipes and one level pipe 54 across with cast tee fittings, end plugs and ceiling flanges",
+   "size_mm": [
+    54,
+    2360,
+    1670
+   ],
+   "joins": "threaded in fittings, flanges with four screws",
+   "photos": [
+    "g18-cp-bends",
+    "g10-ph-strut",
+    "g40-fn-motor"
+   ],
+   "material": "Yellow pipe paint",
+   "details": [
+    "bare spots at hand height",
+    "tape rests",
+    "drips dried in the paint"
+   ]
+  },
+  {
+   "id": "rear-clamps",
+   "shape": "Two pipe clamps per box with flat back plate and a cable gland where the supply leaves the pipe",
+   "size_mm": [
+    120,
+    60,
+    70
+   ],
+   "joins": "four bolts through the rear sheet",
+   "photos": [
+    "g18-cp-clamp",
+    "g10-ph-bracket"
+   ],
+   "material": "Zinc plated steel",
+   "details": [
+    "rust at the bolt heads",
+    "grey sealant"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "door-lock",
+   "type": "round tamper lock cylinder",
+   "head": "flat",
+   "drive": "tubular key",
+   "finish": "steel",
+   "size_mm": [
+    19,
+    4
+   ],
+   "count": 2,
+   "where": "right door edge",
+   "photos": [
+    "g6-sv-lock"
+   ]
+  },
+  {
+   "id": "clamp-bolt",
+   "type": "hex bolt",
+   "head": "hex",
+   "drive": "hex 13",
+   "finish": "zinc",
+   "size_mm": [
+    13,
+    6
+   ],
+   "count": 16,
+   "where": "rear clamps",
+   "photos": [
+    "g18-cp-clamp"
+   ]
+  },
+  {
+   "id": "flange-screw",
+   "type": "pan head screw",
+   "head": "pan",
+   "drive": "cross slot",
+   "finish": "zinc",
+   "size_mm": [
+    10,
+    4
+   ],
+   "count": 8,
+   "where": "ceiling flanges",
+   "photos": [
+    "g10-ph-bolt"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "door",
+   "travel": "opens 0 to 110 degrees with a key",
+   "gap_mm": 2
+  },
+  {
+   "part": "buttons",
+   "travel": "press 3",
+   "gap_mm": 0.5
+  },
+  {
+   "part": "take-out-bowl",
+   "travel": "flap swings 0 to 60 degrees inward",
+   "gap_mm": 1
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "display-window",
+   "color": "red RGB 255,48,40",
+   "where": "OUT OF SERVICE in one line, steady"
+  },
+  {
+   "part": "screen",
+   "color": "blue RGB 30,92,170 with white arrow",
+   "where": "whole screen, steady"
+  }
+ ],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "service",
+   "text": "OUT OF SERVICE",
+   "symbol": "",
+   "source": "original texture F26_PayMachine_me",
+   "size_mm": [
+    90,
+    10
+   ],
+   "place": "right side of the dark window",
+   "sits": "lit letters behind the window",
+   "brand": "no brand",
+   "brand_file": "original texture",
+   "brand_texture": "F26_PayMachine_me"
+  },
+  {
+   "id": "start",
+   "text": "PUSH BUTTON TO START",
+   "symbol": "",
+   "source": "original texture F26_PayMachine_me",
+   "size_mm": [
+    90,
+    50
+   ],
+   "place": "white label right of the red button",
+   "sits": "flat sticker 0.2 high with rounded corners",
+   "brand": "no brand",
+   "brand_file": "original texture",
+   "brand_texture": "F26_PayMachine_me"
+  },
+  {
+   "id": "arrow",
+   "text": "",
+   "symbol": "white arrow to the right",
+   "source": "original texture F26_PayMachine_me",
+   "size_mm": [
+    95,
+    25
+   ],
+   "place": "upper part of the blue screen",
+   "sits": "lit picture",
+   "brand": "no brand",
+   "brand_file": "original texture",
+   "brand_texture": "F26_PayMachine_me"
+  },
+  {
+   "id": "maker",
+   "text": "ULTOR PARKING",
+   "symbol": "",
+   "source": "brand rule: ULTOR where the game names no maker",
+   "size_mm": [
+    60,
+    12
+   ],
+   "place": "below the screen",
+   "sits": "printed plate with two rivets",
+   "brand": "ULTOR",
+   "brand_file": "cut/ultor-security.png",
+   "brand_texture": "brand texture from library.py brand ULTOR"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Blue-grey cabinet paint",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal012",
+    "Scratches003",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.404,
+    0.478,
+    0.588
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Yellow pipe paint",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal012",
+    "Scratches003",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.945,
+    0.725,
+    0.173
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Dark window",
+   "scan": [
+    "SurfaceImperfections003",
+    "Scratches005"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.1,
+    0.12,
+    0.15
+   ],
+   "roughness": [
+    0.06,
+    0.25
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "middle",
+     "how": "fine crossing lines"
+    },
+    {
+     "what": "prints",
+     "where": "lower edge",
+     "how": "grease"
+    },
+    {
+     "what": "dust",
+     "where": "upper edge",
+     "how": "grey"
+    }
+   ],
+   "uv": "own 512 by 256 part on the front sheet"
+  },
+  {
+   "name": "White plastic trim",
+   "scan": [
+    "Plastic012A",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.839,
+    0.839,
+    0.816
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "edges",
+     "how": "cream"
+    },
+    {
+     "what": "grime",
+     "where": "screw holes",
+     "how": "brown"
+    },
+    {
+     "what": "scratches",
+     "where": "round the slot",
+     "how": "grey lines"
+    }
+   ],
+   "uv": "small parts on one 1024 trim sheet"
+  },
+  {
+   "name": "Black plastic trim",
+   "scan": [
+    "Plastic004",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.06,
+    0.06,
+    0.065
+   ],
+   "roughness": [
+    0.45,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "grey rub",
+     "where": "lips",
+     "how": "matt pale"
+    },
+    {
+     "what": "dust",
+     "where": "inner corners",
+     "how": "grey"
+    },
+    {
+     "what": "scratches",
+     "where": "face",
+     "how": "fine"
+    }
+   ],
+   "uv": "same 1024 trim sheet"
+  },
+  {
+   "name": "Blue screen glass",
+   "scan": [
+    "Fingerprints008",
+    "SurfaceImperfections003"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.118,
+    0.361,
+    0.667
+   ],
+   "roughness": [
+    0.08,
+    0.3
+   ],
+   "wear": [
+    {
+     "what": "prints",
+     "where": "middle",
+     "how": "grease dots"
+    },
+    {
+     "what": "scratches",
+     "where": "arrow zone",
+     "how": "two crossing lines"
+    },
+    {
+     "what": "dark rim",
+     "where": "lower edge",
+     "how": "weaker light"
+    }
+   ],
+   "uv": "own 512 by 896 part with glow map"
+  },
+  {
+   "name": "Red button plastic",
+   "scan": [
+    "Plastic010",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.769,
+    0.157,
+    0.141
+   ],
+   "roughness": [
+    0.25,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "polish",
+     "where": "top",
+     "how": "glossy worn"
+    },
+    {
+     "what": "dirt",
+     "where": "edge",
+     "how": "black line"
+    },
+    {
+     "what": "scratches",
+     "where": "top",
+     "how": "fine"
+    }
+   ],
+   "uv": "small round parts on the 1024 trim sheet of the machine"
+  },
+  {
+   "name": "Zinc plated steel",
+   "scan": [
+    "Metal049B",
+    "Metal041A",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.52,
+    0.51,
+    0.48
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dull bloom",
+     "where": "flat faces",
+     "how": "chalky grey film"
+    },
+    {
+     "what": "brown rust",
+     "where": "slots and edges",
+     "how": "orange-brown points"
+    },
+    {
+     "what": "driver marks",
+     "where": "slots",
+     "how": "bright burrs"
+    }
+   ],
+   "uv": "one 512 sheet for all small steel parts, 2048 px per m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Blue-grey cabinet paint",
+   "Yellow pipe paint"
+  ],
+  "labels and print": [
+   "door",
+   "ticket-plate"
+  ],
+  "seams and panel gaps": [
+   "door",
+   "cabinet"
+  ],
+  "vents and grilles": [
+   "speaker-slots"
+  ],
+  "hinges and latches": [
+   "door"
+  ],
+  "feet and casters": {
+   "absent": "hangs on pipes, nothing stands on the floor"
+  },
+  "cables and strain relief": [
+   "rear-clamps",
+   "pipes"
+  ],
+  "welds": [
+   "cabinet"
+  ],
+  "screens and lights": [
+   "display-window",
+   "screen"
+  ],
+  "back": [
+   "cabinet",
+   "rear-clamps"
+  ],
+  "underside": [
+   "cabinet",
+   "take-out-bowl"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 6100,
+   "keeps": "real slots, raised buttons, bowl with flap, round pipes with fittings"
+  },
+  {
+   "triangles": 2500,
+   "keeps": "slots as deep pictures, 12 sided pipes"
+  },
+  {
+   "triangles": 700,
+   "keeps": "boxes with front picture"
+  },
+  {
+   "triangles": 90,
+   "keeps": "two boxes and three bars"
+  }
+ ],
+ "steps": [
+  "Copy box, slant, pipes and distances from B214.",
+  "Trace the front fields from F26_PayMachine_me at 500 wide and set each part at its place.",
+  "Cut slots, bowl and window as real openings with depth.",
+  "Raise the buttons 6 above their rings and print symbols on top.",
+  "Redraw all labels sharp in the original wording.",
+  "Close back and sides in plain blue-grey, no texture bleed.",
+  "Add clamps, glands, flanges and use marks."
+ ],
+ "proof": [
+  "Front beside the original picture, words readable.",
+  "Side with slanted roof and clamps.",
+  "Back plain with stickers and glands.",
+  "Slot and button close at a low angle.",
+  "Both boxes with pipes up to the ceiling."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Orange and yellow backs",
+   "chosen": "plain blue-grey",
+   "why": "the picture sheet of the pipe and wall colours runs over the back faces by mistake"
+  },
+  {
+   "question": "Unreadable second label line",
+   "chosen": "drawn as Approve your fare amount",
+   "why": "only the first two words are readable in the original, the rest is chosen"
+  },
+  {
+   "question": "Maker plate",
+   "chosen": "the ULTOR brand",
+   "why": "the original shows no maker"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g40-pm-parkeon": {
+   "object": "garage pay stations",
+   "source": "https://commons.wikimedia.org/wiki/File:2018-04-21-17-59-38-IMG_7893_(33078556368).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g40-pm-pat1": {
+   "object": "garage pay stations",
+   "source": "https://patents.google.com/patent/US6505774B1/en",
+   "license": "unstated, reference use only"
+  },
+  "g40-pm-back": {
+   "object": "garage pay stations",
+   "source": "https://commons.wikimedia.org/wiki/File:13-04-13-st-poelten-allgemein-013.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g40-pm-hels": {
+   "object": "garage pay stations",
+   "source": "https://commons.wikimedia.org/wiki/File:14-08-12-helsinki-RalfR-N3S_0321-006.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g40-pm-pat3": {
+   "object": "garage pay stations",
+   "source": "https://patents.google.com/patent/US6505774B1/en",
+   "license": "unstated, reference use only"
+  },
+  "g40-pm-pat2": {
+   "object": "garage pay stations",
+   "source": "https://patents.google.com/patent/US6505774B1/en",
+   "license": "unstated, reference use only"
+  },
+  "g6-sv-display": {
+   "object": "snack machine",
+   "source": "https://commons.wikimedia.org/wiki/File:Snack_machine_3538.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g40-pm-brok": {
+   "object": "garage pay stations",
+   "source": "https://commons.wikimedia.org/wiki/File:Automat-S%C3%A4nntum.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g6-sv-billface": {
+   "object": "snack machine",
+   "source": "https://phoenixvendingsystems.com/product/mars-vn2512-24-volt-validator-used-1-and-5-acceptance/",
+   "license": "unstated, reference use only"
+  },
+  "g6-sv-bill": {
+   "object": "snack machine",
+   "source": "https://phoenixvendingsystems.com/product/mars-vn2512-24-volt-validator-used-1-and-5-acceptance/",
+   "license": "unstated, reference use only"
+  },
+  "g36-at-panel": {
+   "object": "green leaf atm",
+   "source": "https://attrition.org/misc/ee/atm_manuals/Triton%209100%20-%20manual(5.0).pdf (page 26)",
+   "license": "unstated, reference use only"
+  },
+  "g37-el-entr": {
+   "object": "elevator doors",
+   "source": "https://cfm.va.gov/cfm/til/sDetail/Div14ConveyEquip/SD142100-08.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g1-disp-alarm": {
+   "object": "dispatch console",
+   "source": "https://www.alarmgrid.com/products/honeywell-6160",
+   "license": "unstated, reference use only"
+  },
+  "g34-ic-ir151": {
+   "object": "ward intercom",
+   "source": "https://www.worldeyecam.com/pdf/IR151B.pdf#page=1",
+   "license": "unstated, reference use only"
+  },
+  "g34-ic-hss400": {
+   "object": "ward intercom",
+   "source": "https://s3.amazonaws.com/zcom-media/sites/a0iE000000FHX46IAH/media/mediamanager/Cut_SheetsHSS400_04-03_1_.pdf#page=1",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-bends": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord,_Hochofen_5_--_2026_--_1482.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-strut": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Static_Detonation_Chamber_1200_(52730006567),_pipe_clamp.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g40-fn-motor": {
+   "object": "garage exhaust fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Fabriko_de_Sichuan_Jinxing_Compressor_Manufacturing_Co.,_Ltd_13.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-clamp": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Mauves-sur-Loire_Ch%C3%A2teau_de_la_Droiti%C3%A8re_Basement_pipes.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bracket": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Switzerland-03650_-_Big_Wheel_keep_on_turning.._(23482589104),_pipe_clamps.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g6-sv-lock": {
+   "object": "snack machine",
+   "source": "https://vxb.com/products/tubular-vending-machine-lock-with-key-for-soda-and",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bolt": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Bolt_Nice_Light.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

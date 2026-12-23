@@ -1,0 +1,667 @@
+{
+ "object": "Pale metal glass doors of the hospital, clear and smoked glass",
+ "slug": "glass-panel-doors",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1341,
+   2403,
+   53
+  ],
+  "features": [
+   "narrow pale grey-pink metal frame round a tall glass",
+   "double middle rail about 230 high",
+   "low bottom rail",
+   "clear glass in most doors and grey smoked glass in the basement set",
+   "no handle on the original",
+   "thin 53 deep section"
+  ],
+  "places": [
+   "street floor entrance and basement passage",
+   "8 objects in sr2_intdtmishospital, world x, height, z in metres: object 2 at -701.3, 26.6, -1234.5; object 3 at -701.3, 26.6, -1237.2; object 4 at -693.8, 26.6, -1258.8; object 5 at -691.1, 26.6, -1258.8; object 426 at -701.4, 26.6, -1237.2; object 427 at -701.4, 26.6, -1234.5; object 473 at -693.8, 26.6, -1258.8; object 474 at -691.1, 26.6, -1258.8",
+   "2 objects in sr2_intdtmishospital02, world x, height, z in metres: object 411 at -668.5, 31.6, -1299.7; object 412 at -671.2, 31.6, -1299.7"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Narrow stile aluminium storefront door, Kawneer 350 / Acme Metal Molding kind",
+  "why": "Narrow side stiles, glass held by snap beads, middle push rail and closers at the head are the same system. The very wide leaf of 1341 is kept from the game.",
+  "sources": [
+   "https://dahp.wa.gov/sites/default/files/AcmeStorefrontsEntrances_1961.pdf",
+   "https://patents.google.com/patent/US3780472A/en",
+   "Photos g34-gd-entry, -inside, -brick (Kawneer 350/500 page), -dark and library photo g4-closer-photo"
+  ],
+  "period": {
+   "introduced": "by 1961",
+   "source": "https://dahp.wa.gov/sites/default/files/AcmeStorefrontsEntrances_1961.pdf",
+   "note": "Acme Metal Molding catalogue of storefront entrances dated 1961 with sections of narrow doors, PDF opened. A patent for a narrow stile glass door was published on 25 December 1973 (US3780472A), page opened."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "frame",
+   "mm": [
+    1341,
+    2403,
+    53
+   ],
+   "from": "measured on the original mesh"
+  },
+  {
+   "what": "glass",
+   "mm": [
+    1096,
+    2210,
+    25
+   ],
+   "from": "measured on the original mesh"
+  },
+  {
+   "what": "side stile",
+   "mm": [
+    122
+   ],
+   "from": "half of frame width minus glass width"
+  },
+  {
+   "what": "middle rail",
+   "mm": [
+    230
+   ],
+   "from": "measured on the original front picture, 10 mm accuracy"
+  },
+  {
+   "what": "glass thickness of the remake",
+   "mm": [
+    8
+   ],
+   "from": "estimate from the named photo, scaled by the original size"
+  },
+  {
+   "what": "bead",
+   "mm": [
+    14,
+    18
+   ],
+   "from": "estimate from the named photo, scaled by the original size"
+  },
+  {
+   "what": "floor gap",
+   "mm": [
+    8
+   ],
+   "from": "estimate from the named photo, scaled by the original size"
+  }
+ ],
+ "views": {
+  "front": [
+   "g34-gd-entry",
+   "g34-gd-brick"
+  ],
+  "back": [
+   "g34-gd-inside"
+  ],
+  "side": [
+   "g34-gd-section",
+   "g34-gd-cornerkey"
+  ],
+  "top": [
+   "g34-gd-section"
+  ],
+  "underside": [
+   "g34-gd-cornerkey",
+   "g34-gd-hardware"
+  ]
+ },
+ "parts": [
+  {
+   "id": "stiles",
+   "shape": "Two extruded tubes 122 x 45, wall 3, corner radius 1.5, weather brush groove 8 wide along the free edge",
+   "size_mm": [
+    122,
+    2403,
+    45
+   ],
+   "joins": "Mitre free butt joints with inner corner key and weld",
+   "photos": [
+    "g34-gd-section",
+    "g34-gd-dark"
+   ],
+   "material": "aged pale aluminium",
+   "details": [
+    "butt line",
+    "brush groove",
+    "bright worn edge at hand height"
+   ]
+  },
+  {
+   "id": "rails",
+   "shape": "Top rail 100, bottom rail 96 and pair of middle rails 230 high in total with a 6 shadow gap",
+   "size_mm": [
+    1096,
+    230,
+    45
+   ],
+   "joins": "Corner keys in the stiles",
+   "photos": [
+    "g34-gd-cornerkey",
+    "g34-gd-entry"
+   ],
+   "material": "aged pale aluminium",
+   "details": [
+    "shadow gap",
+    "screw plugs",
+    "shoe scuffs below"
+   ]
+  },
+  {
+   "id": "glass-panes",
+   "shape": "Tempered glass 8 thick in two panes above and below the middle rail, green edge hidden in the bead, small corner stamp",
+   "size_mm": [
+    1096,
+    1650,
+    8
+   ],
+   "joins": "Set on two blocks in rubber",
+   "photos": [
+    "g34-gd-section",
+    "g34-gd-dark"
+   ],
+   "material": "door glass",
+   "details": [
+    "hand prints",
+    "cleaning arcs",
+    "chipped corner stamp",
+    "scratches at bag height"
+   ]
+  },
+  {
+   "id": "glazing-beads",
+   "shape": "Snap bead 14 x 18 on the inner face all round with black rubber line 4 wide on both faces",
+   "size_mm": [
+    1124,
+    18,
+    14
+   ],
+   "joins": "Snapped in the rail groove",
+   "photos": [
+    "g34-gd-section"
+   ],
+   "material": "aged pale aluminium",
+   "details": [
+    "mitred corners",
+    "rubber line shrunk 5 at one corner"
+   ]
+  },
+  {
+   "id": "pivots-and-closer",
+   "shape": "Offset pivots 130 long at head and foot, closer case 290 x 58 x 60 with two part arm on the inside",
+   "size_mm": [
+    290,
+    60,
+    58
+   ],
+   "joins": "Screwed on the top rail and the head frame",
+   "photos": [
+    "g34-gd-hardware",
+    "g4-closer-photo"
+   ],
+   "material": "aged pale aluminium",
+   "details": [
+    "arm joint",
+    "screw heads",
+    "oil trace"
+   ]
+  },
+  {
+   "id": "pull-and-push",
+   "shape": "Round pull handle 300 long 25 across outside, flat push bar over the middle rail inside, stand 55 off the face",
+   "size_mm": [
+    300,
+    60,
+    25
+   ],
+   "joins": "Bolted through the stile and rail",
+   "photos": [
+    "g34-gd-pulls",
+    "g34-gd-bars"
+   ],
+   "material": "worn chrome",
+   "details": [
+    "flanges",
+    "bright grip",
+    "grease ring"
+   ]
+  },
+  {
+   "id": "sill",
+   "shape": "Low ribbed threshold 1341 x 110 x 12 with worn middle and brush strip under the door",
+   "size_mm": [
+    1341,
+    12,
+    110
+   ],
+   "joins": "Four countersunk screws",
+   "photos": [
+    "g34-gd-hardware",
+    "g34-gd-1961"
+   ],
+   "material": "aged pale aluminium",
+   "details": [
+    "ribs",
+    "worn path",
+    "grit"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "closer-screw",
+   "type": "pan head 6 x 25",
+   "head": "11",
+   "drive": "Phillips 3",
+   "finish": "steel",
+   "size_mm": [
+    6,
+    25
+   ],
+   "count": 6,
+   "where": "closer case and arm shoe",
+   "photos": [
+    "g4-closer-photo"
+   ]
+  },
+  {
+   "id": "sill-screw",
+   "type": "countersunk 5 x 40",
+   "head": "10",
+   "drive": "Phillips 2",
+   "finish": "steel",
+   "size_mm": [
+    5,
+    40
+   ],
+   "count": 4,
+   "where": "sill ribs",
+   "photos": [
+    "g34-gd-hardware"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "stiles",
+   "travel": "whole leaf swings 95 degrees",
+   "gap_mm": 6
+  },
+  {
+   "part": "pivots-and-closer",
+   "travel": "arm folds",
+   "gap_mm": 1
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "push-word",
+   "text": "PUSH",
+   "symbol": "",
+   "source": "Usual word on such doors, not on the original",
+   "size_mm": [
+    70,
+    20
+   ],
+   "place": "inside push bar",
+   "sits": "small rubbed print"
+  },
+  {
+   "id": "pull-word",
+   "text": "PULL",
+   "symbol": "",
+   "source": "Usual word on such doors, not on the original",
+   "size_mm": [
+    70,
+    20
+   ],
+   "place": "beside the outside handle",
+   "sits": "small rubbed print"
+  }
+ ],
+ "materials": [
+  {
+   "name": "aged pale aluminium",
+   "scan": [
+    "Metal009",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    176,
+    164,
+    158
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "bag scratches",
+     "where": "700 to 1100 high",
+     "how": "crossing pale lines"
+    },
+    {
+     "what": "shoe scuffs",
+     "where": "bottom rail",
+     "how": "black arcs"
+    },
+    {
+     "what": "chalky bloom",
+     "where": "upper frame",
+     "how": "dull white clouds"
+    }
+   ],
+   "uv": "Own trim sheet, 700 px per metre"
+  },
+  {
+   "name": "door glass",
+   "scan": [
+    "Fingerprints001",
+    "Smear001"
+   ],
+   "finish": "clear",
+   "rgb": [
+    205,
+    214,
+    212
+   ],
+   "roughness": [
+    0.03,
+    0.2
+   ],
+   "wear": [
+    {
+     "what": "hand prints",
+     "where": "around middle rail",
+     "how": "grey smears"
+    },
+    {
+     "what": "cleaning arcs",
+     "where": "upper pane",
+     "how": "thin streaks"
+    },
+    {
+     "what": "drip line",
+     "where": "lowest 80 mm",
+     "how": "dry dirt"
+    }
+   ],
+   "uv": "Second tint 43,51,61 for the smoked set"
+  },
+  {
+   "name": "black glazing rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections012"
+   ],
+   "finish": "textured",
+   "rgb": [
+    32,
+    32,
+    31
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "lower bead",
+     "how": "grey-brown film in the grain"
+    },
+    {
+     "what": "hardening cracks",
+     "where": "outer rim",
+     "how": "fine dark lines"
+    },
+    {
+     "what": "scuffs",
+     "where": "corners",
+     "how": "pale grey rubs"
+    }
+   ],
+   "uv": "Own strip on the shared sheet of this prop, 700 px per metre, seams on hidden edges"
+  },
+  {
+   "name": "worn chrome",
+   "scan": [
+    "Metal009",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    176,
+    177,
+    174
+   ],
+   "roughness": [
+    0.12,
+    0.42
+   ],
+   "wear": [
+    {
+     "what": "fine scratches",
+     "where": "grip middle",
+     "how": "hairlines in all directions, roughness +.15"
+    },
+    {
+     "what": "rust freckles",
+     "where": "flange rims",
+     "how": "brown 118,76,44 dots 0.5 to 2 mm, a few run together"
+    },
+    {
+     "what": "dull soap film",
+     "where": "bolt heads",
+     "how": "grey 150,150,146 with dried drop rims"
+    }
+   ],
+   "uv": "Unwrapped along each tube or plate, 900 px per metre, one hidden seam"
+  },
+  {
+   "name": "steel screws",
+   "scan": [
+    "Metal009",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    150,
+    150,
+    146
+   ],
+   "roughness": [
+    0.3,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "white bloom",
+     "where": "head rims",
+     "how": "dull pale spots"
+    },
+    {
+     "what": "rust",
+     "where": "slots",
+     "how": "brown dots"
+    },
+    {
+     "what": "tool slips",
+     "where": "drives",
+     "how": "bright nicks"
+    }
+   ],
+   "uv": "Own strip on the shared sheet of this prop, 700 px per metre, seams on hidden edges"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "aged pale aluminium",
+   "door glass",
+   "worn chrome"
+  ],
+  "labels and print": [
+   "glass-panes"
+  ],
+  "seams and panel gaps": [
+   "rails",
+   "glazing-beads"
+  ],
+  "vents and grilles": {
+   "absent": "no vent in a glass door"
+  },
+  "hinges and latches": [
+   "pivots-and-closer"
+  ],
+  "feet and casters": [
+   "sill"
+  ],
+  "cables and strain relief": {
+   "absent": "manual doors without power"
+  },
+  "welds": [
+   "stiles"
+  ],
+  "screens and lights": {
+   "absent": "no lamp or screen on it"
+  },
+  "back": [
+   "pull-and-push"
+  ],
+  "underside": [
+   "rails"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3400,
+   "keeps": "beads, brush groove, handle and closer modelled"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "beads as steps, closer simple"
+  },
+  {
+   "triangles": 420,
+   "keeps": "frame boxes, glass, handle 5 sided"
+  },
+  {
+   "triangles": 110,
+   "keeps": "frame outline and glass"
+  }
+ ],
+ "steps": [
+  "Import the nine door objects and store hinge side and glass tint",
+  "Build stiles and rails from extruded sections with real joints",
+  "Place panes on blocks and add rubber and beads on both faces",
+  "Add pivots, closer, pull and push bar without changing the outline of the leaf",
+  "Build the smoked basement set as a second glass material",
+  "Paint hand height wear, scuffs and cleaning arcs",
+  "Make four levels and compare front and side",
+  "Check swing and see-through order in both rooms"
+ ],
+ "proof": [
+  "Front and side beside the original",
+  "Corner joint and bead close view",
+  "Closer and arm close view",
+  "Clear and smoked door side by side",
+  "Door seen through another door"
+ ],
+ "reuse": [
+  "34-hospital-props/ward-doors: closer body and push plate wear"
+ ],
+ "decisions": [
+  {
+   "question": "Handle although the original has none?",
+   "chosen": "Add pull and push bar",
+   "why": "A door without handle cannot be used; the parts lie within the old outline except 55 mm of stand-off."
+  },
+  {
+   "question": "Which glass tint?",
+   "chosen": "Both tints kept",
+   "why": "The basement set has its own dark tint in the game."
+  },
+  {
+   "question": "Object names",
+   "chosen": "Working name basement-doors was dropped",
+   "why": "Some of the leaves stand on the street floor."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g34-gd-entry": {
+   "object": "glass panel doors",
+   "source": "https://www.kawneer.com/products/doors-and-entrances/350-500-ir-entrances/",
+   "license": "unstated, reference use only"
+  },
+  "g34-gd-brick": {
+   "object": "glass panel doors",
+   "source": "https://www.kawneer.com/products/doors-and-entrances/350-500-ir-entrances/",
+   "license": "unstated, reference use only"
+  },
+  "g34-gd-inside": {
+   "object": "glass panel doors",
+   "source": "https://www.kawneer.com/products/doors-and-entrances/350-500-ir-entrances/",
+   "license": "unstated, reference use only"
+  },
+  "g34-gd-section": {
+   "object": "glass panel doors",
+   "source": "https://dahp.wa.gov/sites/default/files/AcmeStorefrontsEntrances_1961.pdf#page=6",
+   "license": "unstated, reference use only"
+  },
+  "g34-gd-cornerkey": {
+   "object": "glass panel doors",
+   "source": "https://dahp.wa.gov/sites/default/files/AcmeStorefrontsEntrances_1961.pdf#page=3",
+   "license": "unstated, reference use only"
+  },
+  "g34-gd-hardware": {
+   "object": "glass panel doors",
+   "source": "https://dahp.wa.gov/sites/default/files/AcmeStorefrontsEntrances_1961.pdf#page=8",
+   "license": "unstated, reference use only"
+  },
+  "g34-gd-dark": {
+   "object": "glass panel doors",
+   "source": "https://www.autodoorandhardware.com/Commercial-Aluminum-Storefront-Door-p/ranger-032.htm",
+   "license": "unstated, reference use only"
+  },
+  "g4-closer-photo": {
+   "object": "metal door",
+   "source": "https://www.lock-depot.com/4040xp-eda-al-torx-lcn-surface-mount-door-closer-with-extra-duty-arm-torx-screws-in-aluminum-finish/",
+   "license": "unstated, reference use only"
+  },
+  "g34-gd-pulls": {
+   "object": "glass panel doors",
+   "source": "https://dahp.wa.gov/sites/default/files/AcmeStorefrontsEntrances_1961.pdf#page=7",
+   "license": "unstated, reference use only"
+  },
+  "g34-gd-bars": {
+   "object": "glass panel doors",
+   "source": "https://dahp.wa.gov/sites/default/files/AcmeStorefrontsEntrances_1961.pdf#page=7",
+   "license": "unstated, reference use only"
+  },
+  "g34-gd-1961": {
+   "object": "glass panel doors",
+   "source": "https://dahp.wa.gov/sites/default/files/AcmeStorefrontsEntrances_1961.pdf#page=1",
+   "license": "unstated, reference use only"
+  }
+ }
+}

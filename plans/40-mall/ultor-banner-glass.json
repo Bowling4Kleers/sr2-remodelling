@@ -1,0 +1,470 @@
+{
+ "object": "Long glass banner with the Ultor motto held between two tall bars",
+ "slug": "ultor-banner-glass",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   7283,
+   4140,
+   95
+  ],
+  "features": [
+   "two upright flat bars 4140 high, 7283 apart, grey-green aged metal (tint.py TT_Metal02aged RGB 115,115,102), each with two wide clamp blocks 200 by 580 by 68 that hold the glass corners above and below",
+   "one glass 6947 wide, 1866 high, 28 thick",
+   "smoky print with the words Supporting your Future and ULTOR and white stars (ultorBannerA)",
+   "darker soft edge on the glass"
+  ],
+  "places": [
+   "sr2_ug_chunk158_mall_int B58, B83 (bars) and B59 with one copy (glass); x -224.6, y 31 to 32, z -1566.7 and -1582.7, high in the upper lobby"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Clamped printed glass sign between floor to ceiling square steel bars",
+  "why": "glass panes held by bolted clamp bars are documented in a 1980s patent; size and place are those of the mesh",
+  "sources": [
+   "US patent 4,581,868, 1986, bolted glass mounting (figures seen, saved as g40-gl-pat*)",
+   "ultorBannerA.tga in the SR2 install: the print itself (seen)"
+  ],
+  "period": {
+   "introduced": 1986,
+   "source": "US patent 4,581,868 (figures seen), filed 1984 and granted 1986",
+   "note": "bolted and clamped structural glass was in use by then"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Glass (6947 x 1866 x 28)",
+   "mm": [
+    6947,
+    1866,
+    28
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Bars apart",
+   "mm": 7283,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Bar height",
+   "mm": 4140,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Bar section (100 x 95)",
+   "mm": [
+    100,
+    95
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Clamp block (200 x 580 x 68)",
+   "mm": [
+    200,
+    580,
+    68
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Pane joint",
+   "mm": 10,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Clamp bolt (30 head)",
+   "mm": [
+    30
+   ],
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g40-gl-pat1",
+   "g35-gs-stair"
+  ],
+  "back": [
+   "g40-gl-pat3"
+  ],
+  "side": [
+   "g40-gl-pat2",
+   "g35-gs-pin"
+  ],
+  "top": [
+   "g37-gr-clamp"
+  ],
+  "underside": [
+   "g37-gr-base"
+  ]
+ },
+ "parts": [
+  {
+   "id": "bars",
+   "shape": "Two square steel tubes 100 by 95 from floor beam to ceiling beam, long edges radius 5",
+   "size_mm": [
+    100,
+    4140,
+    95
+   ],
+   "joins": "foot and head plates with bolts",
+   "photos": [
+    "g37-gr-base"
+   ],
+   "material": "Aged bar metal",
+   "details": [
+    "grey-green patches",
+    "dust on the clamps",
+    "scratch from the ladder"
+   ]
+  },
+  {
+   "id": "clamp-blocks",
+   "shape": "Four steel blocks 200 wide, 580 high and 68 deep, two per bar at the upper and lower glass corners, split in two halves with a black gasket on the glass",
+   "size_mm": [
+    200,
+    580,
+    68
+   ],
+   "joins": "three bolts per block through both halves, welded to the bar",
+   "photos": [
+    "g40-gl-pat2",
+    "g37-gr-clamp"
+   ],
+   "material": "Aged bar metal",
+   "details": [
+    "gasket line 3",
+    "bolt heads with dirt rings"
+   ]
+  },
+  {
+   "id": "glass",
+   "shape": "Laminated clear glass 28 thick in three panes 2309 wide with 10 joints filled with clear silicone, polished edges, corners radius 5",
+   "size_mm": [
+    6947,
+    1866,
+    28
+   ],
+   "joins": "clamped at both ends, joints tied by round plates above and below",
+   "photos": [
+    "g40-gl-pat1",
+    "g35-gs-pin"
+   ],
+   "material": "Printed banner glass",
+   "details": [
+    "silicone slightly yellow",
+    "dust on the upper edge",
+    "wipe arcs"
+   ]
+  },
+  {
+   "id": "joint-plates",
+   "shape": "Round steel plates 90 across on both faces at the four joint corners with one middle bolt",
+   "size_mm": [
+    90,
+    90,
+    12
+   ],
+   "joins": "bolted pair through a gap between the panes",
+   "photos": [
+    "g40-gl-pat3",
+    "g35-gs-pin"
+   ],
+   "material": "Aged bar metal",
+   "details": [
+    "cap slot worn"
+   ]
+  },
+  {
+   "id": "print",
+   "shape": "Translucent smoke grey print on the rear face with the motto, ULTOR and stars, letter edges sharp, seen mirrored only from behind",
+   "size_mm": [
+    6947,
+    1866,
+    0.1
+   ],
+   "joins": "baked on the inner glass sheet",
+   "photos": [
+    "g40-gl-pat1"
+   ],
+   "material": "Printed banner glass",
+   "details": [
+    "scratches at the lower edge",
+    "one star rubbed thin"
+   ]
+  },
+  {
+   "id": "head-foot-plates",
+   "shape": "Steel plates 200 by 120 and 12 thick at floor and ceiling ends of the bars",
+   "size_mm": [
+    200,
+    12,
+    120
+   ],
+   "joins": "four bolts each",
+   "photos": [
+    "g37-gr-base"
+   ],
+   "material": "Aged bar metal",
+   "details": [
+    "filler cracked round the plates"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "clamp-bolt",
+   "type": "round head bolt",
+   "head": "dome",
+   "drive": "hex socket 8",
+   "finish": "dull steel",
+   "size_mm": [
+    30,
+    10
+   ],
+   "count": 12,
+   "where": "clamp blocks",
+   "photos": [
+    "g37-gr-clamp"
+   ]
+  },
+  {
+   "id": "plate-bolt",
+   "type": "round cap bolt",
+   "head": "flat dome",
+   "drive": "two pin holes",
+   "finish": "dull steel",
+   "size_mm": [
+    34,
+    8
+   ],
+   "count": 4,
+   "where": "joint plates",
+   "photos": [
+    "g35-gs-pin"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "motto",
+   "text": "Supporting your Future ULTOR",
+   "symbol": "",
+   "source": "original texture ultorBannerA",
+   "size_mm": [
+    5600,
+    1300
+   ],
+   "place": "whole glass, words left and middle, white stars around",
+   "sits": "printed on the rear glass sheet, level",
+   "brand": "ULTOR",
+   "brand_file": "ultorBannerA.tga from the SR2 install",
+   "brand_texture": "ultorBannerA"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Aged bar metal",
+   "scan": [
+    "Metal049B",
+    "Metal041A",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.451,
+    0.451,
+    0.4
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "green-grey bloom",
+     "where": "whole bar",
+     "how": "cloudy patches"
+    },
+    {
+     "what": "bright rub",
+     "where": "edges",
+     "how": "bare steel"
+    },
+    {
+     "what": "dust",
+     "where": "clamps",
+     "how": "grey"
+    }
+   ],
+   "uv": "strip 1024 px per m, each bar offset"
+  },
+  {
+   "name": "Printed banner glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "Fingerprints002",
+    "Fingerprints008"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.376,
+    0.384,
+    0.392
+   ],
+   "roughness": [
+    0.03,
+    0.2
+   ],
+   "wear": [
+    {
+     "what": "hand prints",
+     "where": "near edges and handles",
+     "how": "grease prints with wiped arcs"
+    },
+    {
+     "what": "dust edge",
+     "where": "lower 30 and corners",
+     "how": "grey film with a scalloped edge from the cloth"
+    },
+    {
+     "what": "scratches",
+     "where": "lower half",
+     "how": "fine curved lines seen only against the light"
+    },
+    {
+     "what": "print wear",
+     "where": "lower edge",
+     "how": "thin scratches through the smoke print"
+    }
+   ],
+   "uv": "512 px per m, every pane takes its own part of a 4096 dirt sheet; free edges green-black"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Aged bar metal",
+   "Printed banner glass"
+  ],
+  "labels and print": [
+   "print"
+  ],
+  "seams and panel gaps": [
+   "glass",
+   "clamp-blocks"
+  ],
+  "vents and grilles": {
+   "absent": "no opening"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens here"
+  },
+  "feet and casters": [
+   "head-foot-plates"
+  ],
+  "cables and strain relief": {
+   "absent": "not lit by itself"
+  },
+  "welds": [
+   "head-foot-plates",
+   "clamp-blocks"
+  ],
+  "screens and lights": {
+   "absent": "no lamp on it"
+  },
+  "back": [
+   "print",
+   "joint-plates"
+  ],
+  "underside": [
+   "glass",
+   "head-foot-plates"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1700,
+   "keeps": "panes with joints, round plates, bolts, bars with radius"
+  },
+  {
+   "triangles": 700,
+   "keeps": "bolts in the normal map"
+  },
+  {
+   "triangles": 180,
+   "keeps": "bars, one glass box"
+  },
+  {
+   "triangles": 20,
+   "keeps": "plane with picture and two strips"
+  }
+ ],
+ "steps": [
+  "Take bars and glass places from B58 and B59.",
+  "Build bars with head and foot plates to the real beams.",
+  "Cut three panes with 10 joints and set clamp blocks and gaskets.",
+  "Place the joint plates with their bolts on both faces.",
+  "Redraw the print from ultorBannerA.tga at 8192 px width with sharp letters and stars.",
+  "Check reading direction from the lobby side and paint dust and wipe arcs."
+ ],
+ "proof": [
+  "Both banners beside the originals from the lobby floor.",
+  "Words read from left to right on the front.",
+  "Clamp with bolts and gasket close.",
+  "Back view with mirrored print and plates.",
+  "Edge view of thickness and joint."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "One pane 6.9 m long",
+   "chosen": "three panes with joints",
+   "why": "one sheet of that size is hardly made or carried; joints are thin and beside the words"
+  },
+  {
+   "question": "Print tone",
+   "chosen": "smoky grey kept",
+   "why": "the original glass is dark with pale words and stars"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g40-gl-pat1": {
+   "object": "ultor banner glass",
+   "source": "https://patents.google.com/patent/US4581868A/en",
+   "license": "unstated, reference use only"
+  },
+  "g40-gl-pat3": {
+   "object": "ultor banner glass",
+   "source": "https://patents.google.com/patent/US4581868A/en",
+   "license": "unstated, reference use only"
+  },
+  "g40-gl-pat2": {
+   "object": "ultor banner glass",
+   "source": "https://patents.google.com/patent/US4581868A/en",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-clamp": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 14)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-base": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 9)",
+   "license": "unstated, reference use only"
+  }
+ }
+}

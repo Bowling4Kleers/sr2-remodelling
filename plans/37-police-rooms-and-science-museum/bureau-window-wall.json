@@ -1,0 +1,596 @@
+{
+ "object": "Long glass wall between bureau, recreation side and the open hall",
+ "slug": "bureau-window-wall",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   232,
+   4840,
+   20950
+  ],
+  "features": [
+   "straight black framed glass wall that stands on two floors above each other, 21 m long on the upper floor and 31.7 m on the lower",
+   "four tall fields with thin posts 130 wide",
+   "second level bar 680 below the top bar with a narrow glass strip above",
+   "free doorway without head bar between two posts, glass ends in a rounded corner line above it",
+   "frame colour nearly black, glass pale blue-grey",
+   "game colors, 0 to 255 on screen: refGenericInside: glass, bb-glass3_s | refGenericInside: glass, bb-glass3_s | TT_Metal02D_me: tint.py 48,48,48"
+  ],
+  "places": [
+   "sr2_intsrmispolice01 A616 A617 (upper, x -610.1, z 380.7 to 401.7, foot y 6.07), sr2_intsrmispolice02 B1244 B1245 (lower, z 380.7 to 412.7, foot y 1.51 to 1.63, height 3290) and B7 (upper glass strip)"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Steel tube partition with floor to ceiling single glass, 1950s to 1970s American office fit-out",
+  "why": "the drawings of Parker Center show steel partitions with glass between offices, and the 1951 glass house photos show the same plain flat bars with inner stops",
+  "sources": [
+   "https://www.loc.gov/item/ca4333/ - HABS CA-2923 Parker Center, lobby details (seen)",
+   "https://en.wikipedia.org/wiki/Curtain_wall_(architecture) (read)",
+   "Kawneer 1600 Wall System 5 detail sheets (seen)"
+  ],
+  "period": {
+   "introduced": "before 1980",
+   "source": "Wikipedia page Curtain wall (read there)",
+   "note": "early curtain walls had steel uprights; aluminium ones were widespread in the 1970s; the Parker Center lobby of 1952 to 1955 already had a metal framed glass wall"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Upper wall (20950 x 4840 x 230)",
+   "mm": [
+    20950,
+    4840,
+    230
+   ],
+   "from": "original A616"
+  },
+  {
+   "what": "Lower wall (31930 x 3290 x 230)",
+   "mm": [
+    31930,
+    3290,
+    230
+   ],
+   "from": "original B1244"
+  },
+  {
+   "what": "Middle post (130 x 172)",
+   "mm": [
+    130,
+    172
+   ],
+   "from": "original A616"
+  },
+  {
+   "what": "End posts (260 and 410 wide)",
+   "mm": [
+    260,
+    410
+   ],
+   "from": "original A616"
+  },
+  {
+   "what": "Level bars",
+   "mm": 77,
+   "from": "original A616"
+  },
+  {
+   "what": "Upper strip",
+   "mm": 670,
+   "from": "original B7"
+  },
+  {
+   "what": "Doorway",
+   "mm": 1610,
+   "from": "original A616: gap between the foot bars, z 387.96 to 389.57"
+  },
+  {
+   "what": "Glass thickness",
+   "mm": 10,
+   "from": "estimate for panes 4.4 to 6.3 m wide"
+  },
+  {
+   "what": "Pane height upper",
+   "mm": 3920,
+   "from": "original A617"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-gw-end",
+   "g37-pk-partition"
+  ],
+  "back": [
+   "g37-gw-inside"
+  ],
+  "side": [
+   "g37-cw-sect",
+   "g36-dr-section"
+  ],
+  "top": [
+   "g37-cw-corner",
+   "g37-gw-corner"
+  ],
+  "underside": [
+   "g37-gr-base",
+   "g36-dr-threshold"
+  ]
+ },
+ "parts": [
+  {
+   "id": "foot-bars",
+   "shape": "Flat tube 77 high and 230 deep on both sides of the doorway, front edges radius 4, end caps at the doorway",
+   "size_mm": [
+    11770,
+    77,
+    230
+   ],
+   "joins": "bolted through the floor finish every 600, bolts under the glass stop",
+   "photos": [
+    "g37-gw-end",
+    "g37-gr-base"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "shoe scratches",
+    "carpet fluff in the inner angle",
+    "end cap bent by a trolley"
+   ]
+  },
+  {
+   "id": "posts",
+   "shape": "Tubes 130 wide and 172 deep, 58 back from the foot bar face, floor to ceiling",
+   "size_mm": [
+    130,
+    4840,
+    172
+   ],
+   "joins": "welded to foot and head bars",
+   "photos": [
+    "g37-gw-corner",
+    "g37-df-wall"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "chips at 300 and 700",
+    "hand polish by the doorway"
+   ]
+  },
+  {
+   "id": "end-posts",
+   "shape": "Broad end pieces 260 and 410 wide, folded sheet with a closing strip",
+   "size_mm": [
+    410,
+    4840,
+    230
+   ],
+   "joins": "cramped to the wall",
+   "photos": [
+    "g37-df-anchor",
+    "g37-cw-corner"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "sealant bead shrunk from the plaster",
+    "two loose screws"
+   ]
+  },
+  {
+   "id": "head-bars",
+   "shape": "Two level flat tubes 77 high and 230 deep, the lower one 680 under the upper one, edges radius 4",
+   "size_mm": [
+    20330,
+    77,
+    230
+   ],
+   "joins": "welded to the posts, upper one screwed to the slab edge",
+   "photos": [
+    "g37-df-corner",
+    "g37-gw-end"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "dust",
+    "weld grinding marks"
+   ]
+  },
+  {
+   "id": "door-posts",
+   "shape": "Two extra posts 125 wide at the doorway in the lower wall, 3240 high",
+   "size_mm": [
+    125,
+    3240,
+    230
+   ],
+   "joins": "floor shoe with two screws",
+   "photos": [
+    "g37-df-wall",
+    "g37-gr-saddle"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "rubbed bright on the inner arris at 1000"
+   ]
+  },
+  {
+   "id": "panes",
+   "shape": "Panes 10 thick between the posts; those beside the doorway stop at the door line; the field over the doorway is a separate pane",
+   "size_mm": [
+    6200,
+    3920,
+    10
+   ],
+   "joins": "on two rubber blocks, stops both sides",
+   "photos": [
+    "g37-gw-inside",
+    "g36-dr-section"
+   ],
+   "material": "Blue-grey tinted glass",
+   "details": [
+    "hand and forehead prints",
+    "one long scratch",
+    "cleaner streaks"
+   ]
+  },
+  {
+   "id": "upper-panes",
+   "shape": "Glass strip 670 high and 10 thick between the two head bars, split at each post, held by stops",
+   "size_mm": [
+    6200,
+    670,
+    10
+   ],
+   "joins": "as below, dust seal of black tape",
+   "photos": [
+    "g37-cw-sect"
+   ],
+   "material": "Blue-grey tinted glass",
+   "details": [
+    "grey dust veil with a wiped window in one field"
+   ]
+  },
+  {
+   "id": "stops",
+   "shape": "Square steel strips 16 by 16 with mitred corners round each pane on the inside face",
+   "size_mm": [
+    3000,
+    16,
+    16
+   ],
+   "joins": "oval slotted screws every 300",
+   "photos": [
+    "g36-dr-section",
+    "g37-pk-lobbydet"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "slot scratches, chipped paint"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "stop-screw",
+   "type": "oval head machine screw",
+   "head": "oval",
+   "drive": "slotted",
+   "finish": "black paint, slot bright",
+   "size_mm": [
+    8,
+    3
+   ],
+   "count": 180,
+   "where": "glazing stops every 300",
+   "photos": [
+    "g36-dr-section"
+   ]
+  },
+  {
+   "id": "floor-bolt",
+   "type": "round head bolt with washer",
+   "head": "dome",
+   "drive": "cross slot",
+   "finish": "black paint, chipped",
+   "size_mm": [
+    16,
+    8
+   ],
+   "count": 60,
+   "where": "foot bars of the frames every 600",
+   "photos": [
+    "g37-gr-base"
+   ]
+  },
+  {
+   "id": "head-screw",
+   "type": "hex screw",
+   "head": "hex",
+   "drive": "none",
+   "finish": "black paint",
+   "size_mm": [
+    13,
+    6
+   ],
+   "count": 70,
+   "where": "upper bar to the slab every 700",
+   "photos": [
+    "g37-df-anchor"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Black painted steel frame",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    48,
+    48,
+    48
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners from 300 to 1700",
+     "how": "dark grey steel shows as a line 1 to 3 wide"
+    },
+    {
+     "what": "cleaner film",
+     "where": "beside the glass",
+     "how": "pale dried run marks and wipe arcs"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and at door posts",
+     "how": "bare spots 3 to 15, a few with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces of level bars",
+     "how": "grey film, thick where no hand reaches"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m along the bar, each bar offset; edge wear from a curvature mask in the second UV set"
+  },
+  {
+   "name": "Blue-grey tinted glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "Fingerprints002",
+    "Fingerprints008"
+   ],
+   "finish": "clear",
+   "rgb": [
+    38,
+    46,
+    55
+   ],
+   "roughness": [
+    0.03,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "hand prints",
+     "where": "900 to 1600 at doors and rails",
+     "how": "grease prints and wiped arcs"
+    },
+    {
+     "what": "dust edge",
+     "where": "lower 40 and corners",
+     "how": "grey film with a scalloped edge from cleaning"
+    },
+    {
+     "what": "dry runs",
+     "where": "from the upper frame",
+     "how": "thin pale drops 100 to 400 long"
+    },
+    {
+     "what": "small scratches",
+     "where": "lower half",
+     "how": "fine curved lines, seen only in the light"
+    }
+   ],
+   "uv": "512 px per m, every pane takes its own part of a 4096 dirt sheet; glass 6 thick with green-black edge where an edge is free"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Black painted steel frame",
+   "Blue-grey tinted glass"
+  ],
+  "labels and print": {
+   "absent": "signs are own objects"
+  },
+  "seams and panel gaps": [
+   "end-posts",
+   "stops"
+  ],
+  "vents and grilles": {
+   "absent": "no vent in this wall"
+  },
+  "hinges and latches": {
+   "absent": "no leaf in the original doorway"
+  },
+  "feet and casters": [
+   "foot-bars",
+   "door-posts"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable on this wall"
+  },
+  "welds": [
+   "head-bars",
+   "posts"
+  ],
+  "screens and lights": {
+   "absent": "no lamp on this wall"
+  },
+  "back": [
+   "stops",
+   "panes"
+  ],
+  "underside": [
+   "foot-bars"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3300,
+   "keeps": "tubes with radius, stops, screws, end caps"
+  },
+  {
+   "triangles": 1200,
+   "keeps": "one bevel, stops in the normal map"
+  },
+  {
+   "triangles": 420,
+   "keeps": "plain bars and panes"
+  },
+  {
+   "triangles": 110,
+   "keeps": "flat plane with alpha lines"
+  }
+ ],
+ "steps": [
+  "Set the two walls at x -610.1 with their posts at the original z positions.",
+  "Build one post, one bar and one stop profile and sweep them to length.",
+  "Close the wall ends with the broad end pieces and a sealant bead.",
+  "Insert panes with blocks and stops, each with a tilt of up to 0.2 degree.",
+  "Leave both doorways free and cap the foot bars there.",
+  "Paint chips, prints and dust in the second UV set; put the dust veil only on the upper strip."
+ ],
+ "proof": [
+  "Upper wall from the bureau beside the original.",
+  "Lower wall along its length with reflections.",
+  "Doorway foot with end cap from 1 m.",
+  "Head bars from below with screws.",
+  "End piece at the plaster with shrunk sealant."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Two walls in one plan",
+   "chosen": "same bars, two heights and lengths",
+   "why": "A616 and B1244 share all profile sizes"
+  },
+  {
+   "question": "Overlap at the slab",
+   "chosen": "each wall ends at its own floor",
+   "why": "the glass pane B1245 of the original runs through the slab into the upper floor by about a metre; that hidden part is left out"
+  }
+ ],
+ "open": [],
+ "repeats": "two walls",
+ "max_distance_to_old_surface_mm": 3,
+ "openings": [
+  {
+   "what": "upper doorway",
+   "place": "z 387.96 to 389.57",
+   "size_mm": [
+    1610,
+    3100
+   ]
+  },
+  {
+   "what": "lower doorway",
+   "place": "z 388.2 to 399.2 with three frames of the family door-frames",
+   "size_mm": [
+    1450,
+    2600
+   ]
+  }
+ ],
+ "photo_sources": {
+  "g37-gw-end": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g37-pk-partition": {
+   "object": "police hq",
+   "source": "https://www.loc.gov/item/ca4333",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-inside": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g37-cw-sect": {
+   "object": "glass wall",
+   "source": "https://www.kawneer.com/kawneer_files/shared%20files/97911-Arch_Manual/ADMD050EN.pdf (page 11)",
+   "license": "unstated, reference use only"
+  },
+  "g36-dr-section": {
+   "object": "lobby outer doors",
+   "source": "https://www.glaztech.com/product-pdfs/kawneer-entrances.pdf (page 2)",
+   "license": "unstated, reference use only"
+  },
+  "g37-cw-corner": {
+   "object": "glass wall",
+   "source": "https://www.kawneer.com/kawneer_files/shared%20files/97911-Arch_Manual/ADMD050EN.pdf (page 13)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-corner": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-base": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 9)",
+   "license": "unstated, reference use only"
+  },
+  "g36-dr-threshold": {
+   "object": "lobby outer doors",
+   "source": "https://absupply.net/pdf/Kawneer_2001_Hardware_List.pdf (page 15)",
+   "license": "unstated, reference use only"
+  },
+  "g37-df-wall": {
+   "object": "door frames",
+   "source": "https://steeldoor.org/wp-content/uploads/2020/02/SDI_111.pdf (page 7)",
+   "license": "unstated, reference use only"
+  },
+  "g37-df-anchor": {
+   "object": "door frames",
+   "source": "https://steeldoor.org/wp-content/uploads/2020/02/SDI_111.pdf (page 8)",
+   "license": "unstated, reference use only"
+  },
+  "g37-df-corner": {
+   "object": "door frames",
+   "source": "https://steeldoor.org/wp-content/uploads/2020/02/SDI_111.pdf (page 6)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-saddle": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 12)",
+   "license": "unstated, reference use only"
+  },
+  "g37-pk-lobbydet": {
+   "object": "police hq",
+   "source": "https://www.loc.gov/item/ca4333",
+   "license": "unstated, reference use only"
+  }
+ }
+}

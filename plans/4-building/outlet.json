@@ -1,0 +1,707 @@
+{
+ "object": "Wall outlet with two grounded sockets",
+ "slug": "outlet",
+ "file": "PrisonNext/Review/game/LOD0/1089.glb",
+ "parts": [
+  {
+   "id": "wall-plate",
+   "shape": "Moulded plate 88.9 by 133.4, 6.5 high, 2.2 wall, broad bevel 9 wide at 22 degrees as in the original, then a flat face; corner radius 3. Two upright openings 17.9 by 23.6 with 5 corner arcs, centered 19.4 above and below the middle.",
+   "size_mm": [
+    88.9,
+    6.5,
+    133.4
+   ],
+   "joins": "two screws into the device strap; edge touches the wall, 0.6 gap below",
+   "photos": [
+    "g4-despardplate",
+    "g4-platedraw",
+    "g4-platebackclean"
+   ],
+   "material": "Aged plate plastic",
+   "details": [
+    "hollow back with crossing ribs 1.5 thick",
+    "hairline crack from the lower screw to the edge",
+    "wall paint on the left edge, 1 to 2 wide",
+    "screw recess 9 across, 1.2 deep"
+   ]
+  },
+  {
+   "id": "socket-body",
+   "shape": "Two Despard receptacles, face 17.4 wide and 23.1 high, short sides rounded with radius 12, standing 1.6 above the plate face, edges 0.8 round. Neutral slot 2.2 by 8.3 on the left at x -6.35, hot slot 2.0 by 6.8 on the right at x 6.35, both upright. Ground hole below, center 11.9 under the slot line, radius 2.5, flat top edge 2.0 above its center.",
+   "size_mm": [
+    17.4,
+    22,
+    23.1
+   ],
+   "joins": "pushed through the steel strap; 0.25 clear in the plate opening all round",
+   "photos": [
+    "g4-despardwhite",
+    "g4-recdraw",
+    "g4-recdraw2"
+   ],
+   "material": "Ivory socket plastic",
+   "details": [
+    "slots are real holes 17 deep with a 0.4 entry bevel",
+    "brass contact leaves 0.6 thick, 3 below the face",
+    "upper hot slot browned by an arc",
+    "ground hole floor dark with brass edge"
+   ],
+   "count": 2
+  },
+  {
+   "id": "strap",
+   "shape": "Galvanized steel strap 1.2 thick, 34 wide, 104 long with oval ends and two tapped holes 83.3 apart.",
+   "size_mm": [
+    34,
+    1.2,
+    104
+   ],
+   "joins": "behind the plate, screwed to the wall box; seen at the openings and by removal of the plate",
+   "photos": [
+    "g4-plateback",
+    "g4-recdraw2",
+    "g4-screwgap"
+   ],
+   "material": "Strap zinc",
+   "details": [
+    "two window cutouts for the sockets",
+    "bent ears",
+    "small stamped dents"
+   ]
+  },
+  {
+   "id": "box-rim",
+   "shape": "Steel wall box with 2 rim, 51 wide, 76 high, 50 deep, closed dark back, two short cloth wires.",
+   "size_mm": [
+    51,
+    50,
+    76
+   ],
+   "joins": "set in the wall 3 behind the surface; hidden unless the plate is off",
+   "photos": [
+    "g4-screwgap"
+   ],
+   "material": "Strap zinc",
+   "details": [
+    "broken plaster round the rim",
+    "black inside",
+    "screw ears"
+   ]
+  },
+  {
+   "id": "wall-shadow",
+   "shape": "Flat dirt decal round the plate, 6 to 14 wide, stronger above and on the right, with a paint ridge.",
+   "size_mm": [
+    118,
+    0.2,
+    164
+   ],
+   "joins": "0.2 in front of the wall, below the plate edge",
+   "photos": [
+    "g4-ivorydirty",
+    "g4-screwgap"
+   ],
+   "material": "Wall grime",
+   "details": [
+    "finger smear at the right",
+    "cleaner outline of an older smaller plate"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plate-screws",
+   "type": "oval head machine screw 6-32",
+   "head": "oval, 7 across, 1.6 high",
+   "drive": "slot, 1.1 wide and 1.2 deep",
+   "finish": "ivory paint worn to steel in the slot",
+   "size_mm": [
+    7,
+    7,
+    19
+   ],
+   "count": 2,
+   "where": "z 41.65 above and below the middle",
+   "photos": [
+    "g4-despardplate",
+    "g4-platebackclean"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [
+  {
+   "part": "socket-body",
+   "id": "nema-5-15r",
+   "standard": "NEMA 5-15R",
+   "count": 2,
+   "frame": "origin in the middle between the blade slots, x right, z up, seen from the room",
+   "outline": [
+    {
+     "shape": "rect",
+     "name": "neutral",
+     "center": [
+      -6.35,
+      0
+     ],
+     "size": [
+      2.2,
+      8.3
+     ]
+    },
+    {
+     "shape": "rect",
+     "name": "hot",
+     "center": [
+      6.35,
+      0
+     ],
+     "size": [
+      2.0,
+      6.8
+     ]
+    },
+    {
+     "shape": "D",
+     "name": "ground",
+     "center": [
+      0,
+      -11.9
+     ],
+     "radius": 2.5,
+     "flat_top_at": -9.9
+    }
+   ],
+   "depth_mm": 17,
+   "places": "origins at z 23.3 and -15.5 from the plate middle, which is 3.9 above the middle of each face as on the photograph",
+   "mate": "the plugs of the finished lead set in Midshift/Models/Office/Leads/R1 use the same numbers; insert to the shoulder with 0.2 between faces",
+   "source": "cooper-electric Hubbell drawing and Legrand Despard photograph, slot numbers from R1/strip.py line 41"
+  }
+ ],
+ "marks": [
+  {
+   "id": "rating",
+   "text": "15A 125V",
+   "source": "raised lettering on the strap beside the socket in the Kyle Switch Plates photograph",
+   "size_mm": [
+    7,
+    1.1
+   ],
+   "place": "metal strap right of each socket, turned 90 degrees, seen only with the plate off",
+   "sits": "stamped 0.15 into the metal",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Aged plate plastic",
+   "scan": [
+    "Plastic010",
+    "Plastic013A",
+    "Fingerprints006",
+    "Scratches005"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.77,
+    0.75,
+    0.7
+   ],
+   "roughness": [
+    0.3,
+    0.52
+   ],
+   "wear": [
+    {
+     "what": "hand film",
+     "where": "right side and round the sockets",
+     "how": "grey-brown soft patches"
+    },
+    {
+     "what": "scratches from plugs",
+     "where": "below each socket",
+     "how": "fine bundles 8 to 20 long"
+    },
+    {
+     "what": "chip",
+     "where": "lower left corner",
+     "how": "rough 3 wide hollow"
+    },
+    {
+     "what": "dust",
+     "where": "top edge",
+     "how": "grey line"
+    }
+   ],
+   "uv": "10 px per mm in one 1024 sheet; three wear variants for 23 outlets"
+  },
+  {
+   "name": "Ivory socket plastic",
+   "scan": [
+    "Plastic012B",
+    "Smear003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.74,
+    0.69,
+    0.59
+   ],
+   "roughness": [
+    0.28,
+    0.48
+   ],
+   "wear": [
+    {
+     "what": "arc brown",
+     "where": "upper hot slot",
+     "how": "dark amber fan 4 long"
+    },
+    {
+     "what": "plug rub",
+     "where": "face around the slots",
+     "how": "dull ring of the plug outline"
+    },
+    {
+     "what": "dirt",
+     "where": "gap to the plate",
+     "how": "dark line"
+    }
+   ],
+   "uv": "12 px per mm, box projection"
+  },
+  {
+   "name": "Strap zinc",
+   "scan": [
+    "Metal039",
+    "Metal061B"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.5,
+    0.5,
+    0.49
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "screw holes",
+     "how": "orange ring"
+    },
+    {
+     "what": "plaster splashes",
+     "where": "edges",
+     "how": "white dots"
+    },
+    {
+     "what": "scratches",
+     "where": "ears",
+     "how": "bright lines"
+    }
+   ],
+   "uv": "6 px per mm planar unwrap"
+  },
+  {
+   "name": "Wall grime",
+   "scan": [
+    "Smear005",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.3,
+    0.27,
+    0.22
+   ],
+   "roughness": [
+    0.7,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "hand smear",
+     "where": "right side",
+     "how": "streaks fading outward"
+    },
+    {
+     "what": "dust shadow",
+     "where": "above the plate",
+     "how": "soft grey"
+    },
+    {
+     "what": "old outline",
+     "where": "inner edge",
+     "how": "sharp paler line"
+    }
+   ],
+   "uv": "4 px per mm decal with soft alpha"
+  }
+ ],
+ "dimensions": [
+  {
+   "what": "plate, standard size",
+   "mm": [
+    69.8,
+    114.3
+   ],
+   "from": "one gang plate drawing, 2.75 x 4.5 in"
+  },
+  {
+   "what": "plate, built",
+   "mm": [
+    88.9,
+    133.4
+   ],
+   "from": "jumbo one gang plate, 3-1/2 x 5-1/4 in, see decisions"
+  },
+  {
+   "what": "plate stand-out",
+   "mm": 6.5,
+   "from": "one gang plate drawing, .26 in"
+  },
+  {
+   "what": "plate wall",
+   "mm": 2.2,
+   "from": "one gang plate drawing, .09 in"
+  },
+  {
+   "what": "plate screw distance",
+   "mm": 83.3,
+   "from": "device strap holes 3.281 in, Hubbell drawing"
+  },
+  {
+   "what": "socket face",
+   "mm": [
+    17.4,
+    23.1
+   ],
+   "from": "measured on the Despard photograph, scale from the 12.7 distance of the slots"
+  },
+  {
+   "what": "neutral slot",
+   "mm": [
+    2.2,
+    8.3
+   ],
+   "from": "same as the finished power strip, NEMA 5-15; checks with the photograph"
+  },
+  {
+   "what": "hot slot",
+   "mm": [
+    2.0,
+    6.8
+   ],
+   "from": "same as the finished power strip"
+  },
+  {
+   "what": "distance between slots",
+   "mm": 12.7,
+   "from": "NEMA 5-15, 1/2 in, blades at 6.35 each side"
+  },
+  {
+   "what": "ground hole",
+   "mm": [
+    5.0,
+    5.6
+   ],
+   "from": "NEMA 5-15, round of 2.5 radius with a flat top, center 11.9 from the blade line"
+  },
+  {
+   "what": "slot depth",
+   "mm": 17,
+   "from": "blade length 15.9 of the finished plug plus 1.1 room"
+  },
+  {
+   "what": "socket centers",
+   "mm": [
+    -19.4,
+    19.4
+   ],
+   "from": "plate drawing, openings 1.53 in apart"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Aged plate plastic",
+   "Ivory socket plastic"
+  ],
+  "labels and print": [
+   "socket-body",
+   "strap"
+  ],
+  "seams and panel gaps": [
+   "wall-plate",
+   "socket-body"
+  ],
+  "vents and grilles": {
+   "absent": "an outlet has none"
+  },
+  "hinges and latches": {
+   "absent": "no moving part"
+  },
+  "feet and casters": {
+   "absent": "wall mounted"
+  },
+  "cables and strain relief": [
+   "box-rim"
+  ],
+  "welds": {
+   "absent": "moulded and stamped parts"
+  },
+  "screens and lights": {
+   "absent": "no pilot lamp in the original"
+  },
+  "back": [
+   "strap",
+   "box-rim"
+  ],
+  "underside": [
+   "wall-plate"
+  ]
+ },
+ "decisions": [
+  {
+   "question": "Original size 123 by 218 is almost twice real. What now?",
+   "chosen": "Jumbo plate 88.9 by 133.4 with sockets at true size",
+   "why": "Real plugs must fit, and a jumbo plate is the largest real one gang plate, so it still reads larger than usual. The center stays where the original center is."
+  },
+  {
+   "question": "Duplex or Despard?",
+   "chosen": "Two Despard sockets",
+   "why": "Only this type has the separate squarish faces and two plate screws of the original."
+  },
+  {
+   "question": "Which way up?",
+   "chosen": "Ground hole down, as in the original",
+   "why": "The original picture shows the round hole below the slots."
+  },
+  {
+   "question": "Plate color",
+   "chosen": "Off-white .77 .75 .70, sockets slightly creamier",
+   "why": "The original has a whiter plate with cream sockets; the pink tint is dropped."
+  }
+ ],
+ "reuse": [
+  "blade and ground numbers of the finished power strip R1",
+  "plug-5-15 of the finished lead set mates with it"
+ ],
+ "open": [],
+ "original": {
+  "size_mm": [
+   123,
+   7,
+   218
+  ],
+  "features": [
+   "white, slightly pink one-gang plate with broad bevel, 123 by 218, 7 thick",
+   "two separate squarish cream sockets with grey rim, one above the other",
+   "slots upright, ground hole below, left slot a little taller",
+   "one round screw above and one below the sockets"
+  ],
+  "places": [
+   "game mesh ElectricSocketA81: 10 on the ward, 13 in the office building"
+  ],
+  "frame": "seen from the room, x to the right, z up, wall at y 0"
+ },
+ "current": {
+  "faults": [
+   "sockets are painted squares without depth",
+   "slots differ from NEMA sizes",
+   "no screws with slots",
+   "plate floats on the wall"
+  ],
+  "keep": [
+   "place on the wall"
+  ]
+ },
+ "counterpart": {
+  "variant": "Pass and Seymour Despard 1432 interchangeable 15 A 125 V grounding receptacles, two in a one gang two-opening plate",
+  "why": "The Despard plate has two separate openings and a screw at top and bottom, exactly as the original, which an ordinary duplex plate with its one middle screw does not have.",
+  "sources": [
+   "https://www.kyleswitchplates.com/duplex-outlets-receptacles/",
+   "https://www.legrand.us/wiring-devices/electrical-accessories/special-purpose-devices-despard/despard-receptacle-ivory/p/1432",
+   "https://www.ebay.com/itm/305215622884",
+   "https://www.cooper-electric.com/product/detail/1570253/hubbell-wiring-device-crf15whi",
+   "https://www.alibaba.com/product-detail/Duplex-Wall-Plates-Kit-Home-Electrical_60819911666.html",
+   "https://web.archive.org/web/20001209055400/http://www.passandseymour.com:80/products/product.html?c=1432"
+  ],
+  "year": "by 2000, line known about 1948",
+  "period": {
+   "introduced": "by 2000",
+   "source": "https://web.archive.org/web/20001209055400/http://www.passandseymour.com:80/products/product.html?c=1432",
+   "note": "The maker page for receptacle 1432, 15 amps and 125 volts, was saved on 9 December 2000. The Despard line is far older: a museum plate of it is dated about 1948 in a search result that could not be opened. Earlier text about 1965 had no source."
+  }
+ },
+ "views": {
+  "front": [
+   "g4-despardplate",
+   "g4-despardwhite"
+  ],
+  "back": [
+   "g4-plateback",
+   "g4-platebackclean"
+  ],
+  "side": [
+   "g4-recdraw2",
+   "g4-recdraw"
+  ],
+  "top": [
+   "g4-platedraw"
+  ],
+  "underside": {
+   "none": "The lower edge of a wall plate is not photographed by sellers; pictures show the front or the back.",
+   "tried": [
+    "ivory duplex receptacle face plate old yellowed dirty wall",
+    "wall outlet installed plate screw slot paint gap wall old duplex burn mark",
+    "back of duplex wall plate ivory ribs inside",
+    "duplex receptacle wall plate dimensions NEMA WD6 drawing"
+   ],
+   "instead": "Use the rolled edge of the section in the plate drawing on all four sides: 6.5 high, 2.2 wall, 3 outer radius, and leave the 0.6 wall gap at the lower edge."
+  }
+ },
+ "lods": [
+  {
+   "triangles": 2500,
+   "keeps": "bevelled plate, two socket faces with open slots and ground holes, screws"
+  },
+  {
+   "triangles": 800,
+   "keeps": "plate, socket faces, slots as sunk shapes"
+  },
+  {
+   "triangles": 250,
+   "keeps": "plate and two raised faces"
+  },
+  {
+   "triangles": 60,
+   "keeps": "bevelled plate"
+  }
+ ],
+ "steps": [
+  "Model the plate with 9 wide bevel, 2.2 wall, ribs and two upright openings.",
+  "Cut both socket faces from the outline list, slots 17 deep with entry bevel, and add contact leaves.",
+  "Add strap, box rim and wires behind the plate.",
+  "Push the 5-15 plug of the lead set into both sockets and test 0.2 at the shoulder and no overlap at blades.",
+  "Add screws, one turned upright, one 35 degrees off.",
+  "Unwrap to one 1024 sheet; make grime decal.",
+  "Paint plastic from the scans, arc mark, rubbed plug outline, hand film, wall paint overlap; make three variants.",
+  "Bake, make simpler versions and place on the wall: lower edge gap 0.6, height of the original center."
+ ],
+ "proof": [
+  "Front at 250 beside the original",
+  "Raking light over slots and bevel",
+  "Plug half inserted from the side",
+  "Plate removed with strap and box",
+  "On the ward wall at standing distance",
+  "Three variants in a row"
+ ],
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "plate size",
+   "original": "218 high, nearly twice a real one",
+   "real": "Largest sold plate is 133 high",
+   "photos": [
+    "g4-platedraw",
+    "g4-despardplate"
+   ],
+   "build": "Oversize plate of 89 by 133 at the same middle point"
+  },
+  {
+   "feature": "sockets",
+   "original": "Drawn on a flat plate",
+   "real": "Separate faces standing out of the plate",
+   "photos": [
+    "g4-despardwhite",
+    "g4-recdraw"
+   ],
+   "build": "Two real faces standing 1.6 above the plate with rounded short sides"
+  },
+  {
+   "feature": "slots",
+   "original": "Dark strokes in the picture",
+   "real": "Real openings of different height and a round ground hole",
+   "photos": [
+    "g4-recdraw",
+    "g4-recdraw2"
+   ],
+   "build": "Openings of real size, 12 deep and dark, that fit the plugs of all models"
+  },
+  {
+   "feature": "screws",
+   "original": "Two round dots",
+   "real": "Oval head screw with a slot",
+   "photos": [
+    "g4-screwgap",
+    "g4-despardplate"
+   ],
+   "build": "Slotted oval screws, one turned a little out"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake shows clear dark rims round both sockets and is easy to read",
+   "kept": "Clear shadow line round both sockets stays, with real gaps instead of black rims"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary walls, 10",
+   "prison office building, 13",
+   "the whole city, 320 in 27 parts of the game"
+  ]
+ },
+ "photo_sources": {
+  "g4-despardplate": {
+   "object": "outlet",
+   "source": "https://www.ebay.com/itm/305215622884",
+   "license": "unstated, reference use only"
+  },
+  "g4-platedraw": {
+   "object": "outlet",
+   "source": "https://www.alibaba.com/product-detail/Duplex-Wall-Plates-Kit-Home-Electrical_60819911666.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-platebackclean": {
+   "object": "outlet",
+   "source": "https://www.ebay.com/itm/303084547765",
+   "license": "unstated, reference use only"
+  },
+  "g4-despardwhite": {
+   "object": "outlet",
+   "source": "https://www.kyleswitchplates.com/duplex-outlets-receptacles/",
+   "license": "unstated, reference use only"
+  },
+  "g4-recdraw": {
+   "object": "outlet",
+   "source": "https://www.cooper-electric.com/product/detail/1570253/hubbell-wiring-device-crf15whi",
+   "license": "unstated, reference use only"
+  },
+  "g4-recdraw2": {
+   "object": "outlet",
+   "source": "https://storage.googleapis.com/dppuypgjuonnte/duplex-receptacle-dimensions.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-plateback": {
+   "object": "outlet",
+   "source": "https://www.ebay.com/itm/304399509642",
+   "license": "unstated, reference use only"
+  },
+  "g4-screwgap": {
+   "object": "outlet",
+   "source": "https://structuretech.com/loose-outlet/",
+   "license": "unstated, reference use only"
+  },
+  "g4-ivorydirty": {
+   "object": "outlet",
+   "source": "https://www.sselectricalsupply.com/products/wiremold-5507b-blank-faceplate-4-1-4-x-1-7-8-box-of-10-copy-1",
+   "license": "unstated, reference use only"
+  }
+ }
+}

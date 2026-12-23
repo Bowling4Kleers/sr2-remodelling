@@ -1,0 +1,490 @@
+{
+ "object": "Stepped round nozzle tubes on the fountain floor",
+ "slug": "fountain-nozzle-cans",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   561,
+   911,
+   561
+  ],
+  "features": [
+   "ten sided tube in two steps: narrow foot 400 across, wide head 561 across",
+   "head open at the top with a dark hollow, wall 40 thick",
+   "911 high, 13 pieces",
+   "pale to dark grey from top to foot"
+  ],
+  "places": [
+   "13 in sr2_ug_chunk159_malla: 8 at -129.3, -27.5, -1528.5; 98 at 77.4, -20.5, -1526.5; 99 at 77.3, -20.5, -1530.4; 100 at 79.3, -20.5, -1528.5; 101 at 75.3, -20.5, -1528.5; 340 at 76.0, -20.3, -1529.9; 341 at 76.0, -20.3, -1527.1; 342 at 78.8, -20.3, -1527.1; 343 at 78.7, -20.3, -1529.9; 574 at -129.3, -27.1, -1526.6; 575 at -129.3, -27.1, -1530.4; 576 at -127.4, -27.1, -1528.5; 577 at -131.2, -27.1, -1528.5"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Steel nozzle housing with inner jet pipe and lamp ring",
+  "why": "the 1987 and 1990 patents show nozzle, threaded pipe and housing in the floor; the original stands above the floor as a sleeve",
+  "sources": [
+   "US 4,688,720 Nozzle for an architectural fountain, published 1987-08-25, https://patents.google.com/patent/US4688720A/en, drawing seen",
+   "US 4,892,250 Dynamic fountain displays, published 1990-01-09, https://patents.google.com/patent/US4892250A/en, sections seen",
+   "Library photo g42-mf-jets"
+  ],
+  "period": {
+   "introduced": "1987",
+   "source": "US 4,688,720, https://patents.google.com/patent/US4688720A/en",
+   "note": "published August 25, 1987"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Can",
+   "mm": [
+    561,
+    911,
+    561
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Foot tube",
+   "mm": 400,
+   "from": "read from the pictures of the original"
+  },
+  {
+   "what": "Head height",
+   "mm": 380,
+   "from": "read from the pictures of the original"
+  },
+  {
+   "what": "Wall",
+   "mm": 40,
+   "from": "read from the pictures of the original"
+  },
+  {
+   "what": "Inner jet pipe",
+   "mm": 60,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Foot flange",
+   "mm": 480,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g42-fz-nozzle",
+   "g42-mf-jets"
+  ],
+  "back": [
+   "g42-fz-nozzle"
+  ],
+  "side": [
+   "g42-fz-floor"
+  ],
+  "top": [
+   "g42-fz-top",
+   "g42-fz-nozzle"
+  ],
+  "underside": [
+   "g42-fz-floor"
+  ]
+ },
+ "parts": [
+  {
+   "id": "foot-tube",
+   "shape": "Round tube 400 across with a rolled lower edge and one lengthwise weld",
+   "size_mm": [
+    400,
+    531,
+    400
+   ],
+   "joins": "welded on the foot flange",
+   "photos": [
+    "g42-fz-floor"
+   ],
+   "material": "Dull fountain steel",
+   "details": [
+    "lime runs",
+    "brown weld line"
+   ]
+  },
+  {
+   "id": "head",
+   "shape": "Round wide head 561 across with a short sloped step below and a rounded rim 40 thick",
+   "size_mm": [
+    561,
+    380,
+    561
+   ],
+   "joins": "welded on the foot tube",
+   "photos": [
+    "g42-fz-nozzle"
+   ],
+   "material": "Dull fountain steel",
+   "details": [
+    "white lime crust at the rim"
+   ]
+  },
+  {
+   "id": "foot-flange",
+   "shape": "Round plate 10 thick with six screw holes, rubber ring below",
+   "size_mm": [
+    480,
+    10,
+    480
+   ],
+   "joins": "screwed on the basin floor",
+   "photos": [
+    "g42-fz-floor"
+   ],
+   "material": "Dull fountain steel",
+   "details": [
+    "slime edge"
+   ]
+  },
+  {
+   "id": "jet-pipe",
+   "shape": "Round brass jet with a flat fan mouth on a threaded pipe, 120 below the rim",
+   "size_mm": [
+    160,
+    240,
+    60
+   ],
+   "joins": "screwed on the pipe thread",
+   "photos": [
+    "g42-fz-nozzle"
+   ],
+   "material": "Dark brass",
+   "details": [
+    "green salts"
+   ]
+  },
+  {
+   "id": "inner-ring",
+   "shape": "Flat round plate with a middle hole for the jet and 24 punched holes of 14",
+   "size_mm": [
+    470,
+    4,
+    470
+   ],
+   "joins": "rests on three tabs",
+   "photos": [
+    "g42-fz-top"
+   ],
+   "material": "Dark wet steel",
+   "details": [
+    "leaf and coin on it"
+   ]
+  },
+  {
+   "id": "supply",
+   "shape": "Flexible hose and valve body below the plate, seen through the holes",
+   "size_mm": [
+    60,
+    400,
+    60
+   ],
+   "joins": "hose clips",
+   "photos": [
+    "g42-fz-floor"
+   ],
+   "material": "Dark rubber",
+   "details": [
+    "slime"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "flange-bolt",
+   "type": "hexagon bolt",
+   "head": "hexagon",
+   "drive": "outer hexagon",
+   "finish": "stainless steel",
+   "size_mm": [
+    17,
+    40
+   ],
+   "count": 6,
+   "where": "foot flange",
+   "photos": [
+    "g42-fz-floor"
+   ]
+  },
+  {
+   "id": "hose-clip",
+   "type": "band clip",
+   "head": "band",
+   "drive": "slot",
+   "finish": "stainless steel",
+   "size_mm": [
+    70,
+    12
+   ],
+   "count": 2,
+   "where": "hose ends",
+   "photos": [
+    "g42-fz-floor"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "jet-pipe",
+   "travel": "low bubbling water column 200 to 350 high, changes every few seconds",
+   "gap_mm": "valve controlled jets of the 1990 drawing; shown only when the game fountain runs"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dull fountain steel",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal012",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.478,
+    0.486,
+    0.478
+   ],
+   "roughness": [
+    0.38,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "slide scratches",
+     "where": "shelf tops",
+     "how": "parallel dark lines front to back"
+    },
+    {
+     "what": "chips",
+     "where": "front lips and corners",
+     "how": "bare steel 2 to 8"
+    },
+    {
+     "what": "dust",
+     "where": "behind goods",
+     "how": "grey film with clean outlines of goods"
+    },
+    {
+     "what": "shoe black",
+     "where": "base front",
+     "how": "rubber strokes"
+    }
+   ],
+   "uv": "trim sheet at 1024 px per m; shelf tops unique on 2048"
+  },
+  {
+   "name": "Dark brass",
+   "scan": [
+    "Metal009",
+    "Metal027",
+    "Scratches003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.5,
+    0.36,
+    0.18
+   ],
+   "roughness": [
+    0.3,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "tarnish",
+     "where": "whole strip",
+     "how": "brown to black-brown film"
+    },
+    {
+     "what": "polished stretch",
+     "where": "in walk lanes",
+     "how": "clear yellow line"
+    },
+    {
+     "what": "scratches",
+     "where": "across the strip",
+     "how": "fine lines from sand under shoes"
+    }
+   ],
+   "uv": "2048 px per m, strip sheet 256 by 2048"
+  },
+  {
+   "name": "Dark wet steel",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.165,
+    0.173,
+    0.173
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners from 300 to 1700",
+     "how": "dark grey steel shows as a line 1 to 3 wide"
+    },
+    {
+     "what": "cleaner film",
+     "where": "beside the glass",
+     "how": "pale dried run marks and wipe arcs"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and at door posts",
+     "how": "bare spots 3 to 15, a few with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces of level bars",
+     "how": "grey film, thick where no hand reaches"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m along the bar, each bar offset; edge wear from a curvature mask in the second UV set"
+  },
+  {
+   "name": "Dark rubber",
+   "scan": [
+    "Rubber001",
+    "Rubber004",
+    "SurfaceImperfections013",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.157,
+    0.157,
+    0.165
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "scuffs",
+     "where": "edges",
+     "how": "grey strokes"
+    },
+    {
+     "what": "dust",
+     "where": "grooves",
+     "how": "pale fill"
+    },
+    {
+     "what": "shine",
+     "where": "hand places",
+     "how": "smoother patches"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for stains and grime"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dull fountain steel",
+   "Dark brass",
+   "Dark wet steel",
+   "Dark rubber"
+  ],
+  "seams and panel gaps": [
+   "foot-tube",
+   "head"
+  ],
+  "vents and grilles": [
+   "inner-ring"
+  ],
+  "cables and strain relief": [
+   "supply"
+  ],
+  "feet and casters": [
+   "foot-flange"
+  ],
+  "back": [
+   "head",
+   "foot-tube"
+  ],
+  "underside": [
+   "foot-flange"
+  ],
+  "labels and print": {
+   "absent": "no words, labels or prints in the original and none are added"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens or turns on it"
+  },
+  "welds": {
+   "absent": "no welded joint: parts are glued, screwed or moulded"
+  },
+  "screens and lights": {
+   "absent": "no light or screen belongs to it"
+  }
+ },
+ "lods": [
+  {
+   "triangles": 1500,
+   "keeps": "with holes, jet and bolts"
+  },
+  {
+   "triangles": 620,
+   "keeps": "holes in the texture"
+  },
+  {
+   "triangles": 190,
+   "keeps": "stepped round can"
+  },
+  {
+   "triangles": 40,
+   "keeps": "ten sided can"
+  }
+ ],
+ "steps": [
+  "Take places of all 13 cans from B8 and their distance to the basin.",
+  "Turn the ten sides into a true round with 48 steps.",
+  "Build thickness, step, rim, flange and bolts.",
+  "Build inner ring, jet, pipe and hose.",
+  "Add lime crust and runs that follow gravity.",
+  "Turn weld lines of the copies away from the walker."
+ ],
+ "proof": [
+  "One can beside the original.",
+  "View into the open head.",
+  "Rim crust at 100 mm.",
+  "Flange with bolts on the floor.",
+  "Roundness of the outline."
+ ],
+ "reuse": [
+  "round-mall-fountain: steel and lime ways"
+ ],
+ "decisions": [
+  {
+   "question": "Choice for the part: real use",
+   "chosen": "read as nozzle sleeve",
+   "why": "its list name is fountain spawn and it stands on the fountain floor; no product with this exact stepped form was found"
+  }
+ ],
+ "open": [],
+ "photo_sources": {}
+}

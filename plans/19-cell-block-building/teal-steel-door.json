@@ -1,0 +1,591 @@
+{
+ "object": "Outer teal steel door with mitred frame of the cell block and its roof buildings (door faces of Hull01, Huge01, HugeC02, HugeC07, HugeC08; far card ALDorrs01)",
+ "slug": "teal-steel-door",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1340,
+   2280,
+   160
+  ],
+  "features": [
+   "Flush teal leaf in a wide flat frame of the same colour with mitred upper corners",
+   "square dark window high in the middle with a raised flat rim",
+   "small dark upright lock plate on the left with brown worn grip",
+   "deep black gap round the leaf on three sides",
+   "frame legs run to the ground without a sill",
+   "black green damp stain over the lowest 200"
+  ],
+  "places": [
+   "nine doors 1340 x 2280: four in object 564, one each in objects 265, 528 and 533, two in object 534 of sr2_chunk140; sr2_chunk140_al object 0 is the two triangle far card for the same doors"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Hollow metal flush door with pressed mitred steel frame and small vision panel, American institutional type sold since the 1920s",
+  "why": "The game door is a flat steel leaf without panels in a mitred frame with a small rimmed window: that is a hollow metal door. Library photos show the clean type in a prison corridor and the rusted type in old batteries.",
+  "sources": [
+   "https://patents.google.com/patent/US1297534A/en",
+   "https://www.steeldoor.org",
+   "https://commons.wikimedia.org/wiki/File:Low9Wd1Nov08BattlegroundDoorRust.jpg"
+  ],
+  "period": {
+   "introduced": "before 1920",
+   "source": "https://patents.google.com/patent/US1297534A/en, hollow metal door patent numbered in 1919, taken over from the finished plan 18-coal-tunnel/steel-exterior-door",
+   "note": "sure for the leaf type; the exact maker of a leaf with this window size was not searched"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "door with frame",
+   "mm": [
+    1340,
+    2280
+   ],
+   "from": "measured on objects 564 and 265"
+  },
+  {
+   "what": "frame face width",
+   "mm": 145,
+   "from": "measured from the enlarged side picture of object 265"
+  },
+  {
+   "what": "leaf",
+   "mm": [
+    1010,
+    2130,
+    45
+   ],
+   "from": "measured from the same picture, 45 is the common 1 3/4 inch leaf"
+  },
+  {
+   "what": "gap round the leaf",
+   "mm": [
+    8,
+    14
+   ],
+   "from": "measured: the dark line is about 14 wide in the picture"
+  },
+  {
+   "what": "window glass",
+   "mm": [
+    375,
+    345
+   ],
+   "from": "measured from the same picture"
+  },
+  {
+   "what": "window rim",
+   "mm": [
+    475,
+    415,
+    12
+   ],
+   "from": "measured from the same picture, thickness estimate"
+  },
+  {
+   "what": "lock plate",
+   "mm": [
+    95,
+    205,
+    14
+   ],
+   "from": "measured from the same picture, thickness estimate"
+  },
+  {
+   "what": "lock plate height above ground",
+   "mm": 1160,
+   "from": "measured from the same picture, plate middle"
+  }
+ ],
+ "views": {
+  "front": [
+   "door0_7",
+   "g18-sd-battery"
+  ],
+  "back": [
+   "g4-olddoor-back",
+   "g18-sd-battery"
+  ],
+  "side": [
+   "g4-hm-explode",
+   "g18-sd-gatehouse"
+  ],
+  "top": [
+   "g4-hm-explode",
+   "g4-headdetail"
+  ],
+  "underside": [
+   "g18-sd-gatehouse",
+   "g4-hm-explode"
+  ]
+ },
+ "parts": [
+  {
+   "id": "leaf",
+   "shape": "Two flat 1.3 thick face sheets round pressed channels, small rounded folds at all edges, slight oil can bulge",
+   "size_mm": "1010 x 2130 x 45",
+   "joins": "Hangs in the frame on three hinges",
+   "photos": [
+    "door0_7",
+    "g4-hm-explode",
+    "g18-sd-battery"
+   ],
+   "material": "old teal door paint",
+   "details": [
+    "edge seam in the middle of the thickness",
+    "dents at boot height",
+    "open rusted hem below"
+   ]
+  },
+  {
+   "id": "frame",
+   "shape": "Pressed steel frame with 145 wide face, 50 return, rebate 16 deep and mitred welded corners as drawn in the original",
+   "size_mm": "1340 x 2280 x 160",
+   "joins": "Grouted in the wall opening",
+   "photos": [
+    "door0_7",
+    "g4-headdetail"
+   ],
+   "material": "old teal door paint",
+   "details": [
+    "fine cracked mitre line",
+    "sealant bead to concrete",
+    "rusted feet"
+   ]
+  },
+  {
+   "id": "window",
+   "shape": "Square opening with flat screwed rim on both faces, wired glass 6 thick set in putty",
+   "size_mm": "475 x 415 x 20",
+   "joins": "Sits in the leaf 1.5 metres above ground",
+   "photos": [
+    "g4-olddoor-window",
+    "g10-sk-wired",
+    "door0_7"
+   ],
+   "material": "dirty wired glass",
+   "details": [
+    "eight oval head screws",
+    "putty line",
+    "one glass has a crack running along the wire"
+   ]
+  },
+  {
+   "id": "lock-plate",
+   "shape": "Dark bronze plate with key cylinder in the upper half and a worn bent finger pull in the lower half",
+   "size_mm": "95 x 205 x 28",
+   "joins": "Four screws hold it on the leaf, left side as in the original",
+   "photos": [
+    "g4-olddoor-lock",
+    "g8-door-jail-door-lockbox",
+    "g18-sd-gatehouse"
+   ],
+   "material": "dark worn bronze",
+   "details": [
+    "raised rim",
+    "keyway",
+    "pull worn to bright brass",
+    "scratches round the keyway"
+   ]
+  },
+  {
+   "id": "hinges",
+   "shape": "Three five-knuckle hinges, only pins and knuckles visible in the gap on the right",
+   "size_mm": "115 x 14 round",
+   "joins": "Leaves recessed in leaf edge and frame",
+   "photos": [
+    "g4-olddoor-front",
+    "g18-sd-bunker",
+    "g18-sd-gatehouse"
+   ],
+   "material": "dark worn bronze",
+   "details": [
+    "paint bridged over the knuckles",
+    "rust line below"
+   ]
+  },
+  {
+   "id": "sill-strip",
+   "shape": "Worn flat steel strip under the leaf with two countersunk screws and dirt in both ends",
+   "size_mm": "1050 x 100 x 8",
+   "joins": "Screwed on the concrete below the leaf",
+   "photos": [
+    "g19-ps-frame",
+    "g18-sd-battery"
+   ],
+   "material": "dark worn bronze",
+   "details": [
+    "bent end",
+    "bright path in the middle"
+   ]
+  },
+  {
+   "id": "inner-face",
+   "shape": "Back of the leaf with same rim, plain push plate and closer holes left from an older closer",
+   "size_mm": "1010 x 2130",
+   "joins": "Same leaf, seen only when a door stands open",
+   "photos": [
+    "g4-olddoor-back",
+    "g18-sd-battery"
+   ],
+   "material": "old teal door paint",
+   "details": [
+    "four empty screw holes",
+    "pale square of a removed notice"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "rim-screws",
+   "type": "oval head machine screw",
+   "head": "round 8",
+   "drive": "slot",
+   "finish": "painted over",
+   "size_mm": [
+    4,
+    20
+   ],
+   "count": 16,
+   "where": "window rims, both faces",
+   "photos": [
+    "g4-olddoor-window"
+   ]
+  },
+  {
+   "id": "lock-screws",
+   "type": "flat head screw",
+   "head": "round 9",
+   "drive": "slot",
+   "finish": "dark bronze",
+   "size_mm": [
+    5,
+    30
+   ],
+   "count": 4,
+   "where": "lock plate",
+   "photos": [
+    "g8-door-jail-door-lockbox",
+    "g4-olddoor-lock"
+   ]
+  },
+  {
+   "id": "sill-screws",
+   "type": "flat head screw",
+   "head": "round 12",
+   "drive": "slot",
+   "finish": "worn bright",
+   "size_mm": [
+    6,
+    50
+   ],
+   "count": 2,
+   "where": "sill strip",
+   "photos": [
+    "g18-sd-battery"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "leaf",
+   "travel": "opens outward to 95 degrees, shut in the scene",
+   "gap_mm": 4
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "door-stencil",
+   "text": "STILWATER CORRECTIONAL",
+   "symbol": "small block stencil below the window",
+   "source": "library.py brand for prison doors gives this game stencil",
+   "size_mm": "letter height 45, two lines 480 wide",
+   "place": "leaf, 1250 to 1360 above the ground, on three of the nine doors",
+   "sits": "sprayed on the paint, half worn",
+   "brand": "Stilwater Correctional",
+   "brand_file": "Library/brands/cut/stilwater-correctional-stencil.png",
+   "brand_texture": "pi_intsignage_co"
+  }
+ ],
+ "materials": [
+  {
+   "name": "old teal door paint",
+   "scan": [
+    "PaintedMetal012",
+    "green_metal_rust",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    92,
+    130,
+    124
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "paint worn to brown primer",
+     "where": "round the lock and push height",
+     "how": "patch 180 by 260, 96,76,60, paint edge .3 high"
+    },
+    {
+     "what": "rust at the lower edge",
+     "where": "last 150 of leaf and frame",
+     "how": "blisters 4 to 18 across, 116,70,40"
+    },
+    {
+     "what": "dark hand dirt",
+     "where": "lock side edge",
+     "how": "overlay 40 percent, 60 wide"
+    }
+   ],
+   "uv": "Leaf front, leaf back and frame in one 2048 sheet at 850 px per metre, made in teal-steel-door"
+  },
+  {
+   "name": "dark worn bronze",
+   "scan": [
+    "Metal049A",
+    "Rust003",
+    "Scratches003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    70,
+    54,
+    40
+   ],
+   "roughness": [
+    0.35,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "bright brass",
+     "where": "lip of the pull and keyway rim",
+     "how": "164,126,74, roughness .28"
+    },
+    {
+     "what": "green brown film",
+     "where": "plate field",
+     "how": "62,60,44 at 40 percent"
+    },
+    {
+     "what": "paint smear",
+     "where": "plate edge",
+     "how": "teal, 2 to 5 wide"
+    }
+   ],
+   "uv": "Small parts share one 1024 sheet with the door variants"
+  },
+  {
+   "name": "dirty wired glass",
+   "scan": [
+    "Smear005",
+    "SurfaceImperfections007"
+   ],
+   "finish": "clear",
+   "rgb": [
+    70,
+    82,
+    82
+   ],
+   "roughness": [
+    0.15,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "lower corners",
+     "how": "grey film, 50 percent, round shape"
+    },
+    {
+     "what": "wire net",
+     "where": "inside the glass",
+     "how": "12 mm hexagon wire, 0.5 thick, in the normal and colour map"
+    },
+    {
+     "what": "wiped trace",
+     "where": "one door only",
+     "how": "curved cleaner stripe"
+    }
+   ],
+   "uv": "One 512 square per door variant"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "old teal door paint",
+   "dark worn bronze",
+   "dirty wired glass"
+  ],
+  "labels and print": [
+   "leaf"
+  ],
+  "seams and panel gaps": [
+   "leaf",
+   "frame"
+  ],
+  "vents and grilles": {
+   "absent": "plain leaf without vent in the original"
+  },
+  "hinges and latches": [
+   "hinges",
+   "lock-plate"
+  ],
+  "feet and casters": [
+   "sill-strip"
+  ],
+  "cables and strain relief": {
+   "absent": "no wire runs to these doors in the original"
+  },
+  "welds": [
+   "frame"
+  ],
+  "screens and lights": {
+   "absent": "no lamp or lit part on this door"
+  },
+  "back": [
+   "inner-face"
+  ],
+  "underside": [
+   "leaf",
+   "sill-strip"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3900,
+   "keeps": "folded edges, frame profile, window rim with screws, lock plate, hinge knuckles"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "flat leaf, frame profile, window rim and lock as simple boxes"
+  },
+  {
+   "triangles": 260,
+   "keeps": "frame and leaf boxes, lock in the map"
+  },
+  {
+   "triangles": 2,
+   "keeps": "picture card in place of object ALDorrs01"
+  }
+ ],
+ "steps": [
+  "Trace frame, window and lock from the enlarged original picture",
+  "Fold leaf and frame as real sheet profiles after g4-hm-explode",
+  "Build window rim, putty and wired glass",
+  "Build lock plate with cylinder and finger pull and set it at 1160",
+  "Add hinge knuckles, sill strip and wall sealant",
+  "Make three paint variants with the same stain at the lower edge and one stencil version",
+  "Place the nine doors, two of them mirrored only where the original is mirrored",
+  "Build detail levels and bake the far card from the finished door"
+ ],
+ "proof": [
+  "Door covers the original 1340 x 2280 face within 3",
+  "Black gap stays visible at 15 metres",
+  "Lock plate sits on the same side as in the original picture",
+  "Stencil can be read at 3 metres",
+  "Paint, rim and lock looked at from 0.5 metre beside door0_7"
+ ],
+ "reuse": [
+  "leaf build and edge profile from 18-coal-tunnel/steel-exterior-door"
+ ],
+ "decisions": [
+  {
+   "question": "Use 4-building/metal-door-b instead?",
+   "chosen": "No, own plan for this door",
+   "why": "That one is a riveted jail door with straps; the outer door is a flat leaf in a mitred frame"
+  },
+  {
+   "question": "What is the small dark plate?",
+   "chosen": "Cylinder and finger pull on one plate",
+   "why": "The picture shows a dark upright plate with two brown parts and no lever standing out"
+  },
+  {
+   "question": "Stencil on an unmarked original door",
+   "chosen": "On three of nine doors only",
+   "why": "The original has no print; a few stencils tie the doors to the prison without covering the plain look"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "door0_7": {
+   "object": "Hollow metal door with kick plate",
+   "source": "https://magnificenthardware.com/products/entrance-door-stainless-kick-plate",
+   "license": "unstated, reference use only"
+  },
+  "g18-sd-battery": {
+   "object": "steel exterior door",
+   "source": "https://commons.wikimedia.org/wiki/File:Low9Wd1Nov08BattlegroundDoorRust.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-olddoor-back": {
+   "object": "metal door",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/1920s-heavy-steel-prison-door/id-f_2582342/",
+   "license": "unstated, reference use only"
+  },
+  "g4-hm-explode": {
+   "object": "metal door",
+   "source": "https://dunbarton.com/hollow-metal/",
+   "license": "unstated, reference use only"
+  },
+  "g18-sd-gatehouse": {
+   "object": "steel exterior door",
+   "source": "https://commons.wikimedia.org/wiki/File:119th_St_Croton_Aquaduct_gatehouse_front_door.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-headdetail": {
+   "object": "entrance surround",
+   "source": "https://lecikelawitanggaltrent.web.app/gallery/spacing-of-construction-joints-in-concrete-walls.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-olddoor-window": {
+   "object": "metal door",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/1920s-heavy-steel-prison-door/id-f_2582342/",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-wired": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Lucarne_de_toit.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-olddoor-lock": {
+   "object": "metal door",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/1920s-heavy-steel-prison-door/id-f_2582342/",
+   "license": "unstated, reference use only"
+  },
+  "g8-door-jail-door-lockbox": {
+   "object": "door",
+   "source": "https://www.1stdibs.com/furniture/wall-decorations/wall-mounted-sculptures/1920s-1930s-american-jail-door/id-f_3806632",
+   "license": "unstated, reference use only"
+  },
+  "g4-olddoor-front": {
+   "object": "metal door",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/1920s-heavy-steel-prison-door/id-f_2582342/",
+   "license": "unstated, reference use only"
+  },
+  "g18-sd-bunker": {
+   "object": "steel exterior door",
+   "source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_ehem._Munitionslager_Visbeck,_Heizzentrale_--_2026_--_2301.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-ps-frame": {
+   "object": "steel window",
+   "source": "https://www.nps.gov/orgs/1739/upload/preservation-brief-13-steel-windows.pdf",
+   "license": "unstated, reference use only"
+  }
+ }
+}

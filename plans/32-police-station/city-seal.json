@@ -1,0 +1,530 @@
+{
+ "object": "Seal of the City of Stilwater on walls, floor and glass (SRPS_CitySeal)",
+ "slug": "city-seal",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   2000,
+   20,
+   2000
+  ],
+  "features": [
+   "round seal: blue ring with gold edge and white letters SEAL OF THE CITY OF STILWATER, three white stars at the bottom",
+   "inner picture of a dark tower with a lighter roof and skyline, yellow and orange sun rays on a pink sky with four stars, dark blue and gold water",
+   "eight copies of different size from 1373 to 6762 across",
+   "flat pictures in the original, on walls, on the lobby floor and on glass"
+  ],
+  "places": [
+   "World position x, height, z in metres. 4 in sr2_intsrmispolice02: object 31 at -609.8, 9.1, 406.4; object 411 at -624.4, 4.1, 399.6; object 412 at -624.4, 4.1, 400.9; object 1135 at -631.6, 9.1, 408.2. 4 in sr2_intsrmispolice01: object 98 at -650.6, 3.3, 380.9; object 292 at -694.0, 0.5, 387.0; object 501 at -667.0, 5.3, 370.0; object 502 at -627.5, 15.6, 380.8. Object A502 is the floor or large version, 6762 across; B411 is 1373 across. The turned flat pictures face the room."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "painted and enamelled cast seal for walls, terrazzo inlay for the floor, printed film for glass",
+  "why": "City halls and police stations carry their seal as a cast and painted round on walls and as an inlay with metal strips in the stone floor. The game uses one flat picture for all, so material follows the place.",
+  "sources": [
+   "round police emblem on a wall beside a flag - https://carrot-top.com/Brigadier-Indoor-Hardware-Set",
+   "round seals on a lectern and in a state room - https://commons.wikimedia.org/wiki/File:State_Reception_Room,_Rhode_Island_State_House.jpg",
+   "raised seal with blue enamel and gold edge - https://www.1stdibs.com/jewelry/brooches/brooches/alabama-sheriff-police-presentation-badge-authentic-gold-dated-1-16-1939/id-j_1679863",
+   "Mounting drawings for cast plaques - https://masterworkplaques.squarespace.com/blog/tag/Mounting+Techniques"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://masterworkplaques.squarespace.com/blog/tag/Mounting+Techniques",
+   "note": "Cast and painted plaques are a trade form without a product year; the page shows an old cast plaque and the mounting ways. The seal itself is an invention of the game."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "largest seal (6762 x 6735)",
+   "mm": [
+    6762,
+    6735
+   ],
+   "from": "mesh A502"
+  },
+  {
+   "what": "small seal (1373 x 1359)",
+   "mm": [
+    1373,
+    1359
+   ],
+   "from": "mesh B411"
+  },
+  {
+   "what": "ring width, part of the diameter",
+   "mm": 0.15,
+   "from": "texture cityseal, 44 of 292 half pixels, own reading"
+  },
+  {
+   "what": "letters, part of the diameter",
+   "mm": 0.075,
+   "from": "texture, own reading"
+  },
+  {
+   "what": "relief depth at 1373",
+   "mm": 12,
+   "from": "estimate from the cast badge in photo g32-badge-tilt"
+  },
+  {
+   "what": "metal strip of the inlay",
+   "mm": 3,
+   "from": "normal divider strip, estimate"
+  },
+  {
+   "what": "glass film",
+   "mm": 0.2,
+   "from": "estimate"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-flag-police",
+   "g32-pod-seal",
+   "g32-badge-front"
+  ],
+  "back": {
+   "none": "Rear faces lie against wall, floor or glass and no photo of the rear of a wall seal was found.",
+   "tried": [
+    "cast city seal plaque back side",
+    "wall seal rear studs photo",
+    "police seal wall plaque back",
+    "masterwork plaques mounting"
+   ],
+   "instead": "Wall version: flat dark cast back with four studs and a turned edge as in drawing g32-let-plaquehidden. Glass version: the mirrored picture is seen from behind as in the original."
+  },
+  "side": [
+   "g32-badge-tilt",
+   "g32-let-plaquehidden"
+  ],
+  "top": [
+   "g32-badge-shadow"
+  ],
+  "underside": {
+   "none": "The lower edge of a wall seal was not photographed; it is the same round rim.",
+   "tried": [
+    "round wall seal from below",
+    "cast seal lower edge photo",
+    "city seal plaque side photo",
+    "city hall seal mounted"
+   ],
+   "instead": "Rim 20 deep with rounded front edge and studs in the 6 gap."
+  }
+ },
+ "parts": [
+  {
+   "id": "rim",
+   "shape": "Round outer ring of gold tone, raised 8 over the blue field with a half round front, 96 sides at the near level.",
+   "size_mm": [
+    1373,
+    20,
+    1373
+   ],
+   "joins": "one casting with the field; four studs behind",
+   "photos": [
+    "g32-badge-front",
+    "g32-let-plaquehidden"
+   ],
+   "material": "Gold leaf paint",
+   "details": [
+    "dust on the upper quarter",
+    "dark line toward the blue"
+   ]
+  },
+  {
+   "id": "blue-ring",
+   "shape": "Flat blue ring sunk 4 below rim and inner ring, filled with paint that has a fine wavy surface.",
+   "size_mm": [
+    1290,
+    4,
+    1290
+   ],
+   "joins": "painted into the casting",
+   "photos": [
+    "g32-badge-front"
+   ],
+   "material": "Seal enamel paints",
+   "details": [
+    "paint gathers 1 wide at the edges"
+   ]
+  },
+  {
+   "id": "letters",
+   "shape": "White letters with serifs SEAL OF THE CITY OF STILWATER along the ring, raised 3; small words OF THE and OF smaller as in the original.",
+   "size_mm": [
+    100,
+    3,
+    100
+   ],
+   "joins": "cast on the ring, painted",
+   "photos": [
+    "g32-badge-eagle",
+    "g32-badge-front"
+   ],
+   "material": "Seal enamel paints",
+   "details": [
+    "sharp outline",
+    "edges slightly worn to gold on the wall seals within reach"
+   ]
+  },
+  {
+   "id": "stars",
+   "shape": "Three white five point stars at the bottom of the ring and four small ones in the sky, slightly domed.",
+   "size_mm": [
+    70,
+    3,
+    70
+   ],
+   "joins": "cast and painted",
+   "photos": [
+    "g32-badge-front"
+   ],
+   "material": "Seal enamel paints",
+   "details": [
+    "four in the sky in pairs left and right of the roof"
+   ]
+  },
+  {
+   "id": "picture-field",
+   "shape": "Inner round picture in stepped low relief: sky 0, rays 1, skyline 3, tower 5, water with wave cuts 1.",
+   "size_mm": [
+    940,
+    6,
+    940
+   ],
+   "joins": "cast, painted by hand",
+   "photos": [
+    "g32-badge-front",
+    "g32-badge-shadow"
+   ],
+   "material": "Seal enamel paints",
+   "details": [
+    "tower with lighter slanted roof",
+    "colour borders 0.5 dark line"
+   ]
+  },
+  {
+   "id": "floor-inlay",
+   "shape": "Same drawing as polished stone chips between thin metal strips, flush with the lobby floor, for the floor copies.",
+   "size_mm": [
+    6762,
+    1,
+    6762
+   ],
+   "joins": "cast in the floor and ground flat",
+   "photos": [
+    "g32-pod-seal"
+   ],
+   "material": "Seal floor terrazzo",
+   "details": [
+    "strips 3 wide in brass",
+    "walked shine across the middle"
+   ]
+  },
+  {
+   "id": "glass-film",
+   "shape": "Same drawing as a clear edged film on glass with the mirrored picture behind.",
+   "size_mm": [
+    2000,
+    0.2,
+    2000
+   ],
+   "joins": "glued to the pane",
+   "photos": [
+    "g32-flag-police"
+   ],
+   "material": "Seal enamel paints",
+   "details": [
+    "three small bubbles",
+    "one lifted edge 10 long"
+   ]
+  },
+  {
+   "id": "back",
+   "shape": "Dark flat rear of the casting with turned edge and four stud bosses.",
+   "size_mm": [
+    1340,
+    8,
+    1340
+   ],
+   "joins": "studs in the wall with glue",
+   "photos": [
+    "g32-let-plaquehidden",
+    "g32-let-mount"
+   ],
+   "material": "Seal enamel paints",
+   "details": [
+    "rough cast skin",
+    "only visible in the gap"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "seal",
+   "text": "SEAL OF THE CITY OF STILWATER",
+   "symbol": "tower and skyline before sun rays, seven stars",
+   "source": "game texture cityseal, 256 by 256",
+   "size_mm": [
+    1373,
+    12,
+    1373
+   ],
+   "place": "whole seal",
+   "sits": "cast relief, inlay or film by place",
+   "brand": "Stilwater"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Seal enamel paints",
+   "scan": [
+    "PaintedMetal014",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.075,
+    0.2,
+    0.33
+   ],
+   "roughness": [
+    0.25,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper letters and upper rim",
+     "how": "grey thin film"
+    },
+    {
+     "what": "paint chips",
+     "where": "rim and letters below 1900",
+     "how": "0.5 to 2 wide, brass below"
+    },
+    {
+     "what": "cleaning haze",
+     "where": "middle",
+     "how": "soft cloudy circles"
+    }
+   ],
+   "uv": "One square picture redrawn from cityseal at 2048 by 2048, same drawing for all copies"
+  },
+  {
+   "name": "Gold leaf paint",
+   "scan": [
+    "Metal048C",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.5,
+    0.38,
+    0.17
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "dark dirt line",
+     "where": "toward the blue ring",
+     "how": "brown 0.5 to 1 wide"
+    },
+    {
+     "what": "rubbed places",
+     "where": "lower half",
+     "how": "paler and smoother"
+    },
+    {
+     "what": "dust",
+     "where": "upper quarter",
+     "how": "grey film"
+    }
+   ],
+   "uv": "Ring strip along the round, 10.24 px per cm"
+  },
+  {
+   "name": "Seal floor terrazzo",
+   "scan": [
+    "Terrazzo009",
+    "Scratches002",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.1,
+    0.2,
+    0.32
+   ],
+   "roughness": [
+    0.15,
+    0.45
+   ],
+   "wear": [
+    {
+     "what": "walk paths",
+     "where": "from door to desk across the seal",
+     "how": "duller band 900 wide with soft edges"
+    },
+    {
+     "what": "heel marks",
+     "where": "path edges",
+     "how": "black curved lines 20 to 80 long"
+    },
+    {
+     "what": "dirt",
+     "where": "along the brass strips",
+     "how": "dark line 1 wide"
+    }
+   ],
+   "uv": "World-size mapping at 5.12 px per cm, colours by a mask from the seal picture"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Seal enamel paints",
+   "Gold leaf paint",
+   "Seal floor terrazzo"
+  ],
+  "labels and print": [
+   "glass-film",
+   "letters"
+  ],
+  "seams and panel gaps": [
+   "floor-inlay",
+   "rim"
+  ],
+  "vents and grilles": {
+   "absent": "solid round without openings"
+  },
+  "hinges and latches": {
+   "absent": "no moving part"
+  },
+  "feet and casters": {
+   "absent": "fixed on wall, floor or glass"
+  },
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": {
+   "absent": "one casting"
+  },
+  "screens and lights": {
+   "absent": "not lit in the original"
+  },
+  "back": [
+   "back",
+   "glass-film"
+  ],
+  "underside": [
+   "rim",
+   "back"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3400,
+   "keeps": "rim, letters and tower edge as real relief; floor and glass copies use only 96 triangles"
+  },
+  {
+   "triangles": 1200,
+   "keeps": "rim real, letters in the normal texture"
+  },
+  {
+   "triangles": 220,
+   "keeps": "round disc with rim"
+  },
+  {
+   "triangles": 32,
+   "keeps": "flat round with 16 sides"
+  }
+ ],
+ "steps": [
+  "Redraw the seal as clean curves over the original texture at 2048, check each letter and star position",
+  "Make mask, height and colour maps from the same drawing",
+  "Build the wall version with rim and low relief",
+  "Make the floor version as flush inlay in the lobby floor and the glass version as film",
+  "Decide for each of the eight objects by its plane and height which version it is, sizes from the mesh",
+  "Add dust, walk path and chips according to the place"
+ ],
+ "proof": [
+  "Each copy beside the original at the same place",
+  "Close view of letters and rim in side light",
+  "Floor copy from a low angle: strips flush, walk path visible",
+  "Glass copy from behind",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [
+  "drawing also used small in chief-memorial-plaque and pale in framed-certificates"
+ ],
+ "decisions": [
+  {
+   "question": "One material for all copies?",
+   "chosen": "Three: cast on walls, terrazzo on floors, film on glass",
+   "why": "The original picture has no material at all; the place decides what is real."
+  },
+  {
+   "question": "Relief of a flat picture?",
+   "chosen": "Low relief of 12 at most",
+   "why": "It stays inside the flat place of the original and gives the edges light."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g32-flag-police": {
+   "object": "flag on pole",
+   "source": "https://carrot-top.com/Brigadier-Indoor-Hardware-Set",
+   "license": "unstated, reference use only"
+  },
+  "g32-pod-seal": {
+   "object": "podium",
+   "source": "https://commons.wikimedia.org/wiki/File:State_Reception_Room,_Rhode_Island_State_House.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g32-badge-front": {
+   "object": "police star badge",
+   "source": "https://www.1stdibs.com/jewelry/brooches/brooches/alabama-sheriff-police-presentation-badge-authentic-gold-dated-1-16-1939/id-j_1679863",
+   "license": "unstated, reference use only"
+  },
+  "g32-badge-tilt": {
+   "object": "police star badge",
+   "source": "https://www.1stdibs.com/jewelry/brooches/brooches/alabama-sheriff-police-presentation-badge-authentic-gold-dated-1-16-1939/id-j_1679863",
+   "license": "unstated, reference use only"
+  },
+  "g32-let-plaquehidden": {
+   "object": "raised letters",
+   "source": "https://masterworkplaques.squarespace.com/blog/tag/Mounting+Techniques",
+   "license": "unstated, reference use only"
+  },
+  "g32-badge-shadow": {
+   "object": "police star badge",
+   "source": "https://www.1stdibs.com/jewelry/brooches/brooches/alabama-sheriff-police-presentation-badge-authentic-gold-dated-1-16-1939/id-j_1679863",
+   "license": "unstated, reference use only"
+  },
+  "g32-badge-eagle": {
+   "object": "police star badge",
+   "source": "https://www.1stdibs.com/jewelry/brooches/brooches/alabama-sheriff-police-presentation-badge-authentic-gold-dated-1-16-1939/id-j_1679863",
+   "license": "unstated, reference use only"
+  },
+  "g32-let-mount": {
+   "object": "raised letters",
+   "source": "https://signsofthetimes.com/installing-dimensional-letters/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

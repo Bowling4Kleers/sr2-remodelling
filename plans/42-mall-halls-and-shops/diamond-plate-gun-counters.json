@@ -1,0 +1,486 @@
+{
+ "object": "Bright steel gun shop counters and wall shelves with tread plate tops",
+ "slug": "diamond-plate-gun-counters",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   4140,
+   1005,
+   662
+  ],
+  "features": [
+   "closed register cabinet 662 x 902 x 1665 with a tread plate top that stands over on all sides",
+   "long counter of the same kind 4140",
+   "corner wall shelves with three and four levels, 14900 along the wall",
+   "flat tread plate wall boards",
+   "pale scratched steel sheet (190,191,188)"
+  ],
+  "places": [
+   "4 in sr2_ug_chunk159_mallb: 948 at -134.6, -13.6, -1587.8; 949 at -127.0, -13.5, -1587.9; 984 at -140.8, -14.4, -1583.4; 1196 at -138.4, -13.9, -1587.4"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Shop built sheet steel counters with folded tread plate top",
+  "why": "plain straight sheet faces and an overhanging plate top are read from the meshes; joints follow folded sheet cabinets",
+  "sources": [
+   "Library photos g10-gr-plate, g10-gr-close, g13-door-tread for tread plate",
+   "Library photo g42-gs-merry for a gun shop counter",
+   "US 4,046,083 Gondola shelf structure, published 1977-09-06, https://patents.google.com/patent/US4046083A/en, drawings seen for shelf brackets"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic shop built steel counters; no product page was matched",
+   "note": "no maker or year page belongs to them; sheet and tread plate are older than 2008"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Register cabinet",
+   "mm": [
+    662,
+    902,
+    1665
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Top overhang",
+   "mm": 30,
+   "from": "read from the pictures of the original"
+  },
+  {
+   "what": "Top thickness",
+   "mm": 40,
+   "from": "read from the pictures of the original"
+  },
+  {
+   "what": "Long counter",
+   "mm": [
+    662,
+    1000,
+    4140
+   ],
+   "from": "read from the pictures of the original"
+  },
+  {
+   "what": "Shelf thickness",
+   "mm": 30,
+   "from": "read from the pictures of the original"
+  },
+  {
+   "what": "Sheet",
+   "mm": 1.5,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Corner fold radius",
+   "mm": 3,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g42-gs-merry",
+   "g42-gs-proarms"
+  ],
+  "back": [
+   "g42-gd-back"
+  ],
+  "side": [
+   "g42-gd-side",
+   "g6-sv-side"
+  ],
+  "top": [
+   "g10-gr-plate",
+   "g10-gr-close"
+  ],
+  "underside": [
+   "g42-gd-joint",
+   "g10-gr-close"
+  ]
+ },
+ "parts": [
+  {
+   "id": "cabinet-body",
+   "shape": "Folded sheet box with 3 radius corners, two upright sheet joints on the long side and a set back foot 70 high",
+   "size_mm": [
+    602,
+    862,
+    1605
+   ],
+   "joins": "sheets lap 20 and are riveted",
+   "photos": [
+    "g6-sv-side",
+    "g42-gs-merry"
+   ],
+   "material": "Bright scratched steel",
+   "details": [
+    "hand prints",
+    "belt scratches",
+    "dent at the foot"
+   ]
+  },
+  {
+   "id": "plate-top",
+   "shape": "Tread plate top with edges folded down 40, mitred corners with a fine weld",
+   "size_mm": [
+    662,
+    40,
+    1665
+   ],
+   "joins": "lies over the box and is screwed from inside",
+   "photos": [
+    "g10-gr-close",
+    "g10-gr-plate"
+   ],
+   "material": "Tread plate metal",
+   "details": [
+    "shiny bars at the pay place",
+    "dirt in the corners"
+   ]
+  },
+  {
+   "id": "service-side",
+   "shape": "Open rear with one shelf, two sliding doors in slots and a cash drawer rail",
+   "size_mm": [
+    600,
+    700,
+    1500
+   ],
+   "joins": "shelf on folded lips",
+   "photos": [
+    "g42-gd-back"
+   ],
+   "material": "Dark painted steel",
+   "details": [
+    "door tracks bright",
+    "dust and paper"
+   ]
+  },
+  {
+   "id": "wall-shelves",
+   "shape": "Three and four level corner shelves of tread plate with folded front edge, supported by gusset brackets each 900",
+   "size_mm": [
+    5200,
+    30,
+    400
+   ],
+   "joins": "brackets hook in slotted wall strips",
+   "photos": [
+    "g42-gd-joint",
+    "g42-gd-side"
+   ],
+   "material": "Tread plate metal",
+   "details": [
+    "oil rings",
+    "tape rests"
+   ]
+  },
+  {
+   "id": "wall-boards",
+   "shape": "Flat tread plate boards with corner screws, 5 in front of the wall",
+   "size_mm": [
+    1300,
+    900,
+    5
+   ],
+   "joins": "eight screws with spacers",
+   "photos": [
+    "g13-door-tread"
+   ],
+   "material": "Tread plate metal",
+   "details": [
+    "bright circles round screws"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "board-screw",
+   "type": "hex washer screw",
+   "head": "hexagon with washer",
+   "drive": "hex",
+   "finish": "zinc",
+   "size_mm": [
+    13,
+    5
+   ],
+   "count": 40,
+   "where": "wall boards",
+   "photos": [
+    "g10-gr-plate"
+   ]
+  },
+  {
+   "id": "lap-rivet",
+   "type": "pop rivet",
+   "head": "low dome with hole",
+   "drive": "none",
+   "finish": "aluminium",
+   "size_mm": [
+    8,
+    2
+   ],
+   "count": 36,
+   "where": "sheet laps",
+   "photos": [
+    "g11-sl-group"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "service-side",
+   "travel": "two sliding doors 740 wide move past each other",
+   "gap_mm": "normal sliding cabinet door, estimate"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Tread plate metal",
+   "scan": [
+    "Metal048C",
+    "Metal049B",
+    "Scratches002",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.463,
+    0.455,
+    0.435
+   ],
+   "roughness": [
+    0.34,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "finger polish",
+     "where": "900 to 1400",
+     "how": "smoother, darker with prints"
+    },
+    {
+     "what": "scratches",
+     "where": "lowest 600 and round the locks",
+     "how": "fine bright lines in all directions"
+    },
+    {
+     "what": "brown corners",
+     "where": "welded corners and floor ends",
+     "how": "thin rust film 10 to 40 wide"
+    },
+    {
+     "what": "run marks",
+     "where": "below level bars",
+     "how": "thin pale streaks from cleaning"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m, brushed direction along the bar; second UV set for grime as in genGrdGrime01"
+  },
+  {
+   "name": "Bright scratched steel",
+   "scan": [
+    "Metal009",
+    "Metal049B",
+    "Fingerprints006",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.745,
+    0.749,
+    0.737
+   ],
+   "roughness": [
+    0.28,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "where hands reach",
+     "how": "darker cloudy prints on the brush lines"
+    },
+    {
+     "what": "fine scratches",
+     "where": "lower half and edges",
+     "how": "short bright lines across the brush direction"
+    },
+    {
+     "what": "dirt in corners",
+     "where": "against joints and screws",
+     "how": "grey-brown line 2 to 6 wide"
+    }
+   ],
+   "uv": "brush lines run with the length of each strip; trim sheet 1024 px per m, every piece starts at another place"
+  },
+  {
+   "name": "Dark painted steel",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal012",
+    "Scratches003",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.275,
+    0.275,
+    0.282
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for stains and grime"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Tread plate metal",
+   "Bright scratched steel",
+   "Dark painted steel"
+  ],
+  "seams and panel gaps": [
+   "cabinet-body",
+   "plate-top"
+  ],
+  "hinges and latches": [
+   "service-side"
+  ],
+  "feet and casters": [
+   "cabinet-body"
+  ],
+  "welds": [
+   "plate-top"
+  ],
+  "back": [
+   "service-side"
+  ],
+  "underside": [
+   "wall-shelves",
+   "cabinet-body"
+  ],
+  "labels and print": {
+   "absent": "no words, labels or prints in the original and none are added"
+  },
+  "vents and grilles": {
+   "absent": "no opening or grille belongs to it"
+  },
+  "cables and strain relief": {
+   "absent": "no electric or tied part belongs to it"
+  },
+  "screens and lights": {
+   "absent": "no light or screen belongs to it"
+  }
+ },
+ "lods": [
+  {
+   "triangles": 1900,
+   "keeps": "counter with folds, doors and rivets"
+  },
+  {
+   "triangles": 800,
+   "keeps": "rivets in the normal map"
+  },
+  {
+   "triangles": 220,
+   "keeps": "box with top"
+  },
+  {
+   "triangles": 28,
+   "keeps": "one plain closed box"
+  }
+ ],
+ "steps": [
+  "Take sizes from A1196, A984, A948 and A949.",
+  "Build the folded box with laps, foot and mitred plate top.",
+  "Build service side with shelf, tracks and doors.",
+  "Build shelves with wall strips and hooked brackets, then boards with spacers.",
+  "Paint bar shine, oil rings, belt scratches and prints.",
+  "Set register, boxes and gun cleaning goods from other plans in the original places."
+ ],
+ "proof": [
+  "Cabinet and counter beside the originals.",
+  "Rear with doors half open.",
+  "Close view of mitred corner and bars.",
+  "Shelf from below with brackets.",
+  "Wall board screw and spacer."
+ ],
+ "reuse": [
+  "diamond-plate-shop-shelves: tread plate surface; glass-gun-showcases: gun shop neighbours"
+ ],
+ "decisions": [
+  {
+   "question": "Service side",
+   "chosen": "our choice is: added",
+   "why": "the original has closed boxes; the seller side needs an open rear"
+  },
+  {
+   "question": "Marble like steel pattern",
+   "chosen": "brushed scratches",
+   "why": "the original picture is a scratched steel sheet at low size"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g6-sv-side": {
+   "object": "snack machine",
+   "source": "https://www.amequipmentsales.com/product/automatic-products-113-snack-machine/",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-plate": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-close": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Texture_P7150108.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g13-door-tread": {
+   "object": "door",
+   "source": "https://www.istockphoto.com/photo/white-peeling-paint-on-diamond-plate-wall-gm949482056-259192972",
+   "license": "unstated, reference use only"
+  },
+  "g11-sl-group": {
+   "object": "yard floodlight",
+   "source": "https://www.pinterest.com/pin/vintage-photography-studio-lighting-collection--12666442673510591/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

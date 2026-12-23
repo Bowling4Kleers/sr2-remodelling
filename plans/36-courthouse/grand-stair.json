@@ -1,0 +1,721 @@
+{
+ "object": "Wide marble stair with dark metal nosings between stone side walls",
+ "slug": "grand-stair",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   8138,
+   10909,
+   8196
+  ],
+  "features": [
+   "about 26 straight steps, risers 193 high and treads 302 deep, slope 32.5 degrees",
+   "dark blue-grey strip 40 high at every front edge",
+   "pale marble risers",
+   "side walls with a sloped brown stone band 1290 high and dark cap",
+   "pale veined marble walls above with slab joints",
+   "two sloped plaster ceiling faces",
+   "wide opening with thick dark metal frame to the lobby",
+   "two small pale marble end pieces at the foot"
+  ],
+  "places": [
+   "World position x, height, z in metres. 1 in sr2_intdtmiscourt_lbby: object 75 at -590.9, 23.8, -921.1. It climbs from the lobby floor to the courtroom level behind the gallery."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "straight closed public stair with stone treads, metal nosing strips and stone wall base following the slope",
+  "why": "Photos of public stairs show the treads, base that follows the steps, worn middle and stone ends.",
+  "sources": [
+   "base following the steps, dark treads - https://www.loc.gov/item/va1823/",
+   "section drawings of treads and risers - https://www.loc.gov/item/ca4333",
+   "worn hollow steps - https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/eb4ca13b-ad62-428b-939a-a6c0010a42b3",
+   "front edge form - https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/eb4ca13b-ad62-428b-939a-a6c0010a42b3",
+   "set-in edge piece - https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/eb4ca13b-ad62-428b-939a-a6c0010a42b3"
+  ],
+  "period": {
+   "introduced": 1924,
+   "source": "Page about terrazzo, opened by the planner of group 31 for the plan 31/studio-floors (taken over from that finished plan, not opened again)",
+   "note": "Metal strips set in ground stone floors were in use from 1924; stone stairs themselves are far older."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (8138 x 10909 x 8196)",
+   "mm": [
+    8138,
+    10909,
+    8196
+   ],
+   "from": "mesh L75"
+  },
+  {
+   "what": "rise (193)",
+   "mm": [
+    193
+   ],
+   "from": "mesh L75, levels each 192 to 193"
+  },
+  {
+   "what": "tread depth",
+   "mm": 302,
+   "from": "mesh L75 slope"
+  },
+  {
+   "what": "front strip",
+   "mm": 40,
+   "from": "mesh L75"
+  },
+  {
+   "what": "base band",
+   "mm": 1290,
+   "from": "mesh L75"
+  },
+  {
+   "what": "ceiling levels (7270 to 9090)",
+   "mm": [
+    7270,
+    9090
+   ],
+   "from": "mesh L75 mean heights of the two sloped faces"
+  },
+  {
+   "what": "entry frame (300 deep, 200 wide face)",
+   "mm": [
+    300,
+    200
+   ],
+   "from": "lobby mesh L71 metal faces, face width estimated from the picture"
+  },
+  {
+   "what": "tread slab thickness",
+   "mm": 30,
+   "from": "estimate from g36-sd-stair"
+  },
+  {
+   "what": "strip groove depth",
+   "mm": 2,
+   "from": "estimate"
+  }
+ ],
+ "views": {
+  "front": [
+   "g20-st-worn",
+   "g36-pn-stair"
+  ],
+  "back": [
+   "g17-cc-stair",
+   "g30-oed-stair"
+  ],
+  "side": [
+   "g20-st-side",
+   "g36-sd-stair"
+  ],
+  "top": [
+   "g20-st-nose",
+   "g20-st-worn"
+  ],
+  "underside": [
+   "g17-cc-alc",
+   "g36-sd-stair"
+  ]
+ },
+ "parts": [
+  {
+   "id": "treads",
+   "shape": "Pale marble treads of three slabs each, 30 thick with 2 radius at the front edge, middle worn hollow by 2.",
+   "size_mm": [
+    6700,
+    30,
+    302
+   ],
+   "joins": "bedded on the concrete stair",
+   "photos": [
+    "g20-st-side",
+    "g20-st-worn",
+    "g36-sd-stair"
+   ],
+   "material": "Pale stair marble",
+   "details": [
+    "upright joints staggered",
+    "dull hollow lane at both rails",
+    "dirt in the inner angle"
+   ]
+  },
+  {
+   "id": "risers",
+   "shape": "Flat pale marble face 153 high between the tread below and the metal strip above.",
+   "size_mm": [
+    6700,
+    153,
+    20
+   ],
+   "joins": "glued to the concrete behind",
+   "photos": [
+    "g36-sd-stair",
+    "g20-st-nose"
+   ],
+   "material": "Pale stair marble",
+   "details": [
+    "shoe marks",
+    "joint line below the tread",
+    "two chips per flight"
+   ]
+  },
+  {
+   "id": "front-strips",
+   "shape": "Dark blue-grey metal angle 40 high and 50 deep over each front edge with three shallow grooves on top.",
+   "size_mm": [
+    6700,
+    40,
+    50
+   ],
+   "joins": "screwed into the tread slab",
+   "photos": [
+    "g20-st-nose",
+    "g36-sd-stair"
+   ],
+   "material": "Blue-grey base and frame metal",
+   "details": [
+    "bright worn middle",
+    "grit in grooves",
+    "sunk screws each 300"
+   ]
+  },
+  {
+   "id": "side-band",
+   "shape": "Brown-beige stone slabs cut to the slope, 1290 high with upright joints each 860.",
+   "size_mm": [
+    8138,
+    1290,
+    30
+   ],
+   "joins": "anchored to the side walls, feet cut round the steps",
+   "photos": [
+    "g27-mw-ledge",
+    "g36-pn-stair"
+   ],
+   "material": "Brown-beige base stone",
+   "details": [
+    "step shaped lower edge with 2 joint",
+    "hand grime",
+    "corner chip"
+   ]
+  },
+  {
+   "id": "band-cap",
+   "shape": "Dark sloped cap strip 60 high and 45 deep with a rounded upper edge and closed ends.",
+   "size_mm": [
+    8138,
+    60,
+    45
+   ],
+   "joins": "on top of the band",
+   "photos": [
+    "g27-mw-ledge",
+    "g4-miterjoint"
+   ],
+   "material": "Blue-grey base and frame metal",
+   "details": [
+    "rubbed top",
+    "mitre at both ends",
+    "dust line behind"
+   ]
+  },
+  {
+   "id": "marble-walls",
+   "shape": "Pale veined slabs about 950 high in level rows up to the ceiling, joints 2 wide.",
+   "size_mm": [
+    8138,
+    5450,
+    30
+   ],
+   "joins": "anchored to the wall",
+   "photos": [
+    "g36-ce-lobby",
+    "g27-mw-slabs"
+   ],
+   "material": "Veined wall marble",
+   "details": [
+    "neighbour slabs mirrored in vein",
+    "dull zone along the rail",
+    "thin water veil near the ceiling"
+   ]
+  },
+  {
+   "id": "sloped-ceiling",
+   "shape": "Two sloped plaster faces that meet the landing ceiling with a crisp edge.",
+   "size_mm": [
+    8138,
+    3600,
+    6700
+   ],
+   "joins": "plaster on the slab above",
+   "photos": [
+    "g17-cc-alc",
+    "g4-plasterring"
+   ],
+   "material": "Sand grey plaster",
+   "details": [
+    "hair crack along the bend",
+    "soft dust shadow",
+    "one patch with another gloss"
+   ]
+  },
+  {
+   "id": "entry-frame",
+   "shape": "Thick dark metal frame of the lobby opening with square inner corner and stone below its feet.",
+   "size_mm": [
+    7200,
+    4810,
+    390
+   ],
+   "joins": "anchored in the wall",
+   "photos": [
+    "g4-casedopening",
+    "g4-bronzeentry"
+   ],
+   "material": "Blue-grey base and frame metal",
+   "details": [
+    "scuffs at the foot",
+    "chipped edge at 700",
+    "open hair joint at the upper corners"
+   ]
+  },
+  {
+   "id": "end-pieces",
+   "shape": "Two pale marble corner pieces at the foot beside the first step.",
+   "size_mm": [
+    400,
+    1290,
+    300
+   ],
+   "joins": "bedded against band and frame",
+   "photos": [
+    "g27-mw-slabs"
+   ],
+   "material": "Pale stair marble",
+   "details": [
+    "rounded edge",
+    "shoe marks",
+    "joint line"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "strip-screw",
+   "type": "machine screw",
+   "head": "flat",
+   "drive": "cross",
+   "finish": "dull zinc",
+   "size_mm": [
+    8,
+    2,
+    20
+   ],
+   "count": 580,
+   "where": "front strips, each 300, drawn in the texture beyond the first detail level",
+   "photos": [
+    "g20-st-nose"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Pale stair marble",
+   "scan": [
+    "Marble006",
+    "Marble012",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.6,
+    0.58,
+    0.54
+   ],
+   "roughness": [
+    0.18,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull walked places",
+     "where": "where people walk or lean",
+     "how": "matt band with soft border"
+    },
+    {
+     "what": "dark joint dirt",
+     "where": "joints and inner corners",
+     "how": "brown-grey line 1 to 3 wide"
+    },
+    {
+     "what": "small chips",
+     "where": "outer edges and corners",
+     "how": "2 to 8 wide, paler broken stone"
+    },
+    {
+     "what": "fine scratches",
+     "where": "flat faces",
+     "how": "thin lines from grit and carts"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm with an own offset for each slab; polished floor and wall stone"
+  },
+  {
+   "name": "Veined wall marble",
+   "scan": [
+    "Marble012",
+    "Marble006",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.53,
+    0.51,
+    0.46
+   ],
+   "roughness": [
+    0.25,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull hand zone",
+     "where": "900 to 1500 above steps",
+     "how": "matt cloud with soft border"
+    },
+    {
+     "what": "joint dirt",
+     "where": "slab joints",
+     "how": "brown-grey line 2 wide"
+    },
+    {
+     "what": "chips",
+     "where": "slab corners",
+     "how": "3 to 10 wide, pale"
+    },
+    {
+     "what": "water veil",
+     "where": "below the ceiling edge",
+     "how": "thin vertical paler runs"
+    }
+   ],
+   "uv": "Slab size mapping at 10.24 px per cm; vein maps are turned and mirrored so no two neighbours match"
+  },
+  {
+   "name": "Brown-beige base stone",
+   "scan": [
+    "Travertine009",
+    "Travertine003",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.4,
+    0.36,
+    0.31
+   ],
+   "roughness": [
+    0.18,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull walked places",
+     "where": "where people walk or lean",
+     "how": "matt band with soft border"
+    },
+    {
+     "what": "dark joint dirt",
+     "where": "joints and inner corners",
+     "how": "brown-grey line 1 to 3 wide"
+    },
+    {
+     "what": "small chips",
+     "where": "outer edges and corners",
+     "how": "2 to 8 wide, paler broken stone"
+    },
+    {
+     "what": "fine scratches",
+     "where": "flat faces",
+     "how": "thin lines from grit and carts"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm with an own offset for each slab; polished floor and wall stone"
+  },
+  {
+   "name": "Blue-grey base and frame metal",
+   "scan": [
+    "PaintedMetal010",
+    "Metal017",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.2,
+    0.21,
+    0.22
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "shoe marks",
+     "where": "lowest 150 of base and frames",
+     "how": "grey and black short lines"
+    },
+    {
+     "what": "chips",
+     "where": "frame edges at 300 to 900",
+     "how": "1 to 5 wide, bare metal or grey primer"
+    },
+    {
+     "what": "hand film",
+     "where": "frame sides at 900 to 1300",
+     "how": "cloudy shine"
+    },
+    {
+     "what": "cleaner film",
+     "where": "lower edge",
+     "how": "pale dried line 10 high"
+    }
+   ],
+   "uv": "Bars and base strips on a trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Sand grey plaster",
+   "scan": [
+    "Plaster001",
+    "Wallpaper001A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.55,
+    0.54,
+    0.5
+   ],
+   "roughness": [
+    0.72,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "hand band",
+     "where": "900 to 1500 above the floor at corners and beside doors",
+     "how": "darker soft smear 100 to 300 long"
+    },
+    {
+     "what": "chair and cart rubs",
+     "where": "700 to 950 above the floor",
+     "how": "grey level lines with flaked paint"
+    },
+    {
+     "what": "dust shadow",
+     "where": "below the cornice and round air leaks",
+     "how": "grey veil 50 to 150 high"
+    },
+    {
+     "what": "hair cracks",
+     "where": "door head corners and long joints",
+     "how": "broken line 0.3 wide"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm, soft grime by vertex colour and masks, no repeat on one wall"
+  }
+ ],
+ "coverage": {
+  "vents and grilles": {
+   "absent": "the original shows no air grille on this shell"
+  },
+  "hinges and latches": {
+   "absent": "openings only; every door leaf has its own plan"
+  },
+  "cables and strain relief": {
+   "absent": "all wires run inside walls and ceilings; lamps, switches and outlets have their own plans"
+  },
+  "welds": {
+   "absent": "room shell of plaster, wood and stone without welded parts"
+  },
+  "screens and lights": {
+   "absent": "shell without lamps; every lamp has its own plan"
+  },
+  "labels and print": {
+   "absent": "no words or numbers on the shell; wall letters have their own plan"
+  },
+  "materials and aging": [
+   "Pale stair marble",
+   "Veined wall marble",
+   "Brown-beige base stone",
+   "Blue-grey base and frame metal"
+  ],
+  "seams and panel gaps": [
+   "treads",
+   "risers",
+   "side-band",
+   "marble-walls"
+  ],
+  "feet and casters": [
+   "end-pieces",
+   "treads"
+  ],
+  "back": [
+   "marble-walls",
+   "risers"
+  ],
+  "underside": [
+   "sloped-ceiling"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3600,
+   "keeps": "strips with eased edge and grooves by shape map, cut band, caps, frame"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "strips as flat step edge"
+  },
+  {
+   "triangles": 420,
+   "keeps": "steps as plain folds"
+  },
+  {
+   "triangles": 60,
+   "keeps": "sloped plane with step texture"
+  }
+ ],
+ "steps": [
+  "Set rise, tread and wall lines from L75 and check that the last tread is level with the upper floor",
+  "Build one step with tread, riser and strip and repeat it",
+  "Cut side band to the slope with a step shaped lower edge",
+  "Lay wall slabs, ceiling faces and entry frame",
+  "Paint worn lanes at both rails and the middle, dirt in inner angles, no two steps alike",
+  "Join the rails from wall-handrails"
+ ],
+ "proof": [
+  "Front from the lobby as in room1",
+  "Side cut through three steps",
+  "Close view of strip, groove and screw",
+  "Look down from the landing",
+  "View from below to the sloped ceiling",
+  "Walk test with the step height",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Step count?",
+   "chosen": "Taken from the mesh levels each 193",
+   "why": "The levels in L75 are regular from 193 to 5010; the last ones reach the corridor floor."
+  },
+  {
+   "question": "Are strips flat paint or metal?",
+   "chosen": "Metal strips are built",
+   "why": "The original gives them their own dark metal material and a folded edge."
+  },
+  {
+   "question": "Middle rail?",
+   "chosen": "No middle rail is added",
+   "why": "A stair this wide would often have one, but the original shows a free middle and this look comes first."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g20-st-worn": {
+   "object": "admin building large pieces",
+   "source": "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/eb4ca13b-ad62-428b-939a-a6c0010a42b3",
+   "license": "unstated, reference use only"
+  },
+  "g36-pn-stair": {
+   "object": "courtroom a shell",
+   "source": "https://www.loc.gov/item/va1823/",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-stair": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Concrete_Staircase_-_geograph.org.uk_-_779469.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g30-oed-stair": {
+   "object": "stair hall and upper passages",
+   "source": "https://urbex.nl/amtsgerichtsgefangnis-oederan",
+   "license": "unstated, reference use only"
+  },
+  "g20-st-side": {
+   "object": "admin building large pieces",
+   "source": "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/eb4ca13b-ad62-428b-939a-a6c0010a42b3",
+   "license": "unstated, reference use only"
+  },
+  "g36-sd-stair": {
+   "object": "courtroom a shell",
+   "source": "https://www.loc.gov/item/ca4333",
+   "license": "unstated, reference use only"
+  },
+  "g20-st-nose": {
+   "object": "admin building large pieces",
+   "source": "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/eb4ca13b-ad62-428b-939a-a6c0010a42b3",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-alc": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Abandoned_Stairways_on_Alcatraz.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g27-mw-ledge": {
+   "object": "morning set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Jubilee_Cross,_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-miterjoint": {
+   "object": "door frame",
+   "source": "https://www.familyhandyman.com/list/tips-for-tight-miters-and-coped-joints/",
+   "license": "unstated, reference use only"
+  },
+  "g36-ce-lobby": {
+   "object": "courtroom",
+   "source": "https://evergreene.com/?p=11570",
+   "license": "unstated, reference use only"
+  },
+  "g27-mw-slabs": {
+   "object": "morning set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Slabs_of_granite_(Berlin_2008).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-plasterring": {
+   "object": "ward walls and floor",
+   "source": "https://craftingwithconcrete.com/fixing-plaster-after-water-stains-salts-stain-blocking-and-when-to-cut-out/",
+   "license": "unstated, reference use only"
+  },
+  "g4-casedopening": {
+   "object": "door frame",
+   "source": "https://www.pineandprospecthome.com/1930s-cased-opening-tutorial/",
+   "license": "unstated, reference use only"
+  },
+  "g4-bronzeentry": {
+   "object": "entrance surround",
+   "source": "https://www.traditionalbuilding.com/product-report/entryway-to-the-past",
+   "license": "unstated, reference use only"
+  }
+ }
+}

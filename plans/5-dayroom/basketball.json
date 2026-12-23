@@ -1,0 +1,449 @@
+{
+ "object": "Basketball",
+ "slug": "basketball",
+ "file": "PrisonNext/Review/game/LOD0/21097.glb",
+ "simple": true,
+ "original": {
+  "size_mm": [
+   238,
+   250,
+   263
+  ],
+  "features": [
+   "plain brown-orange ball with no print of any kind",
+   "black seam lines that run from pole to pole and gather at the top and bottom",
+   "thick, clearly readable black seams",
+   "polygon ball of 80 triangles, so its 263 mm height is faceting and not a real egg shape"
+  ],
+  "places": [
+   "prison yard, sr2_chunk151, at 1721.995 / 32.289 / -1078.883, about 5 m from the basketball hoop"
+  ]
+ },
+ "current": {
+  "faults": [
+   "hide reads as one flat orange with no wear",
+   "pebbles are an even woven-looking grid that stretches into rings on the underside",
+   "valve is a dot placed on a panel, while the rubber ball it should follow has it in a seam",
+   "channels are only 0.85 mm deep"
+  ],
+  "keep": [
+   "round shape of 243 mm",
+   "seam layout of two crossing circles and one closed curve"
+  ]
+ },
+ "counterpart": {
+  "variant": "Prima rubber basketball, size 7, nylon wound, sold around 2004",
+  "why": "It is a cheap plain rubber ball of the right size and period, with the same thick black seams as the game ball. The name after PRIMA is only partly readable in the photo and ends in \"Special\".",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Basketball_(Ball).jpg",
+   "https://commons.wikimedia.org/wiki/File:Basketball_on_a_court_in_a_gym_(34294599150).jpg"
+  ],
+  "period": {
+   "introduced": "by 2004",
+   "source": "https://commons.wikimedia.org/wiki/File:Basketball_(Ball).jpg",
+   "note": "The photo of the Prima ball is from 2004, so it was on sale by then; the first year of the ball is not known. The other ball photos are later and only show wear and the common three-line seam layout."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "ball diameter",
+   "mm": 238.5,
+   "from": "size 7 is sold as 29.5 inch (Spalding product page); 749.3 mm around divided by pi. The original is 238 mm wide"
+  },
+  {
+   "what": "seam channel width",
+   "mm": 5.9,
+   "from": "measured on photo g5-ball-prima-valve, where the ball is about 710 px across, scaled to 238.5 mm (17.7 px across the channel)"
+  },
+  {
+   "what": "valve length along the seam",
+   "mm": 6.7,
+   "from": "measured on photo g5-ball-prima-valve, where the ball is about 710 px across, scaled to 238.5 mm (20 px)"
+  },
+  {
+   "what": "pebble spacing",
+   "mm": 2.0,
+   "from": "measured on photo g5-ball-prima-valve, where the ball is about 710 px across, scaled to 238.5 mm (about 6 px from one pebble to the next)"
+  },
+  {
+   "what": "ring print outer diameter",
+   "mm": 66,
+   "from": "measured on photo g5-ball-prima-valve, where the ball is about 710 px across, scaled to 238.5 mm (198 px); slightly small because the surface curves away"
+  },
+  {
+   "what": "maker name letter height",
+   "mm": 32,
+   "from": "measured on photo g5-ball-prima-valve, where the ball is about 710 px across, scaled to 238.5 mm (about 95 px)"
+  },
+  {
+   "what": "seam channel depth",
+   "mm": 1.5,
+   "from": "estimate: no source gives it. Chosen so the channel shades as deeply as in g5-ball-prima-valve"
+  },
+  {
+   "what": "pebble height",
+   "mm": 0.35,
+   "from": "estimate from the shading in g5-ball-prima-valve, no published figure found"
+  }
+ ],
+ "views": {
+  "front": [
+   "g5-ball-prima-valve",
+   "g5-ball-spalding-worn"
+  ],
+  "back": [
+   "g5-ball-plain-pile"
+  ],
+  "side": [
+   "g5-ball-side"
+  ],
+  "top": [
+   "g5-ball-prima-valve"
+  ],
+  "underside": [
+   "g5-ball-ncaa-valve",
+   "g5-ball-plain-pile"
+  ]
+ },
+ "parts": [
+  {
+   "id": "shell",
+   "shape": "One closed sphere made from a cube-sphere grid so no poles pinch the pebbles. Panels stay on the 238.5 mm sphere and round over into the channels with a 0.8 mm edge radius. Pebbles are relief in the texture.",
+   "size_mm": [
+    238.5,
+    238.5,
+    238.5
+   ],
+   "joins": "Single continuous rubber skin; the channels are pressed into it, with no gaps or separate panels",
+   "photos": [
+    "g5-ball-prima-valve",
+    "g5-ball-side"
+   ],
+   "material": "CourtHide",
+   "details": [
+    "pebbles in curved rows that follow the seams",
+    "thin smooth border without pebbles beside every channel",
+    "pebbles stop cleanly at the channel edge"
+   ]
+  },
+  {
+   "id": "seams",
+   "shape": "Three closed lines dividing the ball into eight panels: two full circles crossing at right angles, and one curve whose two lobes bend toward the crossing, as seen in the side photo. Flat floor, straight sides.",
+   "size_mm": [
+    5.9,
+    1.5,
+    749
+   ],
+   "joins": "Pressed into the shell as part of the same mesh, meeting at full depth and width where lines cross",
+   "photos": [
+    "g5-ball-side",
+    "g5-ball-prima-valve",
+    "g5-ball-plain-pile"
+   ],
+   "material": "SeamRubber",
+   "details": [
+    "constant width through every crossing",
+    "smooth floor with no pebbles",
+    "small rounded corners where lines meet"
+   ]
+  },
+  {
+   "id": "valve",
+   "shape": "Low round rubber button lying in the seam channel. It is slightly wider than the channel, so the channel edges bulge around it, and it has a needle hole in the middle.",
+   "size_mm": [
+    6.7,
+    6.7,
+    1.2
+   ],
+   "joins": "Sits on the channel floor with its top just below the panel surface; the two channel edges bend outward around it",
+   "photos": [
+    "g5-ball-prima-valve"
+   ],
+   "material": "SeamRubber",
+   "details": [
+    "bulged channel edges on both sides",
+    "needle hole 2 mm wide and 6 mm deep, both estimates",
+    "thin ring line around the button"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "maker-name",
+   "text": "ULTOR",
+   "source": "game texture vehicles/dcl_ultor_logo.png for the letter shapes; place and size follow PRIMA in g5-ball-prima-valve",
+   "size_mm": [
+    150,
+    32
+   ],
+   "place": "on one large panel, curved along the seam beside it",
+   "sits": "flat ink on the pebbles, thinnest on their tips, no raised block",
+   "only_here": false
+  },
+  {
+   "id": "size-ring",
+   "text": "OFFICIAL SIZE & WEIGHT / 7 / NYLON WOUND",
+   "source": "read from photo g5-ball-prima-valve",
+   "size_mm": [
+    66,
+    66
+   ],
+   "place": "on the panel beside the valve, between two thin circles",
+   "sits": "flat ink on the pebbles, partly worn off",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "CourtHide",
+   "scan": [
+    "Plastic004",
+    "Scratches002",
+    "Fingerprints008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    150,
+    76,
+    24
+   ],
+   "roughness": [
+    0.5,
+    0.82
+   ],
+   "wear": [
+    {
+     "what": "pebble tips worn smooth and paler",
+     "where": "middle of the large panels, which touch the ground most",
+     "how": "lower the relief and lighten the tips, leaving color in the valleys, as on the worn ball in g5-ball-used-street"
+    },
+    {
+     "what": "grey court dust",
+     "where": "in the valleys between pebbles and beside the channels",
+     "how": "dusty grey-brown in the low part of the height map, uneven from panel to panel"
+    },
+    {
+     "what": "dark scuffs",
+     "where": "three or four single spots on different panels",
+     "how": "short smeared marks 10 to 25 mm long like the one in g5-ball-side"
+    },
+    {
+     "what": "shine from hands",
+     "where": "two broad areas on opposite sides",
+     "how": "roughness only, no color change"
+    }
+   ],
+   "uv": "Six cube-sphere islands at one scale, 6 px per mm, with borders hidden in channels where they cross them; pebbles baked in 3D so rows continue over borders"
+  },
+  {
+   "name": "SeamRubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections014"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    28,
+    27,
+    27
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "packed dust",
+     "where": "channel floors, heaviest at the crossings",
+     "how": "brown-grey tint, as in the dulled channels of g5-ball-spalding-worn"
+    },
+    {
+     "what": "grey rubbed edges",
+     "where": "upper channel edges on the worn panels",
+     "how": "thin broken lighter line"
+    },
+    {
+     "what": "clean wiped spot",
+     "where": "on top of the valve button",
+     "how": "smoother and darker than the dusty channel around it"
+    }
+   ],
+   "uv": "Shares the ball layout at 6 px per mm and is separated by the channel mask"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "shell",
+   "seams"
+  ],
+  "labels and print": [
+   "shell"
+  ],
+  "seams and panel gaps": [
+   "seams"
+  ],
+  "vents and grilles": {
+   "absent": "sealed rubber ball, the needle hole belongs to the valve"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": {
+   "absent": "rests directly on its own skin"
+  },
+  "cables and strain relief": {
+   "absent": "nothing electrical"
+  },
+  "welds": {
+   "absent": "molded rubber, no metal"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "shell",
+   "seams"
+  ],
+  "underside": [
+   "shell",
+   "seams"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2400,
+   "keeps": "even sphere, channels and pebbles in the relief map, valve"
+  },
+  {
+   "triangles": 760,
+   "keeps": "sphere with relief map"
+  },
+  {
+   "triangles": 240,
+   "keeps": "sphere with fewer faces"
+  },
+  {
+   "triangles": 80,
+   "keeps": "small sphere"
+  }
+ ],
+ "steps": [
+  "Make a 238.5 mm cube-sphere, keep the original position and rest it on its lowest point.",
+  "Compute the distance from every point to the three seam lines and press the 5.9 by 1.5 mm channel, including the 0.8 mm rounded edge.",
+  "Turn the seam layout so lines gather at the top and bottom, because the original reads that way.",
+  "Add the valve in a channel 60 mm from a crossing, bulge the channel edges around it and cut the needle hole.",
+  "Lay out the six islands at 6 px per mm and check them with a square checker pattern.",
+  "Generate the pebbles in 3D at 2.0 mm spacing in curved rows, leaving a 1 mm smooth border at the channels, then bake them and blend in Plastic004 for fine grain.",
+  "Paint the base color, then the two prints, then dust, worn tips, scuffs and hand shine in that order. Keep each mask separate and also save a clean version.",
+  "Make the four distance levels, import the exported files again and render the proof pictures beside the photos."
+ ],
+ "proof": [
+  "front with ULTOR visible beside g5-ball-prima-valve: channel width and pebble size agree",
+  "valve close-up: button lies in the seam with bulged edges and a real hole",
+  "crossing of two seams beside g5-ball-side: equal width and depth through the crossing",
+  "underside: no stretched pebbles or pole pinch",
+  "same view with wear off and on under low side light",
+  "beside the original from the same angle: color and thick seams still recognisable"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Which color, the red-orange of the Prima or the brown-orange of the game?",
+   "chosen": "The median color of the original texture",
+   "why": "The original leads on color; the photo is used for construction and grain."
+  },
+  {
+   "question": "Should the ball carry print, since the original has none?",
+   "chosen": "Print ULTOR and the size ring, both well worn",
+   "why": "The brief says company products carry ULTOR, and the real ball has print in these places. Worn ink keeps the plain look of the original at a distance."
+  },
+  {
+   "question": "What do the back and underside of this exact Prima ball look like?",
+   "chosen": "Continue the seam layout with plain panels",
+   "why": "Only one photo of the Prima was found. The back and underside photos show other balls with the same three-line layout, so print on the hidden side of the Prima is not known."
+  },
+  {
+   "question": "Valve in the seam or in a panel?",
+   "chosen": "In the seam",
+   "why": "The Prima rubber ball has it there. The panel valve in g5-ball-ncaa-valve belongs to a composite ball."
+  }
+ ],
+ "open": [],
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "ball outline",
+   "original": "A ball of 80 flat faces",
+   "real": "Moulded rubber ball, evenly round",
+   "photos": [
+    "g5-ball-side",
+    "g5-ball-prima-valve"
+   ],
+   "build": "Even sphere without poles, round from every side"
+  },
+  {
+   "feature": "seams",
+   "original": "Thick blurred black stripes",
+   "real": "Moulded channels with soft edges",
+   "photos": [
+    "g5-ball-prima-valve",
+    "g5-ball-side"
+   ],
+   "build": "Channels in the relief map with rounded edges and dirt inside"
+  },
+  {
+   "feature": "surface",
+   "original": "Plain brown picture",
+   "real": "Fine pebbles worn smooth where it bounces",
+   "photos": [
+    "g5-ball-prima-valve",
+    "g5-ball-plain-pile"
+   ],
+   "build": "Pebbles in the relief map, worn flat in patches with grey court dust"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a strong clear orange that is seen at once across the yard",
+   "kept": "A clear orange brown stays, a step brighter than the game picture, dulled only on worn patches"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison yard",
+   "recreation room, mall and lobbies, 41 in 4 parts of the game"
+  ]
+ },
+ "photo_sources": {
+  "g5-ball-prima-valve": {
+   "object": "basketball",
+   "source": "https://commons.wikimedia.org/wiki/File:Basketball_(Ball).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-ball-spalding-worn": {
+   "object": "basketball",
+   "source": "https://www.ebay.com/itm/186750505539",
+   "license": "unstated, reference use only"
+  },
+  "g5-ball-plain-pile": {
+   "object": "basketball",
+   "source": "https://commons.wikimedia.org/wiki/File:Basketballs_(4746767996).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-ball-side": {
+   "object": "basketball",
+   "source": "https://commons.wikimedia.org/wiki/File:Basketball_on_a_court_in_a_gym_(34294599150).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-ball-ncaa-valve": {
+   "object": "basketball",
+   "source": "https://commons.wikimedia.org/wiki/File:ESPN_Armed_Forces_Classic_-_Game_Day_-_U.S._Army_Garrison_Humphreys,_South_Korea_-_9_Nov._2013_(10829287284).jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

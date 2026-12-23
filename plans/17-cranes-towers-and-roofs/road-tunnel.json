@@ -1,0 +1,1179 @@
+{
+ "object": "road tunnel with wide hall, curved bore, portal and side stair",
+ "frame": "Origin on the road surface at the joint between hall and bore, Y along the road into the hall, Z up.",
+ "covers": "Hall 1518, ceiling beams of kind 1550 (6), wall posts of kind 1558 (9), curved bore 875, portal, side stair with oval door 869, grime 873 and ground patch 2231, all in sr2_chunk140.",
+ "original": {
+  "size_mm": [
+   61600,
+   94000,
+   8371
+  ],
+  "features": [
+   "wide low hall with ribbed concrete floor that curves up into the walls",
+   "six arched niches with sloped rusty slat grilles at their foot",
+   "band of broken concrete with old brick above a ledge",
+   "grey raised-pattern ceiling plates in two halves with a joint between and ribbed slopes at the sides",
+   "rusty I-beams under the ceiling with three cross arms and rusty posts at the walls",
+   "low arch opening with a dark rim into the curved bore",
+   "bore with pink grey brick sides, smooth ceiling with a dark metal strip and rock breaking in at the bend",
+   "brown ribbed sheet portal with a wide oval mouth",
+   "side stair of five steps with an oval steel door"
+  ],
+  "places": [
+   "road tunnel through the prison island in sr2_chunk140"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet",
+   "game mesh: beams and posts pass into flat walls, brick and broken concrete are flat pictures, tunnel shell has no thickness"
+  ],
+  "keep": [
+   "cross section, bend, niche places, beam places, oval portal, light and dark material bands"
+  ]
+ },
+ "counterpart": {
+  "period": {
+   "introduced": "before 1930",
+   "source": "Reinforced concrete arch and pipe drains, history of the Minneapolis system: https://www2.minneapolismn.gov/government/departments/public-works/surface-water-sewers/stormwater-wastewater-history, seen as a search result; tread plate: Marine Review, June 1930, page 78, advertisement for A.W. diamond pattern rolled steel floor plate (https://images.maritimehistoryofthegreatlakes.ca/126737/page/80), seen as a search result, page not opened",
+   "note": "Good for concrete and brick tunnels and for the ceiling plates as product types. Build years of the photographed tunnels were not found; nothing in the plan is a recent product. No lamp is planned because the original has none."
+  },
+  "variant": "Board-marked concrete tunnel with floor channel, repaired older brick tunnel behind it",
+  "why": "No single real tunnel has all of the game parts. The arched board-marked concrete tunnel in g17-tn-explore gives surface, seams and lime runs, the culvert photos give wall and grille details, the bridge photos give the beams.",
+  "sources": [
+   "Commons photos g17-tn-explore, g17-tn-explore2, g17-tn-lagoon, g17-tn-growth",
+   "Commons photos g17-cc-board, g17-cc-alc, g17-cc-rebar",
+   "Commons photos g17-cv-inside, g17-sp-grate, g17-ub-arl",
+   "Library photos g11-gr-rust, g11-dr-arch, g4-streaks, g11-td-steel"
+  ]
+ },
+ "dimensions": [
+  {
+   "what": "whole tunnel",
+   "mm": [
+    61600,
+    94000,
+    8371
+   ],
+   "from": "original mesh, box along the map axes"
+  },
+  {
+   "what": "hall: length, width outside, floor to ceiling",
+   "mm": [
+    33200,
+    18920,
+    6800
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "hall floor width between the walls",
+   "mm": 12000,
+   "from": "original mesh, about 11700 to 12500 along the length"
+  },
+  {
+   "what": "bore: length along the axis box and width",
+   "mm": [
+    63930,
+    26210
+   ],
+   "from": "original mesh, box of the curved piece"
+  },
+  {
+   "what": "bore floor to ceiling",
+   "mm": 7100,
+   "from": "original mesh"
+  },
+  {
+   "what": "ceiling beam and post length",
+   "mm": 4643,
+   "from": "original mesh"
+  },
+  {
+   "what": "wall post section",
+   "mm": [
+    382,
+    305
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "niche grille: length, height, slope depth",
+   "mm": [
+    [
+     5500,
+     540,
+     370
+    ],
+    [
+     5490,
+     550,
+     380
+    ],
+    [
+     5790,
+     630,
+     470
+    ],
+    [
+     2900,
+     550,
+     370
+    ],
+    [
+     5780,
+     630,
+     480
+    ],
+    [
+     5790,
+     620,
+     460
+    ]
+   ],
+   "from": "original mesh, the six grilles"
+  },
+  {
+   "what": "side stair block with door",
+   "mm": [
+    2692,
+    2862,
+    3533
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "concrete rib spacing on the floor",
+   "mm": 300,
+   "from": "estimate from the original floor picture"
+  },
+  {
+   "what": "brick course",
+   "mm": 75,
+   "from": "estimate, usual brick with joint"
+  }
+ ],
+ "views": {
+  "front": [
+   "g17-tn-explore",
+   "g17-tn-lagoon"
+  ],
+  "back": [
+   "g17-tn-explore2"
+  ],
+  "side": [
+   "g17-cc-board",
+   "g17-cv-inside"
+  ],
+  "top": [
+   "g17-ub-arl",
+   "g17-tn-explore"
+  ],
+  "underside": {
+   "none": "The tunnel floor lies on the ground, nobody can see below it. The ceiling from below is covered by the photos listed under top.",
+   "tried": [
+    "Category:Drainage tunnels",
+    "storm drain tunnel",
+    "concrete drainage tunnel",
+    "broken concrete ceiling brick exposed"
+   ],
+   "instead": "Close the shell with a plain outer face 300 below the road so no light passes; show the floor side in the proof by a section view."
+  }
+ },
+ "parts": [
+  {
+   "id": "U1-hall-floor",
+   "count": 1,
+   "shape": "Ribbed concrete floor that rises with a radius of about 2.4 m into the lower side walls, one shape along the full length, with a shallow drain line on each side.",
+   "size_mm": [
+    33200,
+    12000,
+    2900
+   ],
+   "joins": "lies on the ground, joins U3 at the ledge",
+   "photos": [
+    "g17-tn-explore",
+    "g17-tn-explore2",
+    "g17-cc-board"
+   ],
+   "material": "Ribbed board-marked concrete",
+   "details": [
+    "ribs 6 high each 300",
+    "cross joints each 6 m",
+    "drain slot 80",
+    "tire lanes",
+    "repaired patch"
+   ]
+  },
+  {
+   "id": "U2-niche",
+   "count": 6,
+   "shape": "Arched recess in the lower wall with a smooth back, rounded edge of 60 and flat sill for the grille.",
+   "size_mm": [
+    5790,
+    900,
+    2600
+   ],
+   "joins": "cut into U1 at the six original places",
+   "photos": [
+    "g17-cc-board",
+    "g17-cv-inside"
+   ],
+   "material": "Ribbed board-marked concrete",
+   "details": [
+    "five long ones and one of 2900",
+    "lime runs",
+    "tie holes",
+    "dirt fan before the sill"
+   ]
+  },
+  {
+   "id": "U3-ledge-band",
+   "count": 2,
+   "shape": "Ledge 250 deep and above it the band where the concrete skin has fallen off old brick, broken rim standing 20 to 60 out.",
+   "size_mm": [
+    33200,
+    280,
+    2100
+   ],
+   "joins": "between U1 and the ceiling slope",
+   "photos": [
+    "g17-cc-rebar",
+    "g17-cc-alc",
+    "g4-streaks"
+   ],
+   "material": "Broken concrete over old brick",
+   "details": [
+    "reinforcing bar ends at three places",
+    "loose chunks on the ledge",
+    "brick courses follow the wall",
+    "damp upper line"
+   ]
+  },
+  {
+   "id": "U4-ceiling",
+   "count": 2,
+   "shape": "Two ceiling halves of grey raised-pattern plates in frames, ribbed concrete slopes along both sides, joint of 60 between the halves.",
+   "size_mm": [
+    33200,
+    9460,
+    330
+   ],
+   "joins": "carried by U5 and by the wall heads",
+   "photos": [
+    "g17-ub-arl",
+    "g10-gr-plate",
+    "g17-tn-explore"
+   ],
+   "material": "Worn steel tread plate",
+   "details": [
+    "plate fields 1.5 x 3 m",
+    "bolt rows",
+    "two hanging edges 15 lower",
+    "rust drips along the joint"
+   ]
+  },
+  {
+   "id": "U5-ceiling-beam",
+   "count": 6,
+   "shape": "Rusty I-beam below the ceiling with three slanted cross arms that taper to their ends.",
+   "size_mm": [
+    4643,
+    382,
+    305
+   ],
+   "joins": "cross arms bolted to the ceiling frames",
+   "photos": [
+    "g17-ub-arl",
+    "g17-ub-aire",
+    "g17-ab-mueng"
+   ],
+   "material": "Orange rusted riveted steel",
+   "details": [
+    "flange plates 16",
+    "arm 1900 long tapering 180 to 90",
+    "four bolts per arm end",
+    "flaking lower flange"
+   ]
+  },
+  {
+   "id": "U6-wall-post",
+   "count": 9,
+   "shape": "Rusty I-beam post against the wall band, through a cut in the ledge, foot on the ground outside the wall line.",
+   "size_mm": [
+    382,
+    305,
+    4643
+   ],
+   "joins": "two wall straps and a foot plate",
+   "photos": [
+    "g17-ub-arl",
+    "g11-pf-basecr"
+   ],
+   "material": "Orange rusted riveted steel",
+   "details": [
+    "strap 80 x 10 with two bolts",
+    "rust fan on the concrete",
+    "foot plate 480 x 400",
+    "mortar bed"
+   ]
+  },
+  {
+   "id": "U7-niche-grille",
+   "count": 6,
+   "shape": "Sloped grille of flat steel slats in a frame, slats turned 45 degrees with 45 clear gaps, dark duct 500 deep behind.",
+   "size_mm": [
+    5790,
+    480,
+    630
+   ],
+   "joins": "frame bolted on the niche sill",
+   "photos": [
+    "g17-sp-grate",
+    "g11-gr-rust",
+    "g17-gr-shaft"
+   ],
+   "material": "Grey-blue painted steel, rusted",
+   "details": [
+    "frame angle 60",
+    "slats 60 x 8",
+    "two bent slats",
+    "leaves and silt in the lower corner",
+    "six lengths as measured"
+   ]
+  },
+  {
+   "id": "U8-hall-end",
+   "count": 1,
+   "shape": "End wall with the low wide arch into the bore, dark steel rim and a square blocked opening beside it.",
+   "size_mm": [
+    600,
+    18920,
+    6800
+   ],
+   "joins": "closes the hall",
+   "photos": [
+    "g17-tn-explore2",
+    "g17-cc-alc",
+    "g11-dr-arch"
+   ],
+   "material": "Ribbed board-marked concrete",
+   "details": [
+    "steel rim 200 wide with bolt row",
+    "scraped corner",
+    "brick fill with mortar",
+    "lime below the arch"
+   ]
+  },
+  {
+   "id": "U9-bore",
+   "count": 1,
+   "shape": "Curved bore: ribbed floor, brick side walls 2.6 m high, spalled band, smooth flat arch ceiling; section kept along the original bend of eight pieces, smoothed to 32.",
+   "size_mm": [
+    70000,
+    12000,
+    7100
+   ],
+   "joins": "from U8 to U11",
+   "photos": [
+    "g17-tn-lagoon",
+    "g17-tn-growth",
+    "g11-dr-arch"
+   ],
+   "material": "Pink grey painted brick",
+   "details": [
+    "movement joints each 9 m",
+    "bulging bricks",
+    "drain line",
+    "ceiling seam lines",
+    "brick courses stay level"
+   ]
+  },
+  {
+   "id": "U10-ceiling-strip",
+   "count": 1,
+   "shape": "Dark steel strip panel along the bore ceiling with folded edges and laps, ending in the L-shape of the original.",
+   "size_mm": [
+    52150,
+    2400,
+    40
+   ],
+   "joins": "studs into the ceiling, gap 20",
+   "photos": [
+    "g17-ub-arl",
+    "g11-td-steel"
+   ],
+   "material": "Dark grey steel sheet",
+   "details": [
+    "laps each 2.4 m",
+    "stud row each 600",
+    "one lowered corner",
+    "rust drip lines"
+   ]
+  },
+  {
+   "id": "U11-portal",
+   "count": 1,
+   "shape": "Portal wall of brown ribbed sheet bands with a wide oval mouth, folded rim around the opening and steel posts behind.",
+   "size_mm": [
+    17000,
+    250,
+    8371
+   ],
+   "joins": "fixed to the bore end and to the rock",
+   "photos": [
+    "g17-gr-shaft",
+    "g17-cv-culv",
+    "g17-cv-inside"
+   ],
+   "material": "Brown rusted ribbed portal sheet",
+   "details": [
+    "bands 1 m high with laps",
+    "rim 120 deep",
+    "bolt rows",
+    "bent lower edge",
+    "posts visible at the back"
+   ]
+  },
+  {
+   "id": "U12-rock",
+   "count": 1,
+   "shape": "Rough rock breaking through the wall at the bend, with broken brick edge around it.",
+   "size_mm": [
+    5740,
+    4940,
+    5920
+   ],
+   "joins": "pushed through U9 as in the original",
+   "photos": [
+    "g17-tn-growth",
+    "g17-cc-rebar"
+   ],
+   "material": "Broken concrete over old brick",
+   "details": [
+    "large flat fracture faces",
+    "brick teeth along the edge",
+    "rubble at the foot",
+    "rock scan rock_face used on the stone itself"
+   ]
+  },
+  {
+   "id": "U13-side-stair",
+   "count": 1,
+   "shape": "Five concrete steps with chipped edges to an oval steel door between two I-beams, bent tube rail at one side.",
+   "size_mm": [
+    2692,
+    2862,
+    3533
+   ],
+   "joins": "against the hall side wall",
+   "photos": [
+    "g17-cc-fisk",
+    "g17-cc-alc",
+    "g11-td-steel",
+    "g9-hatch-open"
+   ],
+   "material": "Ribbed board-marked concrete",
+   "details": [
+    "step nose chips",
+    "rail 48 bent at the top",
+    "door plate with flat ring frame, four edge clamps and round bar grip",
+    "door is fixed shut"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plate-bolts",
+   "type": "round head bolt M12",
+   "head": "24 across, 7 high",
+   "drive": "none",
+   "finish": "rust scale",
+   "size_mm": [
+    24,
+    24,
+    7
+   ],
+   "count": 420,
+   "where": "ceiling plate rows, real within 6 m of the stair, baked elsewhere",
+   "photos": [
+    "g17-ub-arl"
+   ]
+  },
+  {
+   "id": "strap-bolts",
+   "type": "hex bolt M20",
+   "head": "30 across flats, 13 high",
+   "drive": "hex",
+   "finish": "rust scale",
+   "size_mm": [
+    34,
+    34,
+    13
+   ],
+   "count": 60,
+   "where": "wall straps, beam arms",
+   "photos": [
+    "g17-ab-mueng"
+   ]
+  },
+  {
+   "id": "foot-anchors",
+   "type": "stud M20 with nut and washer",
+   "head": "30 across flats, 16 high",
+   "drive": "hex",
+   "finish": "rust scale",
+   "size_mm": [
+    37,
+    37,
+    40
+   ],
+   "count": 36,
+   "where": "post foot plates",
+   "photos": [
+    "g11-pf-basecr"
+   ]
+  },
+  {
+   "id": "rim-bolts",
+   "type": "round head rivet 22",
+   "head": "28 across, 14 high",
+   "drive": "none",
+   "finish": "orange rust",
+   "size_mm": [
+    28,
+    28,
+    14
+   ],
+   "count": 110,
+   "where": "arch rim and portal rim",
+   "photos": [
+    "g17-ab-wunder"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "U13-side-stair",
+   "travel": "oval door stays shut, no movement in the original",
+   "gap_mm": "6 around the door plate"
+  }
+ ],
+ "marks": [
+  {
+   "id": "plate",
+   "text": "ULTOR",
+   "source": "plain cast letters, brand added by our rule, original has none",
+   "size_mm": [
+    400,
+    200,
+    3
+   ],
+   "place": "cast plate on the end wall beside the arch, 1700 above the road",
+   "sits": "raised letters 28 high on a rusty plate with four round head bolts",
+   "brand": "ULTOR"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Ribbed board-marked concrete",
+   "scan": [
+    "ribbed_concrete_wall",
+    "concrete_layers_02",
+    "Concrete036"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.63,
+    0.63,
+    0.58
+   ],
+   "roughness": [
+    0.7,
+    0.97
+   ],
+   "wear": [
+    {
+     "what": "tire dirt",
+     "where": "two lanes on the floor",
+     "how": "dark grey bands with washed edges"
+    },
+    {
+     "what": "lime streaks",
+     "where": "below joints and ledge",
+     "how": "white hard runs"
+    },
+    {
+     "what": "water line",
+     "where": "lower curved wall",
+     "how": "brown band at 300 to 500"
+    },
+    {
+     "what": "chips",
+     "where": "board edges",
+     "how": "broken ribs 10 to 40 with gravel"
+    }
+   ],
+   "uv": "Repeats every 2.4 m along the tunnel at 1 px per mm, rib direction follows the road, detail picture at 4 px per mm",
+   "scan_use": "pale tone kept from the original"
+  },
+  {
+   "name": "Broken concrete over old brick",
+   "scan": [
+    "concrete_debris",
+    "brick_wall_10",
+    "dirty_concrete"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.45,
+    0.38,
+    0.36
+   ],
+   "roughness": [
+    0.75,
+    0.98
+   ],
+   "wear": [
+    {
+     "what": "spalled skin",
+     "where": "whole upper band",
+     "how": "sharp broken edge 20 to 60 thick"
+    },
+    {
+     "what": "damp",
+     "where": "upper edge",
+     "how": "dark band"
+    },
+    {
+     "what": "salt",
+     "where": "brick faces",
+     "how": "white bloom"
+    },
+    {
+     "what": "rust fans",
+     "where": "below steel posts",
+     "how": "orange brown streaks"
+    }
+   ],
+   "uv": "Two sheets of 4.8 x 1.2 m at 1 px per mm, mirrored and shifted, broken edge is geometry at the first level",
+   "scan_use": ""
+  },
+  {
+   "name": "Pink grey painted brick",
+   "scan": [
+    "Bricks066",
+    "dark_brick_wall",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.72,
+    0.63,
+    0.6
+   ],
+   "roughness": [
+    0.65,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "old white paint",
+     "where": "most brick faces",
+     "how": "thin pink white film with flakes"
+    },
+    {
+     "what": "soot",
+     "where": "upper courses",
+     "how": "grey veil"
+    },
+    {
+     "what": "bare bricks",
+     "where": "single faces",
+     "how": "grey bricks without paint, as in the original picture"
+    },
+    {
+     "what": "scrapes",
+     "where": "700 to 1100 above the road",
+     "how": "long rubbed lines"
+    }
+   ],
+   "uv": "Repeats every 2 m at 1 px per mm; bricks run level along the curve",
+   "scan_use": ""
+  },
+  {
+   "name": "Worn steel tread plate",
+   "scan": [
+    "DiamondPlate001",
+    "DiamondPlate009"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.5,
+    0.51,
+    0.5
+   ],
+   "roughness": [
+    0.35,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "polished path",
+     "where": "middle 600 of every tread",
+     "how": "bright flattened lozenge tops"
+    },
+    {
+     "what": "rust",
+     "where": "holes, cut edges and corners",
+     "how": "orange-brown rims and runs"
+    },
+    {
+     "what": "packed dirt",
+     "where": "between the lozenges at both ends",
+     "how": "dark brown grain"
+    }
+   ],
+   "uv": "One tread sheet 1473 long at 1 px per mm with four rust variants by vertex color, detail picture at 4 px per mm; lozenges point along the tread in rows 30 apart",
+   "scan_use": ""
+  },
+  {
+   "name": "Orange rusted riveted steel",
+   "scan": [
+    "Rust009",
+    "Rust007",
+    "MetalPlates001"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.47,
+    0.27,
+    0.15
+   ],
+   "roughness": [
+    0.6,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "deep orange rust",
+     "where": "web faces between the flanges",
+     "how": "powdery bright patches"
+    },
+    {
+     "what": "dark old rust",
+     "where": "flange edges and rivet heads",
+     "how": "nearly black brown with fine pits"
+    },
+    {
+     "what": "paint remains",
+     "where": "sheltered inner corners",
+     "how": "grey-blue scales up to 80 mm"
+    },
+    {
+     "what": "water runs",
+     "where": "below rivet heads",
+     "how": "thin darker lines"
+    }
+   ],
+   "uv": "Repeating strips from the scan at 0.5 px per mm along the member, second detail picture at 4 px per mm repeated for close views, dirt and rust edges in vertex color masks; no member has a picture of its own",
+   "scan_use": "colors balanced to the original gb_orbeamriv01 picture"
+  },
+  {
+   "name": "Grey-blue painted steel, rusted",
+   "scan": [
+    "rusty_metal_02",
+    "rusty_metal_sheet",
+    "PaintedMetal014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.38,
+    0.4,
+    0.38
+   ],
+   "roughness": [
+    0.5,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "rust fields",
+     "where": "upper faces and ledges",
+     "how": "brown to orange islands with soft edges over about 45 percent, as in the original texture"
+    },
+    {
+     "what": "rust runs",
+     "where": "below bolts, joints and plate edges",
+     "how": "streaks 100 to 600 long, darkest at the start"
+    },
+    {
+     "what": "flaked paint",
+     "where": "edges and corners",
+     "how": "lifted rim about 0.5 mm with dark rust below"
+    },
+    {
+     "what": "bird dirt",
+     "where": "level tops",
+     "how": "white streaks"
+    }
+   ],
+   "uv": "Repeating strips from the scan at 0.5 px per mm along the member, second detail picture at 4 px per mm repeated for close views, dirt and rust edges in vertex color masks; no member has a picture of its own",
+   "scan_use": "colors balanced to the original E05_MeRustBri picture"
+  },
+  {
+   "name": "Dark grey steel sheet",
+   "scan": [
+    "Metal027",
+    "PaintedMetal014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.24,
+    0.27,
+    0.28
+   ],
+   "roughness": [
+    0.45,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "drip rust",
+     "where": "seams and edges",
+     "how": "thin orange lines"
+    },
+    {
+     "what": "dust",
+     "where": "ledges",
+     "how": "grey film"
+    },
+    {
+     "what": "scratches",
+     "where": "lower parts",
+     "how": "thin pale lines"
+    }
+   ],
+   "uv": "Repeating strips from the scan at 0.5 px per mm along the member, second detail picture at 4 px per mm repeated for close views, dirt and rust edges in vertex color masks; no member has a picture of its own",
+   "scan_use": ""
+  },
+  {
+   "name": "Brown rusted ribbed portal sheet",
+   "scan": [
+    "worn_corrugated_iron",
+    "rusty_corrugated_iron"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.27,
+    0.21,
+    0.18
+   ],
+   "roughness": [
+    0.6,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "rust fields",
+     "where": "lower third and laps",
+     "how": "brown to orange"
+    },
+    {
+     "what": "old paint",
+     "where": "upper bands",
+     "how": "dull purple brown remains"
+    },
+    {
+     "what": "dents",
+     "where": "near the road",
+     "how": "flat bowls 10 deep"
+    },
+    {
+     "what": "water runs",
+     "where": "below bolts",
+     "how": "thin dark lines"
+    }
+   ],
+   "uv": "One sheet for the 1 m bands at 1 px per mm, repeated with offset",
+   "scan_use": ""
+  },
+  {
+   "name": "Dark rough rock",
+   "scan": [
+    "rock_face",
+    "cliff_side"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.34,
+    0.33,
+    0.31
+   ],
+   "roughness": [
+    0.8,
+    0.98
+   ],
+   "wear": [
+    {
+     "what": "damp",
+     "where": "lower side",
+     "how": "dark wet sheen"
+    },
+    {
+     "what": "brick dust",
+     "where": "upper edge",
+     "how": "pink grey powder"
+    },
+    {
+     "what": "green film",
+     "where": "side to the portal",
+     "how": "thin algae"
+    }
+   ],
+   "uv": "One 3 m sheet at 1 px per mm projected from three sides with blended seams",
+   "scan_use": ""
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Ribbed board-marked concrete",
+   "Broken concrete over old brick",
+   "Pink grey painted brick"
+  ],
+  "labels and print": [
+   "U8-hall-end"
+  ],
+  "seams and panel gaps": [
+   "U4-ceiling",
+   "U9-bore",
+   "U10-ceiling-strip"
+  ],
+  "vents and grilles": [
+   "U7-niche-grille"
+  ],
+  "hinges and latches": [
+   "U13-side-stair"
+  ],
+  "feet and casters": [
+   "U6-wall-post"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable or pipe in the original"
+  },
+  "welds": [
+   "U5-ceiling-beam",
+   "U7-niche-grille"
+  ],
+  "screens and lights": {
+   "absent": "the original has no lamp in the tunnel; the light patch 2231 is only a dark ground picture"
+  },
+  "back": [
+   "U11-portal",
+   "U8-hall-end"
+  ],
+  "underside": [
+   "U4-ceiling",
+   "U1-hall-floor"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 78000,
+   "keeps": "split in 8 sections of about 12 m; broken rims, niche grilles, plate frames and beams as geometry; flat walls stay cheap"
+  },
+  {
+   "triangles": 27000,
+   "keeps": "no bolts, broken rims with half the points, slats as single strips"
+  },
+  {
+   "triangles": 8200,
+   "keeps": "walls 12 segments around, grilles and plate frames as pictures, beams as boxes"
+  },
+  {
+   "triangles": 2100,
+   "keeps": "simple tube with 8 segments, portal with oval of 16"
+  }
+ ],
+ "lod_check": "outline difference at most 1, 2 and 4 percent of the length of one section",
+ "steps": [
+  "Import all originals together and set section lines every 6 m along hall and bore.",
+  "Draw the hall cross section once (floor, radius, wall, ledge, band, slope, ceiling) and sweep it over 33.2 m; cut the six niches.",
+  "Build the bore from the original section lines, smooth the bend and keep the floor level equal to the game collision.",
+  "Model the broken concrete rim along the ledge band as five different pieces of 3 m and lay them out without two equal neighbors.",
+  "Build one ceiling plate field, one ceiling beam with arms, one post with straps, then repeat at the original places.",
+  "Build grilles in the six measured lengths with a dark duct box behind.",
+  "Build end wall with arch rim, portal with oval rim and posts, and the rock break with loose bricks.",
+  "Build the side stair with rail and oval door.",
+  "Give the shell an outer face so no light leaks, then split it into eight sections with shared edge points.",
+  "Lay out repeating sheets, bake ground dirt 873 and 2231 into the floor masks, paint lanes, lime, rust fans and damp.",
+  "Make levels 1 to 3 per section with equal edge points at every border."
+ ],
+ "proof": [
+  "Hall from both ends beside the original pictures in_a and in_a2",
+  "Bore bend with rock beside in_b and mid_b",
+  "Portal from outside beside out_b",
+  "Broken band and ledge at 1 m",
+  "Niche grille at 0.6 m beside g17-sp-grate",
+  "Ceiling beam and plates from the road",
+  "Side stair and oval door at 1.5 m",
+  "Section border at each level without a crack",
+  "Levels 0 to 3"
+ ],
+ "reuse": [
+  "steel strips and rivets from metal-bridge",
+  "tread sheet from fire-escape",
+  "concrete sheet from steel-platform-and-stairs",
+  "bar steel from sewer-pipe"
+ ],
+ "decisions": [
+  {
+   "question": "Real tunnel to follow",
+   "chosen": "Several photographed parts, game layout",
+   "why": "No real road tunnel with this mix of plate ceiling, brick and ribbed floor was found."
+  },
+  {
+   "question": "Choice of lamps",
+   "chosen": "No lamp added",
+   "why": "The game tunnel has none and object 2231 is a dark ground patch, not a light."
+  },
+  {
+   "question": "Choice of oval door",
+   "chosen": "Fixed steel bulkhead plate with ring frame and clamps",
+   "why": "The original shows only an oval rusty plate in a frame; no photo of an equal door was found, so clamps follow the steel floor door photos."
+  },
+  {
+   "question": "One piece or several?",
+   "chosen": "Eight sections",
+   "why": "The tunnel is 94 m long; sections let far parts drop to low levels and keep pictures sharp."
+  },
+  {
+   "question": "Rock at the bend",
+   "chosen": "Keep it with a broken brick edge",
+   "why": "It is a clear original feature that hides the bend."
+  }
+ ],
+ "file": "none yet",
+ "slug": "road-tunnel",
+ "open": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "photo_sources": {
+  "g17-tn-explore": {
+   "object": "road tunnel",
+   "source": "https://commons.wikimedia.org/wiki/File:Drain_Exploration_(16755273055).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-tn-lagoon": {
+   "object": "road tunnel",
+   "source": "https://commons.wikimedia.org/wiki/File:Lagoon_Drain_-_Brisbane_-_Dark_Days_(16419817739).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-tn-explore2": {
+   "object": "road tunnel",
+   "source": "https://commons.wikimedia.org/wiki/File:Drain_Explore_(16736856655).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-board": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Dingleton_Boiler_House_-_detail_of_board-marked_concrete.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-cv-inside": {
+   "object": "road tunnel",
+   "source": "https://commons.wikimedia.org/wiki/File:Close_up_view_inside_of_a_culvert_in_Shasta-Trinity_National_Forest.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-ub-arl": {
+   "object": "metal bridge",
+   "source": "https://commons.wikimedia.org/wiki/File:Rusted_steel_deck_grid_below_bascule_span_-_Arlington_Memorial_Bridge_2013.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-rebar": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Broken_concrete_parking_chock_with_exposed_rebar.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-alc": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Abandoned_Stairways_on_Alcatraz.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g4-streaks": {
+   "object": "entrance surround",
+   "source": "https://forum.nachi.org/t/brown-streaks-on-basement-walls/122816",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-plate": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-ub-aire": {
+   "object": "metal bridge",
+   "source": "https://commons.wikimedia.org/wiki/File:Underside_of_disused_railway_bridge_over_River_Aire_-_geograph.org.uk_-_315426.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-ab-mueng": {
+   "object": "metal bridge",
+   "source": "https://commons.wikimedia.org/wiki/File:Muengstener-Bruecke-Stahl-08158.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-basecr": {
+   "object": "yard park fence",
+   "source": "https://www.simplifiedbuilding.com/projects/attaching-railing-to-a-concrete-base-or-wall",
+   "license": "unstated, reference use only"
+  },
+  "g17-sp-grate": {
+   "object": "sewer pipe",
+   "source": "https://commons.wikimedia.org/wiki/File:Grate_on_the_culvert_-_geograph.org.uk_-_1634830.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g11-gr-rust": {
+   "object": "stone grate",
+   "source": "https://www.dreamstime.com/rusty-grate-storm-sewers-rain-city-gutter-water-flow-close-up-image227957854",
+   "license": "unstated, reference use only"
+  },
+  "g17-gr-shaft": {
+   "object": "loading grate",
+   "source": "https://commons.wikimedia.org/wiki/File:Gitterrost_F%C3%B6rderturm_Germania.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g11-dr-arch": {
+   "object": "yard drain",
+   "source": "https://www.pinterest.com/pin/drystone-arch-for-stone-wall--146367056634027497/",
+   "license": "unstated, reference use only"
+  },
+  "g17-tn-growth": {
+   "object": "road tunnel",
+   "source": "https://commons.wikimedia.org/wiki/File:Drain_Growth_(16550815719).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g11-td-steel": {
+   "object": "tower door",
+   "source": "https://www.etsy.com/listing/1732916589/custom-hatch-door-for-easy-cellar-and",
+   "license": "unstated, reference use only"
+  },
+  "g17-cv-culv": {
+   "object": "road tunnel",
+   "source": "https://commons.wikimedia.org/wiki/File:Culvert_2.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-fisk": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Concrete_stairs_in_Fiskeb%C3%A4cksvik_1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g9-hatch-open": {
+   "object": "fence gate indoor",
+   "source": "https://accessdoorsandpanels.com/30-x-48-type-q-steel-floor-hatch-angle-frame",
+   "license": "unstated, reference use only"
+  },
+  "g17-ab-wunder": {
+   "object": "metal bridge",
+   "source": "https://commons.wikimedia.org/wiki/File:Br%C3%BCcke_Blaues_Wunder_17.JPG",
+   "license": "unstated, reference use only"
+  }
+ }
+}

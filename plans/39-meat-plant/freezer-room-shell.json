@@ -1,0 +1,701 @@
+{
+ "object": "Freezer room with grey sheet walls, plate foot band, dark tile floor and three floor grates",
+ "slug": "freezer-room-shell",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   12737,
+   5082,
+   23626
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: TT_DiamondPlateD_me [118 116 111] in set room, B16_groundtest_co [77 82 84] in set room, TT_Metal02D_me [210 211 210] in set room, Ter_Concrete03_co [160 159 147] in set ceiling, tw_catfloor_me [144 135 122] in set grates. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: TT_Metal02D_me [210 211 210] looks like [150 149 150] on the faces that use it; Ter_Concrete03_co [160 159 147] looks like [133 132 123] through genIntWall01*1.00. Compare the finished model with these second numbers",
+   "light grey smooth walls with soft grey smears",
+   "tan grey plate band 1.2 m high at the foot",
+   "dark blue grey tile floor with three long sunk grate lines",
+   "stained concrete ceiling with a long rectangular opening for the cooler",
+   "three door openings"
+  ],
+  "places": [
+   "World position x, height, z in metres. 4 in sr2_intfamismeatplant: object 770 at -553.0, 7.6, 614.7; object 771 at -545.2, 14.6, 611.2; object 927 at -540.4, 7.6, 604.7; object 994 at -545.2, 10.0, 611.2. Freezer room, z 602 to 622, floor at 4.9."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "cold storage room with metal covered insulated walls",
+  "why": "The cold store photos show thick door wall, stained wall panels, wet floor and wall corners; grate and plate photos give the floor parts.",
+  "sources": [
+   "old cold storage room with thick open door, stained walls and wet floor - https://www.flickr.com/photos/chadwho1ders/21412034878/",
+   "old concrete cold room with coils near ceiling and stained floor - https://genemco.com/products/walk-in-freezer-door-with-refrigeration-coils-swvf389",
+   "cold room wall of metal panels with door, strap hinges, diamond plate foot - https://genemco.com/products/walk-in-cold-storage-room-package-including-refrigeration-units-40l-x-14h-x-20w-kwi01",
+   "diamond plate close; plate joint; scuffs - https://commons.wikimedia.org/wiki/File:Texture_P7150108.JPG",
+   "rusty expanded metal - https://commons.wikimedia.org/wiki/File:2008-08-28_Metal_mesh.jpg",
+   "close view of flat strands and bonds - https://commons.wikimedia.org/wiki/File:Massy_rue_Alexandra_David_Neel_18.jpg",
+   "rough old concrete surface with dark vertical runs and cracks - https://commons.wikimedia.org/wiki/File:._-_Flickr_-_Blandine_G%C3%A9neau.jpg",
+   "board-marked concrete wall with raised seams, tie holes and recess, Dingleton boiler house of 1977 - https://commons.wikimedia.org/wiki/File:Dingleton_Boiler_House_-_detail_of_board-marked_concrete.jpg"
+  ],
+  "period": {
+   "introduced": 1976,
+   "source": "https://patents.google.com/patent/US3978617A/en (US patent, Self-closing refrigerator door, published 1976)",
+   "note": "Patent page opened, title and dates read there. A sliding cold store door with upper channel, track and rollers."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "room (12737 x 5082 x 23626)",
+   "mm": [
+    12737,
+    5082,
+    23626
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "ceiling (12437 x 23326)",
+   "mm": [
+    12437,
+    23326
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "grate lines (6481 x 19984)",
+   "mm": [
+    6481,
+    19984
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "wall panel width",
+   "mm": 1200,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "foot band height",
+   "mm": 1200,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "grate line width (700 and 1100)",
+   "mm": [
+    700,
+    1100
+   ],
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "ceiling opening (1500 x 8600)",
+   "mm": [
+    1500,
+    8600
+   ],
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "floor tile (300 x 300)",
+   "mm": [
+    300,
+    300
+   ],
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "wall thickness",
+   "mm": 200,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-fz-old",
+   "g39-fd-room"
+  ],
+  "back": [
+   "g39-fd-room"
+  ],
+  "side": [
+   "g39-fd-wall"
+  ],
+  "top": [
+   "g39-fz-old",
+   "g18-cw-xmesh"
+  ],
+  "underside": [
+   "g21-pw-stain",
+   "g23-cf-inside"
+  ]
+ },
+ "parts": [
+  {
+   "id": "wall-panels",
+   "shape": "Metal faced wall panels 1200 wide with lapped seams, rounded inner corners and rivet rows.",
+   "size_mm": [
+    1200,
+    3880,
+    200
+   ],
+   "joins": "lap seams with rivets and sealing line",
+   "photos": [
+    "g39-fd-wall",
+    "g39-fz-old"
+   ],
+   "material": "Grey freezer wall metal",
+   "details": [
+    "dents",
+    "seam line",
+    "frost in corners"
+   ]
+  },
+  {
+   "id": "foot-band",
+   "shape": "Diamond plate band along the wall foot with rounded top trim, joints each 2.4 m.",
+   "size_mm": [
+    2400,
+    1200,
+    5
+   ],
+   "joins": "screws each 300",
+   "photos": [
+    "g10-gr-close",
+    "g39-fd-room"
+   ],
+   "material": "Tan grey plate band",
+   "details": [
+    "cart scrapes",
+    "lifted joint",
+    "screw rows"
+   ]
+  },
+  {
+   "id": "floor",
+   "shape": "Dark blue grey tiles with thin joints and fall to the grate lines, some tiles lost.",
+   "size_mm": [
+    300,
+    20,
+    300
+   ],
+   "joins": "mortar bed, sealing line at the wall",
+   "photos": [
+    "g39-fz-old",
+    "g30-tile-asphalt"
+   ],
+   "material": "Dark freezer floor tiles",
+   "details": [
+    "ice film",
+    "lost tile",
+    "dirt in joints"
+   ]
+  },
+  {
+   "id": "grate-lines",
+   "shape": "Three sunk channels with expanded metal grates on angle frames, lower channel dark and wet.",
+   "size_mm": [
+    700,
+    120,
+    19984
+   ],
+   "joins": "frames cast in the floor, grates lie loose",
+   "photos": [
+    "g18-cw-xmesh",
+    "g18-cw-xpiece"
+   ],
+   "material": "Rusty expanded metal",
+   "details": [
+    "lifted grate",
+    "ice lumps",
+    "blood rest"
+   ]
+  },
+  {
+   "id": "ceiling",
+   "shape": "Concrete ceiling with grey stains, dark edges and frost near the cooler opening.",
+   "size_mm": [
+    12437,
+    200,
+    23326
+   ],
+   "joins": "cast slab that lies on the wall tops",
+   "photos": [
+    "g21-pw-stain",
+    "g17-cc-board"
+   ],
+   "material": "Stained freezer ceiling",
+   "details": [
+    "water rings",
+    "crack",
+    "ice beads"
+   ]
+  },
+  {
+   "id": "cooler-opening",
+   "shape": "Long opening in the ceiling with steel edge angle where the cooler unit hangs.",
+   "size_mm": [
+    1500,
+    200,
+    8600
+   ],
+   "joins": "angle frame bolted in the slab",
+   "photos": [
+    "g23-cf-inside",
+    "g37-ct-edge"
+   ],
+   "material": "Grey freezer wall metal",
+   "details": [
+    "frost rim",
+    "hanger rods",
+    "the angle leg points down by 60 and hides the cut concrete edge"
+   ]
+  },
+  {
+   "id": "door-openings",
+   "shape": "Three openings through the thick wall with metal lined cheeks and sill plate.",
+   "size_mm": [
+    2400,
+    2700,
+    200
+   ],
+   "joins": "lined with folded sheet, screws at the corners",
+   "photos": [
+    "g39-fz-old",
+    "g39-fd-strip"
+   ],
+   "material": "Grey freezer wall metal",
+   "details": [
+    "dented cheeks",
+    "worn sill",
+    "ice in corners"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "wall-rivet",
+   "type": "blind rivet",
+   "head": "domed",
+   "drive": "none",
+   "finish": "painted over",
+   "size_mm": [
+    10,
+    4,
+    10
+   ],
+   "count": 1300,
+   "where": "panel seams",
+   "photos": [
+    "g39-fd-wall"
+   ]
+  },
+  {
+   "id": "band-screw",
+   "type": "sheet metal screw",
+   "head": "pan",
+   "drive": "cross",
+   "finish": "dull zinc",
+   "size_mm": [
+    12,
+    5,
+    12
+   ],
+   "count": 480,
+   "where": "foot band",
+   "photos": [
+    "g10-gr-close"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Grey freezer wall metal",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.824,
+    0.827,
+    0.824
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dents",
+     "where": "up to 1800",
+     "how": "shallow dished spots 10 to 60 across, seen in the shine"
+    },
+    {
+     "what": "brown stains",
+     "where": "grey smears as in the game layer",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    },
+    {
+     "what": "rust",
+     "where": "seams",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "white frost",
+     "where": "upper corners and near the cooler",
+     "how": "fine crystal film, thickest in inner corners"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Tan grey plate band",
+   "scan": [
+    "DiamondPlate001",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.463,
+    0.455,
+    0.435
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "cart height",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "rust",
+     "where": "lower edge",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "dried blood",
+     "where": "near the hooks",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    },
+    {
+     "what": "white frost",
+     "where": "inner corners",
+     "how": "fine crystal film, thickest in inner corners"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dark freezer floor tiles",
+   "scan": [
+    "SurfaceImperfections003",
+    "Concrete034",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.302,
+    0.322,
+    0.329
+   ],
+   "roughness": [
+    0.15,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "water marks",
+     "where": "ice film near the grates",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    },
+    {
+     "what": "dried blood",
+     "where": "below the rail",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    },
+    {
+     "what": "scuffs",
+     "where": "cart lanes",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "tile corners",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Rusty expanded metal",
+   "scan": [
+    "Metal027",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.565,
+    0.529,
+    0.478
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "frame",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "white frost",
+     "where": "strands",
+     "how": "fine crystal film, thickest in inner corners"
+    },
+    {
+     "what": "dried blood",
+     "where": "below hooks",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Stained freezer ceiling",
+   "scan": [
+    "Concrete046",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.627,
+    0.624,
+    0.576
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "brown stains",
+     "where": "round the opening",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    },
+    {
+     "what": "white frost",
+     "where": "cooler side",
+     "how": "fine crystal film, thickest in inner corners"
+    },
+    {
+     "what": "mould",
+     "where": "wall edge",
+     "how": "black dots 2 to 9 wide in groups"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey freezer wall metal",
+   "Tan grey plate band",
+   "Dark freezer floor tiles",
+   "Rusty expanded metal",
+   "Stained freezer ceiling",
+   "Dull zinc hardware"
+  ],
+  "labels and print": {
+   "absent": "no words on the shell"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "wall-panels",
+   "foot-band"
+  ],
+  "vents and grilles": [
+   "grate-lines"
+  ],
+  "hinges and latches": {
+   "absent": "doors have their own plan"
+  },
+  "feet and casters": {
+   "absent": "shell stands on the ground"
+  },
+  "cables and strain relief": {
+   "absent": "lines have their own plan"
+  },
+  "welds": [
+   "grate-lines"
+  ],
+  "back": [
+   "wall-panels"
+  ],
+  "underside": [
+   "ceiling"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 15000,
+   "keeps": "rounded corners, band trim, channels with depth, lined openings"
+  },
+  {
+   "triangles": 6500,
+   "keeps": "trim baked, channels simple"
+  },
+  {
+   "triangles": 1700,
+   "keeps": "room with channels as dark strips"
+  },
+  {
+   "triangles": 320,
+   "keeps": "room box with floor picture"
+  }
+ ],
+ "steps": [
+  "Trace room, step in the plan, openings and grate lines from the original",
+  "Build wall panels with seams and rounded inner corners",
+  "Add plate band with trim and screw rows",
+  "Lay the tiled floor with real fall and three channels with frames",
+  "Build ceiling with cooler opening and angle edge",
+  "Paint dents, blood lanes, frost by distance from the cooler",
+  "Check fit with doors, cooler, ice and rail plans"
+ ],
+ "proof": [
+  "Room from two corners beside the original",
+  "Wall seam and rivets close",
+  "Grate line with depth and ice",
+  "Ceiling opening rim",
+  "Door cheek and sill",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Are the walls metal or plaster?",
+   "chosen": "Painted metal panels",
+   "why": "The game material is TT_Metal02D with a light tint and wall smears."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-fz-old": {
+   "object": "freezer room shell",
+   "source": "https://www.flickr.com/photos/chadwho1ders/21412034878/",
+   "license": "unstated, reference use only"
+  },
+  "g39-fd-room": {
+   "object": "freezer doors",
+   "source": "https://genemco.com/products/walk-in-freezer-door-with-refrigeration-coils-swvf389",
+   "license": "unstated, reference use only"
+  },
+  "g39-fd-wall": {
+   "object": "freezer doors",
+   "source": "https://genemco.com/products/walk-in-cold-storage-room-package-including-refrigeration-units-40l-x-14h-x-20w-kwi01",
+   "license": "unstated, reference use only"
+  },
+  "g18-cw-xmesh": {
+   "object": "catwalk",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-08-28_Metal_mesh.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g21-pw-stain": {
+   "object": "power yard other pieces",
+   "source": "https://commons.wikimedia.org/wiki/File:._-_Flickr_-_Blandine_G%C3%A9neau.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g23-cf-inside": {
+   "object": "concrete loft shell and roof",
+   "source": "http://www.hudsonvalleyruins.org/yasinsac/amsterdam/",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-close": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Texture_P7150108.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g30-tile-asphalt": {
+   "object": "staff lounge and locker room shell",
+   "source": "https://inspectapedia.com/interiors/Age_of_Flooring.php",
+   "license": "unstated, reference use only"
+  },
+  "g18-cw-xpiece": {
+   "object": "catwalk",
+   "source": "https://commons.wikimedia.org/wiki/File:Curtain_germany_detail_(2).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-board": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Dingleton_Boiler_House_-_detail_of_board-marked_concrete.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-ct-edge": {
+   "object": "ceiling tile",
+   "source": "https://pdf.lowes.com/productdocuments/6687e690-7d98-416d-a1de-9f5d70123590/07955711.pdf (page 4)",
+   "license": "unstated, reference use only"
+  },
+  "g39-fd-strip": {
+   "object": "freezer doors",
+   "source": "https://genemco.com/products/walk-in-freezer-door-with-refrigeration-coils-swvf389",
+   "license": "unstated, reference use only"
+  }
+ }
+}

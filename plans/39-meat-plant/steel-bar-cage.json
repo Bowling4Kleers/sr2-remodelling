@@ -1,0 +1,511 @@
+{
+ "object": "Rusty cage walls of round upright bars and flat cross bars",
+ "slug": "steel-bar-cage",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1789,
+   3603,
+   6154
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: I08_metal2bla_me [147 143 140] in set cage, E46_Rust_me [115 97 80] in set cage, D07_metal01_me [76 70 57] in set struts, Stucco01_D_co [139 129 121] in set struts. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: I08_metal2bla_me [147 143 140] looks like [102 96 88] through I08_roofdirt2_co*1.00, J02_ceiling_dec01*0.90; E46_Rust_me [115 97 80] looks like [91 76 59] through B28_d_detail*1.00. Compare the finished model with these second numbers",
+   "open grid of round upright bars with five level bars",
+   "brown rusty bars with some light grey ones",
+   "corner cage 6154 long without ceiling",
+   "long bar wall of 29957 along the gallery",
+   "uneven spacing with double bars at some places"
+  ],
+  "places": [
+   "World position x, height, z in metres. 3 in sr2_intfamismeatplant: object 441 at -538.2, 10.8, 568.8; object 558 at -552.1, 19.3, 611.9; object 559 at -545.3, 15.4, 611.0. The cage stands in the hall, the long bar wall closes one side below the gallery."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "old jail type bar grille with bars through flat cross bars",
+  "why": "The jail photos show round bars that go through level flat bars, welds, frames, floor plates and rust.",
+  "sources": [
+   "cell front bars of the Essex County jail in Newark: round bars through level flat bars, heavy scale  - https://www.oldessexcountyjail.org/construction-materials-technology/",
+   "black grille door from the side and below: round bars through flat level bars, short flat bar with r - https://www.1stdibs.com/furniture/building-garden/doors-gates/steel-prison-jail-house-door-wine-cellar-door/id-f_10046511",
+   "barred gate wall in the Penitentiary of New Mexico after the 1980 riot; round bars through flat cros - https://thebattlecast.com/2023/07/20/the-definitive-historical-atlas-of-the-new-mexico-state-penitentiary-riot/",
+   "round brass bulkhead lamp with ribbed glass and cage - https://www.flickr.com/photos/55884157@N03/49318761266/",
+   "rusted jail door corner with riveted triangle plate and flat bars riveted at each crossing - https://www.1stdibs.com/furniture/building-garden/doors-gates/early-20th-century-jail-house-cell-door/id-f_3441123/"
+  ],
+  "period": {
+   "introduced": 1884,
+   "source": "https://en.wikipedia.org/wiki/Expanded_metal (Wikipedia, Expanded metal)",
+   "note": "Page opened and the year read there. The page gives 1884 for the first British patent of expanded metal."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "cage (1789 x 3603 x 6154)",
+   "mm": [
+    1789,
+    3603,
+    6154
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "long wall (6398 x 6448 x 29957)",
+   "mm": [
+    6398,
+    6448,
+    29957
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "upright bar across (50 x 50)",
+   "mm": [
+    50,
+    50
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "level bar in the cage (1790 x 70 x 6155)",
+   "mm": [
+    1790,
+    70,
+    6155
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "level bar in the long wall (6397 x 40 x 29940)",
+   "mm": [
+    6397,
+    40,
+    29940
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "bar pitch",
+   "mm": 560,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "level bar thickness",
+   "mm": 20,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "level bar pitch",
+   "mm": 880,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "floor plate (150 x 150)",
+   "mm": [
+    150,
+    150
+   ],
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g8-riot-nm-gate",
+   "g9-bars-rust"
+  ],
+  "back": [
+   "g9-bars-below"
+  ],
+  "side": [
+   "g9-bars-below",
+   "g9-jaildoor-side"
+  ],
+  "top": {
+   "none": "no photo looks down on the end of such bars",
+   "tried": [
+    "Flickr tags abandoned factory windows",
+    "Flickr tags roof truss factory",
+    "Flickr tags steel stairs industrial",
+    "Flickr tags catwalk factory",
+    "Flickr tags factory corridor",
+    "Flickr tags lockerroom abandoned",
+    "Flickr tags staircase wooden abandoned",
+    "Library of Congress item searches for packing plant interiors"
+   ],
+   "instead": "build cut bar ends that stand 30 over the last level bar with weld and rust"
+  },
+  "underside": [
+   "g9-bars-below"
+  ]
+ },
+ "parts": [
+  {
+   "id": "upright-bars",
+   "shape": "Round solid bars 50 across, slightly uneven, cut flat on top, some pairs stand close as in the original.",
+   "size_mm": [
+    50,
+    3603,
+    50
+   ],
+   "joins": "pass through holes in the level bars, welded",
+   "photos": [
+    "g9-bars-rust",
+    "g8-riot-nm-gate"
+   ],
+   "material": "Rusty brown bar steel",
+   "details": [
+    "weld rings",
+    "dents",
+    "two bent bars"
+   ]
+  },
+  {
+   "id": "level-bars",
+   "shape": "Flat steel bars with punched holes, five over the height, butt joints with lap plates.",
+   "size_mm": [
+    20,
+    70,
+    6155
+   ],
+   "joins": "bars go through, lap plates with two rivets",
+   "photos": [
+    "g9-bars-rust",
+    "g9-bars-below"
+   ],
+   "material": "Rusty brown bar steel",
+   "details": [
+    "lap plates",
+    "rust flakes at the holes"
+   ]
+  },
+  {
+   "id": "corner-posts",
+   "shape": "Square posts 80 wide at corners and free ends. Closed with flat welded caps on top, edge radius 6.",
+   "size_mm": [
+    80,
+    3603,
+    80
+   ],
+   "joins": "welded to the level bars",
+   "photos": [
+    "g8-riot-nm-gate",
+    "g9-gusset"
+   ],
+   "material": "Light worn bar steel",
+   "details": [
+    "weld seams",
+    "scraped at cart height",
+    "closed with flat caps on top"
+   ]
+  },
+  {
+   "id": "base-line",
+   "shape": "Low angle steel line on the floor with foot plates and anchors.",
+   "size_mm": [
+    60,
+    60,
+    6154
+   ],
+   "joins": "anchors each 900",
+   "photos": [
+    "g9-gusset"
+   ],
+   "material": "Light worn bar steel",
+   "details": [
+    "anchor heads",
+    "dirt wedge",
+    "the angle opens to the inner side and has small drain gaps"
+   ]
+  },
+  {
+   "id": "struts",
+   "shape": "Slanted struts of the long wall up to the gallery edge. Round tube with flattened ends drilled for the bolts.",
+   "size_mm": [
+    60,
+    2900,
+    60
+   ],
+   "joins": "plates with two bolts at both ends",
+   "photos": [
+    "g9-gusset",
+    "g8-riot-nm-gate"
+   ],
+   "material": "Light worn bar steel",
+   "details": [
+    "bolt heads",
+    "rust below",
+    "round tube with flattened ends drilled for the bolts"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "anchor",
+   "type": "anchor bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    19,
+    18,
+    19
+   ],
+   "count": 24,
+   "where": "base line and foot plates",
+   "photos": [
+    "g9-gusset"
+   ]
+  },
+  {
+   "id": "lap-rivet",
+   "type": "round rivet",
+   "head": "domed",
+   "drive": "none",
+   "finish": "rusty",
+   "size_mm": [
+    18,
+    8,
+    18
+   ],
+   "count": 20,
+   "where": "lap plates",
+   "photos": [
+    "g9-bars-rust"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Rusty brown bar steel",
+   "scan": [
+    "Metal027",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.451,
+    0.38,
+    0.314
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "whole length, thicker at holes",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "rubbed bright",
+     "where": "hand height 900 to 1500",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    },
+    {
+     "what": "rust runs",
+     "where": "below welds",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    },
+    {
+     "what": "dried blood",
+     "where": "three bars near the floor",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    }
+   ],
+   "uv": "Along the bars on a strip at 10.24 px per cm, own offset per bar"
+  },
+  {
+   "name": "Light worn bar steel",
+   "scan": [
+    "Metal027",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.576,
+    0.561,
+    0.549
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "welds and feet",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 400",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper faces",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Rusty brown bar steel",
+   "Light worn bar steel",
+   "Dull zinc hardware"
+  ],
+  "labels and print": {
+   "absent": "plain part without any text in the original"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "level-bars"
+  ],
+  "vents and grilles": {
+   "absent": "open grille"
+  },
+  "hinges and latches": {
+   "absent": "no door in the original grille"
+  },
+  "feet and casters": [
+   "base-line",
+   "corner-posts"
+  ],
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": [
+   "upright-bars",
+   "corner-posts"
+  ],
+  "back": [
+   "level-bars"
+  ],
+  "underside": [
+   "base-line"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 4200,
+   "keeps": "round bars 8 sides, weld rings, rivets, lap plates"
+  },
+  {
+   "triangles": 1700,
+   "keeps": "bars 6 sides, details baked"
+  },
+  {
+   "triangles": 460,
+   "keeps": "bars 4 sides, level bars"
+  },
+  {
+   "triangles": 90,
+   "keeps": "cut out picture on planes"
+  }
+ ],
+ "steps": [
+  "Read the bar positions from the original, keep double and missing bars",
+  "Run bars through real holes in the level bars",
+  "Add posts, base line, foot plates and struts",
+  "Bake weld rings, rivets and lap plate edges to the normal map",
+  "Paint rust by bar with own offset, bright hand zone",
+  "Build the long wall from the same parts"
+ ],
+ "proof": [
+  "Cage and long wall beside the original",
+  "Bar through level bar close",
+  "Base line with anchor",
+  "Corner post from inside",
+  "Top ends of the bars",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Does the cage get a door?",
+   "chosen": "No door is added",
+   "why": "The original grid has an open corner to walk in, so none is needed."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g8-riot-nm-gate": {
+   "object": "riot",
+   "source": "https://thebattlecast.com/2023/07/20/the-definitive-historical-atlas-of-the-new-mexico-state-penitentiary-riot/",
+   "license": "unstated, reference use only"
+  },
+  "g9-bars-rust": {
+   "object": "jail bar walls",
+   "source": "https://www.oldessexcountyjail.org/construction-materials-technology/",
+   "license": "unstated, reference use only"
+  },
+  "g9-bars-below": {
+   "object": "jail door",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/steel-prison-jail-house-door-wine-cellar-door/id-f_10046511",
+   "license": "unstated, reference use only"
+  },
+  "g9-jaildoor-side": {
+   "object": "jail door",
+   "source": "https://collectorsweekly.com/stories/188710-1930s-jail-cell-door-with-original-key?in=1129",
+   "license": "unstated, reference use only"
+  },
+  "g9-gusset": {
+   "object": "jail bar walls",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/early-20th-century-jail-house-cell-door/id-f_3441123/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

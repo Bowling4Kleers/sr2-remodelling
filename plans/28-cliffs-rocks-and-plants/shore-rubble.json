@@ -1,0 +1,540 @@
+{
+ "original": {
+  "size_mm": [
+   12900,
+   15900,
+   1100
+  ],
+  "features": [
+   "196 loose stones in one thin spread, lying over the water edge",
+   "184 small stones of 0.13 to 0.4 m and 12 larger ones up to 1.21 m",
+   "two tints: dark grey (.518,.522,.522) and pale (.918,.886,.847) gravel mixed by a spotted mask"
+  ],
+  "places": [
+   "once in sr2_chunk151, x 1624 to 1637, z -1196 to -1180, y -5.23 to -4.14, that is 0.8 to 1.9 m above the water"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; 174 of the stones are the same 24 triangle lump",
+   "gravel picture on each stone shows small pebbles on a boulder"
+  ],
+  "keep": [
+   "place and size of every stone",
+   "the mixed dark and pale look"
+  ]
+ },
+ "counterpart": {
+  "variant": "Dolostone cobbles and broken plates of a Flowerpot Island beach, Georgian Bay",
+  "why": "The stones lie below dolostone cliffs beside a lake dock; the island beach has the same mix of flat pale cobbles, dark wet ones and few bigger blocks.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Flowerpot_Island (read: wind, rain, waves and ice cut stacks out of the cliff; a third one fell in 1903)",
+   "https://planetearth.utsc.utoronto.ca/georgianbay/mod7.html (read: dolostone caprock, broken blocks at the cliff base, old white cedars rooted in the cracks)",
+   "https://planetearth.utsc.utoronto.ca/georgianbay/news/Nottawasaga_2021_10_10.html (read: layers under 1 cm, jointed and broken dolostone blocks)",
+   "https://commons.wikimedia.org/wiki/File:Cairns_-_Flowerpot_Island%2C_Fathom_Five_National_Marine_Park%2C_Ontario%2C_Canada_-_October_13%2C_2023.jpg (photo)",
+   "https://commons.wikimedia.org/wiki/File:Dock_-_Flowerpot_Island%2C_Fathom_Five_National_Marine_Park%2C_Ontario%2C_Canada_-_October_13%2C_2023_02.jpg (photo)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://en.wikipedia.org/wiki/Niagara_Escarpment (read: dolostone cap over weaker shale, undercut into a cliff; Bruce Peninsula, Manitoulin, Door Peninsula)",
+   "note": "Natural bedrock and loose stone. It was formed long before any building and has no maker or year."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "spread width x depth x height",
+   "mm": [
+    12900,
+    15900,
+    1100
+   ],
+   "from": "measured on the SR2 mesh, zero is its lowest point at y -5.23"
+  },
+  {
+   "what": "small stones corner to corner",
+   "mm": [
+    130,
+    400
+   ],
+   "from": "measured, 184 stones"
+  },
+  {
+   "what": "largest stone corner to corner",
+   "mm": 1210,
+   "from": "measured, 12 larger stones"
+  },
+  {
+   "what": "number of stones",
+   "mm": 196,
+   "from": "counted on the SR2 mesh"
+  },
+  {
+   "what": "thickness of flat stones against width",
+   "mm": [
+    0.25,
+    0.6
+   ],
+   "from": "estimate from g28-rub-cobble and g28-rub-wall, a ratio"
+  },
+  {
+   "what": "edge rounding",
+   "mm": [
+    8,
+    60
+   ],
+   "from": "estimate from g28-rub-wet"
+  }
+ ],
+ "views": {
+  "front": [
+   "g28-rub-cobble"
+  ],
+  "back": [
+   "g28-rub-beach",
+   "g28-rub-wall"
+  ],
+  "side": [
+   "g28-rub-wet",
+   "g28-rub-dock"
+  ],
+  "top": [
+   "g28-rub-under",
+   "g28-rock-talus"
+  ],
+  "underside": {
+   "none": "The lower sides lie in gravel and no picture of a turned cobble from this shore was found.",
+   "tried": [
+    "Flowerpot Island beach",
+    "Bruce Peninsula cobble beach",
+    "dolostone cobble",
+    "lake shore stones close"
+   ],
+   "instead": "Build a flat damp dark face with sand grains and green film at the rim, only seen where a stone stands on edge."
+  }
+ },
+ "parts": [
+  {
+   "id": "small-cobbles",
+   "shape": "Eight different rounded flat stones, longer than wide, with one broken edge each, used for the 184 small places.",
+   "size_mm": [
+    400,
+    280,
+    130
+   ],
+   "joins": "lie flat on gravel, each touches two or three others",
+   "photos": [
+    "g28-rub-cobble",
+    "g28-rub-wet",
+    "g28-rub-beach"
+   ],
+   "material": "CliffGravel",
+   "details": [
+    "three round, three flat, two broken",
+    "fine pits",
+    "one with a pale vein"
+   ]
+  },
+  {
+   "id": "large-stones",
+   "shape": "Three larger blunt blocks for the 12 big places, from the same rock with bed lines.",
+   "size_mm": [
+    1210,
+    900,
+    600
+   ],
+   "joins": "sink one quarter into the small stones",
+   "photos": [
+    "g28-rub-wall",
+    "g28-rub-wet",
+    "g28-rock-slabs"
+   ],
+   "material": "DarkDolostone",
+   "details": [
+    "two bed lines",
+    "rounded upper edges",
+    "broken lower corner"
+   ]
+  },
+  {
+   "id": "thin-plates",
+   "shape": "Flat broken plates with sharp edges that stick between the cobbles, some standing on edge.",
+   "size_mm": [
+    350,
+    220,
+    40
+   ],
+   "joins": "wedged between stones",
+   "photos": [
+    "g28-rub-beach",
+    "g28-rock-talus"
+   ],
+   "material": "PaleBeds",
+   "details": [
+    "30 to 50 mm thick",
+    "fresh pale break",
+    "grouped in threes"
+   ]
+  },
+  {
+   "id": "gravel-fill",
+   "shape": "Small gravel and coarse sand in the gaps so that no stone floats, as a bumpy strip 40 to 120 mm high.",
+   "size_mm": [
+    12900,
+    15900,
+    120
+   ],
+   "joins": "lies on the ground sheet of group 29 and fades out at the rim",
+   "photos": [
+    "g28-rub-cobble",
+    "g28-rub-under"
+   ],
+   "material": "CliffGravel",
+   "details": [
+    "sinks between stones",
+    "coarser at the water side",
+    "thin rim of single stones"
+   ]
+  },
+  {
+   "id": "washed-things",
+   "shape": "Few natural finds between the stones: two bleached sticks, dead leaves and dry algae bits on the low side.",
+   "size_mm": [
+    600,
+    30,
+    30
+   ],
+   "joins": "lie loose in the gaps on the water side",
+   "photos": [
+    "g28-rub-wet",
+    "g28-rub-dock"
+   ],
+   "material": "DryDrift",
+   "details": [
+    "sticks without bark",
+    "leaves caught under edges",
+    "grey dry algae film"
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "DarkDolostone",
+   "scan": [
+    "Rock051",
+    "Rock028",
+    "Rock044"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.28,
+    0.29,
+    0.29
+   ],
+   "roughness": [
+    0.62,
+    0.92
+   ],
+   "uv": "Eight small and three large stones share one 2048 px sheet at 1.2 px per mm; every copy is turned and tinted on its own.",
+   "wear": [
+    {
+     "what": "black crust lichen",
+     "where": "sunny upper faces and block tops",
+     "how": "sharp edged black film patches 0.1 to 1.5 m wide, almost no height, as in g28-cliff-black"
+    },
+    {
+     "what": "orange lichen",
+     "where": "ledges and top blocks where birds sit",
+     "how": "rings 20 to 150 mm wide, open in the middle, as in g28-cliff-orange"
+    },
+    {
+     "what": "rust runs",
+     "where": "below cracks and bed joints",
+     "how": "brown orange streaks 0.3 to 2 m long that fade downward"
+    },
+    {
+     "what": "rain pits",
+     "where": "upward faces",
+     "how": "round pits 5 to 40 mm wide in groups"
+    },
+    {
+     "what": "fresh breaks",
+     "where": "edges and below overhangs, about one block in twenty",
+     "how": "pale grey tan faces with sharp edges and no lichen"
+    }
+   ],
+   "scan_use": "Rock051 for thick beds, Rock028 for jointed faces, Rock044 only as the second mix so no pattern repeats"
+  },
+  {
+   "name": "PaleBeds",
+   "scan": [
+    "Rock063",
+    "Rock022",
+    "Rock045"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.39,
+    0.39,
+    0.38
+   ],
+   "roughness": [
+    0.66,
+    0.93
+   ],
+   "uv": "The same world mapping as the dark rock, but the bed lines of the scan are turned level and stretched only along the face; the pale zone is painted by the mask between y -3.0 and y -1.0 with a wavy edge of 0.4 m.",
+   "wear": [
+    {
+     "what": "thin shadow lines",
+     "where": "every bed joint",
+     "how": "dark lines 5 to 30 mm deep, broken at the cracks"
+    },
+    {
+     "what": "tan zones",
+     "where": "one third of the pale zone",
+     "how": "warm tint (.47,.45,.43) in lens shapes 3 to 9 m long"
+    },
+    {
+     "what": "wash marks",
+     "where": "lower half of the zone",
+     "how": "smooth pale faces with rounded edges from waves"
+    },
+    {
+     "what": "green film",
+     "where": "shaded wet joints",
+     "how": "thin grey green film in the lower 20 mm of each joint"
+    }
+   ],
+   "scan_use": "Rock063 and Rock022 give the thin level beds, Rock045 gives the uneven broken fronts"
+  },
+  {
+   "name": "WaterLineRock",
+   "scan": [
+    "Rock058",
+    "Rock035",
+    "low_tide_rocks"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.2,
+    0.19,
+    0.16
+   ],
+   "roughness": [
+    0.12,
+    0.55
+   ],
+   "uv": "World mapping as above; the mask is driven by height: water stands at y -6.0, the dark wet zone reaches 0.6 m above and all rock below it.",
+   "wear": [
+    {
+     "what": "green thread algae",
+     "where": "from 0.1 m above to 1.5 m below the water",
+     "how": "hair 20 to 150 mm long on cards and as a green normal map deeper down, as in g28-rock-weed"
+    },
+    {
+     "what": "brown film",
+     "where": "from 1 m to 8 m below the water",
+     "how": "matt olive brown film that hides the bed lines"
+    },
+    {
+     "what": "dry line",
+     "where": "0.6 to 0.9 m above the water",
+     "how": "pale chalky edge 50 to 200 mm wide, broken by splash marks"
+    }
+   ],
+   "scan_use": "Rock058 and Rock035 are wet looking dark rock; low_tide_rocks gives the algae edge"
+  },
+  {
+   "name": "CliffGravel",
+   "scan": [
+    "Gravel043",
+    "river_small_rocks",
+    "Rocks023"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.39,
+    0.39
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "uv": "World mapping seen from above, 2.2 m and 5.3 m repeats mixed by noise; loose stones of real mesh hide the edge to the rock.",
+   "wear": [
+    {
+     "what": "dirt between stones",
+     "where": "flat tops and ledges",
+     "how": "grey brown fill (.30,.28,.24) in the low spots"
+    },
+    {
+     "what": "pale dust",
+     "where": "dry upper gravel",
+     "how": "light film on upward faces"
+    },
+    {
+     "what": "dark wet stones",
+     "where": "under and near the water",
+     "how": "darker by half and shinier up to 0.4 m above the water"
+    }
+   ],
+   "scan_use": "Gravel043 for tops and the foot, river_small_rocks under water, Rocks023 for bigger stones"
+  },
+  {
+   "name": "DryDrift",
+   "scan": [
+    "forest_leaves_03",
+    "roots"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.46,
+    0.41,
+    0.33
+   ],
+   "roughness": [
+    0.8,
+    0.98
+   ],
+   "uv": "Sticks as strips along the grain at 2 px per mm, leaves from the leaf litter sheet.",
+   "wear": [
+    {
+     "what": "bleaching",
+     "where": "upper side of sticks",
+     "how": "silver grey"
+    },
+    {
+     "what": "cracks",
+     "where": "stick ends",
+     "how": "long fine cracks"
+    },
+    {
+     "what": "green film",
+     "where": "side near the water",
+     "how": "thin and patchy"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "DarkDolostone",
+   "WaterLineRock"
+  ],
+  "labels and print": {
+   "absent": "natural rock, nothing written or printed on it"
+  },
+  "seams and panel gaps": [
+   "thin-plates",
+   "gravel-fill"
+  ],
+  "vents and grilles": {
+   "absent": "solid natural rock without grilles"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens on natural rock"
+  },
+  "feet and casters": {
+   "absent": "the rock grows out of or lies on the ground"
+  },
+  "cables and strain relief": {
+   "absent": "nothing electrical on the rock"
+  },
+  "welds": {
+   "absent": "no metal in the rock"
+  },
+  "screens and lights": {
+   "absent": "nothing lit on the rock"
+  },
+  "back": [
+   "large-stones",
+   "small-cobbles"
+  ],
+  "underside": [
+   "gravel-fill",
+   "large-stones"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 14000,
+   "keeps": "closer than 12 m: 196 stones with broken edges, plates and gravel strip"
+  },
+  {
+   "triangles": 5200,
+   "keeps": "12 to 35 m: stones without plates and sticks"
+  },
+  {
+   "triangles": 1600,
+   "keeps": "35 to 90 m: large stones and a bumpy gravel strip"
+  },
+  {
+   "triangles": 300,
+   "keeps": "farther than 90 m: gravel strip with the outline of large stones"
+  }
+ ],
+ "steps": [
+  "Read the 196 stone places with size, turn and tint from the SR2 mesh.",
+  "Sculpt eight small and three large dolostone stones and bake them on one sheet.",
+  "Place them at the SR2 centers and settle them so that every stone touches the ground or a neighbor, moving none more than 60 mm.",
+  "Fill the gaps with the gravel strip and thin plates.",
+  "Tint each stone between the two SR2 tints and wet the lowest rim by height.",
+  "Add two sticks and leaves on the water side, then make four detail levels."
+ ],
+ "proof": [
+  "view from the dock beside the original",
+  "top view with the original stone places marked",
+  "close view of the stones at eye height",
+  "wet lower rim at the water",
+  "far view with the cliff foot behind"
+ ],
+ "reuse": [
+  "rock scans of island-cliffs",
+  "the eight small stones also make the foot gravel of cliffs and the chips of cliff-boulders"
+ ],
+ "cost": "One copy: 14,000 triangles near; the SR2 mesh has 5,516.",
+ "decisions": [
+  {
+   "question": "Rubble of broken concrete, as the name dockRubble suggests?",
+   "chosen": "Natural stone",
+   "why": "the mesh is round lumps with gravel texture, without slabs or steel"
+  }
+ ],
+ "object": "Shore rubble under the dock (PI151_12dockRubble01)",
+ "slug": "shore-rubble",
+ "file": "none yet",
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g28-rub-cobble": {
+   "object": "shore rubble",
+   "source": "https://commons.wikimedia.org/wiki/File:Cairns_-_Flowerpot_Island%2C_Fathom_Five_National_Marine_Park%2C_Ontario%2C_Canada_-_October_13%2C_2023.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-rub-wet": {
+   "object": "shore rubble",
+   "source": "https://commons.wikimedia.org/wiki/File:20150704_-_081_-_Flowerpot_Island%2C_Fathom_Five_National_Marine_Park%2C_Ont.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-rub-dock": {
+   "object": "shore rubble",
+   "source": "https://commons.wikimedia.org/wiki/File:Dock_-_Flowerpot_Island%2C_Fathom_Five_National_Marine_Park%2C_Ontario%2C_Canada_-_October_13%2C_2023_02.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-rock-talus": {
+   "object": "cliff boulders",
+   "source": "https://commons.wikimedia.org/wiki/File:Canchal%2C_Flowerpot_Island%2C_Canad%C3%A1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-rock-slabs": {
+   "object": "cliff boulders",
+   "source": "https://commons.wikimedia.org/wiki/File:20150704_-_057_-_Flowerpot_Island%2C_Fathom_Five_National_Marine_Park%2C_Ont._-_Rocky_Shore.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

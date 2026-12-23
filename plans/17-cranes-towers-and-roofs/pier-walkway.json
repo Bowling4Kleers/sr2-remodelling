@@ -1,0 +1,692 @@
+{
+ "object": "steel edge frame of the pier with two kinds of mooring bollards",
+ "frame": "Frame: origin at the middle of its length on the pier deck line, long side along Y, Z up. Each bollard: origin at the middle of its foot on the deck.",
+ "covers": "Object 1486 (long frame with ten cross beams), bollards 1442, 1443, 1444 (large) and 1540, 1541 (small) in sr2_chunk140.",
+ "original": {
+  "size_mm": [
+   2828,
+   51365,
+   603
+  ],
+  "features": [
+   "two parallel rusty steel beams 51 m long joined by ten cross beams below",
+   "both beam ends step down in right angles to the deck",
+   "bollards with a wide low cone cap, sharp rim and ten-sided post",
+   "dark iron with rope streaks around the post"
+  ],
+  "places": [
+   "pier edge in sr2_chunk140"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet",
+   "game mesh: cross beams are plain boxes that only touch the long beams, bollards have ten visible sides"
+  ],
+  "keep": [
+   "length, uneven spacing of the cross beams, bent ends, two bollard sizes, dark cap color"
+  ]
+ },
+ "counterpart": {
+  "period": {
+   "introduced": "before 1910",
+   "source": "National Inventory of Architectural Heritage, Cork, cast-iron bollards of about 1900: https://www.buildingsofireland.ie/buildings-search/building/20866065/ferry-walk-sundays-well-cork-cork-city, seen as a search result",
+   "note": "Sure that cast-iron quay bollards are that old. A page on this exact cone-cap shape with a year was not found. Photo g17-bo-poll is from 2004. Steel channel and beam frames are plain rolled steel, documented in the 1930 steel plate advertisement: Marine Review, June 1930, page 78, advertisement for A.W. diamond pattern rolled steel floor plate (https://images.maritimehistoryofthegreatlakes.ca/126737/page/80), seen as a search result, page not opened"
+  },
+  "variant": "Round cast-iron quay bollard with flat cone head; welded steel channel frame as pier edge",
+  "why": "The wide head, neck and round foot on concrete are the same in g17-bo-balb2; the cone cap angle is taken from the game mesh; the frame has the profile of heavy channel edge beams.",
+  "sources": [
+   "Commons photos g17-bo-balb2, g17-bo-roat, g17-bo-kmj, g17-bo-501",
+   "Library photos g10-ph-channel, g10-ph-bolt, g11-pf-basecr",
+   "Commons photo g17-ub-aire (cross beams from below)"
+  ]
+ },
+ "dimensions": [
+  {
+   "what": "frame overall",
+   "mm": [
+    2828,
+    51365,
+    603
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "long beam width and depth",
+   "mm": [
+    85,
+    200
+   ],
+   "from": "original mesh vertices, straight part from 140 to 340"
+  },
+  {
+   "what": "end step, upper outline: drop, run out, drop",
+   "mm": [
+    260,
+    390,
+    340
+   ],
+   "from": "original mesh vertices"
+  },
+  {
+   "what": "cross beam",
+   "mm": [
+    2598,
+    254,
+    373
+   ],
+   "from": "original mesh, nine; the tenth is 2503 long"
+  },
+  {
+   "what": "cross beam spacing",
+   "mm": 5530,
+   "from": "original mesh, one bay near the end is shorter"
+  },
+  {
+   "what": "large bollard cap and height",
+   "mm": [
+    794,
+    788
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "small bollard cap and height",
+   "mm": [
+    624,
+    619
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "large bollard post",
+   "mm": 525,
+   "from": "estimate from the original side picture"
+  },
+  {
+   "what": "small bollard post",
+   "mm": 412,
+   "from": "same ratio as the large one, estimate"
+  },
+  {
+   "what": "steel web thickness",
+   "mm": 10,
+   "from": "estimate, usual channel of this depth"
+  }
+ ],
+ "views": {
+  "front": [
+   "g17-bo-balb2",
+   "g17-bo-roat"
+  ],
+  "back": [
+   "g17-bo-kmj"
+  ],
+  "side": [
+   "g17-bo-balb2",
+   "g10-ph-channel"
+  ],
+  "top": [
+   "g17-bo-501",
+   "g17-bo-roat"
+  ],
+  "underside": [
+   "g17-ub-aire",
+   "g10-ph-channel"
+  ]
+ },
+ "parts": [
+  {
+   "id": "W1-long-beam",
+   "count": 2,
+   "shape": "Channel 200 deep and 85 wide, open side inward, running straight over the pier with six visible splice joints.",
+   "size_mm": [
+    85,
+    50470,
+    200
+   ],
+   "joins": "welded cleats on W2",
+   "photos": [
+    "g10-ph-channel",
+    "g17-ub-aire"
+   ],
+   "material": "Grey-blue painted steel, rusted",
+   "details": [
+    "web 10, flange 14",
+    "splice plates each 7.3 m with eight bolts",
+    "rust lace along the lower flange",
+    "one inward dent"
+   ]
+  },
+  {
+   "id": "W2-cross-beam",
+   "count": 10,
+   "shape": "Hollow-looking cross beam made of two channels back to back with a 6 cover plate, ends cut square under the long beams.",
+   "size_mm": [
+    2598,
+    254,
+    373
+   ],
+   "joins": "four bolts and two welds at each end",
+   "photos": [
+    "g17-ub-aire",
+    "g10-ph-channel"
+   ],
+   "material": "Grey-blue painted steel, rusted",
+   "details": [
+    "stiffener each 850",
+    "drain holes 30",
+    "bolts on both flanges",
+    "the tenth is 2503 long and sits in the short bay"
+   ]
+  },
+  {
+   "id": "W3-bent-end",
+   "count": 4,
+   "shape": "Beam end that steps down like a stair in right angles: 190 wide drop of 260, level run of 390 at 140 depth, then a 180 wide leg of 340 to a foot plate on the deck.",
+   "size_mm": [
+    85,
+    600,
+    603
+   ],
+   "joins": "welded to W1, foot plate anchored",
+   "photos": [
+    "g10-ph-bolt",
+    "g11-pf-basecr",
+    "g11-pf-weldhole"
+   ],
+   "material": "Grey-blue painted steel, rusted",
+   "details": [
+    "mitre welds",
+    "foot plate 180 x 180 x 15",
+    "two anchors",
+    "bright scrape on the outer bend"
+   ]
+  },
+  {
+   "id": "W4-large-bollard",
+   "count": 3,
+   "shape": "Large bollard: round post 525 with a slight waist, cap 794 with 60 high rim and low cone, foot swelling in the last 80.",
+   "size_mm": [
+    794,
+    794,
+    788
+   ],
+   "joins": "cast foot sunk 120 into the pier, grout ring around it",
+   "photos": [
+    "g17-bo-balb2",
+    "g17-bo-kmj",
+    "g17-bo-roat"
+   ],
+   "material": "Dark cast iron",
+   "details": [
+    "rim edge radius 8",
+    "casting seam on two sides",
+    "rope rings on the neck",
+    "cap underside curved into the post"
+   ]
+  },
+  {
+   "id": "W5-small-bollard",
+   "count": 2,
+   "shape": "Small bollard with the same casting shape at 624 cap width, but its own rim 48 high and thicker neck fillet 40.",
+   "size_mm": [
+    624,
+    624,
+    619
+   ],
+   "joins": "cast foot sunk 100 into the pier, grout ring around it",
+   "photos": [
+    "g17-bo-balb2",
+    "g17-bo-501"
+   ],
+   "material": "Dark cast iron",
+   "details": [
+    "rim radius 6",
+    "casting seam",
+    "chipped rim place",
+    "small lifting hole 24 in the cap filled with dirt"
+   ]
+  },
+  {
+   "id": "W6-grout-ring",
+   "count": 5,
+   "shape": "Uneven ring of old grout around each bollard foot, 25 high with cracks and rust ring.",
+   "size_mm": [
+    960,
+    960,
+    25
+   ],
+   "joins": "on the deck around the foot",
+   "photos": [
+    "g17-bo-kmj",
+    "g17-bo-balb2"
+   ],
+   "material": "Weathered concrete",
+   "details": [
+    "broken outer edge",
+    "radial cracks",
+    "orange ring",
+    "small ring 760 wide for the small bollard"
+   ]
+  },
+  {
+   "id": "W7-rope-remains",
+   "count": 1,
+   "shape": "Three turns of old rope left on one large bollard, ends frayed, sagging 30 on the free side.",
+   "size_mm": [
+    640,
+    640,
+    130
+   ],
+   "joins": "lies around the neck of one W4",
+   "photos": [
+    "g17-bo-501",
+    "g17-bo-roat"
+   ],
+   "material": "Old hemp rope",
+   "details": [
+    "rope 28 thick with three strands",
+    "crossed turn",
+    "frayed end",
+    "switchable piece, off by default"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "splice-bolts",
+   "type": "hex bolt M20 with nut",
+   "head": "30 across flats, 13 high",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    34,
+    34,
+    13
+   ],
+   "count": 96,
+   "where": "splice plates of W1",
+   "photos": [
+    "g10-ph-bolt"
+   ]
+  },
+  {
+   "id": "tie-bolts",
+   "type": "hex bolt M20",
+   "head": "30 across flats, 13 high",
+   "drive": "hex",
+   "finish": "rust scale",
+   "size_mm": [
+    34,
+    34,
+    13
+   ],
+   "count": 80,
+   "where": "four at each end of W2",
+   "photos": [
+    "g10-ph-bolt"
+   ]
+  },
+  {
+   "id": "anchors",
+   "type": "stud M20 with nut and washer",
+   "head": "30 across flats, 16 high",
+   "drive": "hex",
+   "finish": "rust scale",
+   "size_mm": [
+    37,
+    37,
+    40
+   ],
+   "count": 8,
+   "where": "foot plates of W3",
+   "photos": [
+    "g11-pf-basecr"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "foundry",
+   "text": "ULTOR",
+   "source": "plain raised cast letters, no artwork needed",
+   "size_mm": [
+    220,
+    40,
+    4
+   ],
+   "place": "on the cap rim side of the large bollards, facing the pier",
+   "sits": "raised cast letters 34 high, softened by paint and rust",
+   "brand": "ULTOR"
+  },
+  {
+   "id": "number",
+   "text": "number 1 to 5",
+   "source": "bollard number painted as in photo g17-bo-kmj",
+   "size_mm": [
+    60,
+    120,
+    0
+   ],
+   "place": "on the post facing the pier",
+   "sits": "hand-painted white digit, brush edge, about a third worn off"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Dark cast iron",
+   "scan": [
+    "Metal027",
+    "rusty_metal_04",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.13,
+    0.12,
+    0.11
+   ],
+   "roughness": [
+    0.4,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "rope polish",
+     "where": "neck below the head",
+     "how": "smooth dark bands with fine rings, as the streaks in the original picture"
+    },
+    {
+     "what": "orange rust",
+     "where": "foot and underside of the head",
+     "how": "pitted scale 1 to 2 deep"
+    },
+    {
+     "what": "old paint",
+     "where": "head top and post",
+     "how": "black layers with broken edges"
+    },
+    {
+     "what": "salt and bird dirt",
+     "where": "head top",
+     "how": "white grey spots"
+    }
+   ],
+   "uv": "One sheet 1024 for both sizes, round part unrolled at 0.6 px per mm, detail picture at 4 px per mm",
+   "scan_use": ""
+  },
+  {
+   "name": "Grey-blue painted steel, rusted",
+   "scan": [
+    "rusty_metal_02",
+    "rusty_metal_sheet",
+    "PaintedMetal014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.38,
+    0.4,
+    0.38
+   ],
+   "roughness": [
+    0.5,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "rust fields",
+     "where": "upper faces and ledges",
+     "how": "brown to orange islands with soft edges over about 45 percent, as in the original texture"
+    },
+    {
+     "what": "rust runs",
+     "where": "below bolts, joints and plate edges",
+     "how": "streaks 100 to 600 long, darkest at the start"
+    },
+    {
+     "what": "flaked paint",
+     "where": "edges and corners",
+     "how": "lifted rim about 0.5 mm with dark rust below"
+    },
+    {
+     "what": "bird dirt",
+     "where": "level tops",
+     "how": "white streaks"
+    }
+   ],
+   "uv": "Repeating strips from the scan at 0.5 px per mm along the member, second detail picture at 4 px per mm repeated for close views, dirt and rust edges in vertex color masks; no member has a picture of its own",
+   "scan_use": "colors balanced to the original E05_MeRustBri picture"
+  },
+  {
+   "name": "Weathered concrete",
+   "scan": [
+    "Concrete034",
+    "concrete_wall_008",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.55,
+    0.55,
+    0.5
+   ],
+   "roughness": [
+    0.75,
+    0.97
+   ],
+   "wear": [
+    {
+     "what": "rust stains",
+     "where": "around steel that enters it",
+     "how": "brown fans running down"
+    },
+    {
+     "what": "green film",
+     "where": "lowest 300 mm and shaded sides",
+     "how": "thin algae with soft upper edge"
+    },
+    {
+     "what": "chips",
+     "where": "edges and corners",
+     "how": "broken pits 10 to 60 mm with visible gravel"
+    },
+    {
+     "what": "water lines",
+     "where": "below ledges",
+     "how": "grey vertical streaks"
+    }
+   ],
+   "uv": "Ring sheet shared with the pier concrete at 1 px per mm, detail picture at 4 px per mm",
+   "scan_use": ""
+  },
+  {
+   "name": "Old hemp rope",
+   "scan": [
+    "Rope002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.36,
+    0.31,
+    0.23
+   ],
+   "roughness": [
+    0.85,
+    0.98
+   ],
+   "wear": [
+    {
+     "what": "dirt",
+     "where": "outer side of turns",
+     "how": "dark grey grease"
+    },
+    {
+     "what": "fraying",
+     "where": "end and crossing",
+     "how": "loose fibers as thin cards"
+    },
+    {
+     "what": "salt",
+     "where": "upper side",
+     "how": "pale crust"
+    }
+   ],
+   "uv": "Strip along the rope, 3 px per mm",
+   "scan_use": ""
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark cast iron",
+   "Grey-blue painted steel, rusted"
+  ],
+  "labels and print": [
+   "W4-large-bollard"
+  ],
+  "seams and panel gaps": [
+   "W1-long-beam",
+   "W4-large-bollard"
+  ],
+  "vents and grilles": {
+   "absent": "nothing of this kind in the original"
+  },
+  "hinges and latches": {
+   "absent": "fixed parts, nothing opens"
+  },
+  "feet and casters": [
+   "W3-bent-end",
+   "W6-grout-ring"
+  ],
+  "cables and strain relief": [
+   "W7-rope-remains"
+  ],
+  "welds": [
+   "W3-bent-end",
+   "W2-cross-beam"
+  ],
+  "screens and lights": {
+   "absent": "the original is unlit"
+  },
+  "back": [
+   "W5-small-bollard"
+  ],
+  "underside": [
+   "W2-cross-beam",
+   "W4-large-bollard"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 9400,
+   "keeps": "frame 5600: channels with flanges, splices, near bolts; large bollard 1900 with 40 sides; small one 1500"
+  },
+  {
+   "triangles": 3300,
+   "keeps": "no bolts, channels with flanges, bollards 24 sides"
+  },
+  {
+   "triangles": 1000,
+   "keeps": "beams as open L strips, bollards 14 sides"
+  },
+  {
+   "triangles": 260,
+   "keeps": "beams as boxes, bollards 8 sides"
+  }
+ ],
+ "lod_check": "outline difference at most 1, 2 and 4 percent of the length",
+ "steps": [
+  "Import the three originals, keep the true positions of all ten cross beams and the short bay.",
+  "Build one channel profile and one cross beam with stiffeners, cleats and bolts.",
+  "Lay the long beams, set splices, build the right-angled end step and foot plate once and mirror it.",
+  "Turn the large bollard profile (foot, waist, neck fillet, rim, cone) around its axis with 40 sides, add seams and letters.",
+  "Turn the small bollard from its own profile; do not scale the large one.",
+  "Add grout rings with cracks and the switchable rope turns.",
+  "Unroll the bollards, set strip layout for the frame, paint polish, rust and dirt masks.",
+  "Make levels 1 to 3 and place copies at all original positions."
+ ],
+ "proof": [
+  "Frame beside the original from the same corner",
+  "Bent end with foot plate at 0.4 m",
+  "Cross beam joint from below",
+  "Large bollard beside the original and beside g17-bo-balb2",
+  "Cap rim and letters at 0.3 m",
+  "Both bollards together for size",
+  "Levels 0 to 3"
+ ],
+ "reuse": [
+  "concrete sheet from steel-platform-and-stairs",
+  "anchor and channel sheet from metal-bridge"
+ ],
+ "decisions": [
+  {
+   "question": "Is 1486 a walkway?",
+   "chosen": "Steel edge frame, no walking deck added",
+   "why": "The mesh has only two beams and ten cross beams below; the pier deck itself is part of the ground."
+  },
+  {
+   "question": "Bollard shape",
+   "chosen": "Round casting instead of ten sides",
+   "why": "The ten sides are a limit of the game mesh; size, cap angle and rim height stay."
+  },
+  {
+   "question": "Which real bollard?",
+   "chosen": "Wide-head casting as in g17-bo-balb2",
+   "why": "No photo with the exact flat cone cap was found. g17-bo-balb2 gives head overhang and foot, g17-bo-kmj (a horn type) only the iron surface and grout, g17-bo-501 (stone) only the rope turns."
+  },
+  {
+   "question": "Foundry name",
+   "chosen": "ULTOR in plain cast letters",
+   "why": "No game brand is listed for this item."
+  }
+ ],
+ "file": "none yet",
+ "slug": "pier-walkway",
+ "open": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "photo_sources": {
+  "g17-bo-balb2": {
+   "object": "pier walkway",
+   "source": "https://commons.wikimedia.org/wiki/File:Bollard_-_Balbriggan_Harbour_-_panoramio.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-bo-roat": {
+   "object": "pier walkway",
+   "source": "https://commons.wikimedia.org/wiki/File:Mooring_Bollard,_Roatan_Honduras_0190.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-channel": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Building_technologies_(9068735082),_pipe_clamp.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-bo-501": {
+   "object": "pier walkway",
+   "source": "https://commons.wikimedia.org/wiki/File:Mooring_Bollard_(5011780331).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-ub-aire": {
+   "object": "metal bridge",
+   "source": "https://commons.wikimedia.org/wiki/File:Underside_of_disused_railway_bridge_over_River_Aire_-_geograph.org.uk_-_315426.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bolt": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Bolt_Nice_Light.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-basecr": {
+   "object": "yard park fence",
+   "source": "https://www.simplifiedbuilding.com/projects/attaching-railing-to-a-concrete-base-or-wall",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-weldhole": {
+   "object": "yard park fence",
+   "source": "https://info.isescorp.com/blog/building-designs-and-maintainability-working-together-in-harmony",
+   "license": "unstated, reference use only"
+  }
+ }
+}

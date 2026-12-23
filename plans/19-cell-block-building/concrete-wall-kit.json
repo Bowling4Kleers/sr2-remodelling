@@ -1,0 +1,796 @@
+{
+ "object": "Cast concrete outer walls of the cell block: wall panels, stained base, pilasters, bands, cornice and parapet (Hull01 concrete, Hull01b, Huge17, Huge03, Huge14, Huge15, Huge16)",
+ "slug": "concrete-wall-kit",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   61940,
+   31700,
+   74490
+  ],
+  "features": [
+   "Tall curved concrete building with bent bays on the east side and one deep round hollow on the south-west",
+   "vertical square pilasters split the wall in fields of about 9 metres",
+   "five level concrete bands run over the pilasters all round",
+   "deep cornice under a plain parapet coping on the main roof, second coping round the lower bay roof",
+   "lower 7 metres are board marked concrete with orange rust, white lime runs and black stains",
+   "upper walls are grey brown with long green black rain streaks from the bands",
+   "broken bites in the parapet and cornice on the east roof edge show gravel and rubble",
+   "recessed grey panels in the round hollow",
+   "whole wall is dark, wet looking and old"
+  ],
+  "places": [
+   "one building in sr2_chunk140, world x 1620 to 1682, z -1104 to -1030, walls from height 16.5 to the roof at 47.6 and coping at 48.1; objects 564 Hull01 (concrete parts), 261 Hull01b, 476 Huge17, 464 Huge03, 474 Huge14, 525 Huge15, 526 Huge16"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Board marked reinforced concrete prison workshop and cell house walls of Alcatraz, cast before 1935 and left without paint",
+  "why": "The workshop block on Alcatraz has the same bare concrete with level pour lines, flat bands between window rows, plain parapet, lime runs and spalled corners, and the cell house beside it (finished 1912) gives cornice, corner blocks and the round buttressed yard walls.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Model_Industries_Building",
+   "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Alcatraz,_Model_Industries_Building_--_2022_--_3111.jpg",
+   "https://commons.wikimedia.org/wiki/File:Alcatraz_(14693760410).jpg",
+   "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf"
+  ],
+  "period": {
+   "introduced": "before 1935",
+   "source": "Wikipedia article Model Industries Building: army building already standing when the slide of 1935 moved it (https://en.wikipedia.org/wiki/Model_Industries_Building); National Park Service brief 15 dates reinforced concrete walls to the 1870s and their wide use to after 1900",
+   "note": "sure for the building type; the exact year of the workshop block is not given on the page"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole wall ring",
+   "mm": [
+    61370,
+    31170,
+    74020
+   ],
+   "from": "measured on object 564"
+  },
+  {
+   "what": "smooth concrete texture repeat",
+   "mm": 4540,
+   "from": "measured from the texture coordinates of object 564"
+  },
+  {
+   "what": "ribbed base texture repeat",
+   "mm": 3000,
+   "from": "measured from the texture coordinates of object 564"
+  },
+  {
+   "what": "pilaster",
+   "mm": [
+    900,
+    23200,
+    900
+   ],
+   "from": "measured on object 476, widths run from 800 to 980"
+  },
+  {
+   "what": "band",
+   "mm": [
+    600,
+    330
+   ],
+   "from": "height and depth measured on object 476, bands start at heights 31.2, 35.1, 37.3, 39.4 and 43.5 metres"
+  },
+  {
+   "what": "cornice",
+   "mm": [
+    1010,
+    600
+   ],
+   "from": "height on object 464, depth from its outline against the wall"
+  },
+  {
+   "what": "main coping",
+   "mm": [
+    500,
+    620
+   ],
+   "from": "height on object 525, depth from its top render"
+  },
+  {
+   "what": "bay coping",
+   "mm": [
+    500,
+    600
+   ],
+   "from": "height on object 526, depth from its top render"
+  },
+  {
+   "what": "wing coping",
+   "mm": [
+    580,
+    600
+   ],
+   "from": "height on object 474, depth from its top render"
+  },
+  {
+   "what": "hollow wall",
+   "mm": [
+    20020,
+    23100,
+    12320
+   ],
+   "from": "measured on object 261"
+  },
+  {
+   "what": "board mark",
+   "mm": 150,
+   "from": "estimate from the pour and board lines in g19-mi-front against the door height"
+  },
+  {
+   "what": "pour line spacing",
+   "mm": 1200,
+   "from": "estimate from g19-co-lifts against the ladder rungs and from g19-mi-front"
+  },
+  {
+   "what": "spall depth",
+   "mm": 45,
+   "from": "estimate from g19-co-spall and g19-co-corner, cover over the steel"
+  }
+ ],
+ "views": {
+  "front": [
+   "g19-mi-front",
+   "g19-al-cell"
+  ],
+  "back": [
+   "g19-mi-court",
+   "g19-al-whole"
+  ],
+  "side": [
+   "g19-mi-corner",
+   "g19-al-buttress"
+  ],
+  "top": [
+   "g19-ro-esp",
+   "g19-ro-nyc"
+  ],
+  "underside": [
+   "g19-co-spall",
+   "g4-lintelspall"
+  ]
+ },
+ "parts": [
+  {
+   "id": "wall-panels",
+   "shape": "Tiling wall sheets cut on the original wall line, 4 metre grid, real curve with one edge each 600 on the bent walls; every pour line is a shallow step of 3 to 8 in the normal and height map, tie holes in pairs",
+   "size_mm": "field about 8000 x 3500, sheet follows the hull",
+   "joins": "Edges hide behind pilasters and bands, no open seam in a field",
+   "photos": [
+    "g19-mi-front",
+    "g19-co-lifts",
+    "g19-mi-corner"
+   ],
+   "material": "weathered cast concrete",
+   "details": [
+    "pour lines every 1200",
+    "form tie holes 25 round every 1200",
+    "board lines 150",
+    "slight bulge of 8 between forms"
+   ]
+  },
+  {
+   "id": "base-panels",
+   "shape": "Lower wall sheets from height 24.4 to 31.2, with strong upright board marks 60 wide and 6 deep, wet zone at the top below the first band",
+   "size_mm": "6800 high, runs along the whole outer face",
+   "joins": "Tucks under the first band, meets the ground with a dirt fillet",
+   "photos": [
+    "g19-al-yardwall",
+    "g19-co-lifts",
+    "g4-streaks"
+   ],
+   "material": "stained base concrete",
+   "details": [
+    "upright board marks",
+    "weep holes 60 round every 4 metres",
+    "lime tongues raised 2"
+   ]
+  },
+  {
+   "id": "pilasters",
+   "shape": "Square posts in 2 metre pieces with 25 chamfer on both front edges, one plain, two chipped and one spalled variant, turned to the wall direction",
+   "size_mm": "900 x 2000 x 900",
+   "joins": "Stand 330 proud of the wall, bands cross over them",
+   "photos": [
+    "g19-mi-corner",
+    "g19-al-corner",
+    "g19-co-corner"
+   ],
+   "material": "weathered cast concrete",
+   "details": [
+    "chips 20 to 90 at the edges",
+    "one 700 long spall with two bars",
+    "construction joint at each band"
+   ]
+  },
+  {
+   "id": "bands",
+   "shape": "Level band in 3 metre pieces, 600 high with sloped top of 40 and a 15 drip groove below, mitred corners and gently bent pieces for the curve",
+   "size_mm": "600 x 330 x 3000",
+   "joins": "Runs over the pilasters, sits on the wall, joints open 8",
+   "photos": [
+    "g19-mi-front",
+    "g19-al-cell",
+    "g19-al-corner"
+   ],
+   "material": "weathered cast concrete",
+   "details": [
+    "sloped top with moss",
+    "drip groove",
+    "joint lines",
+    "edge chips",
+    "rust spots over the steel"
+   ]
+  },
+  {
+   "id": "cornice",
+   "shape": "Projecting cornice of three steps under the main roof edge, pieces of 3 metres plus corner and curve pieces, soffit with drip groove",
+   "size_mm": "1010 x 600 x 3000",
+   "joins": "Joins wall below and coping above",
+   "photos": [
+    "g19-al-corner",
+    "g19-al-cell",
+    "g19-co-spall"
+   ],
+   "material": "weathered cast concrete",
+   "details": [
+    "three steps 300, 260 and 450",
+    "missing underside lumps",
+    "rust stained bar ends"
+   ]
+  },
+  {
+   "id": "copings",
+   "shape": "Parapet copings with flat top sloped 10 inward, 40 overhang on both sides and lead filled joints every 1500; same profile for main roof, bay and wing",
+   "size_mm": "500 x 620 x 1500",
+   "joins": "Bedded in mortar on the parapet",
+   "photos": [
+    "g19-al-cell",
+    "g19-mi-corner",
+    "g19-ro-nyc"
+   ],
+   "material": "weathered cast concrete",
+   "details": [
+    "open joints 6 to 12",
+    "one tilted stone",
+    "bird dirt",
+    "moss in the joints"
+   ]
+  },
+  {
+   "id": "parapet-inside",
+   "shape": "Inner parapet face seen from the roof, 500 high, with upturned roofing felt and a metal strip nailed at the top edge",
+   "size_mm": "500 x 40, along the roof ring",
+   "joins": "Felt laps on the gravel roof, strip nailed every 300",
+   "photos": [
+    "g19-ro-nyc",
+    "g10-sk-domeout"
+   ],
+   "material": "weathered cast concrete",
+   "details": [
+    "felt edge loose in three places",
+    "strip nails",
+    "black tar smear"
+   ]
+  },
+  {
+   "id": "bite-pieces",
+   "shape": "Four broken edge pieces with real missing volume, 1.2, 2.0, 2.8 and 3.6 metres long, ragged steps, exposed stone and bent bars; placed exactly at the original broken places of the east roof edge and the south-west corner",
+   "size_mm": "up to 3600 x 900 x 700",
+   "joins": "Replace a normal coping or cornice piece, inner faces closed by rubble mesh",
+   "photos": [
+    "g19-co-corner",
+    "g19-co-spall",
+    "g4-lintelspall"
+   ],
+   "material": "broken concrete core",
+   "details": [
+    "steel bars 16 round bent out by up to 300",
+    "crumbs on the ledge below",
+    "pale fresh faces next to dark old ones"
+   ]
+  },
+  {
+   "id": "hollow-panels",
+   "shape": "Sunk panels between flat ribs in the round hollow, five fields, corners rounded 30",
+   "size_mm": "2900 x 5600 x 180 deep",
+   "joins": "Recess in the hollow wall between base band and first ledge",
+   "photos": [
+    "g19-al-yard",
+    "g19-mi-front"
+   ],
+   "material": "weathered cast concrete",
+   "details": [
+    "sunk 180",
+    "sill slope 60",
+    "long drip from each lower corner"
+   ]
+  },
+  {
+   "id": "spall-set",
+   "shape": "Twelve loose surface pieces: shallow craters, popped cover over bars, rust stained cracks and old smooth repair patches",
+   "size_mm": "from 200 x 200 to 1400 x 500, 45 deep",
+   "joins": "Laid in the wall sheet by cutting the wall and stitching, edges match",
+   "photos": [
+    "g19-co-corner",
+    "g19-co-layers",
+    "g19-al-stair"
+   ],
+   "material": "broken concrete core",
+   "details": [
+    "bar bed with rust",
+    "feathered edge",
+    "three repair patches of paler mortar"
+   ]
+  },
+  {
+   "id": "ground-fillet",
+   "shape": "Rounded strip of dirt, crumbs and leaves where the wall meets the ground",
+   "size_mm": "120 x 120, along the foot",
+   "joins": "Overlaps ground and wall",
+   "photos": [
+    "g19-al-yardwall",
+    "g19-al-buttress"
+   ],
+   "material": "stained base concrete",
+   "details": [
+    "height varies 30 to 120",
+    "weeds at two places"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "strip-nails",
+   "type": "clout nail",
+   "head": "flat round 10",
+   "drive": "hammer",
+   "finish": "rusted",
+   "size_mm": [
+    3,
+    25
+   ],
+   "count": 560,
+   "where": "metal strip of the inner parapet, every 300",
+   "photos": [
+    "g19-ro-nyc"
+   ]
+  },
+  {
+   "id": "bars",
+   "type": "ribbed reinforcing bar",
+   "head": "plain cut end",
+   "drive": "cast in",
+   "finish": "deep rust",
+   "size_mm": [
+    16,
+    600
+   ],
+   "count": 38,
+   "where": "bites and craters",
+   "photos": [
+    "g19-co-corner",
+    "g19-co-spall"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "weathered cast concrete",
+   "scan": [
+    "concrete_wall_006",
+    "Concrete048",
+    "cracked_concrete_wall",
+    "rough_concrete"
+   ],
+   "finish": "textured",
+   "rgb": [
+    134,
+    126,
+    115
+   ],
+   "roughness": [
+    0.78,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "dark rain wash",
+     "where": "under every ledge, sill end and coping joint",
+     "how": "vertical streaks 40 to 350 wide, 74,69,62 at 45 percent, narrowing downward over 1 to 4 metres"
+    },
+    {
+     "what": "fine shrinkage cracks",
+     "where": "broad faces, starting at corners and openings",
+     "how": "lines 0.3 to 1.5 wide, 0.6 to 2 metres long, with pale lime edges 10 wide"
+    },
+    {
+     "what": "green black rain streaks",
+     "where": "upper 3 metres of every wall field below bands and coping",
+     "how": "overlay 52,55,38, upright, 100 to 600 wide, edges soft"
+    },
+    {
+     "what": "light worn arrises",
+     "where": "pilaster and band edges",
+     "how": "10 to 25 wide, 172,164,150"
+    },
+    {
+     "what": "moss",
+     "where": "top of bands on the north and east sides",
+     "how": "clumps 10 to 60, 78,84,50"
+    }
+   ],
+   "uv": "World sized tiling: 4096 map covers 4 x 4 metres (1024 px per metre) on UV 1, large variation map 1 px per 20 on UV 2, streak masks per wall field on UV 3; trims use the shared trim sheet"
+  },
+  {
+   "name": "stained base concrete",
+   "scan": [
+    "ribbed_concrete_wall",
+    "concrete_wall_004",
+    "concrete_wall_008",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    128,
+    118,
+    104
+   ],
+   "roughness": [
+    0.6,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "orange rust wash",
+     "where": "directly below the first band",
+     "how": "patches 1 to 4 metres wide, 150,96,52, fading 1.5 metres down"
+    },
+    {
+     "what": "white lime runs",
+     "where": "from cracks and weep holes",
+     "how": "raised 1 to 2, 206,202,192, 60 to 500 wide, up to 3 metres long"
+    },
+    {
+     "what": "black wet film",
+     "where": "lower 1.5 metres and beside the runs",
+     "how": "overlay 44,42,38, roughness .6"
+    },
+    {
+     "what": "scrapes from vehicles",
+     "where": "between .4 and 1.1 metres at the yard side",
+     "how": "pale level lines 5 to 30 wide"
+    }
+   ],
+   "uv": "Tiling 3 x 3 metres as in the original at 1024 px per metre, large stain map 8.7 metres on UV 2, individual runs as mesh decals"
+  },
+  {
+   "name": "broken concrete core",
+   "scan": [
+    "rebar_reinforced_concrete",
+    "concrete_debris",
+    "concrete_layers"
+   ],
+   "finish": "textured",
+   "rgb": [
+    150,
+    142,
+    128
+   ],
+   "roughness": [
+    0.85,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "fresh pale break",
+     "where": "inner faces of bites",
+     "how": "colour 164,156,142, sharp stones 10 to 35"
+    },
+    {
+     "what": "old dirty break",
+     "where": "outer rim of bites and craters",
+     "how": "overlay 80,74,66"
+    },
+    {
+     "what": "rust bleed",
+     "where": "round each bar",
+     "how": "orange 130,78,40, 80 wide"
+    }
+   ],
+   "uv": "Box unwrap 1024 px per metre, stones as height"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "weathered cast concrete",
+   "stained base concrete",
+   "broken concrete core"
+  ],
+  "labels and print": {
+   "absent": "the original walls carry no writing and none is added"
+  },
+  "seams and panel gaps": [
+   "wall-panels",
+   "copings",
+   "bands"
+  ],
+  "vents and grilles": [
+   "base-panels"
+  ],
+  "hinges and latches": {
+   "absent": "doors are planned in door-awning of this group"
+  },
+  "feet and casters": [
+   "ground-fillet"
+  ],
+  "cables and strain relief": {
+   "absent": "lines on the wall belong to wall-pipes and roof-lamp-arms"
+  },
+  "welds": {
+   "absent": "no welded part in a cast wall"
+  },
+  "screens and lights": {
+   "absent": "no lamp belongs to the bare wall"
+  },
+  "back": [
+   "parapet-inside"
+  ],
+  "underside": [
+   "cornice",
+   "bands"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 148000,
+   "keeps": "whole ring with chamfers, stepped cornice, drip grooves, all bites and craters, curve edges each 600"
+  },
+  {
+   "triangles": 46000,
+   "keeps": "flat wall fields, pilasters and bands with one chamfer, bites kept, craters only in the normal map"
+  },
+  {
+   "triangles": 12500,
+   "keeps": "pilasters and bands as plain boxes, bites kept as simple cuts, curve edges each 2400"
+  },
+  {
+   "triangles": 2900,
+   "keeps": "wall shell close to the original 1744 triangles plus bands as plain strips, copings merged"
+  }
+ ],
+ "steps": [
+  "Load all seven original objects and lock the outline, floor heights, band heights and window openings",
+  "Draw the wall fields on the hull line with a 4 metre grid and cut the openings left for barred-windows and doors",
+  "Model the trim profiles once: pilaster, band, cornice, coping, and lay them on one 4096 x 4096 trim sheet",
+  "Place trim pieces along the measured lines with bent and mitred pieces where the wall turns",
+  "Build the four bite pieces and twelve surface pieces and put bites at the original broken spots first",
+  "Set up the wall shader inputs: base tile, second tile turned 90 degrees, large variation map, streak mask",
+  "Place streak and lime decals only below real causes: band ends, sill ends, joints, cracks and weep holes",
+  "Check repeats from 10, 30 and 80 metres and move surface pieces until no pattern shows",
+  "Make the four detail levels and bake the wall fields for the furthest one"
+ ],
+ "proof": [
+  "Outline overlaid on the original from yard, dock and roof, wall line within 30",
+  "All 21 concrete window openings and 4 doors stay at their original places",
+  "No visible repeat in pictures from 10, 30 and 80 metres",
+  "Every rust or lime run starts at a crack, joint, bar or sill in a close picture",
+  "Parapet bites compared one by one with the original picture parapet.png",
+  "Roof edge walked round at eye height with no gap between coping, felt and gravel"
+ ],
+ "reuse": [
+  "gravel-flat-roof of this group takes over at the inner parapet",
+  "barred-windows and door-awning of this group fill the openings",
+  "same tile set may dress the bare walls of roof-guardhouse and roof-stair-room"
+ ],
+ "decisions": [
+  {
+   "question": "Smooth stucco or bare concrete?",
+   "chosen": "Bare board marked concrete",
+   "why": "The original texture is called stucco but it is coloured and stained like concrete, and the matching island prison is bare concrete"
+  },
+  {
+   "question": "One mesh or kit?",
+   "chosen": "Kit of trims laid on one cut wall sheet",
+   "why": "The wall bends, so a pure box kit would leave gaps; trims repeat well and hide the sheet edges"
+  },
+  {
+   "question": "How close can the player get?",
+   "chosen": "Ground, roof, stairs and helicopter",
+   "why": "So the lowest 3 metres, the roof edge and stair side get the full density and craters"
+  },
+  {
+   "question": "Lower part of Hull01 down to 16.5",
+   "chosen": "Keep the hidden skirt as one plain strip",
+   "why": "It is below the terrain on most sides in the original and only fills gaps"
+  }
+ ],
+ "open": [],
+ "wall_system": {
+  "original_areas_m2": {
+   "smooth concrete": 2542,
+   "ribbed base concrete": 1179,
+   "light edges": 114,
+   "broken core": 20
+  },
+  "texel_density": {
+   "walking reach, first 3 metres above any floor or roof": "1024 px per metre from the tiling set",
+   "wall above 3 metres": "same tile, streaming lets it fall to 256 px per metre",
+   "large variation map": "50 px per metre over 20 metres",
+   "trims": "1024 px per metre on the 4096 trim sheet",
+   "decals": "512 px per metre"
+  },
+  "tiling_sets": [
+   {
+    "name": "smooth board marked concrete",
+    "covers_m": 4,
+    "maps": "color, normal, roughness, height, 4096"
+   },
+   {
+    "name": "ribbed base concrete",
+    "covers_m": 3,
+    "maps": "color, normal, roughness, height, 4096"
+   },
+   {
+    "name": "broken core",
+    "covers_m": 2,
+    "maps": "color, normal, roughness, height, 2048"
+   }
+  ],
+  "trim_sheet": {
+   "size": "4096 x 4096 for 4 metres of length",
+   "rows_mm": {
+    "band front": 600,
+    "cornice step 1": 300,
+    "cornice step 2": 260,
+    "cornice step 3": 450,
+    "coping top": 620,
+    "coping front": 500,
+    "pilaster side": 900,
+    "drip groove and small edges": 180,
+    "worn arris strip": 190
+   }
+  },
+  "hiding_repeats": [
+   "second copy of the tile turned 90 degrees and shifted, blended by a soft noise mask of 6 metres",
+   "pour lines are placed per field so their heights differ by up to 200 between fields",
+   "brightness and hue change of 6 percent per field, cut at pilasters",
+   "streak masks from five hand-made sets, mirrored, never the same set in neighbour fields",
+   "surface pieces and decals about one per 25 square metres near the ground, one per 60 above"
+  ],
+  "edge_damage": [
+   "20 to 90 chips on pilaster, band and coping edges as real geometry in the first detail level",
+   "three pilaster and three band variants with different chips, turned upside down for more",
+   "bites only where the original has them"
+  ],
+  "decals": [
+   "lime run x6",
+   "rust wash x5",
+   "rain streak x8",
+   "crack x6",
+   "repair patch x3",
+   "weep hole stain x3",
+   "bird dirt x2"
+  ],
+  "shared_with": [
+   "brick-wing-walls",
+   "roof-guardhouse",
+   "roof-stair-room",
+   "brick-chimneys",
+   "boiler-annex",
+   "brick-arched-bridge"
+  ]
+ },
+ "photo_sources": {
+  "g19-mi-front": {
+   "object": "concrete cell block wall",
+   "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Alcatraz,_Model_Industries_Building_--_2022_--_3111.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-al-cell": {
+   "object": "concrete cell block wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Alcatraz_(14693760410).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-mi-court": {
+   "object": "concrete cell block wall",
+   "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Alcatraz,_Model_Industries_Building_--_2022_--_3110.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-al-whole": {
+   "object": "concrete cell block wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Inside_the_walls_of_Alcatraz.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g19-mi-corner": {
+   "object": "concrete cell block wall",
+   "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Alcatraz,_Model_Industries_Building_--_2022_--_3113.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-al-buttress": {
+   "object": "concrete cell block wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Alcatraz_from_the_Yard.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g19-ro-esp": {
+   "object": "flat roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_-_Eastern_State_Penitentiary,_2125_Fairmount_Avenue,_Philadelphia,_Philadelphia_County,_PA_HABS_PA,51-PHILA,354-170_(CT).tif",
+   "license": "unstated, reference use only"
+  },
+  "g19-ro-nyc": {
+   "object": "flat roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Azul_Rooftop_Bar_2.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-co-spall": {
+   "object": "concrete",
+   "source": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g4-lintelspall": {
+   "object": "entrance surround",
+   "source": "https://www.richardsonandstarling.co.uk/blog/concrete-lintel-repair-falkirk/",
+   "license": "unstated, reference use only"
+  },
+  "g19-co-lifts": {
+   "object": "concrete",
+   "source": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g19-al-yardwall": {
+   "object": "concrete cell block wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Alcatraz_(14693762830).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-streaks": {
+   "object": "entrance surround",
+   "source": "https://forum.nachi.org/t/brown-streaks-on-basement-walls/122816",
+   "license": "unstated, reference use only"
+  },
+  "g19-al-corner": {
+   "object": "concrete cell block wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Alcatraz_(14880073072).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-co-corner": {
+   "object": "concrete",
+   "source": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-domeout": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Botanical_Dome_Ablaze_(15337270389).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-al-yard": {
+   "object": "concrete cell block wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Alcatraz_(14693829010).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-co-layers": {
+   "object": "concrete",
+   "source": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g19-al-stair": {
+   "object": "concrete cell block wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Abandoned_Stairways_on_Alcatraz.JPG",
+   "license": "unstated, reference use only"
+  }
+ }
+}

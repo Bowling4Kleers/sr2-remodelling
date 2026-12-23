@@ -1,0 +1,704 @@
+{
+ "object": "Corner wall of tall steel lockers (SRPSLockers)",
+ "slug": "locker-bank",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   4752,
+   5001,
+   2671
+  ],
+  "features": [
+   "L shaped wall of single tier lockers, mirrored second one",
+   "dark warm grey steel",
+   "fifteen doors 491 wide and 2125 high with thin frame posts between",
+   "four louvre slots at the top and four at the bottom of each door",
+   "slim recess with a small lever handle left of the middle height",
+   "closed plain top panel 300 high above the doors and a low plinth",
+   "plain rear and sides",
+   "soft streaky dirt layer"
+  ],
+  "places": [
+   "World position x, height, z in metres. 2 in sr2_intsrmispolice02: object 1367 at -631.3, -1.3, 392.2; object 1368 at -626.1, -1.3, 392.2. The two banks face each other in the locker room and stand on the floor against the walls."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "full height single tier steel lockers with louvred doors, recessed handles, corner filler and closed top",
+  "why": "Welded or bolted lockers with a pressed door, louvre groups and a recess handle are the normal American locker; a corner filler and a closed panel above fill the wall as in the game.",
+  "sources": [
+   "row of tall lockers - https://commons.wikimedia.org/wiki/File:Hallway_C.jpg",
+   "locker side and front - https://commons.wikimedia.org/wiki/File:Barco_Basement_Lockers_2009.jpg",
+   "row of lockers - https://www.southwestsolutions.com/image/public-safety-image/personal-property-lockers-images/police-lockers-bench-drawer-laminate-wood-locker-tactical-gear-storage-lockers/",
+   "inside - https://www.buyusedlockers.com/used-lockers/used-single-tier-lockers/metal-storage-lockers-4/"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://www.1stdibs.com/furniture/storage-case-pieces/wardrobes-armoires/vintage-pair-of-lockers-distressed-set-oversized-steel-metal-storage-gym-sport/id-f_7723863/",
+   "note": "Louvred single tier steel lockers were in use long before 2008; the opened seller page shows an old used set. No first year of the type was found."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "bank (4752 x 5001 x 2671)",
+   "mm": [
+    4752,
+    5001,
+    2671
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "door (491 x 2125 x 17)",
+   "mm": [
+    491,
+    2125,
+    17
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "door pitch",
+   "mm": 548,
+   "from": "mesh, mean of 528 and 567"
+  },
+  {
+   "what": "door bottom above the floor",
+   "mm": 234,
+   "from": "mesh"
+  },
+  {
+   "what": "handle bar (29 x 13 x 208)",
+   "mm": [
+    29,
+    13,
+    208
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "depth",
+   "mm": 600,
+   "from": "mesh picture from above, 20 exact"
+  },
+  {
+   "what": "top panel",
+   "mm": 312,
+   "from": "2671 minus 234 minus 2125"
+  },
+  {
+   "what": "louvre (300 x 28)",
+   "mm": [
+    300,
+    28
+   ],
+   "from": "original texture, 5 exact"
+  },
+  {
+   "what": "steel sheet",
+   "mm": 1.2,
+   "from": "normal locker sheet, estimate"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-lock-hall",
+   "g12-lk-row",
+   "g12-lk-wide"
+  ],
+  "back": {
+   "none": "Rear stands on the wall and is a plain sheet in the original; no rear photo of a locker row was opened.",
+   "tried": [
+    "steel locker rear panel photo",
+    "back of school lockers",
+    "locker row removed from wall back",
+    "lyon locker back sheet rivets"
+   ],
+   "instead": "Plain sheet back with folded edges, a seam at every door and rows of rivets 300 apart; seen only by free camera."
+  },
+  "side": [
+   "g32-lock-barco",
+   "g12-lk-sides"
+  ],
+  "top": [
+   "g12-lk-top",
+   "g12-lk-flat"
+  ],
+  "underside": [
+   "g12-lk-up"
+  ]
+ },
+ "parts": [
+  {
+   "id": "carcass",
+   "shape": "Row of folded steel boxes with front posts 57 wide between the doors, rear sheet and closed side panels with rolled corners radius 3.",
+   "size_mm": [
+    4752,
+    600,
+    2671
+   ],
+   "joins": "bolted side to side and to the wall",
+   "photos": [
+    "g12-lk-sides",
+    "g32-lock-barco"
+   ],
+   "material": "Grey locker paint",
+   "details": [
+    "rows of small bolt heads on the end panels",
+    "seams 0.3"
+   ]
+  },
+  {
+   "id": "doors",
+   "shape": "Pressed steel doors with a turned edge 17 deep, slightly hollow in the middle by 1.5, gap 3 to the frame.",
+   "size_mm": [
+    491,
+    17,
+    2125
+   ],
+   "joins": "three hidden knuckle hinges at the right side",
+   "photos": [
+    "g12-lk-row",
+    "g32-lock-hall",
+    "g12-lk-louver"
+   ],
+   "material": "Grey locker paint",
+   "details": [
+    "fifteen doors",
+    "two stand out 3 to 5 at the free corner"
+   ]
+  },
+  {
+   "id": "louvres",
+   "shape": "Four outward pressed slots in the upper part and four in the lower part of each door, open at the lower edge.",
+   "size_mm": [
+    300,
+    6,
+    28
+   ],
+   "joins": "pressed from the door sheet",
+   "photos": [
+    "g12-lk-louver",
+    "g12-lk-louver2"
+   ],
+   "material": "Grey locker paint",
+   "details": [
+    "real depth 6 on the near level",
+    "dark slot 4 high"
+   ]
+  },
+  {
+   "id": "handle",
+   "shape": "Slim recess plate with a lift lever, padlock eye and round upper end, made in the place and outline of the original bar.",
+   "size_mm": [
+    29,
+    13,
+    208
+   ],
+   "joins": "two screws from inside",
+   "photos": [
+    "g12-lk-handle",
+    "g12-lk-handle2"
+   ],
+   "material": "Worn chrome plate",
+   "details": [
+    "lever moves up 12",
+    "finger marks around"
+   ]
+  },
+  {
+   "id": "padlocks",
+   "shape": "Six round dial padlocks on six different doors, body 48 across, shackle 6 thick.",
+   "size_mm": [
+    48,
+    22,
+    75
+   ],
+   "joins": "hang in the handle eye",
+   "photos": [
+    "g32-lock-padlock"
+   ],
+   "material": "Worn chrome plate",
+   "details": [
+    "turned at different angles",
+    "black dial with white marks"
+   ]
+  },
+  {
+   "id": "top-panel",
+   "shape": "Flat filler sheets from door head to the closed top edge, folded at the lower edge.",
+   "size_mm": [
+    4752,
+    1.2,
+    312
+   ],
+   "joins": "screwed behind the frame",
+   "photos": [
+    "g12-lk-flat"
+   ],
+   "material": "Grey locker paint",
+   "details": [
+    "joints above every second post"
+   ]
+  },
+  {
+   "id": "corner-filler",
+   "shape": "Upright flat corner sheet that joins the two rows at 45 degrees of play, 90 wide each side.",
+   "size_mm": [
+    90,
+    90,
+    2125
+   ],
+   "joins": "screwed in both end posts",
+   "photos": [
+    "g12-lk-corner"
+   ],
+   "material": "Grey locker paint",
+   "details": [
+    "two screw heads per side"
+   ]
+  },
+  {
+   "id": "plinth",
+   "shape": "Closed low base 234 high set level with the frame, with a black scuffed strip at the floor.",
+   "size_mm": [
+    4752,
+    580,
+    234
+   ],
+   "joins": "screwed to the boxes",
+   "photos": [
+    "g12-lk-feet",
+    "g32-lock-bench"
+   ],
+   "material": "Grey locker paint",
+   "details": [
+    "mop line 60 above the floor"
+   ]
+  },
+  {
+   "id": "number-plates",
+   "shape": "Small oval metal plates with punched numbers 1 to 30 above the louvres.",
+   "size_mm": [
+    45,
+    1,
+    20
+   ],
+   "joins": "two rivets each",
+   "photos": [
+    "g12-lk-handle2",
+    "g32-lock-hall"
+   ],
+   "material": "Worn chrome plate",
+   "details": [
+    "small so that the look of the original stays"
+   ]
+  },
+  {
+   "id": "stickers",
+   "shape": "One worn Sharks sticker and one leftover tape strip on two doors, flat on the paint.",
+   "size_mm": [
+    120,
+    0.2,
+    90
+   ],
+   "joins": "glued on the door paint",
+   "photos": [
+    "g12-lk-worn"
+   ],
+   "material": "Printed sticker",
+   "details": [
+    "torn corner"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "B1",
+   "type": "truss head bolt",
+   "head": "round 11",
+   "drive": "slotted",
+   "finish": "painted grey",
+   "size_mm": [
+    11,
+    11,
+    3
+   ],
+   "count": 36,
+   "where": "end panels and frames",
+   "photos": [
+    "g12-lk-sides"
+   ]
+  },
+  {
+   "id": "R1",
+   "type": "round rivet",
+   "head": "round 4",
+   "drive": "none",
+   "finish": "zinc",
+   "size_mm": [
+    4,
+    4,
+    1
+   ],
+   "count": 60,
+   "where": "number plates",
+   "photos": [
+    "g12-lk-handle2"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "door",
+   "travel": "can open to 110 degrees about the right edge if wanted later",
+   "gap_mm": 3
+  },
+  {
+   "part": "lever",
+   "travel": "lifts 12",
+   "gap_mm": 1
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "numbers",
+   "text": "1 to 30",
+   "symbol": "",
+   "source": "own running numbers, not in the original",
+   "size_mm": [
+    45,
+    1,
+    20
+   ],
+   "place": "above the upper louvres",
+   "sits": "punched plate"
+  },
+  {
+   "id": "sharks",
+   "text": "STILWATER SHARKS",
+   "symbol": "team sticker",
+   "source": "brand list of the project library",
+   "size_mm": [
+    120,
+    0.2,
+    90
+   ],
+   "place": "one door",
+   "sits": "sticker, torn",
+   "brand": "Stilwater Sharks"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Grey locker paint",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.17,
+    0.165,
+    0.155
+   ],
+   "roughness": [
+    0.45,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "hand wear",
+     "where": "round the handles, right door edge",
+     "how": "smoother and darker area 200 high"
+    },
+    {
+     "what": "chips",
+     "where": "door corners and lower edges",
+     "how": "1 to 6 wide, grey primer and brown rust inside"
+    },
+    {
+     "what": "dents",
+     "where": "lower third of four doors",
+     "how": "soft 40 to 120 wide, 2 deep"
+    },
+    {
+     "what": "mop splash",
+     "where": "plinth",
+     "how": "pale dry line"
+    },
+    {
+     "what": "streaks",
+     "where": "below the upper louvres",
+     "how": "vertical, as in the original dirt layer"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Worn chrome plate",
+   "scan": [
+    "Metal049B",
+    "Scratches003",
+    "Fingerprints002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.62,
+    0.62,
+    0.61
+   ],
+   "roughness": [
+    0.12,
+    0.4
+   ],
+   "wear": [
+    {
+     "what": "finger marks",
+     "where": "around every place that is touched",
+     "how": "dull ovals 12 to 18 wide"
+    },
+    {
+     "what": "fine scratches",
+     "where": "flat faces, round slots and screws",
+     "how": "hair lines 5 to 40 long in all directions"
+    },
+    {
+     "what": "pitting",
+     "where": "lower edges and inner corners",
+     "how": "dark dots 0.3 to 1 wide in small groups"
+    }
+   ],
+   "uv": "Shared metal sheet at 20 px per cm, polish lines along the long side"
+  },
+  {
+   "name": "Printed sticker",
+   "scan": [
+    "Paper001",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.35,
+    0.4,
+    0.45
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "torn corner",
+     "where": "one side",
+     "how": "white paper fibres"
+    },
+    {
+     "what": "faded print",
+     "where": "whole",
+     "how": "paler"
+    },
+    {
+     "what": "dirt edge",
+     "where": "round it",
+     "how": "thin grey line"
+    }
+   ],
+   "uv": "Own small island at 40 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey locker paint",
+   "Worn chrome plate"
+  ],
+  "labels and print": [
+   "number-plates",
+   "stickers"
+  ],
+  "seams and panel gaps": [
+   "carcass",
+   "doors",
+   "corner-filler"
+  ],
+  "vents and grilles": [
+   "louvres"
+  ],
+  "hinges and latches": [
+   "doors"
+  ],
+  "feet and casters": [
+   "plinth"
+  ],
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": [
+   "carcass"
+  ],
+  "screens and lights": {
+   "absent": "not lit in the original"
+  },
+  "back": [
+   "carcass"
+  ],
+  "underside": [
+   "plinth"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 6800,
+   "keeps": "one bank: pressed louvres, door edges, levers, padlocks"
+  },
+  {
+   "triangles": 2400,
+   "keeps": "louvres as boxes, no bolts"
+  },
+  {
+   "triangles": 620,
+   "keeps": "door steps kept, louvres in the normal texture"
+  },
+  {
+   "triangles": 60,
+   "keeps": "L shaped box with door picture"
+  }
+ ],
+ "steps": [
+  "Build one door with louvres, turned edge and lever at the original size",
+  "Set fifteen doors on the measured original places in both wings",
+  "Add carcass, top panel, corner filler, plinth and end panels",
+  "Add six padlocks, number plates and two stickers",
+  "Bend two doors slightly and add dents to four, never the same twice in a row",
+  "Paint, wear by reach and mop height; mirror the second bank with other wear",
+  "Compare every view with the original pictures and correct what differs"
+ ],
+ "proof": [
+  "Front view of both wings beside the original",
+  "Close view of one door: louvres, lever, padlock",
+  "End panel view with bolts",
+  "Top view",
+  "Corner view with filler",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [
+  "door details follow 12-staff-and-kitchen/tall-locker; size, louvres and rows are different, so the model is new"
+ ],
+ "decisions": [
+  {
+   "question": "Doors are 2125 high and 491 wide, larger than a real 1829 by 305 locker. Shrink them?",
+   "chosen": "Keep the size of the game",
+   "why": "Size and places of the original come first; the thin parts stay in real thickness so that it still looks like steel."
+  },
+  {
+   "question": "Numbers and padlocks that the game does not show?",
+   "chosen": "Add them, small",
+   "why": "Lockers in daily use have both, and without them fifteen equal doors look new."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g32-lock-hall": {
+   "object": "locker bank",
+   "source": "https://commons.wikimedia.org/wiki/File:Hallway_C.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-row": {
+   "object": "tall locker",
+   "source": "https://www.southwestsolutions.com/image/public-safety-image/personal-property-lockers-images/police-lockers-bench-drawer-laminate-wood-locker-tactical-gear-storage-lockers/",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-wide": {
+   "object": "tall locker",
+   "source": "https://www.buyusedlockers.com/used-lockers/used-single-tier-lockers/large-single-tier-metal-storage-locker/",
+   "license": "unstated, reference use only"
+  },
+  "g32-lock-barco": {
+   "object": "locker bank",
+   "source": "https://commons.wikimedia.org/wiki/File:Barco_Basement_Lockers_2009.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-sides": {
+   "object": "tall locker",
+   "source": "https://www.buyusedlockers.com/clearance-lockers/",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-top": {
+   "object": "tall locker",
+   "source": "https://www.buyusedlockers.com/used-lockers/used-single-tier-lockers/",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-flat": {
+   "object": "tall locker",
+   "source": "https://www.bidnow.us/auctions/6489/lot/528054-4-locker-sections-approx-74-1-4l-x-15d-x-5h-8-doors-and-have-shelves-used",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-up": {
+   "object": "tall locker",
+   "source": "https://storageequip.com/product/used-double-tier-metal-lockers-3-wide-12wx18dx78h/",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-louver": {
+   "object": "tall locker",
+   "source": "https://www.callahead.com/portable-sheds/a25-locker-room/a25-locker-room.html",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-louver2": {
+   "object": "tall locker",
+   "source": "https://www.pfsonline.jp/shopdetail/000000000610/",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-handle": {
+   "object": "tall locker",
+   "source": "https://www.1stdibs.com/furniture/storage-case-pieces/dressers/pair-of-vintage-industrial-steel-metal-lockers-brass-knobs-number-plate/id-f_6004323/",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-handle2": {
+   "object": "tall locker",
+   "source": "https://www.1stdibs.com/furniture/storage-case-pieces/shelves/fabulous-industrial-metal-lockers-thirty-cabinets-loft-style-brushed-steel/id-f_13334622/",
+   "license": "unstated, reference use only"
+  },
+  "g32-lock-padlock": {
+   "object": "locker bank",
+   "source": "https://commons.wikimedia.org/wiki/File:Boys_school_in_Perth.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-corner": {
+   "object": "tall locker",
+   "source": "https://www.1stdibs.com/furniture/storage-case-pieces/cabinets/vintage-industrial-factory-metal-locker-old-steel-storage-locker-brass-plate/id-f_5859843/",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-feet": {
+   "object": "tall locker",
+   "source": "https://www.1stdibs.com/furniture/storage-case-pieces/wardrobes-armoires/vintage-industrial-metal-locker-1950s/id-f_29038102/",
+   "license": "unstated, reference use only"
+  },
+  "g32-lock-bench": {
+   "object": "locker bank",
+   "source": "https://commons.wikimedia.org/wiki/File:Camp_nou_old_locker_room.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-worn": {
+   "object": "tall locker",
+   "source": "https://www.1stdibs.com/furniture/storage-case-pieces/wardrobes-armoires/storage-lockers-vintage-industrial-set-of-three-metal-steel-gym-school/id-f_8355453/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

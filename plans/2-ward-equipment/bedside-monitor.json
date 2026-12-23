@@ -1,0 +1,1237 @@
+{
+ "object": "Bedside monitor",
+ "slug": "bedside-monitor",
+ "file": "PrisonNext/Review/Ward/game/Infirmary_LOD0.glb, node \"Bedside monitor\"",
+ "original": {
+  "features": [
+   "Off-white case with thick cap over a slightly narrower lower box, sloped front",
+   "Grey-green sloped panel with four modules from left to right: colored push buttons round a dark red window, two small displays with three knobs and one green button, a blue lit screen, a black module with grey, white and red knobs",
+   "Straight lower front strip with two dark oval sockets, a round knob, a white plug and a black switch",
+   "Metal cart: top plate with rounded edge, two frames of flat tube, small middle shelf, large base with cut front corners",
+   "Four single casters, dark tires with a light ring"
+  ],
+  "places": [
+   "Hos_Ops_MonitorA01 at x 1632.03, y 1068.68, turned 2 degrees",
+   "beside the bed near the examination lamp, seen from all sides"
+  ],
+  "size_mm": [
+   795.9,
+   547.3,
+   959.5
+  ],
+  "game_mesh": "Hos_Ops_MonitorA01",
+  "game_triangles": 1140
+ },
+ "current": {
+  "faults": [
+   "Case is strong blue, the game case is off-white",
+   "Panel is all analog meters; the game has buttons, two displays, a blue screen and a black knob module",
+   "Blue edges on the shelves are not in the game",
+   "Nothing is lit",
+   "Shelf metal looks new and even"
+  ],
+  "keep": "Cart frame, base, casters and overall case form",
+  "picture": "bedside-monitor.jpg"
+ },
+ "counterpart": {
+  "variant": "Valleylab Force 2 electrosurgical generator on its universal cart, c.1985 to 1998",
+  "why": "Same class of machine: low deep case with sloped control front, red digit windows, colored keys, socket row below the panel, own cart with cable shelf and big casters. Used photos show front, back, side and cart; the SSE2L gives the round scale knobs.",
+  "sources": [
+   "https://bid.cwsmarketing.com/lot-details/index/catalog/398/lot/14068 (front and back)",
+   "https://www.allsurplus.com/en/asset/20864/7265",
+   "https://www.dotmed.com/listing/electrosurgical-unit/valleylab/sse2l-biomed-certified/4250429 (knobs)",
+   "https://angelusmedical.com/products/valleylab-electrosurgical-esu-cart-refurbished (cart)",
+   "https://www.dotmed.com/listing/electrosurgical-unit/valleylab/sse2l/4450007 (cart side)",
+   "https://caeonline.com/buy/lab-equipment-and-accessories/valleylab-sse2l/9307729 (back labels)"
+  ],
+  "period": {
+   "introduced": 1985,
+   "source": "FDA 510(k) K844403, Valleylab Force 2 electrosurgical generator, decided 20 February 1985 (https://www.510kdatabase.net/k844403/device-report.pdf)",
+   "note": "High confidence. The photographed used units carry the same panel; their own build years are not printed on the photos."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "overall depth, width, height",
+   "mm": [
+    796,
+    547,
+    960
+   ],
+   "from": "game mesh measured"
+  },
+  {
+   "what": "case",
+   "mm": [
+    575,
+    510,
+    240
+   ],
+   "from": "game mesh side and front view"
+  },
+  {
+   "what": "case cap height",
+   "mm": [
+    80,
+    80
+   ],
+   "from": "game mesh front view"
+  },
+  {
+   "what": "sloped panel",
+   "mm": [
+    490,
+    190
+   ],
+   "from": "game mesh, 45 degrees"
+  },
+  {
+   "what": "lower front strip",
+   "mm": [
+    490,
+    62
+   ],
+   "from": "game mesh"
+  },
+  {
+   "what": "top plate",
+   "mm": [
+    610,
+    520,
+    22
+   ],
+   "from": "game mesh side view"
+  },
+  {
+   "what": "leg frame tube",
+   "mm": [
+    40,
+    30
+   ],
+   "from": "game mesh, frames 270 wide and 510 high"
+  },
+  {
+   "what": "middle shelf",
+   "mm": [
+    475,
+    325,
+    18
+   ],
+   "from": "game mesh"
+  },
+  {
+   "what": "base plate",
+   "mm": [
+    796,
+    547,
+    38
+   ],
+   "from": "game mesh"
+  },
+  {
+   "what": "caster",
+   "mm": [
+    105,
+    30
+   ],
+   "from": "game mesh side view"
+  },
+  {
+   "what": "display digits",
+   "mm": 14,
+   "from": "digit height of the red windows in g2-bedside-monitor-panel by comparison with the 13 mm keys"
+  }
+ ],
+ "views": {
+  "front": [
+   "g2-bedside-monitor-panel",
+   "g2-bedside-monitor-panel-lit",
+   "g2-bedside-monitor-force-cart"
+  ],
+  "back": [
+   "g2-bedside-monitor-back",
+   "g2-bedside-monitor-back-label"
+  ],
+  "side": [
+   "g2-bedside-monitor-corner",
+   "g2-bedside-monitor-cart-side"
+  ],
+  "top": [
+   "g2-bedside-monitor-panel",
+   "g2-bedside-monitor-corner"
+  ],
+  "underside": {
+   "none": "No photo from below this cart or case was found; base shelf and casters are seen from the side only.",
+   "tried": [
+    "Valleylab SSE2L electrosurgery unit cart back panel knobs front",
+    "Valleylab Force 2 electrosurgical generator rear panel",
+    "electrosurgical generator on cart vintage sloped panel used",
+    "vintage 1980s medical monitor console on wheeled cart back view"
+   ],
+   "instead": "Folded edges 20 mm, caster plates with four bolts and two stiffener channels as on the shared utility cart underside photo"
+  }
+ },
+ "parts": [
+  {
+   "id": "case-body",
+   "shape": "Folded steel box 575 x 500 x 160 mm, front cut at 45 degrees, louvres in two groups of 8 on both sides, radius 3 mm.",
+   "size_mm": [
+    575,
+    500,
+    160
+   ],
+   "joins": "Screwed to a floor plate with four feet",
+   "photos": [
+    "g2-bedside-monitor-corner",
+    "g2-bedside-monitor-cart-side"
+   ],
+   "material": "Off-white enamel",
+   "details": [
+    "louvres 60 x 4",
+    "seam at the back",
+    "scratched lower edge"
+   ]
+  },
+  {
+   "id": "case-cap",
+   "shape": "Cap 80 mm high, overlaps the body by 5 mm, edges rounded 6 mm, sloped front lip above the panel.",
+   "size_mm": [
+    575,
+    510,
+    80
+   ],
+   "joins": "Four side screws into the body",
+   "photos": [
+    "g2-bedside-monitor-corner",
+    "g2-bedside-monitor-panel"
+   ],
+   "material": "Off-white enamel",
+   "details": [
+    "shadow gap 2 mm",
+    "rubbed front corner",
+    "warning text label on top"
+   ]
+  },
+  {
+   "id": "panel",
+   "shape": "Grey-green sloped sheet 490 x 190 mm in a 10 mm frame with four module openings.",
+   "size_mm": [
+    490,
+    190,
+    14
+   ],
+   "joins": "Six screws in the frame",
+   "photos": [
+    "g2-bedside-monitor-panel",
+    "g2-bedside-monitor-panel-lit"
+   ],
+   "material": "Grey-green panel enamel",
+   "details": [
+    "frame edge raised 3",
+    "module gaps 0.8 mm",
+    "worn paint around keys"
+   ]
+  },
+  {
+   "id": "button-module",
+   "shape": "Plate 100 x 160 mm: teal, red, black and blue round buttons 17 mm around a dark red window 30 x 32 mm.",
+   "size_mm": [
+    100,
+    160,
+    12
+   ],
+   "joins": "Snapped in the panel from behind",
+   "photos": [
+    "g2-bedside-monitor-panel",
+    "g2-bedside-monitor-knobs"
+   ],
+   "material": "Grey-green panel enamel",
+   "details": [
+    "chrome bezel rings",
+    "window with two lit digits",
+    "red button lens cracked"
+   ]
+  },
+  {
+   "id": "display-module",
+   "shape": "Plate 115 x 160 mm: two displays 32 x 36 mm, three pointer knobs 24 mm and a green push button 22 mm.",
+   "size_mm": [
+    115,
+    160,
+    24
+   ],
+   "joins": "Snapped in the panel from behind",
+   "photos": [
+    "g2-bedside-monitor-force-ez",
+    "g2-bedside-monitor-knobs"
+   ],
+   "material": "Grey-green panel enamel",
+   "details": [
+    "red digits left, pale rows right",
+    "scale marks around the knobs",
+    "white pointer lines"
+   ]
+  },
+  {
+   "id": "blue-screen",
+   "shape": "Screen module 88 x 118 mm, blue-black glass 3 mm deep in a light blue frame, small lamps in a row below.",
+   "size_mm": [
+    88,
+    118,
+    20
+   ],
+   "joins": "Two rails behind the panel",
+   "photos": [
+    "g2-bedside-monitor-force-ez",
+    "g2-bedside-monitor-panel"
+   ],
+   "material": "Dark blue glass",
+   "details": [
+    "drawing with two round symbols",
+    "lamps yellow, red, blue",
+    "dust in the corners"
+   ]
+  },
+  {
+   "id": "black-module",
+   "shape": "Black plate 145 x 80 mm: two halves, each with a 32 mm grey knob, two white 13 mm knobs, two green lamps and two red 12 mm knobs.",
+   "size_mm": [
+    145,
+    80,
+    30
+   ],
+   "joins": "Four screws in the corners",
+   "photos": [
+    "g2-bedside-monitor-knobs",
+    "g2-bedside-monitor-panel"
+   ],
+   "material": "Black panel plastic",
+   "details": [
+    "white brackets printed around the red knobs",
+    "one red knob set lower",
+    "label strip handwritten"
+   ]
+  },
+  {
+   "id": "front-strip",
+   "shape": "Straight strip under the panel with two oval sockets 46 x 24, round cable socket 24 mm, knob, white plug and black rocker switch.",
+   "size_mm": [
+    490,
+    62,
+    16
+   ],
+   "joins": "Part of the lower case front",
+   "photos": [
+    "g2-bedside-monitor-panel",
+    "g2-bedside-monitor-force-ez"
+   ],
+   "material": "Black panel plastic",
+   "details": [
+    "socket holes 14 mm deep",
+    "switch lit red",
+    "plug with 90 mm cable end",
+    "polarity marks"
+   ]
+  },
+  {
+   "id": "back-plate",
+   "shape": "Black plate 440 x 170 mm with four 44 mm rubber feet, cord clamp, two round sockets, volume knob, fuse caps and labels.",
+   "size_mm": [
+    440,
+    40,
+    170
+   ],
+   "joins": "Eight screws in the case back",
+   "photos": [
+    "g2-bedside-monitor-back",
+    "g2-bedside-monitor-back-label"
+   ],
+   "material": "Black panel plastic",
+   "details": [
+    "feet 28 mm long",
+    "UL sign",
+    "cable clamp plate",
+    "dust on ledges"
+   ]
+  },
+  {
+   "id": "case-feet",
+   "shape": "Four short round rubber feet 28 mm wide and 14 mm high between case and top plate, edge rounded 2 mm.",
+   "size_mm": [
+    28,
+    28,
+    14
+   ],
+   "joins": "Screwed in the floor plate",
+   "photos": [
+    "g2-bedside-monitor-back"
+   ],
+   "material": "Dark rubber",
+   "details": [
+    "flattened",
+    "grey smear"
+   ]
+  },
+  {
+   "id": "top-plate",
+   "shape": "Metal plate 610 x 520 x 22 mm with half-round edge and corner radius 35 mm, small lip.",
+   "size_mm": [
+    610,
+    520,
+    22
+   ],
+   "joins": "Eight screws into the leg frames",
+   "photos": [
+    "g2-bedside-monitor-force-cart",
+    "g2-bedside-monitor-panel-lit"
+   ],
+   "material": "Scuffed satin steel",
+   "details": [
+    "edge dent at one corner",
+    "rust patches",
+    "ring stain"
+   ]
+  },
+  {
+   "id": "leg-frames",
+   "shape": "Two closed frames of 40 x 30 mm flat tube, 270 wide and 510 high, standing at the rear half of the base.",
+   "size_mm": [
+    270,
+    30,
+    510
+   ],
+   "joins": "Welded, bolted to base and top plate",
+   "photos": [
+    "g2-bedside-monitor-cart-side",
+    "g2-bedside-monitor-cart-front"
+   ],
+   "material": "Scuffed satin steel",
+   "details": [
+    "weld bead ground flat",
+    "four bolts each",
+    "scratches at knee height"
+   ]
+  },
+  {
+   "id": "mid-shelf",
+   "shape": "Shelf 475 x 325 x 18 mm with rounded corners and low lip, between the frames, with a coiled pencil cable on it.",
+   "size_mm": [
+    475,
+    325,
+    30
+   ],
+   "joins": "Two brackets per frame",
+   "photos": [
+    "g2-bedside-monitor-tall-cart",
+    "g2-bedside-monitor-cart-front"
+   ],
+   "material": "Scuffed satin steel",
+   "details": [
+    "lip 5 mm",
+    "bent front corner",
+    "blue cable coil 180 mm with tie"
+   ]
+  },
+  {
+   "id": "base",
+   "shape": "Base plate 796 x 547 x 38 mm, folded steel, front corners cut 70 mm, rear square.",
+   "size_mm": [
+    796,
+    547,
+    38
+   ],
+   "joins": "Casters bolted below, frames above",
+   "photos": [
+    "g2-bedside-monitor-cart-side",
+    "g2-bedside-monitor-cart-front"
+   ],
+   "material": "Scuffed satin steel",
+   "details": [
+    "folded edge 20 mm below",
+    "two stiffeners",
+    "shoe scuffs"
+   ]
+  },
+  {
+   "id": "casters",
+   "shape": "Four casters 105 mm, dark tire with light ring, open fork, plate with four bolts, front ones braked.",
+   "size_mm": [
+    125,
+    70,
+    130
+   ],
+   "joins": "Four bolts each below the base",
+   "photos": [
+    "g2-bedside-monitor-cart-side",
+    "g2-bedside-monitor-cart-front"
+   ],
+   "material": "Dark rubber",
+   "details": [
+    "light ring 8 mm",
+    "brake tongue",
+    "lint on the axle"
+   ]
+  },
+  {
+   "id": "power-cord",
+   "shape": "Grey cord 9 mm from the back clamp, hangs in a loop over the mid shelf and goes to the outlet by the bed.",
+   "size_mm": [
+    9,
+    9,
+    3200
+   ],
+   "joins": "Clamp at the back plate, plug in the wall outlet",
+   "photos": [
+    "g2-bedside-monitor-back",
+    "g2-bedside-monitor-cart-front"
+   ],
+   "material": "Grey cord",
+   "details": [
+    "loop with a velcro tie",
+    "grime at the floor",
+    "plug molded"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "case-screw",
+   "type": "machine screw M4",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc",
+   "size_mm": [
+    8,
+    8,
+    3
+   ],
+   "count": 8,
+   "where": "cap sides and body back",
+   "photos": [
+    "g2-bedside-monitor-corner"
+   ]
+  },
+  {
+   "id": "panel-screw",
+   "type": "machine screw M3",
+   "head": "flat",
+   "drive": "Phillips",
+   "finish": "black",
+   "size_mm": [
+    5.5,
+    5.5,
+    1
+   ],
+   "count": 10,
+   "where": "panel frame and black module",
+   "photos": [
+    "g2-bedside-monitor-knobs",
+    "g2-bedside-monitor-panel"
+   ]
+  },
+  {
+   "id": "back-screw",
+   "type": "machine screw M4",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "black",
+   "size_mm": [
+    8,
+    8,
+    3
+   ],
+   "count": 8,
+   "where": "edge of the back plate",
+   "photos": [
+    "g2-bedside-monitor-back"
+   ]
+  },
+  {
+   "id": "leg-bolt",
+   "type": "hex bolt M8",
+   "head": "hex",
+   "drive": "13 mm wrench",
+   "finish": "zinc",
+   "size_mm": [
+    13,
+    13,
+    5.5
+   ],
+   "count": 8,
+   "where": "leg frames to base",
+   "photos": [
+    "g2-bedside-monitor-cart-side"
+   ]
+  },
+  {
+   "id": "caster-bolt",
+   "type": "hex bolt M6",
+   "head": "hex",
+   "drive": "10 mm wrench",
+   "finish": "zinc",
+   "size_mm": [
+    10,
+    10,
+    4
+   ],
+   "count": 16,
+   "where": "caster plates",
+   "photos": [
+    "g2-bedside-monitor-cart-front"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "casters",
+   "travel": "swivel 360 and roll",
+   "gap_mm": "5 in the fork, 12 to the base fold"
+  },
+  {
+   "part": "display-module",
+   "travel": "knobs turn 300 degrees",
+   "gap_mm": "1.2 to the plate"
+  },
+  {
+   "part": "button-module",
+   "travel": "buttons press 3 mm",
+   "gap_mm": "0.4 in the rings"
+  },
+  {
+   "part": "front-strip",
+   "travel": "rocker tips 12 degrees",
+   "gap_mm": "0.5"
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "blue-screen",
+   "color": "blue 60,150,220 with pale blue drawing",
+   "where": "screen glass and three small lamps, as in the game texture"
+  },
+  {
+   "part": "display-module",
+   "color": "red digits 230,50,36 left, pale grey-blue rows right, green button lit",
+   "where": "both displays and the green button"
+  },
+  {
+   "part": "button-module",
+   "color": "dark red 150,24,18",
+   "where": "window with two digits"
+  },
+  {
+   "part": "black-module",
+   "color": "small green 60,190,80",
+   "where": "four lamps, two on"
+  },
+  {
+   "part": "front-strip",
+   "color": "red 200,40,30",
+   "where": "rocker switch"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "front-strip",
+   "standard": "two-hole and three-hole 4 mm banana type sockets in oval wells, as in g2-bedside-monitor-panel",
+   "depth_mm": 14
+  },
+  {
+   "part": "front-strip",
+   "standard": "round four-pin cable socket 24 mm",
+   "depth_mm": 11
+  },
+  {
+   "part": "back-plate",
+   "standard": "two round multi-pin foot switch sockets with thread ring",
+   "depth_mm": 12
+  },
+  {
+   "part": "power-cord",
+   "standard": "three-blade mains plug in the wall outlet",
+   "depth_mm": 17
+  }
+ ],
+ "marks": [
+  {
+   "id": "name",
+   "text": "ULTOR",
+   "source": "name place on the panel in g2-bedside-monitor-panel; brand replaced",
+   "size_mm": [
+    52,
+    9
+   ],
+   "place": "upper right of the panel",
+   "sits": "printed white on a dark plate, light sheen",
+   "only_here": false
+  },
+  {
+   "id": "keys",
+   "text": "CUT  COAG  BIPOLAR  POWER",
+   "source": "words printed on g2-bedside-monitor-force-ez and -panel",
+   "size_mm": [
+    30,
+    5
+   ],
+   "place": "over the knobs, displays and switch",
+   "sits": "silk print, partly rubbed",
+   "only_here": false
+  },
+  {
+   "id": "sockets",
+   "text": "ACCESSORY  MONOPOLAR  PATIENT  HANDSWITCH",
+   "source": "words below the sockets in g2-bedside-monitor-panel",
+   "size_mm": [
+    34,
+    4
+   ],
+   "place": "front strip under each socket",
+   "sits": "silk print",
+   "only_here": false
+  },
+  {
+   "id": "warning-tri",
+   "symbol": "! in triangle",
+   "source": "warning triangle on g2-bedside-monitor-panel",
+   "size_mm": [
+    9,
+    8
+   ],
+   "place": "between the sockets",
+   "sits": "yellow print",
+   "only_here": false
+  },
+  {
+   "id": "type-plate",
+   "text": "ULTOR  ELECTROSURGICAL GENERATOR  120 V  60 HZ  9 A  SER 24417",
+   "source": "kind of data on the plate in g2-bedside-monitor-back-label; own number",
+   "size_mm": [
+    78,
+    40
+   ],
+   "place": "back plate, upper middle",
+   "sits": "foil 0.3 mm, light sheen, corner lifted",
+   "only_here": false
+  },
+  {
+   "id": "listed",
+   "symbol": "UL listed circle",
+   "source": "round sign on g2-bedside-monitor-back-label",
+   "size_mm": [
+    18,
+    18
+   ],
+   "place": "right of the type plate",
+   "sits": "silver print",
+   "only_here": false
+  },
+  {
+   "id": "check-sticker",
+   "text": "ELECTRICAL SAFETY CHECKED  DATE  BY",
+   "source": "own inspection sticker of the usual hospital form",
+   "size_mm": [
+    50,
+    30
+   ],
+   "place": "cap, left side front",
+   "sits": "paper label 0.15 mm, ink writing, edge worn",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Off-white enamel",
+   "scan": [
+    "PaintedMetal012",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    199,
+    199,
+    190
+   ],
+   "roughness": [
+    0.4,
+    0.62
+   ],
+   "uv": "Case unfolded with fine grain paint, 4 px per mm",
+   "wear": [
+    {
+     "what": "rubbed bare",
+     "where": "front corners and cap edge",
+     "how": "primer and steel"
+    },
+    {
+     "what": "scratches",
+     "where": "top",
+     "how": "thin grey lines from things put down"
+    },
+    {
+     "what": "yellowed",
+     "where": "around louvres",
+     "how": "slight, uneven"
+    },
+    {
+     "what": "tape residue",
+     "where": "cap side",
+     "how": "dirty square"
+    }
+   ]
+  },
+  {
+   "name": "Grey-green panel enamel",
+   "scan": [
+    "PaintedMetal014",
+    "Fingerprints008"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    146,
+    152,
+    136
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "uv": "Panel flat, 10 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "hand gloss",
+     "where": "around knobs and buttons",
+     "how": "smooth halo"
+    },
+    {
+     "what": "chips",
+     "where": "frame edge",
+     "how": "metal dots"
+    },
+    {
+     "what": "cleaner marks",
+     "where": "low corners",
+     "how": "matt"
+    }
+   ]
+  },
+  {
+   "name": "Black panel plastic",
+   "scan": [
+    "Plastic012B",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    34,
+    35,
+    36
+   ],
+   "roughness": [
+    0.42,
+    0.68
+   ],
+   "uv": "Flat, 10 px per mm at the front",
+   "wear": [
+    {
+     "what": "finger grease",
+     "where": "around the knobs",
+     "how": "shiny"
+    },
+    {
+     "what": "scratches",
+     "where": "socket wells",
+     "how": "grey arcs from plugs"
+    },
+    {
+     "what": "dust",
+     "where": "inner corners",
+     "how": "grey"
+    }
+   ]
+  },
+  {
+   "name": "Dark blue glass",
+   "scan": [
+    "Plastic013B",
+    "Scratches005"
+   ],
+   "finish": "clear",
+   "rgb": [
+    16,
+    46,
+    70
+   ],
+   "roughness": [
+    0.06,
+    0.2
+   ],
+   "uv": "Flat, 10 px per mm, glow on the same layout",
+   "wear": [
+    {
+     "what": "fingerprints",
+     "where": "lower half",
+     "how": "smears"
+    },
+    {
+     "what": "scratches",
+     "where": "middle",
+     "how": "two thin"
+    },
+    {
+     "what": "dust",
+     "where": "edges",
+     "how": "pale line"
+    }
+   ]
+  },
+  {
+   "name": "Scuffed satin steel",
+   "scan": [
+    "Metal037",
+    "Rust002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    150,
+    152,
+    150
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "uv": "Plates flat, brushed lengthwise, 3 px per mm",
+   "wear": [
+    {
+     "what": "rust",
+     "where": "as in the game sheet, edges and base",
+     "how": "brown patches 5 to 40 mm"
+    },
+    {
+     "what": "ring stains",
+     "where": "top plate",
+     "how": "tea-brown rims"
+    },
+    {
+     "what": "scuffs",
+     "where": "base front",
+     "how": "dark shoe lines"
+    },
+    {
+     "what": "dents",
+     "where": "plate corners",
+     "how": "2 mm"
+    }
+   ]
+  },
+  {
+   "name": "Dark rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    42,
+    42,
+    42
+   ],
+   "roughness": [
+    0.65,
+    0.9
+   ],
+   "uv": "Strip and disc, 4 px per mm",
+   "wear": [
+    {
+     "what": "flat spot",
+     "where": "tread",
+     "how": "smooth"
+    },
+    {
+     "what": "lint",
+     "where": "axle",
+     "how": "grey"
+    },
+    {
+     "what": "scuffs",
+     "where": "side",
+     "how": "pale"
+    }
+   ]
+  },
+  {
+   "name": "Grey cord",
+   "scan": [
+    "Plastic018B"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    148,
+    148,
+    143
+   ],
+   "roughness": [
+    0.5,
+    0.7
+   ],
+   "uv": "Strip, 4 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "grime",
+     "where": "floor length",
+     "how": "dark"
+    },
+    {
+     "what": "kinks",
+     "where": "loop",
+     "how": "lighter"
+    },
+    {
+     "what": "paint touch",
+     "where": "near the plug",
+     "how": "matt dot"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "case-body",
+   "panel",
+   "top-plate",
+   "casters"
+  ],
+  "labels and print": [
+   "panel",
+   "back-plate",
+   "case-cap"
+  ],
+  "seams and panel gaps": [
+   "case-cap",
+   "case-body"
+  ],
+  "vents and grilles": [
+   "case-body"
+  ],
+  "hinges and latches": {
+   "absent": "Case and cart have no hinged part"
+  },
+  "feet and casters": [
+   "casters",
+   "case-feet"
+  ],
+  "cables and strain relief": [
+   "power-cord",
+   "mid-shelf"
+  ],
+  "welds": [
+   "leg-frames"
+  ],
+  "screens and lights": [
+   "blue-screen",
+   "display-module",
+   "button-module"
+  ],
+  "back": [
+   "back-plate"
+  ],
+  "underside": [
+   "base",
+   "casters"
+  ]
+ },
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 21000,
+   "keeps": "all knobs, louvres cut, sockets with depth"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 8000,
+   "keeps": "louvres and small screws in the normal map"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 2200,
+   "keeps": "panel flat with knobs 6 sided, casters 8 sided"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 360,
+   "keeps": "case, plates, frames; panel and glow in texture"
+  }
+ ],
+ "steps": [
+  "Set the game mesh as guide: case, cap overhang, plates, frames and caster places.",
+  "Fold case and cap with louvres, floor plate and feet.",
+  "Lay the game panel picture on the sloped face, redraw the four modules at its places, then build them with real knobs, bezels and windows.",
+  "Build the straight front strip with wells, round socket, plug, knob and rocker.",
+  "Build the back plate with four rubber feet, clamp, sockets, knob and labels.",
+  "Build cart plates, welded frames, mid shelf and base with folded edges; bolt on the casters.",
+  "Lay a blue pencil cable on the mid shelf and the power cord to the outlet.",
+  "Unwrap: panel and labels 2048, case 2048, cart 2048.",
+  "Paint from the scans; add rust in the way of the game sheet, corner wear, ring stains and scuffs.",
+  "Paint screens and lamps in a glow sheet, test in the dark ward.",
+  "Make lower levels with panel texture baked."
+ ],
+ "proof": [
+  "Front angle beside the game picture",
+  "Panel straight on beside the game panel sheet",
+  "Screens lit in the dark",
+  "Back plate beside g2-bedside-monitor-back",
+  "Cart from the side with frames and casters",
+  "View from below with base folds"
+ ],
+ "reuse": [
+  "caster 105 mm with ring shared with utility cart and gurney",
+  "plug and outlet from the shared cables",
+  "knob set shared with other ward devices"
+ ],
+ "decisions": [
+  {
+   "question": "Case color",
+   "chosen": "Off-white as in the game, not blue",
+   "why": "The original shows an off-white case; the real unit is blue but color follows the game"
+  },
+  {
+   "question": "Panel layout",
+   "chosen": "Four modules of the game panel, real Valleylab keys and sockets as detail",
+   "why": "The game texture shows clear modules, more useful than the meters of the current model"
+  },
+  {
+   "question": "What the machine is",
+   "chosen": "Electrosurgical unit, though the list calls it bedside monitor",
+   "why": "Game name is Hos_Ops_Monitor and its front has sockets, power knobs and a plug like such a unit"
+  }
+ ],
+ "open": [],
+ "class": "device",
+ "limits": [
+  {
+   "feature": "controls",
+   "original": "Buttons, dials and lamps are one small blurred picture on a flat slope",
+   "real": "Raised keys, turning knobs, sunk displays and sockets with depth",
+   "photos": [
+    "g2-bedside-monitor-panel",
+    "g2-bedside-monitor-panel-lit",
+    "g2-bedside-monitor-knobs"
+   ],
+   "build": "Every button, knob, display and socket of the four modules is a real part with readable words"
+  },
+  {
+   "feature": "casters",
+   "original": "Dark many sided discs in plain blocks",
+   "real": "Round tires on forks with a swivel plate and brake",
+   "photos": [
+    "g2-bedside-monitor-cart-side",
+    "g2-bedside-monitor-cart-front"
+   ],
+   "build": "Round 105 wheels, 28 sides near, in open forks with bolted plates"
+  },
+  {
+   "feature": "case",
+   "original": "Sharp folded box, no seams or openings on the sides",
+   "real": "Cap over a lower box with rounded folds and cut louvres",
+   "photos": [
+    "g2-bedside-monitor-corner",
+    "g2-bedside-monitor-cart-side"
+   ],
+   "build": "Cap overlapping the body by 5 with rounded folds and two groups of eight louvres"
+  },
+  {
+   "feature": "rear",
+   "original": "A plain blank face",
+   "real": "Black plate with rubber feet, cord clamp, sockets and labels",
+   "photos": [
+    "g2-bedside-monitor-back",
+    "g2-bedside-monitor-back-label"
+   ],
+   "build": "Full rear plate with feet, clamp, fuse caps, sockets and cord"
+  },
+  {
+   "feature": "cart plates",
+   "original": "Square slabs with hard edges",
+   "real": "Folded steel shelves with rounded edges and a lip",
+   "photos": [
+    "g2-bedside-monitor-force-cart",
+    "g2-bedside-monitor-tall-cart"
+   ],
+   "build": "Folded plates with half round edge, corner radius and lip"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has strong contrast: a bright case, a rich colored front and black meters",
+   "kept": "Off-white case as in the game, but the panel gets a deeper grey green, black modules, clear colored buttons and a lit blue screen"
+  },
+  {
+   "better": "Its louvres and rubber feet read well from behind",
+   "kept": "Louvres, feet and rear plate are all real parts"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison riot and infirmary rooms (sr2_intsrmisprison02), two units",
+   "one in each half of the lower ward"
+  ]
+ },
+ "photo_sources": {
+  "g2-bedside-monitor-panel": {
+   "object": "bedside monitor",
+   "source": "https://www.dotmed.com/auction/electrosurgical-unit/pfizer-valleylab/force-2-20pc",
+   "license": "unstated, reference use only"
+  },
+  "g2-bedside-monitor-panel-lit": {
+   "object": "bedside monitor",
+   "source": "https://bid.cwsmarketing.com/lot-details/index/catalog/398/lot/14068",
+   "license": "unstated, reference use only"
+  },
+  "g2-bedside-monitor-force-cart": {
+   "object": "bedside monitor",
+   "source": "https://angelusmedical.com/products/valleylab-electrosurgical-esu-cart-refurbished",
+   "license": "unstated, reference use only"
+  },
+  "g2-bedside-monitor-back": {
+   "object": "bedside monitor",
+   "source": "https://bid.cwsmarketing.com/lot-details/index/catalog/398/lot/14068",
+   "license": "unstated, reference use only"
+  },
+  "g2-bedside-monitor-back-label": {
+   "object": "bedside monitor",
+   "source": "https://caeonline.com/buy/lab-equipment-and-accessories/valleylab-sse2l/9307729",
+   "license": "unstated, reference use only"
+  },
+  "g2-bedside-monitor-corner": {
+   "object": "bedside monitor",
+   "source": "https://www.dotmed.com/auction/electrosurgical-unit/pfizer-valleylab/force-2-20pc",
+   "license": "unstated, reference use only"
+  },
+  "g2-bedside-monitor-cart-side": {
+   "object": "bedside monitor",
+   "source": "https://www.dotmed.com/listing/electrosurgical-unit/valleylab/sse2l/4450007",
+   "license": "unstated, reference use only"
+  },
+  "g2-bedside-monitor-knobs": {
+   "object": "bedside monitor",
+   "source": "https://www.dotmed.com/listing/electrosurgical-unit/valleylab/sse2l-biomed-certified/4250429",
+   "license": "unstated, reference use only"
+  },
+  "g2-bedside-monitor-force-ez": {
+   "object": "bedside monitor",
+   "source": "https://www.allsurplus.com/en/asset/20864/7265",
+   "license": "unstated, reference use only"
+  },
+  "g2-bedside-monitor-cart-front": {
+   "object": "bedside monitor",
+   "source": "https://angelusmedical.com/products/valleylab-electrosurgical-esu-cart-refurbished",
+   "license": "unstated, reference use only"
+  },
+  "g2-bedside-monitor-tall-cart": {
+   "object": "bedside monitor",
+   "source": "https://www.dotmed.com/listing/electrosurgical-unit/valleylab/sse2l-biomed-certified/4250429",
+   "license": "unstated, reference use only"
+  }
+ }
+}

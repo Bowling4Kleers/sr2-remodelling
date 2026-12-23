@@ -1,0 +1,659 @@
+{
+ "object": "Steel stairs with open steps, landings and trussed gallery edges",
+ "slug": "catwalk-stairs",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   2799,
+   6817,
+   7901
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: D07_metal01_me [76 70 57] in set stair, B28_roofmetal2_me [113 114 112] in set stair, TT_DiamondPlateD_me [118 116 111] in set stair, I08_metal2bla_me [62 63 66] in set edge. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: B28_roofmetal2_me [113 114 112] looks like [99 93 89] through genBldGrime01*0.80; TT_DiamondPlateD_me [118 116 111] looks like [103 99 94] through D36_d_decal*0.80, D36_d_rust*0.30. Compare the finished model with these second numbers",
+   "straight steel stairs 2.8 m wide with open risers",
+   "rusty brown stringers, square rails with one mid rail",
+   "diamond plate treads and landings",
+   "five versions",
+   "long gallery edge with slanted hanger bars in dark steel"
+  ],
+  "places": [
+   "World position x, height, z in metres. 18 in sr2_intfamismeatplant: object 94 at -550.6, 15.7, 583.0; object 95 at -550.6, 15.7, 583.0; object 96 at -550.6, 15.7, 583.0; object 97 at -550.2, 10.5, 585.5; object 98 at -550.2, 10.5, 585.5; object 99 at -550.2, 10.5, 585.5; object 139 at -550.2, 10.5, 585.5; object 145 at -550.6, 15.7, 583.0; object 360 at -553.6, 15.9, 604.2; object 456 at -561.8, 10.4, 587.5; object 457 at -561.1, 8.8, 585.4; object 458 at -557.7, 4.7, 579.6; object 459 at -537.5, 14.3, 574.9; object 460 at -546.5, 8.8, 563.7; object 497 at -543.8, 14.4, 567.2; object 498 at -548.7, 13.0, 553.1; object 499 at -559.8, 15.7, 563.1; object 527 at -541.3, 15.6, 581.4. Between hall floor, decks and upper gallery, and at the press loft."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "steel stair with channel stringers and checker plate",
+  "why": "The prison and boiler hall stairs show open risers, plate treads, stringer, rail posts, feet and the lower side.",
+  "sources": [
+   "open risers; plate treads; stringer - https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(07).jpg",
+   "stair from below; tread undersides; feet - https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_72.jpg",
+   "stair side and back; stringer; steps - https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_71.jpg",
+   "steel stair from above; treads; pipe rails - https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(08).jpg",
+   "red steel walkway with pipe rails and posts - https://commons.wikimedia.org/wiki/File:Dreigeschossiger_Zellentrakt.jpg",
+   "rusty stringer and tread angle - https://commons.wikimedia.org/wiki/File:2016-05-01_15-00-52_JST_0232.jpg",
+   "diamond plate close; plate joint; scuffs - https://commons.wikimedia.org/wiki/File:Texture_P7150108.JPG",
+   "open tread steel stair from below: treads between side plates - https://commons.wikimedia.org/wiki/File:2007-04-12Lembergturm08.jpg"
+  ],
+  "period": {
+   "introduced": "by 1933",
+   "source": "https://en.wikipedia.org/wiki/Guard_rail (Wikipedia, Guard rail)",
+   "note": "Page opened and the year read there. The page gives 1933 for formed steel guardrail and describes pipe guard rails in industry."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "stair (2799 x 6817 x 7901)",
+   "mm": [
+    2799,
+    6817,
+    7901
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "long stair (8951 x 6838 x 4814)",
+   "mm": [
+    8951,
+    6838,
+    4814
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "landing stair (2799 x 2714 x 4730)",
+   "mm": [
+    2799,
+    2714,
+    4730
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "low stair (2799 x 5410 x 6107)",
+   "mm": [
+    2799,
+    5410,
+    6107
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "ramp stair (8006 x 4231 x 2799)",
+   "mm": [
+    8006,
+    4231,
+    2799
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "gallery edge (8236 x 5497 x 30599)",
+   "mm": [
+    8236,
+    5497,
+    30599
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "tread depth",
+   "mm": 300,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "rise",
+   "mm": 200,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "side frame thickness",
+   "mm": 73,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "stringer height",
+   "mm": 250,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "rail height",
+   "mm": 910,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "rail tube",
+   "mm": 50,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-st-open",
+   "g10-st-prison"
+  ],
+  "back": [
+   "g10-st-side"
+  ],
+  "side": [
+   "g10-st-side",
+   "g10-st-rust"
+  ],
+  "top": [
+   "g10-st-down",
+   "g10-gr-close"
+  ],
+  "underside": [
+   "g10-st-under",
+   "g37-st-tower"
+  ]
+ },
+ "parts": [
+  {
+   "id": "stringers",
+   "shape": "Channel stringers 250 high with flanges turned out, cut level at floor and landing.",
+   "size_mm": [
+    90,
+    250,
+    9600
+   ],
+   "joins": "foot angle with two anchors, bolts at the landing beam",
+   "photos": [
+    "g10-st-side",
+    "g10-st-rust"
+   ],
+   "material": "Rusty stair steel",
+   "details": [
+    "tread bolts",
+    "rust at the foot",
+    "mitred knee"
+   ]
+  },
+  {
+   "id": "treads",
+   "shape": "Diamond plate treads 6 thick with front edge bent down by 40, open below.",
+   "size_mm": [
+    2700,
+    40,
+    300
+   ],
+   "joins": "bolted on angles at the stringer",
+   "photos": [
+    "g10-st-open",
+    "g10-gr-close"
+   ],
+   "material": "Worn diamond plate",
+   "details": [
+    "bright middle",
+    "dirt in the pattern",
+    "bolt heads"
+   ]
+  },
+  {
+   "id": "landings",
+   "shape": "Diamond plate panels on channel frame with cross ribs below.",
+   "size_mm": [
+    2799,
+    200,
+    2799
+   ],
+   "joins": "welded on the frame, four legs or brackets",
+   "photos": [
+    "g10-gr-landing",
+    "g10-st-under"
+   ],
+   "material": "Worn diamond plate",
+   "details": [
+    "panel joint",
+    "ribs",
+    "edge lip of 60 at open sides keeps tools from falling down"
+   ]
+  },
+  {
+   "id": "rails",
+   "shape": "Square tube posts, top rail and mid rail that follow the slope and end in short level pieces.",
+   "size_mm": [
+    50,
+    910,
+    9600
+   ],
+   "joins": "posts welded to the stringer side",
+   "photos": [
+    "g10-st-rails",
+    "g39-gr-platq"
+   ],
+   "material": "Rusty stair steel",
+   "details": [
+    "hand worn rail",
+    "weld beads",
+    "bent post"
+   ]
+  },
+  {
+   "id": "tread-angles",
+   "shape": "Small angles under each tread end with two bolts. Lower leg cut slanted at the front end.",
+   "size_mm": [
+    60,
+    60,
+    250
+   ],
+   "joins": "welded to the stringer web",
+   "photos": [
+    "g10-st-rust",
+    "g37-st-tower"
+   ],
+   "material": "Rusty stair steel",
+   "details": [
+    "rust line",
+    "nuts",
+    "the lower leg is cut slanted at the front end so that no corner sticks out"
+   ]
+  },
+  {
+   "id": "gallery-edge",
+   "shape": "Dark edge channel with slanted hanger bars in a row of triangles below the gallery.",
+   "size_mm": [
+    300,
+    5497,
+    30599
+   ],
+   "joins": "bolted to gallery beams and roof frame",
+   "photos": [
+    "g10-gr-gallery",
+    "g10-st-block"
+   ],
+   "material": "Dark gallery edge steel",
+   "details": [
+    "end plates",
+    "bolts",
+    "green rust marks"
+   ]
+  },
+  {
+   "id": "foot-plates",
+   "shape": "Plates under stringers with two anchors and a shim pack. Lies on a thin grout bed, corners cut round by 15.",
+   "size_mm": [
+    300,
+    12,
+    200
+   ],
+   "joins": "anchors in the concrete",
+   "photos": [
+    "g18-cw-foot",
+    "g34-ss-foot"
+   ],
+   "material": "Rusty stair steel",
+   "details": [
+    "shims",
+    "crusted rust edge",
+    "the plate stands on a thin grout bed with broken edges"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "tread-bolt",
+   "type": "round head bolt",
+   "head": "domed",
+   "drive": "none",
+   "finish": "rusty",
+   "size_mm": [
+    18,
+    8,
+    18
+   ],
+   "count": 4,
+   "where": "each tread",
+   "photos": [
+    "g10-st-open"
+   ]
+  },
+  {
+   "id": "anchor",
+   "type": "anchor bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    24,
+    20,
+    24
+   ],
+   "count": 2,
+   "where": "each foot plate",
+   "photos": [
+    "g18-cw-foot"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Rusty stair steel",
+   "scan": [
+    "PaintedMetal012",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.298,
+    0.275,
+    0.224
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "lower flange and feet",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "hand dirt",
+     "where": "top rail bright",
+     "how": "darker greasy patch with single finger ovals 12 to 18 wide"
+    },
+    {
+     "what": "rust runs",
+     "where": "below bolts",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    },
+    {
+     "what": "grey dust",
+     "where": "inside flange",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Worn diamond plate",
+   "scan": [
+    "DiamondPlate001",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.463,
+    0.455,
+    0.435
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "rubbed bright",
+     "where": "middle 1200 of each tread",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    },
+    {
+     "what": "rust",
+     "where": "edges",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "dried blood",
+     "where": "lower six treads",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    },
+    {
+     "what": "dark dirt line",
+     "where": "pattern hollows",
+     "how": "1 to 8 wide, thickest in the corner"
+    }
+   ],
+   "uv": "10.24 px per cm, five tread versions"
+  },
+  {
+   "name": "Dark gallery edge steel",
+   "scan": [
+    "PaintedMetal010",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.243,
+    0.247,
+    0.259
+   ],
+   "roughness": [
+    0.5,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "joints",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "lower flange",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper flange",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Rusty stair steel",
+   "Worn diamond plate",
+   "Dark gallery edge steel",
+   "Dull zinc hardware"
+  ],
+  "labels and print": {
+   "absent": "no words on the stairs"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "landings"
+  ],
+  "vents and grilles": {
+   "absent": "open risers are gaps between treads"
+  },
+  "hinges and latches": {
+   "absent": "fixed stair"
+  },
+  "feet and casters": [
+   "foot-plates"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": [
+   "rails",
+   "tread-angles"
+  ],
+  "back": [
+   "tread-angles"
+  ],
+  "underside": [
+   "landings",
+   "treads"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 9800,
+   "keeps": "per stair with channel flanges, bent tread edges, angles, bolts baked"
+  },
+  {
+   "triangles": 4200,
+   "keeps": "angles left out, square rails"
+  },
+  {
+   "triangles": 1200,
+   "keeps": "slab treads, stringer boards"
+  },
+  {
+   "triangles": 200,
+   "keeps": "slope with cut out rails"
+  }
+ ],
+ "steps": [
+  "Measure rise and tread from the original picture rows and keep the number of steps",
+  "Build stringers, treads and angles, then landings with ribs",
+  "Build rails with even height over the tread fronts",
+  "Build the gallery edge with hangers at their original spacing",
+  "Add feet, shims, bolts and end plates",
+  "Paint a walking line, hand worn rails and blood on low steps",
+  "Walk the stair in the game and check step height and head space"
+ ],
+ "proof": [
+  "All five stairs beside the original",
+  "Lower side with angles and ribs",
+  "Tread front close",
+  "Foot plate with shim",
+  "Gallery edge from below",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Are risers added?",
+   "chosen": "No, the steps stay open",
+   "why": "The original shows gaps between all treads."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g10-st-open": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(07).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-prison": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Prison_(4692413655).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-side": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_71.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-rust": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:2016-05-01_15-00-52_JST_0232.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-down": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(08).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-close": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Texture_P7150108.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-under": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_72.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-st-tower": {
+   "object": "steel stair",
+   "source": "https://commons.wikimedia.org/wiki/File:2007-04-12Lembergturm08.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-landing": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Laufgitter_Treppe_und_Laufgitter-Gang_P4420737-HDR.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-rails": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Dreigeschossiger_Zellentrakt.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g39-gr-platq": {
+   "object": "gallery hand rails",
+   "source": "https://genemco.com/products/stainless-steel-platform-with-guard-rails-eeld669ee",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-gallery": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Ohio_State_Reformatory_Mansfield_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-block": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Prison_cell_block.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cw-foot": {
+   "object": "catwalk",
+   "source": "https://commons.wikimedia.org/wiki/File:Nut_(210887747).jpeg",
+   "license": "unstated, reference use only"
+  },
+  "g34-ss-foot": {
+   "object": "steel shelf rack",
+   "source": "https://www.pencoproducts.com/media/1081/erect.pdf#page=1",
+   "license": "unstated, reference use only"
+  }
+ }
+}

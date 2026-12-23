@@ -1,0 +1,546 @@
+{
+ "object": "Hung steel frame with four glass panes over the press room seats",
+ "slug": "hung-glass-ceiling",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   3204,
+   7487,
+   11380
+  ],
+  "features": [
+   "long flat frame 3.2 by 11.4 m hanging level 5.8 m above the floor",
+   "five cross bars make four nearly square glass fields",
+   "six long thin rods, three at each long side",
+   "pale speckled blue-grey metal",
+   "blue tinted streaky glass",
+   "game colors, 0 to 255 on screen: tat_glass_gl: glass, bb-glass1_s | CHgrunS: seen on the faces 83,85,88 (bb-simplediffusedecal_s, tint.py leaves this tint out)"
+  ],
+  "places": [
+   "sr2_intsrmispolice01: frames A339 A341, rods A338 A340, glass A320 A321; x -691.7 to -678.1, z 381 to 394, frame y 3.16 to 3.31, rods up to 10.65"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Galvanized steel tube canopy frame with cast glass panes on threaded rods, custom metal work of the 1950s to 1990s",
+  "why": "the original is a plain rectangular tube grid with panes and rods; such canopies are made by the building metalworker from stock tubes, threaded rod and rolled glass, all in use long before 2008",
+  "sources": [
+   "https://www.loc.gov/item/il0323/ - steel and glass frame details (seen)",
+   "CRL P-series post railing manual, clamps and glass sizes (seen)",
+   "https://en.wikipedia.org/wiki/Curtain_wall_(architecture) - 1/4 in glass (read)"
+  ],
+  "period": {
+   "introduced": "before 1980",
+   "source": "https://en.wikipedia.org/wiki/Curtain_wall_(architecture) (read there)",
+   "note": "steel framed glazing with single 1/4 in glass is older than the aluminium walls of the 1970s; no single product is copied"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Frame (3204 x 152 x 11380)",
+   "mm": [
+    3204,
+    152,
+    11380
+   ],
+   "from": "original A339"
+  },
+  {
+   "what": "Glass fields (2880 x 2800, 2640, 2630, 2470)",
+   "mm": [
+    2880,
+    2800,
+    2640,
+    2630,
+    2470
+   ],
+   "from": "original A320"
+  },
+  {
+   "what": "Rod in the original (53 x 7400 x 61)",
+   "mm": [
+    53,
+    7400,
+    61
+   ],
+   "from": "original A338"
+  },
+  {
+   "what": "Rod in the remake",
+   "mm": 22,
+   "from": "decided: 7/8 in rod inside a 48 tube cover near the frame only"
+  },
+  {
+   "what": "Glass thickness",
+   "mm": 10,
+   "from": "estimate for a level pane of this size, patterned glass"
+  },
+  {
+   "what": "Outer tube (152 x 152)",
+   "mm": [
+    152,
+    152
+   ],
+   "from": "original A339 height; width from the glass fields"
+  },
+  {
+   "what": "Height above floor",
+   "mm": 5830,
+   "from": "original y 3.16 over floor -2.67"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-ph-ceiling",
+   "g37-gw-end"
+  ],
+  "back": [
+   "g10-sk-panes",
+   "g10-sk-frame"
+  ],
+  "side": [
+   "g37-gw-corner",
+   "g10-sk-curb"
+  ],
+  "top": [
+   "g10-sk-panes",
+   "g10-sk-wired"
+  ],
+  "underside": [
+   "g10-sk-curb",
+   "g10-sk-dome",
+   "g37-ro-beam"
+  ]
+ },
+ "parts": [
+  {
+   "id": "outer-tubes",
+   "shape": "Rectangular tubes 152 by 152, wall 5, corner radius 6, mitred and welded at the four corners, end grain never visible",
+   "size_mm": [
+    11380,
+    152,
+    152
+   ],
+   "joins": "welded corners ground flat; rods pass through lugs on top",
+   "photos": [
+    "g37-df-corner",
+    "g37-gw-corner"
+   ],
+   "material": "Dull galvanized steel",
+   "details": [
+    "ground weld lines with a zinc paint patch in another grey",
+    "dust on top",
+    "one bent flange"
+   ]
+  },
+  {
+   "id": "cross-bars",
+   "shape": "Three inner cross tubes 152 high and 100 wide welded between the long tubes",
+   "size_mm": [
+    2900,
+    152,
+    100
+   ],
+   "joins": "butt welded, 8 fillet seam at the lower corners",
+   "photos": [
+    "g37-gw-end",
+    "g37-ro-beam"
+   ],
+   "material": "Dull galvanized steel",
+   "details": [
+    "weld beads 6 wide with brown heat rim",
+    "drip points"
+   ]
+  },
+  {
+   "id": "glass-angles",
+   "shape": "Angles 25 by 25 by 3 round each field, 12 above the lower tube edge, with a black foam tape on top",
+   "size_mm": [
+    2880,
+    25,
+    25
+   ],
+   "joins": "spot welded inside the tubes",
+   "photos": [
+    "g37-cw-sect",
+    "g10-sk-curb"
+   ],
+   "material": "Dull galvanized steel",
+   "details": [
+    "tape squeezed out",
+    "spot weld dimples every 200"
+   ]
+  },
+  {
+   "id": "panes",
+   "shape": "Four rolled glass panes 10 thick with soft streaks along the long way, edges swiped",
+   "size_mm": [
+    2870,
+    10,
+    2790
+   ],
+   "joins": "lie on the taped angles, held down by six clips",
+   "photos": [
+    "g10-sk-wired",
+    "g10-sk-panes"
+   ],
+   "material": "Streaky blue glass",
+   "details": [
+    "dust veil on top with a clean band at the clips",
+    "dead flies shine through from below",
+    "one crack from a corner"
+   ]
+  },
+  {
+   "id": "rods",
+   "shape": "Threaded rods 22 thick in smooth tube covers 48 across for the lowest 900; upper part a plain dark rod; six per frame",
+   "size_mm": [
+    48,
+    7400,
+    48
+   ],
+   "joins": "pin and fork at a lug on the tube, flange plate at the ceiling",
+   "photos": [
+    "g10-ph-ceiling",
+    "g25-po-flange"
+   ],
+   "material": "Zinc plated steel",
+   "details": [
+    "fork with a bolt and split pin",
+    "cover end leaves 5 of thread free",
+    "paint spots from the ceiling"
+   ]
+  },
+  {
+   "id": "lugs",
+   "shape": "Six flat plates 60 by 80 by 10 with rounded top and one hole",
+   "size_mm": [
+    60,
+    80,
+    10
+   ],
+   "joins": "welded on the top of the long tubes",
+   "photos": [
+    "g10-ph-ceiling",
+    "g19-an-bradley"
+   ],
+   "material": "Dull galvanized steel",
+   "details": [
+    "weld seam round the foot",
+    "rust line at the pin hole"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "rod-pin",
+   "type": "clevis pin with split pin",
+   "head": "round",
+   "drive": "none",
+   "finish": "zinc",
+   "size_mm": [
+    14,
+    3
+   ],
+   "count": 12,
+   "where": "forks of all rods",
+   "photos": [
+    "g10-ph-ceiling"
+   ]
+  },
+  {
+   "id": "ceiling-anchor",
+   "type": "hex nut on anchor",
+   "head": "hex",
+   "drive": "none",
+   "finish": "painted over",
+   "size_mm": [
+    17,
+    8
+   ],
+   "count": 48,
+   "where": "four at each ceiling flange",
+   "photos": [
+    "g25-po-flange"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dull galvanized steel",
+   "scan": [
+    "Metal049B",
+    "Metal048C",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    83,
+    85,
+    88
+   ],
+   "roughness": [
+    0.34,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "finger polish",
+     "where": "900 to 1400",
+     "how": "smoother, darker with prints"
+    },
+    {
+     "what": "scratches",
+     "where": "lowest 600 and round the locks",
+     "how": "fine bright lines in all directions"
+    },
+    {
+     "what": "brown corners",
+     "where": "welded corners and floor ends",
+     "how": "thin rust film 10 to 40 wide"
+    },
+    {
+     "what": "run marks",
+     "where": "below level bars",
+     "how": "thin pale streaks from cleaning"
+    },
+    {
+     "what": "zinc spangle",
+     "where": "all faces",
+     "how": "soft grey crystal pattern 10 to 30 across, as the speckled original texture"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m, brushed direction along the bar; second UV set for grime as in genGrdGrime01"
+  },
+  {
+   "name": "Streaky blue glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "SurfaceImperfections008",
+    "Fingerprints002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    33,
+    46,
+    62
+   ],
+   "roughness": [
+    0.03,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "dust veil",
+     "where": "top face",
+     "how": "grey film with hand wipes at the clips"
+    },
+    {
+     "what": "dead insects",
+     "where": "near the bars",
+     "how": "dark dots 3 to 10 seen from below"
+    },
+    {
+     "what": "drip rings",
+     "where": "below a leaking beam",
+     "how": "pale rings 30 to 90"
+    }
+   ],
+   "uv": "512 px per m, every pane takes its own part of a 4096 dirt sheet; glass 6 thick with green-black edge where an edge is free"
+  },
+  {
+   "name": "Zinc plated steel",
+   "scan": [
+    "Metal049B",
+    "Metal041A",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    133,
+    130,
+    122
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dull bloom",
+     "where": "flat faces",
+     "how": "chalky grey film"
+    },
+    {
+     "what": "brown rust",
+     "where": "slots and edges",
+     "how": "orange-brown points"
+    },
+    {
+     "what": "driver marks",
+     "where": "slots",
+     "how": "bright burrs"
+    }
+   ],
+   "uv": "one 512 sheet for all small steel parts, 2048 px per m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dull galvanized steel",
+   "Streaky blue glass"
+  ],
+  "labels and print": {
+   "absent": "no words on it"
+  },
+  "seams and panel gaps": [
+   "glass-angles",
+   "panes"
+  ],
+  "vents and grilles": {
+   "absent": "open canopy"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": {
+   "absent": "it hangs on rods"
+  },
+  "cables and strain relief": {
+   "absent": "no cable in the original"
+  },
+  "welds": [
+   "outer-tubes",
+   "cross-bars",
+   "lugs"
+  ],
+  "screens and lights": {
+   "absent": "the canopy has no lamp of its own; it only lets light through"
+  },
+  "back": [
+   "panes",
+   "lugs"
+  ],
+  "underside": [
+   "outer-tubes",
+   "panes"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1900,
+   "keeps": "tubes with radius, angles, lugs, rods 12 sided with fork"
+  },
+  {
+   "triangles": 760,
+   "keeps": "tubes with bevel, rods 8 sided"
+  },
+  {
+   "triangles": 240,
+   "keeps": "plain tubes, rods 4 sided"
+  },
+  {
+   "triangles": 70,
+   "keeps": "one flat frame with alpha texture and six lines"
+  }
+ ],
+ "steps": [
+  "Place frame outline, cross bars and rod axes from the original coordinates.",
+  "Build mitred outer tubes with small radii and the three cross bars at their uneven spacing.",
+  "Add angles and tape, then the four panes with a slight sag of 2 in the middle.",
+  "Add lugs, forks and rods up to the ceiling; keep the tube cover only on the lowest 900.",
+  "Texture zinc with ground weld marks, glass with dust on its top face.",
+  "Second frame A341 uses the same mesh with other dust offsets."
+ ],
+ "proof": [
+  "From the seats below: four fields and shining dust.",
+  "Corner from below with weld and tape.",
+  "Lug, fork and pin close.",
+  "From the mezzanine level: top face with dust.",
+  "Same view as the original picture of the frame."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Rod thickness",
+   "chosen": "48 cover below, 22 above",
+   "why": "the 53 by 61 square bars of the original read as thin lines; a plain rod that thick would look like a post"
+  }
+ ],
+ "open": [],
+ "repeats": "two frames, one model",
+ "max_distance_to_old_surface_mm": 5,
+ "openings": [],
+ "photo_sources": {
+  "g10-ph-ceiling": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_sprinkler_victaulic_couplings.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-end": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-panes": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:07-06-21-tallinn-by-RalfR-150.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-frame": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Smith-richmond001.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-corner": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-curb": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Coulton_Skylight_NOLA.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-wired": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Lucarne_de_toit.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-dome": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-03-14_Sky_view_through_the_dome_in_Woodruff_Park.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-df-corner": {
+   "object": "door frames",
+   "source": "https://steeldoor.org/wp-content/uploads/2020/02/SDI_111.pdf (page 6)",
+   "license": "unstated, reference use only"
+  },
+  "g37-cw-sect": {
+   "object": "glass wall",
+   "source": "https://www.kawneer.com/kawneer_files/shared%20files/97911-Arch_Manual/ADMD050EN.pdf (page 11)",
+   "license": "unstated, reference use only"
+  },
+  "g25-po-flange": {
+   "object": "dance pole stage",
+   "source": "https://sweets.construction.com/Manufacturer/KegWorks-NST154579/products/5--Heavy-Duty-Floor---Ceiling-Flange---Polished-Brass---2--OD-NST762009-P",
+   "license": "unstated, reference use only"
+  },
+  "g19-an-bradley": {
+   "object": "concrete cell block wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Wall_tie,_T_%5E_W_BRADLEY_NEWARK_-_geograph.org.uk_-_3118073.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

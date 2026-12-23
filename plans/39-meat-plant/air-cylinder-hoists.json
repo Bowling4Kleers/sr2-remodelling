@@ -1,0 +1,576 @@
+{
+ "object": "Long dark cylinders with thin rods hung in sets of six over the machines",
+ "slug": "air-cylinder-hoists",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   2928,
+   3289,
+   2520
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: I08_metal2bla_me [93 90 90] in set six. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it",
+   "dark grey brown round cylinder on top with a long thin rod straight down",
+   "six in two rows of three",
+   "single type 8394 high",
+   "dirty roof grime layer",
+   "flat ends"
+  ],
+  "places": [
+   "World position x, height, z in metres. 6 in sr2_intfamismeatplant: object 533 at -536.5, 28.1, 606.6; object 535 at -535.1, 28.1, 614.5; object 537 at -545.9, 28.1, 608.3; object 539 at -544.5, 28.1, 616.2; object 541 at -554.6, 28.1, 618.0; object 542 at -556.0, 28.1, 610.1. 12 in sr2_intfamismeatplant02: object 54 at -598.4, 16.7, 600.7; object 55 at -598.0, 16.7, 602.8; object 61 at -596.7, 16.7, 602.6; object 62 at -597.1, 16.7, 600.4; object 63 at -595.4, 16.7, 602.4; object 65 at -595.8, 16.7, 600.2; object 112 at -593.8, 16.7, 611.3; object 113 at -593.5, 16.7, 613.5; object 114 at -595.1, 16.7, 611.5; object 115 at -594.7, 16.7, 613.7; object 116 at -596.0, 16.7, 613.9; object 117 at -596.4, 16.7, 611.7. The set of six hangs over the machines of the hall, single ones hang in the process hall."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "single acting air cylinder hoist with long rod",
+  "why": "Pneumatic cylinder photos show end caps, ports, hose fittings, rod nut and gland; the patent of 1988 shows the same body.",
+  "sources": [
+   "round air cylinder: end caps, ports, nut, rod - https://www.flickr.com/photos/197290482@N02/54916307514/",
+   "many upright air cylinders with red tubes - https://www.flickr.com/photos/jeremybrooks/52668679815/",
+   "hydraulic punching machine: ram, bed, tool holders, hose - https://www.flickr.com/photos/202825744@N05/55576516703/",
+   "hydraulic pump box with motor inside a chipped green frame - https://genemco.com/products/hydraulic-tote-dumper-aanf265"
+  ],
+  "period": {
+   "introduced": 1988,
+   "source": "https://patents.google.com/patent/US4736675A/en (US patent, Piston rotation preventing guide rod in cylinder tie rod opening, published 1988)",
+   "note": "Patent page opened, title and dates read there. The abstract describes a cylinder barrel between end caps held by tie rods with a piston rod through one cap."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "six set (2928 x 3289 x 2520)",
+   "mm": [
+    2928,
+    3289,
+    2520
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "single (315 x 8394 x 320)",
+   "mm": [
+    315,
+    8394,
+    320
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "cylinder across",
+   "mm": 315,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "barrel of the six set (320 x 1116 x 316)",
+   "mm": [
+    320,
+    1116,
+    316
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "barrel of the single one (315 x 1790 x 320)",
+   "mm": [
+    315,
+    1790,
+    320
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "rod across",
+   "mm": 105,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "row distance",
+   "mm": 2205,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "cap thickness",
+   "mm": 60,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "port thread across",
+   "mm": 22,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-ac-art",
+   "g39-ac-cyl"
+  ],
+  "back": [
+   "g39-ac-art"
+  ],
+  "side": [
+   "g39-ac-cyl",
+   "g39-hp-geka"
+  ],
+  "top": {
+   "none": "cylinders are shown from the side, the hanging end cannot be seen",
+   "tried": [
+    "used ammonia refrigeration reciprocating compressor package Vilter Frick photos skid motor suction discharge pipes for sale",
+    "genemco.com product galleries for compressors, receivers, evaporators and tanks",
+    "Flickr tags compressor engine",
+    "Flickr tags abandoned machine factory",
+    "Commons search refrigerating compressor"
+   ],
+   "instead": "build a round cap with clevis, pin and bolt circle on a beam plate"
+  },
+  "underside": {
+   "none": "none of the photos shows a hanging rod end from below",
+   "tried": [
+    "used ammonia refrigeration reciprocating compressor package Vilter Frick photos skid motor suction discharge pipes for sale",
+    "genemco.com product galleries for compressors, receivers, evaporators and tanks",
+    "Flickr tags compressor engine",
+    "Flickr tags abandoned machine factory",
+    "Commons search refrigerating compressor"
+   ],
+   "instead": "build a turned rod end with fork, pin and lock nut"
+  }
+ },
+ "parts": [
+  {
+   "id": "barrel",
+   "shape": "Round steel tube with two thicker end caps and four rolled rings.",
+   "size_mm": [
+    320,
+    1116,
+    316
+   ],
+   "joins": "clevis with pin on a beam plate",
+   "photos": [
+    "g39-ac-cyl",
+    "g39-hp-geka"
+   ],
+   "material": "Dark grimy cylinder paint",
+   "details": [
+    "cap gap 1",
+    "drain screw",
+    "oil edge"
+   ]
+  },
+  {
+   "id": "caps",
+   "shape": "Turned end caps with bolt circle and ports. Eight blind holes hold the bolts, ports sit on one side.",
+   "size_mm": [
+    330,
+    60,
+    330
+   ],
+   "joins": "eight bolts",
+   "photos": [
+    "g39-ac-cyl"
+   ],
+   "material": "Dark grimy cylinder paint",
+   "details": [
+    "port fittings",
+    "stamped number",
+    "chamfer of 5 round both faces and a flat for the wrench"
+   ]
+  },
+  {
+   "id": "rod",
+   "shape": "Straight turned steel rod with a chamfered lower end, bright in the upper 300, dark below.",
+   "size_mm": [
+    105,
+    2200,
+    105
+   ],
+   "joins": "through the gland in the lower cap",
+   "photos": [
+    "g39-ac-cyl",
+    "g39-hp-geka"
+   ],
+   "material": "Greasy rod steel",
+   "details": [
+    "wiper ring",
+    "scratches",
+    "grease collar"
+   ]
+  },
+  {
+   "id": "rod-end",
+   "shape": "Fork with pin, cotter and lock nut, open end hangs free or holds a chain hook.",
+   "size_mm": [
+    120,
+    220,
+    120
+   ],
+   "joins": "threaded on the rod",
+   "photos": [
+    "g39-ac-cyl",
+    "g39-hp-geka"
+   ],
+   "material": "Greasy rod steel",
+   "details": [
+    "cotter ends",
+    "bright pin"
+   ]
+  },
+  {
+   "id": "top-mount",
+   "shape": "Beam plate with two lugs and pin that carries the cylinder. Plate 25 thick with rounded corners, lugs 20 thick with a pin of 40.",
+   "size_mm": [
+    300,
+    160,
+    300
+   ],
+   "joins": "four bolts at the roof beam",
+   "photos": [
+    "g39-rl-scale",
+    "g39-ac-art"
+   ],
+   "material": "Dark grimy cylinder paint",
+   "details": [
+    "bolt heads",
+    "rust line",
+    "the lugs are cut from 20 plate and welded upright"
+   ]
+  },
+  {
+   "id": "hoses",
+   "shape": "Two black air hoses 19 across per cylinder to a steel air line along the beam.",
+   "size_mm": [
+    19,
+    1800,
+    19
+   ],
+   "joins": "screwed fittings at port and line",
+   "photos": [
+    "g39-ac-art",
+    "g39-hp-dumppump"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "soft loop",
+    "clamps",
+    "dust on the upper side and two cable ties to the beam"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cap-bolt",
+   "type": "hex bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    17,
+    10,
+    17
+   ],
+   "count": 16,
+   "where": "both caps",
+   "photos": [
+    "g39-ac-cyl"
+   ]
+  },
+  {
+   "id": "beam-bolt",
+   "type": "hex bolt and nut",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    24,
+    20,
+    24
+   ],
+   "count": 4,
+   "where": "top mount",
+   "photos": [
+    "g39-rl-scale"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "rod",
+   "travel": "runs out up to 900 in reality, stands as in the original",
+   "gap_mm": "0.3"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dark grimy cylinder paint",
+   "scan": [
+    "PaintedMetal010",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.365,
+    0.353,
+    0.353
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "soot and grime",
+     "where": "upper half from the roof",
+     "how": "black-grey soft shading 20 to 200 wide"
+    },
+    {
+     "what": "oil weeping",
+     "where": "gland",
+     "how": "dark wet looking stain spreading down 20 to 200"
+    },
+    {
+     "what": "rust",
+     "where": "cap edges",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "caps",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    },
+    {
+     "what": "grey dust",
+     "where": "tops",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Greasy rod steel",
+   "scan": [
+    "Metal009",
+    "Scratches003",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.376,
+    0.369,
+    0.361
+   ],
+   "roughness": [
+    0.2,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "old grease",
+     "where": "upper third",
+     "how": "brown-black smooth film that catches dust, soft edge"
+    },
+    {
+     "what": "scratches",
+     "where": "up and down",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "rust",
+     "where": "lower half",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.055,
+    0.055,
+    0.057
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey floor dust",
+     "where": "lower half",
+     "how": "fine grey film with rubbed tracks"
+    },
+    {
+     "what": "flattened edge",
+     "where": "floor contact ring",
+     "how": "smoother, 1 to 3 wide"
+    },
+    {
+     "what": "dry pale bloom",
+     "where": "sides",
+     "how": "slightly paler clouds"
+    }
+   ],
+   "uv": "Along the length on a shared strip at 10.24 px per cm"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark grimy cylinder paint",
+   "Greasy rod steel",
+   "Black rubber",
+   "Dull zinc hardware"
+  ],
+  "labels and print": {
+   "absent": "no words on the original"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "barrel",
+   "caps"
+  ],
+  "vents and grilles": {
+   "absent": "closed cylinder"
+  },
+  "hinges and latches": [
+   "top-mount",
+   "rod-end"
+  ],
+  "feet and casters": {
+   "absent": "hangs from the roof beam"
+  },
+  "cables and strain relief": [
+   "hoses"
+  ],
+  "welds": [
+   "top-mount"
+  ],
+  "back": [
+   "barrel"
+  ],
+  "underside": [
+   "rod-end"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1900,
+   "keeps": "barrel 24 sides, caps with bolts, fork, hoses 8 sides"
+  },
+  {
+   "triangles": 800,
+   "keeps": "14 sides, bolts in the texture"
+  },
+  {
+   "triangles": 240,
+   "keeps": "barrel and rod 8 sides"
+  },
+  {
+   "triangles": 48,
+   "keeps": "two sticks, 4 sides"
+  }
+ ],
+ "steps": [
+  "Turn barrel, caps and rod as true circles on the original axes",
+  "Build top mount, pin, fork and fittings",
+  "Lay hoses to one shared air line on the beam",
+  "Paint soot from the roof, oil at the gland and grease on the rod",
+  "Make the long single type from the same parts",
+  "Check that rods stay free of belts and people height"
+ ],
+ "proof": [
+  "Set of six beside the original",
+  "Cap with ports and hose close",
+  "Rod end with fork",
+  "Single long type in the process hall",
+  "View from below to the beam",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Are these really air cylinders?",
+   "chosen": "My reading, the original gives no name",
+   "why": "The list calls them IntObj; thick body above and thin rod below fit a hanging air cylinder best."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-ac-art": {
+   "object": "air cylinder hoists",
+   "source": "https://www.flickr.com/photos/jeremybrooks/52668679815/",
+   "license": "unstated, reference use only"
+  },
+  "g39-ac-cyl": {
+   "object": "air cylinder hoists",
+   "source": "https://www.flickr.com/photos/197290482@N02/54916307514/",
+   "license": "unstated, reference use only"
+  },
+  "g39-hp-geka": {
+   "object": "blue hydraulic press",
+   "source": "https://www.flickr.com/photos/202825744@N05/55576516703/",
+   "license": "unstated, reference use only"
+  },
+  "g39-rl-scale": {
+   "object": "green overhead rail",
+   "source": "https://waltons.com/categories/trollies-rails",
+   "license": "unstated, reference use only"
+  },
+  "g39-hp-dumppump": {
+   "object": "blue hydraulic press",
+   "source": "https://genemco.com/products/hydraulic-tote-dumper-aanf265",
+   "license": "unstated, reference use only"
+  }
+ }
+}

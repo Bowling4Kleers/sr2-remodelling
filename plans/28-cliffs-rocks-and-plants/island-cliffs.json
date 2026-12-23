@@ -1,0 +1,845 @@
+{
+ "original": {
+  "size_mm": [
+   29000,
+   38400,
+   46000
+  ],
+  "features": [
+   "the outline, height and place of each of the 96 pieces: towers, spurs, bays and undercut heads",
+   "dark grey upper rock over a pale wavy layered zone about 3 to 5 m above the water, then a brown grey lower zone",
+   "pale gravel at the foot under water and on the flat tops, few grass edges",
+   "steep faces with leaning spurs that hang over at the top (tower PI140_02cliffs01a01)",
+   "four tints of the dark rock and three of the pale beds and gravel, from (.28,.29,.29) to (.47,.45,.43)"
+  ],
+  "places": [
+   "all round the prison island, areas sr2_chunk140 and sr2_chunk151, 96 pieces counted once, 72,964 square meters of surface, y from -17.1 to 33.0 m, water at y -6.0",
+   "PI151_12cliffs 66, PI140_6cliffs 14, PI140_02cliffs 13, PI140_12cliffs 3",
+   "the size above is the tower PI140_02cliffs01a01 (x, z, y); 17 far copies of the same cliffs in the neighbor area are not placed again"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the game mesh has 67,089 triangles for the whole coast, so faces are flat planes 2 to 6 m wide",
+   "one rock texture is stretched and repeats, bed lines do not run through from piece to piece",
+   "no cracks, ledges, fallen blocks, algae edge or lichen in the shape"
+  ],
+  "keep": [
+   "every outline, height, place and tint",
+   "the order of the zones: dark rock, pale beds, brown foot, gravel"
+  ]
+ },
+ "counterpart": {
+  "variant": "Layered grey Silurian dolostone of the Niagara Escarpment, as on the Bruce Peninsula shore of Georgian Bay, Ontario",
+  "why": "The original shows level pale beds under a dark massive cap, a stepped foot in clear cold lake water and grey gravel; this shore has the same dark weathered cap, thin pale beds, undercut foot and cedars.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niagara_Escarpment (read: dolostone cap over weaker shale, undercut into a cliff; Bruce Peninsula, Manitoulin, Door Peninsula)",
+   "https://planetearth.utsc.utoronto.ca/georgianbay/mod7.html (read: dolostone caprock, broken blocks at the cliff base, old white cedars rooted in the cracks)",
+   "https://parks.canada.ca/pn-np/on/bruce/nature (read: dolomite bedrock, old cedars on the cliff faces)",
+   "https://planetearth.utsc.utoronto.ca/georgianbay/news/Nottawasaga_2021_10_10.html (read: layers under 1 cm, jointed and broken dolostone blocks)",
+   "https://en.wikipedia.org/wiki/Verrucaria_nigrescens (read: dark brown to black crust 0.1 to 0.5 mm thick on limestone and dolostone)",
+   "https://en.wikipedia.org/wiki/Cladophora (read: branching green thread algae in lakes with hard alkaline water)",
+   "https://commons.wikimedia.org/wiki/File:Escarpment_at_Bruce_Peninsula.JPG (photo)",
+   "https://www.inaturalist.org/observations/260187209 (photo)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://en.wikipedia.org/wiki/Niagara_Escarpment (read: dolostone cap over weaker shale, undercut into a cliff; Bruce Peninsula, Manitoulin, Door Peninsula)",
+   "note": "Natural bedrock and loose stone. It was formed long before any building and has no maker or year."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "tower PI140_02cliffs01a01 width x depth x height",
+   "mm": [
+    29000,
+    38400,
+    46000
+   ],
+   "from": "measured on the SR2 mesh, zero is its lowest point at y -16.67 m, 10.7 m under the water"
+  },
+  {
+   "what": "PI140_6cliffs07",
+   "mm": [
+    30400,
+    25800,
+    44000
+   ],
+   "from": "measured on the SR2 mesh"
+  },
+  {
+   "what": "PI151_12cliffs07b",
+   "mm": [
+    18900,
+    37300,
+    31400
+   ],
+   "from": "measured on the SR2 mesh"
+  },
+  {
+   "what": "PI140_12cliffs13",
+   "mm": [
+    30300,
+    22400,
+    43400
+   ],
+   "from": "measured on the SR2 mesh"
+  },
+  {
+   "what": "PI140_02cliffs04",
+   "mm": [
+    23700,
+    28600,
+    44800
+   ],
+   "from": "measured on the SR2 mesh"
+  },
+  {
+   "what": "thick bed height",
+   "mm": [
+    300,
+    700
+   ],
+   "from": "estimate from g28-cliff-head, taking the standing person as 1.75 m"
+  },
+  {
+   "what": "thin bed height",
+   "mm": [
+    30,
+    150
+   ],
+   "from": "estimate from g28-cliff-head and g28-rock-gull; the Nottawasaga page gives layers under 10 mm inside the beds"
+  },
+  {
+   "what": "ledge depth",
+   "mm": [
+    100,
+    600
+   ],
+   "from": "estimate from g28-cliff-head"
+  },
+  {
+   "what": "distance between upright cracks",
+   "mm": [
+    800,
+    4000
+   ],
+   "from": "estimate from g28-cliff-joint and g28-cliff-blocks"
+  },
+  {
+   "what": "largest move of the new surface outward / inward",
+   "mm": [
+    150,
+    300
+   ],
+   "from": "chosen limit against the SR2 surface"
+  },
+  {
+   "what": "largest move of walkable tops",
+   "mm": 30,
+   "from": "chosen so players and buildings keep their footing"
+  },
+  {
+   "what": "wet zone above the water",
+   "mm": 600,
+   "from": "estimate from g28-cliff-shelf"
+  }
+ ],
+ "views": {
+  "front": [
+   "g28-cliff-face",
+   "g28-cliff-head",
+   "g28-cliff-winter",
+   "g28-cliff-caves"
+  ],
+  "back": [
+   "g28-cliff-back",
+   "g28-cliff-above"
+  ],
+  "side": [
+   "g28-cliff-edge",
+   "g28-cliff-beds",
+   "g28-cliff-steps",
+   "g28-cliff-wall"
+  ],
+  "top": [
+   "g28-cliff-top",
+   "g28-cliff-pave",
+   "g28-cliff-above",
+   "g28-cliff-sub"
+  ],
+  "underside": [
+   "g28-cliff-roof",
+   "g28-cliff-cave"
+  ]
+ },
+ "parts": [
+  {
+   "id": "cap",
+   "shape": "Upper rock of the face, 5 to 20 m high: thick beds 300 to 700 mm with blocky fronts, cut by upright cracks into blocks. Built by cutting the old surface at one shared list of world heights and pushing each bed in or out.",
+   "size_mm": [
+    29000,
+    38400,
+    18000
+   ],
+   "joins": "sits on the pale beds, the joint is a shadow gap 20 to 120 mm deep",
+   "photos": [
+    "g28-cliff-head",
+    "g28-cliff-face",
+    "g28-cliff-blocks",
+    "g28-cliff-joint",
+    "g28-cliff-lichen"
+   ],
+   "material": "DarkDolostone",
+   "details": [
+    "bed fronts differ by 40 to 250 mm",
+    "block corners rounded 20 to 80 mm",
+    "every tenth block is missing and leaves a pale niche"
+   ]
+  },
+  {
+   "id": "pale-beds",
+   "shape": "Wavy zone of thin pale layers about 2 to 3 m high that runs round the island at one height; each layer stands out or falls back like stacked boards.",
+   "size_mm": [
+    29000,
+    38400,
+    2500
+   ],
+   "joins": "between the cap and the brown foot, follows the original pale band",
+   "photos": [
+    "g28-cliff-beds",
+    "g28-cliff-shelf",
+    "g28-cliff-steps",
+    "g28-cliff-winter"
+   ],
+   "material": "PaleBeds",
+   "details": [
+    "layers 30 to 150 mm high",
+    "broken board ends with sharp corners",
+    "wave of 0.4 m in height every 9 to 14 m"
+   ]
+  },
+  {
+   "id": "foot",
+   "shape": "Lower rock from the pale beds into the water: rounded, stepped, with a flat shelf in some bays, brown grey and dark when wet.",
+   "size_mm": [
+    29000,
+    38400,
+    11000
+   ],
+   "joins": "grows out of the lake bed gravel, reaches y -17 m",
+   "photos": [
+    "g28-cliff-head",
+    "g28-cliff-shelf",
+    "g28-cliff-sub",
+    "g28-cliff-back"
+   ],
+   "material": "WaterLineRock",
+   "details": [
+    "wave notch up to 300 mm deep at y -6.2 to -5.4",
+    "steps 150 to 400 mm high",
+    "edges rounded 50 to 200 mm"
+   ]
+  },
+  {
+   "id": "cracks",
+   "shape": "Upright cracks that split the beds into blocks, straight for 2 to 8 m and then shifted to the side at a bed joint. Real gaps in near detail, painted depth farther away.",
+   "size_mm": [
+    60,
+    400,
+    8000
+   ],
+   "joins": "cut into cap and pale beds, stop at the foot",
+   "photos": [
+    "g28-cliff-joint",
+    "g28-cliff-blocks",
+    "g28-cliff-pave"
+   ],
+   "material": "DarkDolostone",
+   "details": [
+    "gap 10 to 60 mm wide, 100 to 400 mm deep",
+    "white or rusty faces inside",
+    "two directions about 80 degrees apart"
+   ]
+  },
+  {
+   "id": "overhang-undersides",
+   "shape": "Lower faces of the leaning spurs and of the undercut beds: broken flat ceilings in steps, darker and damp, without gravel or lichen.",
+   "size_mm": [
+    12000,
+    6000,
+    1500
+   ],
+   "joins": "join the cap at a sharp broken edge",
+   "photos": [
+    "g28-cliff-roof",
+    "g28-cliff-cave",
+    "g28-cliff-caves",
+    "g28-cliff-beds"
+   ],
+   "material": "DarkDolostone",
+   "details": [
+    "stepped ceilings, each step one bed thick",
+    "green brown film near drips",
+    "pale break marks where slabs fell"
+   ]
+  },
+  {
+   "id": "top-edge",
+   "shape": "The lip and flat top: smooth worn rock with open cracks, a crumbling edge and gravel and thin soil behind it.",
+   "size_mm": [
+    29000,
+    6000,
+    300
+   ],
+   "joins": "meets the ground sheets of group 29 at the original line",
+   "photos": [
+    "g28-cliff-top",
+    "g28-cliff-pave",
+    "g28-cliff-above",
+    "g28-cliff-edge"
+   ],
+   "material": "CliffGravel",
+   "details": [
+    "lip worn round 50 to 150 mm",
+    "loose slabs 0.2 to 0.6 m on the edge",
+    "cracks filled with soil"
+   ]
+  },
+  {
+   "id": "foot-gravel",
+   "shape": "Pale gravel and stones on the lake bed against the foot, with 30 to 60 single fallen blocks round each cliff where the original shows gravel.",
+   "size_mm": [
+    29000,
+    5000,
+    800
+   ],
+   "joins": "lies against the foot below y -8 m, blocks sink one fifth into it",
+   "photos": [
+    "g28-cliff-sub",
+    "g28-cliff-face",
+    "g28-cliff-above"
+   ],
+   "material": "CliffGravel",
+   "details": [
+    "flat angular stones 50 to 300 mm",
+    "blocks 0.5 to 1.5 m",
+    "brown film deeper than 2 m"
+   ]
+  },
+  {
+   "id": "ledge-plants",
+   "shape": "Small moss cushions, dry grass tufts and crack plants on ledges, only where the original paints grass or on ledges deeper than 200 mm; no new trees, because SR2 has none on the faces.",
+   "size_mm": [
+    400,
+    300,
+    150
+   ],
+   "joins": "sit in cracks and on the back of ledges with soil",
+   "photos": [
+    "g28-cliff-moss",
+    "g28-cliff-pave",
+    "g28-cliff-edge"
+   ],
+   "material": "LedgeGrowth",
+   "details": [
+    "cushions 40 to 300 mm",
+    "tufts of 8 to 20 blades",
+    "soil crumbs below"
+   ]
+  },
+  {
+   "id": "bird-marks",
+   "shape": "White runs and splashes below sitting ledges and on the highest heads, as flat decals that follow the rock.",
+   "size_mm": [
+    600,
+    1500,
+    1
+   ],
+   "joins": "laid 1 mm above the rock surface",
+   "photos": [
+    "g28-guano-face",
+    "g28-guano-ledge",
+    "g28-cliff-orange"
+   ],
+   "material": "BirdDroppings",
+   "details": [
+    "starts at a ledge edge and splits round bumps",
+    "thicker crust on the sitting place",
+    "about 40 places round the island"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "ledge-plants",
+   "travel": "grass tips 5 to 25 mm in wind; moss stands still",
+   "gap_mm": "none"
+  }
+ ],
+ "materials": [
+  {
+   "name": "DarkDolostone",
+   "scan": [
+    "Rock051",
+    "Rock028",
+    "Rock044"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.28,
+    0.29,
+    0.29
+   ],
+   "roughness": [
+    0.62,
+    0.92
+   ],
+   "uv": "World scale box mapping along three axes in local meters, so neighbors line up. Two scans at different sizes (3.1 m and 7.7 m per repeat) are mixed by a slow noise 11 m wide, plus one baked 2048 px mask sheet per object for beds, cracks, moss, water marks and droppings.",
+   "wear": [
+    {
+     "what": "black crust lichen",
+     "where": "sunny upper faces and block tops",
+     "how": "sharp edged black film patches 0.1 to 1.5 m wide, almost no height, as in g28-cliff-black"
+    },
+    {
+     "what": "orange lichen",
+     "where": "ledges and top blocks where birds sit",
+     "how": "rings 20 to 150 mm wide, open in the middle, as in g28-cliff-orange"
+    },
+    {
+     "what": "rust runs",
+     "where": "below cracks and bed joints",
+     "how": "brown orange streaks 0.3 to 2 m long that fade downward"
+    },
+    {
+     "what": "rain pits",
+     "where": "upward faces",
+     "how": "round pits 5 to 40 mm wide in groups"
+    },
+    {
+     "what": "fresh breaks",
+     "where": "edges and below overhangs, about one block in twenty",
+     "how": "pale grey tan faces with sharp edges and no lichen"
+    }
+   ],
+   "scan_use": "Rock051 for thick beds, Rock028 for jointed faces, Rock044 only as the second mix so no pattern repeats"
+  },
+  {
+   "name": "PaleBeds",
+   "scan": [
+    "Rock063",
+    "Rock022",
+    "Rock045"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.39,
+    0.39,
+    0.38
+   ],
+   "roughness": [
+    0.66,
+    0.93
+   ],
+   "uv": "The same world mapping as the dark rock, but the bed lines of the scan are turned level and stretched only along the face; the pale zone is painted by the mask between y -3.0 and y -1.0 with a wavy edge of 0.4 m.",
+   "wear": [
+    {
+     "what": "thin shadow lines",
+     "where": "every bed joint",
+     "how": "dark lines 5 to 30 mm deep, broken at the cracks"
+    },
+    {
+     "what": "tan zones",
+     "where": "one third of the pale zone",
+     "how": "warm tint (.47,.45,.43) in lens shapes 3 to 9 m long"
+    },
+    {
+     "what": "wash marks",
+     "where": "lower half of the zone",
+     "how": "smooth pale faces with rounded edges from waves"
+    },
+    {
+     "what": "green film",
+     "where": "shaded wet joints",
+     "how": "thin grey green film in the lower 20 mm of each joint"
+    }
+   ],
+   "scan_use": "Rock063 and Rock022 give the thin level beds, Rock045 gives the uneven broken fronts"
+  },
+  {
+   "name": "WaterLineRock",
+   "scan": [
+    "Rock058",
+    "Rock035",
+    "low_tide_rocks"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.2,
+    0.19,
+    0.16
+   ],
+   "roughness": [
+    0.12,
+    0.55
+   ],
+   "uv": "World mapping as above; the mask is driven by height: water stands at y -6.0, the dark wet zone reaches 0.6 m above and all rock below it.",
+   "wear": [
+    {
+     "what": "green thread algae",
+     "where": "from 0.1 m above to 1.5 m below the water",
+     "how": "hair 20 to 150 mm long on cards and as a green normal map deeper down, as in g28-rock-weed"
+    },
+    {
+     "what": "brown film",
+     "where": "from 1 m to 8 m below the water",
+     "how": "matt olive brown film that hides the bed lines"
+    },
+    {
+     "what": "dry line",
+     "where": "0.6 to 0.9 m above the water",
+     "how": "pale chalky edge 50 to 200 mm wide, broken by splash marks"
+    }
+   ],
+   "scan_use": "Rock058 and Rock035 are wet looking dark rock; low_tide_rocks gives the algae edge"
+  },
+  {
+   "name": "CliffGravel",
+   "scan": [
+    "Gravel043",
+    "river_small_rocks",
+    "Rocks023"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.39,
+    0.39
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "uv": "World mapping seen from above, 2.2 m and 5.3 m repeats mixed by noise; loose stones of real mesh hide the edge to the rock.",
+   "wear": [
+    {
+     "what": "dirt between stones",
+     "where": "flat tops and ledges",
+     "how": "grey brown fill (.30,.28,.24) in the low spots"
+    },
+    {
+     "what": "pale dust",
+     "where": "dry upper gravel",
+     "how": "light film on upward faces"
+    },
+    {
+     "what": "dark wet stones",
+     "where": "under and near the water",
+     "how": "darker by half and shinier up to 0.4 m above the water"
+    }
+   ],
+   "scan_use": "Gravel043 for tops and the foot, river_small_rocks under water, Rocks023 for bigger stones"
+  },
+  {
+   "name": "LedgeGrowth",
+   "scan": [
+    "Moss002",
+    "Moss003",
+    "Ground037",
+    "withered_grass"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.34,
+    0.32,
+    0.23
+   ],
+   "roughness": [
+    0.85,
+    1
+   ],
+   "uv": "Cushions and tuft cards share one 1024 px sheet at 1.5 px per mm; the ledge film uses the baked mask.",
+   "wear": [
+    {
+     "what": "dry tips",
+     "where": "cushions on sunny ledges",
+     "how": "yellow brown edges"
+    },
+    {
+     "what": "soil and needles",
+     "where": "behind cushions and in cracks",
+     "how": "dark brown crumbs 5 to 20 mm deep"
+    },
+    {
+     "what": "torn cushions",
+     "where": "below water runs",
+     "how": "missing pieces with bare rock and a dirt rim"
+    }
+   ],
+   "scan_use": "Moss002 and Moss003 for cushions, Ground037 for the grass and soil of the tops, withered_grass for dry blades"
+  },
+  {
+   "name": "BirdDroppings",
+   "scan": [
+    "Plaster001"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.8,
+    0.79,
+    0.74
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "uv": "Decal sheet of 24 different splashes and runs, 1024 px, 1 px per mm; no splash is used twice within 6 m.",
+   "wear": [
+    {
+     "what": "rain washed runs",
+     "where": "below sitting ledges",
+     "how": "thin streaks 0.2 to 1.5 m long that fade"
+    },
+    {
+     "what": "old grey layer",
+     "where": "tops used for years",
+     "how": "flat grey white crust with cracks"
+    },
+    {
+     "what": "fresh splash",
+     "where": "a few edges",
+     "how": "white center with a dark spot"
+    }
+   ],
+   "scan_use": "only the fine crust grain of the scan is used, the shapes come from the photos g28-guano-face and g28-guano-splat"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "DarkDolostone",
+   "WaterLineRock"
+  ],
+  "labels and print": {
+   "absent": "natural rock, nothing written or printed on it"
+  },
+  "seams and panel gaps": [
+   "cracks",
+   "pale-beds"
+  ],
+  "vents and grilles": {
+   "absent": "solid natural rock without grilles"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens on natural rock"
+  },
+  "feet and casters": {
+   "absent": "the rock grows out of or lies on the ground"
+  },
+  "cables and strain relief": {
+   "absent": "nothing electrical on the rock"
+  },
+  "welds": {
+   "absent": "no metal in the rock"
+  },
+  "screens and lights": {
+   "absent": "nothing lit on the rock"
+  },
+  "back": [
+   "foot",
+   "cap",
+   "top-edge"
+  ],
+  "underside": [
+   "overhang-undersides"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 24000,
+   "keeps": "the tower, seen closer than 45 m: real beds, cracks, broken corners and loose slabs"
+  },
+  {
+   "triangles": 8000,
+   "keeps": "45 to 110 m: bed steps deeper than 120 mm and the outline"
+  },
+  {
+   "triangles": 2400,
+   "keeps": "110 to 260 m: outline and spurs within 150 mm, beds in the normal map"
+  },
+  {
+   "triangles": 600,
+   "keeps": "farther than 260 m: outline only, one baked 1024 px sheet for four neighbor cliffs"
+  }
+ ],
+ "steps": [
+  "Copy all 96 SR2 cliff meshes into one scene at their game places and join touching edges, so the surface has no open seams between neighbors.",
+  "Make one list of 60 world heights for the bed joints from y -8 to y 33, with a slow wave, so beds run through from cliff to cliff.",
+  "Remesh each cliff to about 250 mm faces and push beds, blocks and cracks in or out along the outward direction, never more than 150 mm out or 300 mm in.",
+  "Flatten the change to 30 mm on every walkable top and to zero where a cliff touches a building, dock, pipe or ground sheet.",
+  "Cut real cracks and missing blocks by hand on the 20 cliffs that players pass closest: west cliff, south tip, yard bay and dock.",
+  "Bake beds, cracks, hollows and edge wear from the fine mesh into one mask and one normal sheet for each cliff, then reduce to the four detail levels.",
+  "Lay the scans in world size, turn bed lines level, and mix dark rock, pale beds, wet foot and gravel by height, slope and mask.",
+  "Give each cliff its SR2 tint from the layers picture as a slow color change, not one flat color for a whole piece.",
+  "Place algae cards at the water line, moss and tufts on ledges, fallen blocks at the foot and bird marks below ledges.",
+  "Keep the SR2 meshes as the invisible collision shape and check that the new surface stays inside the limits with a distance map."
+ ],
+ "proof": [
+  "front view of the west cliff next to the same view of the original",
+  "distance map old to new surface with 150 and 300 mm marked",
+  "boat height view along the water line with wet zone and algae",
+  "top view of three heads with buildings in place, no gaps",
+  "view from below into the leaning top of PI140_02cliffs01a01",
+  "whole island from 400 m to show there is no repeat pattern",
+  "turning view through all four detail levels at their switch distance"
+ ],
+ "reuse": [
+  "the bed height list, rock scans and masks are shared with cliff-boulders and sea-stack",
+  "loose stones from cliff-boulders and shore-rubble",
+  "grass tufts from cattail-and-grass-tufts in their dry form"
+ ],
+ "cost": "All 96 cliffs, scaled from the tower by surface area (3,058 of 72,964 square meters): about 573,000 triangles if every one stood at level 1, 191,000 at level 2, 57,000 at level 3, 14,000 at level 4. The levels are switched per cliff, so a normal view should stay near 120,000 triangles (estimate). Textures: the shared scans plus 96 mask sheets, 2048 px near and 512 px far.",
+ "decisions": [
+  {
+   "question": "Which real rock?",
+   "chosen": "Grey layered dolostone of the Niagara Escarpment",
+   "why": "pale thin beds under a dark cap above clear lake water are what SR2 paints"
+  },
+  {
+   "question": "Add cedars on the cliff faces as on the real shore?",
+   "chosen": "No trees, only moss, tufts and soil",
+   "why": "SR2 has no trees on the faces and the outline comes first"
+  },
+  {
+   "question": "How far may the surface move?",
+   "chosen": "150 mm out, 300 mm in, 30 mm on tops",
+   "why": "boats, doors, docks and players use the old collision shape"
+  }
+ ],
+ "object": "Island cliffs of layered dolostone (96 pieces)",
+ "slug": "island-cliffs",
+ "file": "none yet",
+ "fasteners": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g28-cliff-face": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Bruce_Peninsula_-_Bruce_Trail_-_Cliff_-_2005.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-head": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Escarpment_at_Bruce_Peninsula.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-winter": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Bruce_Peninsula_National_Park_cliffs1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-caves": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Sea_caves_the_vicinity_of_the_Cave_Point_and_Whitefish_Dunes_parks%2C_Door_County%2C_Wisconsin.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-back": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Rugged_coast_line_at_Cave_Point_County_Park%2C_Door_County%2C_Wisconsin.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-above": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Bruce_Peninsula_National_Park_-_Halfway_Log_Dump_Track.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-edge": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Bruce_Peninsula_National_Park_%E2%80%93_Cliff%E2%80%93_Tobermory_-Ontario.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-beds": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Bruce_Peninsula_National_Park_cliffs.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-steps": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:20150704_-_063_-_Flowerpot_Island%2C_Fathom_Five_National_Marine_Park%2C_Ont._-_Rocky_Shoreline_Bluffs.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-wall": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Cave_Point_shore.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-top": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Bruce_Peninsula_National_Park_-_Halfway_Log_Dump.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-pave": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Beauty_everywhere_-_panoramio.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-sub": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Aquamarine_Water.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-roof": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:20170626_Bruce_Peninsula_Park_Grotto.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-cave": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Bruce_Peninsula_Grotto.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-blocks": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Along_the_Eagle_Trail_at_Peninsula_State_Park_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-joint": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Along_the_Eagle_Trail_at_Peninsula_State_Park_03.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-lichen": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Brady%27s_Rocks.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-shelf": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Bruce_Peninsula_National_Park_-_Halfway_Log_Dump_Beachfront.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-moss": {
+   "object": "island cliffs",
+   "source": "https://www.inaturalist.org/observations/330009534",
+   "license": "unstated, reference use only"
+  },
+  "g28-guano-face": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Gardner_Pinnacles_Guano.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-guano-ledge": {
+   "object": "island cliffs",
+   "source": "https://commons.wikimedia.org/wiki/File:Guano_field_on_Ballestas_-_panoramio.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-cliff-orange": {
+   "object": "island cliffs",
+   "source": "https://www.inaturalist.org/observations/64836694",
+   "license": "unstated, reference use only"
+  }
+ }
+}

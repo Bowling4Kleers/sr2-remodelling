@@ -1,0 +1,638 @@
+{
+ "object": "Grey green steel door with tags and red sticker",
+ "slug": "graffiti-steel-door",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   60,
+   2280,
+   1340
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: TPFA1B_D_gl [94 99 97] in set door. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it",
+   "single door face 1340 x 2280 in worn teal grey",
+   "small red sticker with the white words NO SMOKING at 1.7 m",
+   "purple, black and red marker tags in the middle",
+   "dark dirt at the lower third",
+   "scratches"
+  ],
+  "places": [
+   "World position x, height, z in metres. 2 in sr2_intfamismeatplant: object 143 at -567.5, 6.1, 562.1; object 768 at -556.9, 6.1, 621.8. In the corridor wall to the outside."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "flush hollow steel door with frame",
+  "why": "The graffiti door photo shows paint layers, tags and rust on such a door; hinge, lock and edge details come from old steel doors.",
+  "sources": [
+   "steel door and windows with graffiti and rust on a brick wall - https://www.flickr.com/photos/robert_glod/52779165445/",
+   "yellow wall and doors covered with tags - https://www.flickr.com/photos/138048264@N04/54251580211/",
+   "rust running along raised strip edges and panel corners at a low angle - https://www.1stdibs.com/furniture/building-garden/doors-gates/1920s-heavy-steel-prison-door/id-f_2582342/",
+   "paint flakes lifting at the seam between strip and plate; corner of the window frame - https://www.1stdibs.com/furniture/building-garden/doors-gates/1920s-heavy-steel-prison-door/id-f_2582342/",
+   "scraped paint on a metal door - https://commons.wikimedia.org/wiki/File:Dv%C3%AD%C5%99ka_elektrosk%C5%99%C3%ADn%C4%9B,_v%C3%BDbrus_na_kov.jpg",
+   "black sprayed letters on a grey rendered wall, thin and thick strokes - https://commons.wikimedia.org/wiki/File:Graffiti_in_Vanuatu_Advocating_for_West_Papuan_Liberation.png"
+  ],
+  "period": {
+   "introduced": "by 1985",
+   "source": "https://en.wikipedia.org/wiki/Door (Wikipedia, Door)",
+   "note": "Page opened and the year read there. The page names door standards of 1955 and 1985."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "face (1340 x 2280)",
+   "mm": [
+    1340,
+    2280
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "leaf thickness",
+   "mm": 45,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "frame width",
+   "mm": 60,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "hinge height",
+   "mm": 114,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "sticker (475 x 130)",
+   "mm": [
+    475,
+    130
+   ],
+   "from": "read off the texture picture scaled to the door face"
+  },
+  {
+   "what": "pull handle (300 x 40)",
+   "mm": [
+    300,
+    40
+   ],
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "kick zone height",
+   "mm": 700,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "threshold height",
+   "mm": 12,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-gd-door",
+   "g39-gd-shed"
+  ],
+  "back": {
+   "none": "the rear side of the photographed door cannot be seen",
+   "tried": [
+    "Flickr tags abandoned factory windows",
+    "Flickr tags roof truss factory",
+    "Flickr tags steel stairs industrial",
+    "Flickr tags catwalk factory",
+    "Flickr tags factory corridor",
+    "Flickr tags lockerroom abandoned",
+    "Flickr tags staircase wooden abandoned",
+    "Library of Congress item searches for packing plant interiors"
+   ],
+   "instead": "build the same flat leaf without tags, with push bar plate, screw ends and rust at the lower edge"
+  },
+  "side": [
+   "g4-olddoor-edge",
+   "g4-olddoor-rust"
+  ],
+  "top": {
+   "none": "no photo shows the upper edge of a steel door",
+   "tried": [
+    "Flickr tags abandoned factory windows",
+    "Flickr tags roof truss factory",
+    "Flickr tags steel stairs industrial",
+    "Flickr tags catwalk factory",
+    "Flickr tags factory corridor",
+    "Flickr tags lockerroom abandoned",
+    "Flickr tags staircase wooden abandoned",
+    "Library of Congress item searches for packing plant interiors"
+   ],
+   "instead": "build a sunk channel edge 20 deep with dust and seam welds"
+  },
+  "underside": {
+   "none": "no photo shows the lower edge of a steel door",
+   "tried": [
+    "Flickr tags abandoned factory windows",
+    "Flickr tags roof truss factory",
+    "Flickr tags steel stairs industrial",
+    "Flickr tags catwalk factory",
+    "Flickr tags factory corridor",
+    "Flickr tags lockerroom abandoned",
+    "Flickr tags staircase wooden abandoned",
+    "Library of Congress item searches for packing plant interiors"
+   ],
+   "instead": "build an open channel edge with rust flakes and a rubber strip"
+  }
+ },
+ "parts": [
+  {
+   "id": "leaf",
+   "shape": "Hollow steel leaf with edge seam, light dents and rounded edges of 2.",
+   "size_mm": [
+    1340,
+    2280,
+    45
+   ],
+   "joins": "three hinges and lock bolt",
+   "photos": [
+    "g39-gd-door",
+    "g4-olddoor-edge"
+   ],
+   "material": "Teal grey door paint",
+   "details": [
+    "edge seam",
+    "dents",
+    "thick paint edges"
+   ]
+  },
+  {
+   "id": "frame",
+   "shape": "Pressed steel frame with stop and mitred corners. Face 60 wide, stop 16 proud, edge radius 3.",
+   "size_mm": [
+    1460,
+    2340,
+    120
+   ],
+   "joins": "anchored in the brick with sealing line",
+   "photos": [
+    "g39-gd-door",
+    "g4-olddoor-front"
+   ],
+   "material": "Teal grey door paint",
+   "details": [
+    "scraped lock side",
+    "rust foot",
+    "the stop stands 16 proud and carries a hard rubber strip"
+   ]
+  },
+  {
+   "id": "hinges",
+   "shape": "Three steel butt hinges with five part barrel. Pin with round head on top, plates 3 thick.",
+   "size_mm": [
+    114,
+    114,
+    14
+   ],
+   "joins": "four screws per leaf",
+   "photos": [
+    "g4-jambdiagram",
+    "g39-gd-door"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "painted screws",
+    "oil run",
+    "the pin has a round head on top"
+   ]
+  },
+  {
+   "id": "handle-and-lock",
+   "shape": "Bent pull handle, round lock cylinder and strike with wear ring.",
+   "size_mm": [
+    300,
+    60,
+    40
+   ],
+   "joins": "two bolts through the leaf",
+   "photos": [
+    "g4-olddoor-lock",
+    "g10-pb-scrape"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "scratched ring",
+    "bright grip"
+   ]
+  },
+  {
+   "id": "threshold",
+   "shape": "Low worn steel sill with two screw heads. Front edge bevelled, fine cross grooves on top.",
+   "size_mm": [
+    1340,
+    12,
+    150
+   ],
+   "joins": "screwed in the floor",
+   "photos": [
+    "g4-olddoor-rust"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "shoe polish",
+    "dirt line",
+    "the front edge is bevelled so a cart can roll over"
+   ]
+  },
+  {
+   "id": "sticker-and-tags",
+   "shape": "Flat red sticker and layered marker and spray tags, thin lines with drips.",
+   "size_mm": [
+    1100,
+    900,
+    0
+   ],
+   "joins": "on the paint, flat",
+   "photos": [
+    "g23-gf-script",
+    "g39-gd-shed"
+   ],
+   "material": "Door tags and sticker",
+   "details": [
+    "torn corner",
+    "faded purple",
+    "scratches cut through"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "hinge-screw",
+   "type": "wood type machine screw",
+   "head": "flat",
+   "drive": "cross",
+   "finish": "painted over",
+   "size_mm": [
+    10,
+    3,
+    10
+   ],
+   "count": 24,
+   "where": "hinges",
+   "photos": [
+    "g4-hm-explode"
+   ]
+  },
+  {
+   "id": "sill-screw",
+   "type": "flat head screw",
+   "head": "flat",
+   "drive": "cross",
+   "finish": "worn bright",
+   "size_mm": [
+    11,
+    2,
+    11
+   ],
+   "count": 4,
+   "where": "threshold",
+   "photos": [
+    "g4-olddoor-rust"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "leaf",
+   "travel": "open 100 degrees, closed",
+   "gap_mm": "4"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "sticker",
+   "text": "NO SMOKING in two lines, white letters on red with cut corners",
+   "symbol": "",
+   "source": "game texture TPFA1B_D_gl, words read on the enlarged picture",
+   "size_mm": [
+    475,
+    130
+   ],
+   "place": "1700 over the floor",
+   "sits": "flat sticker",
+   "brand": "none",
+   "brand_file": "",
+   "brand_texture": ""
+  },
+  {
+   "id": "tags",
+   "text": "same marker tags as in the original",
+   "symbol": "",
+   "source": "game door picture",
+   "size_mm": [
+    1100,
+    700
+   ],
+   "place": "middle field",
+   "sits": "flat ink",
+   "brand": "none",
+   "brand_file": "",
+   "brand_texture": ""
+  }
+ ],
+ "materials": [
+  {
+   "name": "Teal grey door paint",
+   "scan": [
+    "PaintedMetal014",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.369,
+    0.388,
+    0.38
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "scuffs",
+     "where": "kick zone",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    },
+    {
+     "what": "rust",
+     "where": "lower edge and seams",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "scratches",
+     "where": "round the lock",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "edges",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    },
+    {
+     "what": "dark dirt line",
+     "where": "lower third",
+     "how": "1 to 8 wide, thickest in the corner"
+    }
+   ],
+   "uv": "One sheet for face, rear and frame at 10.24 px per cm"
+  },
+  {
+   "name": "Door tags and sticker",
+   "scan": [
+    "SurfaceImperfections003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.376,
+    0.235,
+    0.275
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "faded colour",
+     "where": "purple lines",
+     "how": "paler, chalky tone with soft border"
+    },
+    {
+     "what": "scratches",
+     "where": "through the tags",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "tears and frays",
+     "where": "sticker corner",
+     "how": "ragged edge with loose threads 5 to 40 long"
+    }
+   ],
+   "uv": "Tag lines redrawn from the game picture, own cut out layer"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.055,
+    0.055,
+    0.057
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey floor dust",
+     "where": "lower half",
+     "how": "fine grey film with rubbed tracks"
+    },
+    {
+     "what": "flattened edge",
+     "where": "floor contact ring",
+     "how": "smoother, 1 to 3 wide"
+    },
+    {
+     "what": "dry pale bloom",
+     "where": "sides",
+     "how": "slightly paler clouds"
+    }
+   ],
+   "uv": "Along the length on a shared strip at 10.24 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Teal grey door paint",
+   "Door tags and sticker",
+   "Dull zinc hardware",
+   "Black rubber"
+  ],
+  "labels and print": [
+   "sticker-and-tags"
+  ],
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "leaf",
+   "frame"
+  ],
+  "vents and grilles": {
+   "absent": "no grille in this door"
+  },
+  "hinges and latches": [
+   "hinges"
+  ],
+  "feet and casters": [
+   "threshold"
+  ],
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": [
+   "frame"
+  ],
+  "back": [
+   "leaf"
+  ],
+  "underside": [
+   "threshold"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1400,
+   "keeps": "leaf seams, frame stop, hinges, handle, cylinder"
+  },
+  {
+   "triangles": 600,
+   "keeps": "hinges as blocks, handle simple"
+  },
+  {
+   "triangles": 160,
+   "keeps": "leaf and frame"
+  },
+  {
+   "triangles": 24,
+   "keeps": "flat leaf in the wall"
+  }
+ ],
+ "steps": [
+  "Build leaf and frame on the original face size with real wall depth",
+  "Add hinges, handle, lock, sill and rubber strip",
+  "Bake dents and thick paint edges",
+  "Redraw sticker and tags on an own flat layer in the original places",
+  "Paint kick dirt, rust and scratches over the tags",
+  "Check that sticker and tags read the right way round"
+ ],
+ "proof": [
+  "Door beside the original",
+  "Tags and sticker close",
+  "Hinge and edge",
+  "Lock with scratch ring",
+  "Rear side",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Does the original have a frame or handle?",
+   "chosen": "No, only one flat picture",
+   "why": "A door needs frame, hinges and lock, so they are added in plain forms around the same face."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-gd-door": {
+   "object": "graffiti steel door",
+   "source": "https://www.flickr.com/photos/robert_glod/52779165445/",
+   "license": "unstated, reference use only"
+  },
+  "g39-gd-shed": {
+   "object": "graffiti steel door",
+   "source": "https://www.flickr.com/photos/138048264@N04/54251580211/",
+   "license": "unstated, reference use only"
+  },
+  "g4-olddoor-edge": {
+   "object": "metal door",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/1920s-heavy-steel-prison-door/id-f_2582342/",
+   "license": "unstated, reference use only"
+  },
+  "g4-olddoor-rust": {
+   "object": "metal door",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/1920s-heavy-steel-prison-door/id-f_2582342/",
+   "license": "unstated, reference use only"
+  },
+  "g4-olddoor-front": {
+   "object": "metal door",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/1920s-heavy-steel-prison-door/id-f_2582342/",
+   "license": "unstated, reference use only"
+  },
+  "g4-jambdiagram": {
+   "object": "door frame",
+   "source": "https://jdhremodeling.com/learning-center/jamb-explained/",
+   "license": "unstated, reference use only"
+  },
+  "g4-olddoor-lock": {
+   "object": "metal door",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/1920s-heavy-steel-prison-door/id-f_2582342/",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-scrape": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Dv%C3%AD%C5%99ka_elektrosk%C5%99%C3%ADn%C4%9B,_v%C3%BDbrus_na_kov.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g23-gf-script": {
+   "object": "warehouse wall graffiti",
+   "source": "https://commons.wikimedia.org/wiki/File:Graffiti_in_Vanuatu_Advocating_for_West_Papuan_Liberation.png",
+   "license": "unstated, reference use only"
+  },
+  "g4-hm-explode": {
+   "object": "metal door",
+   "source": "https://dunbarton.com/hollow-metal/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

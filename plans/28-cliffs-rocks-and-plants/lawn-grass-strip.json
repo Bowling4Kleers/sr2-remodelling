@@ -1,0 +1,560 @@
+{
+ "original": {
+  "size_mm": [
+   1840,
+   120,
+   160
+  ],
+  "features": [
+   "low fringe 0.16 m high that follows every edge",
+   "dark green blades (.25,.27,.15), some with brown tips",
+   "uneven upper line"
+  ],
+  "places": [
+   "11 strips with 202 cards and 371 m length: PI140_7grassStrip_A03 and A25, PI140_08_grassStrip_A01, A03 and A10, PI140_01grassStrip_A01 and A05, PI151_08_grassStrip_A04, PI151_12grassStrip01 to 03",
+   "they hide the line between lawn or soil and walls, paths and curbs; the size above is one middle card: 1.84 m long"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; one flat card row, a green fence when seen from above",
+   "same picture every meter"
+  ],
+  "keep": [
+   "line and height of each strip",
+   "dark green with brown tips"
+  ]
+ },
+ "counterpart": {
+  "variant": "Kentucky bluegrass, Poa pratensis, uncut edge fringe with some ryegrass",
+  "why": "SR2 shows a short uncut lawn edge with narrow blades along walls and paths; bluegrass is the common mat forming lawn grass of the north and grows longer at edges a mower does not reach.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Poa_pratensis (read: 300 to 700 mm high, leaves up to 200 mm long and 3 to 5 mm wide with boat shaped tips, creeping root stems, dense mats)",
+   "https://www.inaturalist.org/observations/46677999 (photo of a green stand)",
+   "https://www.inaturalist.org/observations/106481195 (photo of a lawn edge at a road)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://en.wikipedia.org/wiki/Poa_pratensis (read: 300 to 700 mm high, leaves up to 200 mm long and 3 to 5 mm wide with boat shaped tips, creeping root stems, dense mats)",
+   "note": "Common lawn grass, not a product; the page describes it as a lawn and meadow plant."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "strip height",
+   "mm": 160,
+   "from": "measured on the SR2 cards, zero is the lower card edge"
+  },
+  {
+   "what": "total length",
+   "mm": 371000,
+   "from": "measured on the SR2 cards"
+  },
+  {
+   "what": "middle card length",
+   "mm": 1840,
+   "from": "calculated: 371 m divided by 202 cards"
+  },
+  {
+   "what": "blade width",
+   "mm": [
+    3,
+    5
+   ],
+   "from": "read on the Wikipedia page Poa pratensis"
+  },
+  {
+   "what": "blade length",
+   "mm": 200,
+   "from": "greatest length read on the Wikipedia page Poa pratensis; 60 to 190 is used"
+  },
+  {
+   "what": "depth of the new fringe",
+   "mm": 120,
+   "from": "chosen: 80 mm to the lawn side, 40 mm to the wall side"
+  },
+  {
+   "what": "blades for each meter near",
+   "mm": 220,
+   "from": "chosen number, about 6 triangles each"
+  }
+ ],
+ "views": {
+  "front": [
+   "g28-poa-tuft",
+   "g28-poa-long",
+   "g28-poa-crack"
+  ],
+  "back": [
+   "g28-poa-dry"
+  ],
+  "side": [
+   "g28-poa-foot",
+   "g28-poa-road"
+  ],
+  "top": [
+   "g28-poa-lawn",
+   "g28-poa-straw",
+   "g28-poa-gravel"
+  ],
+  "underside": [
+   "g28-poa-root"
+  ]
+ },
+ "parts": [
+  {
+   "id": "green-blades",
+   "shape": "Narrow folded blades with a boat shaped tip, two or three segments, leaning away from the wall in small tufts of 12 to 25.",
+   "size_mm": [
+    4,
+    170,
+    1
+   ],
+   "joins": "rise from the tuft foot every 60 to 120 mm",
+   "photos": [
+    "g28-poa-long",
+    "g28-poa-tuft",
+    "g28-poa-blade"
+   ],
+   "material": "LawnBlade",
+   "details": [
+    "fold along the middle",
+    "two color tones",
+    "tips bend to the light"
+   ]
+  },
+  {
+   "id": "dry-blades",
+   "shape": "Straw colored dead blades low between the green ones, about one in five, more along hot walls.",
+   "size_mm": [
+    4,
+    130,
+    1
+   ],
+   "joins": "in the same tufts, lying lower",
+   "photos": [
+    "g28-poa-foot",
+    "g28-poa-dry",
+    "g28-poa-straw"
+   ],
+   "material": "DryLawnBlade",
+   "details": [
+    "curled tips",
+    "lie flat at the rim",
+    "split ends"
+   ]
+  },
+  {
+   "id": "tuft-foot",
+   "shape": "Pale leaf sheaths and dead bases in a tight bundle, sunk into the soil, so blades do not start in a line.",
+   "size_mm": [
+    45,
+    40,
+    45
+   ],
+   "joins": "sinks 20 mm into the soil or crack",
+   "photos": [
+    "g28-poa-root",
+    "g28-poa-plant",
+    "g28-poa-foot",
+    "g28-poa-skin"
+   ],
+   "material": "DryLawnBlade",
+   "details": [
+    "pale sheaths",
+    "brown dead skins",
+    "side shoots"
+   ]
+  },
+  {
+   "id": "seed-stems",
+   "shape": "Few thin stems with open small seed heads, one for each 1.5 m, only at walls and never above 0.3 m.",
+   "size_mm": [
+    40,
+    290,
+    40
+   ],
+   "joins": "rise from a tuft foot",
+   "photos": [
+    "g28-poa-head",
+    "g28-poa-joint",
+    "g28-poa-crack",
+    "g28-poa-seed"
+   ],
+   "material": "LawnSeed",
+   "details": [
+    "thin side branches",
+    "leaf low on the stem",
+    "leans outward"
+   ]
+  },
+  {
+   "id": "edge-litter",
+   "shape": "Crumbs of soil, dead blades and small leaves in the corner between grass and wall.",
+   "size_mm": [
+    1840,
+    60,
+    12
+   ],
+   "joins": "lies on ground sheet and path edge",
+   "photos": [
+    "g28-poa-gravel",
+    "g28-poa-straw",
+    "g28-poa-road"
+   ],
+   "material": "EdgeLitter",
+   "details": [
+    "uneven rim",
+    "small stones",
+    "thicker in corners"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "green-blades",
+   "travel": "5 to 25 mm at the tips, small waves along the strip",
+   "gap_mm": "none"
+  },
+  {
+   "part": "seed-stems",
+   "travel": "15 to 60 mm",
+   "gap_mm": "none"
+  }
+ ],
+ "materials": [
+  {
+   "name": "LawnBlade",
+   "scan": [
+    "Grass004",
+    "leafy_grass"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.248,
+    0.271,
+    0.153
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "uv": "Blades on a 1024 px atlas at 5 px per mm, tint changes slowly along the strip with a 7 m noise.",
+   "wear": [
+    {
+     "what": "brown tips",
+     "where": "one in four",
+     "how": "last 5 to 25 mm"
+    },
+    {
+     "what": "dust",
+     "where": "path side",
+     "how": "grey film"
+    },
+    {
+     "what": "pale stripes",
+     "where": "bent blades",
+     "how": "lighter fold"
+    }
+   ],
+   "scan_use": "library scan gives grain and relief only; the picture is cut from the g28 photos",
+   "scan_to_add": "Atlases to add: ambientCG Foliage006 and Foliage001 (green blades). The ambientCG atlases named here are not in the library catalog yet; their previews were looked at on ambientcg.com.",
+   "light_through": 0.45
+  },
+  {
+   "name": "DryLawnBlade",
+   "scan": [
+    "withered_grass",
+    "sparse_grass"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.46,
+    0.41,
+    0.28
+   ],
+   "roughness": [
+    0.7,
+    0.93
+   ],
+   "uv": "Same atlas, lower half.",
+   "wear": [
+    {
+     "what": "grey age",
+     "where": "lowest blades",
+     "how": "silver tint"
+    },
+    {
+     "what": "tears",
+     "where": "ends",
+     "how": "split"
+    },
+    {
+     "what": "soil",
+     "where": "foot",
+     "how": "brown film"
+    }
+   ],
+   "scan_use": "library scan gives grain and relief only; the picture is cut from the g28 photos",
+   "scan_to_add": "Atlas to add: ambientCG Foliage005 (dry blades). The ambientCG atlases named here are not in the library catalog yet; their previews were looked at on ambientcg.com.",
+   "light_through": 0.3
+  },
+  {
+   "name": "LawnSeed",
+   "scan": [
+    "withered_grass"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.42,
+    0.4,
+    0.28
+   ],
+   "roughness": [
+    0.7,
+    0.9
+   ],
+   "uv": "Two seed heads on the same atlas.",
+   "wear": [
+    {
+     "what": "lost seeds",
+     "where": "tip",
+     "how": "bare branches"
+    },
+    {
+     "what": "dry color",
+     "where": "half of them",
+     "how": "straw"
+    },
+    {
+     "what": "bend",
+     "where": "stem",
+     "how": "to one side"
+    }
+   ],
+   "scan_use": "library scan gives grain and relief only; the picture is cut from the g28 photos",
+   "scan_to_add": "Atlas to add: ambientCG Foliage003 or Foliage004 (thin seed heads). The ambientCG atlases named here are not in the library catalog yet; their previews were looked at on ambientcg.com.",
+   "light_through": 0.3
+  },
+  {
+   "name": "EdgeLitter",
+   "scan": [
+    "brown_mud",
+    "Ground003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.31,
+    0.28,
+    0.22
+   ],
+   "roughness": [
+    0.85,
+    1
+   ],
+   "uv": "Soft masked strip 60 to 120 mm wide in world size.",
+   "wear": [
+    {
+     "what": "dry crumbs",
+     "where": "rim",
+     "how": "lighter"
+    },
+    {
+     "what": "damp line",
+     "where": "at the wall",
+     "how": "darker"
+    },
+    {
+     "what": "small stones",
+     "where": "along the path",
+     "how": "pale"
+    },
+    {
+     "what": "dead blades",
+     "where": "over it",
+     "how": "lying straw"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "LawnBlade",
+   "DryLawnBlade",
+   "LawnSeed"
+  ],
+  "labels and print": {
+   "absent": "wild plant without any label"
+  },
+  "seams and panel gaps": {
+   "absent": "loose blades without seams"
+  },
+  "vents and grilles": {
+   "absent": "wild plant without grilles"
+  },
+  "hinges and latches": {
+   "absent": "stems bend, nothing on hinges"
+  },
+  "feet and casters": [
+   "tuft-foot"
+  ],
+  "cables and strain relief": {
+   "absent": "nothing electrical"
+  },
+  "welds": {
+   "absent": "wild plant, no metal"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "dry-blades",
+   "edge-litter"
+  ],
+  "underside": [
+   "tuft-foot",
+   "edge-litter"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1400,
+   "keeps": "one meter closer than 6 m: 220 blades in tufts"
+  },
+  {
+   "triangles": 380,
+   "keeps": "one meter from 6 to 14 m: 90 wider blades"
+  },
+  {
+   "triangles": 60,
+   "keeps": "one meter from 14 to 32 m: 10 bent cards"
+  },
+  {
+   "triangles": 6,
+   "keeps": "one meter from 32 to 60 m: 2 low cards, then the ground sheet alone"
+  }
+ ],
+ "steps": [
+  "Read the 11 lines from the SR2 cards as curves on the ground.",
+  "Build five strip pieces of 0.5 m and one corner piece from tufts with green and dry blades.",
+  "Lay the pieces along the curves, mirror and scale them by 0.8 to 1.2, and drop them on the ground height.",
+  "Keep the upper line at 0.16 m on average with single tips up to 0.22 m.",
+  "Add litter, one seed stem for each 1.5 m along walls and none along the main path.",
+  "Store wind weight 0 at the foot to 1 at the tip and make four detail levels that fade into the ground sheet."
+ ],
+ "proof": [
+  "strip beside the SR2 strip along the same wall",
+  "top view that shows depth and no card line",
+  "close view of blades at 0.4 m",
+  "path edge from standing height",
+  "detail levels at their switch distance"
+ ],
+ "reuse": [
+  "blade atlas shared with cattail-and-grass-tufts"
+ ],
+ "cost": "371 m of fringe: 519,000 triangles only if all of it stood near; 10 m near, 20 m middle and 60 m far cost about 25,000 (estimate).",
+ "decisions": [
+  {
+   "question": "Lawn cut or uncut?",
+   "chosen": "Uncut fringe, lawn itself belongs to group 29",
+   "why": "SR2 has the fringe only at edges"
+  },
+  {
+   "question": "Seed heads, which SR2 does not show?",
+   "chosen": "Few and thin at walls",
+   "why": "a mower leaves them there, they stay under 0.3 m"
+  }
+ ],
+ "leaf_picture_rights": "Photo licenses are in photos.json; many iNaturalist photos are for non commercial use only. Cut the atlas from the CC0, CC BY and public domain ones, the ambientCG atlases or own photos if the model is ever published.",
+ "object": "Grass fringe along edges (11 strips, 371 m)",
+ "slug": "lawn-grass-strip",
+ "file": "none yet",
+ "fasteners": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g28-poa-tuft": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/46677999",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-long": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/144775174",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-crack": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/54065969",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-dry": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/165932397",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-foot": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/330688317",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-road": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/106481195",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-lawn": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/24663949",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-straw": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/144775174",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-gravel": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/144775174",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-root": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/26150457",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-blade": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/51890049",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-plant": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/102947708",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-skin": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/106481195",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-head": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/145960331",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-joint": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/145960331",
+   "license": "unstated, reference use only"
+  },
+  "g28-poa-seed": {
+   "object": "lawn grass strip",
+   "source": "https://www.inaturalist.org/observations/136086105",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,422 @@
+{
+ "object": "Roll of lawn sod",
+ "slug": "sod-roll",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   578,
+   480,
+   479
+  ],
+  "features": [
+   "thick short roll lying on its side",
+   "outside is brown soil, no grass seen from the side",
+   "rounded, slightly flattened shape"
+  ],
+  "places": [
+   "three rolls: 1537.7,-935.9; 1540.8,-936.9; 1539.1,-936.8, on the grass beside the path"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet, the game shows only the low SR2 mesh with small tinted textures"
+  ],
+  "keep": [
+   "size and the soil side outside"
+  ]
+ },
+ "counterpart": {
+  "variant": "Mini roll of farm turf, 24 in wide, rolled grass side in",
+  "why": "Farm sod is cut about 24 in or 60 cm wide, rolled with the grass inside, so the outside is roots and soil exactly as in SR2.",
+  "sources": [
+   "https://fairgreensod.com/sod-delivery/",
+   "https://www.alamy.com/stock-photo-new-rolled-sod-rolls-meadow-grass-lawn-green-rollers-space-ground-144016607.html",
+   "https://www.dreamstime.com/rolled-lawn-preparation-laying-twisted-rolls-soil-grass-ground-image232169802",
+   "https://www.alamy.com/lawn-of-green-grass-and-soil-is-rolled-into-rolls-the-turf-in-a-stack-is-ready-for-greening-close-up-image448700949.html"
+  ],
+  "period": {
+   "introduced": "by 1965",
+   "source": "https://patents.google.com/patent/US3164211/en (US patent 3164211, Machine for forming sod rolls, granted 1965-01-05); https://patents.google.com/patent/US3498386/en (US patent 3498386, Starting roller controls for sod rolling machine, granted 1970-03-03)",
+   "note": "Machine rolled strips of farm turf are shown in patents of 1965 and 1970."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "roll width x depth x height",
+   "mm": [
+    578,
+    480,
+    479
+   ],
+   "from": "measured on the SR2 mesh"
+  },
+  {
+   "what": "sheet thickness",
+   "mm": 28,
+   "from": "estimate from sod-close and sod-soil, usual cut is 3/4 to 1 1/4 in"
+  },
+  {
+   "what": "grass length",
+   "mm": 35,
+   "from": "estimate from sod-close"
+  },
+  {
+   "what": "number of turns",
+   "mm": 5,
+   "from": "result of 479 mm diameter and 28 mm sheet with 20 mm pressed grass"
+  },
+  {
+   "what": "flat spot below",
+   "mm": 160,
+   "from": "estimate for a soft roll of this weight; the original has an edge there"
+  },
+  {
+   "what": "loose end length",
+   "mm": 90,
+   "from": "estimate from sod-row"
+  }
+ ],
+ "views": {
+  "front": [
+   "g15-sod-stack",
+   "g15-sod-close"
+  ],
+  "back": [
+   "g15-sod-row",
+   "g15-sod-stack"
+  ],
+  "side": [
+   "g15-sod-row",
+   "g15-sod-soil"
+  ],
+  "top": [
+   "g15-sod-dry",
+   "g15-sod-unroll",
+   "g15-sod-lay"
+  ],
+  "underside": [
+   "g15-sod-soil",
+   "g15-sod-unroll"
+  ]
+ },
+ "parts": [
+  {
+   "id": "soil-skin",
+   "shape": "Outer turns of the sheet: brown soil skin held by a net of fine white and tan roots, with cut lines from the knife and small lumps.",
+   "size_mm": [
+    578,
+    480,
+    479
+   ],
+   "joins": "one continuous sheet rolled up",
+   "photos": [
+    "g15-sod-soil",
+    "g15-sod-stack",
+    "g15-sod-dry"
+   ],
+   "material": "RootSoil",
+   "details": [
+    "long shallow knife grooves",
+    "crumbs falling at the lower edge",
+    "two cracks across the roll"
+   ]
+  },
+  {
+   "id": "spiral-ends",
+   "shape": "Both round ends showing the spiral: dark soil line and a thin strip of pressed green and yellow grass between the turns.",
+   "size_mm": [
+    30,
+    480,
+    479
+   ],
+   "joins": "edges of the same sheet",
+   "photos": [
+    "g15-sod-close",
+    "g15-sod-stack",
+    "g15-sod-row"
+   ],
+   "material": "GrassEdge",
+   "details": [
+    "about five turns",
+    "uneven edge with up to 15 mm offset",
+    "grass blades standing out"
+   ]
+  },
+  {
+   "id": "loose-end",
+   "shape": "Last 90 mm of the sheet hanging free at the ground, showing its cut end and the grass on the inner side.",
+   "size_mm": [
+    578,
+    90,
+    28
+   ],
+   "joins": "end of the outer turn",
+   "photos": [
+    "g15-sod-unroll",
+    "g15-sod-lay",
+    "g15-sod-row"
+   ],
+   "material": "GrassEdge",
+   "details": [
+    "torn corner",
+    "roots hanging 20 mm"
+   ]
+  },
+  {
+   "id": "blades",
+   "shape": "Short grass blades as small cut-out cards at both ends and along the loose end.",
+   "size_mm": [
+    60,
+    1,
+    35
+   ],
+   "joins": "grow out of the sheet edge",
+   "photos": [
+    "g15-sod-close",
+    "g15-sod-unroll",
+    "g15-sod-lay"
+   ],
+   "material": "GrassEdge",
+   "details": [
+    "mixed green, yellow and dry blades",
+    "about 90 small cards"
+   ]
+  },
+  {
+   "id": "crumbs",
+   "shape": "Flat patch of loose soil crumbs and dry grass bits on the ground below the roll.",
+   "size_mm": [
+    700,
+    560,
+    12
+   ],
+   "joins": "lies on the ground under the roll",
+   "photos": [
+    "g15-sod-soil",
+    "g15-sod-dry"
+   ],
+   "material": "RootSoil",
+   "details": [
+    "soft edge blended with the lawn",
+    "five larger lumps"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [
+  {
+   "part": "blades",
+   "travel": "tips move 4 mm in wind",
+   "gap_mm": "none"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "RootSoil",
+   "scan": [
+    "Ground103",
+    "farm_soil",
+    "excavated_soil_wall"
+   ],
+   "finish": "textured",
+   "rgb": [
+    112,
+    86,
+    58
+   ],
+   "roughness": [
+    0.92,
+    1
+   ],
+   "uv": "Skin unrolled as one sheet with the knife direction around the roll, 3 px per mm.",
+   "wear": [
+    {
+     "what": "drying",
+     "where": "upper side",
+     "how": "lighter grey brown with fine cracks"
+    },
+    {
+     "what": "damp",
+     "where": "lowest third",
+     "how": "darker brown"
+    },
+    {
+     "what": "roots",
+     "where": "whole skin",
+     "how": "thin pale threads in a net"
+    },
+    {
+     "what": "crumbled edges",
+     "where": "both rims",
+     "how": "lost corners 5 to 20 mm"
+    }
+   ]
+  },
+  {
+   "name": "GrassEdge",
+   "scan": [
+    "Grass004",
+    "leafy_grass",
+    "sparse_grass"
+   ],
+   "finish": "textured",
+   "rgb": [
+    92,
+    104,
+    52
+   ],
+   "roughness": [
+    0.8,
+    0.95
+   ],
+   "uv": "Spiral ends mapped flat at 4 px per mm; blades cut out from the scan.",
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "blades inside the turns",
+     "how": "pale yellow green from missing light"
+    },
+    {
+     "what": "dry tips",
+     "where": "blades at the ends",
+     "how": "straw color"
+    },
+    {
+     "what": "soil dust",
+     "where": "lower blades",
+     "how": "brown film"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "RootSoil",
+   "GrassEdge"
+  ],
+  "labels and print": {
+   "absent": "farm sod has no label on it"
+  },
+  "seams and panel gaps": [
+   "spiral-ends",
+   "loose-end"
+  ],
+  "vents and grilles": {
+   "absent": "nothing built in"
+  },
+  "hinges and latches": {
+   "absent": "nothing turns"
+  },
+  "feet and casters": {
+   "absent": "lies on the ground"
+  },
+  "cables and strain relief": {
+   "absent": "no cable or string"
+  },
+  "welds": {
+   "absent": "plant and soil only"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "soil-skin",
+   "spiral-ends"
+  ],
+  "underside": [
+   "soil-skin",
+   "crumbs"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1700,
+   "keeps": "spiral edge with real steps, loose end, blade cards, lumps"
+  },
+  {
+   "triangles": 650,
+   "keeps": "roll 20 sides, blades halved, loose end"
+  },
+  {
+   "triangles": 230,
+   "keeps": "roll 12 sides, original outline"
+  },
+  {
+   "triangles": 60,
+   "keeps": "roll 8 sides"
+  }
+ ],
+ "steps": [
+  "Roll a 28 mm sheet along a slightly uneven spiral to the original size and flatten the bottom.",
+  "Shift single turns at the ends by up to 15 mm and add the loose end.",
+  "Displace soil, roots and knife grooves in the high model and bake.",
+  "Add grass cards at the ends and loose edge with pale inner blades.",
+  "Make a second turn and mirrored texture place so three rolls do not match.",
+  "Blend crumbs into the lawn, make four levels and render."
+ ],
+ "proof": [
+  "roll from the original view",
+  "end with spiral close",
+  "soil skin close with roots",
+  "loose end with grass inside",
+  "three rolls in place"
+ ],
+ "reuse": [
+  "GrassEdge blades can serve other torn lawn edges"
+ ],
+ "decisions": [
+  {
+   "question": "Show grass on the outside?",
+   "chosen": "No, soil outside",
+   "why": "The original shows only soil, and farms roll the grass inward."
+  },
+  {
+   "question": "One model for three rolls?",
+   "chosen": "One mesh, three turns and two texture places",
+   "why": "Rolls lie apart and are seen from one path."
+  }
+ ],
+ "open": [],
+ "simple": true,
+ "photo_sources": {
+  "g15-sod-stack": {
+   "object": "sod roll",
+   "source": "https://fairgreensod.com/sod-delivery/",
+   "license": "unstated, reference use only"
+  },
+  "g15-sod-close": {
+   "object": "sod roll",
+   "source": "https://www.alamy.com/stock-photo-new-rolled-sod-rolls-meadow-grass-lawn-green-rollers-space-ground-144016607.html",
+   "license": "unstated, reference use only"
+  },
+  "g15-sod-row": {
+   "object": "sod roll",
+   "source": "https://greengrasssodfarms.com/4-essential-benefits-of-installing-sod-grass/",
+   "license": "unstated, reference use only"
+  },
+  "g15-sod-soil": {
+   "object": "sod roll",
+   "source": "https://www.alamy.com/rolls-of-sod-showing-detailed-textures-of-soil-and-hidden-layers-of-grass-image605408311.html",
+   "license": "unstated, reference use only"
+  },
+  "g15-sod-dry": {
+   "object": "sod roll",
+   "source": "https://www.alamy.com/lawn-of-green-grass-and-soil-is-rolled-into-rolls-the-turf-in-a-stack-is-ready-for-greening-close-up-image448700949.html",
+   "license": "unstated, reference use only"
+  },
+  "g15-sod-unroll": {
+   "object": "sod roll",
+   "source": "https://www.dreamstime.com/rolled-lawn-preparation-laying-twisted-rolls-soil-grass-ground-image232169802",
+   "license": "unstated, reference use only"
+  },
+  "g15-sod-lay": {
+   "object": "sod roll",
+   "source": "https://www.alamy.com/stock-photo-fresh-roll-of-sod-grass-laid-on-dirt-by-a-landscape-gardener-planning-171520777.html",
+   "license": "unstated, reference use only"
+  }
+ }
+}

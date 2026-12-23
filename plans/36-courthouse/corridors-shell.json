@@ -1,0 +1,1203 @@
+{
+ "object": "Three upper corridors with carpet, dark base, plaster walls, cornice and a small break room",
+ "slug": "corridors-shell",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   28256,
+   5980,
+   13901
+  ],
+  "features": [
+   "south corridor 11.9 m by 8 m with oak base, ribbed oak zone, oak rail and five carpeted steps up 1210",
+   "north corridor 24 m by 8 m with dark base 240, plaster and dark cornice, windows on one side and a break room with pale stone tiles",
+   "east corridor 28.3 m by 13.9 m with ribbed oak zone below, eight marble steps with dark front strips up 1540, plaster to 5510, tall view opening to the grand stair and one dark four panel door picture",
+   "white tile ceilings",
+   "light blue carpet with dark borders"
+  ],
+  "places": [
+   "World position x, height, z in metres. 2 in sr2_intdtmiscourt: object 441 at -613.4, 26.2, -944.1; object 442 at -592.4, 26.9, -897.6. 1 in sr2_intdtmiscourt_lbby: object 50 at -590.9, 26.4, -921.1. They link stair, galleries, courtrooms, chambers and stairwell."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "public corridors with carpet, wall protection zone and hung tile ceiling",
+  "why": "Photos of long corridors show ceiling grid, base and door frames; stairs follow section drawings.",
+  "sources": [
+   "long corridor with hung ceiling and dark base - https://www.loc.gov/item/ca3424",
+   "stair sections - https://www.loc.gov/item/ca4333",
+   "low wood wall - https://commons.wikimedia.org/wiki/File:Wainscotting_within_the_dining_room_of_the_Southgate-Lewis_House.jpg",
+   "carpet seams - https://commons.wikimedia.org/wiki/File:Calatrava_-_Zubizuri.jpg",
+   "stone tile joints - https://commons.wikimedia.org/wiki/File:Betongklinkerplattor.jpg",
+   "grid with wires, wall angle and strips - https://pdf.lowes.com/productdocuments/6687e690-7d98-416d-a1de-9f5d70123590/07955711.pdf (page 2)",
+   "strip joint - https://hdsupplysolutions.com/ThdsMroUs/Attachment/images/v8/pdf/Armstrong_drop_ceiling.pdf (page 7)",
+   "aged tiles - https://www.uksuspendedceilings.co.uk/ceiling-tiles/replacement-ceiling-tiles-grid/"
+  ],
+  "period": {
+   "introduced": 1997,
+   "source": "U.S. Courts Design Guide, 19 December 1997, https://www.wbdg.org/FFC/GSA/ARCHIVES/courts1997.pdf",
+   "note": "The guide was opened and read. It asks for hardwood veneer panels with solid hardwood edges, stained and sealed clear, for the fixed courtroom furniture."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "south corridor (11940 x 4815 x 8007)",
+   "mm": [
+    11940,
+    4815,
+    8007
+   ],
+   "from": "mesh C441"
+  },
+  {
+   "what": "north corridor (24030 x 3937 x 8022)",
+   "mm": [
+    24030,
+    3937,
+    8022
+   ],
+   "from": "mesh C442"
+  },
+  {
+   "what": "east corridor (28256 x 5980 x 13901)",
+   "mm": [
+    28256,
+    5980,
+    13901
+   ],
+   "from": "mesh L50"
+  },
+  {
+   "what": "carpeted steps (five steps, 1210 together)",
+   "mm": [
+    1210
+   ],
+   "from": "mesh C441, treads at 320, 550, 780, 1010, 1210"
+  },
+  {
+   "what": "marble steps (eight steps, 1540 together)",
+   "mm": [
+    1540
+   ],
+   "from": "mesh L50, levels each 192"
+  },
+  {
+   "what": "dark base",
+   "mm": 240,
+   "from": "mesh C442"
+  },
+  {
+   "what": "ribbed zone (180 to 1240)",
+   "mm": [
+    180,
+    1240
+   ],
+   "from": "mesh C441"
+  },
+  {
+   "what": "oak rail (1120 to 1300)",
+   "mm": [
+    1120,
+    1300
+   ],
+   "from": "mesh C441"
+  },
+  {
+   "what": "north cornice (3470 to 3940)",
+   "mm": [
+    3470,
+    3940
+   ],
+   "from": "mesh C442"
+  },
+  {
+   "what": "break room ceiling",
+   "mm": 3470,
+   "from": "mesh C442"
+  },
+  {
+   "what": "break room tile",
+   "mm": 670,
+   "from": "texture size on mesh C442"
+  },
+  {
+   "what": "ceiling field (1178 x 1513)",
+   "mm": [
+    1178,
+    1513
+   ],
+   "from": "texture size on mesh C442"
+  }
+ ],
+ "views": {
+  "front": [
+   "g36-ro-corr"
+  ],
+  "back": [
+   "g30-wains-school",
+   "g4-casedopening"
+  ],
+  "side": [
+   "g30-bead-section",
+   "g36-sd-stair"
+  ],
+  "top": [
+   "g27-op-strips",
+   "g20-st-nose"
+  ],
+  "underside": [
+   "g36-cl-tile",
+   "g4-ceilstain2"
+  ]
+ },
+ "parts": [
+  {
+   "id": "carpet-lanes",
+   "shape": "Light blue lane with dark border 300 to 500 wide on both sides, seams each 3660 across.",
+   "size_mm": [
+    28256,
+    8,
+    2700
+   ],
+   "joins": "glued on the floor",
+   "photos": [
+    "g27-op-strips",
+    "g27-op-seam",
+    "g25-po-carpetedge"
+   ],
+   "material": "Light blue field carpet",
+   "details": [
+    "worn lane",
+    "border seam",
+    "spill near the machines",
+    "frayed cut at the break room"
+   ]
+  },
+  {
+   "id": "carpet-steps",
+   "shape": "Five steps with rounded carpeted front edges, risers about 230 to 290, treads about 300, border runs over the steps.",
+   "size_mm": [
+    3400,
+    1210,
+    1500
+   ],
+   "joins": "carpet glued over concrete, tucked in the inner angle",
+   "photos": [
+    "g36-sd-stair",
+    "g27-op-seam",
+    "g25-po-carpetedge"
+   ],
+   "material": "Light blue field carpet",
+   "details": [
+    "flattened shiny front edges",
+    "dust in the inner angle",
+    "one loose edge"
+   ]
+  },
+  {
+   "id": "marble-steps",
+   "shape": "Eight steps 192 high with pale marble faces and dark metal front strips 40 high.",
+   "size_mm": [
+    7000,
+    1540,
+    2400
+   ],
+   "joins": "bedded on concrete",
+   "photos": [
+    "g20-st-side",
+    "g20-st-nose",
+    "g36-sd-stair"
+   ],
+   "material": "Pale stair marble",
+   "details": [
+    "worn middle",
+    "grit in strip grooves",
+    "chips at the ends",
+    "dirt line"
+   ]
+  },
+  {
+   "id": "dark-base",
+   "shape": "Dark base 240 high along plaster walls, sloped along the steps, stops at frames.",
+   "size_mm": [
+    90000,
+    240,
+    16
+   ],
+   "joins": "screwed to the wall, joints each 2400",
+   "photos": [
+    "g4-basetrim",
+    "g36-pn-stair"
+   ],
+   "material": "Blue-grey base and frame metal",
+   "details": [
+    "cart marks",
+    "hair joints",
+    "dust on top"
+   ]
+  },
+  {
+   "id": "oak-base",
+   "shape": "Flat oak base board 180 high with a rounded top edge, sharp mitres at corners.",
+   "size_mm": [
+    30000,
+    180,
+    22
+   ],
+   "joins": "nailed to the wall over the floor edge",
+   "photos": [
+    "g4-basetrim",
+    "g30-bead-section"
+   ],
+   "material": "Stained oak boards",
+   "details": [
+    "kick marks",
+    "filled nail holes",
+    "dust line on top"
+   ]
+  },
+  {
+   "id": "ribbed-panels",
+   "shape": "Upright rounded ribs of eight different widths, about 62 on average and 12 deep, on panels 2000 long.",
+   "size_mm": [
+    30000,
+    1060,
+    18
+   ],
+   "joins": "glued on a backing board, panel joints hidden in a groove",
+   "photos": [
+    "g36-tb-half",
+    "g36-tb-corner",
+    "g30-wains-wood"
+   ],
+   "material": "Ribbed oak panel",
+   "details": [
+    "ribs with round edges",
+    "dust in grooves",
+    "two chipped ribs per long wall",
+    "panel joints each 2000"
+   ]
+  },
+  {
+   "id": "oak-rail",
+   "shape": "Broad oak rail with a round bead at both edges and a flat middle, 34 deep, returned to the wall at door frames.",
+   "size_mm": [
+    30000,
+    180,
+    34
+   ],
+   "joins": "nailed through the flat field",
+   "photos": [
+    "g30-bead-section",
+    "g4-miterjoint",
+    "g30-wains-wood"
+   ],
+   "material": "Stained oak boards",
+   "details": [
+    "rubbed upper bead",
+    "hair open mitre",
+    "filled nails"
+   ]
+  },
+  {
+   "id": "plaster-walls",
+   "shape": "Sand grey plaster above base or rail, up to 5510 in the east corridor, clean edges at openings and windows.",
+   "size_mm": [
+    28256,
+    3970,
+    13901
+   ],
+   "joins": "plaster boards on studs",
+   "photos": [
+    "g4-plasterring",
+    "g15-wall-render"
+   ],
+   "material": "Sand grey plaster",
+   "details": [
+    "cart lines at 800",
+    "hair cracks",
+    "pale squares of old notices",
+    "dust shadow"
+   ]
+  },
+  {
+   "id": "cornice",
+   "shape": "Dark stepped cornice with lower bead, broad flat band and a row of square teeth below the top step, mitred at each corner, 470 high in the east and north, 420 in the south.",
+   "size_mm": [
+    80000,
+    470,
+    150
+   ],
+   "joins": "on wood blocks nailed to wall and ceiling",
+   "photos": [
+    "g12-bs-plinth",
+    "g4-miterjoint",
+    "g20-br-row"
+   ],
+   "material": "Dark brown carved cornice",
+   "details": [
+    "tooth row 60 high as real steps near the eye, else in the texture",
+    "open mitre at one corner",
+    "dust on steps",
+    "length joints each 3600"
+   ]
+  },
+  {
+   "id": "ceiling-grid",
+   "shape": "Metal strips of an inverted T form: main lines 24 wide at the original places and thinner 15 wide lines that halve every field both ways, wall angle all round.",
+   "size_mm": [
+    28256,
+    38,
+    13901
+   ],
+   "joins": "hung on wires every 1200, cross strips snapped in slots",
+   "photos": [
+    "g36-cl-grid",
+    "g36-cl-tee",
+    "g4-tbargrid"
+   ],
+   "material": "White ceiling metal",
+   "details": [
+    "snap joints with hair gaps",
+    "one strip bent by 2",
+    "small rust spot near a ring stain",
+    "lamps sit in whole fields"
+   ]
+  },
+  {
+   "id": "ceiling-tiles",
+   "shape": "Mineral fibre tiles 16 thick with fissured face, each lies loose in its field and is tipped by up to 1 degree.",
+   "size_mm": [
+    28256,
+    16,
+    13901
+   ],
+   "joins": "resting on the strips",
+   "photos": [
+    "g36-cl-tile",
+    "g4-fissured",
+    "g4-ceilstain"
+   ],
+   "material": "White hung ceiling tile",
+   "details": [
+    "one tile pushed up by 6",
+    "ring stains",
+    "cut tiles along the walls",
+    "two ring stains near the window side"
+   ]
+  },
+  {
+   "id": "break-room",
+   "shape": "Side room with pale veined stone tiles 670 wide, lower tile ceiling and dark base.",
+   "size_mm": [
+    5400,
+    3430,
+    4000
+   ],
+   "joins": "behind a wide opening without a door",
+   "photos": [
+    "g36-fl-diag",
+    "g27-mw-polish"
+   ],
+   "material": "Pale stair marble",
+   "details": [
+    "joint lines 4 wide",
+    "sticky dark lane before the machines",
+    "metal strip at the carpet"
+   ]
+  },
+  {
+   "id": "view-opening",
+   "shape": "Tall opening to the grand stair with dark metal edge and stone sill band in brown-beige.",
+   "size_mm": [
+    7300,
+    4020,
+    390
+   ],
+   "joins": "cut through the wall",
+   "photos": [
+    "g4-casedopening",
+    "g27-mw-ledge"
+   ],
+   "material": "Brown-beige base stone",
+   "details": [
+    "sill polished by hands",
+    "hair joint",
+    "scuffed edge"
+   ]
+  },
+  {
+   "id": "door-frames",
+   "shape": "Openings to rooms and stairwell: flat steel frame sides 100 wide with square joints, 12 deep stop and reveal lining as deep as the wall.",
+   "size_mm": [
+    1350,
+    2800,
+    300
+   ],
+   "joins": "anchored in the wall, foot on the floor",
+   "photos": [
+    "g4-casedopening",
+    "g4-casingsection"
+   ],
+   "material": "Blue-grey base and frame metal",
+   "details": [
+    "shoe scuffs low",
+    "chipped edges",
+    "paint line against the plaster"
+   ]
+  },
+  {
+   "id": "closed-door",
+   "shape": "The painted door at the corridor end becomes the panel door with frame from its own plan, set in a real recess.",
+   "size_mm": [
+    1354,
+    2680,
+    154
+   ],
+   "joins": "in the end wall",
+   "photos": [
+    "g24-od-front",
+    "g4-casingsection"
+   ],
+   "material": "Blue-grey base and frame metal",
+   "details": [
+    "floor gap",
+    "frame joint",
+    "kick marks"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Sand grey plaster",
+   "scan": [
+    "Plaster001",
+    "Wallpaper001A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.55,
+    0.54,
+    0.5
+   ],
+   "roughness": [
+    0.72,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "hand band",
+     "where": "900 to 1500 above the floor at corners and beside doors",
+     "how": "darker soft smear 100 to 300 long"
+    },
+    {
+     "what": "chair and cart rubs",
+     "where": "700 to 950 above the floor",
+     "how": "grey level lines with flaked paint"
+    },
+    {
+     "what": "dust shadow",
+     "where": "below the cornice and round air leaks",
+     "how": "grey veil 50 to 150 high"
+    },
+    {
+     "what": "hair cracks",
+     "where": "door head corners and long joints",
+     "how": "broken line 0.3 wide"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm, soft grime by vertex colour and masks, no repeat on one wall"
+  },
+  {
+   "name": "Ribbed oak panel",
+   "scan": [
+    "Wood066",
+    "dark_wood",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.36,
+    0.22,
+    0.16
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dust in the grooves",
+     "where": "lower third of every groove",
+     "how": "grey line 1 to 2 wide"
+    },
+    {
+     "what": "rubbed ribs",
+     "where": "600 to 900 above the floor, where knees and hands pass",
+     "how": "paler tops, soft border"
+    },
+    {
+     "what": "kick marks",
+     "where": "lowest 150",
+     "how": "dark short lines and two chipped ribs per long panel"
+    }
+   ],
+   "uv": "Grain runs along each rib; one strip of eight different ribs, shifted per rib, 10.24 px per cm"
+  },
+  {
+   "name": "Stained oak boards",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.45,
+    0.25,
+    0.15
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "rubbed corners",
+     "where": "outer corners and top edges",
+     "how": "paler bare wood 2 to 8 wide with a soft border"
+    },
+    {
+     "what": "hand film",
+     "where": "where people lean or grip",
+     "how": "darker, slightly shiny patches 40 to 120 wide"
+    },
+    {
+     "what": "short scratches",
+     "where": "lower third and edges",
+     "how": "pale lines 10 to 80 long, along and across the grain"
+    },
+    {
+     "what": "dust in joints",
+     "where": "inner corners and grooves",
+     "how": "grey line 1 to 3 wide"
+    },
+    {
+     "what": "dull lane",
+     "where": "along seat and hand edges",
+     "how": "sealer worn off, matt and lighter, soft border"
+    }
+   ],
+   "uv": "Grain follows the long side of every board; own offset per board; 10.24 px per cm, edges on the trim sheet"
+  },
+  {
+   "name": "Dark brown carved cornice",
+   "scan": [
+    "dark_wood",
+    "Wood066",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.27,
+    0.21,
+    0.19
+   ],
+   "roughness": [
+    0.42,
+    0.72
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper sides of steps and tooth gaps",
+     "how": "grey line in all low places"
+    },
+    {
+     "what": "open joints",
+     "where": "inside and outside corners, joints each 3600",
+     "how": "dark hair line up to 1 wide"
+    },
+    {
+     "what": "dry dull patches",
+     "where": "above lamps and at outer walls",
+     "how": "paler matt area with soft border"
+    }
+   ],
+   "uv": "Profile strip runs along the cornice at 10.24 px per cm, tooth row as shape map from the middle detail level"
+  },
+  {
+   "name": "Dark blue border carpet",
+   "scan": [
+    "Carpet012",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.27,
+    0.32,
+    0.41
+   ],
+   "roughness": [
+    0.85,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "walked lane",
+     "where": "between door, steps and seats",
+     "how": "flat pressed pile, darker, 500 wide with soft border"
+    },
+    {
+     "what": "chair marks",
+     "where": "behind desks and seats",
+     "how": "round dents 40 wide and short arcs"
+    },
+    {
+     "what": "grey soil",
+     "where": "along walls, risers and nosings",
+     "how": "dull band 30 wide"
+    },
+    {
+     "what": "lint",
+     "where": "inner corners",
+     "how": "small pale threads"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm, seams between lanes 3600 wide"
+  },
+  {
+   "name": "Light blue field carpet",
+   "scan": [
+    "Carpet012",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.37,
+    0.44,
+    0.52
+   ],
+   "roughness": [
+    0.85,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "walked lane",
+     "where": "between door, steps and seats",
+     "how": "flat pressed pile, darker, 500 wide with soft border"
+    },
+    {
+     "what": "chair marks",
+     "where": "behind desks and seats",
+     "how": "round dents 40 wide and short arcs"
+    },
+    {
+     "what": "grey soil",
+     "where": "along walls, risers and nosings",
+     "how": "dull band 30 wide"
+    },
+    {
+     "what": "lint",
+     "where": "inner corners",
+     "how": "small pale threads"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm, seams between lanes 3600 wide"
+  },
+  {
+   "name": "Pale stair marble",
+   "scan": [
+    "Marble006",
+    "Marble012",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.6,
+    0.58,
+    0.54
+   ],
+   "roughness": [
+    0.18,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull walked places",
+     "where": "where people walk or lean",
+     "how": "matt band with soft border"
+    },
+    {
+     "what": "dark joint dirt",
+     "where": "joints and inner corners",
+     "how": "brown-grey line 1 to 3 wide"
+    },
+    {
+     "what": "small chips",
+     "where": "outer edges and corners",
+     "how": "2 to 8 wide, paler broken stone"
+    },
+    {
+     "what": "fine scratches",
+     "where": "flat faces",
+     "how": "thin lines from grit and carts"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm with an own offset for each slab; polished floor and wall stone"
+  },
+  {
+   "name": "Brown-beige base stone",
+   "scan": [
+    "Travertine009",
+    "Travertine003",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.4,
+    0.36,
+    0.31
+   ],
+   "roughness": [
+    0.18,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull walked places",
+     "where": "where people walk or lean",
+     "how": "matt band with soft border"
+    },
+    {
+     "what": "dark joint dirt",
+     "where": "joints and inner corners",
+     "how": "brown-grey line 1 to 3 wide"
+    },
+    {
+     "what": "small chips",
+     "where": "outer edges and corners",
+     "how": "2 to 8 wide, paler broken stone"
+    },
+    {
+     "what": "fine scratches",
+     "where": "flat faces",
+     "how": "thin lines from grit and carts"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm with an own offset for each slab; polished floor and wall stone"
+  },
+  {
+   "name": "White hung ceiling tile",
+   "scan": [
+    "OfficeCeiling001",
+    "OfficeCeiling003",
+    "OfficeCeiling005",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.6,
+    0.6,
+    0.59
+   ],
+   "roughness": [
+    0.85,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "brown water rings",
+     "where": "one field in about twenty, near joints",
+     "how": "one to three ringed lines, 80 to 300 across"
+    },
+    {
+     "what": "grey dust",
+     "where": "edges beside the metal strips and near lamps",
+     "how": "soft halo 20 to 60 wide"
+    },
+    {
+     "what": "finger dirt",
+     "where": "edge of tiles that were lifted",
+     "how": "grey ovals"
+    },
+    {
+     "what": "broken corner",
+     "where": "one tile per room",
+     "how": "chip 10 to 25 with pale core"
+    }
+   ],
+   "uv": "One tile picture mapped per tile at 10.24 px per cm, turned by 0 or 180 degrees at random"
+  },
+  {
+   "name": "White ceiling metal",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.56,
+    0.57,
+    0.57
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "chips to bare metal",
+     "where": "visible strip faces near lifted tiles",
+     "how": "0.5 to 4 wide, dark steel with a thin rust rim"
+    },
+    {
+     "what": "rubbed dull patches",
+     "where": "at hand height",
+     "how": "smoother and slightly darker, soft border"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper faces",
+     "how": "soft film with wiped tracks"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Blue-grey base and frame metal",
+   "scan": [
+    "PaintedMetal010",
+    "Metal017",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.2,
+    0.21,
+    0.22
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "shoe marks",
+     "where": "lowest 150 of base and frames",
+     "how": "grey and black short lines"
+    },
+    {
+     "what": "chips",
+     "where": "frame edges at 300 to 900",
+     "how": "1 to 5 wide, bare metal or grey primer"
+    },
+    {
+     "what": "hand film",
+     "where": "frame sides at 900 to 1300",
+     "how": "cloudy shine"
+    },
+    {
+     "what": "cleaner film",
+     "where": "lower edge",
+     "how": "pale dried line 10 high"
+    }
+   ],
+   "uv": "Bars and base strips on a trim sheet at 10.24 px per cm"
+  }
+ ],
+ "coverage": {
+  "vents and grilles": {
+   "absent": "the original shows no air grille on this shell"
+  },
+  "hinges and latches": [
+   "closed-door"
+  ],
+  "cables and strain relief": {
+   "absent": "all wires run inside walls and ceilings; lamps, switches and outlets have their own plans"
+  },
+  "welds": {
+   "absent": "room shell of plaster, wood and stone without welded parts"
+  },
+  "screens and lights": {
+   "absent": "shell without lamps; every lamp has its own plan"
+  },
+  "labels and print": {
+   "absent": "no words or numbers on the shell; wall letters have their own plan"
+  },
+  "materials and aging": [
+   "Light blue field carpet",
+   "Sand grey plaster",
+   "Ribbed oak panel",
+   "Pale stair marble"
+  ],
+  "seams and panel gaps": [
+   "carpet-lanes",
+   "dark-base",
+   "ribbed-panels",
+   "ceiling-grid",
+   "break-room"
+  ],
+  "feet and casters": [
+   "dark-base",
+   "oak-base"
+  ],
+  "back": [
+   "closed-door",
+   "view-opening"
+  ],
+  "underside": [
+   "ceiling-tiles",
+   "carpet-steps"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 12500,
+   "keeps": "all three corridors: trims, steps, frames, strips"
+  },
+  {
+   "triangles": 5000,
+   "keeps": "plain cornice, strips by texture"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "walls, steps as folds, ceilings"
+  },
+  {
+   "triangles": 220,
+   "keeps": "three long boxes with ramps"
+  }
+ ],
+ "steps": [
+  "Set the three corridors, steps and openings from C441, C442 and L50",
+  "Check that floors meet stairwell, courtrooms and galleries at the same levels",
+  "Build both step kinds with rounded or strip edges",
+  "Sweep base, rail and cornice, slope them where the original does",
+  "Lay carpet lanes with borders over the steps",
+  "Build ceilings with free places for lamps and fans, then the break room",
+  "Paint cart lines, worn lanes and spills by cause"
+ ],
+ "proof": [
+  "North corridor as in room1",
+  "East steps as in room2 and room3",
+  "Break room as in room4",
+  "South steps as in room5",
+  "Close views of carpet nosing, strip nosing, sloped base and frame foot",
+  "Levels test: no gap or step at any join",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Is the shell one mesh?",
+   "chosen": "No, floor, walls, ceiling and trims are separate meshes per room",
+   "why": "Walls between two rooms are hidden faster and texture sets stay small; outer sides that nobody sees get no faces."
+  },
+  {
+   "question": "What about the very large ceiling fields?",
+   "chosen": "Every field of the original keeps its 24 wide line and is split 2 by 2 with a thinner 15 wide strip",
+   "why": "A tile of more than a square metre would sag; the split gives real board sizes while the original grid lines still show. Both strip widths are estimates of the usual two sizes."
+  },
+  {
+   "question": "Uneven carpet steps?",
+   "chosen": "Heights stay as in the mesh, first step evened to 242 with the others",
+   "why": "The first riser of 290 beside 230 would trip people; five equal steps of 242 keep the same total of 1210."
+  },
+  {
+   "question": "Painted door in the wall?",
+   "chosen": "Use the plan panel-door",
+   "why": "It is the same door texture E32 as the ten real doors."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g36-ro-corr": {
+   "object": "courtroom a shell",
+   "source": "https://www.loc.gov/item/ca3424",
+   "license": "unstated, reference use only"
+  },
+  "g30-wains-school": {
+   "object": "administrative office shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Bethel_School_Marion_Co_Kansas_interior.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-casedopening": {
+   "object": "door frame",
+   "source": "https://www.pineandprospecthome.com/1930s-cased-opening-tutorial/",
+   "license": "unstated, reference use only"
+  },
+  "g30-bead-section": {
+   "object": "administrative office shell",
+   "source": "https://finehomebuilding.com/2005/09/01/beadboard-wainscot",
+   "license": "unstated, reference use only"
+  },
+  "g36-sd-stair": {
+   "object": "courtroom a shell",
+   "source": "https://www.loc.gov/item/ca4333",
+   "license": "unstated, reference use only"
+  },
+  "g27-op-strips": {
+   "object": "oval carpet platform",
+   "source": "https://commons.wikimedia.org/wiki/File:Calatrava_-_Zubizuri.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g20-st-nose": {
+   "object": "admin building large pieces",
+   "source": "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/eb4ca13b-ad62-428b-939a-a6c0010a42b3",
+   "license": "unstated, reference use only"
+  },
+  "g36-cl-tile": {
+   "object": "courtroom a shell",
+   "source": "https://hdsupplysolutions.com/ThdsMroUs/Attachment/images/v8/pdf/Armstrong_drop_ceiling.pdf (page 8)",
+   "license": "unstated, reference use only"
+  },
+  "g4-ceilstain2": {
+   "object": "ward walls and floor",
+   "source": "https://www.istockphoto.com/photos/acoustic-ceiling-photos",
+   "license": "unstated, reference use only"
+  },
+  "g27-op-seam": {
+   "object": "oval carpet platform",
+   "source": "https://commons.wikimedia.org/wiki/File:Carpet_detail.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g25-po-carpetedge": {
+   "object": "dance pole stage",
+   "source": "https://www.1stdibs.com/furniture/rugs-carpets/moroccan-rugs/shag-rug-50-x-70/id-f_41348752",
+   "license": "unstated, reference use only"
+  },
+  "g20-st-side": {
+   "object": "admin building large pieces",
+   "source": "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/eb4ca13b-ad62-428b-939a-a6c0010a42b3",
+   "license": "unstated, reference use only"
+  },
+  "g4-basetrim": {
+   "object": "ward walls and floor",
+   "source": "https://www.reddit.com/r/paint/comments/1chrh7u/how_to_paint_old_baseboardstrim/",
+   "license": "unstated, reference use only"
+  },
+  "g36-pn-stair": {
+   "object": "courtroom a shell",
+   "source": "https://www.loc.gov/item/va1823/",
+   "license": "unstated, reference use only"
+  },
+  "g36-tb-half": {
+   "object": "ribbed wood",
+   "source": "https://www.wwhardware.com/omega-national-solid-wood-tambour-sheet-half-round-slats-npsw15",
+   "license": "unstated, reference use only"
+  },
+  "g36-tb-corner": {
+   "object": "ribbed wood",
+   "source": "https://andorwillow.com/products/super-flexible-ribbed-wood-panels",
+   "license": "unstated, reference use only"
+  },
+  "g30-wains-wood": {
+   "object": "administrative office shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Wainscotting_within_the_dining_room_of_the_Southgate-Lewis_House.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-miterjoint": {
+   "object": "door frame",
+   "source": "https://www.familyhandyman.com/list/tips-for-tight-miters-and-coped-joints/",
+   "license": "unstated, reference use only"
+  },
+  "g4-plasterring": {
+   "object": "ward walls and floor",
+   "source": "https://craftingwithconcrete.com/fixing-plaster-after-water-stains-salts-stain-blocking-and-when-to-cut-out/",
+   "license": "unstated, reference use only"
+  },
+  "g15-wall-render": {
+   "object": "garden wall and post",
+   "source": "https://www.reddit.com/r/DIYHome/comments/10axy5b/have_cracked_old_paint_on_pillars_around_house/",
+   "license": "unstated, reference use only"
+  },
+  "g12-bs-plinth": {
+   "object": "book shelf",
+   "source": "https://www.antiquestobuy.co.uk/listings/double-fronted-walnut-open-bookcase/",
+   "license": "unstated, reference use only"
+  },
+  "g20-br-row": {
+   "object": "admin building shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Corniche_denticul%C3%A9e_%C3%A0_modillons_en_bois_(0photo1).png",
+   "license": "unstated, reference use only"
+  },
+  "g36-cl-grid": {
+   "object": "courtroom a shell",
+   "source": "https://pdf.lowes.com/productdocuments/6687e690-7d98-416d-a1de-9f5d70123590/07955711.pdf (page 2)",
+   "license": "unstated, reference use only"
+  },
+  "g36-cl-tee": {
+   "object": "courtroom a shell",
+   "source": "https://hdsupplysolutions.com/ThdsMroUs/Attachment/images/v8/pdf/Armstrong_drop_ceiling.pdf (page 7)",
+   "license": "unstated, reference use only"
+  },
+  "g4-tbargrid": {
+   "object": "ward walls and floor",
+   "source": "https://engineeringdiscoveries.com/how-to-install-a-suspended-ceiling/",
+   "license": "unstated, reference use only"
+  },
+  "g4-fissured": {
+   "object": "ward walls and floor",
+   "source": "https://www.grainger.com/product/ARMSTRONG-Ceiling-Tile-Fissured-5NGK3",
+   "license": "unstated, reference use only"
+  },
+  "g4-ceilstain": {
+   "object": "ward walls and floor",
+   "source": "https://www.uksuspendedceilings.co.uk/ceiling-tiles/replacement-ceiling-tiles-grid/",
+   "license": "unstated, reference use only"
+  },
+  "g36-fl-diag": {
+   "object": "courtroom a shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Betongklinkerplattor.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g27-mw-polish": {
+   "object": "morning set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Granite_slab_in_a_warehouse_in_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g27-mw-ledge": {
+   "object": "morning set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Jubilee_Cross,_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-casingsection": {
+   "object": "door frame",
+   "source": "https://www.windowpartscenter.com/products/ewca27-colonial-3-3-4-inch-casing-trim-moulding",
+   "license": "unstated, reference use only"
+  },
+  "g24-od-front": {
+   "object": "old panel doors",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/reclaimed-19th-century-2-lite-painted-french-door/id-f_44677032",
+   "license": "unstated, reference use only"
+  }
+ }
+}

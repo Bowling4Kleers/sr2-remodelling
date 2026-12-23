@@ -1,0 +1,812 @@
+{
+ "object": "Brown cloth sofa",
+ "slug": "sofa",
+ "file": "PrisonNext/Review/game/LOD0/10045.glb",
+ "original": {
+  "size_mm": [
+   2385,
+   705,
+   984
+  ],
+  "features": [
+   "high back with strongly rounded upper corners",
+   "low arms leaning outward toward the top",
+   "three seat and three back cushions drawn in the normal map with folds",
+   "plain dark brown twill cloth",
+   "four tall dark tapered legs, closed dark underside"
+  ],
+  "places": [
+   "prison interior, sr2_intsrmisprison02, at 1651.257, 37.062, -1092.435"
+  ]
+ },
+ "current": {
+  "faults": [
+   "orange-tan leather look instead of dark brown cloth",
+   "one flat seat and one flat back, no separate cushions",
+   "arms are lying boxes that do not lean outward",
+   "no seams, folds, stains or dust cloth"
+  ],
+  "keep": [
+   "overall size and place",
+   "four dark tapered legs"
+  ]
+ },
+ "counterpart": {
+  "variant": "Three-seat sofa by Orla Molgaard-Nielsen for Fritz Hansen, Denmark, 1940s; loose cushions and underside after a Broyhill Lenoir sofa",
+  "why": "The Danish sofa has the same outline: high back with rounded corners, low arms leaning out, tapered legs. The original also shows three seat and three back cushions, which the Broyhill sofa has and shows from every side including below.",
+  "sources": [
+   "https://www.1stdibs.com/furniture/seating/sofas/orla-mlgaard-nielsen-3-seat-sofa-fritz-hansen-denmark-1940s/id-f_38108052",
+   "https://www.chairish.com/product/4826291/vintage-mcm-broyhill-furniture-flared-tuxedo-sofa-light-yellow-floral-fabric-by-lenoir-chair-co",
+   "https://www.chairish.com/product/36361295/mid-century-sofa-germany-1950s",
+   "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%90%86%E9%BB%91%E5%BF%83%E6%B2%99%E5%8F%91_-_panoramio.jpg"
+  ],
+  "period": {
+   "introduced": "before 1950",
+   "source": "https://www.1stdibs.com/furniture/seating/sofas/orla-mlgaard-nielsen-3-seat-sofa-fritz-hansen-denmark-1940s/id-f_38108052",
+   "note": "The dealer dates the Danish sofa to the 1940s; no exact year is given."
+  },
+  "cushion_period": {
+   "introduced": "before 1970",
+   "source": "https://www.chairish.com/product/4826291/vintage-mcm-broyhill-furniture-flared-tuxedo-sofa-light-yellow-floral-fabric-by-lenoir-chair-co",
+   "note": "The dealer dates the Broyhill Lenoir sofa, used for cushions, underside and labels, to the mid 20th century."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "width, depth, height",
+   "mm": [
+    2385,
+    705,
+    984
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "leg height",
+   "mm": 218,
+   "from": "original mesh, z -492 to -274"
+  },
+  {
+   "what": "leg section top and foot",
+   "mm": [
+    57,
+    33
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "seat height",
+   "mm": 378,
+   "from": "original mesh, z -114"
+  },
+  {
+   "what": "arm top height",
+   "mm": 631,
+   "from": "original mesh, z 139"
+  },
+  {
+   "what": "width between arms at the seat",
+   "mm": 1918,
+   "from": "original mesh, x -959 to 959"
+  },
+  {
+   "what": "arm width at the base and at the top",
+   "mm": [
+    126,
+    123
+   ],
+   "from": "original mesh; the whole arm moves 63 mm outward over its height"
+  },
+  {
+   "what": "back top width and width at arm height",
+   "mm": [
+    1792,
+    2100
+   ],
+   "from": "original mesh, x 896 and 1050"
+  },
+  {
+   "what": "back thickness at the top and at the seat",
+   "mm": [
+    128,
+    145
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "seat depth in front of the back",
+   "mm": 480,
+   "from": "original mesh, y -166 to 327 less the front curve"
+  },
+  {
+   "what": "one seat cushion",
+   "mm": [
+    634,
+    480,
+    100
+   ],
+   "from": "a third of the seat width less gaps; joints at the thirds as in the normal map"
+  },
+  {
+   "what": "seam cord diameter",
+   "mm": 5,
+   "from": "estimate from g5-sofa-cushions"
+  }
+ ],
+ "views": {
+  "front": [
+   "g5-sofa-front",
+   "g5-sofa-cushions"
+  ],
+  "back": [
+   "g5-sofa-back"
+  ],
+  "side": [
+   "g5-sofa-end",
+   "g5-sofa-arm"
+  ],
+  "top": [
+   "g5-sofa-above"
+  ],
+  "underside": [
+   "g5-sofa-under"
+  ]
+ },
+ "parts": [
+  {
+   "id": "seat-cushions",
+   "shape": "Three loose box cushions, each 634 x 480 x 100 mm, corners rounded 25 mm, front face bulged 12 mm. Upper and lower edges carry a sewn cord of 5 mm. Each one is pressed differently: the left most, the middle least.",
+   "size_mm": [
+    634,
+    480,
+    100
+   ],
+   "joins": "Lie loose on the platform, 4 to 8 mm dark gap between them and to the arms",
+   "photos": [
+    "g5-sofa-cushions",
+    "g5-sofa-deck",
+    "g5-sofa-seam"
+   ],
+   "material": "BrownCloth",
+   "details": [
+    "left cushion pushed 9 mm forward and turned 1 degree",
+    "back seam with hidden zipper line 420 mm long",
+    "puckers along the cord every 15 to 30 mm"
+   ]
+  },
+  {
+   "id": "back-cushions",
+   "shape": "Three back cushions 85 mm thick. The middle one is 640 mm wide and rectangular, the outer two follow the rounded corner of the back with 260 mm radius. Height 545 mm, leaning back with the frame 6 degrees.",
+   "size_mm": [
+    660,
+    85,
+    545
+   ],
+   "joins": "Stand on the seat cushions and lean on the inner back",
+   "photos": [
+    "g5-sofa-cushions",
+    "g5-sofa-corner"
+   ],
+   "material": "BrownCloth",
+   "details": [
+    "upper edge 15 mm below the frame top",
+    "slack folds fan out from the lower corners as in the original normal map",
+    "middle one slipped down 12 mm"
+   ]
+  },
+  {
+   "id": "back-frame",
+   "shape": "Covered back panel 45 mm thick: flat outside, rolled 20 mm top edge, upper corners in a large curve from 1792 mm width at the top to 2100 mm at arm height, narrower again behind the arms.",
+   "size_mm": [
+    2100,
+    60,
+    760
+   ],
+   "joins": "Joined to platform and arms, cloth tucked into the joints",
+   "photos": [
+    "g5-sofa-back",
+    "g5-sofa-above",
+    "g5-sofa-corner"
+   ],
+   "material": "BrownCloth",
+   "details": [
+    "one seam runs around the whole back edge",
+    "outside panel has slight waves of 2 mm",
+    "two vertical joining seams at the thirds"
+   ]
+  },
+  {
+   "id": "arms",
+   "shape": "Two padded arms along the whole depth, leaning 63 mm outward over 405 mm height. The top is a soft roll of 60 mm radius falling to both sides, front end rounded down.",
+   "size_mm": [
+    190,
+    688,
+    405
+   ],
+   "joins": "Bolted to the platform inside, cloth tucked along the seat",
+   "photos": [
+    "g5-sofa-arm",
+    "g5-sofa-end",
+    "g5-sofa-front"
+   ],
+   "material": "BrownCloth",
+   "details": [
+    "separate narrow front panel with seam all around",
+    "inner side pulled into three folds at the seat",
+    "top pressed flat by 6 mm where hands rest"
+   ]
+  },
+  {
+   "id": "platform",
+   "shape": "Base box 60 mm high with cloth front rail and a covered deck below the cushions. Lower edge has a folded hem 18 mm high with small ripples.",
+   "size_mm": [
+    2258,
+    663,
+    60
+   ],
+   "joins": "Carries cushions, arms, back and legs",
+   "photos": [
+    "g5-sofa-deck",
+    "g5-sofa-seam",
+    "g5-sofa-leg"
+   ],
+   "material": "BrownCloth",
+   "details": [
+    "front rail bows down 4 mm in the middle",
+    "deck cloth is plainer and darker",
+    "corner folds sewn by hand"
+   ]
+  },
+  {
+   "id": "legs",
+   "shape": "Four square legs 57 mm at the top and 33 mm at the foot, edges rounded 6 mm. Outer sides lean out by 13 mm at the lower end.",
+   "size_mm": [
+    57,
+    57,
+    218
+   ],
+   "joins": "Screwed up into the corner blocks",
+   "photos": [
+    "g5-sofa-leg",
+    "g5-sofa-legdetail",
+    "g5-sofa-front"
+   ],
+   "material": "DarkWood",
+   "details": [
+    "end grain at the foot",
+    "glide of 20 mm diameter with center nail below",
+    "front left leg turned 3 degrees"
+   ]
+  },
+  {
+   "id": "dust-cloth",
+   "shape": "Thin black cloth closing the underside, sagging 14 mm in the middle, folded edge 15 mm wide, one loose corner hanging 30 mm.",
+   "size_mm": [
+    2180,
+    600,
+    1
+   ],
+   "joins": "Stapled to the frame every 35 to 50 mm",
+   "photos": [
+    "g5-sofa-under"
+   ],
+   "material": "BlackDustCloth",
+   "details": [
+    "staples as 10 x 1 mm wire bridges",
+    "tear 80 mm long near the rear left leg shows a wood rail and spring",
+    "faint folds from storage"
+   ]
+  },
+  {
+   "id": "labels",
+   "shape": "Two paper-cloth labels: content label 65 x 120 mm hanging from the rear hem, shipping tag 60 x 130 mm stapled to the dust cloth.",
+   "size_mm": [
+    65,
+    1,
+    120
+   ],
+   "joins": "Held by staples at the upper edge",
+   "photos": [
+    "g5-sofa-under",
+    "g5-sofa-deck"
+   ],
+   "material": "LabelPaper",
+   "details": [
+    "tag with four staples and a bent corner",
+    "edges yellowed"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "dust-staples",
+   "type": "upholstery staple, 10 mm crown",
+   "head": "flat wire bridge",
+   "drive": "none, driven by staple gun",
+   "finish": "dull steel with rust spots",
+   "size_mm": [
+    10,
+    1,
+    1
+   ],
+   "count": 130,
+   "where": "around the edge of the dust cloth",
+   "photos": [
+    "g5-sofa-under"
+   ]
+  },
+  {
+   "id": "glides",
+   "type": "nail-on furniture glide",
+   "head": "round domed steel plate",
+   "drive": "none, nailed",
+   "finish": "worn nickel",
+   "size_mm": [
+    20,
+    20,
+    4
+   ],
+   "count": 4,
+   "where": "below each leg",
+   "photos": [
+    "g5-sofa-under"
+   ]
+  },
+  {
+   "id": "tag-staples",
+   "type": "office staple",
+   "head": "flat wire",
+   "drive": "none, pressed",
+   "finish": "steel",
+   "size_mm": [
+    12,
+    0.6,
+    0.6
+   ],
+   "count": 4,
+   "where": "upper edge of the shipping tag",
+   "photos": [
+    "g5-sofa-under"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "seat-cushions and back-cushions",
+   "travel": "loose, can be lifted off; modeled in place",
+   "gap_mm": "4 to 8 between cushions, 5 to the arms"
+  }
+ ],
+ "cushions": [
+  {
+   "part": "seat-cushions",
+   "crown_mm": 22,
+   "sag_mm": "left 26, middle 9, right 17",
+   "creases": "two to four long folds per cushion from the front corners toward the middle, 3 to 5 mm deep",
+   "seams": "5 mm cord on upper and lower edge, stitch length 4 mm"
+  },
+  {
+   "part": "back-cushions",
+   "crown_mm": 28,
+   "sag_mm": "filling sunk by 20 at the bottom",
+   "creases": "curved folds from the lower corners as in the original normal map, 4 mm deep",
+   "seams": "same cord around the front face"
+  },
+  {
+   "part": "arms",
+   "crown_mm": 10,
+   "sag_mm": "6 at the hand rest",
+   "creases": "three folds at the seat joint, 5 mm deep",
+   "seams": "single seam around the front panel, puckers of 1 mm"
+  }
+ ],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "content-label",
+   "text": "UNDER PENALTY OF LAW THIS TAG NOT TO BE REMOVED EXCEPT BY THE CONSUMER / ALL NEW MATERIAL CONSISTING OF / COTTON FELT 80% / POLYURETHANE FOAM 20% / SEAT CUSHIONS (3) BACK CUSHIONS (3) / POLYURETHANE FOAM 100% / MADE BY ULTOR FURNITURE",
+   "source": "layout and content lines of the real label in g5-sofa-under, shortened; maker changed to ULTOR as the brief asks; first line is the usual heading of such labels, partly cut off in the photo",
+   "size_mm": [
+    65,
+    120
+   ],
+   "place": "rear hem beside the right leg, hanging",
+   "sits": "black print on white label cloth, flat"
+  },
+  {
+   "id": "shipping-tag",
+   "text": "ULTOR FURNITURE / SHIP TO: DEPT OF CORRECTIONS / DAYROOM / PIECE 1 OF 1",
+   "source": "layout of the stapled tag in g5-sofa-under; own wording",
+   "size_mm": [
+    60,
+    130
+   ],
+   "place": "dust cloth near the front rail",
+   "sits": "manila card, typed, flat"
+  }
+ ],
+ "materials": [
+  {
+   "name": "BrownCloth",
+   "scan": [
+    "Fabric030",
+    "Fabric031",
+    "SurfaceImperfections014",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    112,
+    88,
+    64
+   ],
+   "roughness": [
+    0.82,
+    0.97
+   ],
+   "uv": "One scale for all pieces at 2.5 px per mm; twill at 45 degrees as in the original detail texture, thread 0.9 mm; direction follows each cut piece.",
+   "wear": [
+    {
+     "what": "rubbed cloth",
+     "where": "front edges of seat, cord, arm tops",
+     "how": "lighter threads, cord showing its core at two places"
+    },
+    {
+     "what": "sweat and dirt",
+     "where": "head area of the back cushions, hand area of the arms",
+     "how": "darker greasy patches with soft edge"
+    },
+    {
+     "what": "spilled drink",
+     "where": "middle seat cushion",
+     "how": "ring 90 mm wide, darker rim"
+    },
+    {
+     "what": "cigarette burns",
+     "where": "left arm top and right cushion",
+     "how": "three holes 5 mm wide with black hard rim"
+    },
+    {
+     "what": "crumbs and lint",
+     "where": "gaps between the cushions",
+     "how": "small pale bits"
+    },
+    {
+     "what": "tear",
+     "where": "right front corner of the left cushion",
+     "how": "25 mm split seam, pale foam behind"
+    }
+   ]
+  },
+  {
+   "name": "DarkWood",
+   "scan": [
+    "wood_table_worn",
+    "Scratches003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    52,
+    42,
+    35
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "uv": "Grain along each leg at 6 px per mm.",
+   "wear": [
+    {
+     "what": "kick marks",
+     "where": "lower half of the front legs",
+     "how": "pale dents and scratches"
+    },
+    {
+     "what": "mop line",
+     "where": "lowest 30 mm",
+     "how": "grey dull edge"
+    },
+    {
+     "what": "worn finish",
+     "where": "outer corners",
+     "how": "lighter brown wood"
+    }
+   ]
+  },
+  {
+   "name": "BlackDustCloth",
+   "scan": [
+    "Fabric031",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    24,
+    24,
+    25
+   ],
+   "roughness": [
+    0.9,
+    1
+   ],
+   "uv": "Flat from below at 1.5 px per mm.",
+   "wear": [
+    {
+     "what": "dust",
+     "where": "whole lower side, more at the edges",
+     "how": "grey lint"
+    },
+    {
+     "what": "tear",
+     "where": "near rear left leg",
+     "how": "frayed edge"
+    },
+    {
+     "what": "rust spots",
+     "where": "around the staples",
+     "how": "brown dots"
+    }
+   ]
+  },
+  {
+   "name": "LabelPaper",
+   "scan": [
+    "PaintedPlaster016",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    206,
+    196,
+    170
+   ],
+   "roughness": [
+    0.8,
+    0.95
+   ],
+   "uv": "Each label front and back at 10 px per mm.",
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "edges",
+     "how": "darker cream"
+    },
+    {
+     "what": "water ring",
+     "where": "shipping tag lower half",
+     "how": "brown line"
+    },
+    {
+     "what": "creases",
+     "where": "lower corners",
+     "how": "fold lines"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "BrownCloth",
+   "DarkWood"
+  ],
+  "labels and print": [
+   "labels"
+  ],
+  "seams and panel gaps": [
+   "seat-cushions",
+   "back-cushions",
+   "arms"
+  ],
+  "vents and grilles": {
+   "absent": "cloth sofa without openings"
+  },
+  "hinges and latches": [
+   "seat-cushions"
+  ],
+  "feet and casters": [
+   "legs"
+  ],
+  "cables and strain relief": {
+   "absent": "nothing electrical"
+  },
+  "welds": {
+   "absent": "wood frame, no welds"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "back-frame"
+  ],
+  "underside": [
+   "dust-cloth"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 15000,
+   "keeps": "six crowned cushions with welts, curved back frame, rolled arms, platform, legs, dust cloth, tags; folds in the relief map"
+  },
+  {
+   "triangles": 5000,
+   "keeps": "cushions, back, arms, platform, legs"
+  },
+  {
+   "triangles": 1400,
+   "keeps": "cushions as one row each, back, arms, legs"
+  },
+  {
+   "triangles": 400,
+   "keeps": "simple back, seat, arms, legs"
+  }
+ ],
+ "steps": [
+  "Block out platform, leaning arms, rounded back and legs at the original mesh points.",
+  "Model six cushions as separate closed bodies with crown, individual sag and gaps; let them rest without cutting into each other.",
+  "Add 5 mm cords, seams, front panels of the arms and the hem.",
+  "Sculpt folds after the original normal map and the two real sofas, with puckers along the seams.",
+  "Build legs with glides, dust cloth with staples, tear and the two labels.",
+  "Lay the twill per cut piece and tint to 94, 76, 56.",
+  "Paint rubbed edges, grease, stain, burns and lint; add the split seam.",
+  "Make four distance levels, import again and render the proof pictures."
+ ],
+ "proof": [
+  "front view beside the original: same outline and brown",
+  "low side light over the seat: crown and three different sags",
+  "back view with rounded corners and edge seam",
+  "arm front close-up",
+  "underside with dust cloth, staples, glides and tag",
+  "close-up of burn, split seam and cloth weave"
+ ],
+ "reuse": [
+  "twill and dust cloth can serve other upholstered furniture"
+ ],
+ "decisions": [
+  {
+   "question": "Buttons on the back as on the Danish sofa?",
+   "chosen": "No buttons on the back",
+   "why": "The original normal map shows three cushions with folds and no buttons."
+  },
+  {
+   "question": "Real sofas of this width often have a fifth leg in the middle. Add one?",
+   "chosen": "No, four legs as in the game",
+   "why": "A middle leg would be visible and is missing in the original; the front rail bows 4 mm instead."
+  },
+  {
+   "question": "Leather or cloth?",
+   "chosen": "Brown twill cloth 94, 76, 56",
+   "why": "The original uses a cloth shader with a twill detail texture; the tan leather of the current model has no basis."
+  },
+  {
+   "question": "Leg color: brown wood as in the photos or dark grey as in the game?",
+   "chosen": "Very dark brown 52, 42, 35",
+   "why": "It reads as nearly black like the original but still shows wood at worn corners."
+  }
+ ],
+ "open": [],
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "cushions",
+   "original": "Lines and folds in one flat picture",
+   "real": "Separate stuffed cushions with seams",
+   "photos": [
+    "g5-sofa-cushions",
+    "g5-sofa-seam"
+   ],
+   "build": "Six separate cushions with crown, welt and sitting dents, never flat"
+  },
+  {
+   "feature": "back corners",
+   "original": "Three straight cuts",
+   "real": "Padded frame in one round curve",
+   "photos": [
+    "g5-sofa-corner",
+    "g5-sofa-back"
+   ],
+   "build": "Upper corners as one smooth large curve"
+  },
+  {
+   "feature": "arms",
+   "original": "Boxes with straight edges",
+   "real": "Padded arms rolling over softly",
+   "photos": [
+    "g5-sofa-arm",
+    "g5-sofa-front"
+   ],
+   "build": "Soft rolled arms leaning outward 63"
+  },
+  {
+   "feature": "legs",
+   "original": "Square pegs",
+   "real": "Tapered wood with round edges",
+   "photos": [
+    "g5-sofa-leg",
+    "g5-sofa-legdetail"
+   ],
+   "build": "Tapered legs with rounded edges, visible wood pores and scuffs"
+  },
+  {
+   "feature": "cloth",
+   "original": "One dark brown tone",
+   "real": "Woven cloth with worn and stained places",
+   "photos": [
+    "g5-sofa-seam",
+    "g5-sofa-arm"
+   ],
+   "build": "Scanned twill at true scale, rubbed light on arms and seat fronts"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has soft round arms, a clean silhouette and a warm brown that shows its weave",
+   "kept": "Soft round form and visible weave stay; brown between the original and that version"
+  }
+ ],
+ "shared": {
+  "single": "One sofa in the prison dayroom facing the television, and its copy in the riot version of the same room."
+ },
+ "photo_sources": {
+  "g5-sofa-front": {
+   "object": "sofa",
+   "source": "https://www.1stdibs.com/furniture/seating/sofas/orla-mlgaard-nielsen-3-seat-sofa-fritz-hansen-denmark-1940s/id-f_38108052",
+   "license": "unstated, reference use only"
+  },
+  "g5-sofa-cushions": {
+   "object": "sofa",
+   "source": "https://www.chairish.com/product/4826291/vintage-mcm-broyhill-furniture-flared-tuxedo-sofa-light-yellow-floral-fabric-by-lenoir-chair-co",
+   "license": "unstated, reference use only"
+  },
+  "g5-sofa-back": {
+   "object": "sofa",
+   "source": "https://www.1stdibs.com/furniture/seating/sofas/orla-mlgaard-nielsen-3-seat-sofa-fritz-hansen-denmark-1940s/id-f_38108052",
+   "license": "unstated, reference use only"
+  },
+  "g5-sofa-end": {
+   "object": "sofa",
+   "source": "https://www.chairish.com/product/4826291/vintage-mcm-broyhill-furniture-flared-tuxedo-sofa-light-yellow-floral-fabric-by-lenoir-chair-co",
+   "license": "unstated, reference use only"
+  },
+  "g5-sofa-arm": {
+   "object": "sofa",
+   "source": "https://www.1stdibs.com/furniture/seating/sofas/orla-mlgaard-nielsen-3-seat-sofa-fritz-hansen-denmark-1940s/id-f_38108052",
+   "license": "unstated, reference use only"
+  },
+  "g5-sofa-above": {
+   "object": "sofa",
+   "source": "https://www.1stdibs.com/furniture/seating/sofas/orla-mlgaard-nielsen-3-seat-sofa-fritz-hansen-denmark-1940s/id-f_38108052",
+   "license": "unstated, reference use only"
+  },
+  "g5-sofa-under": {
+   "object": "sofa",
+   "source": "https://www.chairish.com/product/4826291/vintage-mcm-broyhill-furniture-flared-tuxedo-sofa-light-yellow-floral-fabric-by-lenoir-chair-co",
+   "license": "unstated, reference use only"
+  },
+  "g5-sofa-deck": {
+   "object": "sofa",
+   "source": "https://www.chairish.com/product/4826291/vintage-mcm-broyhill-furniture-flared-tuxedo-sofa-light-yellow-floral-fabric-by-lenoir-chair-co",
+   "license": "unstated, reference use only"
+  },
+  "g5-sofa-seam": {
+   "object": "sofa",
+   "source": "https://www.1stdibs.com/furniture/seating/sofas/orla-mlgaard-nielsen-3-seat-sofa-fritz-hansen-denmark-1940s/id-f_38108052",
+   "license": "unstated, reference use only"
+  },
+  "g5-sofa-corner": {
+   "object": "sofa",
+   "source": "https://www.1stdibs.com/furniture/seating/sofas/orla-mlgaard-nielsen-3-seat-sofa-fritz-hansen-denmark-1940s/id-f_38108052",
+   "license": "unstated, reference use only"
+  },
+  "g5-sofa-leg": {
+   "object": "sofa",
+   "source": "https://www.1stdibs.com/furniture/seating/sofas/orla-mlgaard-nielsen-3-seat-sofa-fritz-hansen-denmark-1940s/id-f_38108052",
+   "license": "unstated, reference use only"
+  },
+  "g5-sofa-legdetail": {
+   "object": "sofa",
+   "source": "https://www.chairish.com/product/4826291/vintage-mcm-broyhill-furniture-flared-tuxedo-sofa-light-yellow-floral-fabric-by-lenoir-chair-co",
+   "license": "unstated, reference use only"
+  }
+ }
+}

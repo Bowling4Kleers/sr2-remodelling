@@ -1,0 +1,485 @@
+{
+ "object": "Set of small sheet metal air boxes under the slab",
+ "slug": "small-duct-boxes",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   7367,
+   585,
+   488
+  ],
+  "features": [
+   "three separate closed boxes in one line 7367 long: two of 1170 by 550 by 490 and one of 680 by 460 by 410",
+   "each box has a wide upper body and a narrower lower part 310 wide and 200 high, so the end looks stepped",
+   "old zinc sheet with riveted joints, grey-green with brown rust clouds (B35_metal02 tint.py RGB 125,125,122)"
+  ],
+  "places": [
+   "sr2_ug_chunk158_mall_int, 46 copies of B339 set in different turns under the slab, height 27.1 to 27.6 m"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Small galvanized supply air terminal boxes with a lower outlet collar, hung on strap hangers",
+  "why": "the stepped end is read as an air box with a rectangular outlet below, as used at ceiling outlets of a duct net",
+  "sources": [
+   "B35_metal02_me.tga in the SR2 install (seen): riveted sheets with rust",
+   "Library photos g10-du-joint, g10-du-end, g10-du-corner, g10-du-hang, g10-du-rust, g10-du-spangle"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic sheet metal duct work; no product was matched",
+   "note": "older than 2008 by general knowledge"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Big box (1170 x 550 x 490, two pieces)",
+   "mm": [
+    1170,
+    550,
+    490
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Small box (680 x 460 x 410)",
+   "mm": [
+    680,
+    460,
+    410
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Body height",
+   "mm": 350,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Collar (310 x 200)",
+   "mm": [
+    310,
+    200
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Whole set",
+   "mm": 7367,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Sheet",
+   "mm": 1,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Hanger strap (25 x 2)",
+   "mm": [
+    25,
+    2
+   ],
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-du-end",
+   "g10-ph-duct"
+  ],
+  "back": [
+   "g10-du-brick"
+  ],
+  "side": [
+   "g10-du-elbow",
+   "g10-du-joint"
+  ],
+  "top": [
+   "g10-du-floor"
+  ],
+  "underside": [
+   "g10-du-hang",
+   "g10-du-joint"
+  ]
+ },
+ "parts": [
+  {
+   "id": "bodies",
+   "shape": "Closed boxes of folded sheet with cross broken faces that bulge 4, standing seams along two edges, corners sharp with radius 1",
+   "size_mm": [
+    1170,
+    350,
+    490
+   ],
+   "joins": "hung on straps",
+   "photos": [
+    "g10-du-end",
+    "g10-du-joint"
+   ],
+   "material": "Old zinc sheet",
+   "details": [
+    "rust cloud on the lower side",
+    "one dent",
+    "seam caulk line"
+   ]
+  },
+  {
+   "id": "collars",
+   "shape": "Narrower rectangular outlets 310 wide below each body with a turned lip 12 and a thin foam gasket",
+   "size_mm": [
+    1100,
+    200,
+    310
+   ],
+   "joins": "flange folded inside the body, screws every 150",
+   "photos": [
+    "g10-du-corner",
+    "g10-du-hang"
+   ],
+   "material": "Old zinc sheet",
+   "details": [
+    "soot fan round the lip",
+    "screw rust"
+   ]
+  },
+  {
+   "id": "end-stubs",
+   "shape": "Round stub 200 across with bead and clamp band on one end of each box where a flexible hose joins",
+   "size_mm": [
+    120,
+    200,
+    200
+   ],
+   "joins": "tabbed into the end sheet",
+   "photos": [
+    "g18-cp-clamp",
+    "g10-du-end"
+   ],
+   "material": "Old zinc sheet",
+   "details": [
+    "silver tape wrinkled and half loose"
+   ]
+  },
+  {
+   "id": "hose",
+   "shape": "Short flexible foil hose from stub to the slab, corrugated, slightly crushed",
+   "size_mm": [
+    600,
+    210,
+    300
+   ],
+   "joins": "clamp bands at both ends",
+   "photos": [
+    "g10-ph-duct"
+   ],
+   "material": "Foil hose",
+   "details": [
+    "dust on the ridges",
+    "one tape patch"
+   ]
+  },
+  {
+   "id": "hangers",
+   "shape": "Two flat straps 25 by 2 per box, bent under the body and up to the slab",
+   "size_mm": [
+    25,
+    300,
+    520
+   ],
+   "joins": "screw in the body side, nail anchor above",
+   "photos": [
+    "g10-ph-bracket",
+    "g10-du-hang"
+   ],
+   "material": "Zinc plated steel",
+   "details": [
+    "twist in one strap",
+    "rust at the anchor"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "sheet-screw",
+   "type": "hex washer head screw",
+   "head": "hex",
+   "drive": "hex 8",
+   "finish": "zinc, some rusty",
+   "size_mm": [
+    9,
+    4
+   ],
+   "count": 36,
+   "where": "collars and straps",
+   "photos": [
+    "g10-du-rust"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Old zinc sheet",
+   "scan": [
+    "Metal055A",
+    "Rust003",
+    "PaintedMetal014"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.49,
+    0.49,
+    0.478
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "rust clouds",
+     "where": "lower faces and seams",
+     "how": "brown soft spots"
+    },
+    {
+     "what": "zinc bloom",
+     "where": "upper parts",
+     "how": "white dull film"
+    },
+    {
+     "what": "dust",
+     "where": "tops",
+     "how": "thick grey"
+    },
+    {
+     "what": "water marks",
+     "where": "one side",
+     "how": "dark run from a joint"
+    }
+   ],
+   "uv": "512 px per m; three boxes share one 1024 sheet with rivet rows as in B35_metal02"
+  },
+  {
+   "name": "Foil hose",
+   "scan": [
+    "Metal009",
+    "Scratches005"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "roughness": [
+    0.3,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "crushed ridges",
+     "where": "bends",
+     "how": "flat bright spots"
+    },
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "grey"
+    },
+    {
+     "what": "tape",
+     "where": "joint",
+     "how": "duller strip"
+    }
+   ],
+   "uv": "256 px strip round the hose"
+  },
+  {
+   "name": "Zinc plated steel",
+   "scan": [
+    "Metal049B",
+    "Metal041A",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.52,
+    0.51,
+    0.48
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dull bloom",
+     "where": "flat faces",
+     "how": "chalky grey film"
+    },
+    {
+     "what": "brown rust",
+     "where": "slots and edges",
+     "how": "orange-brown points"
+    },
+    {
+     "what": "driver marks",
+     "where": "slots",
+     "how": "bright burrs"
+    }
+   ],
+   "uv": "one 512 sheet for all small steel parts, 2048 px per m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Old zinc sheet",
+   "Foil hose"
+  ],
+  "labels and print": {
+   "absent": "no words on the original boxes"
+  },
+  "seams and panel gaps": [
+   "bodies",
+   "collars"
+  ],
+  "vents and grilles": [
+   "collars"
+  ],
+  "hinges and latches": {
+   "absent": "no door in these small boxes"
+  },
+  "feet and casters": [
+   "hangers"
+  ],
+  "cables and strain relief": {
+   "absent": "no wire on it"
+  },
+  "welds": {
+   "absent": "folded and riveted only"
+  },
+  "screens and lights": {
+   "absent": "no lamp on it"
+  },
+  "back": [
+   "end-stubs"
+  ],
+  "underside": [
+   "collars",
+   "bodies"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1500,
+   "keeps": "seams, lips, hoses with ridges, straps"
+  },
+  {
+   "triangles": 620,
+   "keeps": "hoses 10 sided, seams in the normal map"
+  },
+  {
+   "triangles": 180,
+   "keeps": "stepped boxes only"
+  },
+  {
+   "triangles": 36,
+   "keeps": "three plain boxes"
+  }
+ ],
+ "steps": [
+  "Place the three boxes and their steps from B339.",
+  "Fold bodies with cross breaks and seams, add collars with lips.",
+  "Add stubs, hoses and clamp bands toward the slab side.",
+  "Hang each on two straps with anchors.",
+  "Paint rust from the seams downward and soot at outlets.",
+  "Use two rust versions and turn the sets as the 46 places demand."
+ ],
+ "proof": [
+  "Set beside B339 from the side.",
+  "End view with the step.",
+  "From below into a collar.",
+  "Seam and strap close.",
+  "Row of sets under the slab."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Purpose of the boxes",
+   "chosen": "air terminal boxes",
+   "why": "the list calls them small vents and the outline has a lower outlet"
+  },
+  {
+   "question": "Added hoses and straps",
+   "chosen": "two straps and one hose each",
+   "why": "the original boxes float under the slab without any support"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g10-du-end": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Duct_end_closed.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-duct": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Control_and_Support_Building_(5878256714).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-brick": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Brick_(2307780813).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-elbow": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Ductos_UMA.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-joint": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Duct_connected_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-floor": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Ductwork_at_the_46th_Street_node_of_the_future_LIRR_passenger_concourse.(CM014B,_03-19-2019)_(47388705812).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-hang": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Air_duct.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-corner": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Duct_corner_piece.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-clamp": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Mauves-sur-Loire_Ch%C3%A2teau_de_la_Droiti%C3%A8re_Basement_pipes.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bracket": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Switzerland-03650_-_Big_Wheel_keep_on_turning.._(23482589104),_pipe_clamps.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-rust": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Detail_einer_Abluftanlage.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

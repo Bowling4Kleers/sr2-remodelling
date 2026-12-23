@@ -1,0 +1,767 @@
+{
+ "object": "Downtown hospital basement: concrete room with steel ceiling joists, steel column feet and steel floor plates",
+ "slug": "downtown-basement",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   8304,
+   13777,
+   3094
+  ],
+  "features": [
+   "low dirty concrete room",
+   "five deep concrete cross beams",
+   "nine dark rusted joists along the room",
+   "dark rusted steel strips on the floor below the columns",
+   "wall columns of rough concrete with a dark steel foot",
+   "one broken plaster wall stub",
+   "no words",
+   "no opening in the walls"
+  ],
+  "places": [
+   "sr2_intdtmishospital object 138: x -729.52 to -721.22, height 7.88 to 10.97, z -1230.74 to -1216.96",
+   "cross beams 269, 270, 271, 272, 327; wall beams 312, 328; corner piers 276, 356",
+   "joists 314 and 319 to 326; floor plates 296, 300, 346",
+   "wall columns 227 to 230, 277, 297, 310, 311, 335, 339 (229 and 230 lie on one place, 277 and 310 too: build one of each)",
+   "wall stub 345, middle -726.60, 8.65, -1216.85",
+   "pipes, patched steel columns, vents, drums, jars, shelves and lamps are props of group 34"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Service basement of an American hospital, about 1950 to 1970: cast concrete room and beams with rolled steel joists under the slab and steel plates over a floor channel",
+  "why": "Room box, beams, joists, corner piers and floor strips have the same meshes as in the first hospital, checked corner by corner, but joists, column feet and floor strips wear a dark rusted metal picture here. Rolled beams 200 high and 176 wide are close to an 8 inch wide flange beam; that size match is own knowledge, no table was opened.",
+  "sources": [
+   "stacked steel beams, photo looked at earlier for group 18 - Library photo g18-sb-ends",
+   "concrete room with beams, photo looked at - Library photo g30-alc-room",
+   "article All cracked up, photo looked at - https://www.constructionspecifier.com/all-cracked-up/",
+   "hospital-basement of this folder, plan read"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "concrete room with beams, barred windows, wall band worn off below window height - Library photo g30-alc-room",
+   "note": "Cast concrete rooms and rolled steel beams were built the same way through the whole 20th century. The 1950 to 1970 date is a design decision, not read from a source."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "room inside, width, length, height",
+   "mm": [
+    8304,
+    13777,
+    3094
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "cross beams, height, width, length",
+   "mm": [
+    965,
+    397,
+    9924
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "part of a cross beam seen below the ceiling",
+   "mm": 343,
+   "from": "original mesh: 10.631 against 10.974"
+  },
+  {
+   "what": "wall beams, height, width",
+   "mm": [
+    303,
+    596
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "joists, height, width",
+   "mm": [
+    200,
+    176
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "part of a joist seen below the ceiling",
+   "mm": 99,
+   "from": "original mesh: 10.875 against 10.974"
+  },
+  {
+   "what": "wall columns, two sides, height",
+   "mm": [
+    443,
+    329,
+    3710
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "steel foot of the columns, height above floor",
+   "mm": 170,
+   "from": "original mesh: 8.05 against 7.88"
+  },
+  {
+   "what": "corner piers, two sides",
+   "mm": [
+    596,
+    628
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "floor plates, width, height above floor",
+   "mm": [
+    384,
+    11
+   ],
+   "from": "original mesh: 7.892 against 7.881"
+  },
+  {
+   "what": "wall stub, length, height, thickness",
+   "mm": [
+    5039,
+    1696,
+    270
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "low part of the stub, height",
+   "mm": [
+    540,
+    650
+   ],
+   "from": "read from the straight picture original/stub.jpg"
+  }
+ ],
+ "views": {
+  "front": [
+   "g17-cc-board",
+   "g30-alc-room"
+  ],
+  "side": [
+   "g18-sb-webs",
+   "g35-ra-col",
+   "g35-ra-service"
+  ],
+  "back": {
+   "none": "The rear of these surfaces lies inside the building, no game camera ever gets behind it, and no photo of the rear side of this exact build-up was found.",
+   "tried": [
+    "Library words: basement wall outside, earth side concrete",
+    "the wall stands against soil."
+   ],
+   "instead": "Leave the rear open: no faces behind the visible skin. Close only the edges of openings to the full reveal depth given in the opening table."
+  },
+  "top": {
+   "none": "Tops of joists and beams touch the slab above and nobody can see them. For the stub top only side photos were found.",
+   "tried": [
+    "library words trench plate, cover plate, floor plate steel",
+    "library words broken wall, clay tile"
+   ],
+   "instead": "Model the plate tops as plain rolled steel with two finger holes each and the stub top from the original outline and the break pictures."
+  },
+  "underside": [
+   "g35-cs-spall",
+   "g18-sb-ends",
+   "g30-alc-room"
+  ]
+ },
+ "parts": [
+  {
+   "id": "concrete-room",
+   "shape": "Four walls with level form board lines, pale worn floor and smooth slab, as in hospital-basement, but with much more dirt: grey-green runs from the ceiling line and a dark foot. Flat areas have no extra triangles.",
+   "size_mm": [
+    8304,
+    13777,
+    3094
+   ],
+   "joins": "walls stand behind piers and columns, dark dirt line 5 wide at the floor",
+   "photos": [
+    "g17-cc-board",
+    "g35-ra-base",
+    "g30-alc-room"
+   ],
+   "material": "Grooved basement wall concrete",
+   "details": [
+    "tie holes 25 across",
+    "pour line",
+    "dirt runs",
+    "honeycomb patch",
+    "floor tracks of carts"
+   ]
+  },
+  {
+   "id": "concrete-beams",
+   "shape": "Three cross beams and two at the ends 397 wide, wall beams 596 wide, 20 chamfers on lower edges, all of plain grey concrete with board seams.",
+   "size_mm": [
+    397,
+    9924,
+    965
+   ],
+   "joins": "on wall columns and piers",
+   "photos": [
+    "g35-cs-spall",
+    "g30-alc-room"
+   ],
+   "material": "Grooved basement wall concrete",
+   "details": [
+    "edge chips 20 to 60",
+    "rusty hanger bolts",
+    "hairlines at the middle",
+    "one spall with a bar 12 thick"
+   ]
+  },
+  {
+   "id": "steel-joists",
+   "shape": "Nine rolled steel beams: lower flange 176 wide and 11 thick with rolled edge radius 2, web 8 thick, upper half in the slab, so 99 stay visible with the lower flange. Side pockets between web and slab are real in the first two levels.",
+   "size_mm": [
+    13777,
+    176,
+    200
+   ],
+   "joins": "run through pockets of the cross beams with 10 of mortar round them",
+   "photos": [
+    "g18-sb-webs",
+    "g18-sb-ends",
+    "g18-sb-rivetweb"
+   ],
+   "material": "Dark rusted basement steel",
+   "details": [
+    "mill edge",
+    "flaked paint",
+    "three old beam clamps with bolt",
+    "dust on the flange",
+    "rust line at the mortar"
+   ]
+  },
+  {
+   "id": "wall-columns",
+   "shape": "Eight concrete wall columns 443 by 329 and two corner piers 596 by 628, 15 chamfers. Eight of the ten original columns are at different places; doubles are left out.",
+   "size_mm": [
+    443,
+    329,
+    3710
+   ],
+   "joins": "floor to beam",
+   "photos": [
+    "g30-alc-room",
+    "g30-bf-tie",
+    "g35-ra-col"
+   ],
+   "material": "Grooved basement wall concrete",
+   "details": [
+    "corner chips",
+    "dirt runs",
+    "bar rust",
+    "scraped edge at 600"
+   ]
+  },
+  {
+   "id": "steel-column-feet",
+   "shape": "Steel shoe of 6 thick plate round every wall column up to 170 above the floor, corners welded and ground, upper edge sealed with a dark line; two plug bolts per free face.",
+   "size_mm": [
+    455,
+    341,
+    170
+   ],
+   "joins": "sits tight on the concrete, foot in the floor dirt",
+   "photos": [
+    "g18-sb-rivetweb",
+    "g35-ra-base"
+   ],
+   "material": "Dark rusted basement steel",
+   "details": [
+    "bent corner",
+    "weld line",
+    "rust foot",
+    "scratches of cart wheels",
+    "bolt heads with rust ring"
+   ]
+  },
+  {
+   "id": "floor-plates",
+   "shape": "Three rows of plain steel plates 384 wide and 11 proud, each plate 2000 long with 3 gaps, over an old floor channel; two finger holes 25 across per plate and countersunk screws near the ends.",
+   "size_mm": [
+    384,
+    13777,
+    11
+   ],
+   "joins": "in a flat angle frame level with the floor",
+   "photos": [
+    "g9-tread-sheets",
+    "g16-rd-run",
+    "g33-dg-line"
+   ],
+   "material": "Dark rusted basement steel",
+   "details": [
+    "shiny walking lane",
+    "one plate standing 2 higher",
+    "screws missing",
+    "grit in the gap"
+   ]
+  },
+  {
+   "id": "wall-stub",
+   "shape": "One partition stub, outline as original: long low part, steps up to the peak of 1696, 270 thick. Clay tile core with three web cells, plaster skin 20 on both sides as in hospital-basement.",
+   "size_mm": [
+    5039,
+    270,
+    1696
+   ],
+   "joins": "against the short wall at z -1217",
+   "photos": [
+    "g35-rub-brick",
+    "g35-is-corr",
+    "g35-is-break",
+    "g18-ar-hole"
+   ],
+   "material": "Broken plaster on clay tile",
+   "details": [
+    "open cells with rubble",
+    "lifted plaster edge",
+    "crumbs 200 wide at the foot",
+    "damp lower 300"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "shoe-bolt",
+   "type": "hex head anchor bolt",
+   "head": "19 across flats",
+   "drive": "hex",
+   "finish": "rusted steel",
+   "size_mm": [
+    19,
+    19,
+    8
+   ],
+   "count": 48,
+   "where": "two on each free face of the column feet, 85 above the floor",
+   "photos": [
+    "ward-beam1"
+   ]
+  },
+  {
+   "id": "plate-screw",
+   "type": "countersunk screw",
+   "head": "14 across",
+   "drive": "slot",
+   "finish": "steel, half filled with dirt",
+   "size_mm": [
+    14,
+    14,
+    0
+   ],
+   "count": 72,
+   "where": "four near the ends of every second floor plate, some missing",
+   "photos": [
+    "g3-switch-plate"
+   ]
+  },
+  {
+   "id": "clamp-bolt",
+   "type": "square head bolt of beam clamps",
+   "head": "13 across",
+   "drive": "square",
+   "finish": "rusted steel",
+   "size_mm": [
+    13,
+    13,
+    20
+   ],
+   "count": 6,
+   "where": "two on each of three old beam clamps",
+   "photos": [
+    "g18-tb-krnjeg"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Light worn basement concrete",
+   "scan": [
+    "Concrete046",
+    "Concrete034",
+    "SurfaceImperfections008",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.53,
+    0.53,
+    0.515
+   ],
+   "roughness": [
+    0.45,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "damp edge",
+     "where": "along the walls",
+     "how": "darker by 25 percent, white salt line"
+    },
+    {
+     "what": "trolley tracks",
+     "where": "between shelves and door",
+     "how": "smooth grey lines"
+    },
+    {
+     "what": "old spills",
+     "where": "near drums and machines",
+     "how": "brown and rust rings 200 to 800"
+    },
+    {
+     "what": "cracks",
+     "where": "from columns",
+     "how": "hairline, dirt filled"
+    }
+   ],
+   "uv": "one sheet per floor, 1024 px per m"
+  },
+  {
+   "name": "Grooved basement wall concrete",
+   "scan": [
+    "Concrete036",
+    "Concrete042A",
+    "Concrete034",
+    "SurfaceImperfections010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.46,
+    0.46,
+    0.435
+   ],
+   "roughness": [
+    0.65,
+    0.93
+   ],
+   "wear": [
+    {
+     "what": "damp",
+     "where": "lower 600",
+     "how": "darker with salt edge at 400 to 900"
+    },
+    {
+     "what": "runs",
+     "where": "from pipe brackets",
+     "how": "rust 5 to 30 wide"
+    },
+    {
+     "what": "air holes",
+     "where": "whole face",
+     "how": "1 to 8, picture only"
+    },
+    {
+     "what": "patches",
+     "where": "2 per wall",
+     "how": "smooth grey repair over 3 to 6 grooves"
+    }
+   ],
+   "uv": "4 by 3 m sheet, 1024 px per m"
+  },
+  {
+   "name": "Dark rusted basement steel",
+   "scan": [
+    "PaintedMetal006",
+    "Rust003",
+    "Metal027",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.125,
+    0.105,
+    0.09
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "rust fields",
+     "where": "lower flange and web foot",
+     "how": "red-brown spots 5 to 80, denser near the pipes"
+    },
+    {
+     "what": "old dark paint",
+     "where": "whole piece",
+     "how": "flaked edges with a paint step of 0.3"
+    },
+    {
+     "what": "dust",
+     "where": "upper side of the lower flange",
+     "how": "grey-brown film"
+    },
+    {
+     "what": "water runs",
+     "where": "below the pipe clamps",
+     "how": "rust lines 100 to 400 long"
+    }
+   ],
+   "uv": "trim strip along the length, 1024 px per m, four stretches; own strip for column feet and floor plates"
+  },
+  {
+   "name": "Broken plaster on clay tile",
+   "scan": [
+    "broken_wall",
+    "Bricks105",
+    "painted_plaster_wall",
+    "concrete_debris"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.6,
+    0.54,
+    0.42
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "fresh and old break",
+     "where": "top edge",
+     "how": "orange-brown clay webs, grey bed mortar, plaster skin 20 in two coats; dust on level faces"
+    },
+    {
+     "what": "plaster lifted",
+     "where": "200 below the edge",
+     "how": "hollow edge standing 2 to 6 off, hair cracks running down"
+    },
+    {
+     "what": "damp foot",
+     "where": "lower 300",
+     "how": "darker, salt line"
+    },
+    {
+     "what": "old paint",
+     "where": "two fields per side",
+     "how": "thin cream paint with roller marks"
+    }
+   ],
+   "uv": "512 px per m for the faces, 1024 px per m strip for the broken edge"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Light worn basement concrete",
+   "Grooved basement wall concrete",
+   "Dark rusted basement steel",
+   "Broken plaster on clay tile"
+  ],
+  "labels and print": {
+   "absent": "the shell has no words or numbers in the original; words on drums, jars and cartons belong to props"
+  },
+  "seams and panel gaps": [
+   "concrete-room",
+   "floor-plates"
+  ],
+  "vents and grilles": {
+   "absent": "the round vents on the walls are parts of the pipe plan of group 34"
+  },
+  "hinges and latches": {
+   "absent": "the shell has no moving part and no door opening in the original"
+  },
+  "feet and casters": [
+   "steel-column-feet",
+   "wall-stub"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable is built into the shell; pipes and lines are props of group 34"
+  },
+  "welds": [
+   "steel-column-feet"
+  ],
+  "screens and lights": {
+   "absent": "the caged lamps are props; the shell has no lit part"
+  },
+  "back": [
+   "concrete-room",
+   "wall-stub"
+  ],
+  "underside": [
+   "concrete-beams",
+   "steel-joists"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 11200,
+   "keeps": "joist flanges and webs, shoes with bolts, plates with holes and gaps, stub cells, chamfers, crumbs"
+  },
+  {
+   "triangles": 4700,
+   "keeps": "joists as T shapes, shoes and plates as thin boxes, stub with stepped top"
+  },
+  {
+   "triangles": 1650,
+   "keeps": "joists and plates as boxes, shoes in the picture, stub outline"
+  },
+  {
+   "triangles": 480,
+   "keeps": "original outline of room, frame and stub"
+  }
+ ],
+ "steps": [
+  "Take the room, frame, joists and stub from the original meshes; merge the double columns 230 and 310 away.",
+  "Reuse walls, beams and piers of hospital-basement turned by 90 degrees and check each piece against the original place.",
+  "Model one rolled joist end and one 2 m stretch and repeat them along the nine lines with four paint stretches.",
+  "Model shoe, plate and angle frame once and place them by the original boxes.",
+  "Build the wall stub with the clay tile units of hospital-basement along the outline of object 345.",
+  "Add dirt runs below each pipe clamp of group 34, walking lane, drum rings and damp foot in the second UV.",
+  "Make four detail levels and keep the smooth original collision; the plates get no step."
+ ],
+ "proof": [
+  "room from both ends beside the original pictures original/room.jpg and original/room-back.jpg",
+  "joist passing a cross beam from below at 500 mm distance",
+  "column foot with weld and bolts at 300 mm distance",
+  "floor plates in low light with the raised plate",
+  "stub front with the original outline laid over",
+  "overlay of old and new mesh with the largest gap in mm"
+ ],
+ "reuse": [
+  "hospital-basement of this folder: walls, beams, piers, clay tile stub, floor",
+  "34-hospital-props: red-basement-pipes, chemical-jars, steel-shelf-rack, fragile-carton",
+  "rubble-heap of this folder: crumbs"
+ ],
+ "decisions": [
+  {
+   "question": "Why an own plan and not only a reuse note?",
+   "chosen": "The metal parts differ",
+   "why": "The meshes are the same as in the first hospital, but nine joists, three floor strips and the column feet are dark rusted metal here. That needs other shapes: flange and web, shoe and plate."
+  },
+  {
+   "question": "What are the floor strips?",
+   "chosen": "Steel plates over an old floor channel",
+   "why": "They lie 11 above the floor in three rows below the columns and wear the rusted metal picture. A channel cover is the only everyday part of this shape found; the purpose is an own reading, not proven."
+  },
+  {
+   "question": "What is the dark foot of the columns?",
+   "chosen": "A steel guard shoe 170 high",
+   "why": "The original has a separate rusted metal picture on the lowest part. A guard against carts is the plain reason; no photo of the same shoe was found."
+  }
+ ],
+ "open": [],
+ "max_distance_to_old_surface_mm": 60,
+ "room_uv_note": "Room pieces share trim sheets and tiling sheets. A second UV set holds one large dirt mask per wall, floor or ceiling, so the tiling sheet can repeat while dirt and paint loss never do.",
+ "repeat_note": "Repeats are hidden in three ways: the tiling sheet holds at least 3 by 3 m of different boards, tiles or plaster; neighbouring pieces start at a different offset; the second UV set carries one-off dirt drawn for this room only.",
+ "photo_sources": {
+  "g17-cc-board": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Dingleton_Boiler_House_-_detail_of_board-marked_concrete.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g30-alc-room": {
+   "object": "visitor and phone hall shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Alcatraz_(14880436715).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-webs": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g35-ra-col": {
+   "object": "hospital shell",
+   "source": "https://www.loc.gov/item/ia0524/",
+   "license": "unstated, reference use only"
+  },
+  "g35-ra-service": {
+   "object": "hospital shell",
+   "source": "https://www.loc.gov/item/ia0524/",
+   "license": "unstated, reference use only"
+  },
+  "g35-cs-spall": {
+   "object": "hospital shell",
+   "source": "https://www.constructionspecifier.com/all-cracked-up/",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-ends": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_3.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g35-ra-base": {
+   "object": "hospital shell",
+   "source": "https://www.loc.gov/item/ia0524/",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-rivetweb": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:Rostiger_Stahltraeger.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g30-bf-tie": {
+   "object": "visitor and phone hall shell",
+   "source": "https://www.jlconline.com/how-to/interiors/tips-for-building-with-board-form-concrete_o/",
+   "license": "unstated, reference use only"
+  },
+  "g9-tread-sheets": {
+   "object": "fence gate indoor",
+   "source": "https://www.metalsupermarkets.com/what-is-a-checker-plate/",
+   "license": "unstated, reference use only"
+  },
+  "g16-rd-run": {
+   "object": "road drain",
+   "source": "https://neenahfoundry.com/products/infrastructure/trench-frames/",
+   "license": "unstated, reference use only"
+  },
+  "g33-dg-line": {
+   "object": "pier walkway grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Driveway_concrete_reinforcement_02.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g35-rub-brick": {
+   "object": "rubble heap",
+   "source": "https://commons.wikimedia.org/wiki/File:Georgia,_Abkhasia,_Tkvarcheli_-_Akarmara_WMID4407641.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g35-is-corr": {
+   "object": "hospital shell",
+   "source": "https://www.loc.gov/item/ny1538/",
+   "license": "unstated, reference use only"
+  },
+  "g35-is-break": {
+   "object": "hospital shell",
+   "source": "https://www.loc.gov/item/ny1538/",
+   "license": "unstated, reference use only"
+  },
+  "g18-ar-hole": {
+   "object": "archway",
+   "source": "https://commons.wikimedia.org/wiki/File:Hole_in_wall.jpg",
+   "license": "unstated, reference use only"
+  },
+  "ward-beam1": {
+   "object": "Bolted steel beam splice",
+   "source": "https://storage.googleapis.com/dyabvqdvlxzvxe/where-to-splice-a-steel-beam.html",
+   "license": "unstated, reference use only"
+  },
+  "g3-switch-plate": {
+   "object": "switch",
+   "source": "https://commons.wikimedia.org/wiki/File:2017-10-05_07_39_50_Light_switch_in_the_%22on%22_position_within_the_upper_air_shelter_at_the_National_Weather_Service%27s_Baltimore-Washington_Weather_Forecast_Office_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tb-krnjeg": {
+   "object": "train bumper",
+   "source": "https://commons.wikimedia.org/wiki/File:Kraj_krnjeg_kolosjeka_V%C5%BD.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

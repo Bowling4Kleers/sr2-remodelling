@@ -1,0 +1,569 @@
+{
+ "object": "Reagent bottle",
+ "slug": "reagent-bottle",
+ "file": "InfirmaryKit/game/LOD0/BottleDrugB07.glb",
+ "simple": true,
+ "original": {
+  "size_mm": [
+   57,
+   57,
+   91
+  ],
+  "features": [
+   "Small white bottle that narrows steadily from a 57 mm wide foot to 42 mm at the shoulder, then steeply to the neck.",
+   "Lower 8 mm is a dark in-turned foot, 44 mm at the counter.",
+   "White square-looking cap 15 to 19 mm wide and 13 mm high.",
+   "One label side: a bright green block 40 mm wide and 17 mm high low down, with a faint grey-green printed patch above it."
+  ],
+  "places": [
+   "On the lab island A05 beside the envelope and the blood stain."
+  ]
+ },
+ "current": {
+  "faults": [
+   "Turned into a squat jar with a wide cap; the slim cone is gone.",
+   "Label wraps the whole jar and carries filler text.",
+   "No mold seam, no thread, no liquid level."
+  ],
+  "keep": "Position on the island."
+ },
+ "counterpart": {
+  "variant": "Grafco (Graham-Field) Tincture of Green Soap U.S.P., number 85-3375 label, in a tapered 4 oz white HDPE bottle with 20-410 ribbed cap",
+  "why": "A real infirmary liquid whose identity color is green, sold in white HDPE. That explains the green block of the original on a white bottle.",
+  "sources": [
+   "https://www.grahamfield.com/Medical_Product/Tincture_of_Green_Soap__U_S_P_.aspx?p=173",
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44f4034a-0e13-49ae-98e6-1fb627a0e930",
+   "https://www.paramountglobal.com/uk/products/plastic-containers/diamond-round-bottles/4oz-24-410-hdpe/",
+   "https://web.archive.org/web/20060317060600/http://www.grahamfield.com/pdfs/Tincture%20of%20Green%20Soap3.pdf"
+  ],
+  "period": {
+   "introduced": "by 2004",
+   "source": "Grafco safety sheet for Tincture of Green Soap dated 13 August 2004: https://web.archive.org/web/20060317060600/http://www.grahamfield.com/pdfs/Tincture%20of%20Green%20Soap3.pdf",
+   "note": "Product on sale in 2004 at the latest; the white bottle with ribbed cap is a plain packing form."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Largest diameter, 8 mm above the counter",
+   "mm": 57,
+   "from": "mesh 124 measured"
+  },
+  {
+   "what": "Foot diameter",
+   "mm": 44,
+   "from": "mesh 124, z 0"
+  },
+  {
+   "what": "Shoulder diameter at 58 mm height",
+   "mm": 42,
+   "from": "mesh 124"
+  },
+  {
+   "what": "Neck diameter at 78 mm height",
+   "mm": 20.4,
+   "from": "20-410 thread outside diameter; mesh 18 to 23"
+  },
+  {
+   "what": "Cap diameter and height",
+   "mm": [
+    23,
+    14
+   ],
+   "from": "20-410 ribbed closure; original 19 x 13"
+  },
+  {
+   "what": "Total height",
+   "mm": 91,
+   "from": "mesh 124"
+  },
+  {
+   "what": "Wall thickness",
+   "mm": 0.9,
+   "from": "typical blown HDPE of this size; estimate"
+  },
+  {
+   "what": "Label",
+   "mm": [
+    62,
+    38
+   ],
+   "from": "green block and patch of the original, widened round the curve"
+  },
+  {
+   "what": "Liquid level",
+   "mm": 41,
+   "from": "above the counter, seen as a darker band; design choice"
+  }
+ ],
+ "views": {
+  "front": [
+   "g3-soap-label"
+  ],
+  "side": [
+   "g3-hdpe-neck"
+  ],
+  "back": [
+   "g3-hdpe-4oz"
+  ],
+  "top": [
+   "g3-hdpe-cap"
+  ],
+  "underside": [
+   "g3-hdpe-drawing"
+  ]
+ },
+ "parts": [
+  {
+   "id": "bottle",
+   "shape": "Blown HDPE cone: foot radius 5 mm rolling up from 44 to 57 mm at 8 mm height, straight taper to 42 mm at 58 mm, then a soft 14 mm radius shoulder to the 20.4 mm neck. Two wall faces with 0.9 mm thickness are visible at the open thread zone under the cap.",
+   "size_mm": [
+    57,
+    57,
+    79
+   ],
+   "joins": "Neck carries the cap; label sits on the cone at the front",
+   "photos": [
+    "g3-hdpe-neck",
+    "g3-hdpe-4oz",
+    "g3-soap-label"
+   ],
+   "material": "White HDPE",
+   "details": [
+    "Mold parting line 0.15 mm high on both sides, 90 degrees from the label",
+    "Support bead 25 mm wide under the cap",
+    "Slight dent 0.6 mm deep on the right rear at 35 mm height"
+   ]
+  },
+  {
+   "id": "cap",
+   "shape": "White polypropylene screw cap with 60 vertical ribs 0.35 mm high over the upper 10.5 mm and a smooth 2.5 mm lower band. Top is flat with a 0.4 mm rounded edge and a 0.2 mm raised ring.",
+   "size_mm": [
+    23,
+    23,
+    14
+   ],
+   "joins": "Screwed on the neck, lower band 0.8 mm above the support bead",
+   "photos": [
+    "g3-hdpe-cap",
+    "g3-soap-label"
+   ],
+   "material": "White polypropylene",
+   "details": [
+    "Gate mark 1.5 mm in the center",
+    "Dried green ring under the band",
+    "Turned 20 degrees off the label axis"
+   ]
+  },
+  {
+   "id": "base",
+   "shape": "Foot underside pushed up 2.5 mm, leaving a contact ring 3 mm wide. Raised recycling triangle with 2 and HDPE, 9 mm wide, and mold number 4 next to it.",
+   "size_mm": [
+    44,
+    44,
+    2.5
+   ],
+   "joins": "One piece with the bottle",
+   "photos": [
+    "g3-hdpe-drawing"
+   ],
+   "material": "White HDPE",
+   "details": [
+    "Pinch-off line 22 mm long across the middle",
+    "Contact ring scuffed grey"
+   ]
+  },
+  {
+   "id": "label",
+   "shape": "Paper label 62 x 38 mm wrapped round the cone, cut as a slight arc so that its lower edge stays level. White field, text in dark green, green block 62 x 17 mm along the bottom.",
+   "size_mm": [
+    62,
+    38,
+    0.1
+   ],
+   "joins": "Glued flat 9 mm above the counter",
+   "photos": [
+    "g3-soap-label"
+   ],
+   "material": "Printed paper",
+   "details": [
+    "Right edge lifted 0.7 mm over 12 mm",
+    "Drip mark runs from the shoulder over the text",
+    "Left lower corner torn 4 mm"
+   ]
+  },
+  {
+   "id": "soap-level",
+   "shape": "Amber green liquid inside to 41 mm height, visible only as a 12 percent darker lower wall with a soft edge.",
+   "size_mm": [
+    52,
+    52,
+    38
+   ],
+   "joins": "Painted into the wall color as light transmission, no separate mesh",
+   "photos": [
+    "g3-nalgene-worn",
+    "g3-ldpe-bottle"
+   ],
+   "material": "White HDPE",
+   "details": [
+    "Edge tilted 0 degrees, level",
+    "2 mm darker meniscus line"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "cap",
+   "travel": "turn 1.5 times to open",
+   "gap_mm": "0.8 to the bead"
+  }
+ ],
+ "marks": [
+  {
+   "id": "brand",
+   "source": "ULTOR brand in place of the maker line",
+   "size_mm": [
+    17,
+    5
+   ],
+   "place": "label, upper left",
+   "sits": "printed, flat",
+   "text": "ULTOR",
+   "only_here": false
+  },
+  {
+   "id": "name",
+   "source": "g3-soap-label",
+   "size_mm": [
+    38,
+    9
+   ],
+   "place": "label, right of the brand",
+   "sits": "printed bold, dark green",
+   "text": "Tincture of Green Soap U.S.P.",
+   "only_here": false
+  },
+  {
+   "id": "text",
+   "source": "g3-soap-label",
+   "size_mm": [
+    40,
+    6
+   ],
+   "place": "under the name",
+   "sits": "printed 1.4 mm letters",
+   "text": "(Liniment Of Soft Soap)  30% Alcohol  FOR EXTERNAL USE ONLY",
+   "only_here": false
+  },
+  {
+   "id": "block",
+   "source": "net content line layout from g3-soap-label, size for this bottle",
+   "size_mm": [
+    62,
+    17
+   ],
+   "place": "green block, white letters 3 mm",
+   "sits": "printed",
+   "text": "4 FL OZ (118 mL)",
+   "only_here": false
+  },
+  {
+   "id": "recycle",
+   "source": "g3-pe-bottles shows the molded triangle form",
+   "size_mm": [
+    9,
+    9
+   ],
+   "place": "underside",
+   "sits": "raised 0.2 mm, three chasing arrows as molded before 2013, not the later plain triangle",
+   "text": "2 / HDPE",
+   "symbol": "three chasing arrows with 2",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "White HDPE",
+   "scan": [
+    "Plastic013A",
+    "Plastic013B",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    214,
+    211,
+    201
+   ],
+   "roughness": [
+    0.42,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "scuffs",
+     "where": "widest line at 8 mm height and contact ring",
+     "how": "grey hairlines round the bottle"
+    },
+    {
+     "what": "dried drip",
+     "where": "from the bead down the left front",
+     "how": "amber green translucent run 2 mm wide, glossy 0.25"
+    },
+    {
+     "what": "hand grease",
+     "where": "waist at 35 to 60 mm",
+     "how": "roughness lowered 0.1 with print shapes"
+    },
+    {
+     "what": "yellowing",
+     "where": "shoulder",
+     "how": "4 percent warmer"
+    }
+   ],
+   "uv": "1024 sheet, unrolled cone plus base disc, 6 px per mm; fine orange-peel bump 0.02 mm"
+  },
+  {
+   "name": "White polypropylene",
+   "scan": [
+    "Plastic010",
+    "Fingerprints002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    219,
+    216,
+    207
+   ],
+   "roughness": [
+    0.3,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "grime",
+     "where": "between the ribs",
+     "how": "brown grey line in every fourth to sixth groove"
+    },
+    {
+     "what": "dried soap",
+     "where": "under the lower band",
+     "how": "green crust 0.5 mm"
+    },
+    {
+     "what": "scratches",
+     "where": "top face",
+     "how": "short random hairlines"
+    }
+   ],
+   "uv": "512 sheet shared with the base mark, 9 px per mm"
+  },
+  {
+   "name": "Printed paper",
+   "scan": [
+    "Paper001",
+    "SurfaceImperfections012"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    222,
+    219,
+    204
+   ],
+   "roughness": [
+    0.45,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "drip stain",
+     "where": "center",
+     "how": "one brown green run 3 mm wide with a dark edge"
+    },
+    {
+     "what": "lifted edge",
+     "where": "right side",
+     "how": "paler paper fibre visible"
+    },
+    {
+     "what": "rubbed print",
+     "where": "over the widest line",
+     "how": "letters broken by a horizontal scuff"
+    }
+   ],
+   "uv": "1024 x 640 px flat rectangle, 16 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "White HDPE",
+   "Printed paper"
+  ],
+  "labels and print": [
+   "label"
+  ],
+  "seams and panel gaps": [
+   "bottle",
+   "cap"
+  ],
+  "vents and grilles": {
+   "absent": "sealed bottle without openings"
+  },
+  "hinges and latches": {
+   "absent": "screw cap only"
+  },
+  "feet and casters": {
+   "absent": "stands on its own foot ring"
+  },
+  "cables and strain relief": {
+   "absent": "no cables"
+  },
+  "welds": {
+   "absent": "nothing welded"
+  },
+  "screens and lights": {
+   "absent": "has no lamp or screen"
+  },
+  "back": [
+   "bottle"
+  ],
+  "underside": [
+   "base"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1800,
+   "keeps": "round body, shoulder, neck gap, ribbed cap, label with thickness, pushed up base; cap ribs in the normal map"
+  },
+  {
+   "triangles": 650,
+   "keeps": "body, shoulder, cap, label"
+  },
+  {
+   "triangles": 200,
+   "keeps": "body and cap with few sides"
+  },
+  {
+   "triangles": 70,
+   "keeps": "simple body and cap block"
+  }
+ ],
+ "steps": [
+  "Revolve the bottle profile from the listed heights and diameters at 64 sides, with the 5 mm foot roll and 14 mm shoulder.",
+  "Add parting line, support bead, pushed-up base and the raised triangle.",
+  "Model the cap with 60 ribs, set it 0.8 mm above the bead and turn it 20 degrees.",
+  "Project the arc-cut label on the cone, offset 0.1 mm, lift its right edge and tear the lower left corner.",
+  "Lay out wall, base, cap and label as listed and draw the label as sharp vector art.",
+  "Paint: base white, liquid level, drip, scuffs on the widest line, grease, grime in the ribs, label stains.",
+  "Dent the wall 0.6 mm at the right rear.",
+  "Bake three simpler versions and compare the outline with the original at 1.5 m."
+ ],
+ "proof": [
+  "Same view as Kit_23.png: cone outline, white cap, green block low on the front",
+  "Label close-up with every word readable",
+  "Rear with parting line and drip",
+  "Underside with triangle and pinch-off line",
+  "Next to the sample bottle: clearly a different content"
+ ],
+ "reuse": [
+  "Bottle blank and cap shape are the same as in sample-bottle; label, stains, dent and turn differ"
+ ],
+ "decisions": [
+  {
+   "question": "What is in the bottle?",
+   "chosen": "Tincture of Green Soap",
+   "why": "Real infirmary product; explains the green color block."
+  },
+  {
+   "question": "Real 4 oz bottles are straight, the original is a cone",
+   "chosen": "Keep the cone of the original",
+   "why": "The shape leads; tapered squeeze bottles exist, though no photo of exactly this one was found."
+  }
+ ],
+ "fasteners": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "open": [],
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "outline",
+   "original": "Six flat sides narrowing to the top",
+   "real": "Blown bottle is round with soft shoulders",
+   "photos": [
+    "g3-hdpe-neck",
+    "g3-hdpe-4oz"
+   ],
+   "build": "Truly round cone of 36 sides near with a soft shoulder; the taper of the original stays"
+  },
+  {
+   "feature": "screw cap",
+   "original": "A small square block",
+   "real": "Round ribbed screw cap with a smooth band",
+   "photos": [
+    "g3-hdpe-cap"
+   ],
+   "build": "Round cap with ribs in the relief map and a thin gap to the shoulder"
+  },
+  {
+   "feature": "label",
+   "original": "A blurred green field",
+   "real": "A printed paper label wrapped round the body",
+   "photos": [
+    "g3-soap-label"
+   ],
+   "build": "Sharp paper label with a dark green text and a green block"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a bold dark green and cream label with large letters that can be read from a step away",
+   "kept": "Large dark green name on a cream label, with the bright green block of the game"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary lab islands",
+   "multiplayer copy of the prison"
+  ]
+ },
+ "photo_sources": {
+  "g3-soap-label": {
+   "object": "reagent bottle",
+   "source": "https://www.grahamfield.com/Medical_Product/Tincture_of_Green_Soap__U_S_P_.aspx?p=173",
+   "license": "unstated, reference use only"
+  },
+  "g3-hdpe-neck": {
+   "object": "reagent bottle",
+   "source": "https://www.paramountglobal.com/uk/products/plastic-containers/diamond-round-bottles/4oz-24-410-hdpe/",
+   "license": "unstated, reference use only"
+  },
+  "g3-hdpe-4oz": {
+   "object": "sample bottle",
+   "source": "https://www.thecarycompany.com/4-oz-white-hdpe-plastic-cylinder-bottle-24mm",
+   "license": "unstated, reference use only"
+  },
+  "g3-hdpe-cap": {
+   "object": "rinse bottle",
+   "source": "https://www.comar.com/catalog/packers/32-oz-f-style-handleware-bottle-33-400-hdpe",
+   "license": "unstated, reference use only"
+  },
+  "g3-hdpe-drawing": {
+   "object": "rinse bottle",
+   "source": "https://www.comar.com/catalog/packers/32-oz-f-style-handleware-bottle-33-400-hdpe",
+   "license": "unstated, reference use only"
+  },
+  "g3-nalgene-worn": {
+   "object": "sample bottle",
+   "source": "https://commons.wikimedia.org/wiki/File:Nalgene_bottles.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-ldpe-bottle": {
+   "object": "sample bottle",
+   "source": "https://commons.wikimedia.org/wiki/File:LDPE_bottle.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

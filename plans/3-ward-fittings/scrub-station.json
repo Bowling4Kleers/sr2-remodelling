@@ -1,0 +1,1179 @@
+{
+ "object": "Scrub station",
+ "slug": "scrub-station",
+ "file": "PrisonNext/Review/Ward/game/Infirmary_LOD0.glb, node \"Scrub station\"",
+ "original": {
+  "size_mm": [
+   1794,
+   663,
+   1510
+  ],
+  "features": [
+   "Long two-place trough between two off-white side panels that slope up to a tall back panel.",
+   "Blue band on the front edge of the trough and along the top of the back panel.",
+   "Steel grey sloping front below the band; two brown doors with a black upright latch each.",
+   "Two wall gooseneck faucets with cross handles.",
+   "Two olive plates, each with a bright red lit field; white dispenser between them."
+  ],
+  "places": [
+   "One, back against the ward wall."
+  ]
+ },
+ "current": {
+  "faults": [
+   "Trough is a flat box without drain fall.",
+   "Blue bands are plain blocks, side panels plain boards.",
+   "Faucets have no wall flange detail or red and blue index.",
+   "Red fields are painted, not lit.",
+   "No pipes behind or below."
+  ],
+  "keep": "Outline, colors, places of faucets, plates, dispenser, doors and latches."
+ },
+ "counterpart": {
+  "variant": "STERIS Flexmatic two-bay scrub sink body, with wall-mounted T&S B-0330 gooseneck faucets",
+  "why": "The STERIS sink has the same sloping side panels, one deep trough and panels below. The faucets come through the back panel in the original, which is the T&S wall type.",
+  "sources": [
+   "https://healthcare.steris.com/en-ca/ca/products/scrub-sinks",
+   "https://www.webstaurantstore.com/ts-b-0330-04-wall-mounted-surgical-sink-faucet-with-8-adjustable-centers-10-7-8-high-rigid-gooseneck-eterna-cartridges-and-4-wrist-action-handles/510B033004.html",
+   "https://web.archive.org/web/20040725085429/http://www.steris.com:80/explore/view_product_list.cfm?applicationid=202&applicationname=Scrub%20Sink",
+   "https://web.archive.org/web/20010424055012/http://tsbrass.com:80/cgi-bin/item.cgi?item=b-0330-04"
+  ],
+  "period": {
+   "introduced": "by 2004",
+   "source": "STERIS page Amsco Flexmatic Scrub Station, copyright 1998-2004, stored 25 July 2004: https://web.archive.org/web/20040725085429/http://www.steris.com:80/explore/view_product_list.cfm?applicationid=202&applicationname=Scrub%20Sink",
+   "note": "On sale in 2004 at the latest."
+  },
+  "faucet_period": {
+   "introduced": "by 2001",
+   "source": "T&S Brass page B-0330-04, copyright 1998, stored 24 April 2001: https://web.archive.org/web/20010424055012/http://tsbrass.com:80/cgi-bin/item.cgi?item=b-0330-04",
+   "note": "Wall gooseneck faucet, on sale in 2001 at the latest."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole",
+   "mm": [
+    1794,
+    663,
+    1510
+   ],
+   "from": "mesh 1317 measured"
+  },
+  {
+   "what": "Side panel",
+   "mm": [
+    24,
+    642,
+    873
+   ],
+   "from": "mesh 1317, front height 873, sloping to 1100 at the back panel"
+  },
+  {
+   "what": "Front band",
+   "mm": [
+    1750,
+    72,
+    47
+   ],
+   "from": "mesh 1317: 873 to 920 mm high"
+  },
+  {
+   "what": "Doors",
+   "mm": [
+    847,
+    18,
+    511
+   ],
+   "from": "mesh 1317: 12 to 523 mm high"
+  },
+  {
+   "what": "Trough floor at the drains",
+   "mm": 528,
+   "from": "mesh 1317 drain discs at 528 to 535 mm"
+  },
+  {
+   "what": "Drain discs",
+   "mm": 59,
+   "from": "mesh 1317, centers 465 and 1340 mm from the left, 271 mm from the back"
+  },
+  {
+   "what": "Faucet flange",
+   "mm": 53,
+   "from": "mesh 1317, center height 1168 mm, 461 and 1336 mm from the left"
+  },
+  {
+   "what": "Spout",
+   "mm": [
+    172,
+    1330,
+    1203
+   ],
+   "from": "mesh 1317: reach, top height and outlet height"
+  },
+  {
+   "what": "Control plates",
+   "mm": [
+    194,
+    10,
+    119
+   ],
+   "from": "mesh 1317: 1274 to 1393 mm high, from 155 and from 1060 mm"
+  },
+  {
+   "what": "Dispenser",
+   "mm": [
+    92,
+    51,
+    152
+   ],
+   "from": "mesh 1317: from 853 mm, 1242 to 1394 mm high"
+  },
+  {
+   "what": "Door latch",
+   "mm": [
+    25,
+    24,
+    107
+   ],
+   "from": "mesh 1317: 404 to 511 mm high"
+  }
+ ],
+ "views": {
+  "front": [
+   "g3-scrub-steris",
+   "g3-scrub-panels",
+   "g3-scrub-white"
+  ],
+  "side": [
+   "g3-scrub-trough",
+   "g3-scrub-steris"
+  ],
+  "top": [
+   "g3-scrub-trough",
+   "g3-scrub-steris"
+  ],
+  "back": [
+   "g3-sink-rear"
+  ],
+  "underside": [
+   "g3-scrub-ward"
+  ]
+ },
+ "parts": [
+  {
+   "id": "back-panel",
+   "shape": "Off-white laminate panel 1794 wide, from 530 to 1463 mm height, leaning back 18 mm from bottom to top, 20 mm thick, edges with 1 mm radius.",
+   "size_mm": [
+    1794,
+    88,
+    933
+   ],
+   "joins": "Screwed to the wall frame, sealed to the trough",
+   "photos": [
+    "g3-scrub-white",
+    "g3-scrub-trough"
+   ],
+   "material": "White laminate",
+   "details": [
+    "Cream sealant bead 5 mm along the trough",
+    "Seam at the middle, 0.6 mm"
+   ]
+  },
+  {
+   "id": "side-panels",
+   "shape": "Two panels 24 mm thick and 642 mm deep. Top edge runs level 60 mm from the front, then climbs from 873 to 1100 mm at the back.",
+   "size_mm": [
+    24,
+    642,
+    1100
+   ],
+   "joins": "Screwed to trough, back and floor cleats",
+   "photos": [
+    "g3-scrub-steris",
+    "g3-scrub-white"
+   ],
+   "material": "White laminate",
+   "details": [
+    "Edge strip 1 mm, open for 80 mm at the lower front",
+    "Swollen bottom 6 mm high from mop water"
+   ]
+  },
+  {
+   "id": "trough",
+   "shape": "Stainless trough 1746 mm long, 560 deep, floor falling 12 mm to two drains, corners with 25 mm radius, 1.2 mm sheet.",
+   "size_mm": [
+    1746,
+    560,
+    370
+   ],
+   "joins": "Hangs between the sides, front edge wraps under the blue band",
+   "photos": [
+    "g3-scrub-trough",
+    "g3-scrub-steris"
+   ],
+   "material": "Brushed steel",
+   "details": [
+    "Weld at both ends ground to a satin line",
+    "Floor dished 2 mm around each drain"
+   ]
+  },
+  {
+   "id": "trough-front",
+   "shape": "Sloping steel front below the band, from 662 mm depth at the top to 510 mm at the door head, with 12 mm folded lower edge.",
+   "size_mm": [
+    1746,
+    150,
+    350
+   ],
+   "joins": "One sheet with the trough",
+   "photos": [
+    "g3-scrub-trough",
+    "g3-scrub-white"
+   ],
+   "material": "Brushed steel",
+   "details": [
+    "Two shallow knee dents 60 mm wide, 1 mm deep",
+    "Folded edge returns 12 mm"
+   ]
+  },
+  {
+   "id": "front-band",
+   "shape": "Blue solid-plastic edge 47 mm high and 72 mm deep with 6 mm rounded edges, hand worn in two zones.",
+   "size_mm": [
+    1750,
+    72,
+    47
+   ],
+   "joins": "Glued over the trough edge",
+   "photos": [
+    "g3-scrub-steris"
+   ],
+   "material": "Blue plastic",
+   "details": [
+    "Joint at the middle",
+    "Cut mark 3 mm near the right end"
+   ]
+  },
+  {
+   "id": "top-band",
+   "shape": "Same blue plastic along the top of the back panel, 47 mm high, 24 mm deep, dust on the top face.",
+   "size_mm": [
+    1794,
+    24,
+    47
+   ],
+   "joins": "Glued on the panel edge",
+   "photos": [
+    "g3-scrub-white"
+   ],
+   "material": "Blue plastic",
+   "details": [
+    "Ends flush with the sides",
+    "Right end lifted 1 mm"
+   ]
+  },
+  {
+   "id": "drains",
+   "shape": "Strainer drain 59 mm across: ring, dished plate with center screw and 24 holes of 5 mm in two circles.",
+   "size_mm": [
+    59,
+    59,
+    12
+   ],
+   "joins": "Threaded into the trough floor, gasket 1 mm",
+   "photos": [
+    "g3-scrub-ward"
+   ],
+   "material": "Chrome",
+   "details": [
+    "Hair and soap scum on the left one",
+    "Rust ring at the edge"
+   ]
+  },
+  {
+   "id": "faucets",
+   "shape": "Two gooseneck faucets: 53 mm wall flange, body 38 mm, 15.9 mm tube rising to 1330 and dropping to 1203 mm, 172 mm reach.",
+   "size_mm": [
+    53,
+    206,
+    190
+   ],
+   "joins": "Threaded through the back panel, nut behind",
+   "photos": [
+    "g3-scrub-faucet"
+   ],
+   "material": "Chrome",
+   "details": [
+    "Aerator 22 mm with flat sides",
+    "Outlet drop of lime on the left one"
+   ]
+  },
+  {
+   "id": "cross-handles",
+   "shape": "Four-arm handle 45 mm across on the front of each body, arms 9 mm thick with ball ends, round index button 14 mm.",
+   "size_mm": [
+    45,
+    34,
+    45
+   ],
+   "joins": "Splined stem, screw under the index button",
+   "photos": [
+    "g3-scrub-faucet"
+   ],
+   "material": "Chrome",
+   "details": [
+    "One faucet turned 20 degrees",
+    "Index split red and blue"
+   ]
+  },
+  {
+   "id": "control-plates",
+   "shape": "Two olive metal plates 194 x 119 x 10 mm with 3 mm bevel; red window 46 x 25 mm set 1 mm deep in a black frame, right of the middle.",
+   "size_mm": [
+    194,
+    10,
+    119
+   ],
+   "joins": "Four corner screws to the back panel",
+   "photos": [
+    "g3-scrub-ward",
+    "g3-scrub-steris"
+   ],
+   "material": "Olive enamel",
+   "details": [
+    "Window sits 22 mm from the right edge",
+    "Conduit hidden behind the panel"
+   ]
+  },
+  {
+   "id": "red-windows",
+   "shape": "Translucent red acrylic windows with ribs inside and a lamp behind, bright in the middle and falling off to the rim.",
+   "size_mm": [
+    46,
+    4,
+    25
+   ],
+   "joins": "Snapped in the control plate frame",
+   "photos": [
+    "strip-pr610n",
+    "rocker-switch"
+   ],
+   "material": "Red lens",
+   "details": [
+    "0.4 mm gap to the frame",
+    "Left one 15 percent dimmer"
+   ]
+  },
+  {
+   "id": "dispenser",
+   "shape": "White soap dispenser 92 x 51 x 152 mm, bowed front, slot window showing 40 percent soap, push lever 15 mm wide low in front, nozzle below.",
+   "size_mm": [
+    92,
+    51,
+    152
+   ],
+   "joins": "Slides on a wall plate fixed with two screws",
+   "photos": [
+    "g3-scrub-ward",
+    "g3-scrub-white"
+   ],
+   "material": "White plastic",
+   "details": [
+    "Lever gap 1 mm",
+    "Pink dried drop at the nozzle"
+   ]
+  },
+  {
+   "id": "doors",
+   "shape": "Two brown laminate doors 847 x 511 x 18 mm, tipped 29 mm inward from foot to head, 27 mm between them.",
+   "size_mm": [
+    847,
+    18,
+    511
+   ],
+   "joins": "Two concealed hinges at the lower edge, latch at the top",
+   "photos": [
+    "g3-scrub-panels"
+   ],
+   "material": "Brown laminate",
+   "details": [
+    "Lower corners swollen",
+    "Water stains rising 60 mm"
+   ]
+  },
+  {
+   "id": "latches",
+   "shape": "Black turn latch: base 25 x 107 mm, knob 21 mm, steel tongue, one on each door near the center top.",
+   "size_mm": [
+    25,
+    24,
+    107
+   ],
+   "joins": "Two screws through the door",
+   "photos": [
+    "g3-scrub-panels"
+   ],
+   "material": "Black plastic",
+   "details": [
+    "Paint worn at the knob",
+    "Left latch 5 degrees off"
+   ]
+  },
+  {
+   "id": "trap",
+   "shape": "Waste pipe under each drain with 38 mm tailpiece, slip nuts and P-trap joining into one wall outlet; seen when a door is open and from below.",
+   "size_mm": [
+    900,
+    250,
+    330
+   ],
+   "joins": "Slip joints, wall flange",
+   "photos": [
+    "g3-scrub-ward"
+   ],
+   "material": "Chrome",
+   "details": [
+    "Green lime at one nut",
+    "Two flexible supply hoses beside it"
+   ]
+  },
+  {
+   "id": "wall-mount",
+   "shape": "Rear of the wall panel: 25 mm folded flanges, three 330 mm hanging clips under the upper edge and slots 20 x 7 mm every 400 mm along the lower flange.",
+   "size_mm": [
+    1794,
+    25,
+    933
+   ],
+   "joins": "Clips screwed to the wall, flanges screwed through the slots",
+   "photos": [
+    "g3-sink-rear"
+   ],
+   "material": "Brushed steel",
+   "details": [
+    "Two copper supply pairs at 1168 mm height",
+    "48 mm waste pipe into the wall at 420 mm"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plate-screws",
+   "type": "oval machine screw #6-32",
+   "head": "oval 7 mm",
+   "drive": "slotted",
+   "finish": "steel, dull",
+   "size_mm": [
+    7,
+    2,
+    19
+   ],
+   "count": 8,
+   "where": "corners of the control plates",
+   "photos": [
+    "ward-socket0"
+   ]
+  },
+  {
+   "id": "latch-screws",
+   "type": "machine screw #8-32",
+   "head": "pan 8 mm",
+   "drive": "Phillips",
+   "finish": "black",
+   "size_mm": [
+    8,
+    2.5,
+    22
+   ],
+   "count": 4,
+   "where": "ends of the latch bases",
+   "photos": [
+    "screw-632-hex"
+   ]
+  },
+  {
+   "id": "panel-screws",
+   "type": "screw with cover cap",
+   "head": "cap 12 mm",
+   "drive": "none",
+   "finish": "cream cap",
+   "size_mm": [
+    12,
+    2,
+    35
+   ],
+   "count": 10,
+   "where": "side panels, 40 mm from front and back edges",
+   "photos": [
+    "g3-scrub-white"
+   ]
+  },
+  {
+   "id": "drain-screw",
+   "type": "machine screw #10-24",
+   "head": "flat 9 mm",
+   "drive": "slotted",
+   "finish": "chrome",
+   "size_mm": [
+    9,
+    2,
+    12
+   ],
+   "count": 2,
+   "where": "center of each strainer",
+   "photos": [
+    "g3-scrub-ward"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "cross-handles",
+   "travel": "quarter turn",
+   "gap_mm": "9 to the back panel, 14 to the tube"
+  },
+  {
+   "part": "doors",
+   "travel": "tilt open 70 degrees from the top",
+   "gap_mm": "3 to side panels, 27 between doors, 2 to the floor rail"
+  },
+  {
+   "part": "latches",
+   "travel": "turns 90 degrees",
+   "gap_mm": "0.5 on the base"
+  },
+  {
+   "part": "dispenser",
+   "travel": "lever pushes in 14 mm",
+   "gap_mm": "1 around the lever"
+  }
+ ],
+ "glow": [
+  {
+   "part": "red-windows",
+   "color": "red, RGB 255 58 40, steady",
+   "where": "both windows in the olive plates; brightest in the middle, 45 percent at the rim, soft red reach of 120 mm on the white panel, no light on the room"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "trap",
+   "standard": "1-1/2 in tubular waste, slip joint nuts",
+   "depth_mm": 38
+  },
+  {
+   "part": "faucets",
+   "standard": "1/2 in NPT female supply behind the panel",
+   "depth_mm": 14
+  }
+ ],
+ "marks": [
+  {
+   "id": "plate",
+   "source": "brand only",
+   "size_mm": [
+    34,
+    7
+   ],
+   "place": "control plates, left of the window",
+   "sits": "white print, worn",
+   "text": "ULTOR",
+   "only_here": false
+  },
+  {
+   "id": "window",
+   "source": "plain function text for the lit field, simple capital letters",
+   "size_mm": [
+    34,
+    6
+   ],
+   "place": "below each window",
+   "sits": "white print",
+   "text": "WATER ON",
+   "only_here": false
+  },
+  {
+   "id": "dispenser",
+   "source": "plain product type; brand rule",
+   "size_mm": [
+    50,
+    18
+   ],
+   "place": "dispenser front",
+   "sits": "printed label, flat",
+   "text": "ULTOR ANTIMICROBIAL SOAP",
+   "only_here": false
+  },
+  {
+   "id": "wash",
+   "source": "short own wording of the usual hand wash duty; sheet place seen in g3-scrub-ward",
+   "size_mm": [
+    140,
+    90
+   ],
+   "place": "back panel, below the left plate",
+   "sits": "laminated sheet held by four tape strips",
+   "text": "SCRUB HANDS AND FOREARMS WITH SOAP. RINSE. DRY.",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "White laminate",
+   "scan": [
+    "Plastic013A",
+    "Plastic013B",
+    "SurfaceImperfections010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    214,
+    212,
+    203
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "dried splashes",
+     "where": "back panel, 300 mm above the trough",
+     "how": "pale drops and runs"
+    },
+    {
+     "what": "brown edges",
+     "where": "joints and screw caps",
+     "how": "1 to 2 mm lines"
+    },
+    {
+     "what": "kicks",
+     "where": "side panels below 250 mm",
+     "how": "grey scuffs"
+    },
+    {
+     "what": "yellowing",
+     "where": "around the dispenser",
+     "how": "8 percent"
+    }
+   ],
+   "uv": "Two 4096 sheets, 1.8 px per mm on back and sides"
+  },
+  {
+   "name": "Brushed steel",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "Scratches002",
+    "SurfaceImperfections011"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    152,
+    154,
+    151
+   ],
+   "roughness": [
+    0.28,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "water spots",
+     "where": "trough walls",
+     "how": "round dull marks"
+    },
+    {
+     "what": "soap scum",
+     "where": "around drains",
+     "how": "grey white film"
+    },
+    {
+     "what": "scratches",
+     "where": "trough floor",
+     "how": "arcs and short lines"
+    },
+    {
+     "what": "rust tea stain",
+     "where": "end welds",
+     "how": "thin brown"
+    }
+   ],
+   "uv": "4096 x 2048 px, grain along the length, 2 px per mm"
+  },
+  {
+   "name": "Blue plastic",
+   "scan": [
+    "Plastic008",
+    "Scratches004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    48,
+    91,
+    158
+   ],
+   "roughness": [
+    0.4,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "pale rubbing",
+     "where": "two hand zones 400 mm wide",
+     "how": "lighter, roughness 0.35"
+    },
+    {
+     "what": "scratches",
+     "where": "upper edge",
+     "how": "whitish"
+    },
+    {
+     "what": "dust",
+     "where": "top band",
+     "how": "grey"
+    }
+   ],
+   "uv": "2048 x 256 px strip per band, 1.2 px per mm plus fine grain"
+  },
+  {
+   "name": "Chrome",
+   "scan": [
+    "Metal049B",
+    "Fingerprints004"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    196,
+    197,
+    196
+   ],
+   "roughness": [
+    0.08,
+    0.3
+   ],
+   "wear": [
+    {
+     "what": "lime",
+     "where": "outlets and nuts",
+     "how": "white crust 0.5 mm"
+    },
+    {
+     "what": "fingerprints",
+     "where": "handles",
+     "how": "dull smears"
+    },
+    {
+     "what": "pitting",
+     "where": "flanges",
+     "how": "dark dots"
+    }
+   ],
+   "uv": "1024 sheet, 5 px per mm"
+  },
+  {
+   "name": "Olive enamel",
+   "scan": [
+    "PaintedMetal014",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    86,
+    85,
+    66
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "worn edge",
+     "where": "corners",
+     "how": "grey metal"
+    },
+    {
+     "what": "water runs",
+     "where": "below screws",
+     "how": "thin brown"
+    },
+    {
+     "what": "grease",
+     "where": "around the window",
+     "how": "dull"
+    }
+   ],
+   "uv": "512 sheet, 4 px per mm"
+  },
+  {
+   "name": "Red lens",
+   "scan": [
+    "Plastic007",
+    "Scratches001"
+   ],
+   "finish": "clear",
+   "rgb": [
+    214,
+    40,
+    30
+   ],
+   "roughness": [
+    0.15,
+    0.35
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "middle",
+     "how": "fine"
+    },
+    {
+     "what": "dust",
+     "where": "rim",
+     "how": "dark line"
+    },
+    {
+     "what": "fading",
+     "where": "upper half",
+     "how": "lighter 8 percent"
+    }
+   ],
+   "uv": "256 sheet, 6 px per mm, light mask in its own map"
+  },
+  {
+   "name": "White plastic",
+   "scan": [
+    "Plastic013A",
+    "SurfaceImperfections015"
+   ],
+   "finish": "textured",
+   "rgb": [
+    214,
+    210,
+    198
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "soap drips",
+     "where": "below the nozzle",
+     "how": "glossy pale pink"
+    },
+    {
+     "what": "grey touch",
+     "where": "lever",
+     "how": "dull film"
+    },
+    {
+     "what": "dust",
+     "where": "top",
+     "how": "grey"
+    }
+   ],
+   "uv": "512 sheet, 4 px per mm"
+  },
+  {
+   "name": "Brown laminate",
+   "scan": [
+    "Wood067",
+    "Wood049",
+    "Scratches004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    88,
+    52,
+    40
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "water stain",
+     "where": "lower 60 mm",
+     "how": "dark tide"
+    },
+    {
+     "what": "chipped edge",
+     "where": "lower corners",
+     "how": "pale chipboard"
+    },
+    {
+     "what": "knee scuffs",
+     "where": "upper third",
+     "how": "dull bands"
+    }
+   ],
+   "uv": "2048 sheet per door pair, grain along the width, 1.6 px per mm"
+  },
+  {
+   "name": "Black plastic",
+   "scan": [
+    "Plastic012B"
+   ],
+   "finish": "textured",
+   "rgb": [
+    34,
+    33,
+    32
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "worn",
+     "where": "knob",
+     "how": "shiny"
+    },
+    {
+     "what": "dust",
+     "where": "base corners",
+     "how": "grey"
+    },
+    {
+     "what": "scratches",
+     "where": "edge",
+     "how": "pale"
+    }
+   ],
+   "uv": "256 sheet, 4 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "White laminate",
+   "Brushed steel",
+   "Blue plastic",
+   "Brown laminate"
+  ],
+  "labels and print": [
+   "control-plates",
+   "dispenser"
+  ],
+  "seams and panel gaps": [
+   "trough",
+   "back-panel",
+   "doors"
+  ],
+  "vents and grilles": {
+   "absent": "sink body has no vents"
+  },
+  "hinges and latches": [
+   "doors",
+   "latches"
+  ],
+  "feet and casters": [
+   "side-panels"
+  ],
+  "cables and strain relief": [
+   "trap",
+   "faucets"
+  ],
+  "welds": [
+   "trough"
+  ],
+  "screens and lights": [
+   "red-windows"
+  ],
+  "back": [
+   "trap",
+   "back-panel"
+  ],
+  "underside": [
+   "trap",
+   "trough"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 26500,
+   "keeps": "trough radii, strainer holes, faucets, latches, traps"
+  },
+  {
+   "triangles": 8600,
+   "keeps": "holes in the normal map, 12-sided tubes"
+  },
+  {
+   "triangles": 2100,
+   "keeps": "simple faucets, plates, lit windows"
+  },
+  {
+   "triangles": 260,
+   "keeps": "main panels, bands, two spout lines"
+  }
+ ],
+ "steps": [
+  "Build side panels, back panel and doors on the measured heights; keep the lean of the back panel and door tilt.",
+  "Build the trough with 25 mm radii, 12 mm fall and front slope; cut two drains at 465 and 1340 mm.",
+  "Add blue bands with rounded edges, joint and worn zones.",
+  "Model one faucet with cross handle; place the second with another handle angle.",
+  "Add control plates with separate red windows, ribs and glow material; check that they shine in a dark room.",
+  "Add dispenser with lever, soap window and nozzle between the plates.",
+  "Add the rear flanges, hanging clips, slots, supply pairs and waste pipe behind the panel.",
+  "Add latches, hinges, screws, caps and the trap with supplies.",
+  "Lay out sheets, paint splashes, scum, lime, scuffs and tide marks.",
+  "Place labels and the laminated sheet flat, then bake simpler versions with the lit windows kept."
+ ],
+ "proof": [
+  "Same view as Sink.png",
+  "Straight front with measured points laid over it",
+  "Trough from above with drains",
+  "Faucet and handle close-up",
+  "Control plate and dispenser close-up in dim light",
+  "Doors, latches and lower edge",
+  "Under the trough with a door open"
+ ],
+ "decisions": [
+  {
+   "question": "Cross handles or wrist blades?",
+   "chosen": "Cross handles like the original",
+   "why": "The faucet body follows the T&S photo, but the original clearly shows four arms."
+  },
+  {
+   "question": "White laminate or all steel?",
+   "chosen": "White laminate panels with a steel trough",
+   "why": "The original panels are off-white and only the sloped front reads as metal."
+  },
+  {
+   "question": "Is the red field a button or a lamp?",
+   "chosen": "A lit red window behind acrylic",
+   "why": "It is the brightest thing on the original and has to glow."
+  }
+ ],
+ "cushions": [],
+ "reuse": [],
+ "open": [],
+ "class": "device",
+ "limits": [
+  {
+   "feature": "trough",
+   "original": "A flat box with a painted grey front",
+   "real": "Pressed steel trough with round corners and a fall to the drains",
+   "photos": [
+    "g3-scrub-trough",
+    "g3-scrub-steris"
+   ],
+   "build": "Trough with 25 radius corners, 12 fall and two real drains"
+  },
+  {
+   "feature": "faucets",
+   "original": "Bent sticks with a cross of flat bars",
+   "real": "Round chromed pipe in a smooth arc on a flanged body",
+   "photos": [
+    "g3-scrub-faucet",
+    "g3-scrub-ward"
+   ],
+   "build": "Round gooseneck of 12 sides with a smooth arc, body, flange and cross handles with ball ends"
+  },
+  {
+   "feature": "doors",
+   "original": "Two brown pictures with a black dash",
+   "real": "Hung panels with gaps, edges and turn latches",
+   "photos": [
+    "g3-scrub-panels",
+    "g3-scrub-steris"
+   ],
+   "build": "Separate doors 18 thick with gaps, edge strips and real latches"
+  },
+  {
+   "feature": "red fields",
+   "original": "Bright red spots painted on",
+   "real": "A lamp behind a ribbed red window",
+   "photos": [
+    "strip-pr610n",
+    "rocker-switch"
+   ],
+   "build": "Lit red window 1 deep in a black frame, brighter in the middle"
+  },
+  {
+   "feature": "panels",
+   "original": "Flat boards with sharp edges",
+   "real": "Laminate or enamel panels with edge strips and screws",
+   "photos": [
+    "g3-scrub-white",
+    "g3-scrub-ward"
+   ],
+   "build": "Panels with thin edge line, softened edges and screws"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake is clean white with blue bands and dark brown doors, a clear three color scheme like the original",
+   "kept": "Panels go back to a clean off white; the grey concrete look of the rebuilt back panel is not used; blue and brown stay clear"
+  },
+  {
+   "better": "The rebuilt version has a good drain, latches and pipes",
+   "kept": "Drain, latches and pipes are kept"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison riot and infirmary rooms (sr2_intsrmisprison02), two stations"
+  ]
+ },
+ "photo_sources": {
+  "g3-scrub-steris": {
+   "object": "scrub station",
+   "source": "https://healthcare.steris.com/en-ca/ca/products/scrub-sinks",
+   "license": "unstated, reference use only"
+  },
+  "g3-scrub-panels": {
+   "object": "scrub station",
+   "source": "https://www.webstaurantstore.com/elkay-ewsf26026kwsc-stainless-steel-wall-hung-double-bowl-surgeon-scrub-sink-kit-with-hands-free-operation-26-x-16-1-4-x-11-bowl/438EF26026KS.html",
+   "license": "unstated, reference use only"
+  },
+  "g3-scrub-white": {
+   "object": "scrub station",
+   "source": "https://healthmanagement.org/products/view/stainless-steel-surgical-sink-2-station-lav-1-2-3-4-5-centro-forniture-sanitarie",
+   "license": "unstated, reference use only"
+  },
+  "g3-scrub-trough": {
+   "object": "scrub station",
+   "source": "https://healthmanagement.org/products/view/stainless-steel-surgical-sink-2-station-lav-1-2-3-4-5-centro-forniture-sanitarie",
+   "license": "unstated, reference use only"
+  },
+  "g3-sink-rear": {
+   "object": "scrub station",
+   "source": "https://advancetabco.com/instruct_pdf/ScrubSink_instruct.pdf#page=3",
+   "license": "unstated, reference use only"
+  },
+  "g3-scrub-ward": {
+   "object": "scrub station",
+   "source": "https://commons.wikimedia.org/wiki/File:Whasing_basin_in_stainless_steel_for_hospital_-_Lavat%C3%B3rio.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-scrub-faucet": {
+   "object": "scrub station",
+   "source": "https://www.webstaurantstore.com/ts-b-0330-04-wall-mounted-surgical-sink-faucet-with-8-adjustable-centers-10-7-8-high-rigid-gooseneck-eterna-cartridges-and-4-wrist-action-handles/510B033004.html",
+   "license": "unstated, reference use only"
+  },
+  "strip-pr610n": {
+   "object": "Wiremold PR610N 6-outlet surge strip",
+   "source": "https://www.legrand.us/wiring-devices/outlets-and-receptacles/power-strips/plug-in-outlet-center-unit-120v-15a-6-o-l-lighted-switch-6-cord-value-grade-surge/p/pr610n",
+   "license": "unstated, reference use only"
+  },
+  "rocker-switch": {
+   "object": "Rocker power switch",
+   "source": "https://www.interpower.com/ic/designers/featured-product/interpower-switches-and-voltage-selector-featured-product.html",
+   "license": "unstated, reference use only"
+  },
+  "ward-socket0": {
+   "object": "Decora duplex receptacle",
+   "source": "https://store.leviton.com/products/15a-decora-duplex-receptacle-with-matching-wallplate-5675",
+   "license": "unstated, reference use only"
+  },
+  "screw-632-hex": {
+   "object": "6-32 hex washer head Phillips case screw",
+   "source": "https://commons.wikimedia.org/wiki/File:6-32_computer_screw_with_hexagonal_head_and_Phillips_drive.png",
+   "license": "Public domain"
+  }
+ }
+}

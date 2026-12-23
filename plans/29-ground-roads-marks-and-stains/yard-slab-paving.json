@@ -1,0 +1,593 @@
+{
+ "object": "Concrete slab paving of the cell yards and round the power building",
+ "slug": "yard-slab-paving",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   69000,
+   55000,
+   2200
+  ],
+  "features": [
+   "grey green slabs in a turned grid of about 4 m with dark joints",
+   "broom lines",
+   "brown wash round drains",
+   "lost corners with gravel and weeds",
+   "slabs at the power building are pale grey with darker edges, board marked side walls 2 m high where the terrace ends"
+  ],
+  "places": [
+   "6 objects, number, list name and place x, height, z in metres; sr2_chunk140 (3): 862 PI140_08_GrndTle03b at 1686.4, 32.2, -1070.3; 863 PI140_08_GrndTle03a at 1713.6, 32.2, -1080.3; 1163 PI140_08_GrndTle03 at 1679.7, 32.2, -1093.7 || sr2_chunk151 (3): 379 PI151_08_GrndTle01 at 1679.1, 32.2, -1109.1; 569 PI151_12psGround08 at 1578.8, 14.0, -1189.0; 761 PI151_12psGround03 at 1604.8, 15.7, -1173.0"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Cast in place concrete yard slabs with tooled control joints and broom finish",
+  "why": "The old texture has the straight fine lines of a broom and a dark tooled border on each 4 m square. Joint advice for slabs of about 6 in gives squares up to 15 ft, so the old 3.94 m grid is a true size.",
+  "sources": [
+   "https://www.jlconline.com/how-to/foundations/joints-in-concrete-slabs_o (joints in concrete slabs; opened; article of 2018, used for sizes only)",
+   "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (Federal Highway Administration, Distress Identification Guide, FHWA-RC-05-001, August 2005; opened, pages 7 to 40 read)",
+   "https://commons.wikimedia.org/wiki/Category:Concrete_pavements (opened; photos g29-co-old, g29-co-old2, g29-co-old3, g29-co-drive)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://www.jlconline.com/how-to/foundations/joints-in-concrete-slabs_o (joints in concrete slabs; opened; article of 2018, used for sizes only)",
+   "note": "Cast slabs with cut or tooled joints and broom finish are a plain method with no single start year; sizes read on the joint page."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "slab grid",
+   "mm": 3940,
+   "from": "original texture tile"
+  },
+  {
+   "what": "cell yard ground level, y",
+   "mm": [
+    32090,
+    32200
+   ],
+   "from": "original meshes, world height; new surface stays within 15"
+  },
+  {
+   "what": "power building upper slabs, y",
+   "mm": [
+    17370,
+    17570
+   ],
+   "from": "original mesh 151/569"
+  },
+  {
+   "what": "lower slabs east of the power building, y",
+   "mm": [
+    15840,
+    15970
+   ],
+   "from": "original mesh 151/761"
+  },
+  {
+   "what": "slab thickness at broken places",
+   "mm": 150,
+   "from": "estimate; joint page gives 4 in slab for 8 to 12 ft joints"
+  },
+  {
+   "what": "tooled joint, width and depth",
+   "mm": [
+    10,
+    40
+   ],
+   "from": "quarter of the thickness by the joint page"
+  },
+  {
+   "what": "tooled edge radius",
+   "mm": 6,
+   "from": "VA curb detail"
+  },
+  {
+   "what": "step between slabs",
+   "mm": 12,
+   "from": "estimate, largest one"
+  },
+  {
+   "what": "side wall height at the power building",
+   "mm": [
+    1560,
+    2050
+   ],
+   "from": "original mesh 151/569, from y 15.41"
+  }
+ ],
+ "views": {
+  "front": [
+   "g29-co-old",
+   "g29-co-old2",
+   "g29-co-drive"
+  ],
+  "back": [
+   "g29-co-new",
+   "g29-co-new2"
+  ],
+  "side": [
+   "g29-ss-plat",
+   "g29-as-drop"
+  ],
+  "top": [
+   "g29-co-old3",
+   "g29-ss-weed",
+   "g29-co-agg"
+  ],
+  "underside": {
+   "none": "The ground is never seen from below: soil, rock or the sea wall is under it everywhere on the island.",
+   "tried": [
+    "Commons category Asphalt concrete",
+    "Commons category Damaged roads",
+    "Commons category Pavement distress",
+    "Commons category Potholes in the United States"
+   ],
+   "instead": "No underside mesh. Where an edge is broken open, the side shows the layer thickness as in photos g29-cr-under and g29-cr-ring."
+  }
+ },
+ "parts": [
+  {
+   "id": "yard-slabs",
+   "shape": "Field of 4 m slabs in the four cell yard meshes, each slab a little tilted or sunk, outer slabs cut to the wall line as in the original.",
+   "size_mm": [
+    69000,
+    52500,
+    150
+   ],
+   "joins": "one low mesh per yard follows the old outline and heights; joints are in the material",
+   "photos": [
+    "g29-co-old",
+    "g29-co-old2",
+    "g29-co-old3"
+   ],
+   "material": "broom finished yard concrete",
+   "details": [
+    "broom lines",
+    "tooled border 50 wide",
+    "hairline cracks",
+    "gum, paint drips",
+    "brown wash at drains",
+    "dents where weights fell"
+   ]
+  },
+  {
+   "id": "joints",
+   "shape": "Control joints with rounded edges, filled with soil, moss and weeds, a few still with grey filler.",
+   "size_mm": [
+    3940,
+    10,
+    40
+   ],
+   "joins": "height and depth in the slab material; small weed cards at crossings from group 28",
+   "photos": [
+    "g29-ss-weed",
+    "g29-co-drive",
+    "g29-co-old3"
+   ],
+   "material": "open joint with soil and weeds",
+   "details": [
+    "edge chips each 200 to 500",
+    "ants sand",
+    "filler strip lifted once"
+   ]
+  },
+  {
+   "id": "broken-corners",
+   "shape": "Sixteen lost or cracked corners and strips, modeled as sunk shapes with tilted pieces and gravel.",
+   "size_mm": [
+    2400,
+    1600,
+    120
+   ],
+   "joins": "cut in the slab mesh along the old gravel outlines",
+   "photos": [
+    "g29-co-drive",
+    "g29-co-old",
+    "g29-cr-lostlayer"
+   ],
+   "material": "gravel and soil in lost corners",
+   "details": [
+    "broken face shows stones",
+    "two wire mesh ends bent up",
+    "dirt ramp made by feet"
+   ]
+  },
+  {
+   "id": "power-upper-slabs",
+   "shape": "Pale slabs round the power building, with darker rim lines and three corner fills in smoother concrete.",
+   "size_mm": [
+    30900,
+    23800,
+    150
+   ],
+   "joins": "meets sidewalk of asphalt-road, the pit frame and the grass bank at old heights",
+   "photos": [
+    "g29-co-new",
+    "g29-co-new2",
+    "g29-co-agg2"
+   ],
+   "material": "broom finished yard concrete",
+   "details": [
+    "rust drips from the building pipes",
+    "coal dust",
+    "patch with trowel arcs"
+   ]
+  },
+  {
+   "id": "power-side-walls",
+   "shape": "Edge band of the raised power building terrace and its board marked side walls, 2.05 m down to the grass and into the stair well.",
+   "size_mm": [
+    30700,
+    23800,
+    2050
+   ],
+   "joins": "walls stand in the ground 300 deep; steel rails of group 17 are bolted to the band; concrete steps in the well are 12stairsPower01 of group 17",
+   "photos": [
+    "g29-ss-plat",
+    "g29-co-seacap",
+    "g29-st-lime"
+   ],
+   "material": "board marked concrete wall",
+   "details": [
+    "board ridges each 250",
+    "edge band 300 high and smooth",
+    "damp foot",
+    "rail plate rust runs",
+    "one corner lost at the well"
+   ]
+  },
+  {
+   "id": "drain-rims",
+   "shape": "Smooth collars of 150 round the yard drains, set 10 lower than the slab.",
+   "size_mm": [
+    150,
+    2000,
+    10
+   ],
+   "joins": "takes the drain plan of group 11 in the middle",
+   "photos": [
+    "g29-ro-inlet",
+    "g29-co-new"
+   ],
+   "material": "broom finished yard concrete",
+   "details": [
+    "trowel finish",
+    "iron stain",
+    "crack from each corner"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "broom finished yard concrete",
+   "scan": [
+    "Concrete042A",
+    "brushed_concrete",
+    "cracked_concrete_02",
+    "Concrete036"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.47,
+    0.47,
+    0.42
+   ],
+   "roughness": [
+    0.7,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "broom lines",
+     "where": "whole slab, one direction per slab",
+     "how": "lines 3 to 5 apart, nearly gone in walk lanes"
+    },
+    {
+     "what": "water marks",
+     "where": "low corners",
+     "how": "dark film with moss in shade of the wall"
+    },
+    {
+     "what": "corner breaks",
+     "where": "one slab in six",
+     "how": "triangle of 200 to 700 lost or tilted 5 to 12"
+    }
+   ],
+   "uv": "six slab islands of 4 x 4 m at 2048 px plus broom detail at 1024 px/m; neighbors turned by the half turn so the broom line stays true; Repeats are hidden in four ways: tiles are drawn with random offset and turn per cell (stochastic tiling), two scans are mixed by a slow noise mask, one painted mask per sheet at 64 px/m carries paths, damp and moss, and the loose decals of the sibling plans break the rest."
+  },
+  {
+   "name": "open joint with soil and weeds",
+   "scan": [
+    "brown_mud_dry",
+    "Moss002",
+    "Leaf002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.21,
+    0.2,
+    0.14
+   ],
+   "roughness": [
+    0.85,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "lost filler",
+     "where": "two thirds of the length",
+     "how": "joint open 10 to 25 deep"
+    },
+    {
+     "what": "moss",
+     "where": "shaded joints",
+     "how": "green cushions 5 high"
+    },
+    {
+     "what": "pebbles",
+     "where": "at crossings",
+     "how": "small stones and glass bits"
+    }
+   ],
+   "uv": "trim strip 0.1 x 8 m, 1024 px/m, random start"
+  },
+  {
+   "name": "gravel and soil in lost corners",
+   "scan": [
+    "Gravel022",
+    "Ground079L",
+    "gravel_floor_02"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.42,
+    0.36,
+    0.28
+   ],
+   "roughness": [
+    0.9,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "trodden",
+     "where": "middle",
+     "how": "fine and flat"
+    },
+    {
+     "what": "loose edge",
+     "where": "at the slab side",
+     "how": "stones 10 to 40"
+    },
+    {
+     "what": "weeds",
+     "where": "corners",
+     "how": "roots of the plants from group 28"
+    }
+   ],
+   "uv": "2 x 2 m tile with random offset, 1024 px/m"
+  },
+  {
+   "name": "board marked concrete wall",
+   "scan": [
+    "concrete_wall_008",
+    "Concrete046",
+    "dirty_concrete"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.5,
+    0.49,
+    0.44
+   ],
+   "roughness": [
+    0.75,
+    0.93
+   ],
+   "wear": [
+    {
+     "what": "board ridges",
+     "where": "each 250 of height",
+     "how": "ridge 4 high, knocked off in places"
+    },
+    {
+     "what": "damp foot",
+     "where": "lowest 400",
+     "how": "dark green band"
+    },
+    {
+     "what": "lime runs",
+     "where": "below ridges",
+     "how": "thin white runs"
+    }
+   ],
+   "uv": "strip along the wall, 3 board forms, 1024 px/m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "broom finished yard concrete",
+   "open joint with soil and weeds",
+   "gravel and soil in lost corners",
+   "board marked concrete wall"
+  ],
+  "labels and print": {
+   "absent": "no words; the court lines are in painted-ground-markings"
+  },
+  "seams and panel gaps": [
+   "joints"
+  ],
+  "vents and grilles": [
+   "drain-rims"
+  ],
+  "hinges and latches": {
+   "absent": "no moving part"
+  },
+  "feet and casters": [
+   "yard-slabs"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable in this ground; wire mesh ends only at broken places"
+  },
+  "welds": {
+   "absent": "no weld; rails belong to group 17"
+  },
+  "screens and lights": {
+   "absent": "no lamp in the ground"
+  },
+  "back": [
+   "power-side-walls"
+  ],
+  "underside": [
+   "broken-corners"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "slab outlines, sixteen broken places, side walls with edge band"
+  },
+  {
+   "triangles": 2360,
+   "keeps": "as the old meshes"
+  },
+  {
+   "triangles": 900,
+   "keeps": "outlines and side walls only"
+  },
+  {
+   "triangles": 260,
+   "keeps": "flat yard outlines"
+  }
+ ],
+ "steps": [
+  "Take the outline and height of the six old meshes and rebuild the fields with long triangles, no cuts at the joints.",
+  "Lay the 4 m grid with the old turn in a second map channel so that joints stay where the old picture shows them.",
+  "Give each slab a random island, tilt up to 6 and tone from a per slab table stored in vertex color.",
+  "Cut the sixteen old gravel outlines in the mesh and model rim, tilted pieces and gravel floor.",
+  "Build the side walls of the power building terrace with top band and board marks and join them to the stair well of group 17.",
+  "Paint the mask sheet at 64 px/m: walk lanes, damp zones at walls, wash at drains, coal dust.",
+  "Place collars for the drains of group 11 and check that all benches, fences and columns touch the ground.",
+  "Compare the grid and dark places with t_y1, t_p1 and e_y4 at the same cameras."
+ ],
+ "proof": [
+  "Height at 200 test points differs by less than 15 from the old ground.",
+  "Grid lines match the old top picture within 100 over the whole yard.",
+  "No repeat of a crack or stain inside one yard view.",
+  "Side walls meet the grass and the stair well without a gap.",
+  "Drains, benches and rails stand without gap."
+ ],
+ "reuse": [
+  "drains: 11-yard/yard-drain",
+  "terraces and stairs: concrete-ground-stairs",
+  "grating pit: pit-with-steel-grating",
+  "marks: painted-ground-markings, litter-patches, ground-stains"
+ ],
+ "decisions": [
+  {
+   "question": "Model each joint?",
+   "chosen": "No, joints are height in the material",
+   "why": "flat areas must not carry triangles; only broken places are cut"
+  },
+  {
+   "question": "Which tint for the yard slabs?",
+   "chosen": "keep the green grey tone of the original",
+   "why": "the old slab material carries a dark grime layer over the pale concrete there, and nearly none at the power building"
+  },
+  {
+   "question": "Who makes the weeds?",
+   "chosen": "kept in group 28",
+   "why": "plants are planned there; this plan gives only soil in the joints"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g29-co-old": {
+   "object": "harbour apron",
+   "source": "https://commons.wikimedia.org/wiki/File:2023-04-26_14_26_46_60-year_old_concrete_driveway_severely_cracked_and_buckled_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-old2": {
+   "object": "harbour apron",
+   "source": "https://commons.wikimedia.org/wiki/File:2023-06-07_19_47_24_Sixty-year_old_cement_driveway_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-drive": {
+   "object": "harbour apron",
+   "source": "https://commons.wikimedia.org/wiki/File:2017-09-05_18_22_55_Concrete_driveway_severely_cracked_and_buckled_by_tree_roots_along_Glen_Mawr_Drive_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-new": {
+   "object": "yard slab paving",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-08-12_19_04_22_A_cement_driveway_after_being_edged_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-new2": {
+   "object": "yard slab paving",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-08-12_19_05_12_A_cement_driveway_after_being_edged_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-ss-plat": {
+   "object": "concrete ground stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Mount_Pleasant_inbound_platform.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g29-as-drop": {
+   "object": "asphalt road",
+   "source": "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (page 40)",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-old3": {
+   "object": "harbour apron",
+   "source": "https://commons.wikimedia.org/wiki/File:2023-06-09_18_26_03_Sixty-year_old_cement_driveway_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-ss-weed": {
+   "object": "concrete ground stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:0009_Pflanze_CC0_1.0.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-agg": {
+   "object": "harbour apron",
+   "source": "https://commons.wikimedia.org/wiki/File:Concrete_agrigate_path_detail,_Wanstead_%26_Snaresbrook_CC,_London_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-cr-lostlayer": {
+   "object": "cracks potholes and patches",
+   "source": "https://commons.wikimedia.org/wiki/File:2014-08-29_15_29_36_Patch_of_concrete_showing_through_the_asphalt_overlay_on_Lower_Ferry_Road_(Mercer_County_Route_643)_at_Stuyvesant_Avenue_in_Ewing,_New_Jersey.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-agg2": {
+   "object": "harbour apron",
+   "source": "https://commons.wikimedia.org/wiki/File:Concrete_agrigate_path_detail,_Wanstead_%26_Snaresbrook_CC,_London_03.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-seacap": {
+   "object": "harbour apron",
+   "source": "https://commons.wikimedia.org/wiki/File:FL_St_Augustine_seawall01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-st-lime": {
+   "object": "ground stains",
+   "source": "https://commons.wikimedia.org/wiki/File:Ausbl%C3%BChungen_fd_(2).JPG",
+   "license": "unstated, reference use only"
+  },
+  "g29-ro-inlet": {
+   "object": "asphalt road",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-07-09_17_18_40_Erosion_damage_at_a_storm_drain_along_Hemlock_Lane_at_Montague_Avenue_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

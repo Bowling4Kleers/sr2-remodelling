@@ -1,0 +1,527 @@
+{
+ "object": "Steel tube scaffolds with green net, a low deck tower and a heap of tubes",
+ "slug": "scaffold-towers",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   4445,
+   7693,
+   5142
+  ],
+  "features": [
+   "square towers of thin grey tubes with cross braces",
+   "dull green net or cloth hung on two or three sides",
+   "low tower with wood plank or net deck and hand rails",
+   "flat heap of tubes with crumpled green cloth",
+   "metal walkways between them",
+   "game colors, 0 to 255 on screen: E09_marquise_ca: tint.py 96,118,92 | B20_pipe_me: tint.py 113,118,120 | tw_catfloor_me: tint.py 144,135,122 (seen on the faces with its layers 144,134,122)"
+  ],
+  "places": [
+   "sr2_intmumisscimus, 11 object(s), world x, height, z in metres: object 52 -752.7, 63.1, -1616.1; object 51 -752.8, 63.1, -1616.0; object 59 -778.5, 63.1, -1627.6; object 61 -845.2, 63.1, -1624.0; object 64 -829.0, 63.1, -1609.9; object 77 -814.2, 63.1, -1639.5; object 172 -818.6, 63.1, -1605.0; object 186 -831.0, 61.1, -1626.2; object 187 -829.3, 63.6, -1627.5; object 188 -829.3, 63.6, -1627.5; object 43 -813.2, 59.5, -1639.2"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "tube and coupler scaffold with welded frames, coupler type of 1919, debris net",
+  "why": "round tubes, cross braces and platforms with rails are ordinary tube scaffolds; net is usual during building work inside",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scaffolding - universal coupler of 1919, tubes, couplers and boards as basic parts (read)",
+   "https://en.wikipedia.org/wiki/Expanded_metal - patent of 1884 (read)",
+   "photos g37-sc-tower, g37-sc-coupler, g37-sc-facade, g37-sc-stack, g37-sc-boards (seen)"
+  ],
+  "period": {
+   "introduced": 1919,
+   "source": "https://en.wikipedia.org/wiki/Scaffolding (read: universal coupler 1919)",
+   "note": "tube scaffold type"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Tall tower (4445 x 7693 x 5142)",
+   "mm": [
+    4445,
+    7693,
+    5142
+   ],
+   "from": "original objects 52 and 51, turned box"
+  },
+  {
+   "what": "Low tower (8298 x 4934 x 4028)",
+   "mm": [
+    8298,
+    4934,
+    4028
+   ],
+   "from": "original objects 186 to 188"
+  },
+  {
+   "what": "Heap (2155 x 329 x 8288)",
+   "mm": [
+    2155,
+    329,
+    8288
+   ],
+   "from": "original object 43"
+  },
+  {
+   "what": "Tube diameter",
+   "mm": 48.3,
+   "from": "usual scaffold tube size, known, not read on the page"
+  },
+  {
+   "what": "Plank (225 x 38)",
+   "mm": [
+    225,
+    38
+   ],
+   "from": "known plank size, not read on the page"
+  },
+  {
+   "what": "Hand rail height",
+   "mm": 1000,
+   "from": "original picture, estimated"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-sc-tower"
+  ],
+  "back": [
+   "g37-sc-facade"
+  ],
+  "side": [
+   "g37-sc-tower",
+   "g37-sc-facade"
+  ],
+  "top": [
+   "g37-sc-stack"
+  ],
+  "underside": [
+   "g37-sc-boards"
+  ]
+ },
+ "parts": [
+  {
+   "id": "tubes",
+   "shape": "Round 48 tubes with open ends, slightly bent ones among them, joints offset as real builders do",
+   "size_mm": [
+    48,
+    4000,
+    48
+   ],
+   "joins": "swivel and right angle couplers with two bolts",
+   "photos": [
+    "g37-sc-coupler",
+    "g37-sc-tower"
+   ],
+   "material": "Dull galvanised tube",
+   "details": [
+    "open hollow ends",
+    "paint bands",
+    "mortar drops",
+    "end caps missing"
+   ]
+  },
+  {
+   "id": "couplers",
+   "shape": "Forged two shell clamps with hinge pin, bolt and flange nut at every crossing near the eye, simple shape above",
+   "size_mm": [
+    90,
+    70,
+    90
+   ],
+   "joins": "bolt M14 tightened",
+   "photos": [
+    "g37-sc-coupler"
+   ],
+   "material": "Dull steel fittings",
+   "details": [
+    "hinge pin",
+    "bolt tail",
+    "rust line"
+   ]
+  },
+  {
+   "id": "decks",
+   "shape": "Planks with end bands on the towers, open steel mesh deck on the low tower as in the original",
+   "size_mm": [
+    1200,
+    45,
+    8000
+   ],
+   "joins": "planks lie on tubes and are tied by wire",
+   "photos": [
+    "g37-sc-boards",
+    "g37-sc-tower"
+   ],
+   "material": "Used scaffold planks",
+   "details": [
+    "end bands",
+    "paint spots",
+    "tie wire",
+    "gap 10"
+   ]
+  },
+  {
+   "id": "net",
+   "shape": "Green woven net with seams and eyelets, hanging in soft folds, tied every 600",
+   "size_mm": [
+    4400,
+    7000,
+    30
+   ],
+   "joins": "cord ties at the tubes",
+   "photos": [
+    "g37-sc-facade"
+   ],
+   "material": "Green debris net",
+   "details": [
+    "eyelets",
+    "tears",
+    "dust",
+    "cord ends"
+   ]
+  },
+  {
+   "id": "feet-and-braces",
+   "shape": "Base plates with screw jacks on wood pads, long diagonal braces, hand rails with toe boards",
+   "size_mm": [
+    150,
+    300,
+    150
+   ],
+   "joins": "jack in the tube end",
+   "photos": [
+    "g37-sc-coupler",
+    "g37-sc-tower"
+   ],
+   "material": "Dull steel fittings",
+   "details": [
+    "jack thread",
+    "wood pad",
+    "wheel lock on two towers"
+   ]
+  },
+  {
+   "id": "heap",
+   "shape": "Loose tubes lying crossed with a crumpled green cloth over them",
+   "size_mm": [
+    2155,
+    329,
+    8288
+   ],
+   "joins": "lying free, touching the floor",
+   "photos": [
+    "g37-sc-stack",
+    "g24-cb-tarp"
+   ],
+   "material": "Dull galvanised tube",
+   "details": [
+    "tubes really rest on each other",
+    "cloth folds",
+    "couplers in a bucket"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "coupler-bolt",
+   "type": "T bolt with flange nut",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    14,
+    60
+   ],
+   "count": 80,
+   "where": "couplers",
+   "photos": [
+    "g37-sc-coupler"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dull galvanised tube",
+   "scan": [
+    "Metal049B",
+    "Metal048C",
+    "Scratches002",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    113,
+    118,
+    120
+   ],
+   "roughness": [
+    0.22,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull film",
+     "where": "whole surface, less on ridges",
+     "how": "fine grey oxide with soft clouds"
+    },
+    {
+     "what": "fine scratches",
+     "where": "length direction and round fasteners",
+     "how": "hair lines 10 to 80 long"
+    },
+    {
+     "what": "finger marks",
+     "where": "within reach of visitors",
+     "how": "dark prints with dull edges"
+    },
+    {
+     "what": "dust",
+     "where": "upward faces",
+     "how": "grey film with a clean line at each joint"
+    }
+   ],
+   "uv": "brush direction runs with the length of the part, 1024 px per m; second UV set for dust and heat stains"
+  },
+  {
+   "name": "Used scaffold planks",
+   "scan": [
+    "Planks021",
+    "Wood066",
+    "Scratches003",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    144,
+    134,
+    122
+   ],
+   "roughness": [
+    0.5,
+    0.82
+   ],
+   "wear": [
+    {
+     "what": "splinters",
+     "where": "ends and edges",
+     "how": "pale fresh wood 3 to 30 long"
+    },
+    {
+     "what": "nail holes",
+     "where": "at every joint",
+     "how": "dark round dots, some with rust ring"
+    },
+    {
+     "what": "dirt",
+     "where": "lower ends",
+     "how": "grey-brown film, shoe prints"
+    }
+   ],
+   "uv": "grain runs with the length, 1024 px per m, each stick starts at another place of the sheet"
+  },
+  {
+   "name": "Green debris net",
+   "scan": [
+    "Fabric030",
+    "Fabric066",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    96,
+    118,
+    92
+   ],
+   "roughness": [
+    0.75,
+    0.98
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper folds",
+     "how": "grey film darkening the seams"
+    },
+    {
+     "what": "pulled threads",
+     "where": "edges and grommets",
+     "how": "short loose ends"
+    },
+    {
+     "what": "stains",
+     "where": "lower edge and folds",
+     "how": "tea colored rings with a darker rim"
+    }
+   ],
+   "uv": "cloth weave straight along each panel, 1024 px per m, seams doubled; second UV set for folds and dust"
+  },
+  {
+   "name": "Dull steel fittings",
+   "scan": [
+    "Metal049B",
+    "Metal048C",
+    "Scratches002",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    173,
+    175,
+    177
+   ],
+   "roughness": [
+    0.22,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull film",
+     "where": "whole surface, less on ridges",
+     "how": "fine grey oxide with soft clouds"
+    },
+    {
+     "what": "fine scratches",
+     "where": "length direction and round fasteners",
+     "how": "hair lines 10 to 80 long"
+    },
+    {
+     "what": "finger marks",
+     "where": "within reach of visitors",
+     "how": "dark prints with dull edges"
+    },
+    {
+     "what": "dust",
+     "where": "upward faces",
+     "how": "grey film with a clean line at each joint"
+    }
+   ],
+   "uv": "brush direction runs with the length of the part, 1024 px per m; second UV set for dust and heat stains"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dull galvanised tube",
+   "Used scaffold planks",
+   "Green debris net",
+   "Dull steel fittings"
+  ],
+  "labels and print": {
+   "absent": "no words on it in the original"
+  },
+  "seams and panel gaps": [
+   "tubes"
+  ],
+  "vents and grilles": [
+   "net"
+  ],
+  "hinges and latches": [
+   "couplers"
+  ],
+  "feet and casters": [
+   "feet-and-braces"
+  ],
+  "cables and strain relief": [
+   "net"
+  ],
+  "welds": {
+   "absent": "no weld is visible on it"
+  },
+  "screens and lights": {
+   "absent": "no lamp belongs to it"
+  },
+  "back": [
+   "net"
+  ],
+  "underside": [
+   "decks",
+   "feet-and-braces"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 7000,
+   "keeps": "8 sided tubes, full couplers in the lower 2.5 m, planks"
+  },
+  {
+   "triangles": 2800,
+   "keeps": "5 sided tubes, couplers as blocks"
+  },
+  {
+   "triangles": 800,
+   "keeps": "3 sided tubes, net as flat alpha sheets"
+  },
+  {
+   "triangles": 160,
+   "keeps": "crossed cards with net"
+  }
+ ],
+ "steps": [
+  "Read tube lines of every tower from the meshes.",
+  "Make a kit: tube, coupler, plank, jack, net panel.",
+  "Place the kit on the original lines and offset the joints.",
+  "Hang nets with folds and torn edges.",
+  "Build the heap with real contact.",
+  "Bake kit textures; scatter paint, dust and rust."
+ ],
+ "proof": [
+  "Tower outline equal to the original.",
+  "Couplers from 1 m.",
+  "Net does not flicker at 20 m.",
+  "Scout flyer rests on its tower without a gap.",
+  "Deck from below.",
+  "Heap lies on the floor."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Neighbour plan",
+   "chosen": "new plan, coupler shape shared with 17-cranes-towers-and-roofs scaffolding",
+   "why": "the towers here are other shapes with net; one coupler model can serve both"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g37-sc-tower": {
+   "object": "scaffold towers",
+   "source": "https://commons.wikimedia.org/wiki/File:2512-%C3%A9chafaudage-R%C3%A9union.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-sc-facade": {
+   "object": "scaffold towers",
+   "source": "https://commons.wikimedia.org/wiki/File:Cincinnati-scaffolding.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-sc-stack": {
+   "object": "scaffold towers",
+   "source": "https://commons.wikimedia.org/wiki/File:Byggst%C3%A4llning_-_Ystad-2020.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-sc-boards": {
+   "object": "scaffold towers",
+   "source": "https://commons.wikimedia.org/wiki/File:CantileverScaffold.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-sc-coupler": {
+   "object": "scaffold towers",
+   "source": "https://commons.wikimedia.org/wiki/File:Coupler_1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g24-cb-tarp": {
+   "object": "crumpled blankets",
+   "source": "https://commons.wikimedia.org/wiki/File:Archaelogical_Site,_Farmlands_Trail,_PEI_(16156390191).jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

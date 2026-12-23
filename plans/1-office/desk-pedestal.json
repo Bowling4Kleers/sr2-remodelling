@@ -1,0 +1,1121 @@
+{
+ "object": "Radio stand, two drawer steel pedestal with wood top",
+ "slug": "desk-pedestal",
+ "file": "Prison_2007_Interiors/Midshift/Models/Pedestal/game/Pedestal_LOD0.glb",
+ "original": {
+  "size_mm": [
+   952,
+   692,
+   882
+  ],
+  "features": [
+   "Two drawer grey steel box 876 deep and 606 wide standing straight on the floor",
+   "Reddish brown wood top that overhangs 38 to 43 on every side",
+   "Dark grey border strip 21 wide around the wood and down the 31 high edge, sloping slightly inward below",
+   "Pale label frame high in the middle of each drawer and a small pale square latch right below it",
+   "Pressed line 25 in from the edge around both sides and the back"
+  ],
+  "places": "SR2 object 670 in the Midshift office; the radio 1211 and the talkback microphone 1205 stand on it"
+ },
+ "current": {
+  "faults": [
+   "Metal grain stretched 4.6 times on handles, latches and frames, 9 on the rim, 25 on the toe strip, 33 behind the drawer gaps",
+   "Paint and wood are flat",
+   "Keyhole is painted and stands 0.1 proud",
+   "No maker plate",
+   "Black recessed toe strip that neither the original nor real files have",
+   "No chips, scratches or rust",
+   "Latch is a ribbed block on a black slab"
+  ],
+  "keep": [
+   "Size and overhang",
+   "Grey tone of the case, close to the original",
+   "Direction of the wood grain along the depth"
+  ]
+ },
+ "counterpart": {
+  "variant": "HON H512C two drawer legal file with a separate laminate top",
+  "why": "The front is the same frame and latch pattern as the tall file in the room. Offices commonly laid a laminate board on a two drawer file to make a machine stand, which explains the overhanging wood top with a moulded edge on the original.",
+  "sources": [
+   "https://www.officedepot.com/a/products/883469 (HON 510 two drawer file, photo)",
+   "https://www.zoro.com/hon-2-drawer-file-cabinet-light-gray-legal-h512cpq/i/G6497023 (legal width H512C.P.Q, 18 1/4 x 25 x 29 in)",
+   "https://www.state.wv.us/admin/purchase/SWC/SYSFURN23_HON2022.pdf page 673 (sizes, lock, latch)",
+   "https://industrialcaffeine.com/steelcase-file-cabinet/ (worn two drawer steel file before and after, name plate, base)",
+   "https://www.restaurant-furniture.com/laminate-table-top-with-t-mold-edge.html (moulded edge on a laminate top)",
+   "https://web.archive.org/web/20030805072917/http://www.hon.com:80/downloads/VerticalFiles.pdf (HON sheet of 2002)"
+  ],
+  "period": {
+   "introduced": "before 1997",
+   "source": "HON sheet Vertical Files, PDF of 3 May 2002 (https://web.archive.org/web/20030805072917/http://www.hon.com:80/downloads/VerticalFiles.pdf), line for 510 Series files produced before 1 July 1996",
+   "note": "High confidence. The HON sheet sells hangrails for 510 Series files made before 1 July 1996 and lists the legal size 512CP, 29 in high, 25 in deep. The first year of the series was not found. The 2022 contract PDF in the sources is used only for sizes that did not change."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "top board upper outline",
+   "mm": [
+    952,
+    692
+   ],
+   "from": "measured on SR2 mesh 670"
+  },
+  {
+   "what": "top board lower outline",
+   "mm": [
+    909,
+    647
+   ],
+   "from": "measured, the edge slopes in 21 over its height"
+  },
+  {
+   "what": "top board thickness",
+   "mm": 31,
+   "from": "measured, z 851 to 882"
+  },
+  {
+   "what": "case depth, width, height",
+   "mm": [
+    876,
+    606,
+    851
+   ],
+   "from": "measured"
+  },
+  {
+   "what": "border strip width",
+   "mm": 21,
+   "from": "measured on the top render at 2.53 mm per pixel"
+  },
+  {
+   "what": "drawer front",
+   "mm": [
+    556,
+    372
+   ],
+   "from": "measured width from the front render; height is the rest between a 45 top rail, 40 base rail and 3 gaps"
+  },
+  {
+   "what": "label holder",
+   "mm": [
+    108,
+    62
+   ],
+   "from": "measured on the front render at 2.35 mm per pixel"
+  },
+  {
+   "what": "latch tab",
+   "mm": [
+    24,
+    22
+   ],
+   "from": "measured on the front render"
+  },
+  {
+   "what": "lock ring",
+   "mm": 25,
+   "from": "F24 kit ring 19 scaled 1.3 like the case"
+  }
+ ],
+ "views": {
+  "front": [
+   "g1-ped-two",
+   "g1-ped-open"
+  ],
+  "back": [
+   "g1-file-rear"
+  ],
+  "side": [
+   "g1-ped-before"
+  ],
+  "top": [
+   "g1-ped-edge"
+  ],
+  "underside": [
+   "g1-file-bottom"
+  ]
+ },
+ "parts": [
+  {
+   "id": "wood-top",
+   "shape": "Board with a printed wood laminate face, 910 by 650 visible inside the border. The board has bowed: its middle lies 0.8 lower than the edges. Two shallow round press marks sit where the radio feet stand",
+   "size_mm": [
+    910,
+    650,
+    29
+   ],
+   "joins": "Inside the edge moulding with a seam 0.3 wide and 0.2 deep",
+   "photos": [
+    "g1-ped-edge",
+    "g1-ped-edge2"
+   ],
+   "material": "WoodLaminate",
+   "details": [
+    "fine open grain in relief 0.08",
+    "cup ring near one corner",
+    "chip 6 by 3 at the seam with brown core",
+    "clean outline where the radio stands"
+   ]
+  },
+  {
+   "id": "edge-moulding",
+   "shape": "Dark grey soft moulding around the board: 21 wide on top, slightly crowned by 0.6, upper outer edge radius 4, face sloping inward 21 down to a radius 3 lower edge as in the original. The strip runs round rounded corners of radius 22 in one piece with a single butt joint at the rear",
+   "size_mm": [
+    952,
+    692,
+    31
+   ],
+   "joins": "Pressed into a groove of the board",
+   "photos": [
+    "g1-ped-edge",
+    "g1-ped-edge2"
+   ],
+   "material": "EdgeVinyl",
+   "details": [
+    "mitre hairlines at the corners",
+    "joint of the strip ends at the rear",
+    "shiny rub on the front edge",
+    "one cut 20 long"
+   ]
+  },
+  {
+   "id": "board-underside",
+   "shape": "Lower face of the board: brown backer sheet with visible raw board at two screw pilot holes, seen from below around the case",
+   "size_mm": [
+    909,
+    647,
+    2
+   ],
+   "joins": "Lies on the case top, four screws through the cap",
+   "photos": [
+    "g1-file-bottom",
+    "g1-ped-two"
+   ],
+   "material": "BoardBacker",
+   "details": [
+    "pencil mark",
+    "glue smear along the moulding",
+    "dust threads at the rear"
+   ]
+  },
+  {
+   "id": "case-shell",
+   "shape": "Steel shell with radius 3 vertical bends. Each side and the rear have a pressed line 25 in from the edges, 3 wide and 1 deep, as in the original texture. The right side bows out by 1.5 and has two dents",
+   "size_mm": [
+    876,
+    606,
+    851
+   ],
+   "joins": "Folded stiles 22 wide at the front, spot welded to rails",
+   "photos": [
+    "g1-ped-before",
+    "g1-file-rear",
+    "g1-file-left"
+   ],
+   "material": "PedestalEnamel",
+   "details": [
+    "pressed border line",
+    "rear lap seam",
+    "spot welds every 100",
+    "bright scrape 180 long on the side"
+   ]
+  },
+  {
+   "id": "case-rails",
+   "shape": "Front frame parts: top rail 45 high holding name plate and lock, middle rail 25 set back 14, base rail 40 in body colour that goes down to 6 above the floor",
+   "size_mm": [
+    606,
+    20,
+    45
+   ],
+   "joins": "Welded between the stiles",
+   "photos": [
+    "g1-ped-steel",
+    "g1-ped-two",
+    "g1-ped-badge"
+   ],
+   "material": "PedestalEnamel",
+   "details": [
+    "rivet dots at the ends of the base rail",
+    "shoe strokes on the base rail",
+    "fold line below the top rail"
+   ]
+  },
+  {
+   "id": "drawer-pair",
+   "shape": "Two folded fronts, 16 deep, radius 2.5 edges and radius 4 corners, standing 3 proud of the stiles with 3 gaps. Lower front has a diagonal scratch group from a dragged cart",
+   "size_mm": [
+    556,
+    16,
+    372
+   ],
+   "joins": "Dark inner case 25 behind the gap",
+   "photos": [
+    "g1-ped-two",
+    "g1-ped-open",
+    "g1-ped-steel"
+   ],
+   "material": "PedestalEnamel",
+   "details": [
+    "return folds in the gap",
+    "grease around the pull",
+    "diagonal scratches",
+    "small dent at the lower right"
+   ]
+  },
+  {
+   "id": "gap-backing",
+   "shape": "Side walls of the drawers and a dark plate behind the gaps so that light ends softly, made as strips with even texture scale",
+   "size_mm": [
+    560,
+    30,
+    780
+   ],
+   "joins": "Fixed to rails 25 to 55 behind the front",
+   "photos": [
+    "g1-file-frame",
+    "g1-ped-open"
+   ],
+   "material": "InnerDark",
+   "details": [
+    "slide end seen in the side gap",
+    "dust on the middle rail",
+    "rub line of the drawer side"
+   ]
+  },
+  {
+   "id": "label-frames",
+   "shape": "Label holder with a rounded ridge around an opening of 90 by 42, slot at the top, inner step 1.5 deep",
+   "size_mm": [
+    108,
+    4,
+    62
+   ],
+   "joins": "Prongs through the front",
+   "photos": [
+    "g1-file-cards",
+    "hon5",
+    "g1-ped-before"
+   ],
+   "material": "SatinAluminium",
+   "details": [
+    "ridge",
+    "top slot",
+    "dark corner dirt"
+   ]
+  },
+  {
+   "id": "label-cards",
+   "shape": "Yellowed card in each holder, middle bent 0.5 forward, typed line slightly tilted",
+   "size_mm": [
+    92,
+    0.3,
+    46
+   ],
+   "joins": "In the step of the holder",
+   "photos": [
+    "g1-file-cards"
+   ],
+   "material": "CardPaper",
+   "details": [
+    "typed line",
+    "thumb smudge",
+    "brown rim"
+   ]
+  },
+  {
+   "id": "pulls",
+   "shape": "Flat strap bent to a flat U: feet 14 wide, radius 16 bends, grip 88 long bowed by 3, 4 thick with softened edges",
+   "size_mm": [
+    128,
+    38,
+    22
+   ],
+   "joins": "Feet flush on the front, at latch height",
+   "photos": [
+    "g1-ped-two",
+    "hon5",
+    "hon0"
+   ],
+   "material": "SatinAluminium",
+   "details": [
+    "grain along the strap",
+    "bright middle",
+    "dirt at the feet"
+   ]
+  },
+  {
+   "id": "latch-tabs",
+   "shape": "Bare bent tab in a slot of 14 by 6, outer edge rolled at radius 4 and lifted 11 from the front",
+   "size_mm": [
+    24,
+    11,
+    22
+   ],
+   "joins": "0.4 above the paint, right of the pull",
+   "photos": [
+    "g1-file-top",
+    "hon6",
+    "g1-ped-two"
+   ],
+   "material": "SatinAluminium",
+   "details": [
+    "slot shadow",
+    "polished lip",
+    "slide trace"
+   ]
+  },
+  {
+   "id": "top-lock",
+   "shape": "Lock with domed ring and flat plug in the right end of the top rail, S keyway cut 7 deep",
+   "size_mm": [
+    25,
+    25,
+    7
+   ],
+   "joins": "Clip behind the rail; ring touches the paint",
+   "photos": [
+    "g1-file-lock",
+    "g1-file-lock2",
+    "g1-ped-two"
+   ],
+   "material": "BrightChrome",
+   "details": [
+    "open keyway",
+    "number stamp",
+    "scratches near the key slot"
+   ]
+  },
+  {
+   "id": "pan-and-glides",
+   "shape": "Bottom pan 14 above the floor with a lengthways bead and four glide discs 32 across",
+   "size_mm": [
+    870,
+    600,
+    22
+   ],
+   "joins": "Inside the turned in lower edges",
+   "photos": [
+    "g1-file-bottom",
+    "g1-file-frame"
+   ],
+   "material": "RustyPan",
+   "details": [
+    "rust at the rim",
+    "overspray",
+    "glide discs with dirt ring"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "top-screws",
+   "type": "No. 10 x 3/4 inch wood screw",
+   "head": "pan",
+   "drive": "Phillips no. 2",
+   "finish": "zinc",
+   "size_mm": [
+    9.5,
+    9.5,
+    3
+   ],
+   "count": 4,
+   "where": "through the cap into the board from inside, two seen at the open lower edge of the cap",
+   "photos": [
+    "g1-file-frame"
+   ]
+  },
+  {
+   "id": "corner-screws",
+   "type": "8-32 case screw",
+   "head": "pan",
+   "drive": "Phillips no. 2",
+   "finish": "painted",
+   "size_mm": [
+    8.5,
+    8.5,
+    2.4
+   ],
+   "count": 4,
+   "where": "upper side corners below the board",
+   "photos": [
+    "g1-file-rear"
+   ]
+  },
+  {
+   "id": "base-rivets",
+   "type": "small rivet",
+   "head": "flat round",
+   "drive": "none, set by a press",
+   "finish": "painted",
+   "size_mm": [
+    5,
+    5,
+    0.8
+   ],
+   "count": 4,
+   "where": "ends of the base rail",
+   "photos": [
+    "g1-ped-steel"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "drawer-pair",
+   "travel": "pull out 700, own pieces, closed",
+   "gap_mm": "3.0 around"
+  },
+  {
+   "part": "latch-tabs",
+   "travel": "slide 6",
+   "gap_mm": "0.4 to paint"
+  },
+  {
+   "part": "top-lock",
+   "travel": "plug turns 90 degrees",
+   "gap_mm": "0.2"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "plate",
+   "text": "ULTOR",
+   "source": "name plate form from g1-ped-badge, letters from Models/Office/Brand/wordmark.png",
+   "size_mm": [
+    58,
+    11
+   ],
+   "place": "middle of the top rail",
+   "sits": "pressed plate lying 0.4 deep in a recess, frame lines raised 0.3"
+  },
+  {
+   "id": "card-upper",
+   "text": "GENERAL CORRESPONDENCE",
+   "source": "typed card on g1-file-cards",
+   "size_mm": [
+    60,
+    5
+   ],
+   "place": "upper card",
+   "sits": "typewriter print"
+  },
+  {
+   "id": "card-lower",
+   "text": "A THRU Z",
+   "source": "typed pattern A THRU on g1-file-cards",
+   "size_mm": [
+    34,
+    5
+   ],
+   "place": "lower card",
+   "sits": "typewriter print"
+  },
+  {
+   "id": "lock-stamp",
+   "text": "173E",
+   "source": "lock face on g1-file-lock2",
+   "size_mm": [
+    7,
+    2.4
+   ],
+   "place": "lock plug",
+   "sits": "stamped 0.15 deep"
+  }
+ ],
+ "materials": [
+  {
+   "name": "WoodLaminate",
+   "scan": [
+    "Wood066",
+    "Scratches002",
+    "SurfaceImperfections008"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    112,
+    58,
+    30
+   ],
+   "roughness": [
+    0.3,
+    0.52
+   ],
+   "wear": [
+    {
+     "what": "wiped shine",
+     "where": "front half of the top",
+     "how": "roughness down 0.08 in broad arcs"
+    },
+    {
+     "what": "cup rings",
+     "where": "two near the microphone",
+     "how": "pale rings 0.8 wide"
+    },
+    {
+     "what": "scratches",
+     "where": "where the radio is pushed",
+     "how": "fine groups along the depth"
+    },
+    {
+     "what": "dust",
+     "where": "rear strip and around the radio feet",
+     "how": "grey layer with clean rectangle"
+    }
+   ],
+   "uv": "One island 910 by 650 at 2 px per mm, grain along the depth as in the original"
+  },
+  {
+   "name": "EdgeVinyl",
+   "scan": [
+    "Plastic012A",
+    "Rubber004"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    62,
+    63,
+    64
+   ],
+   "roughness": [
+    0.45,
+    0.68
+   ],
+   "wear": [
+    {
+     "what": "rub shine",
+     "where": "front edge middle",
+     "how": "roughness down 0.15"
+    },
+    {
+     "what": "nicks",
+     "where": "corners",
+     "how": "pale cuts 1 to 3 mm"
+    },
+    {
+     "what": "dirt line",
+     "where": "seam to the wood",
+     "how": "brown black 0.4 wide"
+    }
+   ],
+   "uv": "Straight strips at 2 px per mm with joints at the corner mitres, no stretching"
+  },
+  {
+   "name": "BoardBacker",
+   "scan": [
+    "Chipboard005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    104,
+    84,
+    62
+   ],
+   "roughness": [
+    0.75,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "glue",
+     "where": "rim",
+     "how": "shiny amber smears"
+    },
+    {
+     "what": "dust",
+     "where": "whole lower face",
+     "how": "grey tint"
+    },
+    {
+     "what": "scrapes",
+     "where": "near screw holes",
+     "how": "pale marks"
+    }
+   ],
+   "uv": "0.8 px per mm, hidden below the overhang"
+  },
+  {
+   "name": "PedestalEnamel",
+   "scan": [
+    "PaintedMetal014",
+    "Metal030",
+    "Scratches005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    128,
+    129,
+    128
+   ],
+   "roughness": [
+    0.38,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "chips",
+     "where": "stile corners, base rail, top rail end",
+     "how": "rust brown spots 1 to 5 mm as on g1-ped-before"
+    },
+    {
+     "what": "scrapes",
+     "where": "right side at 300 to 500",
+     "how": "long level marks to primer"
+    },
+    {
+     "what": "hand grease",
+     "where": "around pulls",
+     "how": "darker, smoother soft patch"
+    },
+    {
+     "what": "shoe marks",
+     "where": "base rail",
+     "how": "black strokes"
+    },
+    {
+     "what": "rust",
+     "where": "lowest 8 mm of the case",
+     "how": "thin broken line"
+    }
+   ],
+   "uv": "Sheet 2048: front and three sides at 1.6 px per mm, all unique"
+  },
+  {
+   "name": "SatinAluminium",
+   "scan": [
+    "Metal009",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    176,
+    177,
+    176
+   ],
+   "roughness": [
+    0.24,
+    0.46
+   ],
+   "wear": [
+    {
+     "what": "finger shine",
+     "where": "grip and tab lip",
+     "how": "roughness 0.22"
+    },
+    {
+     "what": "dirt",
+     "where": "corners and feet",
+     "how": "dark cavity"
+    },
+    {
+     "what": "oxide",
+     "where": "frames",
+     "how": "dull cloud"
+    }
+   ],
+   "uv": "Hardware islands of the shared file set at 6 px per mm, scale equal along bends"
+  },
+  {
+   "name": "BrightChrome",
+   "scan": [
+    "Metal049B"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    196,
+    197,
+    198
+   ],
+   "roughness": [
+    0.08,
+    0.24
+   ],
+   "wear": [
+    {
+     "what": "key scratches",
+     "where": "plug",
+     "how": "short arcs"
+    },
+    {
+     "what": "pits",
+     "where": "ring edge",
+     "how": "brown dots"
+    },
+    {
+     "what": "haze",
+     "where": "ring",
+     "how": "finger mottling"
+    }
+   ],
+   "uv": "Lock island 12 px per mm"
+  },
+  {
+   "name": "CardPaper",
+   "scan": [
+    "Paper004"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    214,
+    201,
+    170
+   ],
+   "roughness": [
+    0.75,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "brown rim",
+     "where": "edges",
+     "how": "2 mm border"
+    },
+    {
+     "what": "smudge",
+     "where": "lower right",
+     "how": "grey thumb shape"
+    },
+    {
+     "what": "fading",
+     "where": "upper card",
+     "how": "paler middle"
+    }
+   ],
+   "uv": "Paper islands 10 px per mm"
+  },
+  {
+   "name": "InnerDark",
+   "scan": [
+    "Metal027"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    56,
+    57,
+    57
+   ],
+   "roughness": [
+    0.55,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "rail top",
+     "how": "grey"
+    },
+    {
+     "what": "rub line",
+     "where": "slide side",
+     "how": "bright streak"
+    },
+    {
+     "what": "overspray",
+     "where": "edges",
+     "how": "grey fade"
+    }
+   ],
+   "uv": "Strips at 0.8 px per mm with true proportions"
+  },
+  {
+   "name": "RustyPan",
+   "scan": [
+    "Metal053C",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    96,
+    84,
+    74
+   ],
+   "roughness": [
+    0.6,
+    0.88
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "rim",
+     "how": "orange brown patches"
+    },
+    {
+     "what": "overspray",
+     "where": "rim",
+     "how": "grey fade"
+    },
+    {
+     "what": "dust",
+     "where": "face",
+     "how": "pale layer"
+    }
+   ],
+   "uv": "Pan face in one flat piece at 0.8 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "WoodLaminate",
+   "PedestalEnamel",
+   "EdgeVinyl",
+   "SatinAluminium"
+  ],
+  "labels and print": [
+   "label-cards",
+   "case-rails"
+  ],
+  "seams and panel gaps": [
+   "edge-moulding",
+   "drawer-pair",
+   "case-shell"
+  ],
+  "vents and grilles": {
+   "absent": "closed steel file, neither the original nor the real one has vents"
+  },
+  "hinges and latches": [
+   "latch-tabs",
+   "top-lock"
+  ],
+  "feet and casters": [
+   "pan-and-glides"
+  ],
+  "cables and strain relief": {
+   "absent": "no wiring belongs to the stand; the radio cord is part of the radio"
+  },
+  "welds": [
+   "case-shell"
+  ],
+  "screens and lights": {
+   "absent": "no lamps on the stand"
+  },
+  "back": [
+   "case-shell",
+   "edge-moulding"
+  ],
+  "underside": [
+   "board-underside",
+   "pan-and-glides"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 7800,
+   "keeps": "curved pulls, latch slots, keyway, moulding profile with 4 segments, pressed lines, gaps with inner parts"
+  },
+  {
+   "triangles": 2900,
+   "keeps": "pulls 6 segments, moulding 2 segments, lock ring 20 sided; outline within 1 percent"
+  },
+  {
+   "triangles": 820,
+   "keeps": "fronts with chamfer, simple pulls and frames, sloped board edge; outline within 2 percent"
+  },
+  {
+   "triangles": 210,
+   "keeps": "box, sloped board, two fronts within 1 mm of the case; outline within 4 percent"
+  }
+ ],
+ "steps": [
+  "Place the measured board and case, keep the sloped edge outline 952 to 909 and check overhang on all sides",
+  "Make the moulding as one swept profile with mitred corners, then the slightly bowed laminate face with its seam",
+  "Fold the case with pressed border lines, rear seam, welds and rails; no dark toe strip",
+  "Take label holder, strap pull, latch tab and lock from the shared file hardware and seat them on the two fronts at the measured centres",
+  "Add inner strips behind the gaps, the bottom pan, glides and the backer sheet under the board",
+  "Unwrap with straight strips for moulding, rails and gap parts; confirm stretch below 1.5 on every visible part",
+  "Paint wood, vinyl and enamel from scans, then add radio dust outline, cup rings, scrapes and chips at the named places",
+  "Build four levels, check fronts do not float, compare with both original pictures and run every checker"
+ ],
+ "proof": [
+  "Front quarter beside Original.png",
+  "Rear quarter beside Reverse.png",
+  "Top from above with the radio in place, dust outline fits its base",
+  "Close-up of the board corner beside g1-ped-edge",
+  "Close-up of the name plate beside g1-ped-badge",
+  "Close-up of pull, latch and frame beside g1-ped-two",
+  "View from floor height showing base rail and glides",
+  "Four levels side by side"
+ ],
+ "reuse": [
+  "label holder, strap pull, latch tab, lock and glides are described in full in the file-cabinet plan and are the same meshes",
+  "8-32 case screws from the shared set",
+  "ULTOR wordmark"
+ ],
+ "decisions": [
+  {
+   "question": "Black toe strip under the case?",
+   "chosen": "Removed, base rail in body grey",
+   "why": "The original stands straight on the floor and real two drawer files have a rail in body colour"
+  },
+  {
+   "question": "Red brown or neutral wood?",
+   "chosen": "Reddish brown close to the original mean 102, 51, 20, a little less saturated",
+   "why": "Original colour leads; the render light makes it look orange"
+  },
+  {
+   "question": "Pull handles",
+   "chosen": "Added like on the tall file",
+   "why": "Same reason and same hardware as its neighbour in the room"
+  }
+ ],
+ "open": [],
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "top edge",
+   "original": "A dark border drawn round the wood, sharp straight corners",
+   "real": "A soft moulded edge strip with a rounded outer edge and rounded corners",
+   "photos": [
+    "g1-ped-edge",
+    "g1-ped-edge2"
+   ],
+   "build": "Moulded strip with radius 4 upper edge and rounded corners of radius 22, crowned face"
+  },
+  {
+   "feature": "drawers",
+   "original": "Lines on one flat face",
+   "real": "Folded fronts with gaps, rails and bodies behind",
+   "photos": [
+    "g1-ped-two",
+    "g1-ped-open"
+   ],
+   "build": "Two folded fronts 3 proud with gaps and a dark back plate"
+  },
+  {
+   "feature": "handles",
+   "original": "No handle, a frame and a small square only",
+   "real": "Strap pull and thumb latch",
+   "photos": [
+    "g1-ped-two",
+    "g1-ped-steel"
+   ],
+   "build": "Strap pull at latch height, bent tab in a slot"
+  },
+  {
+   "feature": "wood face",
+   "original": "One blurred red brown picture that also covers the underside",
+   "real": "A thin printed laminate on board, raw brown backing below",
+   "photos": [
+    "g1-ped-edge",
+    "g1-ped-edge2"
+   ],
+   "build": "Laminate face with grain from the scan, brown backing sheet below"
+  },
+  {
+   "feature": "base",
+   "original": "The box ends on the floor without feet or gap",
+   "real": "Body colored rail and glides",
+   "photos": [
+    "g1-ped-two",
+    "g1-file-bottom"
+   ],
+   "build": "Rail in body grey that ends 6 above the floor on four glides"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a warm, glossy red brown top that lifts the whole piece",
+   "kept": "The top keeps a warm reddish wood with visible grain and a soft shine, only the orange cast goes"
+  },
+  {
+   "better": "The rebuilt version has a good pressed name plate and fine rust chips along the base",
+   "kept": "Both stay as they are"
+  }
+ ],
+ "shared": {
+  "single": "One stand in the Midshift office; the only second copy is the same room in the multiplayer map, so it can carry its own words and wear."
+ },
+ "photo_sources": {
+  "g1-ped-two": {
+   "object": "desk pedestal",
+   "source": "https://www.officedepot.com/a/products/883469",
+   "license": "unstated, reference use only"
+  },
+  "g1-ped-open": {
+   "object": "desk pedestal",
+   "source": "https://industrialcaffeine.com/steelcase-file-cabinet/",
+   "license": "unstated, reference use only"
+  },
+  "g1-file-rear": {
+   "object": "file cabinet",
+   "source": "https://boffosocko.com/2023/02/19/day-two-and-three-refinishing-the-shaw-walker-filing-cabinet/",
+   "license": "unstated, reference use only"
+  },
+  "g1-ped-before": {
+   "object": "desk pedestal",
+   "source": "https://industrialcaffeine.com/steelcase-file-cabinet/",
+   "license": "unstated, reference use only"
+  },
+  "g1-ped-edge": {
+   "object": "desk pedestal",
+   "source": "https://www.restaurant-furniture.com/laminate-table-top-with-t-mold-edge.html",
+   "license": "unstated, reference use only"
+  },
+  "g1-file-bottom": {
+   "object": "file cabinet",
+   "source": "https://boffosocko.com/2023/02/14/acquisition-shaw-walker-furniture-company-4-drawer-vintage-filing-cabinet/",
+   "license": "unstated, reference use only"
+  },
+  "g1-ped-edge2": {
+   "object": "desk pedestal",
+   "source": "https://www.restaurant-furniture.com/laminate-table-top-with-t-mold-edge.html",
+   "license": "unstated, reference use only"
+  },
+  "g1-file-left": {
+   "object": "file cabinet",
+   "source": "https://www.dougdeals.com/hon-4-drawer-vertical-filing-cabinet-beige-18-1-4-w-x-26-1-2-d-x-52-h/",
+   "license": "unstated, reference use only"
+  },
+  "g1-ped-steel": {
+   "object": "desk pedestal",
+   "source": "https://industrialcaffeine.com/steelcase-file-cabinet/",
+   "license": "unstated, reference use only"
+  },
+  "g1-ped-badge": {
+   "object": "desk pedestal",
+   "source": "https://industrialcaffeine.com/steelcase-file-cabinet/",
+   "license": "unstated, reference use only"
+  },
+  "g1-file-frame": {
+   "object": "file cabinet",
+   "source": "https://boffosocko.com/2023/02/19/day-two-and-three-refinishing-the-shaw-walker-filing-cabinet/",
+   "license": "unstated, reference use only"
+  },
+  "g1-file-cards": {
+   "object": "file cabinet",
+   "source": "https://boffosocko.com/2023/02/19/day-two-and-three-refinishing-the-shaw-walker-filing-cabinet/",
+   "license": "unstated, reference use only"
+  },
+  "hon5": {
+   "object": "File cabinet drawer interior, aged",
+   "source": "https://cdn11.bigcommerce.com/s-1ygf19te2/images/stencil/1280x1280/products/84014/374663/clz30c005-6__47614.1754589260.jpg?c=2%3Fimbypass%3Don",
+   "license": "unstated, reference use only"
+  },
+  "hon0": {
+   "object": "HON 510 four-drawer file cabinet",
+   "source": "https://de2wfhoo6xqi5.cloudfront.net/size/600/dfe/efc/87cb010288949003aa5e5a1f0b882cef63.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g1-file-top": {
+   "object": "file cabinet",
+   "source": "https://www.dougdeals.com/hon-4-drawer-vertical-filing-cabinet-beige-18-1-4-w-x-26-1-2-d-x-52-h/",
+   "license": "unstated, reference use only"
+  },
+  "hon6": {
+   "object": "HON file cabinet feature sheet",
+   "source": "https://content.etilize.com/Alternate-Image1/1012437675.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g1-file-lock": {
+   "object": "file cabinet",
+   "source": "https://clksupplies.com/products/hon-f24-or-f28-2185-replacement-filing-cabinet-lock-kit-kd",
+   "license": "unstated, reference use only"
+  },
+  "g1-file-lock2": {
+   "object": "file cabinet",
+   "source": "https://www.webstaurantstore.com/hon-f24-chrome-vertical-file-lock-kit/328HONF24.html",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,898 @@
+{
+ "object": "Wide road trench drain with slotted iron grates in a galvanized frame",
+ "slug": "road-drain",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   11747,
+   1785,
+   116
+  ],
+  "features": [
+   "A row of five brown grate panels in one long pale grey frame, in the short version two",
+   "Each grate has long rounded slots across the channel in straight columns",
+   "Frame bars between the panels are twice as wide as the side bars",
+   "One panel of the long version lies crooked, 8 lower at one corner"
+  ],
+  "places": [
+   "Long drains: 1650, 1656, 2120, 2230 with grates 1651, 1657, 2119, 2226 in sr2_chunk140 and 1189, 1227 with 1190, 1228 in sr2_chunk151. Short drains: 1813, 2225, 2233 with 1814, 2224, 2235 and 1217, 1229 with 1221, 1225"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the game still shows its 2008 model with painted-on detail"
+  ],
+  "keep": [
+   "five and two panel lengths",
+   "crooked middle panel",
+   "pale frame against brown grates"
+  ]
+ },
+ "counterpart": {
+  "variant": "Heavy duty cast iron trench grate panels with rounded slots in a galvanized angle frame, vehicle class, city works type about 1980",
+  "why": "Photographed trench grates show the same brown cast panels with slots in rows, lying loose in a steel frame set in concrete; only the width of 1.57 m is larger than sold panels.",
+  "sources": [
+   "https://www.neenahfoundry.com (trench frames and grates)",
+   "https://www.jrsmith.com (2970 and 2980 trench grates: 1-1/2 in thick, 15/16 in slots, steel frame)",
+   "https://commons.wikimedia.org/wiki/Category:Storm_drains"
+  ],
+  "period": {
+   "introduced": "by 1965",
+   "source": "https://patents.google.com/patent/US3225545/en (US patent 3225545, Drain construction, granted 1965-12-28); https://patents.google.com/patent/US4126404/en (US patent 4126404, Grating, granted 1978-11-21)",
+   "note": "Drain channel with set in grates in a patent of 1965 and a cast grate in 1978."
+  }
+ },
+ "brand": {
+  "lookup": [
+   "library.py brand drain"
+  ],
+  "result": "Drain Doctor, a plumbing service that does not fit an iron grate",
+  "chosen": "ULTOR",
+  "file": null,
+  "texture": null,
+  "shown": "no mark is placed, because the original shows none"
+ },
+ "dimensions": [
+  {
+   "what": "long frame",
+   "mm": [
+    11747,
+    1785,
+    100
+   ],
+   "from": "original mesh 1650, bent 16 along the road"
+  },
+  {
+   "what": "short frame",
+   "mm": [
+    4550,
+    1772,
+    100
+   ],
+   "from": "original mesh 1813"
+  },
+  {
+   "what": "panel lengths, long drain",
+   "mm": [
+    2481,
+    2064,
+    2067,
+    2059,
+    2054
+   ],
+   "from": "original mesh 1651"
+  },
+  {
+   "what": "panel lengths, short drain",
+   "mm": [
+    2063,
+    2066
+   ],
+   "from": "original mesh 1814"
+  },
+  {
+   "what": "panel depth",
+   "mm": 1567,
+   "from": "original mesh"
+  },
+  {
+   "what": "cross bar",
+   "mm": 210,
+   "from": "original mesh, 3510 to 3720"
+  },
+  {
+   "what": "side bar",
+   "mm": 104,
+   "from": "original mesh, 788 to 892"
+  },
+  {
+   "what": "slot",
+   "mm": [
+    140,
+    51
+   ],
+   "from": "read on the texture: 120 by 35 px on a tile of 818 by 1027"
+  },
+  {
+   "what": "slot pitch across and along",
+   "mm": [
+    164,
+    79
+   ],
+   "from": "read on the texture"
+  },
+  {
+   "what": "grate top below the frame top",
+   "mm": 50,
+   "from": "original mesh, 8 against 58"
+  },
+  {
+   "what": "grate thickness",
+   "mm": 38,
+   "from": "1-1/2 in as on the grate sheet"
+  },
+  {
+   "what": "tilt of the crooked panel",
+   "mm": 13,
+   "from": "original mesh, corner heights from -8 to 6"
+  }
+ ],
+ "views": {
+  "front": [
+   "g16-rd-curb",
+   "g16-rd-dryden"
+  ],
+  "back": [
+   "g16-rd-run"
+  ],
+  "side": [
+   "g16-rd-trench",
+   "g16-rd-curb"
+  ],
+  "top": [
+   "g16-rd-run",
+   "g16-rd-street",
+   "g16-rd-cemetery"
+  ],
+  "underside": {
+   "none": "Trench grates were only found lying in the ground, no photo shows the lower side of such a panel.",
+   "tried": [
+    "Commons category: Trench drains",
+    "Commons category: Storm drains",
+    "Commons category: Storm drains in the United States",
+    "web search: cast iron heavy duty street trench drain grate frame angle iron"
+   ],
+   "instead": "Build deeper ribs of 70 along every second web and a raw sand skin like the broken grates in photo g16-mh-scrap; the channel below stays dark."
+  }
+ },
+ "parts": [
+  {
+   "id": "side-frames",
+   "shape": "Long steel angle with a flat top of 104 and a drop of 50 to the seat, made of lengths with a butt weld at each cross bar and a slight bend that follows the road.",
+   "size_mm": [
+    11747,
+    104,
+    100
+   ],
+   "joins": "set in concrete; its inner step carries the grates",
+   "photos": [
+    "g16-rd-street",
+    "g16-rd-run",
+    "g16-rd-trench"
+   ],
+   "material": "Galvanized drain frame",
+   "details": [
+    "weld bumps ground flat",
+    "asphalt torn off beside it",
+    "dent from a plow"
+   ],
+   "count": 2
+  },
+  {
+   "id": "cross-bars",
+   "shape": "Flat wide bar between two panels, a box of 210 width with a seat on both sides.",
+   "size_mm": [
+    1567,
+    210,
+    100
+   ],
+   "joins": "welded between the side frames",
+   "photos": [
+    "g16-rd-street",
+    "g16-rd-run"
+   ],
+   "material": "Galvanized drain frame",
+   "details": [
+    "four inside the long drain, one inside the short one",
+    "tire polish",
+    "two lifting holes of 20"
+   ],
+   "count": 4
+  },
+  {
+   "id": "end-bars",
+   "shape": "Closing angle at both ends, like the side frames, corners mitred.",
+   "size_mm": [
+    1567,
+    104,
+    100
+   ],
+   "joins": "welded to both side frames",
+   "photos": [
+    "g16-rd-street",
+    "g16-rd-curb"
+   ],
+   "material": "Galvanized drain frame",
+   "details": [
+    "corner weld cracked at one end"
+   ],
+   "count": 2
+  },
+  {
+   "id": "grate-panels",
+   "shape": "Cast panel with 26 rows of 10 rounded slots, webs of 28 along and 24 across, edges with a plain border of 30. Slots taper wider toward the bottom.",
+   "size_mm": [
+    2064,
+    1567,
+    38
+   ],
+   "joins": "lie loose on the frame seat with 6 play",
+   "photos": [
+    "g16-rd-run",
+    "g16-rd-street",
+    "g16-rd-curb"
+   ],
+   "material": "Brown cast grate",
+   "details": [
+    "row of slots half filled with grit at the low end",
+    "top edges rounded by tires",
+    "one web broken out in panel 4",
+    "first panel is 2481 long with 31 rows"
+   ],
+   "count": 5
+  },
+  {
+   "id": "crooked-panel",
+   "shape": "The third panel, turned slightly on its seat, one corner 13 lower; a stone jammed under the high corner.",
+   "size_mm": [
+    2055,
+    1567,
+    38
+   ],
+   "joins": "rests on three points of the seat",
+   "photos": [
+    "g16-rd-run",
+    "g16-rd-dryden"
+   ],
+   "material": "Brown cast grate",
+   "details": [
+    "bright scraped edge at the cross bar",
+    "open gap of 14 at one side"
+   ]
+  },
+  {
+   "id": "panel-ribs",
+   "shape": "Upright ribs below every second web, tapering to 8 at the lower edge.",
+   "size_mm": [
+    1500,
+    14,
+    70
+   ],
+   "joins": "cast to the panel, seen through the slots",
+   "photos": [
+    "g16-rd-cemetery",
+    "g16-rd-street"
+   ],
+   "material": "Brown cast grate",
+   "details": [
+    "rust flakes",
+    "hanging fibers and plastic scrap"
+   ],
+   "count": 12
+  },
+  {
+   "id": "channel",
+   "shape": "Plain dark concrete trough 350 deep, only its upper 150 modeled in detail, floor with silt and a thin water line.",
+   "size_mm": [
+    11500,
+    1500,
+    350
+   ],
+   "joins": "below the frame; closed at both ends",
+   "photos": [
+    "g16-rd-trench",
+    "g16-rd-cemetery"
+   ],
+   "material": "Wet drain concrete",
+   "details": [
+    "tide line",
+    "leaf pile at the crooked panel",
+    "black floor"
+   ]
+  },
+  {
+   "id": "concrete-lip",
+   "shape": "Ring of concrete 100 wide round the frame, cracked and patched with asphalt, uneven outer edge that fades into the road.",
+   "size_mm": [
+    11947,
+    1985,
+    20
+   ],
+   "joins": "holds the frame and meets the road",
+   "photos": [
+    "g16-rd-street",
+    "g16-rd-trench",
+    "g16-rd-dryden"
+   ],
+   "material": "Drain bed concrete",
+   "details": [
+    "crack at each cross bar",
+    "rust wash",
+    "weeds in two cracks"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "hold-downs",
+   "type": "hex bolt 1/2 by 2",
+   "head": "19 across flats, 8 high",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    19,
+    19,
+    55
+   ],
+   "count": 20,
+   "where": "one near every corner of each panel, half of them missing, holes open",
+   "photos": [
+    "g16-rd-street",
+    "g16-rd-curb"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "grate-panels",
+   "travel": "can be lifted out; fixed in the game",
+   "gap_mm": 6
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Galvanized drain frame",
+   "scan": [
+    "Metal040",
+    "Metal053C",
+    "SurfaceImperfections010"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.5,
+    0.5,
+    0.48
+   ],
+   "roughness": [
+    0.4,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "tire polish",
+     "where": "top of cross bars",
+     "how": "smooth and brighter"
+    },
+    {
+     "what": "rust",
+     "where": "weld places and seat",
+     "how": "orange-brown"
+    },
+    {
+     "what": "asphalt smear",
+     "where": "outer edge",
+     "how": "black"
+    },
+    {
+     "what": "white bloom",
+     "where": "seat",
+     "how": "chalky"
+    }
+   ],
+   "uv": "top and seat unrolled as a strip, 1 px per mm, repeats after 4000 with separate dirt mask"
+  },
+  {
+   "name": "Brown cast grate",
+   "scan": [
+    "Rust004",
+    "Metal035",
+    "metal_grate_rusty"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.3,
+    0.22,
+    0.14
+   ],
+   "roughness": [
+    0.55,
+    0.88
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "slot walls",
+     "how": "darker brown, scaly"
+    },
+    {
+     "what": "tire polish",
+     "where": "two tracks 1600 apart",
+     "how": "grey-brown sheen"
+    },
+    {
+     "what": "grit",
+     "where": "slots at the low end",
+     "how": "tan fill"
+    },
+    {
+     "what": "red streak",
+     "where": "one web",
+     "how": "fresh rust as in the texture"
+    }
+   ],
+   "uv": "planar tile of 818 by 1027 with 5 by 13 slots at 1.25 px per mm, second mask over the whole panel"
+  },
+  {
+   "name": "Wet drain concrete",
+   "scan": [
+    "Concrete036",
+    "concrete_wall_005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.12,
+    0.12,
+    0.11
+   ],
+   "roughness": [
+    0.5,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "silt",
+     "where": "floor",
+     "how": "brown-black"
+    },
+    {
+     "what": "tide line",
+     "where": "walls",
+     "how": "pale edge 120 high"
+    },
+    {
+     "what": "algae",
+     "where": "lower wall",
+     "how": "dark green"
+    }
+   ],
+   "uv": "box projection at 0.5 px per mm"
+  },
+  {
+   "name": "Drain bed concrete",
+   "scan": [
+    "Concrete047A",
+    "Concrete034",
+    "Moss001"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.38,
+    0.35
+   ],
+   "roughness": [
+    0.85,
+    0.97
+   ],
+   "wear": [
+    {
+     "what": "rust wash",
+     "where": "beside the frame",
+     "how": "tan film"
+    },
+    {
+     "what": "cracks",
+     "where": "at the cross bars",
+     "how": "dark lines"
+    },
+    {
+     "what": "weeds",
+     "where": "two cracks",
+     "how": "small green tufts"
+    }
+   ],
+   "uv": "planar at 1 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Brown cast grate",
+   "Galvanized drain frame"
+  ],
+  "labels and print": {
+   "absent": "the original has no letters; no foundry mark is added"
+  },
+  "seams and panel gaps": [
+   "side-frames",
+   "grate-panels"
+  ],
+  "vents and grilles": [
+   "grate-panels"
+  ],
+  "hinges and latches": {
+   "absent": "loose panels without hinges"
+  },
+  "feet and casters": [
+   "side-frames",
+   "concrete-lip"
+  ],
+  "cables and strain relief": {
+   "absent": "no wiring"
+  },
+  "welds": [
+   "side-frames",
+   "cross-bars"
+  ],
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "channel",
+   "panel-ribs"
+  ],
+  "underside": [
+   "panel-ribs",
+   "channel"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 15500,
+   "keeps": "long drain: every slot open with a small top bevel, ribs, bolts; short drain 6300"
+  },
+  {
+   "triangles": 4600,
+   "keeps": "slots open without bevel, no ribs"
+  },
+  {
+   "triangles": 700,
+   "keeps": "flat panels with alpha slots 30 above a dark plane, frame as geometry"
+  },
+  {
+   "triangles": 90,
+   "keeps": "frame outline and one textured strip"
+  }
+ ],
+ "steps": [
+  "Take 1650 with 1651 and 1813 with 1814 as guides, including the bend along the road.",
+  "Sweep the frame angle, add cross bars, welds and seats.",
+  "Build one panel of 26 rows with tapered slots, derive the 31 row panel, then place all at the original corner heights.",
+  "Set the third panel crooked with the jammed stone and check that no corner passes through its seat.",
+  "Add ribs, a few bolts and empty bolt holes.",
+  "Make the trough and close it so that no daylight comes in from the sides.",
+  "Model the concrete lip and fade it into the road.",
+  "Paint with one slot tile plus panel masks, polish along the two tire tracks.",
+  "Reduce to four levels; test the slot pattern for shimmer from a moving camera."
+ ],
+ "proof": [
+  "Long drain from above beside the original",
+  "Crooked panel at 1 m with its gap",
+  "Slots close, looking down to ribs and silt",
+  "Cross bar with weld and polish",
+  "Short drain on the road at eye height"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Real slots or alpha?",
+   "chosen": "Open slots near, alpha far",
+   "why": "Players walk and drive over it and the dark depth is what the old flat texture lacks."
+  },
+  {
+   "question": "Is the grate 50 below the frame top?",
+   "chosen": "Reduced to 12 below, frame top stays",
+   "why": "A 50 deep step in a road would be dangerous and only came from the flat plane trick of the old mesh."
+  },
+  {
+   "question": "Should panels be split to a real size?",
+   "chosen": "No, five and two as in the original",
+   "why": "The wide cross bars set the look of the drain."
+  },
+  {
+   "question": "Drain brand from the list?",
+   "chosen": "Drain Doctor is not used",
+   "why": "The lookup for drain gives Drain Doctor, a plumbing service, not a maker of grates."
+  }
+ ],
+ "placements": [
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk140",
+   "object": 1650,
+   "at_m": [
+    1598.76,
+    24.96,
+    -998.04
+   ],
+   "yaw_deg": -12.4
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk140",
+   "object": 1651,
+   "at_m": [
+    1598.76,
+    25.02,
+    -998.04
+   ],
+   "yaw_deg": -12.4
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk140",
+   "object": 1656,
+   "at_m": [
+    1617.27,
+    24.96,
+    -1013.63
+   ],
+   "yaw_deg": -179.9
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk140",
+   "object": 1657,
+   "at_m": [
+    1617.27,
+    25.01,
+    -1013.63
+   ],
+   "yaw_deg": -179.9
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk140",
+   "object": 1813,
+   "at_m": [
+    1475.32,
+    -1.36,
+    -936.87
+   ],
+   "yaw_deg": -34.2
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk140",
+   "object": 1814,
+   "at_m": [
+    1475.31,
+    -1.31,
+    -936.86
+   ],
+   "yaw_deg": -34.2
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk140",
+   "object": 2119,
+   "at_m": [
+    1500.61,
+    -1.39,
+    -993.53
+   ],
+   "yaw_deg": 45.0
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk140",
+   "object": 2120,
+   "at_m": [
+    1500.61,
+    -1.44,
+    -993.52
+   ],
+   "yaw_deg": 45.0
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk140",
+   "object": 2224,
+   "at_m": [
+    1717.2,
+    32.18,
+    -1072.48
+   ],
+   "yaw_deg": -13.0
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk140",
+   "object": 2225,
+   "at_m": [
+    1717.2,
+    32.13,
+    -1072.48
+   ],
+   "yaw_deg": -13.0
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk140",
+   "object": 2226,
+   "at_m": [
+    1694.07,
+    32.18,
+    -1067.28
+   ],
+   "yaw_deg": 65.6
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk140",
+   "object": 2230,
+   "at_m": [
+    1694.07,
+    32.13,
+    -1067.28
+   ],
+   "yaw_deg": 65.6
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk140",
+   "object": 2233,
+   "at_m": [
+    1718.9,
+    32.13,
+    -1084.0
+   ],
+   "yaw_deg": -13.0
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk140",
+   "object": 2235,
+   "at_m": [
+    1718.9,
+    32.18,
+    -1084.0
+   ],
+   "yaw_deg": -13.0
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk151",
+   "object": 1189,
+   "at_m": [
+    1582.07,
+    16.23,
+    -1150.3
+   ],
+   "yaw_deg": 62.8
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk151",
+   "object": 1190,
+   "at_m": [
+    1582.07,
+    16.28,
+    -1150.3
+   ],
+   "yaw_deg": 62.8
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk151",
+   "object": 1217,
+   "at_m": [
+    1561.95,
+    16.24,
+    -1171.9
+   ],
+   "yaw_deg": 62.7
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk151",
+   "object": 1221,
+   "at_m": [
+    1561.95,
+    16.29,
+    -1171.9
+   ],
+   "yaw_deg": 62.7
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk151",
+   "object": 1225,
+   "at_m": [
+    1670.93,
+    32.18,
+    -1108.3
+   ],
+   "yaw_deg": -156.4
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk151",
+   "object": 1227,
+   "at_m": [
+    1687.74,
+    32.13,
+    -1109.7
+   ],
+   "yaw_deg": -13.4
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk151",
+   "object": 1228,
+   "at_m": [
+    1687.74,
+    32.18,
+    -1109.7
+   ],
+   "yaw_deg": -13.4
+  },
+  {
+   "piece": "PI_roadDGrateA",
+   "area": "sr2_chunk151",
+   "object": 1229,
+   "at_m": [
+    1670.93,
+    32.13,
+    -1108.3
+   ],
+   "yaw_deg": -156.4
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g16-rd-curb": {
+   "object": "road drain",
+   "source": "https://commons.wikimedia.org/wiki/File:412_DSP_Runoff_067_-_DPLA_-_efd7e162bb2a4a0b52ef6dd4d3498bae.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-rd-dryden": {
+   "object": "road drain",
+   "source": "https://en.wikipedia.org/wiki/Storm_drain",
+   "license": "unstated, reference use only"
+  },
+  "g16-rd-run": {
+   "object": "road drain",
+   "source": "https://neenahfoundry.com/products/infrastructure/trench-frames/",
+   "license": "unstated, reference use only"
+  },
+  "g16-rd-trench": {
+   "object": "road drain",
+   "source": "https://commons.wikimedia.org/wiki/File:Driveway_concrete_reinforcement_02.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-rd-street": {
+   "object": "road drain",
+   "source": "https://commons.wikimedia.org/wiki/File:Storm_drain_on_road.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-rd-cemetery": {
+   "object": "road drain",
+   "source": "https://commons.wikimedia.org/wiki/File:Lone_Fir_Cemetery,_Portland,_Oregon_-_985.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,527 @@
+{
+ "object": "Open cartons with six white wrapped bricks and single taped bricks",
+ "slug": "white-brick-cartons",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   546,
+   633,
+   636
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: cardb01_ca [205 166 116] in set carton, bagodrugs1_sa [192 180 165] in set carton, drugbrick_ca [189 189 189] in set brick. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: cardb01_ca [205 166 116] looks like [185 166 135] through cardbdecal1_ca*1.00, cardbdecal6_ca*1.00, cokepile_ca*1.00; bagodrugs1_sa [192 180 165] looks like [199 191 181] on the faces that use it. Compare the finished model with these second numbers",
+   "brown open carton with print THIS END UP and arrow on two faces and FRAGILE set slanted on the other two",
+   "six pale cushion shaped packs lie in two rows on top",
+   "loose bricks of 190 x 100 x 204 wrapped in white film with a grey tape cross and band"
+  ],
+  "places": [
+   "World position x, height, z in metres. 12 in sr2_intfamismeatplant: object 824 at -559.6, 6.5, 605.7; object 825 at -557.1, 6.5, 605.3; object 826 at -558.5, 6.5, 605.5; object 827 at -561.0, 5.6, 605.9; object 828 at -560.3, 5.6, 605.8; object 939 at -538.9, 8.0, 617.9; object 954 at -539.2, 6.2, 618.0; object 961 at -547.0, 5.2, 608.0; object 969 at -552.7, 8.0, 608.7; object 972 at -542.8, 7.0, 618.6; object 980 at -532.5, 5.2, 616.7; object 988 at -532.3, 6.2, 616.8. Cartons and bricks stand on tables and floor in the hall."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "corrugated shipping carton and film wrapped bricks",
+  "why": "Used carton photos show flaps, tape, crushed corners and flute edges; the wrapped bricks follow the original shape with film folds and tape.",
+  "sources": [
+   "wood shipping crate with frame boards, clips and stencil - https://www.flickr.com/photos/valleybox/55355664830/",
+   "crate corner: boards, clips, nail heads, label - https://www.flickr.com/photos/valleybox/55355664850/",
+   "used cardboard boxes stacked, with tape, labels and dents - https://commons.wikimedia.org/wiki/File:2015-07-18_11.06.13_%EB%B0%95%EC%8A%A4_%EC%84%9C%EB%9E%8D_%EB%93%B1.jpg",
+   "low open cardboard tray with hand holes - https://commons.wikimedia.org/wiki/File:0g.jpg"
+  ],
+  "period": {
+   "introduced": 1871,
+   "source": "https://en.wikipedia.org/wiki/Corrugated_fiberboard (Wikipedia, Corrugated fiberboard)",
+   "note": "Page opened and the year read there. The page gives 20 December 1871 for the patent of corrugated board for shipping."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "carton (546 x 633 x 636)",
+   "mm": [
+    546,
+    633,
+    636
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "brick (190 x 100 x 204)",
+   "mm": [
+    190,
+    100,
+    204
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "pack in carton (250 x 80 x 195)",
+   "mm": [
+    250,
+    80,
+    195
+   ],
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "board thickness",
+   "mm": 5,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "tape width",
+   "mm": 55,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "tape layer",
+   "mm": 0.2,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "flap length",
+   "mm": 270,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "letter height THIS END UP",
+   "mm": 48,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  }
+ ],
+ "views": {
+  "front": [
+   "g24-fb-used",
+   "g39-cr-corner"
+  ],
+  "back": [
+   "g24-fb-used",
+   "g39-cr-clip"
+  ],
+  "side": [
+   "g39-cr-corner",
+   "g39-cr-clip"
+  ],
+  "top": [
+   "g25-mb-tray"
+  ],
+  "underside": {
+   "none": "none of the carton photos shows the lower side",
+   "tried": [
+    "Flickr tag fishcrate",
+    "Flickr tags shrimp market",
+    "Flickr tags clams market",
+    "Flickr tag cardboardbox",
+    "Flickr tag woodencrate",
+    "Flickr tag palletjack"
+   ],
+   "instead": "build two bottom flaps with a gap of 4 and one long brown tape over it as in the original picture"
+  }
+ },
+ "parts": [
+  {
+   "id": "carton-walls",
+   "shape": "Corrugated board box 5 thick with one glued side joint, crushed corners and bulged sides by 8.",
+   "size_mm": [
+    546,
+    633,
+    636
+   ],
+   "joins": "glued side lap 35 wide",
+   "photos": [
+    "g24-fb-used",
+    "g39-cr-corner"
+   ],
+   "material": "Worn brown carton",
+   "details": [
+    "flute edge",
+    "crushed corner",
+    "bulge"
+   ]
+  },
+  {
+   "id": "flaps",
+   "shape": "Four top flaps cut away or folded down along the sides, bent lines open.",
+   "size_mm": [
+    540,
+    270,
+    5
+   ],
+   "joins": "fold line on the walls",
+   "photos": [
+    "g25-mb-tray",
+    "g39-cr-clip"
+   ],
+   "material": "Worn brown carton",
+   "details": [
+    "white torn paper edge",
+    "one flap half torn"
+   ]
+  },
+  {
+   "id": "bottom",
+   "shape": "Two bottom flaps with brown tape. The two inner flaps lie across above them, edges pressed flat by the load.",
+   "size_mm": [
+    546,
+    5,
+    636
+   ],
+   "joins": "tape 55 wide, runs 80 up both sides",
+   "photos": [
+    "g24-fb-used"
+   ],
+   "material": "Worn brown carton",
+   "details": [
+    "tape bubbles",
+    "dirt ring",
+    "the flaps meet with a gap of 4 in the middle"
+   ]
+  },
+  {
+   "id": "packs",
+   "shape": "Six soft rectangular packs in the carton, cushion shaped with film folds at the ends.",
+   "size_mm": [
+    250,
+    80,
+    195
+   ],
+   "joins": "lie in two rows of three on a filler sheet",
+   "photos": [
+    "g25-mb-tray"
+   ],
+   "material": "White film wrap",
+   "details": [
+    "end folds",
+    "pressed flat where they touch"
+   ]
+  },
+  {
+   "id": "bricks",
+   "shape": "Single pressed brick with rounded edges, wrapped in shiny film with folded corners.",
+   "size_mm": [
+    190,
+    100,
+    204
+   ],
+   "joins": "lies loose",
+   "photos": [
+    "g39-cr-clip"
+   ],
+   "material": "White film wrap",
+   "details": [
+    "film creases",
+    "small tear with white content"
+   ]
+  },
+  {
+   "id": "tape",
+   "shape": "Grey fibre tape as cross on top and band round the sides, ends overlap.",
+   "size_mm": [
+    52,
+    1,
+    600
+   ],
+   "joins": "glued on the film",
+   "photos": [
+    "g24-fb-used"
+   ],
+   "material": "Grey fibre tape",
+   "details": [
+    "wrinkles",
+    "lifted end 12 long",
+    "finger mark"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "none-glue",
+   "type": "glued lap of the carton",
+   "head": "flat",
+   "drive": "none",
+   "finish": "brown board",
+   "size_mm": [
+    35,
+    633,
+    1
+   ],
+   "count": 1,
+   "where": "one corner of the carton",
+   "photos": [
+    "g39-cr-corner"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [
+  {
+   "part": "packs",
+   "crown_mm": 14,
+   "sag_mm": 6,
+   "creases": "3",
+   "seams": "end folds of the film on both short sides, pressed lines at the neighbours"
+  }
+ ],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "up",
+   "text": "This End UP with arrow",
+   "symbol": "",
+   "source": "game texture cardbdecal, original wording",
+   "size_mm": [
+    330,
+    260
+   ],
+   "place": "two carton faces",
+   "sits": "flat print in the board",
+   "brand": "none",
+   "brand_file": "",
+   "brand_texture": ""
+  },
+  {
+   "id": "fragile",
+   "text": "FRAGILE",
+   "symbol": "",
+   "source": "game texture cardbdecal, original wording, slanted 50 degrees",
+   "size_mm": [
+    420,
+    110
+   ],
+   "place": "other two faces",
+   "sits": "flat print in the board",
+   "brand": "none",
+   "brand_file": "",
+   "brand_texture": ""
+  }
+ ],
+ "materials": [
+  {
+   "name": "Worn brown carton",
+   "scan": [
+    "Cardboard003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.804,
+    0.651,
+    0.455
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "creases",
+     "where": "corners and flap lines",
+     "how": "sharp fold lines with pale broken colour"
+    },
+    {
+     "what": "tears and frays",
+     "where": "flap ends",
+     "how": "ragged edge with loose threads 5 to 40 long"
+    },
+    {
+     "what": "old grease",
+     "where": "lower rim",
+     "how": "brown-black smooth film that catches dust, soft edge"
+    },
+    {
+     "what": "dents",
+     "where": "two sides",
+     "how": "shallow dished spots 10 to 60 across, seen in the shine"
+    },
+    {
+     "what": "faded colour",
+     "where": "one side",
+     "how": "paler, chalky tone with soft border"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "White film wrap",
+   "scan": [
+    "Plastic012B",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.745,
+    0.725,
+    0.698
+   ],
+   "roughness": [
+    0.15,
+    0.45
+   ],
+   "wear": [
+    {
+     "what": "creases",
+     "where": "corners and end folds",
+     "how": "sharp fold lines with pale broken colour"
+    },
+    {
+     "what": "hand dirt",
+     "where": "sides",
+     "how": "darker greasy patch with single finger ovals 12 to 18 wide"
+    },
+    {
+     "what": "tears and frays",
+     "where": "one corner",
+     "how": "ragged edge with loose threads 5 to 40 long"
+    }
+   ],
+   "uv": "Film folds in the normal map, 20 px per cm for the loose brick"
+  },
+  {
+   "name": "Grey fibre tape",
+   "scan": [
+    "Fabric019",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.471,
+    0.471,
+    0.463
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "creases",
+     "where": "bends",
+     "how": "sharp fold lines with pale broken colour"
+    },
+    {
+     "what": "dark dirt line",
+     "where": "edges",
+     "how": "1 to 8 wide, thickest in the corner"
+    },
+    {
+     "what": "hand dirt",
+     "where": "tape end",
+     "how": "darker greasy patch with single finger ovals 12 to 18 wide"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Worn brown carton",
+   "White film wrap",
+   "Grey fibre tape"
+  ],
+  "labels and print": [
+   "carton-walls"
+  ],
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "carton-walls",
+   "bottom"
+  ],
+  "vents and grilles": {
+   "absent": "closed carton without holes"
+  },
+  "hinges and latches": [
+   "flaps"
+  ],
+  "feet and casters": [
+   "bottom"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "board and film only"
+  },
+  "back": [
+   "carton-walls"
+  ],
+  "underside": [
+   "bottom"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2200,
+   "keeps": "board thickness, bent flaps, six packs, tape ends"
+  },
+  {
+   "triangles": 900,
+   "keeps": "thin walls, packs with fewer steps"
+  },
+  {
+   "triangles": 260,
+   "keeps": "box with six blocks"
+  },
+  {
+   "triangles": 60,
+   "keeps": "box with top picture"
+  }
+ ],
+ "steps": [
+  "Fold the carton from one flat sheet with glue lap and flaps",
+  "Bulge walls, crush two corners and tear one flap edge",
+  "Shape packs and bricks as pressed soft bodies with true tape",
+  "Place six packs so they touch each other and the walls",
+  "Redraw the prints from the game texture at full sharpness",
+  "Lay loose bricks on their places with contact edge"
+ ],
+ "proof": [
+  "Carton from two sides beside the original",
+  "Open top with six packs",
+  "Brick from top, side and below",
+  "Flute edge and torn flap close",
+  "Tape end close",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "What is in the bricks?",
+   "chosen": "Nothing is written on them",
+   "why": "The original texture has no word on the wrap, so no label is added."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g24-fb-used": {
+   "object": "fragile moving box",
+   "source": "https://commons.wikimedia.org/wiki/File:2015-07-18_11.06.13_%EB%B0%95%EC%8A%A4_%EC%84%9C%EB%9E%8D_%EB%93%B1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g39-cr-clip": {
+   "object": "dry goods shipping crates",
+   "source": "https://www.flickr.com/photos/valleybox/55355664830/",
+   "license": "unstated, reference use only"
+  },
+  "g25-mb-tray": {
+   "object": "moving box",
+   "source": "https://commons.wikimedia.org/wiki/File:0g.jpg",
+   "license": "unstated, reference use only"
+  },
+  "3": {
+   "object": "skylight",
+   "source": "https://solarinnovations.com/our-products/aluminum-structures/canopies",
+   "license": "unstated, reference use only"
+  }
+ }
+}

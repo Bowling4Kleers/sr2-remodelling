@@ -1,0 +1,544 @@
+{
+ "object": "Large square ceiling grille with pierced hexagon field",
+ "slug": "ceiling-vent-grille",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1474,
+   55,
+   1474
+  ],
+  "features": [
+   "square flat grille 1474 on each side and 55 high under the ceiling",
+   "grey rim about 75 wide with a small pale label in the middle of one side (vant_par tint.py average RGB 56,56,56, rim lighter grey, field almost black)",
+   "field of close hexagon holes, about 32 in one row",
+   "flat plain edge"
+  ],
+  "places": [
+   "sr2_ug_chunk158_mall_int, 54 copies of B285 in the lower lobby ceiling, height -3.2 m"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Steel return air grille with perforated hexagon face in a flat rim frame",
+  "why": "a perforated face plate in a frame is a usual return air intake for wide ceilings; the hole form is taken from the original texture",
+  "sources": [
+   "vant_par.tga in the SR2 install (seen): rim, hole field and label",
+   "Library photos g4-ventfront, g4-ventscrews, g4-ventframe, g4-ventopen, g10-du-hang, g4-ventdust"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic perforated return grille; no product page was matched",
+   "note": "older than 2008 by general knowledge"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Over all (1474 x 55 x 1474)",
+   "mm": [
+    1474,
+    55,
+    1474
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Rim",
+   "mm": 75,
+   "from": "read from the texture at 1474 width"
+  },
+  {
+   "what": "Hole field",
+   "mm": 1325,
+   "from": "read from the texture"
+  },
+  {
+   "what": "Hole across flats",
+   "mm": 30,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Web between holes",
+   "mm": 9,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Label (330 x 45)",
+   "mm": [
+    330,
+    45
+   ],
+   "from": "read from the texture"
+  }
+ ],
+ "views": {
+  "front": [
+   "g4-ventfront",
+   "g4-ventscrews"
+  ],
+  "back": [
+   "g4-ventframe",
+   "g10-du-hang"
+  ],
+  "side": [
+   "g4-ventopen"
+  ],
+  "top": [
+   "g10-du-joint",
+   "g10-du-floor"
+  ],
+  "underside": [
+   "g4-ventfront",
+   "g10-du-hang"
+  ]
+ },
+ "parts": [
+  {
+   "id": "frame",
+   "shape": "Folded rim 75 wide and 55 high with mitred welded corners, inner step 6 that takes the face plate, outer lower edge radius 2",
+   "size_mm": [
+    1474,
+    55,
+    1474
+   ],
+   "joins": "eight screws up into the ceiling frame",
+   "photos": [
+    "g4-ventfront",
+    "g4-ventframe"
+   ],
+   "material": "Grey grille paint",
+   "details": [
+    "dust shadow on the ceiling round it",
+    "scrape from a ladder"
+   ]
+  },
+  {
+   "id": "face-plate",
+   "shape": "Sheet 1.5 thick with staggered hexagon holes 30 across, 9 webs, solid border strip 20; sags 3 in the middle",
+   "size_mm": [
+    1325,
+    1.5,
+    1325
+   ],
+   "joins": "hinged on one side in the frame, two quarter turn latches opposite",
+   "photos": [
+    "g4-ventopen",
+    "g36-pc-mesh"
+   ],
+   "material": "Black grille paint",
+   "details": [
+    "lint on the hole edges in air direction",
+    "three bent webs"
+   ]
+  },
+  {
+   "id": "stiffeners",
+   "shape": "Two flat bars on edge 20 by 3 behind the face plate, crossing the field",
+   "size_mm": [
+    1325,
+    20,
+    3
+   ],
+   "joins": "spot welded to the plate",
+   "photos": [
+    "g4-ventframe"
+   ],
+   "material": "Black grille paint",
+   "details": [
+    "weld dots",
+    "dust ledge"
+   ]
+  },
+  {
+   "id": "neck",
+   "shape": "Square sheet duct neck 1300 wide above the face, dark inside, with a turned flange and a damper blade seen as a dim edge",
+   "size_mm": [
+    1300,
+    300,
+    1300
+   ],
+   "joins": "flange screwed to the frame",
+   "photos": [
+    "g10-du-joint",
+    "g10-du-end"
+   ],
+   "material": "Dark duct sheet",
+   "details": [
+    "thick grey lint",
+    "zinc bloom"
+   ]
+  },
+  {
+   "id": "label",
+   "shape": "Thin alloy plate 330 by 45 on the rim with air direction arrow and size line",
+   "size_mm": [
+    330,
+    1,
+    45
+   ],
+   "joins": "two rivets",
+   "photos": [
+    "g4-ventscrews"
+   ],
+   "material": "Pale label plate",
+   "details": [
+    "scratched",
+    "corner bent"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "rim-screw",
+   "type": "pan head screw",
+   "head": "pan",
+   "drive": "cross slot",
+   "finish": "painted grey",
+   "size_mm": [
+    10,
+    3
+   ],
+   "count": 8,
+   "where": "rim",
+   "photos": [
+    "g4-ventscrews"
+   ]
+  },
+  {
+   "id": "latch",
+   "type": "quarter turn latch",
+   "head": "flat",
+   "drive": "slot",
+   "finish": "zinc",
+   "size_mm": [
+    14,
+    2
+   ],
+   "count": 2,
+   "where": "plate border",
+   "photos": [
+    "g4-ventopen"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "face-plate",
+   "travel": "hangs open 0 to 90 degrees for cleaning",
+   "gap_mm": 2
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "label",
+   "text": "RETURN AIR 52 X 52",
+   "symbol": "small arrow up",
+   "source": "size worked out from 1325 mm; the old label is not readable",
+   "size_mm": [
+    330,
+    45
+   ],
+   "place": "middle of one rim side",
+   "sits": "riveted plate 1 thick",
+   "brand": "ULTOR",
+   "brand_file": "cut/ultor-security.png",
+   "brand_texture": "brand texture from library.py brand ULTOR"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Grey grille paint",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal014",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.463,
+    0.463,
+    0.455
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Black grille paint",
+   "scan": [
+    "PaintedMetal012",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.102,
+    0.102,
+    0.102
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Dark duct sheet",
+   "scan": [
+    "Metal055A",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.2,
+    0.2,
+    0.2
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "lint",
+     "where": "level faces",
+     "how": "grey fur"
+    },
+    {
+     "what": "zinc bloom",
+     "where": "corners",
+     "how": "white dull"
+    },
+    {
+     "what": "dirt",
+     "where": "flow lines",
+     "how": "brown"
+    }
+   ],
+   "uv": "512 px per m, one box unwrap"
+  },
+  {
+   "name": "Pale label plate",
+   "scan": [
+    "Metal009",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.62,
+    0.62,
+    0.6
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "whole",
+     "how": "fine"
+    },
+    {
+     "what": "dirt",
+     "where": "round rivets",
+     "how": "brown ring"
+    },
+    {
+     "what": "dull rim",
+     "where": "edge",
+     "how": "grey"
+    }
+   ],
+   "uv": "1024 px per m on the trim sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey grille paint",
+   "Black grille paint"
+  ],
+  "labels and print": [
+   "label"
+  ],
+  "seams and panel gaps": [
+   "frame",
+   "face-plate"
+  ],
+  "vents and grilles": [
+   "face-plate",
+   "neck"
+  ],
+  "hinges and latches": [
+   "face-plate"
+  ],
+  "feet and casters": {
+   "absent": "fixed in the ceiling"
+  },
+  "cables and strain relief": {
+   "absent": "no wire on a return grille"
+  },
+  "welds": [
+   "frame",
+   "stiffeners"
+  ],
+  "screens and lights": {
+   "absent": "not lit in the original"
+  },
+  "back": [
+   "neck",
+   "stiffeners"
+  ],
+  "underside": [
+   "face-plate",
+   "frame"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 900,
+   "keeps": "rim with step, plate with cut-out hole picture, neck and bars behind"
+  },
+  {
+   "triangles": 380,
+   "keeps": "rim without step, bars dropped"
+  },
+  {
+   "triangles": 90,
+   "keeps": "flat rim and field"
+  },
+  {
+   "triangles": 12,
+   "keeps": "one box side with picture"
+  }
+ ],
+ "steps": [
+  "Fold the rim from B285 with step and mitres.",
+  "Lay the hole field as an alpha cut picture of 32 staggered rows with a real 1.5 edge in the normal map.",
+  "Set bars, neck and damper edge behind it so depth shows through the holes.",
+  "Add latches, screws, hinge and label.",
+  "Paint lint in air direction and a dust shadow on the tiles.",
+  "Turn copies by quarter turns so labels and lint differ."
+ ],
+ "proof": [
+  "From below at walking distance beside B285.",
+  "Hole field at a low angle with depth behind.",
+  "Corner with mitre, screw and dust shadow.",
+  "Label close.",
+  "Face plate opened for inspection."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Holes as geometry or picture",
+   "chosen": "alpha cut picture",
+   "why": "about 1100 holes on each of 54 grilles would cost far too many triangles"
+  },
+  {
+   "question": "Label words",
+   "chosen": "RETURN AIR 52 X 52",
+   "why": "a grille of this kind takes air in; the old words cannot be read"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g4-ventfront": {
+   "object": "return vent",
+   "source": "https://www.grainger.com/product/Filtered-Return-Air-Grille-4MJT8",
+   "license": "unstated, reference use only"
+  },
+  "g4-ventscrews": {
+   "object": "return vent",
+   "source": "https://www.amazon.com/Howeall-Opening-Return-Ceiling-Sidewall/dp/B0CDL2F53D",
+   "license": "unstated, reference use only"
+  },
+  "g4-ventframe": {
+   "object": "return vent",
+   "source": "https://www.quickbidz.com/listing/hvac-premium-24-x-30-duct-opening-steel-return-air-filter-grille-for-1-inch-filter-removable-door-flat-stamped-hvac-vent-cover-grille-outer-dimensions-265-x-325/196147",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-hang": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Air_duct.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-ventopen": {
+   "object": "return vent",
+   "source": "https://voomisupply.com/products/airmate-03102424cw-tb-170ff-24-x-24-return-air-filter-grille",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-joint": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Duct_connected_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-floor": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Ductwork_at_the_46th_Street_node_of_the_future_LIRR_passenger_concourse.(CM014B,_03-19-2019)_(47388705812).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g36-pc-mesh": {
+   "object": "popcorn machine",
+   "source": "https://pinrepair.com/arcade/corn.htm",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-end": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Duct_end_closed.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

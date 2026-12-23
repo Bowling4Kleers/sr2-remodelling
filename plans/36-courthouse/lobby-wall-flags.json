@@ -1,0 +1,600 @@
+{
+ "object": "Two large US flags hanging from sloped wall rods in the lobby",
+ "slug": "lobby-wall-flags",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   2851,
+   180,
+   4079
+  ],
+  "features": [
+   "dark rod with a small end knob that leaves the wall at a slope",
+   "flag hangs upright from the rod with the blue field above at one side",
+   "stripes run down",
+   "soft wave through the whole cloth",
+   "lower edge slightly curved",
+   "both sides show the print, reversed on the back"
+  ],
+  "places": [
+   "World position x, height, z in metres. 4 in sr2_intdtmiscourt_lbby: object 92 at -601.8, 25.1, -908.5; object 93 at -601.9, 23.0, -908.5; object 94 at -595.8, 25.1, -929.6; object 95 at -595.9, 23.0, -929.6. Rod and flag of each pair share one place high on the lobby wall."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "large sewn nylon or cotton US flag on a wall rod",
+  "why": "Sewn stripes and stars, canvas heading and soft folds are taken from large real flags photographed hanging upright.",
+  "sources": [
+   "large sewn flag hanging upright - https://www.1stdibs.com/furniture/folk-art/memorabilia-political-patriotic/large-hand-sewn-american-flag-48-stars-c1940-1950/id-f_45774822",
+   "heading, ring and stars - https://www.1stdibs.com/furniture/folk-art/memorabilia-political-patriotic/large-hand-sewn-american-flag-48-stars-c1940-1950/id-f_45774822",
+   "flag from behind - https://united-states-flag.com/8ft-us-indoor-flag-set-by-valley-forge.html"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://www.1stdibs.com/furniture/folk-art/memorabilia-political-patriotic/large-hand-sewn-american-flag-48-stars-c1940-1950/id-f_45774822",
+   "note": "Page of a photographed large old flag, opened by group 32; the form of heading, rings and sewn stars is the same today."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "flag with rod (2851 x 4079 x 180)",
+   "mm": [
+    2851,
+    4079,
+    180
+   ],
+   "from": "meshes L92 to L95 together"
+  },
+  {
+   "what": "rod",
+   "mm": 50,
+   "from": "mesh, own reading"
+  },
+  {
+   "what": "rod slope (20 degrees)",
+   "mm": [
+    20
+   ],
+   "from": "mesh, own reading"
+  },
+  {
+   "what": "stripe width",
+   "mm": 215,
+   "from": "13 stripes over 2800, computed"
+  },
+  {
+   "what": "blue field (1500 x 1950)",
+   "mm": [
+    1500,
+    1950
+   ],
+   "from": "mesh picture, own reading"
+  },
+  {
+   "what": "star",
+   "mm": 120,
+   "from": "texture C45_flag_ca, own reading"
+  },
+  {
+   "what": "heading band",
+   "mm": 50,
+   "from": "estimate from photo g32-gf-corner"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-gf-hang2",
+   "g32-gf-hang"
+  ],
+  "back": [
+   "g32-flag-flat"
+  ],
+  "side": [
+   "g32-flag-hall"
+  ],
+  "top": [
+   "g32-gf-corner"
+  ],
+  "underside": {
+   "none": "No photo from below onto such a flag was found.",
+   "tried": [
+    "large American flag hanging in lobby atrium seen from below bottom hem photo flag wall rod"
+   ],
+   "instead": "Lower hem 25 wide with double stitch, seen from below as a wavy thin edge; three frayed threads."
+  }
+ },
+ "parts": [
+  {
+   "id": "cloth",
+   "shape": "One waved sheet with 13 stripe panels, three broad folds from the rod and small cross ripples, both faces visible.",
+   "size_mm": [
+    2800,
+    140,
+    3950
+   ],
+   "joins": "hangs from the heading on the rod",
+   "photos": [
+    "g32-gf-hang2",
+    "g32-gf-hang"
+   ],
+   "material": "Flag cloth",
+   "details": [
+    "folds deeper near the wall",
+    "hem 25 wide"
+   ]
+  },
+  {
+   "id": "blue-field",
+   "shape": "Blue panel with 50 sewn five point stars in rows of six and five.",
+   "size_mm": [
+    1500,
+    2,
+    1950
+   ],
+   "joins": "sewn to the stripes",
+   "photos": [
+    "g32-gf-corner",
+    "g32-gf-hang2"
+   ],
+   "material": "Flag cloth",
+   "details": [
+    "stars with stitch lines",
+    "edges slightly pulled",
+    "cloth of the field a bit stiffer than the stripes"
+   ]
+  },
+  {
+   "id": "heading",
+   "shape": "White canvas band at the rod side with brass rings every 450.",
+   "size_mm": [
+    2800,
+    3,
+    50
+   ],
+   "joins": "sewn on the cloth edge",
+   "photos": [
+    "g32-gf-corner"
+   ],
+   "material": "White canvas band",
+   "details": [
+    "double seam, brown marks round the rings"
+   ]
+  },
+  {
+   "id": "ties",
+   "shape": "Short white cotton cord loops, 6 thick, through the brass rings and round the rod, each with a flat knot.",
+   "size_mm": [
+    60,
+    60,
+    60
+   ],
+   "joins": "knotted at the rod",
+   "photos": [
+    "g32-gf-corner",
+    "g32-flag-cord"
+   ],
+   "material": "White canvas band",
+   "details": [
+    "seven loops, two of them longer so the edge hangs uneven"
+   ]
+  },
+  {
+   "id": "rod",
+   "shape": "Round dark metal tube with a slope of 20 degrees and a ball knob at the free end.",
+   "size_mm": [
+    2850,
+    50,
+    50
+   ],
+   "joins": "in the wall socket",
+   "photos": [
+    "g32-flag-pole",
+    "g32-flag-parts"
+   ],
+   "material": "Dark blue-grey metal",
+   "details": [
+    "scratches where loops slide",
+    "dust on top"
+   ]
+  },
+  {
+   "id": "wall-socket",
+   "shape": "Cast angled socket on a round wall plate with four screw holes and one clamp screw for the rod.",
+   "size_mm": [
+    140,
+    90,
+    140
+   ],
+   "joins": "four screws in the wall",
+   "photos": [
+    "g36-hr-bracket",
+    "g32-flag-base"
+   ],
+   "material": "Dark blue-grey metal",
+   "details": [
+    "dust",
+    "thin crack of paint round the plate"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "socket-screw",
+   "type": "wood screw",
+   "head": "round",
+   "drive": "slotted",
+   "finish": "dull zinc",
+   "size_mm": [
+    12,
+    4,
+    50
+   ],
+   "count": 4,
+   "where": "wall plate",
+   "photos": [
+    "g36-hr-bracket"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "flag",
+   "text": "",
+   "symbol": "flag of the United States with 50 stars",
+   "source": "game texture C45_flag_ca",
+   "size_mm": [
+    2800,
+    0,
+    3950
+   ],
+   "place": "whole cloth",
+   "sits": "sewn"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Flag cloth",
+   "scan": [
+    "Fabric036",
+    "Fabric073",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.6,
+    0.4,
+    0.44
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper folds and rod side",
+     "how": "grey film"
+    },
+    {
+     "what": "fading",
+     "where": "lower third",
+     "how": "red goes slightly orange"
+    },
+    {
+     "what": "pulled seams",
+     "where": "stripe joints",
+     "how": "tiny ripples 5 to 15 long"
+    },
+    {
+     "what": "yellow tone",
+     "where": "white stripes",
+     "how": "warm grey"
+    }
+   ],
+   "uv": "Flat pattern of the whole flag, stripes as sharp mask from the game picture, weave tiled at 20 px per cm"
+  },
+  {
+   "name": "White canvas band",
+   "scan": [
+    "Fabric031",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.66,
+    0.64,
+    0.58
+   ],
+   "roughness": [
+    0.8,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "ring marks",
+     "where": "round each ring",
+     "how": "brown halo"
+    },
+    {
+     "what": "dirt",
+     "where": "outer edge",
+     "how": "grey line"
+    },
+    {
+     "what": "loose threads",
+     "where": "ends",
+     "how": "thin strands 10 to 30 long"
+    }
+   ],
+   "uv": "Strip at 20 px per cm"
+  },
+  {
+   "name": "Dark blue-grey metal",
+   "scan": [
+    "Metal015",
+    "PaintedMetal014",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.2,
+    0.21,
+    0.22
+   ],
+   "roughness": [
+    0.38,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "bright rubbed edges",
+     "where": "outer edges and corners",
+     "how": "thin lighter line, soft border"
+    },
+    {
+     "what": "hand film",
+     "where": "faces within reach",
+     "how": "cloudy ovals 40 to 90 wide"
+    },
+    {
+     "what": "fine scratches",
+     "where": "flat faces",
+     "how": "short lines in all directions"
+    },
+    {
+     "what": "dust",
+     "where": "upper edges",
+     "how": "grey film"
+    }
+   ],
+   "uv": "Shared flat metal tile at 10.24 px per cm, edges from a strip"
+  },
+  {
+   "name": "Brass rings",
+   "scan": [
+    "Metal008",
+    "Metal048C",
+    "Scratches003",
+    "Fingerprints002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.6,
+    0.45,
+    0.2
+   ],
+   "roughness": [
+    0.3,
+    0.58
+   ],
+   "wear": [
+    {
+     "what": "brown film",
+     "where": "inner corners and lower edges",
+     "how": "dark soft line 1 to 4 wide"
+    },
+    {
+     "what": "bright rubbed places",
+     "where": "outer edges and tops within reach of hands",
+     "how": "lighter gold tone, smoother"
+    },
+    {
+     "what": "fine cleaning scratches",
+     "where": "flat faces",
+     "how": "thin curved lines in all directions"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film"
+    }
+   ],
+   "uv": "Shared bronze sheet, flat faces at 10.24 px per cm, edges on a strip"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Flag cloth",
+   "White canvas band",
+   "Dark blue-grey metal"
+  ],
+  "labels and print": [
+   "blue-field"
+  ],
+  "seams and panel gaps": [
+   "cloth",
+   "heading"
+  ],
+  "vents and grilles": {
+   "absent": "cloth and rod only"
+  },
+  "hinges and latches": {
+   "absent": "fixed rod"
+  },
+  "feet and casters": {
+   "absent": "hangs on the wall"
+  },
+  "cables and strain relief": [
+   "ties"
+  ],
+  "welds": {
+   "absent": "cast socket and plain tube"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "back": [
+   "cloth"
+  ],
+  "underside": [
+   "cloth",
+   "wall-socket"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "folds, hem, heading, rings, loops"
+  },
+  {
+   "triangles": 1700,
+   "keeps": "folds with half the steps, loops as rings"
+  },
+  {
+   "triangles": 380,
+   "keeps": "soft wave, rod and socket"
+  },
+  {
+   "triangles": 60,
+   "keeps": "one waved sheet and rod"
+  }
+ ],
+ "steps": [
+  "Take rod slope, flag outline and lower edge from the mesh",
+  "Shape the cloth folds from the rod down with real slack between rings",
+  "Draw stripes and 50 stars as sharp mask and add seam lines",
+  "Add heading, rings, loops, rod, knob and wall socket",
+  "Keep the back as real reverse of the same print",
+  "Paint dust and fading, then move the folds for the second flag",
+  "Sway only 5 to 10 at the lower edge when the entrance doors open, else still"
+ ],
+ "proof": [
+  "Front beside the original",
+  "Back with reversed print",
+  "Close view of heading, ring and star",
+  "View from the lobby floor",
+  "Side view with folds and rod slope",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [
+  "cloth, heading and star shapes of 32-police-station/giant-wall-flags"
+ ],
+ "decisions": [
+  {
+   "question": "Which side is the blue field?",
+   "chosen": "As in the mesh",
+   "why": "The original places it at the free end of the rod; the outline and picture of the game come first."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g32-gf-hang2": {
+   "object": "giant wall flags",
+   "source": "https://www.1stdibs.com/furniture/folk-art/memorabilia-political-patriotic/large-hand-sewn-american-flag-48-stars-c1940-1950/id-f_45774822",
+   "license": "unstated, reference use only"
+  },
+  "g32-gf-hang": {
+   "object": "giant wall flags",
+   "source": "https://www.1stdibs.com/furniture/folk-art/memorabilia-political-patriotic/early-20th-c-monumental-american-flag-48-stars-c1940-1950/id-f_30058212",
+   "license": "unstated, reference use only"
+  },
+  "g32-flag-flat": {
+   "object": "flag on pole",
+   "source": "https://united-states-flag.com/8ft-us-indoor-flag-set-by-valley-forge.html",
+   "license": "unstated, reference use only"
+  },
+  "g32-flag-hall": {
+   "object": "flag on pole",
+   "source": "https://www.carrot-top.com/indoor-us-flag-set-jointed-oak-flagpole",
+   "license": "unstated, reference use only"
+  },
+  "g32-gf-corner": {
+   "object": "giant wall flags",
+   "source": "https://www.1stdibs.com/furniture/folk-art/memorabilia-political-patriotic/large-hand-sewn-american-flag-48-stars-c1940-1950/id-f_45774822",
+   "license": "unstated, reference use only"
+  },
+  "g32-flag-cord": {
+   "object": "flag on pole",
+   "source": "https://united-states-flag.com/8ft-us-indoor-flag-set-by-valley-forge.html",
+   "license": "unstated, reference use only"
+  },
+  "g32-flag-pole": {
+   "object": "flag on pole",
+   "source": "https://www.gettysburgflag.com/indoor-flag-set-for-sleeve-flag-with-eagle-choose-options",
+   "license": "unstated, reference use only"
+  },
+  "g32-flag-parts": {
+   "object": "flag on pole",
+   "source": "https://carrot-top.com/Brigadier-Indoor-Hardware-Set",
+   "license": "unstated, reference use only"
+  },
+  "g36-hr-bracket": {
+   "object": "wall handrails",
+   "source": "https://znapi.wagnercompanies.com/Data/Media/3b78c9e3-da3d-4c0b-a26d-30f9809a5f6514.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g32-flag-base": {
+   "object": "flag on pole",
+   "source": "https://united-states-flag.com/8ft-us-indoor-flag-set-by-valley-forge.html",
+   "license": "unstated, reference use only"
+  }
+ }
+}

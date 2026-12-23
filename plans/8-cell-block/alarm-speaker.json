@@ -1,0 +1,569 @@
+{
+ "object": "Double alarm horn in a V",
+ "slug": "alarm-speaker",
+ "file": "none yet: no remake exists, only the original game model drawn in original/",
+ "original": {
+  "size_mm": [
+   751,
+   401,
+   289
+  ],
+  "features": [
+   "Two equal square horns that point 90 degrees apart like a V",
+   "Curved flare from a narrow throat 75 high to a mouth 294 wide and 289 high",
+   "Six-sided block between the horns against the wall, 165 high",
+   "Thin sunk lip inside each mouth and dark throat",
+   "One plain blue-grey metal color"
+  ],
+  "places": [
+   "Five copies on the walls of the prison: AlarmSpeaker05 at 1629.3, 35.1, -1059.3; 04 at 1657.0, 35.2, -1050.5; 02 at 1642.7, 39.1, -1095.2; 03 at 1630.9, 43.1, -1083.9; 01 at 1647.6, 43.1, -1100.3 (sr2_intsrmisprison02, objects 138 to 142)"
+  ]
+ },
+ "counterpart": {
+  "variant": "Federal Signal Vibratone 350 horn with PR2 double projector on WB back box, larger industrial size",
+  "why": "The same thing exists as a US signal horn: one vibrating horn body on a wall box feeds a twin projector with two square flared mouths that point away to both sides, grey paint. The original is 2.6 times wider than the PR2 and bends the horns into a V, so outline and size stay as in the game",
+  "sources": [
+   "https://www.fedsig.com/?p=15023",
+   "https://www.standardelectricsupply.com/2318282-Federal-Signal-PR2-NM",
+   "https://www.protegis.com/products/edwards-873dpo-g1",
+   "https://www.standardelectricsupply.com/Edwards-Signaling-872-PO-Safety-Horn"
+  ],
+  "period": {
+   "introduced": "by 2004",
+   "source": "https://cdn.shopify.com/s/files/1/1007/0346/files/350WB.pdf (Federal Signal sheet 2561369F Rev. F, printed 1/05); https://cdn.shopify.com/s/files/1/1007/0346/files/350_Volume_Adj.pdf (sheet 8435A536E Rev. E, printed 6/04)",
+   "note": "The Vibratone 350 horn and its WB back box are on Federal Signal sheets printed June 2004 and January 2005. The double projector form is older still: Grover US patent 2281539 of 1942 shows one horn body with two projectors."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole width, depth, height",
+   "mm": [
+    751,
+    401,
+    289
+   ],
+   "from": "measured on the original mesh (SR2 object 138)"
+  },
+  {
+   "what": "mouth width and height",
+   "mm": [
+    294,
+    289
+   ],
+   "from": "measured on the original mesh (SR2 object 138)"
+  },
+  {
+   "what": "throat height",
+   "mm": 75,
+   "from": "measured on the original mesh (SR2 object 138)"
+  },
+  {
+   "what": "mouth lip inner height",
+   "mm": 248,
+   "from": "measured on the original mesh (SR2 object 138)"
+  },
+  {
+   "what": "center block height",
+   "mm": 165,
+   "from": "measured on the original mesh (SR2 object 138)"
+  },
+  {
+   "what": "center block widths rear, middle, front",
+   "mm": [
+    190,
+    302,
+    240
+   ],
+   "from": "measured on the original mesh (SR2 object 138)"
+  },
+  {
+   "what": "angle between the horns",
+   "mm": 90,
+   "from": "measured on the original mesh (SR2 object 138)"
+  },
+  {
+   "what": "real PR2 projector",
+   "mm": [
+    292,
+    102,
+    102
+   ],
+   "from": "maker data 11.5 x 4 x 4 inches; scaled 2.6 in the game"
+  },
+  {
+   "what": "horn wall thickness",
+   "mm": 4,
+   "from": "estimate, thin cast edge in g8-horn-edwards-po scaled to the game size"
+  }
+ ],
+ "views": {
+  "front": [
+   "g8-horn-fs-pr2"
+  ],
+  "side": [
+   "g8-horn-edwards-dpo",
+   "g8-horn-edwards-po"
+  ],
+  "top": [
+   "g8-horn-fs-pr2"
+  ],
+  "back": {
+   "none": "the rear of a double projector is always against the wall or cropped in dealer pictures",
+   "tried": [
+    "Federal Signal product page and PR2 dealer page",
+    "Edwards 872DPO and 873DPO dealer pages (protegis, valinonline, standardelectricsupply)",
+    "web: Federal Signal Vibratone horn double projector model 350 vintage photo",
+    "web: Edwards Adaptahorn double projector horn vintage",
+    "web: vintage horn loudspeaker square flared metal industrial siren double horn"
+   ],
+   "instead": "Close the rear with the flat back of the WB style box, 190 wide and 165 high, 4 slotted wall screws in ears, one 22 conduit knockout with a bushing and a foam gasket line 3 thick to the wall"
+  },
+  "underside": {
+   "none": "no dealer shows the projector from below, only from the front and slightly above",
+   "tried": [
+    "Federal Signal product page and PR2 dealer page",
+    "Edwards 872DPO and 873DPO dealer pages (protegis, valinonline, standardelectricsupply)",
+    "web: Federal Signal Vibratone horn double projector model 350 vintage photo",
+    "web: Edwards Adaptahorn double projector horn vintage",
+    "web: vintage horn loudspeaker square flared metal industrial siren double horn"
+   ],
+   "instead": "Mirror of the top: same flare, one center parting line, two 6 mm drain holes 40 behind each lower lip and a vertical conduit stub 27 across entering the box from below"
+  }
+ },
+ "parts": [
+  {
+   "id": "horns",
+   "shape": "Two mirrored four-sided flares with walls 4 thick. Mouth 294 by 289 with 10 corner radius; all four sides follow the original curve in six steps from throat 20 by 75 to the mouth, slightly bulged outward 2 in the middle of each side, corner radius shrinking from 10 to 4",
+   "size_mm": [
+    415,
+    415,
+    289
+   ],
+   "joins": "Meet the center block at 45 degrees left and right; lap joint 12 wide with a visible step",
+   "photos": [
+    "g8-horn-fs-pr2",
+    "g8-horn-edwards-dpo",
+    "g8-horn-edwards-po"
+   ],
+   "material": "Horn paint",
+   "details": [
+    "rolled lip 6 wide with an inner step 20 behind the mouth",
+    "parting line along the middle of top and bottom",
+    "one lip corner bent in 5"
+   ]
+  },
+  {
+   "id": "throat",
+   "shape": "Inside of each flare continued back 120 to a dark opening 20 by 75 with the pressed grille of the horn body behind it: four nested square slot rings 5 wide, real 6 deep",
+   "size_mm": [
+    20,
+    120,
+    75
+   ],
+   "joins": "Open passage from flare into the center block",
+   "photos": [
+    "g8-horn-edwards-po"
+   ],
+   "material": "Dark throat metal",
+   "details": [
+    "nested slot rings",
+    "dust pile on the lower side",
+    "black shadow gap"
+   ]
+  },
+  {
+   "id": "center-block",
+   "shape": "Six-sided housing between the horns as in the original: 190 wide at the wall, 302 at the middle and 240 before the front, all edges 5 radius, with a flat raised pad 62 by 62 by 4 at the front joint",
+   "size_mm": [
+    302,
+    140,
+    165
+   ],
+   "joins": "Holds both horns, screwed on the back box with 4 screws",
+   "photos": [
+    "g8-horn-fs-pr2",
+    "g8-horn-edwards-dpo"
+   ],
+   "material": "Horn paint",
+   "details": [
+    "raised square pad",
+    "joint step to both horns",
+    "paint ridge in the inner corners"
+   ]
+  },
+  {
+   "id": "horn-body",
+   "shape": "Upper housing of the vibrating horn standing out of the top of the center block by 26, with bowed face, two fine ribs along the edge and a screw notch 14 wide in the middle, as on the photographed body",
+   "size_mm": [
+    190,
+    70,
+    120
+   ],
+   "joins": "Two screws at the front corners through ears",
+   "photos": [
+    "g8-horn-fs-pr2",
+    "g8-horn-edwards-dpo",
+    "g8-horn-edwards-po"
+   ],
+   "material": "Horn paint",
+   "details": [
+    "notch",
+    "two ribs 1 high",
+    "seam to the projector 0.8 wide"
+   ]
+  },
+  {
+   "id": "back-box",
+   "shape": "Cast weatherproof box 60 deep with 6 corner radius, open to the front, two threaded hubs (bottom with conduit, top closed by a plug with square recess) and four wall ears 26 wide",
+   "size_mm": [
+    190,
+    60,
+    165
+   ],
+   "joins": "Wall side, 4 screws through the ears; horn body in front with 2 thick gasket",
+   "photos": [
+    "g8-horn-fs-accessories"
+   ],
+   "material": "Horn paint",
+   "details": [
+    "cast rough skin",
+    "closed plug with recess",
+    "gasket squeezed out 1"
+   ]
+  },
+  {
+   "id": "conduit",
+   "shape": "Steel conduit 27 across running 220 down along the wall from the lower hub with a hexagon compression nut 36 across and one two-hole strap 60 wide",
+   "size_mm": [
+    27,
+    27,
+    220
+   ],
+   "joins": "Screwed in the lower hub, strap on the wall",
+   "photos": [
+    "g8-horn-fs-accessories"
+   ],
+   "material": "Horn paint",
+   "details": [
+    "compression nut",
+    "strap with two screws",
+    "drip mark on the wall side"
+   ]
+  },
+  {
+   "id": "label",
+   "shape": "Dark blue printed foil label with rounded corners on the sloped front of the horn body, two lifted corners and a scratch, text in the photographed layout with maker name replaced",
+   "size_mm": [
+    70,
+    0.2,
+    26
+   ],
+   "joins": "Glued on the horn body, 8 from its lower edge",
+   "photos": [
+    "g8-horn-fs-pr2"
+   ],
+   "material": "Printed label",
+   "details": [
+    "lifted corner 2 high",
+    "rubbed print"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "housing-screws",
+   "type": "machine screw",
+   "head": "round pan head 16 across, 6 high",
+   "drive": "phillips",
+   "finish": "zinc, half painted",
+   "size_mm": [
+    8,
+    30
+   ],
+   "count": 2,
+   "where": "front ears of the horn body",
+   "photos": [
+    "g8-horn-fs-pr2",
+    "g8-horn-edwards-dpo"
+   ]
+  },
+  {
+   "id": "wall-screws",
+   "type": "lag screw",
+   "head": "hex washer head 18 across",
+   "drive": "external hex",
+   "finish": "rusty zinc",
+   "size_mm": [
+    8,
+    60
+   ],
+   "count": 4,
+   "where": "ears of the back box",
+   "photos": [
+    "g8-horn-fs-accessories"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "horn-label",
+   "text": "ULTOR SIGNAL / VIBRATING HORN / MODEL 350 / 120 VAC 60 HZ",
+   "symbol": "plain type block, no approval marks copied",
+   "source": "model and supply data published on the Federal Signal Vibratone page; label place from g8-horn-fs-pr2",
+   "size_mm": [
+    70,
+    26
+   ],
+   "place": "sloped front of the horn body",
+   "sits": "flat foil, 0.2 thick, slightly shiny, edges dirty"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Horn paint",
+   "scan": [
+    "PaintedMetal002",
+    "Metal046A",
+    "Scratches003",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    126,
+    137,
+    142
+   ],
+   "roughness": [
+    0.42,
+    0.68
+   ],
+   "wear": [
+    {
+     "what": "chips to grey cast metal",
+     "where": "mouth lips, screw ears and lower corners",
+     "how": "edge mask with flakes 2 to 12"
+    },
+    {
+     "what": "rust and lime runs",
+     "where": "from drain holes, screws and lap joints",
+     "how": "streaks 20 to 90 long"
+    },
+    {
+     "what": "dust layer",
+     "where": "top sides and lower inside of the mouths",
+     "how": "normal-up mask, grey, roughness up"
+    },
+    {
+     "what": "second paint coat with brush marks",
+     "where": "center block and conduit",
+     "how": "low relief along 45 degrees"
+    }
+   ],
+   "uv": "Flares unwrapped as four panels each, both horns share one set turned over, 3 px per mm"
+  },
+  {
+   "name": "Dark throat metal",
+   "scan": [
+    "Metal038",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    38,
+    40,
+    41
+   ],
+   "roughness": [
+    0.6,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "grey dust",
+     "where": "lower half of the slots",
+     "how": "gradient"
+    },
+    {
+     "what": "bare high spots",
+     "where": "slot rims",
+     "how": "edge mask"
+    },
+    {
+     "what": "cobweb threads",
+     "where": "one corner of the left mouth",
+     "how": "alpha strand 0.3 wide"
+    }
+   ],
+   "uv": "Small planar tile 256 for both throats"
+  },
+  {
+   "name": "Printed label",
+   "scan": [
+    "Plastic018A",
+    "Scratches001",
+    "Smear002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    41,
+    58,
+    92
+   ],
+   "roughness": [
+    0.3,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "rubbed text",
+     "where": "right third",
+     "how": "alpha to bare foil"
+    },
+    {
+     "what": "dirty edge",
+     "where": "whole outline",
+     "how": "1.5 wide dark line"
+    },
+    {
+     "what": "scratch",
+     "where": "diagonal through the lower line",
+     "how": "one line 32 long"
+    }
+   ],
+   "uv": "One 256 by 96 picture, 3.6 px per mm"
+  }
+ ],
+ "coverage": {
+  "back": [
+   "back-box"
+  ],
+  "underside": [
+   "horns",
+   "conduit",
+   "back-box"
+  ],
+  "materials and aging": [
+   "Horn paint",
+   "Dark throat metal",
+   "Printed label"
+  ],
+  "labels and print": [
+   "label"
+  ],
+  "seams and panel gaps": [
+   "horns",
+   "horn-body",
+   "center-block"
+  ],
+  "vents and grilles": [
+   "throat"
+  ],
+  "hinges and latches": [
+   "horn-body"
+  ],
+  "feet and casters": [
+   "back-box",
+   "conduit"
+  ],
+  "cables and strain relief": [
+   "conduit"
+  ],
+  "welds": {
+   "absent": "cast and molded housing, joined by screws"
+  },
+  "screens and lights": {
+   "absent": "sound device without lamp or screen"
+  }
+ },
+ "lods": [
+  {
+   "triangles": 4300,
+   "keeps": "Six flare steps, wall thickness, lips, slot rings, screws, conduit strap"
+  },
+  {
+   "triangles": 1600,
+   "keeps": "Four flare steps, slot rings in the normal map, screws 6 sides"
+  },
+  {
+   "triangles": 480,
+   "keeps": "Three flare steps with inner side, plain block, conduit 5 sides"
+  },
+  {
+   "triangles": 110,
+   "keeps": "Two flare steps like the original, dark picture for the throat"
+  }
+ ],
+ "steps": [
+  "Load the original in clay; copy flare curve, mouths and block outline as guides",
+  "Model one flare with six steps and 4 walls, mirror it to the other side at 90 degrees",
+  "Build the center block with raised pad, then horn body with ribs and notch",
+  "Set the slot rings 120 deep in the throats",
+  "Add back box, hubs, plug, conduit, strap and all screws",
+  "Dent one lip corner, bow the flare sides and add the lap steps",
+  "Unwrap, bake edges, paint chips, runs, dust and brush marks",
+  "Print the label with ULTOR text, lift two corners",
+  "Make the levels, mount one on the wall at each of the five places and check wall contact"
+ ],
+ "proof": [
+  "Front quarter beside original q1 and g8-horn-fs-pr2",
+  "Look straight into one mouth: lip, throat depth, slot rings beside g8-horn-edwards-po",
+  "Top view beside the original: V of 90 degrees",
+  "Back box and conduit from the side at the wall",
+  "Underside with drain holes",
+  "Label close-up",
+  "Four levels in clay with counts"
+ ],
+ "reuse": [
+  "conduit, strap and wall screws can use the ones of caged-light"
+ ],
+ "decisions": [
+  {
+   "question": "Real size 292 wide or game size 751 wide?",
+   "chosen": "Keep the game size 751",
+   "why": "Outline and place on the wall belong to the original; the photographed product only supplies the build"
+  },
+  {
+   "question": "Straight twin horn as in the photo or V of the game?",
+   "chosen": "V with 90 degrees",
+   "why": "The V is what players see from below; the photo type points both horns nearly opposite"
+  },
+  {
+   "question": "Add conduit, although the original has no cable?",
+   "chosen": "Yes, 220 long along the wall",
+   "why": "The horn needs a supply and the stub hides itself behind the block from the front"
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "open": [],
+ "current": {
+  "faults": [
+   "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
+  ],
+  "keep": "outline, proportions and colors of the original"
+ },
+ "photo_sources": {
+  "g8-horn-fs-pr2": {
+   "object": "horn",
+   "source": "https://www.standardelectricsupply.com/2318282-Federal-Signal-PR2-NM",
+   "license": "unstated, reference use only"
+  },
+  "g8-horn-edwards-dpo": {
+   "object": "horn",
+   "source": "https://www.protegis.com/products/edwards-873dpo-g1",
+   "license": "unstated, reference use only"
+  },
+  "g8-horn-edwards-po": {
+   "object": "horn",
+   "source": "https://www.standardelectricsupply.com/Edwards-Signaling-872-PO-Safety-Horn",
+   "license": "unstated, reference use only"
+  },
+  "g8-horn-fs-accessories": {
+   "object": "horn",
+   "source": "https://ese-co.com/hubfs/PDF/FDSG%20350-120-30.pdf",
+   "license": "unstated, reference use only"
+  }
+ }
+}

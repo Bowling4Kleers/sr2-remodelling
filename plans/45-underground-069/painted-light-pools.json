@@ -1,0 +1,507 @@
+{
+ "object": "Warm light patches of the path lamps on the lake walk",
+ "slug": "painted-light-pools",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   8085,
+   4513,
+   51352
+  ],
+  "features": [
+   "game draws light as clear orange sheets: ten floor patches about 6.9 m across the walk and ten upright glows 1.75 high on its sides",
+   "warm white orange 252,243,214, layered 216,201,151",
+   "five places along 51 m",
+   "no lamp of its own"
+  ],
+  "places": [
+   "Lake cavern, along the concrete walk. 1 in sr2_ug_chunk069_cv (object at x, height, z in metres): 1717 at -987.0, -38.8, 722.7"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Low path lights: warm lamps close to the walk that light floor and side walls",
+  "why": "cave path photos show warm low lights beside a path; the sheets become real lamp light with a soft baked patch",
+  "sources": [
+   "Photos listed below, each opened and looked at",
+   "g45-cv-forest: many thin stalagmites and columns, path light between them - https://www.loc.gov/item/2010638299/",
+   "g45-hu-lanza: cave hall used as a theatre: seats, low warm lights, bare rock ceiling - https://commons.wikimedia.org/wiki/File:ES-lanza-cueva-v-03.jpg",
+   "g45-co-bise: thick ribbed column with niches, path lamp beside it - https://commons.wikimedia.org/wiki/File:Dripstone_column_in_Biserujka_Cave,_Dobrinj,_Island_of_Krk.jpg",
+   "g45-cv-goliath: giant column over still green pool, hidden low lights, path rail at the left - https://www.loc.gov/item/2010638291/",
+   "g40-bo-wetop: domed cap from above with rim - https://patents.google.com/patent/USD400278S/en (page 3)",
+   "g40-bo-kimtop: US 4,231,080 figure 5: round rings from above - https://patents.google.com/patent/US4231080A/en",
+   "g40-bo-we: patent D400,278 of 1998: louvred bollard head with domed cap, rings on short posts - https://patents.google.com/patent/USD400278S/en (page 2)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic low voltage path light; no product page was matched",
+   "note": "small warm lamp beside a walk; the form has stayed the same for decades because it is joined by hand from ordinary stock material"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "All patches (8085 x 4513 x 51352)",
+   "mm": [
+    8085,
+    4513,
+    51352
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Floor patch (1650 x 180 x 6860)",
+   "mm": [
+    1650,
+    180,
+    6860
+   ],
+   "from": "measured, one piece"
+  },
+  {
+   "what": "Upright glow (540 x 1720 x 380)",
+   "mm": [
+    540,
+    1720,
+    380
+   ],
+   "from": "measured, one piece"
+  },
+  {
+   "what": "Pairs",
+   "mm": 5,
+   "from": "counted in the mesh"
+  },
+  {
+   "what": "Distance of pairs (7900 to 15700)",
+   "mm": [
+    7900,
+    15700
+   ],
+   "from": "measured between pieces"
+  },
+  {
+   "what": "Lamp height",
+   "mm": 180,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g45-cv-forest",
+   "g45-hu-lanza"
+  ],
+  "back": [
+   "g45-co-bise"
+  ],
+  "side": [
+   "g45-cv-goliath"
+  ],
+  "top": [
+   "g40-bo-wetop",
+   "g40-bo-kimtop"
+  ],
+  "underside": {
+   "none": "No photo of this face was found in the pictures that were looked through",
+   "tried": [
+    "picture lists of all groups for path light patches"
+   ],
+   "instead": "light has no underside; the lamp part has a flat foot on the walk edge"
+  }
+ },
+ "parts": [
+  {
+   "id": "floor-patch",
+   "shape": "Soft oval light patch across the walk from two lamps, bright at the edges and weaker in the middle",
+   "size_mm": [
+    1650,
+    1,
+    6860
+   ],
+   "joins": "falls on the concrete walk",
+   "photos": [
+    "g45-cv-forest"
+   ],
+   "material": "Warm light mask",
+   "details": [
+    "broken by rail post shadows"
+   ]
+  },
+  {
+   "id": "side-glow",
+   "shape": "Upright fan of light 1.75 high on the inner side of the walk edge",
+   "size_mm": [
+    540,
+    1720,
+    380
+   ],
+   "joins": "falls on edge wall and rail posts",
+   "photos": [
+    "g45-co-bise"
+   ],
+   "material": "Warm light mask",
+   "details": [
+    "scallop shape, sharp foot"
+   ]
+  },
+  {
+   "id": "lamp-body",
+   "shape": "Small louvre lamp from the plan louvre-path-light set at the start of every glow",
+   "size_mm": [
+    180,
+    180,
+    120
+   ],
+   "joins": "screwed on the walk edge",
+   "photos": [
+    "g40-bo-we",
+    "g16-bp-foot"
+   ],
+   "material": "Dark lamp metal",
+   "details": [
+    "lime spots"
+   ]
+  },
+  {
+   "id": "lamp-lens",
+   "shape": "Frosted flat glass strip 8 thick with rounded ends, lit from behind, set behind the louvres",
+   "size_mm": [
+    130,
+    60,
+    8
+   ],
+   "joins": "held in the lamp body",
+   "photos": [
+    "g40-bo-we",
+    "g40-bo-kim"
+   ],
+   "material": "Warm lamp glass",
+   "details": [
+    "dead insects"
+   ]
+  },
+  {
+   "id": "lamp-cable",
+   "shape": "Black cable from lamp to lamp along the outer walk edge, clipped every 600",
+   "size_mm": [
+    10,
+    10,
+    7900
+   ],
+   "joins": "gland in the lamp body;power cord family of the cave",
+   "photos": [
+    "g10-ca-clamp",
+    "g45-hu-bridge"
+   ],
+   "material": "Black cable jacket",
+   "details": [
+    "dust line"
+   ]
+  },
+  {
+   "id": "shadow-gap",
+   "shape": "Dark side behind each lamp and below the walk edge, so patches do not run into each other",
+   "size_mm": [
+    1650,
+    1,
+    900
+   ],
+   "joins": "between the patches",
+   "photos": [
+    "g45-cv-dark"
+   ],
+   "material": "Warm light mask",
+   "details": [
+    "natural fall off"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "lamp-lens",
+   "color": "252,243,214",
+   "where": "ten lamps, 5 pairs along the walk"
+  }
+ ],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Warm light mask",
+   "scan": [
+    "Smear005",
+    "SurfaceImperfections014"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.988,
+    0.953,
+    0.839
+   ],
+   "roughness": [
+    1.0,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "dust in the beam",
+     "where": "near the lamp",
+     "how": "soft streaks"
+    },
+    {
+     "what": "edge fall",
+     "where": "outer 40 percent",
+     "how": "smooth fade to nothing"
+    },
+    {
+     "what": "post shadows",
+     "where": "at the rails",
+     "how": "dark lines"
+    }
+   ],
+   "uv": "baked in the light map of the walk, 64 px per m"
+  },
+  {
+   "name": "Dark lamp metal",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal012",
+    "Scratches003",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.243,
+    0.235,
+    0.22
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Warm lamp glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "Fingerprints002",
+    "Fingerprints008"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.988,
+    0.953,
+    0.839
+   ],
+   "roughness": [
+    0.03,
+    0.2
+   ],
+   "wear": [
+    {
+     "what": "hand prints",
+     "where": "near edges and handles",
+     "how": "grease prints with wiped arcs"
+    },
+    {
+     "what": "dust edge",
+     "where": "lower 30 and corners",
+     "how": "grey film with a scalloped edge from the cloth"
+    },
+    {
+     "what": "scratches",
+     "where": "lower half",
+     "how": "fine curved lines seen only against the light"
+    }
+   ],
+   "uv": "512 px per m, every pane takes its own part of a 4096 dirt sheet; free edges green-black"
+  },
+  {
+   "name": "Black cable jacket",
+   "scan": [
+    "Rubber004",
+    "Plastic004",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.133,
+    0.133,
+    0.133
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "brown-grey film"
+    },
+    {
+     "what": "kinks",
+     "where": "bends",
+     "how": "pale stress lines"
+    },
+    {
+     "what": "paint and drip dots",
+     "where": "whole length",
+     "how": "tan dots 1 to 4"
+    }
+   ],
+   "uv": "strip 512 px per m along the cable"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Warm light mask",
+   "Dark lamp metal",
+   "Warm lamp glass",
+   "Black cable jacket"
+  ],
+  "labels and print": {
+   "absent": "no words or labels on the original"
+  },
+  "seams and panel gaps": [
+   "lamp-body"
+  ],
+  "vents and grilles": {
+   "absent": "no openings for air"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": [
+   "lamp-body"
+  ],
+  "cables and strain relief": [
+   "lamp-cable"
+  ],
+  "welds": {
+   "absent": "no welded joint"
+  },
+  "screens and lights": [
+   "lamp-lens",
+   "floor-patch",
+   "side-glow"
+  ],
+  "back": [
+   "lamp-body"
+  ],
+  "underside": [
+   "shadow-gap"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 900,
+   "keeps": "per lamp with louvres and cable"
+  },
+  {
+   "triangles": 300,
+   "keeps": "lamp box, same outline"
+  },
+  {
+   "triangles": 80,
+   "keeps": "small box, same outline"
+  },
+  {
+   "triangles": 12,
+   "keeps": "light card only"
+  }
+ ],
+ "steps": [
+  "Place ten path lamps at the feet of the ten upright glows.",
+  "Set each as a warm spot light with short range and soft shadow.",
+  "Bake the light into the walk and compare the patch size with the measured sheets.",
+  "Run the cable along the outer edge to the power cord.",
+  "Remove the old light sheets, no additive card stays in the scene.",
+  "Bevel every outer edge that a player can see from 1 m, unwrap by material and bake the fine shapes into the lower detail levels.",
+  "Paint the wear listed with each material from its cause: ceiling drips, hands, feet and damp ground; no even noise.",
+  "Place all copies from the original positions and give each its own turn of wear and drips."
+ ],
+ "proof": [
+  "Walk from player height beside the original.",
+  "One lamp with patch and glow close.",
+  "Close-up from 0.5 m at the joints and fasteners: every part touches or is held by the part named in the plan.",
+  "Back and underside pictures show finished faces without holes or missing sides.",
+  "Same camera and light as the original picture: outline, colour and proportions agree side by side."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Keep the orange sheets?",
+   "chosen": "replaced by real lamps with baked light",
+   "why": "sheets show hard edges and float above new rough floors"
+  },
+  {
+   "question": "Is a lamp really there?",
+   "chosen": "the original has no lamp mesh at these ten places",
+   "why": "lamps are taken from louvre-path-light so the light has a source; mark this as our addition"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g40-bo-wetop": {
+   "object": "lit bollard",
+   "source": "https://patents.google.com/patent/USD400278S/en (page 3)",
+   "license": "unstated, reference use only"
+  },
+  "g40-bo-kimtop": {
+   "object": "lit bollard",
+   "source": "https://patents.google.com/patent/US4231080A/en",
+   "license": "unstated, reference use only"
+  },
+  "g40-bo-we": {
+   "object": "lit bollard",
+   "source": "https://patents.google.com/patent/USD400278S/en (page 2)",
+   "license": "unstated, reference use only"
+  },
+  "g16-bp-foot": {
+   "object": "barrier pole",
+   "source": "https://surplus-steel.com/steel-surplus-metal-products/steel-pipe-bollards/",
+   "license": "unstated, reference use only"
+  },
+  "g40-bo-kim": {
+   "object": "lit bollard",
+   "source": "https://patents.google.com/patent/US4231080A/en",
+   "license": "unstated, reference use only"
+  },
+  "g10-ca-clamp": {
+   "object": "air conditioner",
+   "source": "https://commons.wikimedia.org/wiki/File:B%C3%BCgelschelle_rund_mit_Kabelschutzschlauch.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

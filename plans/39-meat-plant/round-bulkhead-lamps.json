@@ -1,0 +1,546 @@
+{
+ "object": "Round wall lamps with thick metal ring and frosted dome",
+ "slug": "round-bulkhead-lamps",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   433,
+   433,
+   232
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: light61 [116 121 118] in set lamp, F07_red_basic [255 255 255] in set lamp. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: F07_red_basic [255 255 255] looks like [230 230 230] on the faces that use it. Compare the finished model with these second numbers",
+   "thick grey green metal ring with outer slope and three round bolt heads",
+   "white dome that stands forward",
+   "original has eight sides",
+   "lit white face"
+  ],
+  "places": [
+   "World position x, height, z in metres. 3 in sr2_intfamismeatplant: object 365 at -530.4, 7.3, 608.2; object 369 at -548.8, 9.5, 616.0; object 401 at -542.3, 9.5, 607.8. On walls of corridor, stair and freezer."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "cast aluminium bulkhead lamp with glass dome",
+  "why": "Bulkhead photos show the cast ring, bolt lugs, gasket, ribbed or frosted glass and conduit entry.",
+  "sources": [
+   "round brass bulkhead lamp with ribbed glass and cage - https://www.flickr.com/photos/55884157@N03/49318761266/",
+   "lit oval bulkhead lamp with frosted ribbed glass - https://www.flickr.com/photos/6073/11877988796/",
+   "cast bulkhead lamp with corner screws - https://www.1stdibs.com/furniture/lighting/sconces-wall-lights/1950s-industrial-steel-bulkhead-lamps-pair/id-f_37114422/",
+   "bulkhead lamp side, stacked plates - https://www.1stdibs.com/furniture/lighting/sconces-wall-lights/1950s-industrial-steel-bulkhead-lamps-pair/id-f_37114422/"
+  ],
+  "period": {
+   "introduced": "by 1881",
+   "source": "https://en.wikipedia.org/wiki/Incandescent_light_bulb (Wikipedia, Incandescent light bulb)",
+   "note": "Page opened and the year read there. The page says incandescent bulbs were in daily use in London in 1881."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (433 x 433 x 232)",
+   "mm": [
+    433,
+    433,
+    232
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "ring width",
+   "mm": 62,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "ring depth",
+   "mm": 95,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "dome across",
+   "mm": 309,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "dome height",
+   "mm": 137,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "bolt head",
+   "mm": 26,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "gasket gap",
+   "mm": 2,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "cast edge radius",
+   "mm": 3,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-bk-oval",
+   "g32-sc-bulk"
+  ],
+  "back": {
+   "none": "the lamps are photographed on walls only",
+   "tried": [
+    "Flickr tags warehouse lamp",
+    "Flickr tag bulkheadlight",
+    "Flickr tags factory lamp",
+    "Flickr tag neontube",
+    "Flickr tags neon purple tube",
+    "library search bell lamp and neon"
+   ],
+   "instead": "build a flat cast back with gasket line, two mounting slots and a cable hole"
+  },
+  "side": [
+   "g39-bk-cage",
+   "g32-sc-bulkside"
+  ],
+  "top": [
+   "g39-bk-cage",
+   "g32-sc-bulkside"
+  ],
+  "underside": [
+   "g32-sc-bulkside",
+   "g39-bk-cage"
+  ]
+ },
+ "parts": [
+  {
+   "id": "base",
+   "shape": "Cast round box with flat back, 40 deep, with conduit hub on top.",
+   "size_mm": [
+    433,
+    433,
+    40
+   ],
+   "joins": "two screws in the wall",
+   "photos": [
+    "g32-sc-bulkside",
+    "g39-bk-cage"
+   ],
+   "material": "Grey green cast paint",
+   "details": [
+    "cast line",
+    "hub thread",
+    "paint run"
+   ]
+  },
+  {
+   "id": "ring",
+   "shape": "Cast ring with sloped outer face and three bolt lugs, made truly round.",
+   "size_mm": [
+    433,
+    433,
+    95
+   ],
+   "joins": "three bolts on the base",
+   "photos": [
+    "g32-sc-bulk",
+    "g39-bk-cage"
+   ],
+   "material": "Grey green cast paint",
+   "details": [
+    "chips at the bolts",
+    "dust on the upper slope"
+   ]
+  },
+  {
+   "id": "gasket",
+   "shape": "Thin black rubber ring between ring, dome and base. Its outer edge shows as a 2 wide dark line.",
+   "size_mm": [
+    330,
+    330,
+    4
+   ],
+   "joins": "pressed between the cast parts",
+   "photos": [
+    "g39-bk-oval"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "slightly squeezed out",
+    "dust",
+    "gap runs evenly all round"
+   ]
+  },
+  {
+   "id": "dome",
+   "shape": "Frosted glass dome 4 thick with a flat flange, inner side clear.",
+   "size_mm": [
+    309,
+    309,
+    137
+   ],
+   "joins": "clamped by ring and gasket",
+   "photos": [
+    "g39-bk-oval",
+    "g32-sc-bulk"
+   ],
+   "material": "Frosted lamp glass",
+   "details": [
+    "dust line below",
+    "insect dots inside"
+   ]
+  },
+  {
+   "id": "lamp",
+   "shape": "Bulb in a porcelain socket as soft bright spot behind the glass.",
+   "size_mm": [
+    60,
+    60,
+    110
+   ],
+   "joins": "socket screwed to the base",
+   "photos": [
+    "g39-bk-oval"
+   ],
+   "material": "Frosted lamp glass",
+   "details": [
+    "soft hot spot off centre",
+    "base ring dark"
+   ]
+  },
+  {
+   "id": "conduit",
+   "shape": "Steel conduit from the hub to the ceiling line. Straight with one offset bend of 90 radius below the ceiling.",
+   "size_mm": [
+    22,
+    900,
+    22
+   ],
+   "joins": "threaded hub and wall clip",
+   "photos": [
+    "g9-wall-boxes",
+    "g39-bk-oval"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "clip",
+    "paint drops",
+    "locknut at the hub and coupling at the upper end"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "ring-bolt",
+   "type": "cheese head bolt",
+   "head": "round",
+   "drive": "slotted",
+   "finish": "painted over",
+   "size_mm": [
+    26,
+    10,
+    26
+   ],
+   "count": 3,
+   "where": "ring lugs",
+   "photos": [
+    "g32-sc-bulk"
+   ]
+  },
+  {
+   "id": "wall-screw",
+   "type": "wood screw with plug",
+   "head": "pan",
+   "drive": "cross",
+   "finish": "dull zinc",
+   "size_mm": [
+    9,
+    4,
+    9
+   ],
+   "count": 2,
+   "where": "base slots",
+   "photos": [
+    "g32-sc-bulk"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "dome",
+   "color": "soft white 4000 K",
+   "where": "dome face and wall ring as in the original"
+  }
+ ],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Grey green cast paint",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.455,
+    0.475,
+    0.463
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "chips to bare steel",
+     "where": "bolt heads and rim",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper slope",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "rust runs",
+     "where": "below the lower bolt",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    },
+    {
+     "what": "rust",
+     "where": "screw holes",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Frosted lamp glass",
+   "scan": [
+    "Plastic012B",
+    "Fingerprints006",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.925,
+    0.925,
+    0.902
+   ],
+   "roughness": [
+    0.25,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "grey dust",
+     "where": "lower inner edge",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "hand dirt",
+     "where": "side",
+     "how": "darker greasy patch with single finger ovals 12 to 18 wide"
+    },
+    {
+     "what": "yellowed parts",
+     "where": "near the hot spot",
+     "how": "warmer and darker tone, soft border"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.055,
+    0.055,
+    0.057
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey floor dust",
+     "where": "lower half",
+     "how": "fine grey film with rubbed tracks"
+    },
+    {
+     "what": "flattened edge",
+     "where": "floor contact ring",
+     "how": "smoother, 1 to 3 wide"
+    },
+    {
+     "what": "dry pale bloom",
+     "where": "sides",
+     "how": "slightly paler clouds"
+    }
+   ],
+   "uv": "Along the length on a shared strip at 10.24 px per cm"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey green cast paint",
+   "Frosted lamp glass",
+   "Black rubber",
+   "Dull zinc hardware"
+  ],
+  "labels and print": {
+   "absent": "plain part without any text in the original"
+  },
+  "screens and lights": [
+   "dome",
+   "lamp"
+  ],
+  "seams and panel gaps": [
+   "gasket"
+  ],
+  "vents and grilles": {
+   "absent": "closed lamp against water"
+  },
+  "hinges and latches": {
+   "absent": "ring is bolted"
+  },
+  "feet and casters": {
+   "absent": "wall fixed"
+  },
+  "cables and strain relief": [
+   "conduit"
+  ],
+  "welds": {
+   "absent": "cast parts"
+  },
+  "back": [
+   "base"
+  ],
+  "underside": [
+   "ring",
+   "conduit"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1800,
+   "keeps": "ring and dome 36 sides, bolts, hub"
+  },
+  {
+   "triangles": 760,
+   "keeps": "24 sides, bolts simple"
+  },
+  {
+   "triangles": 240,
+   "keeps": "ring and dome 12 sides"
+  },
+  {
+   "triangles": 48,
+   "keeps": "disc with dome cap"
+  }
+ ],
+ "steps": [
+  "Turn ring and dome as true circles on the original outer size",
+  "Build base with hub and flat back, then gasket",
+  "Place three bolts at the angles of the original",
+  "Add bulb glow behind the glass",
+  "Lead conduit from each lamp to the ceiling line",
+  "Check wall contact and light direction at all places"
+ ],
+ "proof": [
+  "Front and side beside the original",
+  "Lit and unlit view",
+  "Bolt and gasket close",
+  "Conduit at the hub",
+  "Row in the corridor",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Three or four bolts?",
+   "chosen": "Three bolts as in the original",
+   "why": "The original mesh shows three round heads."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-bk-oval": {
+   "object": "round bulkhead lamps",
+   "source": "https://www.flickr.com/photos/6073/11877988796/",
+   "license": "unstated, reference use only"
+  },
+  "g32-sc-bulk": {
+   "object": "wall sconce",
+   "source": "https://www.1stdibs.com/furniture/lighting/sconces-wall-lights/1950s-industrial-steel-bulkhead-lamps-pair/id-f_37114422/",
+   "license": "unstated, reference use only"
+  },
+  "g39-bk-cage": {
+   "object": "round bulkhead lamps",
+   "source": "https://www.flickr.com/photos/55884157@N03/49318761266/",
+   "license": "unstated, reference use only"
+  },
+  "g32-sc-bulkside": {
+   "object": "wall sconce",
+   "source": "https://www.1stdibs.com/furniture/lighting/sconces-wall-lights/1950s-industrial-steel-bulkhead-lamps-pair/id-f_37114422/",
+   "license": "unstated, reference use only"
+  },
+  "g9-wall-boxes": {
+   "object": "main power door",
+   "source": "https://www.pakutaso.com/en/20230547130post-46120.html",
+   "license": "unstated, reference use only"
+  }
+ }
+}

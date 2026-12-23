@@ -1,0 +1,501 @@
+{
+ "object": "Dry grass banks with rock edges along the roads and round the power building",
+ "slug": "grass-and-rock-banks",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   141650,
+   32540,
+   194520
+  ],
+  "features": [
+   "olive brown rough grass on slopes between road, sidewalk and buildings",
+   "grey rock and scree shows through on steep parts with soft blend",
+   "small flat lawn piece with curb beside the gate booth",
+   "wide grass apron round the power building",
+   "two dirt banks east of the road"
+  ],
+  "places": [
+   "16 objects, number, list name and place x, height, z in metres; sr2_chunk140 (8): 843 PI140_4ground02a at 1585.1, 20.6, -1056.3; 848 PI140_7ground03a at 1600.9, 24.1, -1063.0; 1028 PI140_7ground02 at 1619.4, 25.9, -1044.8; 1048 PI140_7ground01 at 1624.8, 26.1, -1093.7; 1049 PI140_7ground03 at 1603.7, 23.9, -1091.7; 1144 PI140_4ground01 at 1583.6, 24.3, -1020.4; 1153 PI140_4ground02 at 1580.8, 16.7, -1091.7; 1367 PI_groundpieceT03 at 1518.6, -1.3, -1052.1 || sr2_chunk151 (8): 428 PI151_VictorDirt01 at 1644.9, 21.1, -1114.4; 441 PI151_12psGround07a at 1600.5, 17.1, -1179.1; 529 PI151_4ground01a at 1578.0, 16.4, -1118.1; 541 PI151_VictorDirt02 at 1635.7, 19.8, -1136.0; 552 PI151_4ground01 at 1580.8, 18.0, -1145.3; 565 PI151_7ground04 at 1599.0, 21.7, -1108.2; 566 PI151_7ground02 at 1628.3, 23.0, -1107.8; 570 PI151_12psGround07 at 1573.1, 16.1, -1190.7"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Unmown road bank with thin grass on rocky soil",
+  "why": "The old mesh blends two pictures, dry grass and cliff rock, by weight at each corner. Road photos show the same change from grass to stone at road edges, and long banks below fences.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Lawns_in_the_United_States (opened; photo g29-gb2-slope)",
+   "https://www.epa.gov/sites/default/files/2015-10/documents/2003_07_24_nps_gravelroads_gravelroads.pdf (Skorseth and Selim, Gravel Roads Maintenance and Design Manual; opened, pages 13 to 37 read)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://www.epa.gov/sites/default/files/2015-10/documents/2003_07_24_nps_gravelroads_gravelroads.pdf (Skorseth and Selim, Gravel Roads Maintenance and Design Manual; opened, pages 13 to 37 read)",
+   "note": "Natural ground without a product year."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "all banks together in plan",
+   "mm": [
+    141650,
+    194520
+   ],
+   "from": "original meshes, 16 objects"
+  },
+  {
+   "what": "height range, y",
+   "mm": [
+    -1330,
+    31210
+   ],
+   "from": "same"
+  },
+  {
+   "what": "grass area in square meters",
+   "mm": 2738,
+   "from": "sum of grass on the 16 meshes, blended parts counted by their first picture"
+  },
+  {
+   "what": "rock area in square meters",
+   "mm": 2318,
+   "from": "same"
+  },
+  {
+   "what": "largest bank",
+   "mm": [
+    35570,
+    26260,
+    11070
+   ],
+   "from": "original 151/529"
+  },
+  {
+   "what": "booth lawn",
+   "mm": [
+    5230,
+    5530,
+    150
+   ],
+   "from": "original 140/1367"
+  },
+  {
+   "what": "grass height",
+   "mm": [
+    40,
+    180
+   ],
+   "from": "estimate from g29-gr-grassedge"
+  },
+  {
+   "what": "scree stones",
+   "mm": [
+    20,
+    250
+   ],
+   "from": "estimate"
+  },
+  {
+   "what": "distance of the new ground to the old",
+   "mm": 60,
+   "from": "decision, 0 at all edges"
+  }
+ ],
+ "views": {
+  "front": [
+   "g29-gb2-slope",
+   "g29-gr-grassedge",
+   "g29-gr-grassmown"
+  ],
+  "back": [
+   "g29-ro-old",
+   "g29-gr-shoulder"
+  ],
+  "side": [
+   "g29-gr-ditch",
+   "g29-cu-edge"
+  ],
+  "top": [
+   "g29-wg-blade",
+   "g29-gr-joint"
+  ],
+  "underside": {
+   "none": "The ground is never seen from below: soil, rock or the sea wall is under it everywhere on the island.",
+   "tried": [
+    "Commons category Asphalt concrete",
+    "Commons category Damaged roads",
+    "Commons category Pavement distress",
+    "Commons category Potholes in the United States"
+   ],
+   "instead": "No underside mesh. Where an edge is broken open, the side shows the layer thickness as in photos g29-cr-under and g29-cr-ring."
+  }
+ },
+ "parts": [
+  {
+   "id": "grass-slopes",
+   "shape": "Bank meshes with smooth rolling form, small steps and humps of up to 60, thin grass by scan and cards.",
+   "size_mm": [
+    35570,
+    11070,
+    26260
+   ],
+   "joins": "edge points are the same as those of road, wall and sidewalk plans",
+   "photos": [
+    "g29-gb2-slope",
+    "g29-gr-grassedge",
+    "g29-cu-edge"
+   ],
+   "material": "dry olive and brown grass",
+   "details": [
+    "bald places",
+    "foot path of guards",
+    "tufts of 180 at posts",
+    "straw in the ditch line"
+   ]
+  },
+  {
+   "id": "rock-breaks",
+   "shape": "Places where rock comes out of the bank, modeled as low ledges and loose stones along the old blend line.",
+   "size_mm": [
+    26130,
+    10310,
+    22640
+   ],
+   "joins": "ledge meshes sunk 200 in the bank; meet cliffs of group 28 with the same material",
+   "photos": [
+    "g29-rw-rubble",
+    "g29-gr-ditch"
+   ],
+   "material": "grey broken rock and scree",
+   "details": [
+    "flat ledges in one direction",
+    "loose scree at the foot",
+    "roots in cracks"
+   ]
+  },
+  {
+   "id": "road-edge",
+   "shape": "Edge strip of 400 where grass, gravel and asphalt mix, drawn as an uneven ribbon that rises and falls by 20 along the road.",
+   "size_mm": [
+    400,
+    120000,
+    60
+   ],
+   "joins": "over the edge of asphalt-road and gravel-road-and-tracks",
+   "photos": [
+    "g29-gr-grassedge",
+    "g29-gr-grassmown",
+    "g29-gr-joint"
+   ],
+   "material": "dry olive and brown grass",
+   "details": [
+    "thrown stones",
+    "wheel dents",
+    "bottle glass",
+    "grass grows over the asphalt edge up to 150"
+   ]
+  },
+  {
+   "id": "power-apron",
+   "shape": "Flat grass round the power building with drain hollows and a worn line along the slab edge.",
+   "size_mm": [
+    36130,
+    720,
+    30110
+   ],
+   "joins": "10 below the slab band of yard-slab-paving",
+   "photos": [
+    "g29-gb2-slope",
+    "g29-wg-edge"
+   ],
+   "material": "dry olive and brown grass",
+   "details": [
+    "coal dust film near the building",
+    "stones",
+    "bald line below the rails"
+   ]
+  },
+  {
+   "id": "booth-lawn",
+   "shape": "Small raised lawn with a rounded outline, 150 above the harbor floor inside its curb, beside the gate booth.",
+   "size_mm": [
+    5230,
+    150,
+    5530
+   ],
+   "joins": "inside the curb of asphalt-road; booth base and lamp foot stand in it",
+   "photos": [
+    "g29-cu-edge",
+    "g29-cu-edge2",
+    "g29-gr-grassmown"
+   ],
+   "material": "dry olive and brown grass",
+   "details": [
+    "curb paint flakes",
+    "long grass at the booth wall",
+    "cigarette ends",
+    "pole foot free of grass"
+   ]
+  },
+  {
+   "id": "dirt-banks",
+   "shape": "Two dirt and rock banks east of the road with little grass, a steep front face and a rounded top edge.",
+   "size_mm": [
+    25810,
+    3950,
+    22070
+   ],
+   "joins": "join banks and cliffs at old edge points",
+   "photos": [
+    "g29-gr-ditch",
+    "g29-rw-rubble"
+   ],
+   "material": "grey broken rock and scree",
+   "details": [
+    "slide marks",
+    "loose stones up to 250",
+    "grass only on top"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "dry olive and brown grass",
+   "scan": [
+    "withered_grass",
+    "sparse_grass",
+    "Grass004",
+    "Ground079L"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.27,
+    0.25,
+    0.12
+   ],
+   "roughness": [
+    0.85,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "bald soil",
+     "where": "steep places and post feet",
+     "how": "brown earth with roots"
+    },
+    {
+     "what": "flat straw",
+     "where": "walk lines",
+     "how": "stems lie in one direction"
+    },
+    {
+     "what": "green rest",
+     "where": "damp foot of the wall",
+     "how": "short green blades"
+    }
+   ],
+   "uv": "2 x 2 m scan tile with random offset and turn, mask sheet at 32 px/m from the old blend weight; Repeats are hidden in four ways: tiles are drawn with random offset and turn per cell (stochastic tiling), two scans are mixed by a slow noise mask, one painted mask per sheet at 64 px/m carries paths, damp and moss, and the loose decals of the sibling plans break the rest."
+  },
+  {
+   "name": "grey broken rock and scree",
+   "scan": [
+    "rock_wall_02",
+    "Gravel043",
+    "rubble",
+    "Ground054"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.29,
+    0.29,
+    0.28
+   ],
+   "roughness": [
+    0.85,
+    0.98
+   ],
+   "wear": [
+    {
+     "what": "fresh breaks",
+     "where": "undercut edges",
+     "how": "pale grey faces"
+    },
+    {
+     "what": "soil fill",
+     "where": "between stones",
+     "how": "brown with grass roots"
+    },
+    {
+     "what": "lichen",
+     "where": "north side",
+     "how": "pale spots"
+    }
+   ],
+   "uv": "triplanar 3 x 3 m scan with a second scan at 0.7 m, same setup as the cliffs of group 28"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "dry olive and brown grass",
+   "grey broken rock and scree"
+  ],
+  "labels and print": {
+   "absent": "no words on the ground"
+  },
+  "seams and panel gaps": [
+   "road-edge"
+  ],
+  "vents and grilles": {
+   "absent": "no drain in the banks; weep holes are in the wall plan"
+  },
+  "hinges and latches": {
+   "absent": "no moving part"
+  },
+  "feet and casters": [
+   "booth-lawn"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable; poles are in group 16"
+  },
+  "welds": {
+   "absent": "no metal"
+  },
+  "screens and lights": {
+   "absent": "no lamps in this plan"
+  },
+  "back": [
+   "dirt-banks"
+  ],
+  "underside": [
+   "rock-breaks"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 21000,
+   "keeps": "16 objects, 1.2 m ground net on slopes, ledges and 900 loose stones, grass cards near only"
+  },
+  {
+   "triangles": 8200,
+   "keeps": "ground net 2.5 m, ledges"
+  },
+  {
+   "triangles": 3160,
+   "keeps": "as the old meshes"
+  },
+  {
+   "triangles": 900,
+   "keeps": "large forms only"
+  }
+ ],
+ "steps": [
+  "Weld the 16 old meshes to one ground net, keep all outer edge points and refine slopes with soft forms of up to 60.",
+  "Read the old blend weights as mask for grass and rock and break the soft line by height of the rock scan.",
+  "Set ledges and loose stones along the old rock parts with the rock set of group 28.",
+  "Scatter grass cards in three heights, dense at walls and posts, none on foot paths.",
+  "Build the edge strip to road, sidewalk and gravel with thrown stones and grass over the edge.",
+  "Finish the booth lawn with curb, pole foot and booth base.",
+  "Compare with e_t1, e_t3 and t_p1 at the same cameras and check pole feet, lamps and walls for gaps."
+ ],
+ "proof": [
+  "Outer edge points equal the old ones, no gap to road, wall or cliff.",
+  "Rock and grass share as in the old pictures from t_r1.",
+  "No tile border seen from the towers.",
+  "Feet of poles, lamps and sheds stand in the ground.",
+  "Grass cards fade out before 40 m without a visible line."
+ ],
+ "reuse": [
+  "rock material and stones: 28-cliffs-rocks-and-plants",
+  "curbs: asphalt-road"
+ ],
+ "decisions": [
+  {
+   "question": "Do these banks belong to group 28?",
+   "chosen": "planned here",
+   "why": "the names 4ground and 7ground were given to this group; rock material is shared so that both sides match"
+  },
+  {
+   "question": "VictorDirt pieces",
+   "chosen": "part of this plan",
+   "why": "they are the same grass and rock blend and nobody planned them"
+  },
+  {
+   "question": "How steep parts get grass?",
+   "chosen": "thin, with ledges",
+   "why": "the old blend is soft there, real grass does not hold on bare rock"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g29-gb2-slope": {
+   "object": "grass and rock banks",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-07-30_Fence_along_Commerce_Blvd_at_RDU.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-gr-grassedge": {
+   "object": "gravel road and tracks",
+   "source": "https://www.epa.gov/sites/default/files/2015-10/documents/2003_07_24_nps_gravelroads_gravelroads.pdf (page 29)",
+   "license": "unstated, reference use only"
+  },
+  "g29-gr-grassmown": {
+   "object": "gravel road and tracks",
+   "source": "https://www.epa.gov/sites/default/files/2015-10/documents/2003_07_24_nps_gravelroads_gravelroads.pdf (page 29)",
+   "license": "unstated, reference use only"
+  },
+  "g29-ro-old": {
+   "object": "asphalt road",
+   "source": "https://commons.wikimedia.org/wiki/File:Abandoned_Salem_CR_623_nb_in_Lower_Alloways_Creek_Twp.,_NJ_(2),_Dec._2024.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-gr-shoulder": {
+   "object": "gravel road and tracks",
+   "source": "https://www.epa.gov/sites/default/files/2015-10/documents/2003_07_24_nps_gravelroads_gravelroads.pdf (page 15)",
+   "license": "unstated, reference use only"
+  },
+  "g29-gr-ditch": {
+   "object": "gravel road and tracks",
+   "source": "https://www.epa.gov/sites/default/files/2015-10/documents/2003_07_24_nps_gravelroads_gravelroads.pdf (page 24)",
+   "license": "unstated, reference use only"
+  },
+  "g29-cu-edge": {
+   "object": "asphalt road",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-08-14_19_05_03_A_freshly-edged_concrete_curb_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-wg-blade": {
+   "object": "warden garden ground",
+   "source": "https://commons.wikimedia.org/wiki/File:A_maple_seed_on_the_grass,_Salt_Lake_City_Utah.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-gr-joint": {
+   "object": "gravel road and tracks",
+   "source": "https://www.epa.gov/sites/default/files/2015-10/documents/2003_07_24_nps_gravelroads_gravelroads.pdf (page 36)",
+   "license": "unstated, reference use only"
+  },
+  "g29-rw-rubble": {
+   "object": "road retaining wall",
+   "source": "https://commons.wikimedia.org/wiki/File:DeWitt_DeWeese_Memorial_Park_-_14443637236.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-wg-edge": {
+   "object": "warden garden ground",
+   "source": "https://commons.wikimedia.org/wiki/File:A_World_Divided_(32080439160).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-cu-edge2": {
+   "object": "asphalt road",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-08-14_19_06_01_A_freshly-edged_concrete_curb_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

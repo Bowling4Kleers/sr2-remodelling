@@ -1,0 +1,890 @@
+{
+ "object": "Wall bracket for the black television",
+ "slug": "tv-bracket",
+ "file": "PrisonNext/Review/game/LOD0/1000.glb",
+ "original": {
+  "size_mm": [
+   906,
+   937,
+   324
+  ],
+  "features": [
+   "Flat closed tray 906 by 755 and 33 high of dark grey worn steel with brushed streaks and darker edges",
+   "Six sided pivot block 138 by 110 and 132 high under the tray, a little behind the tray middle",
+   "One box arm 65 to 76 wide that slopes down to the wall, with a raised rim frame and sunk web on each side",
+   "Upright wall plate 267 by 244 and 42 thick on the wall, reaching lower than the arm"
+  ],
+  "places": "SR2 object 1000 (int_wall43) on the wall near 1652.96, 37.85, 1088.1, carries the black television 1001 above the wood shelf 998"
+ },
+ "current": {
+  "faults": [
+   "Tray looks like a black wooden board with an olive front board",
+   "Two triangle side brackets replaced the single middle arm",
+   "Pivot block, arm web and the large wall plate are missing",
+   "Front lip of 45 height does not exist in the original",
+   "Only two screws and they are in odd places"
+  ],
+  "keep": [
+   "Tray outline and television seat height"
+  ]
+ },
+ "counterpart": {
+  "variant": "Peerless LWB375 Slimline wall mount, on sale by 2001, with the swivel plates of a classroom mount",
+  "why": "The LWB375 has one tapered steel arm from a wall plate to a pivot 460 from the wall under a flat tray 21 high for a 25 to 27 inch television, the same build and pivot distance as the original (569). The classroom photo shows a real one in use from below.",
+  "sources": [
+   "https://www.ergodirect.com/images/peerless/lwb530/technical-data.pdf (dimensioned drawings, finish)",
+   "https://www.ergodirect.com/images/peerless/lwb530/installation.pdf (all screws, trays, lock)",
+   "https://commons.wikimedia.org/wiki/File:Wall-mounted_Zenith_TV_and_VCR.JPG (photo of a 1990s television on such a mount)",
+   "https://archive.org/download/manualsonline-id-172eac5f-9d29-4942-950f-adc5a3ac8784/172eac5f-9d29-4942-950f-adc5a3ac8784.pdf (swivel cup and spring plate of a sister mount)",
+   "https://web.archive.org/web/20061017181745/http://www.peerlessindustries.com/dyn/Common/Profile.aspx/ut/I/id/LWB/sg/CRT/app/WA (model list of 2006)"
+  ],
+  "period": {
+   "introduced": "by 2001",
+   "source": "https://web.archive.org/web/20010701103803/http://www.peerlessindustries.com:80/images/slimline_lwb_td.gif",
+   "note": "The maker drawing of the Slimline mount was saved on 1 July 2001. The maker page of 17 October 2006 lists LWB375 for 25 to 27 inch sets with swivel tray and key lock. The year 1991 of the earlier plan has no source and is removed."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "tray",
+   "mm": [
+    906,
+    755,
+    33
+   ],
+   "from": "measured on SR2 mesh 1000, width, depth, height; faces at 291 and 324"
+  },
+  {
+   "what": "pivot cup",
+   "mm": [
+    138,
+    110,
+    132
+   ],
+   "from": "measured, z 158 to 290, centre at y -101"
+  },
+  {
+   "what": "pivot to wall",
+   "mm": 569,
+   "from": "measured, real mount 460"
+  },
+  {
+   "what": "arm at the pivot",
+   "mm": [
+    65,
+    112
+   ],
+   "from": "measured, width by height, z 167 to 279"
+  },
+  {
+   "what": "arm at the wall",
+   "mm": [
+    76,
+    142
+   ],
+   "from": "measured, width by height, z 55 to 197"
+  },
+  {
+   "what": "arm length",
+   "mm": 472,
+   "from": "measured along y from -44 to 428"
+  },
+  {
+   "what": "wall plate",
+   "mm": [
+    267,
+    42,
+    244
+   ],
+   "from": "measured outer size"
+  },
+  {
+   "what": "plate steel",
+   "mm": 6.4,
+   "from": "estimate, 1/4 inch plate, folded rim gives the 42 of the original"
+  },
+  {
+   "what": "tray sheet",
+   "mm": 2.7,
+   "from": "estimate, 12 gauge heavy sheet as named in the data sheet"
+  },
+  {
+   "what": "wall screws",
+   "mm": [
+    6,
+    65
+   ],
+   "from": "no. 14 by 2.5 inch from the installation sheet"
+  },
+  {
+   "what": "lock plug",
+   "mm": [
+    19,
+    8
+   ],
+   "from": "estimate from g1-tvb-lock against the tray edge height"
+  }
+ ],
+ "views": {
+  "front": [
+   "g1-tvb-room",
+   "g1-tvb-lock"
+  ],
+  "back": [
+   "g1-tvb-wall",
+   "g1-tvb-sheet"
+  ],
+  "side": [
+   "g1-tvb-2001",
+   "g1-tvb-sheet",
+   "g1-tvb-steps"
+  ],
+  "top": [
+   "g1-tvb-explode",
+   "g1-tvb-steps"
+  ],
+  "underside": [
+   "g1-tvb-swivel",
+   "g1-tvb-bearing"
+  ]
+ },
+ "parts": [
+  {
+   "id": "tray-top",
+   "shape": "Folded sheet pan turned upside down: flat closed face, bend radius 4 on all four edges, skirts 33 high with a hem 8 wide turned inward at the lower edge. Corners meet with a welded and ground upright seam. Face dips 0.8 under the television feet",
+   "size_mm": [
+    906,
+    755,
+    33
+   ],
+   "joins": "Slides under the hook lip of the lower tray at the rear and is held by the lock plug at the front",
+   "photos": [
+    "g1-tvb-lock",
+    "g1-tvb-explode",
+    "g1-tvb-steps"
+   ],
+   "material": "TraySteel",
+   "details": [
+    "bend radius 4",
+    "ground corner seams with faint grinding marks",
+    "inward hem",
+    "four worn rings where the feet stand",
+    "four spare holes 5 wide"
+   ]
+  },
+  {
+   "id": "lower-tray",
+   "shape": "Second sheet pan inside the skirts, seen only from below: flat sheet at 300 with lips up, a pressed round swivel race 160 across and 4 deep in line with the pivot, stop holes at 30, 60 and 90 degrees",
+   "size_mm": [
+    896,
+    742,
+    24
+   ],
+   "joins": "Four screws into the pivot block, race turns on it",
+   "photos": [
+    "g1-tvb-steps",
+    "g1-tvb-explode",
+    "g1-tvb-swivel"
+   ],
+   "material": "BracketEpoxy",
+   "details": [
+    "pressed race ring",
+    "row of stop holes",
+    "gap 2 to the skirts",
+    "rear hook lip"
+   ]
+  },
+  {
+   "id": "swivel-plates",
+   "shape": "Two square steel plates 4 thick, one on the tray and one on the pivot, turned 12 degrees to each other, corners clipped 14, one curved slot at each corner, round nylon ring 2 thick between them",
+   "size_mm": [
+    230,
+    230,
+    8
+   ],
+   "joins": "Upper one screwed to the tray, lower one welded to the pivot block",
+   "photos": [
+    "g1-tvb-swivel",
+    "g1-tvb-bearing"
+   ],
+   "material": "BracketEpoxy",
+   "details": [
+    "clipped corners",
+    "curved slots",
+    "nylon ring edge visible",
+    "carriage bolt with spring plate in the centre"
+   ]
+  },
+  {
+   "id": "pivot-block",
+   "shape": "Round steel cup 124 across, wall 5 thick, edge radius 3 above and below, a fine bearing gap 1.5 high under the swivel plate, closed at the lower end by a plate set 3 inside with a weld all round and a centre hole with the lock nut 22 across",
+   "size_mm": [
+    124,
+    124,
+    124
+   ],
+   "joins": "Welded to arm and lower swivel plate",
+   "photos": [
+    "g1-tvb-swivel",
+    "g1-tvb-bearing"
+   ],
+   "material": "BracketEpoxy",
+   "details": [
+    "round wall with a fine bearing gap at the top",
+    "sunk lower plate",
+    "weld round the plate",
+    "lock nut and washer",
+    "one drain hole"
+   ]
+  },
+  {
+   "id": "arm",
+   "shape": "Box arm of two pressed side plates 5 thick with raised rim 11 wide and sunk web 5 deep, plus top and bottom strips. Slopes from z 167 to 279 at the pivot down to 55 to 197 at the wall. The rim corners inside are rounded 8",
+   "size_mm": [
+    76,
+    472,
+    224
+   ],
+   "joins": "Welded to pivot block and wall plate all round",
+   "photos": [
+    "g1-tvb-swivel",
+    "g1-tvb-sheet",
+    "g1-tvb-steps",
+    "g1-tvb-2001"
+   ],
+   "material": "BracketEpoxy",
+   "details": [
+    "raised rim",
+    "sunk web with rounded corners",
+    "weld line along the lower strip",
+    "two spare holes 7 wide in the lower strip",
+    "cable tie through one hole"
+   ]
+  },
+  {
+   "id": "wall-plate",
+   "shape": "Plate 6.4 thick with corners clipped 28 and a folded rim that stands 42 from the wall, rim open below for cables. Opening 70 by 118 into the arm with rounded corners behind it. Eleven holes 8 wide as on the real plate, spread to the wider original",
+   "size_mm": [
+    267,
+    42,
+    244
+   ],
+   "joins": "Screws into the wall, weld joint with the arm",
+   "photos": [
+    "g1-tvb-sheet",
+    "g1-tvb-wall",
+    "g1-tvb-wallframe",
+    "g1-tvb-2001"
+   ],
+   "material": "BracketEpoxy",
+   "details": [
+    "clipped corners",
+    "opening into the arm",
+    "five empty holes",
+    "plaster crack line and pale paint edge around it"
+   ]
+  },
+  {
+   "id": "wall-screws",
+   "shape": "Six wood screws with 10 wide hex heads on a washer face 14 across, painted black by hand with bright metal at the corners. One head stands 1 higher, slightly tilted",
+   "size_mm": [
+    14,
+    14,
+    7
+   ],
+   "joins": "Through the wall plate holes into the wall",
+   "photos": [
+    "g1-tvb-wall",
+    "g1-tvb-explode"
+   ],
+   "material": "ZincBolt",
+   "details": [
+    "washer face",
+    "bright hex corners",
+    "one tilted head"
+   ]
+  },
+  {
+   "id": "lock-plug",
+   "shape": "Round key lock with bright ring 19 across, plug 12 across set 1 inside and a real keyway 7 by 1.8 and 6 deep with a side step, turned to the horizontal position. It sits in the middle of the front skirt",
+   "size_mm": [
+    19,
+    19,
+    12
+   ],
+   "joins": "In a hole of the front skirt, thread into the lower tray",
+   "photos": [
+    "g1-tvb-lock",
+    "g1-tvb-steps"
+   ],
+   "material": "LockChrome",
+   "details": [
+    "open keyway",
+    "worn ring",
+    "horizontal slot",
+    "scratches round the key slot"
+   ]
+  },
+  {
+   "id": "welds",
+   "shape": "Fillet weld beads 5 to 6 wide with ripple every 2, slightly uneven, at arm to wall plate, arm to pivot and pivot end plate, with 9 small spatter dots nearby, under the paint",
+   "size_mm": [
+    6,
+    300,
+    4
+   ],
+   "joins": "Joins arm, pivot and plates",
+   "photos": [
+    "g1-tvb-swivel",
+    "g1-campan-plate"
+   ],
+   "material": "BracketEpoxy",
+   "details": [
+    "ripple spacing 2",
+    "start and stop craters",
+    "spatter dots"
+   ]
+  },
+  {
+   "id": "cable-tie",
+   "shape": "Black nylon tie through the hole of the arm holding the cables of object 989 and the television cord, head 8 by 6, cut end 5 long, leaves 2 of slack",
+   "size_mm": [
+    60,
+    5,
+    9
+   ],
+   "joins": "Through a spare hole of the lower arm strip",
+   "photos": [
+    "g1-tvb-room"
+   ],
+   "material": "CableBlack",
+   "details": [
+    "square head",
+    "cut end",
+    "slack loop"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "wall",
+   "type": "no. 14 x 2.5 wood screw",
+   "head": "hex washer",
+   "drive": "3/8 inch hex",
+   "finish": "black over zinc",
+   "size_mm": [
+    14,
+    14,
+    7
+   ],
+   "count": 6,
+   "where": "wall plate",
+   "photos": [
+    "g1-tvb-explode",
+    "g1-tvb-wall"
+   ]
+  },
+  {
+   "id": "swivel",
+   "type": "1/4-20 x 3/8 screw",
+   "head": "pan",
+   "drive": "Phillips no. 3",
+   "finish": "black",
+   "size_mm": [
+    12,
+    12,
+    4.5
+   ],
+   "count": 4,
+   "where": "swivel plate to lower tray",
+   "photos": [
+    "g1-tvb-steps"
+   ]
+  },
+  {
+   "id": "centre",
+   "type": "3/8-16 carriage bolt with lock nut",
+   "head": "round, nut below",
+   "drive": "11/16 inch hex",
+   "finish": "zinc",
+   "size_mm": [
+    22,
+    22,
+    10
+   ],
+   "count": 1,
+   "where": "middle of the pivot",
+   "photos": [
+    "g1-tvb-bearing"
+   ]
+  },
+  {
+   "id": "stop",
+   "type": "M5 x 6 screw",
+   "head": "pan",
+   "drive": "Phillips no. 2",
+   "finish": "zinc",
+   "size_mm": [
+    9.5,
+    9.5,
+    3
+   ],
+   "count": 2,
+   "where": "turn stops in the lower tray",
+   "photos": [
+    "g1-tvb-explode"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "tray-top",
+   "travel": "turns with the lower tray up to 90 degrees each way, set straight in the game",
+   "gap_mm": "2.0 between swivel plates, filled by the nylon ring"
+  },
+  {
+   "part": "lock-plug",
+   "travel": "quarter turn with a key",
+   "gap_mm": "0.2 round the plug"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "load-label",
+   "text": "ULTOR  SLIMLINE WALL MOUNT  MODEL LWB-27  MAX LOAD 125 lb (57 kg)  FOR TV 25 in TO 27 in",
+   "source": "name from Models/Office/Brand/wordmark.png; kind and load from the LWB375 data sheet, model letters shortened for ULTOR",
+   "size_mm": [
+    76,
+    38
+   ],
+   "place": "under the lower tray, left of the swivel plate",
+   "sits": "flat silver polyester label 0.1 thick, scratched, one corner darker",
+   "only_here": false
+  },
+  {
+   "id": "warning-label",
+   "text": "WARNING  DO NOT EXCEED MAXIMUM LOAD",
+   "source": "written after the warning box on the LWB375 installation sheet with the same triangle sign",
+   "size_mm": [
+    60,
+    22
+   ],
+   "place": "right side of the arm near the wall",
+   "sits": "flat pale yellow sticker, worn at the edge",
+   "symbol": "general warning triangle with exclamation mark, yellow with black border, form of ISO 3864 of 1984, as printed on g1-tvb-explode",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "TraySteel",
+   "scan": [
+    "Metal061B",
+    "PaintedMetal014"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    92,
+    92,
+    90
+   ],
+   "roughness": [
+    0.42,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed band",
+     "where": "front edge and corners",
+     "how": "lighter bare steel 1 to 3 wide"
+    },
+    {
+     "what": "foot rings",
+     "where": "four places of the television feet",
+     "how": "dark ring with cleaner middle"
+    },
+    {
+     "what": "dust",
+     "where": "rear third behind the television",
+     "how": "soft grey film with cloth trails"
+    },
+    {
+     "what": "scratches",
+     "where": "front half, left to right",
+     "how": "fine bright lines like the original brushed streaks"
+    }
+   ],
+   "uv": "Top face one island at 2.5 px per mm, skirts joined to it, grain along the width as in the original"
+  },
+  {
+   "name": "BracketEpoxy",
+   "scan": [
+    "PaintedMetal006",
+    "Metal027"
+   ],
+   "finish": "textured",
+   "rgb": [
+    52,
+    52,
+    53
+   ],
+   "roughness": [
+    0.55,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "chips",
+     "where": "arm rim, clipped plate corners",
+     "how": "bare grey steel with thin brown edge"
+    },
+    {
+     "what": "dust",
+     "where": "upper strip of the arm and inside the plate rim",
+     "how": "grey film"
+    },
+    {
+     "what": "rub marks",
+     "where": "race and slots",
+     "how": "bright arcs where the plates turn"
+    },
+    {
+     "what": "cable rub",
+     "where": "lower arm strip",
+     "how": "smooth shiny stripe"
+    }
+   ],
+   "uv": "Arm sides, pivot faces and plates as straight islands at 3 px per mm"
+  },
+  {
+   "name": "ZincBolt",
+   "scan": [
+    "Metal010",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    126,
+    126,
+    122
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "black paint left",
+     "where": "hollows of the head",
+     "how": "thin black film"
+    },
+    {
+     "what": "rust",
+     "where": "edges at the wall",
+     "how": "brown line"
+    },
+    {
+     "what": "tool marks",
+     "where": "hex corners",
+     "how": "bright flats"
+    }
+   ],
+   "uv": "One shared island for all heads at 8 px per mm"
+  },
+  {
+   "name": "LockChrome",
+   "scan": [
+    "Metal049A",
+    "Scratches003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    186,
+    186,
+    180
+   ],
+   "roughness": [
+    0.15,
+    0.35
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "round the keyway",
+     "how": "fan of fine lines"
+    },
+    {
+     "what": "dull ring",
+     "where": "outer rim",
+     "how": "grey bloom"
+    },
+    {
+     "what": "dirt",
+     "where": "gap round the plug",
+     "how": "dark line"
+    }
+   ],
+   "uv": "Ring unrolled, face flat, 12 px per mm"
+  },
+  {
+   "name": "CableBlack",
+   "scan": [
+    "Plastic006"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    34,
+    34,
+    35
+   ],
+   "roughness": [
+    0.45,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "grey film"
+    },
+    {
+     "what": "stretch marks",
+     "where": "at the head",
+     "how": "pale lines"
+    },
+    {
+     "what": "cut burr",
+     "where": "end",
+     "how": "bright rough edge"
+    }
+   ],
+   "uv": "Straight strap island beside the head at 8 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "TraySteel",
+   "BracketEpoxy"
+  ],
+  "labels and print": [
+   "lower-tray",
+   "arm"
+  ],
+  "seams and panel gaps": [
+   "tray-top",
+   "lower-tray",
+   "swivel-plates"
+  ],
+  "vents and grilles": {
+   "absent": "the original tray is closed; no perforated fields are used"
+  },
+  "hinges and latches": [
+   "swivel-plates",
+   "lock-plug"
+  ],
+  "feet and casters": {
+   "absent": "fixed to the wall, no feet"
+  },
+  "cables and strain relief": [
+   "cable-tie"
+  ],
+  "welds": [
+   "welds",
+   "arm",
+   "pivot-block"
+  ],
+  "screens and lights": {
+   "absent": "no lamp on a steel bracket"
+  },
+  "back": [
+   "wall-plate",
+   "wall-screws"
+  ],
+  "underside": [
+   "lower-tray",
+   "swivel-plates",
+   "pivot-block",
+   "welds"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5600,
+   "keeps": "tray folds, swivel plates with slots, arm rims, welds, screws, open keyway"
+  },
+  {
+   "triangles": 1900,
+   "keeps": "arm rims, plate opening, lock ring; welds and slots by relief; outline within 1 percent"
+  },
+  {
+   "triangles": 560,
+   "keeps": "tray, 12 sided pivot, arm with rim, wall plate with clipped corners; outline within 2 percent"
+  },
+  {
+   "triangles": 150,
+   "keeps": "four plain bodies; outline within 4 percent"
+  }
+ ],
+ "steps": [
+  "Load mesh 1000 and place guides for tray, pivot, arm and wall plate at the measured points",
+  "Fold the upper tray with radius, hem and corner seams, then the lower tray inside it with race and hook lip",
+  "Build swivel plates, nylon ring and the round pivot cup with sunk end plate",
+  "Press the two arm sides with rim and web, close them with strips and weld to pivot and wall plate",
+  "Make the wall plate with folded rim, opening, eleven holes and six screws",
+  "Cut the lock hole in the middle of the front skirt and set the lock with an open keyway",
+  "Add beads, spatter, screws, tie and labels; unwrap and paint from scans with brushed streaks on the tray",
+  "Create four levels and check that television 1001 stands with its feet exactly on the tray and the cables pass the arm"
+ ],
+ "proof": [
+  "Beside 1000.png in the same view",
+  "From below beside g1-tvb-swivel and tvbracket_under.png",
+  "Side view beside g1-tvb-sheet",
+  "Front edge beside g1-tvb-lock",
+  "Together with television 1001, shelf 998 and cables 989, no gap under the feet"
+ ],
+ "reuse": [
+  "weld bead look from the camera-bracket plan",
+  "key lock form shared with the file-cabinet plan",
+  "ULTOR wordmark"
+ ],
+ "decisions": [
+  {
+   "question": "Does the tray get the perforated fields of the real one?",
+   "chosen": "No, a closed face like the original",
+   "why": "The original texture is one plain brushed steel sheet and the real lower tray in the classroom photo is closed as well"
+  },
+  {
+   "question": "Which shape does the pivot have?",
+   "chosen": "A round steel cup",
+   "why": "The six flat sides of the original are a round part with too few sides; every photographed mount turns on a round cup or tube. Place, height and overall width stay the same."
+  },
+  {
+   "question": "What colour is the bracket?",
+   "chosen": "Dark grey tray, slightly darker rough epoxy on the arm",
+   "why": "Original tray is mid to dark grey steel, while arm and plate are darker; pure black of the present model hides all shape"
+  },
+  {
+   "question": "Why is the wall plate wider than the real one?",
+   "chosen": "Original 267 by 244 kept with the real hole pattern spread",
+   "why": "The shape of the original leads; clipped corners and arm opening come from the real plate"
+  }
+ ],
+ "open": [],
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "pivot under the tray",
+   "original": "A six sided plain block, 138 by 110, that touches tray and arm without any joint",
+   "real": "The pivot of a television arm is a round steel cup or tube with a bearing, bolted from below",
+   "photos": [
+    "g1-tvb-bearing",
+    "g1-tvb-swivel"
+   ],
+   "build": "Round steel cup 124 across and 124 high with a bearing ring line, closed below by a sunk plate with a lock nut"
+  },
+  {
+   "feature": "tray",
+   "original": "One solid closed slab 33 thick with sharp edges",
+   "real": "Two folded sheet trays, one locked over the other, with skirts and a key lock",
+   "photos": [
+    "g1-tvb-explode",
+    "g1-tvb-steps",
+    "g1-tvb-lock"
+   ],
+   "build": "Upper pan with 33 skirts and radius 4 bends, lower tray inside it, lock in the front skirt"
+  },
+  {
+   "feature": "arm web",
+   "original": "The sunk web of the arm is only painted as a darker field with a rim line",
+   "real": "Pressed side plates with a raised rim, or a box arm with welded seams",
+   "photos": [
+    "g1-tvb-swivel",
+    "g1-tvb-sheet"
+   ],
+   "build": "Side plates with a rim 11 wide and a web sunk 5, welded to the pivot and wall plate"
+  },
+  {
+   "feature": "wall plate",
+   "original": "A closed block 42 thick with square corners and nothing that holds it",
+   "real": "A plate with clipped corners, rows of holes, an opening for cables and hex screws",
+   "photos": [
+    "g1-tvb-sheet",
+    "g1-tvb-wall",
+    "g1-tvb-wallframe"
+   ],
+   "build": "6.4 plate with clipped corners, folded rim, opening, eleven holes and six hex screws, on the original 267 by 244"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The earlier tray has deep, dark brushed steel with a soft shine that looks like real metal",
+   "kept": "TraySteel keeps the dark brushed depth and shine from the scan, only the blotchy olive tone goes"
+  },
+  {
+   "better": "Its two brackets make clear at a glance that the tray hangs on the wall",
+   "kept": "The single arm, welds, clipped wall plate and screws are deep enough to read from the floor"
+  }
+ ],
+ "shared": {
+  "places": [
+   "Midshift office under the black television 1001",
+   "the multiplayer copy of the prison (sr2_mp_gb_prison)",
+   "any wall television of the same size"
+  ]
+ },
+ "photo_sources": {
+  "g1-tvb-room": {
+   "object": "tv bracket",
+   "source": "https://commons.wikimedia.org/wiki/File:Wall-mounted_Zenith_TV_and_VCR.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g1-tvb-lock": {
+   "object": "tv bracket",
+   "source": "https://commons.wikimedia.org/wiki/File:Wall-mounted_Zenith_TV_and_VCR.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g1-tvb-wall": {
+   "object": "tv bracket",
+   "source": "https://www.ergodirect.com/images/peerless/lwb530/installation.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g1-tvb-sheet": {
+   "object": "tv bracket",
+   "source": "https://www.ergodirect.com/images/peerless/lwb530/technical-data.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g1-tvb-steps": {
+   "object": "tv bracket",
+   "source": "https://www.ergodirect.com/images/peerless/lwb530/installation.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g1-tvb-explode": {
+   "object": "tv bracket",
+   "source": "https://www.ergodirect.com/images/peerless/lwb530/installation.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g1-tvb-swivel": {
+   "object": "tv bracket",
+   "source": "https://commons.wikimedia.org/wiki/File:Wall-mounted_Zenith_TV_and_VCR.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g1-tvb-bearing": {
+   "object": "tv bracket",
+   "source": "https://archive.org/download/manualsonline-id-172eac5f-9d29-4942-950f-adc5a3ac8784/172eac5f-9d29-4942-950f-adc5a3ac8784.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g1-tvb-wallframe": {
+   "object": "tv bracket",
+   "source": "https://commons.wikimedia.org/wiki/File:Wall-mounted_Zenith_TV_and_VCR.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g1-campan-plate": {
+   "object": "camera bracket",
+   "source": "https://peerless-av.com/products/CMJ453",
+   "license": "unstated, reference use only"
+  }
+ }
+}

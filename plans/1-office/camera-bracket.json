@@ -1,0 +1,794 @@
+{
+ "object": "CCTV camera ceiling pan with cable",
+ "slug": "camera-bracket",
+ "file": "PrisonNext/Review/game/LOD0/10416.glb",
+ "original": {
+  "size_mm": [
+   304,
+   232,
+   242
+  ],
+  "features": [
+   "Shallow sheet pan, open upward, 304 by 232 at the ceiling and 263 by 200 at its floor, 39 high, all four sides sloped",
+   "Dark cable 14 thick leaving the floor near one corner, hanging in a loop and turning in below",
+   "Mottled worn grey sheet on the pan",
+   "Post of the camera passes exactly through the middle of the floor"
+  ],
+  "places": "SR2 object 10416 on the ceiling above the camera 10415, centre 1632.135, 1088.466, rim at height 40.074"
+ },
+ "current": {
+  "faults": [
+   "Only a closed slab is left, the cable was lost",
+   "The slab has no hole or ring for the post",
+   "No screws, folds or cap joints",
+   "Blank flat grey"
+  ],
+  "keep": [
+   "Outer size and the four slopes"
+  ]
+ },
+ "counterpart": {
+  "variant": "Peerless CMJ470 ceiling plate with end caps",
+  "why": "It is a folded steel ceiling pan with sloped long sides and two sloped end caps, a ring in the centre for a post and total height of 34, almost the shape and height of the original pan. Drawings show inside, end caps and all screws.",
+  "sources": [
+   "https://peerless-av.com/products/CMJ470 (photo from below)",
+   "https://peerless-av.com/_product-assets/en-us/10579127/Product-Datasheet.pdf (dimensions, 14 gauge steel)",
+   "https://peerless-av.com/_product-assets/en-us/10579127/Assembly-Instructions.pdf (parts, screws, assembly)",
+   "https://commons.wikimedia.org/wiki/File:M16_cable_gland.jpg (cable gland)"
+  ],
+  "period": {
+   "introduced": "by 2006",
+   "source": "https://web.archive.org/web/20061023205802/http://www.peerlessmounts.com/dyn/Common/Profile.aspx/ut/I/id/CMJ/sg/APNS",
+   "note": "The maker page saved on 23 October 2006 lists CMJ470, black, finished ceiling kit, 43 dollars. The photo and drawings come from the present page of the same model number; the cable gland is a plain standard part."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "pan at the ceiling",
+   "mm": [
+    304,
+    232
+   ],
+   "from": "measured on SR2 mesh 10416"
+  },
+  {
+   "what": "pan floor",
+   "mm": [
+    263,
+    200
+   ],
+   "from": "measured"
+  },
+  {
+   "what": "pan height",
+   "mm": 39,
+   "from": "measured, real pan 34 including ring"
+  },
+  {
+   "what": "sheet thickness",
+   "mm": 1.9,
+   "from": "14 gauge steel by the CMJ470 data sheet"
+  },
+  {
+   "what": "cable",
+   "mm": 14,
+   "from": "measured on the square cable of the mesh"
+  },
+  {
+   "what": "cable root",
+   "mm": [
+    -107,
+    -35,
+    0
+   ],
+   "from": "measured from the pan centre"
+  },
+  {
+   "what": "cable lower end",
+   "mm": [
+    -22,
+    -16,
+    -203
+   ],
+   "from": "measured from the pan centre and floor, inside the post face"
+  },
+  {
+   "what": "ceiling screw slots",
+   "mm": [
+    34,
+    9
+   ],
+   "from": "CMJ470 data sheet"
+  },
+  {
+   "what": "post hole",
+   "mm": [
+    47,
+    47
+   ],
+   "from": "post 45 plus 1 clearance each side"
+  }
+ ],
+ "views": {
+  "front": [
+   "g1-campan-below",
+   "g1-campan-post"
+  ],
+  "back": [
+   "g1-campan-sheet"
+  ],
+  "side": [
+   "g1-campan-sheet",
+   "g1-campan-post"
+  ],
+  "top": [
+   "g1-campan-sheet",
+   "g1-campan-parts"
+  ],
+  "underside": [
+   "g1-campan-below"
+  ]
+ },
+ "parts": [
+  {
+   "id": "pan-body",
+   "shape": "Folded 1.9 sheet: flat floor 263 by 200 with the two long sides folded up in slopes, bend radius 3, then flanges 14 wide lying at the ceiling. Floor sags 0.6 around the post hole",
+   "size_mm": [
+    304,
+    200,
+    39
+   ],
+   "joins": "Four screws into the ceiling, gap 1 to 2 at uneven spots",
+   "photos": [
+    "g1-campan-below",
+    "g1-campan-sheet",
+    "g1-campan-parts"
+   ],
+   "material": "PanPaint",
+   "details": [
+    "bend radius",
+    "flanges with slots",
+    "slight floor sag",
+    "paint runs near one fold"
+   ]
+  },
+  {
+   "id": "end-caps",
+   "shape": "Two separate sloped end sheets 1.2 thick, lapped 9 over the floor with a visible edge, folded lips at the sides that hook behind the long slopes and leave 0.8 gaps at the corners",
+   "size_mm": [
+    20,
+    232,
+    39
+   ],
+   "joins": "Hooked at the sides, two screws each through the floor lap",
+   "photos": [
+    "g1-campan-below",
+    "g1-campan-parts"
+   ],
+   "material": "PanPaint",
+   "details": [
+    "lap edge line",
+    "corner gaps",
+    "one cap sits 1 lower",
+    "screw in each lap"
+   ]
+  },
+  {
+   "id": "post-ring",
+   "shape": "Square collar of 4 thick steel around the 47 square post hole, welded outside with four short beads, one threaded lock hole at the rear side with a screw against the post",
+   "size_mm": [
+    62,
+    62,
+    14
+   ],
+   "joins": "Welded to the pan floor",
+   "photos": [
+    "g1-campan-plate",
+    "g1-campan-post",
+    "g1-campan-below"
+   ],
+   "material": "PanPaint",
+   "details": [
+    "four weld beads",
+    "lock screw",
+    "bright ring where the post turned"
+   ]
+  },
+  {
+   "id": "ceiling-screws",
+   "shape": "Four wood screws with hex head 10 wide on a round washer face 14 across, seated in slots 34 by 9 of the flanges with their shafts going into the ceiling",
+   "size_mm": [
+    14,
+    14,
+    8
+   ],
+   "joins": "Through flange slots into the ceiling",
+   "photos": [
+    "g1-campan-parts",
+    "g1-campan-sheet"
+   ],
+   "material": "ZincBolt",
+   "details": [
+    "washer face",
+    "slot visible beside the head",
+    "scratched hex corners",
+    "plaster dust"
+   ]
+  },
+  {
+   "id": "cable-gland",
+   "shape": "Hex nut body with 24 fine ribs and a rounded nose, a lower hex flange 24 across flats, thread turns 3 visible, black rubber ring at the cable; sits upside down in the pan floor at the original cable root",
+   "size_mm": [
+    24,
+    24,
+    30
+   ],
+   "joins": "Lock nut inside the pan",
+   "photos": [
+    "g1-campan-gland"
+   ],
+   "material": "GlandGrey",
+   "details": [
+    "ribbed nut",
+    "visible thread turns",
+    "rubber ring",
+    "rounded nose"
+   ]
+  },
+  {
+   "id": "cable",
+   "shape": "Round jacket 13.6 across with smooth curve through the original points: root at the gland, 57 down leaning out, widest 26 behind the root at 100 down, bottom at 160 and rising slope into the post grommet. Slight flat at the tightest bend and two shallow creases",
+   "size_mm": [
+    14,
+    14,
+    330
+   ],
+   "joins": "From the gland into the post grommet, 12 inside",
+   "photos": [
+    "g1-campan-glandspring",
+    "g1-campan-gland"
+   ],
+   "material": "CableBlack",
+   "details": [
+    "smooth curve with 12 rings of points per bend",
+    "printed line along the jacket",
+    "two cable ties",
+    "crease at the tight bend"
+   ]
+  },
+  {
+   "id": "cable-ties",
+   "shape": "Two nylon ties 4.6 wide with square heads 7 by 6 and cut ends 4 long, one holding the cable 18 below the gland to a small sheet ear, one near the post",
+   "size_mm": [
+    16,
+    5,
+    16
+   ],
+   "joins": "Around cable",
+   "photos": [
+    "strip-pr610n"
+   ],
+   "material": "TieWhite",
+   "details": [
+    "square head",
+    "cut end",
+    "teeth on the strap"
+   ]
+  },
+  {
+   "id": "cable-ear",
+   "shape": "Bent sheet ear 2 thick with rounded lower end and hole 6, screwed to the pan floor beside the gland, carrying the upper cable tie",
+   "size_mm": [
+    18,
+    2,
+    24
+   ],
+   "joins": "One screw in the floor",
+   "photos": [
+    "g1-campan-parts"
+   ],
+   "material": "PanPaint",
+   "details": [
+    "rounded end",
+    "hole",
+    "screw"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "ceiling",
+   "type": "no. 14 wood screw 2.5 inch",
+   "head": "hex washer",
+   "drive": "3/8 inch hex",
+   "finish": "zinc",
+   "size_mm": [
+    14,
+    14,
+    8
+   ],
+   "count": 4,
+   "where": "flange slots",
+   "photos": [
+    "g1-campan-parts"
+   ]
+  },
+  {
+   "id": "lock",
+   "type": "M5 x 10 screw",
+   "head": "pan",
+   "drive": "Phillips no. 2",
+   "finish": "zinc",
+   "size_mm": [
+    9,
+    9,
+    3.5
+   ],
+   "count": 1,
+   "where": "rear of the ring",
+   "photos": [
+    "g1-campan-post"
+   ]
+  },
+  {
+   "id": "caps",
+   "type": "M4 screw",
+   "head": "pan",
+   "drive": "Phillips no. 2",
+   "finish": "zinc, grey over paint",
+   "size_mm": [
+    7.5,
+    7.5,
+    2.6
+   ],
+   "count": 4,
+   "where": "laps of the end caps",
+   "photos": [
+    "pc-screws"
+   ]
+  },
+  {
+   "id": "ear",
+   "type": "M4 screw",
+   "head": "pan",
+   "drive": "Phillips no. 2",
+   "finish": "zinc",
+   "size_mm": [
+    7.5,
+    7.5,
+    2.6
+   ],
+   "count": 1,
+   "where": "cable ear",
+   "photos": [
+    "pc-screws"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "end-caps",
+   "travel": "slide off outward",
+   "gap_mm": "0.8 at corners"
+  },
+  {
+   "part": "post-ring",
+   "travel": "post turns when the lock screw is loose",
+   "gap_mm": "1.0 around the post"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "data-plate",
+   "text": "ULTOR  CEILING PLATE  MAX LOAD 300 lb (136 kg)",
+   "source": "name from Models/Office/Brand/wordmark.png; load words from the first page of the CMJ470 instructions",
+   "size_mm": [
+    48,
+    16
+   ],
+   "place": "long slope on the rear side",
+   "sits": "flat silver sticker 0.1 thick, slightly shiny, one corner worn",
+   "only_here": false
+  },
+  {
+   "id": "cable-print",
+   "text": "COAX RG-59/U 75 OHM + 18 AWG 2C",
+   "source": "estimate in the usual form for combined camera cable, written from the RG-59 standard name",
+   "size_mm": [
+    96,
+    3
+   ],
+   "place": "repeats every 150 along the cable",
+   "sits": "flat pale print, half worn",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "PanPaint",
+   "scan": [
+    "PaintedMetal014",
+    "Metal061B"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    140,
+    141,
+    138
+   ],
+   "roughness": [
+    0.42,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "chips",
+     "where": "cap laps and lower edges",
+     "how": "bare steel dots 1 to 4 wide"
+    },
+    {
+     "what": "drill dust and plaster",
+     "where": "flanges near the ceiling",
+     "how": "white powder line"
+    },
+    {
+     "what": "stains",
+     "where": "floor beside the gland",
+     "how": "brown grey cloud"
+    },
+    {
+     "what": "scratches",
+     "where": "around the post ring",
+     "how": "circular bright marks"
+    }
+   ],
+   "uv": "Pan unfolded in one island at 5 px per mm, caps beside it"
+  },
+  {
+   "name": "ZincBolt",
+   "scan": [
+    "Metal010",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    168,
+    168,
+    162
+   ],
+   "roughness": [
+    0.32,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "hex corners",
+     "how": "brown edges"
+    },
+    {
+     "what": "tool marks",
+     "where": "flats",
+     "how": "bright dents"
+    },
+    {
+     "what": "dull bloom",
+     "where": "washer face",
+     "how": "white clouds"
+    }
+   ],
+   "uv": "Heads share one island at 8 px per mm"
+  },
+  {
+   "name": "GlandGrey",
+   "scan": [
+    "Plastic013A"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    172,
+    172,
+    166
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "dirt",
+     "where": "between ribs",
+     "how": "grey lines"
+    },
+    {
+     "what": "yellowing",
+     "where": "side toward the light",
+     "how": "warmer by 3 percent"
+    },
+    {
+     "what": "tool dents",
+     "where": "lower hex",
+     "how": "small notches"
+    }
+   ],
+   "uv": "Gland unrolled at 8 px per mm around its axis"
+  },
+  {
+   "name": "CableBlack",
+   "scan": [
+    "Rubber004"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    33,
+    33,
+    34
+   ],
+   "roughness": [
+    0.48,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper side of the loop",
+     "how": "grey film"
+    },
+    {
+     "what": "stretch shine",
+     "where": "tight bend",
+     "how": "lighter band"
+    },
+    {
+     "what": "paint specks",
+     "where": "near the gland",
+     "how": "three pale dots"
+    }
+   ],
+   "uv": "Tube unrolled at 5 px per mm along its length"
+  },
+  {
+   "name": "TieWhite",
+   "scan": [
+    "Plastic010"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    206,
+    204,
+    192
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "heads",
+     "how": "warmer tone"
+    },
+    {
+     "what": "dust",
+     "where": "teeth",
+     "how": "grey lines"
+    },
+    {
+     "what": "cut burr",
+     "where": "ends",
+     "how": "rough bright edge"
+    }
+   ],
+   "uv": "Ties at 8 px per mm with straight strap islands"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "PanPaint",
+   "CableBlack",
+   "ZincBolt"
+  ],
+  "labels and print": [
+   "pan-body",
+   "cable"
+  ],
+  "seams and panel gaps": [
+   "end-caps",
+   "pan-body"
+  ],
+  "vents and grilles": {
+   "absent": "closed sheet pan without air openings"
+  },
+  "hinges and latches": {
+   "absent": "fixed with screws, no hinge"
+  },
+  "feet and casters": {
+   "absent": "fixed to the ceiling"
+  },
+  "cables and strain relief": [
+   "cable",
+   "cable-gland",
+   "cable-ties"
+  ],
+  "welds": [
+   "post-ring"
+  ],
+  "screens and lights": {
+   "absent": "no lamp or display on the pan"
+  },
+  "back": [
+   "pan-body",
+   "ceiling-screws"
+  ],
+  "underside": [
+   "pan-body",
+   "end-caps",
+   "post-ring"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 4200,
+   "keeps": "folds, cap laps, collar, screw heads, 16 sided cable; gland ribs, weld ripple and tie teeth in the normal map"
+  },
+  {
+   "triangles": 1400,
+   "keeps": "gland and bolts simple, 10 sided cable; outline within 1 percent"
+  },
+  {
+   "triangles": 420,
+   "keeps": "pan with slopes, collar, 6 sided cable; outline within 2 percent"
+  },
+  {
+   "triangles": 150,
+   "keeps": "pan and 4 sided cable with 6 bends; outline within 4 percent"
+  }
+ ],
+ "steps": [
+  "Draw floor and rim from mesh 10416 and set the centre on the camera post",
+  "Fold the pan with 1.9 thickness and flanges, then make the two lapped end caps with corner gaps",
+  "Cut the post hole, add the collar, beads and lock screw",
+  "Put the gland at the original cable root and run the round cable through the original points into the post grommet",
+  "Add ear, ties, cap screws and four ceiling screws in slots",
+  "Unwrap, paint from scans, place sticker and cable print, add wear at edges and ring",
+  "Create four levels, check openings and gaps, then view with the camera from below"
+ ],
+ "proof": [
+  "Beside 10416.png in the same view",
+  "From below beside g1-campan-below",
+  "Inside from above beside g1-campan-sheet",
+  "Gland beside g1-campan-gland",
+  "Together with the camera, cable end inside the grommet"
+ ],
+ "reuse": [
+  "cable end and post size from the cctv-camera plan",
+  "ULTOR wordmark"
+ ],
+ "decisions": [
+  {
+   "question": "What is the bent dark part under the pan?",
+   "chosen": "It is the camera cable",
+   "why": "Its section is 14, it bends freely and its end meets the camera post 40 above the body"
+  },
+  {
+   "question": "Which way is the pan open?",
+   "chosen": "Open side against the ceiling",
+   "why": "In the room its wide rim lies at the top at 40.074 and the floor below it"
+  },
+  {
+   "question": "Is the pan square like the real plate?",
+   "chosen": "Original size 304 by 232 kept",
+   "why": "The real plate is narrower at 457 by 88; only folds, caps, screws and ring are taken from it"
+  }
+ ],
+ "open": [],
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "cable",
+   "original": "Square section strip in five straight pieces with hard kinks between them",
+   "real": "A round jacketed cable hangs in one smooth loop and only kinks where it is tied",
+   "photos": [
+    "g1-campan-glandspring",
+    "strip-pr610n"
+   ],
+   "build": "Round cable 13.6 across on one smooth curve through the original points, 16 sides near"
+  },
+  {
+   "feature": "cable root",
+   "original": "The strip simply starts on the bare floor of the pan, with a small square drawn around it",
+   "real": "A cable leaves sheet metal through a nut with a rubber ring that grips it",
+   "photos": [
+    "g1-campan-gland"
+   ],
+   "build": "Ribbed cable gland with hex flange and rubber ring at the same spot in the pan floor"
+  },
+  {
+   "feature": "sheet pan",
+   "original": "One closed skin without thickness, four mitred slopes and no way to hold it on the ceiling",
+   "real": "Bent sheet: two folded sides, two separate end caps, slotted flanges with four hex screws",
+   "photos": [
+    "g1-campan-below",
+    "g1-campan-parts",
+    "g1-campan-sheet"
+   ],
+   "build": "1.9 sheet with bends of radius 3, lapped end caps, flanges and four screws; outer size stays 304 by 232"
+  },
+  {
+   "feature": "post hole",
+   "original": "The post just passes through the unbroken floor",
+   "real": "A welded threaded ring with a lock screw holds the post",
+   "photos": [
+    "g1-campan-plate",
+    "g1-campan-post"
+   ],
+   "build": "Square welded collar of 4 thick steel round the post with a lock screw"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The earlier pan shows a sunk round ring with a dark hole and four screws from below, so it reads as a mount",
+   "kept": "The collar, its weld beads, lock screw and the four hex screws are real shapes and stand out from below"
+  },
+  {
+   "better": "Its slopes catch the light evenly and look like clean pressed sheet",
+   "kept": "Slopes stay flat and crisp, wear stays at the folds, screws and cable root"
+  }
+ ],
+ "shared": {
+  "places": [
+   "Midshift office, above the camera 10415",
+   "any ceiling camera of this kind"
+  ]
+ },
+ "photo_sources": {
+  "g1-campan-below": {
+   "object": "camera bracket",
+   "source": "https://peerless-av.com/products/CMJ470",
+   "license": "unstated, reference use only"
+  },
+  "g1-campan-post": {
+   "object": "camera bracket",
+   "source": "https://peerless-av.com/_product-assets/en-us/10579127/Assembly-Instructions.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g1-campan-sheet": {
+   "object": "camera bracket",
+   "source": "https://peerless-av.com/_product-assets/en-us/10579127/Product-Datasheet.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g1-campan-parts": {
+   "object": "camera bracket",
+   "source": "https://peerless-av.com/_product-assets/en-us/10579127/Assembly-Instructions.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g1-campan-plate": {
+   "object": "camera bracket",
+   "source": "https://peerless-av.com/products/CMJ453",
+   "license": "unstated, reference use only"
+  },
+  "g1-campan-gland": {
+   "object": "camera bracket",
+   "source": "https://commons.wikimedia.org/wiki/File:M16_cable_gland.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g1-campan-glandspring": {
+   "object": "camera bracket",
+   "source": "https://commons.wikimedia.org/wiki/File:Cable_glands_with_bend_protection.jpg",
+   "license": "unstated, reference use only"
+  },
+  "strip-pr610n": {
+   "object": "Wiremold PR610N 6-outlet surge strip",
+   "source": "https://www.legrand.us/wiring-devices/outlets-and-receptacles/power-strips/plug-in-outlet-center-unit-120v-15a-6-o-l-lighted-switch-6-cord-value-grade-surge/p/pr610n",
+   "license": "unstated, reference use only"
+  },
+  "pc-screws": {
+   "object": "PC case screws, assorted",
+   "source": "https://commons.wikimedia.org/wiki/File:PC_Screws.jpg",
+   "license": "CC BY-SA 2.5"
+  }
+ }
+}

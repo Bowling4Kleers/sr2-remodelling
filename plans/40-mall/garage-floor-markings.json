@@ -1,0 +1,432 @@
+{
+ "object": "Worn parking bay lines, striped ramp strips and yellow arrows",
+ "slug": "garage-floor-markings",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   35670,
+   3,
+   60000
+  ],
+  "features": [
+   "three kinds of floor paint. Bays: sets of seven white lines 7000 long in sheets 1170 to 1320 wide, very worn (fmPrkLineD average RGB 92,92,92, paint pixels 132,132,128)",
+   "striped strips: two per ramp, 1050 wide and 35670 long, slanted yellow and black bars (tint.py average RGB 134,111,60",
+   "yellow bars 212,167,65, dark bars 57,56,63), broken by worn holes",
+   "arrows: worn yellow straight arrows about 1700 wide at the head and 3800 long, cut out on sheets of 2000 by 4000, always as a pair of opposite directions, two pairs per level (paint pixels RGB 142,134,38)"
+  ],
+  "places": [
+   "sr2_ug_chunk158_mall_int: B544 and 18 more line sets on the garage floors, B116, B117, B118 (strips and arrows) and B119 (arrows only)"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Traffic paint on concrete: 4 in bay lines, painted arrows and hand rolled hazard strips",
+  "why": "the forms are those of the original pictures; how old line paint wears is taken from the photos of real worn lines",
+  "sources": [
+   "Library photos g29-mk-stall, g29-mk-worn, g29-mk-crack, g29-mk-twenty",
+   "Wikipedia article Multistorey car park (read): such garages exist since the early 20th century",
+   "Original textures fmPrkLineD, B24_StripesYB_decl and E50_d_arrow (seen)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic traffic paint; Wikipedia Multistorey car park for the age of such garages",
+   "note": "line paint, arrows and slanted bars have not changed for decades because they are plain brush, roller and stencil work with traffic paint"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Bay line length",
+   "mm": 7000,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Bay step",
+   "mm": 3890,
+   "from": "worked out from the line places of B544"
+  },
+  {
+   "what": "Hazard strip (1050 x 35670)",
+   "mm": [
+    1050,
+    35670
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Arrow (1690 x 3810)",
+   "mm": [
+    1690,
+    3810
+   ],
+   "from": "measured in the alpha of E50_d_arrow on the 2000 x 4000 sheet"
+  },
+  {
+   "what": "Rise of the strip",
+   "mm": 5510,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Paint thickness",
+   "mm": 0.4,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Line width",
+   "mm": 100,
+   "from": "measured in the alpha of fmPrkLineD on the sheet of 1250"
+  }
+ ],
+ "views": {
+  "front": [
+   "g29-mk-stall"
+  ],
+  "back": [
+   "g29-mk-worn"
+  ],
+  "side": [
+   "g29-mk-crack"
+  ],
+  "top": [
+   "g29-mk-stall",
+   "g29-mk-twenty"
+  ],
+  "underside": {
+   "none": "A paint film has no underside of its own.",
+   "tried": [
+    "library search paint underside",
+    "the group 29 photo list"
+   ],
+   "instead": "the picture is laid on the floor sheet, so nothing below it is ever seen"
+  }
+ },
+ "parts": [
+  {
+   "id": "bay-lines",
+   "shape": "White lines 100 wide and 7000 long with ragged edges and wheel gaps, laid as a decal 2 above the slab, ends slightly crooked",
+   "size_mm": [
+    7000,
+    0.4,
+    100
+   ],
+   "joins": "painted on the slab",
+   "photos": [
+    "g29-mk-stall",
+    "g29-mk-worn"
+   ],
+   "material": "Worn white line paint",
+   "details": [
+    "two overlapping coats",
+    "gaps where tyres turn"
+   ]
+  },
+  {
+   "id": "hazard-strips",
+   "shape": "Slanted yellow and dark bars 1050 wide along both ramp edges, hand rolled with overlaps, with worn holes down to the slab, follows the ramp slope",
+   "size_mm": [
+    1050,
+    0.4,
+    35670
+   ],
+   "joins": "painted on slab and ramp",
+   "photos": [
+    "g29-mk-twenty",
+    "g29-mk-worn"
+   ],
+   "material": "Yellow line paint",
+   "details": [
+    "roller edge lines",
+    "tyre black along the inner side"
+   ]
+  },
+  {
+   "id": "arrows",
+   "shape": "Straight yellow arrows 3810 long with a triangle head 1690 wide and 1130 high and a shaft about 500 wide that splits at its foot, edges chipped as in the original picture",
+   "size_mm": [
+    1690,
+    0.4,
+    3810
+   ],
+   "joins": "painted on the slab",
+   "photos": [
+    "g29-mk-twenty"
+   ],
+   "material": "Yellow line paint",
+   "details": [
+    "split foot of the shaft",
+    "scraped head",
+    "tyre marks"
+   ]
+  },
+  {
+   "id": "chipped-edges",
+   "shape": "Small flakes and crack lines where slab joints cross the paint, only in the normal and height map",
+   "size_mm": [
+    7000,
+    0.4,
+    140
+   ],
+   "joins": "part of the paint film",
+   "photos": [
+    "g29-mk-crack"
+   ],
+   "material": "Worn white line paint",
+   "details": [
+    "curled flakes",
+    "dirt in the cracks"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "arrow",
+   "text": "",
+   "symbol": "straight arrow, pairs in opposite directions",
+   "source": "original texture E50_d_arrow",
+   "size_mm": [
+    1690,
+    3810
+   ],
+   "place": "driving lane, two pairs per level",
+   "sits": "paint film, no raised body",
+   "brand": "no brand",
+   "brand_file": "original texture",
+   "brand_texture": "E50_d_arrow"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Worn white line paint",
+   "scan": [
+    "Concrete034",
+    "SurfaceImperfections016",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.518,
+    0.518,
+    0.502
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "gone patches",
+     "where": "wheel paths",
+     "how": "mask by tyre tracks, average with floor near RGB 92,92,92"
+    },
+    {
+     "what": "tyre black",
+     "where": "crossings",
+     "how": "dark arcs"
+    },
+    {
+     "what": "cracks",
+     "where": "slab joints",
+     "how": "thin dark lines"
+    },
+    {
+     "what": "grey film",
+     "where": "whole",
+     "how": "dust"
+    }
+   ],
+   "uv": "decal 512 px per m, three different line pictures 512 by 4096"
+  },
+  {
+   "name": "Yellow line paint",
+   "scan": [
+    "Concrete034",
+    "SurfaceImperfections016",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.831,
+    0.655,
+    0.255
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "gone patches",
+     "where": "inner side of the ramp",
+     "how": "bare slab"
+    },
+    {
+     "what": "tyre black",
+     "where": "ramp foot",
+     "how": "dense dark arcs"
+    },
+    {
+     "what": "roller lines",
+     "where": "bar edges",
+     "how": "slightly raised"
+    },
+    {
+     "what": "dirt",
+     "where": "whole",
+     "how": "brown film"
+    }
+   ],
+   "uv": "strip tile 1050 by 4200 with ten bars, broken up by a second dirt mask over the whole ramp"
+  },
+  {
+   "name": "Dark line paint",
+   "scan": [
+    "Concrete034",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.224,
+    0.22,
+    0.247
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "worn through",
+     "where": "wheel paths",
+     "how": "grey slab"
+    },
+    {
+     "what": "dust",
+     "where": "edges",
+     "how": "pale"
+    },
+    {
+     "what": "scrapes",
+     "where": "middle",
+     "how": "fine lines"
+    }
+   ],
+   "uv": "the dark bars share the strip tile of 1050 by 4200, same wear mask as the yellow bars"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Worn white line paint",
+   "Yellow line paint",
+   "Dark line paint"
+  ],
+  "labels and print": [
+   "arrows"
+  ],
+  "seams and panel gaps": [
+   "chipped-edges"
+  ],
+  "vents and grilles": {
+   "absent": "paint only"
+  },
+  "hinges and latches": {
+   "absent": "paint only"
+  },
+  "feet and casters": {
+   "absent": "lies on the slab"
+  },
+  "cables and strain relief": {
+   "absent": "no wire on it"
+  },
+  "welds": {
+   "absent": "no metal part"
+  },
+  "screens and lights": {
+   "absent": "no lamp on it"
+  },
+  "back": [
+   "bay-lines"
+  ],
+  "underside": [
+   "bay-lines"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 220,
+   "keeps": "per level: lines as strips, ramp strip follows the slope in 12 steps"
+  },
+  {
+   "triangles": 120,
+   "keeps": "ramp strip in 6 steps"
+  },
+  {
+   "triangles": 60,
+   "keeps": "one sheet per bay row"
+  },
+  {
+   "triangles": 20,
+   "keeps": "two sheets per level"
+  }
+ ],
+ "steps": [
+  "Copy all line, strip and arrow places from the original objects.",
+  "Draw three worn line pictures, one strip tile and two arrow pictures.",
+  "Lay them as decals that follow the slab and ramp slope.",
+  "Mask the wear with the same tyre tracks that darken the floor.",
+  "Cut the paint at slab joints and cracks.",
+  "Check that arrows of a pair point against each other as in the original."
+ ],
+ "proof": [
+  "Bay row from above beside B544.",
+  "Ramp strip from the car view.",
+  "Arrow pair with split shaft foot.",
+  "Crack across a line close.",
+  "Low view along the bays: no paint edge stands up."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Sheet width of the bay lines",
+   "chosen": "one real line of 100 per sheet",
+   "why": "the old sheets are over a metre wide but mostly empty; the visible line is read as one painted line"
+  },
+  {
+   "question": "Fresh repaint",
+   "chosen": "no line is repainted",
+   "why": "the originals are all very worn"
+  }
+ ],
+ "open": [],
+ "simple": true,
+ "photo_sources": {
+  "g29-mk-stall": {
+   "object": "painted ground markings",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-07-30_Misoriented_manhole_cover_in_a_handicapped_parking_space_at_UNC.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-mk-worn": {
+   "object": "painted ground markings",
+   "source": "https://commons.wikimedia.org/wiki/File:2008_05_29_-_Bowie_-_MD564_over_CSX_-_Pavement_marking.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g29-mk-crack": {
+   "object": "painted ground markings",
+   "source": "https://commons.wikimedia.org/wiki/File:(20250222)_Germany_09.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-mk-twenty": {
+   "object": "painted ground markings",
+   "source": "https://commons.wikimedia.org/wiki/File:20_(pavement_marking).jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

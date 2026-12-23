@@ -1,0 +1,925 @@
+{
+ "object": "Compact scale",
+ "slug": "compact-scale",
+ "file": "WardB_QC/game/LOD0/scaleDrugA12.glb",
+ "original": {
+  "features": [
+   "Very low black wedge, 308 wide x 327 deep, only 59 mm tall with platform",
+   "Front strip slopes 45 degrees, 42 mm high, and carries everything",
+   "Red lit two digit display on the right half of the strip, two black oblong buttons beside it",
+   "Raised platform 17 mm high on the rear half, 274 x 164 mm, with rough pebbled covering",
+   "Long shallow groove 285 x 38 mm across the top right behind the front strip",
+   "Long recessed panel across the back face",
+   "Four round black rubber feet with a raised ring"
+  ],
+  "places": [
+   "ScaleDrug A02 to A05 and A12 on the desks and counters, underside at z 876 mm",
+   "two copies stand side by side near x 1640 y 1068 in game units"
+  ],
+  "size_mm": [
+   327.1,
+   307.6,
+   58.9
+  ],
+  "game_mesh": "scaleDrugA12",
+  "game_triangles": 32
+ },
+ "current": {
+  "faults": [
+   "Reads as a flat grey tile, front strip lost its slope and glow",
+   "Platform covering has no pebble relief and no seam",
+   "Buttons are painted on",
+   "No foot rings, no battery door, no label underneath",
+   "No dust in the long groove, no wear at the platform edges"
+  ],
+  "keep": "Outer size and the split between front strip, groove and rear platform",
+  "picture": "compact-scale.jpg"
+ },
+ "counterpart": {
+  "variant": "Soehnle digital S 7701 flat electronic scale with red LED digits, on sale by 1983",
+  "why": "The only flat electronic scale found with the same recipe: a full width sloped head strip with a flush smoked window and red LED digits, and behind it a low platform with rough dark structured covering.",
+  "sources": [
+   "https://www.soft-electronics.com/object/soehnle_digital_s?grid= (carton with four pictures, order number 7701 02 17)",
+   "https://ifdesign.com/en/winner-ranking/project/soehnle-personenwaage-digital-s-7700/12110",
+   "https://www.ebay.com/itm/365316235521 (underside of a flat plastic electronic scale)",
+   "https://www.ebay.com/itm/186715632556 (black textured balance with smoked LED window, wear)"
+  ],
+  "period": {
+   "introduced": "by 1983",
+   "source": "iF Design Award entry for the Soehnle Personenwaage digital S 7700, year 1983: https://ifdesign.com/en/winner-ranking/project/soehnle-personenwaage-digital-s-7700/12110",
+   "note": "Year read from the search result of the award page; the page itself does not open for scripts. Red LED digits and the brown carton of the 7701 fit the early 1980s."
+  },
+  "underside_period": {
+   "introduced": "generic",
+   "source": "Plain molded shell with four screws and a battery door",
+   "note": "The underside photo is of an undated Pelouze scale and gives only a plain shell with screws and battery door; the newer battery in the photo is not modeled."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "body width x depth x height without platform",
+   "mm": [
+    308,
+    327,
+    42
+   ],
+   "from": "game mesh scaleDrugA12 measured"
+  },
+  {
+   "what": "height with platform",
+   "mm": 59,
+   "from": "game mesh measured"
+  },
+  {
+   "what": "front strip slope in degrees",
+   "mm": 45,
+   "from": "game mesh side view: 42 mm rise over 44 mm"
+  },
+  {
+   "what": "platform width x depth x height",
+   "mm": [
+    274,
+    164,
+    17
+   ],
+   "from": "game mesh measured"
+  },
+  {
+   "what": "long groove width x depth across x sink",
+   "mm": [
+    285,
+    38,
+    3
+   ],
+   "from": "game texture and mesh top view; sink estimated from shading width"
+  },
+  {
+   "what": "display window",
+   "mm": [
+    62,
+    24
+   ],
+   "from": "game texture: 0.20 of strip width; box photo gives 0.21"
+  },
+  {
+   "what": "LED digit height",
+   "mm": 12.7,
+   "from": "standard half inch seven segment display, fills half of the window height as in the box photo"
+  },
+  {
+   "what": "buttons",
+   "mm": [
+    36,
+    20
+   ],
+   "from": "game texture proportion on the strip"
+  },
+  {
+   "what": "rear recess",
+   "mm": [
+    290,
+    26,
+    3
+   ],
+   "from": "game mesh rear view"
+  },
+  {
+   "what": "feet outside x inside ring x height",
+   "mm": [
+    38,
+    24,
+    4
+   ],
+   "from": "game texture underside; ring proportion"
+  },
+  {
+   "what": "platform to body gap",
+   "mm": 1.5,
+   "from": "box photo: thin dark line round the covering"
+  }
+ ],
+ "views": {
+  "front": [
+   "g2-compact-scale-box-end",
+   "g2-compact-scale-led-lit"
+  ],
+  "back": {
+   "none": "No photograph shows the rear face of the digital S; sellers and the design archive show it from above only.",
+   "tried": [
+    "Soehnle digital S Personenwaage LED rot 70er 80er",
+    "iF Design SOEHNLE Personenwaage digital S 7700",
+    "vintage 1980s digital bathroom scale red LED underside Soehnle Counselor",
+    "Elektronische LED Kuechenwaage vintage Soehnle braun"
+   ],
+   "instead": "Flat rear wall 42 mm tall as in the game mesh with one recess 290 x 26 x 3 mm, a rating label at its left end and a round 9 V supply socket at its right end, wall texture and label taken from g2-compact-scale-rating-plate."
+  },
+  "side": {
+   "none": "No straight side photograph of the digital S exists in the archives searched; the box end picture shows the profile at an angle.",
+   "tried": [
+    "soft-electronics Soehnle digital S",
+    "Soehnle digital S Seitenansicht",
+    "Pelouze digital postal scale black side view",
+    "vintage digital scale red LED black low profile"
+   ],
+   "instead": "Use the measured side outline of the game mesh, 42 mm slab with 45 degree front and 17 mm platform, with the 6 mm rounded top edge of the head strip seen in g2-compact-scale-box-end."
+  },
+  "top": [
+   "g2-compact-scale-box-front",
+   "g2-compact-scale-if-7700"
+  ],
+  "underside": [
+   "g2-compact-scale-underside"
+  ]
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "One moulded shell, walls 2.5 mm, 308 x 327 x 42 mm, front face sloped at 45 degrees, vertical corner radius 8 mm, edge between slope and top rounded 6 mm, other edges 1.5 mm. Long shallow trough with round ends behind the slope.",
+   "size_mm": [
+    308,
+    327,
+    42
+   ],
+   "joins": "Drops over the base plate with a 1 mm shadow line 6 mm above the table",
+   "photos": [
+    "g2-compact-scale-box-end",
+    "g2-compact-scale-if-7700",
+    "g2-compact-scale-black-grain"
+   ],
+   "material": "Black grained plastic",
+   "details": [
+    "trough 285 x 38 x 3 mm with 4 mm radius edges",
+    "platform opening 277 x 167 mm",
+    "rear recess 290 x 26 x 3 mm",
+    "sink marks 0.2 mm deep over two inner ribs"
+   ]
+  },
+  {
+   "id": "front-strip-window",
+   "shape": "Smoked red-black acrylic pane, 62 x 24 x 2 mm, corners 1.5 mm, set flush within 0.3 mm into the sloped strip right of the centre. Thin printed frame line 1 mm inside the edge.",
+   "size_mm": [
+    62,
+    24,
+    2
+   ],
+   "joins": "Glued into a stepped opening of the body from behind",
+   "photos": [
+    "g2-compact-scale-box-end",
+    "g2-compact-scale-led-lit",
+    "g2-compact-scale-window-dirty"
+   ],
+   "material": "Smoked window",
+   "details": [
+    "hairline gap filled with grey dirt",
+    "digits stand 5 mm behind the pane",
+    "frame line partly rubbed off"
+   ]
+  },
+  {
+   "id": "led-display",
+   "shape": "Two seven-segment red LED blocks and one decimal point on a dark board, 12.7 mm high digits slanted 8 degrees, every segment a separate bar 1.4 mm wide with cut ends.",
+   "size_mm": [
+    30,
+    18,
+    8
+   ],
+   "joins": "Soldered to a small board 5 mm behind the pane",
+   "photos": [
+    "g2-compact-scale-led-lit",
+    "g2-compact-scale-box-end"
+   ],
+   "material": "LED module",
+   "details": [
+    "unlit segments show at 4 percent",
+    "dark grey face, not black",
+    "small bright core and softer halo per segment"
+   ]
+  },
+  {
+   "id": "buttons",
+   "shape": "Two separate oblong caps, 36 x 20 mm, corners 3 mm, standing 2.5 mm proud of the strip in openings with 0.7 mm gap; tops slightly dished by 0.6 mm.",
+   "size_mm": [
+    36,
+    20,
+    7
+   ],
+   "joins": "Ride on switch posts behind the strip, 12 mm apart, left of the window",
+   "photos": [
+    "g2-compact-scale-window-dirty",
+    "g2-compact-scale-box-end"
+   ],
+   "material": "Black grained plastic",
+   "details": [
+    "smooth dished top against grained strip",
+    "left cap sits 0.4 mm lower",
+    "white print ON and TARE"
+   ]
+  },
+  {
+   "id": "platform-plate",
+   "shape": "Steel pan 274 x 164 mm with 17 mm skirt folded from 1 mm sheet, corner radius 7 mm, black paint. It carries the covering and rests on four rubber buttons inside.",
+   "size_mm": [
+    274,
+    164,
+    17
+   ],
+   "joins": "Drops into the body opening with 1.5 mm gap all round",
+   "photos": [
+    "g2-compact-scale-box-front",
+    "g2-compact-scale-if-7700"
+   ],
+   "material": "Black painted steel",
+   "details": [
+    "fold radius 1.5 mm",
+    "paint worn to steel at the two front corners",
+    "gap shows dark interior"
+   ]
+  },
+  {
+   "id": "platform-covering",
+   "shape": "Pebbled vinyl sheet 1.6 mm thick, 266 x 156 mm, corners 5 mm, cut edge visible as a small step on top of the pan. Relief 0.4 mm, irregular short ridges running mainly across.",
+   "size_mm": [
+    266,
+    156,
+    1.6
+   ],
+   "joins": "Glued to the pan, 4 mm in from its edges",
+   "photos": [
+    "g2-compact-scale-box-front",
+    "g2-compact-scale-if-7700"
+   ],
+   "material": "Structured vinyl",
+   "details": [
+    "edge lifts 1 mm over 25 mm at the rear left corner",
+    "glue line dark with dirt",
+    "flattened shiny patch in the centre"
+   ]
+  },
+  {
+   "id": "base-plate",
+   "shape": "Flat moulded tray 302 x 321 mm, 2.5 mm thick, with stiffening step 6 mm inside the rim, battery well, five screw wells and raised rings for the feet.",
+   "size_mm": [
+    302,
+    321,
+    8
+   ],
+   "joins": "Held to the body by five screws from below",
+   "photos": [
+    "g2-compact-scale-underside"
+   ],
+   "material": "Black grained plastic",
+   "details": [
+    "battery cover 72 x 44 mm with thumb arrow and ribbed grip",
+    "moulded text beside the well",
+    "serial label in a 0.3 mm sunk field"
+   ]
+  },
+  {
+   "id": "battery-door",
+   "shape": "Sliding cover 72 x 44 x 2 mm with a ribbed thumb patch 22 x 14 mm, moulded arrow and a snap tongue at one end.",
+   "size_mm": [
+    72,
+    44,
+    2
+   ],
+   "joins": "Tongue snaps under the edge of the well, 0.4 mm gap round it",
+   "photos": [
+    "g2-compact-scale-underside"
+   ],
+   "material": "Black grained plastic",
+   "details": [
+    "five grip ribs",
+    "tongue whitened by bending",
+    "one corner chipped 2 mm"
+   ]
+  },
+  {
+   "id": "feet",
+   "shape": "Four rubber discs, 38 mm across, 4 mm high, with raised outer ring 7 mm wide and sunk middle, edge rounded 1 mm.",
+   "size_mm": [
+    38,
+    38,
+    4
+   ],
+   "joins": "Pressed into rings of the base plate, 34 mm in from the corners",
+   "photos": [
+    "g2-compact-scale-underside"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "ring worn grey and smooth",
+    "sunk middle full of lint",
+    "one foot shifted 1 mm"
+   ]
+  },
+  {
+   "id": "supply-socket",
+   "shape": "Round 2.1 mm coaxial supply socket: 11 mm outside collar, 5.5 mm opening, 2.1 mm centre pin, 9 mm deep, in the rear recess.",
+   "size_mm": [
+    11,
+    11,
+    12
+   ],
+   "joins": "Nut behind the rear wall holds it",
+   "photos": [
+    "g2-compact-scale-rating-plate",
+    "g2-compact-scale-underside"
+   ],
+   "material": "LED module",
+   "details": [
+    "centre pin visible",
+    "print 9V beside it",
+    "no plug in it, the scale runs on its battery"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "base-screw",
+   "type": "self-tapping screw 3 x 10",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc, dull with black dust",
+   "size_mm": [
+    5.5,
+    5.5,
+    2
+   ],
+   "count": 5,
+   "where": "recessed wells of the base plate, four corners and one centre",
+   "photos": [
+    "g2-compact-scale-underside"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "platform-plate",
+   "travel": "1 mm down under load, lifts off",
+   "gap_mm": "1.5 to the body all round"
+  },
+  {
+   "part": "buttons",
+   "travel": "1.5 mm in, along the strip normal",
+   "gap_mm": "0.7"
+  },
+  {
+   "part": "battery-door",
+   "travel": "slides 6 mm then lifts",
+   "gap_mm": "0.4"
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "led-display",
+   "color": "red 255,40,28 with a 3 mm soft halo on the pane and a faint tint on the button edges",
+   "where": "two digits 00 with decimal point; lit in every copy that stands on a counter"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "supply-socket",
+   "standard": "2.1 mm coaxial power jack, 5.5 mm opening",
+   "depth_mm": 9
+  }
+ ],
+ "marks": [
+  {
+   "id": "brand",
+   "text": "ULTOR DIGITAL S",
+   "source": "photo g2-compact-scale-box-end, maker name replaced by ULTOR",
+   "size_mm": [
+    44,
+    13
+   ],
+   "place": "left end of the sloped strip",
+   "sits": "two lines, printed flat, grey-white, letters 5 mm, second line outlined letters",
+   "only_here": false
+  },
+  {
+   "id": "range",
+   "text": "max. 1000 g  d = 1 g",
+   "source": "photo g2-compact-scale-box-end shows a max and d line under the window; value set for a bench scale",
+   "size_mm": [
+    34,
+    2.4
+   ],
+   "place": "under the window",
+   "sits": "printed flat, half worn",
+   "only_here": false
+  },
+  {
+   "id": "button-print",
+   "text": "ON   TARE",
+   "source": "operating words of the Ohaus Brainweigh key bar, photo g2-compact-scale-window-dirty (power, tare)",
+   "size_mm": [
+    14,
+    3.5
+   ],
+   "place": "one word on each cap",
+   "sits": "printed flat, white, worn",
+   "only_here": false
+  },
+  {
+   "id": "rating",
+   "text": "ULTOR / MODEL 7701 / SERIAL NO. 12700 / 9V / MADE IN U.S.A.",
+   "source": "layout from photo g2-compact-scale-rating-plate",
+   "size_mm": [
+    42,
+    30
+   ],
+   "place": "left end of the rear recess",
+   "sits": "flat foil label 0.15 mm, two edges scuffed",
+   "only_here": false
+  },
+  {
+   "id": "battery-text",
+   "text": "CAUTION USE 9 VOLT BATTERY ONLY",
+   "source": "moulded caution text beside the well in photo g2-compact-scale-underside, wording shortened to the readable part",
+   "size_mm": [
+    48,
+    10
+   ],
+   "place": "base plate beside the battery well",
+   "sits": "moulded 0.3 mm proud",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Black grained plastic",
+   "scan": [
+    "Plastic012B",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    38,
+    38,
+    39
+   ],
+   "roughness": [
+    0.42,
+    0.66
+   ],
+   "uv": "Body as five flat islands, 8 px per mm, grain at 0.5 mm real size, front strip at 14 px per mm",
+   "wear": [
+    {
+     "what": "grey edge wear",
+     "where": "slope edge and rear corners",
+     "how": "lighter thin broken line, 1 to 2 mm"
+    },
+    {
+     "what": "dust",
+     "where": "bottom of the long groove",
+     "how": "grey-beige, denser at both ends"
+    },
+    {
+     "what": "scratches",
+     "where": "top between groove and platform",
+     "how": "fine arcs from sliding things over it"
+    },
+    {
+     "what": "greasy shine",
+     "where": "round the buttons",
+     "how": "roughness minus 0.15"
+    }
+   ]
+  },
+  {
+   "name": "Smoked window",
+   "scan": [
+    "SurfaceImperfections013",
+    "Fingerprints009"
+   ],
+   "finish": "clear",
+   "rgb": [
+    22,
+    10,
+    11
+   ],
+   "roughness": [
+    0.05,
+    0.25
+   ],
+   "uv": "One island at 20 px per mm, digits on a separate lit island",
+   "wear": [
+    {
+     "what": "hairline scratches",
+     "where": "lower half",
+     "how": "short random strokes"
+    },
+    {
+     "what": "fingerprint",
+     "where": "right third",
+     "how": "roughness only"
+    },
+    {
+     "what": "dirt line",
+     "where": "round the edge",
+     "how": "0.4 mm grey-brown line"
+    }
+   ]
+  },
+  {
+   "name": "LED module",
+   "scan": [
+    "Plastic010"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    40,
+    38,
+    38
+   ],
+   "roughness": [
+    0.3,
+    0.5
+   ],
+   "uv": "Digits at 30 px per mm with one lit map and one color map",
+   "wear": [
+    {
+     "what": "dust haze",
+     "where": "face of the board",
+     "how": "5 percent grey"
+    },
+    {
+     "what": "uneven brightness",
+     "where": "one segment",
+     "how": "18 percent dimmer than the others"
+    },
+    {
+     "what": "yellowed flux",
+     "where": "solder edge",
+     "how": "thin tan rim"
+    }
+   ]
+  },
+  {
+   "name": "Black painted steel",
+   "scan": [
+    "Metal028",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    36,
+    36,
+    36
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "uv": "Skirt as one strip, 8 px per mm",
+   "wear": [
+    {
+     "what": "bare steel",
+     "where": "front corners and top fold",
+     "how": "small sharp chips with bright metal"
+    },
+    {
+     "what": "fine rust",
+     "where": "inside the chips",
+     "how": "orange-brown dots under 1 mm"
+    },
+    {
+     "what": "rub marks",
+     "where": "skirt sides",
+     "how": "horizontal, matte"
+    }
+   ]
+  },
+  {
+   "name": "Structured vinyl",
+   "scan": [
+    "Leather035A",
+    "Rubber004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    66,
+    64,
+    61
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "uv": "Planar from above, 10 px per mm, relief scaled to 0.4 mm height",
+   "wear": [
+    {
+     "what": "polished centre",
+     "where": "ellipse 120 x 70 mm",
+     "how": "ridges flattened, roughness minus 0.2"
+    },
+    {
+     "what": "trapped powder",
+     "where": "valleys, near the edges",
+     "how": "pale grey, 30 percent"
+    },
+    {
+     "what": "cut mark",
+     "where": "front right",
+     "how": "one 40 mm knife line with a lighter lip"
+    }
+   ]
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    32,
+    32,
+    31
+   ],
+   "roughness": [
+    0.65,
+    0.9
+   ],
+   "uv": "Box islands at 6 px per mm",
+   "wear": [
+    {
+     "what": "worn grey ring",
+     "where": "contact faces",
+     "how": "lighter, smoother"
+    },
+    {
+     "what": "lint and hair",
+     "where": "sunk middles",
+     "how": "short pale threads"
+    },
+    {
+     "what": "dried crack",
+     "where": "outer edge",
+     "how": "two radial cracks 2 mm long"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "body",
+   "platform-covering",
+   "front-strip-window"
+  ],
+  "labels and print": [
+   "body",
+   "buttons",
+   "base-plate"
+  ],
+  "seams and panel gaps": [
+   "body",
+   "platform-plate",
+   "battery-door"
+  ],
+  "vents and grilles": {
+   "absent": "A battery driven scale of 2 W has no vents; none on any photo"
+  },
+  "hinges and latches": [
+   "battery-door"
+  ],
+  "feet and casters": [
+   "feet"
+  ],
+  "cables and strain relief": {
+   "absent": "Runs on its battery; no lead is plugged in, only the socket is there"
+  },
+  "welds": {
+   "absent": "Plastic shell and folded pan, no weld on the visible faces"
+  },
+  "screens and lights": [
+   "led-display",
+   "front-strip-window"
+  ],
+  "back": [
+   "body",
+   "supply-socket"
+  ],
+  "underside": [
+   "base-plate",
+   "battery-door",
+   "feet"
+  ]
+ },
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 7800,
+   "keeps": "separate buttons, window, digits, battery door, feet rings, groove"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 3000,
+   "keeps": "outline, buttons and platform with gap; small underside parts in the normal map"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 900,
+   "keeps": "slab, slope, platform, lit window"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 200,
+   "keeps": "wedge and platform block with lit digits"
+  }
+ ],
+ "steps": [
+  "Take the profile from the game mesh side view: slab 42 mm, slope 45 degrees, platform 17 mm on the rear half.",
+  "Model the shell with 2.5 mm wall, sink the long groove 3 mm with round ends, cut the platform opening with 1.5 mm gap to the pan.",
+  "Cut window and button openings in the slope, place pane, digits 5 mm behind it, and the two dished caps 2.5 mm proud.",
+  "Fold the pan with 17 mm skirt, lay the 1.6 mm covering on it with its own visible edge, lift one corner by 1 mm.",
+  "Build the rear recess with label and supply socket, then the base plate with battery door, five screws and four ringed feet.",
+  "Unwrap to one 2048 sheet: top and slope first, underside at half density; give the covering its own island at 10 px per mm.",
+  "Paint grain scans first, print second, then edge wear, scratches, groove dust, covering polish, finger grease; keep the display map separate.",
+  "Set the lit digits in red with halo on the pane, compare brightness with the bench scale beside it so both stay readable but not blinding.",
+  "Make a second variant by turning the wear masks and showing 0.0 against 12, so two copies side by side are not identical.",
+  "Reduce to the lower levels and compare outline and glow with level 0 at 1.5 m and 4 m."
+ ],
+ "proof": [
+  "Three-quarter front beside the original render: strip, red digits, two buttons, platform on the rear half",
+  "Close shot of the display beside g2-compact-scale-box-end",
+  "Top view in raking light: groove dust and pebble relief",
+  "Underside: battery door, five screws, ringed feet, label",
+  "Rear: recess with label and socket",
+  "Two copies side by side on the counter at eye height, digits lit"
+ ],
+ "reuse": [
+  "2.1 mm coaxial supply socket (also air-supply)",
+  "pan head Phillips screw 3 mm"
+ ],
+ "decisions": [
+  {
+   "question": "The real covering spans 80 percent of the top, the game platform only the rear half",
+   "chosen": "Keep the game layout with the groove in front",
+   "why": "Shape of the original leads; the covering, strip and display follow the real scale"
+  },
+  {
+   "question": "Body color",
+   "chosen": "Black, not the beige of the photographed one",
+   "why": "The original texture is near black; the maker sold dark versions, see g2-compact-scale-if-7700 platform and strip contrast"
+  },
+  {
+   "question": "A bathroom scale as the base for a small bench scale",
+   "chosen": "Used for its construction, with bench range text",
+   "why": "No black bench scale with this exact layout turned up; every part still follows a photographed one"
+  }
+ ],
+ "open": [],
+ "class": "device",
+ "limits": [
+  {
+   "feature": "display",
+   "original": "A red smear in the picture",
+   "real": "Seven segment digits behind a smoked pane",
+   "photos": [
+    "g2-compact-scale-led-lit",
+    "g2-compact-scale-box-end",
+    "g2-compact-scale-window-dirty"
+   ],
+   "build": "Two separate digits with real bars behind a flush smoked pane, lit red"
+  },
+  {
+   "feature": "buttons",
+   "original": "Two dark oblongs painted on the slope",
+   "real": "Separate caps in openings with a thin gap",
+   "photos": [
+    "g2-compact-scale-window-dirty",
+    "g2-compact-scale-box-end"
+   ],
+   "build": "Two caps 2.5 proud with a 0.7 gap and a slightly dished top"
+  },
+  {
+   "feature": "platform",
+   "original": "A flat raised block with painted noise",
+   "real": "Steel pan with a pebbled sheet laid on it",
+   "photos": [
+    "g2-compact-scale-box-front",
+    "g2-compact-scale-if-7700"
+   ],
+   "build": "Pan with rounded corners and a separate covering whose pebble relief is in the normal map"
+  },
+  {
+   "feature": "feet",
+   "original": "Flat discs with few sides",
+   "real": "Ribbed rubber feet with a sunk middle",
+   "photos": [
+    "g2-compact-scale-underside"
+   ],
+   "build": "Round feet 38 across, 28 sides near, with a ring and sunk middle"
+  },
+  {
+   "feature": "edges",
+   "original": "Sharp wedge without a joint",
+   "real": "Moulded shell with rounded edges over a separate base",
+   "photos": [
+    "g2-compact-scale-if-7700",
+    "g2-compact-scale-box-end"
+   ],
+   "build": "Edges rounded 1.5 to 6 and a real seam to the base plate"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a dark case, a bright brushed platform and red digits that read at once",
+   "kept": "The dark case and clear red digits stay the strongest marks; the covering is a step lighter than the case so that the platform reads"
+  },
+  {
+   "better": "The rebuilt version has correct grooves, feet and labels",
+   "kept": "They are kept, but the grey dust film is cut back so that the case is black again"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary desks and counters, five or more copies",
+   "mission hospital (sr2_intbamishospital)",
+   "22 copies in 3 parts of the game"
+  ]
+ },
+ "photo_sources": {
+  "g2-compact-scale-box-end": {
+   "object": "compact scale",
+   "source": "https://www.soft-electronics.com/object/soehnle_digital_s?grid=",
+   "license": "unstated, reference use only"
+  },
+  "g2-compact-scale-led-lit": {
+   "object": "compact scale",
+   "source": "https://www.ebay.com/itm/267144522242",
+   "license": "unstated, reference use only"
+  },
+  "g2-compact-scale-box-front": {
+   "object": "compact scale",
+   "source": "https://www.soft-electronics.com/object/soehnle_digital_s?grid=",
+   "license": "unstated, reference use only"
+  },
+  "g2-compact-scale-if-7700": {
+   "object": "compact scale",
+   "source": "https://ifdesign.com/en/winner-ranking/project/soehnle-personenwaage-digital-s-7700/12110",
+   "license": "unstated, reference use only"
+  },
+  "g2-compact-scale-underside": {
+   "object": "compact scale",
+   "source": "https://www.ebay.com/itm/365316235521",
+   "license": "unstated, reference use only"
+  },
+  "g2-compact-scale-black-grain": {
+   "object": "compact scale",
+   "source": "https://www.ebay.com/itm/186715632556",
+   "license": "unstated, reference use only"
+  },
+  "g2-compact-scale-window-dirty": {
+   "object": "compact scale",
+   "source": "https://www.ebay.com/itm/186715632556",
+   "license": "unstated, reference use only"
+  },
+  "g2-compact-scale-rating-plate": {
+   "object": "compact scale",
+   "source": "https://www.ebay.com/itm/186715632556",
+   "license": "unstated, reference use only"
+  }
+ }
+}

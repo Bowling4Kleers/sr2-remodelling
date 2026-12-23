@@ -1,0 +1,538 @@
+{
+ "object": "Rusty garage pipe runs with down pipes and short rail stubs",
+ "slug": "garage-pipes-and-hangers",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   50760,
+   7760,
+   54500
+  ],
+  "features": [
+   "four pipe nets, one per garage level: long level runs right below each slab, up to 50760 long, with square turns, and five to seven upright down pipes 6080 to 7680 high beside columns",
+   "all pipes 193 to 210 across, eight to twelve sided in the old mesh",
+   "rust brown metal (E05_MeRustBri tint.py RGB 101,62,50)",
+   "separate from these: 15 thin upright stubs 35 across and 200 high in a line on top of the parapet, about 1 m above the floor of a level",
+   "nothing rests on them in this area"
+  ],
+  "places": [
+   "sr2_ug_chunk158_mall_int B120, B121, B122, B415 (pipe nets, heights -9.3 to 17.7 m) and B222, B223, B224 (stubs at -1.0, 5.2 and 11.5 m)"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Steel storm drain and fire main runs of a parking garage with band couplings, clevis hangers and riser clamps",
+  "why": "level runs below the slab with risers at the columns are the usual pipes of an open garage; bends and couplings follow the photos of real old runs",
+  "sources": [
+   "Library photos g18-cp-bends, g18-cp-bigpipe, g18-cp-rustrun, g18-cp-clamp, g10-ph-ceiling, g10-ph-strut, g10-ph-bracket",
+   "Original meshes: every bend and riser place"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic pipe work; no product page was matched",
+   "note": "band couplings and clevis hangers are older than 2008 by general knowledge"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Pipe across",
+   "mm": 193,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Longest run",
+   "mm": 50760,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Down pipes (6080, 6380, 6790 and 7680 high)",
+   "mm": [
+    6080,
+    6380,
+    6790,
+    7680
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Stub (35 across, 200 high)",
+   "mm": [
+    35,
+    200
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Stub count (15 in one line)",
+   "mm": [
+    15
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Bend radius",
+   "mm": 290,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Coupling band (205 across, 90 wide)",
+   "mm": [
+    205,
+    90
+   ],
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Hanger step",
+   "mm": 3000,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-ph-ceiling",
+   "g18-cp-rustrun"
+  ],
+  "back": [
+   "g18-cp-bigpipe"
+  ],
+  "side": [
+   "g18-cp-bends",
+   "g10-ph-bracket"
+  ],
+  "top": [
+   "g10-ph-bars"
+  ],
+  "underside": [
+   "g10-ph-corridor",
+   "g10-ph-ceiling"
+  ]
+ },
+ "parts": [
+  {
+   "id": "level-runs",
+   "shape": "Truly round steel pipes 193 across in lengths of 6000, joined by band couplings, set 60 below the slab with a light fall toward the risers",
+   "size_mm": [
+    50760,
+    193,
+    193
+   ],
+   "joins": "couplings and hangers",
+   "photos": [
+    "g18-cp-bigpipe",
+    "g18-cp-rustrun"
+   ],
+   "material": "Rusty pipe steel",
+   "details": [
+    "weld seam line along the pipe",
+    "drip spots under couplings"
+   ]
+  },
+  {
+   "id": "bends",
+   "shape": "Smooth 90 degree elbows with radius 290 in place of the square mesh turns, three small weld or band joints",
+   "size_mm": [
+    390,
+    193,
+    390
+   ],
+   "joins": "bands at both ends",
+   "photos": [
+    "g18-cp-bends"
+   ],
+   "material": "Rusty pipe steel",
+   "details": [
+    "darker rust on the outer curve"
+   ]
+  },
+  {
+   "id": "risers",
+   "shape": "Upright pipes 6080 to 7680 long beside the columns with a cleanout tee 700 above each floor and a sleeve ring at the slab",
+   "size_mm": [
+    210,
+    7680,
+    240
+   ],
+   "joins": "riser clamps rest on the slab",
+   "photos": [
+    "g18-cp-painted",
+    "g18-cp-bends"
+   ],
+   "material": "Rusty pipe steel",
+   "details": [
+    "bumper scratch at 500 height",
+    "tar ring at the slab"
+   ]
+  },
+  {
+   "id": "couplings",
+   "shape": "Steel bands with rubber sleeve and two bolts, 90 wide, 6 proud of the pipe",
+   "size_mm": [
+    205,
+    90,
+    205
+   ],
+   "joins": "clamped over the pipe ends",
+   "photos": [
+    "g18-cp-clamp"
+   ],
+   "material": "Dark coupling band",
+   "details": [
+    "bolt ends rusted",
+    "rubber edge seen 2 wide"
+   ]
+  },
+  {
+   "id": "hangers",
+   "shape": "Clevis hangers: flat steel loop, yoke and threaded rod 12 with nuts to the slab, one every 3000",
+   "size_mm": [
+    230,
+    350,
+    40
+   ],
+   "joins": "anchor in the slab",
+   "photos": [
+    "g10-ph-bracket",
+    "g10-ph-ceiling",
+    "g10-ph-strut"
+   ],
+   "material": "Zinc plated steel",
+   "details": [
+    "rust at the nuts",
+    "one rod slightly bent"
+   ]
+  },
+  {
+   "id": "rail-stubs",
+   "shape": "Fifteen round tube stubs 35 across and 200 high with small round foot plates and a closed flat top, on the parapet",
+   "size_mm": [
+    35,
+    200,
+    35
+   ],
+   "joins": "two screws in the concrete",
+   "photos": [
+    "g11-pf-basecr",
+    "g11-pf-weldhole"
+   ],
+   "material": "Rusty pipe steel",
+   "details": [
+    "paint rest rings",
+    "sawn top edge rubbed bright"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "band-bolt",
+   "type": "hex bolt",
+   "head": "hex",
+   "drive": "hex 13",
+   "finish": "rusty zinc",
+   "size_mm": [
+    13,
+    6
+   ],
+   "count": 2,
+   "where": "each coupling",
+   "photos": [
+    "g18-cp-clamp"
+   ]
+  },
+  {
+   "id": "rod-nut",
+   "type": "hex nut",
+   "head": "hex",
+   "drive": "hex 19",
+   "finish": "zinc",
+   "size_mm": [
+    19,
+    10
+   ],
+   "count": 3,
+   "where": "each hanger",
+   "photos": [
+    "g10-ph-strut"
+   ]
+  },
+  {
+   "id": "foot-screw",
+   "type": "pan head screw",
+   "head": "pan",
+   "drive": "cross slot",
+   "finish": "rusty",
+   "size_mm": [
+    9,
+    3
+   ],
+   "count": 2,
+   "where": "each stub foot",
+   "photos": [
+    "g11-pf-basecr"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Rusty pipe steel",
+   "scan": [
+    "Rust003",
+    "Metal053C",
+    "PaintedMetal014"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.396,
+    0.243,
+    0.196
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "scale",
+     "where": "lower side",
+     "how": "flakes and darker plates"
+    },
+    {
+     "what": "drips",
+     "where": "below couplings",
+     "how": "red-brown tears"
+    },
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "thick grey-brown"
+    },
+    {
+     "what": "rub marks",
+     "where": "risers at 400 to 900",
+     "how": "bright steel with car paint smears"
+    }
+   ],
+   "uv": "round unwrap 512 px per m, tile starts moved for every length; second UV set for drips"
+  },
+  {
+   "name": "Dark coupling band",
+   "scan": [
+    "Metal041A",
+    "Rubber004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.18,
+    0.17,
+    0.16
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "bolts",
+     "how": "orange"
+    },
+    {
+     "what": "dust",
+     "where": "top",
+     "how": "grey"
+    },
+    {
+     "what": "grease",
+     "where": "rubber edge",
+     "how": "black shine"
+    }
+   ],
+   "uv": "one strip of the 512 px trim sheet, 1024 px per m"
+  },
+  {
+   "name": "Zinc plated steel",
+   "scan": [
+    "Metal049B",
+    "Metal041A",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.52,
+    0.51,
+    0.48
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dull bloom",
+     "where": "flat faces",
+     "how": "chalky grey film"
+    },
+    {
+     "what": "brown rust",
+     "where": "slots and edges",
+     "how": "orange-brown points"
+    },
+    {
+     "what": "driver marks",
+     "where": "slots",
+     "how": "bright burrs"
+    }
+   ],
+   "uv": "one 512 sheet for all small steel parts, 2048 px per m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Rusty pipe steel",
+   "Dark coupling band"
+  ],
+  "labels and print": {
+   "absent": "no words on the original pipes"
+  },
+  "seams and panel gaps": [
+   "couplings",
+   "level-runs"
+  ],
+  "vents and grilles": {
+   "absent": "closed pipes"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": [
+   "rail-stubs",
+   "risers"
+  ],
+  "cables and strain relief": {
+   "absent": "no wires here"
+  },
+  "welds": [
+   "bends",
+   "level-runs"
+  ],
+  "screens and lights": {
+   "absent": "no lamp on it"
+  },
+  "back": [
+   "level-runs"
+  ],
+  "underside": [
+   "hangers",
+   "couplings"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 9800,
+   "keeps": "one level net: 20 sided pipes, bands with bolts, clevis loops"
+  },
+  {
+   "triangles": 4100,
+   "keeps": "12 sided pipes, bands only"
+  },
+  {
+   "triangles": 1200,
+   "keeps": "8 sided pipes, no hangers"
+  },
+  {
+   "triangles": 260,
+   "keeps": "4 sided bars"
+  }
+ ],
+ "steps": [
+  "Trace the centre lines of all four nets from B120, B121, B122 and B415.",
+  "Sweep a round pipe along them and turn corners into elbows.",
+  "Cut into 6000 lengths and add bands, clevis hangers and riser clamps.",
+  "Set cleanout tees and slab sleeves on the risers.",
+  "Place the 45 stubs with foot plates exactly on the parapet line.",
+  "Paint drips, dust and bumper marks by height."
+ ],
+ "proof": [
+  "One level net from below beside the original.",
+  "Elbow and band close.",
+  "Riser foot with cleanout and scratches.",
+  "Hanger with rod and anchor.",
+  "Parapet line with stubs."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Free standing stubs",
+   "chosen": "kept as they are",
+   "why": "list name railing supports: a rail once rested on them, none is found within 120 mm above; the builder closes the tops and adds no rail"
+  },
+  {
+   "question": "Square pipe corners",
+   "chosen": "round elbows radius 290",
+   "why": "no real pipe turns in a sharp corner"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g10-ph-ceiling": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_sprinkler_victaulic_couplings.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-bigpipe": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Rohrleitung_am_Silbersee_III_--_2020_--_7720.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-bends": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord,_Hochofen_5_--_2026_--_1482.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bracket": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Switzerland-03650_-_Big_Wheel_keep_on_turning.._(23482589104),_pipe_clamps.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bars": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Munitions_Demilitarization_Building_(32632300925),_clamps.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-corridor": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Layout_and_installation_of_conduits_for_power_and_control_wires_for_a_power_substation_in_Queens._(49363966572).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-clamp": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Mauves-sur-Loire_Ch%C3%A2teau_de_la_Droiti%C3%A8re_Basement_pipes.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-strut": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Static_Detonation_Chamber_1200_(52730006567),_pipe_clamp.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-basecr": {
+   "object": "yard park fence",
+   "source": "https://www.simplifiedbuilding.com/projects/attaching-railing-to-a-concrete-base-or-wall",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-weldhole": {
+   "object": "yard park fence",
+   "source": "https://info.isescorp.com/blog/building-designs-and-maintainability-working-together-in-harmony",
+   "license": "unstated, reference use only"
+  }
+ }
+}

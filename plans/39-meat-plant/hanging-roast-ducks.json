@@ -1,0 +1,418 @@
+{
+ "object": "Roast ducks that hang by the neck on wire loops under the rail",
+ "slug": "hanging-roast-ducks",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   260,
+   680,
+   244
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: deadduck_fl [82 41 34] in set duck. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: deadduck_fl [82 41 34] looks like [111 54 42] on the faces that use it. Compare the finished model with these second numbers",
+   "brown red glossy roast duck with long neck, hangs head up on a wire with a ring at the lower end",
+   "same dark brown orange skin as the loose birds",
+   "long row in the hall at the rail"
+  ],
+  "places": [
+   "World position x, height, z in metres. 11 in sr2_intfamismeatplant: object 452 at -565.2, 15.3, 566.3; object 466 at -553.1, 19.6, 599.6; object 467 at -553.1, 19.2, 599.6; object 468 at -554.6, 19.6, 598.3; object 469 at -554.6, 19.2, 598.3; object 470 at -555.7, 19.6, 595.2; object 474 at -553.5, 15.3, 563.2; object 475 at -552.7, 15.3, 563.0; object 476 at -553.9, 19.6, 594.9; object 477 at -553.9, 19.2, 594.9; object 478 at -552.4, 15.3, 563.0. Two rows hang on the overhead rail; the original mesh of 35571 length holds the ducks at both ends."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Peking style roast duck on a wire hook",
+  "why": "The photos of roast ducks in shop windows show neck, hook through the neck, wing stumps, tight glossy skin and sewn belly.",
+  "sources": [
+   "row of brown roast ducks hung on hooks behind glass - https://www.flickr.com/photos/146053490@N02/37085893014/",
+   "ducks hung by neck and hook in a row, skin folds - https://www.flickr.com/photos/fifinator/40882181850/",
+   "pale and dark roast birds hanging, wings and skin folds - https://www.flickr.com/photos/weditchthemap/29545113686/",
+   "whole roast duck, dark red glossy skin, wrinkles, burnt tips - https://www.flickr.com/photos/weareneverfull/6921762342/"
+  ],
+  "period": {
+   "introduced": "by 1864",
+   "source": "https://en.wikipedia.org/wiki/Peking_duck (Wikipedia, Peking duck)",
+   "note": "Page opened and the year read there. The page names a duck restaurant established in 1864."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "row length",
+   "mm": 35571,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "row height above lowest duck",
+   "mm": 5386,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "duck across",
+   "mm": 244,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "duck height with neck",
+   "mm": 430,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "wire height",
+   "mm": 949,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "wire ring across",
+   "mm": 62,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "wire thickness",
+   "mm": 4,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "belly seam length",
+   "mm": 90,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-dk-row",
+   "g39-dk-pair"
+  ],
+  "back": [
+   "g39-dk-row",
+   "g39-dk-raw"
+  ],
+  "side": [
+   "g39-dk-pair",
+   "g39-dk-raw"
+  ],
+  "top": [
+   "g39-dk-top"
+  ],
+  "underside": {
+   "none": "no photo looks up at the lower end of a hanging duck",
+   "tried": [
+    "Flickr tag roastchicken",
+    "Flickr tags roast chicken whole",
+    "Flickr tags peking duck hanging",
+    "Flickr tag rawmeat",
+    "Flickr tags tunafish market",
+    "Flickr tags mackerel ice"
+   ],
+   "instead": "build the closed tail end with sewn cut, two leg stumps and a drip point"
+  }
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "Long tight duck body with narrow shoulder, round belly and ribs that show through the skin.",
+   "size_mm": [
+    244,
+    300,
+    200
+   ],
+   "joins": "one skin with neck and stumps",
+   "photos": [
+    "g39-dk-row",
+    "g39-dk-pair"
+   ],
+   "material": "Glossy roast skin",
+   "details": [
+    "shoulder fold",
+    "belly seam",
+    "tight shine"
+   ]
+  },
+  {
+   "id": "neck",
+   "shape": "Thin bent neck with the head end folded over the hook. Round in section, thinner to the fold, with two twist wrinkles.",
+   "size_mm": [
+    45,
+    150,
+    45
+   ],
+   "joins": "grows from the shoulder, hook pushed through",
+   "photos": [
+    "g39-dk-pair",
+    "g39-dk-top"
+   ],
+   "material": "Glossy roast skin",
+   "details": [
+    "torn skin at the hook",
+    "wrinkles"
+   ]
+  },
+  {
+   "id": "stumps",
+   "shape": "Short wing and leg stumps with pale bone tips. Each stump tapers and ends in a cut round bone 9 across.",
+   "size_mm": [
+    60,
+    70,
+    40
+   ],
+   "joins": "part of the body skin",
+   "photos": [
+    "g39-dk-raw",
+    "g39-dk-row"
+   ],
+   "material": "Glossy roast skin",
+   "details": [
+    "bone tip",
+    "burned rim"
+   ]
+  },
+  {
+   "id": "wire",
+   "shape": "Steel wire 4 thick with a round ring at the lower end and a hook at the top.",
+   "size_mm": [
+    62,
+    949,
+    24
+   ],
+   "joins": "hooked over the rail, ring through the neck hook",
+   "photos": [
+    "g39-dk-raw",
+    "g39-dk-top"
+   ],
+   "material": "Dull hanging wire",
+   "details": [
+    "slight bends",
+    "grease on the lowest 200"
+   ]
+  },
+  {
+   "id": "hook",
+   "shape": "Bent double wire hook through the neck. Two strands are twisted for 60 and open to a loop on top.",
+   "size_mm": [
+    40,
+    120,
+    30
+   ],
+   "joins": "hangs in the ring of the wire",
+   "photos": [
+    "g39-dk-raw"
+   ],
+   "material": "Dull hanging wire",
+   "details": [
+    "twisted shank",
+    "sharp tip"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "wire-hook",
+   "type": "bent wire hook",
+   "head": "round wire",
+   "drive": "none",
+   "finish": "dull steel",
+   "size_mm": [
+    4,
+    120,
+    30
+   ],
+   "count": 1,
+   "where": "each duck neck",
+   "photos": [
+    "g39-dk-raw"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "duck",
+   "travel": "can swing in reality, no motion in the original, copies turned by different angles",
+   "gap_mm": "0"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Glossy roast skin",
+   "scan": [
+    "Leather026",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.322,
+    0.161,
+    0.133
+   ],
+   "roughness": [
+    0.15,
+    0.45
+   ],
+   "wear": [
+    {
+     "what": "burned spots",
+     "where": "shoulder and stump ends",
+     "how": "black brown with soft border"
+    },
+    {
+     "what": "old grease",
+     "where": "belly and tail as running shine",
+     "how": "brown-black smooth film that catches dust, soft edge"
+    },
+    {
+     "what": "pale patches",
+     "where": "under the wings",
+     "how": "lighter orange, matt"
+    }
+   ],
+   "uv": "20 px per cm, skin colour from the game texture, two versions"
+  },
+  {
+   "name": "Dull hanging wire",
+   "scan": [
+    "Metal009",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.235,
+    0.235,
+    0.227
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "old grease",
+     "where": "lowest 200",
+     "how": "brown-black smooth film that catches dust, soft edge"
+    },
+    {
+     "what": "rust",
+     "where": "bends",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper half",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "Strip along the wire"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Glossy roast skin",
+   "Dull hanging wire"
+  ],
+  "labels and print": {
+   "absent": "plain part without any text in the original"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "body"
+  ],
+  "vents and grilles": {
+   "absent": "roast bird, no openings of that kind"
+  },
+  "hinges and latches": [
+   "hook"
+  ],
+  "feet and casters": {
+   "absent": "hangs free from the wire"
+  },
+  "cables and strain relief": [
+   "wire"
+  ],
+  "welds": {
+   "absent": "twisted wire, no weld"
+  },
+  "back": [
+   "body",
+   "neck"
+  ],
+  "underside": [
+   "body",
+   "stumps"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1500,
+   "keeps": "neck folds, stumps, round wire"
+  },
+  {
+   "triangles": 650,
+   "keeps": "body and neck, wire 4 sides"
+  },
+  {
+   "triangles": 220,
+   "keeps": "body lens and strip wire"
+  },
+  {
+   "triangles": 60,
+   "keeps": "two crossed faces"
+  }
+ ],
+ "steps": [
+  "Sculpt one duck in the original width with neck and stumps",
+  "Build wire with ring and hook with real thickness",
+  "Bake skin wrinkles and seam, paint shine and burned spots",
+  "Make a second version with another bend of neck and other spots",
+  "Hang the ducks at the points of both original rows",
+  "Check that ring, hook and rail touch and do not float"
+ ],
+ "proof": [
+  "One duck front, side and back",
+  "Row beside the original",
+  "Neck with hook and ring close",
+  "Tail end from below",
+  "Rail contact of the wire",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Do the ducks move?",
+   "chosen": "No, they hang still",
+   "why": "The original mesh has no bone or animation."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-dk-row": {
+   "object": "hanging roast ducks",
+   "source": "https://www.flickr.com/photos/146053490@N02/37085893014/",
+   "license": "unstated, reference use only"
+  },
+  "g39-dk-pair": {
+   "object": "hanging roast ducks",
+   "source": "https://www.flickr.com/photos/weditchthemap/29545113686/",
+   "license": "unstated, reference use only"
+  },
+  "g39-dk-raw": {
+   "object": "hanging roast ducks",
+   "source": "https://www.flickr.com/photos/fifinator/40882181850/",
+   "license": "unstated, reference use only"
+  },
+  "g39-dk-top": {
+   "object": "hanging roast ducks",
+   "source": "https://www.flickr.com/photos/weareneverfull/6921762342/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

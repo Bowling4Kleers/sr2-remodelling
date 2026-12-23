@@ -1,0 +1,573 @@
+{
+ "object": "Two step wood stage of the press room",
+ "slug": "press-room-stage",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   5147,
+   519,
+   8608
+  ],
+  "features": [
+   "low platform against the back wall, two steps high",
+   "plank top laid at 45 degrees, framed by a red-brown border 640 wide on the three free sides",
+   "each step has a thin dark steel edge and a tan painted front",
+   "border also on the lower step tread",
+   "game colors, 0 to 255 on screen: genIntWall01: seen on the faces 130,103,75 (bb-simplediffusedecal_s, tint.py leaves this tint out) | genIntWall01: seen on the faces 102,46,17 (bb-simplediffusedecal_s, tint.py leaves this tint out) | genIntWall01: seen on the faces 111,95,78 (bb-simplediffusedecal_s, tint.py leaves this tint out) | TT_Metal02D_me: tint.py 48,48,48"
+  ],
+  "places": [
+   "sr2_intsrmispolice01 object A591, x -694.1 to -688.9, z 382.6 to 391.2, foot y -2.73, top -2.21"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Built-in speaking platform of plywood on timber joists with metal nosings, American assembly room of the 1950s to 1990s",
+  "why": "platforms of this height in public meeting rooms are joist boxes with a wood floor and a metal nosing; the original shows exactly wood top, painted riser and dark edge",
+  "sources": [
+   "https://www.loc.gov/item/ca4333/ - HABS CA-2923 Parker Center, auditorium plan with stage (seen)",
+   "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca4300/ca4333/data/ca4333data.pdf (read)"
+  ],
+  "period": {
+   "introduced": "1955",
+   "source": "HABS CA-2923, written data pages, Library of Congress: Parker Center, Los Angeles police headquarters, built 1952 to 1955 (read there)",
+   "note": "lobby with terrazzo floor and marble walls, wood wall boards, mineral tile ceilings, glass partitions over wood panels, metal framed glass doors: all long before 2008"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole platform (5147 x 519 x 8608)",
+   "mm": [
+    5147,
+    519,
+    8608
+   ],
+   "from": "original A591"
+  },
+  {
+   "what": "Upper step height",
+   "mm": 215,
+   "from": "original A591, from the side picture: two equal risers above the floor line"
+  },
+  {
+   "what": "Lower step tread",
+   "mm": 330,
+   "from": "original A591, estimated from the top picture"
+  },
+  {
+   "what": "Border width",
+   "mm": 640,
+   "from": "original A591 top picture, estimated"
+  },
+  {
+   "what": "Nosing height",
+   "mm": 45,
+   "from": "original A591 side picture, estimated"
+  },
+  {
+   "what": "Board width",
+   "mm": 143,
+   "from": "original texture strip G21_wood, 14 boards on 2 m"
+  }
+ ],
+ "views": {
+  "front": [
+   "g27-news-usda",
+   "g27-pf-anchor"
+  ],
+  "back": [
+   "g27-set-sofa",
+   "g36-ct-boone"
+  ],
+  "side": [
+   "g27-pf-anchor",
+   "g36-ct-dojjury"
+  ],
+  "top": [
+   "g30-oed-plank",
+   "g30-floor-oldpine",
+   "g27-pf-anchor"
+  ],
+  "underside": {
+   "none": "the platform is a closed box standing on the floor against a wall, nobody can see below it",
+   "tried": [
+    "LoC search \"auditorium stage platform joists\"",
+    "group 25 and 27 stage photos in the library"
+   ],
+   "instead": "joists 45 by 140 every 400 are not modelled; the mesh is open below and ends 20 under the carpet"
+  }
+ },
+ "parts": [
+  {
+   "id": "top-boards",
+   "shape": "Field of oak boards 143 wide and 20 thick laid at 45 degrees to the wall, 2 joints, cut clean against the border",
+   "size_mm": [
+    4400,
+    20,
+    7300
+   ],
+   "joins": "nailed to the joists, butt against the border with a 2 gap",
+   "photos": [
+    "g30-floor-oldpine",
+    "g30-oed-plank"
+   ],
+   "material": "Pale oak boards",
+   "details": [
+    "dull lane from the step to the speaker desk",
+    "scratches from the desk feet",
+    "tape rests in a cross"
+   ]
+  },
+  {
+   "id": "border",
+   "shape": "Red-brown boards 640 wide in two planks round the three free sides, mitred at the corners",
+   "size_mm": [
+    8608,
+    20,
+    640
+   ],
+   "joins": "nailed to the outer joists, edge covered by the nosing",
+   "photos": [
+    "g36-tb-corner",
+    "g4-woodscuff"
+   ],
+   "material": "Red-brown wood trim",
+   "details": [
+    "mitre open by 1",
+    "heel dents",
+    "paler worn front 200"
+   ]
+  },
+  {
+   "id": "nosings",
+   "shape": "Dark steel angle 45 high and 40 deep with rounded front edge radius 4 along both steps, mitred corners",
+   "size_mm": [
+    8608,
+    45,
+    40
+   ],
+   "joins": "screwed down through the top leg every 300",
+   "photos": [
+    "g25-po-carpetedge",
+    "g27-pf-anchor"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "front edge polished to bare steel in the middle",
+    "two raised screw heads",
+    "joint in the long side"
+   ]
+  },
+  {
+   "id": "risers",
+   "shape": "Painted flat board fronts 170 high and 16 thick, set back 15 below the nosing so that a shadow line stays, butted at the corners",
+   "size_mm": [
+    8570,
+    170,
+    16
+   ],
+   "joins": "nailed to the joists, foot on the carpet",
+   "photos": [
+    "g27-news-usda",
+    "g4-boxbuild"
+   ],
+   "material": "Tan riser paint",
+   "details": [
+    "black shoe strokes along the whole length",
+    "cracked paint at the corner"
+   ]
+  },
+  {
+   "id": "lower-tread",
+   "shape": "Tread 330 deep of the same red-brown wood on three sides, 20 thick",
+   "size_mm": [
+    8608,
+    20,
+    330
+   ],
+   "joins": "nailed to the lower joist box, meets the upper riser",
+   "photos": [
+    "g36-ct-dojjury",
+    "g4-wooddooredge"
+   ],
+   "material": "Red-brown wood trim",
+   "details": [
+    "worn hollow of 2 in the middle",
+    "dust line against the riser"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "nosing-screw",
+   "type": "countersunk wood screw",
+   "head": "flat",
+   "drive": "slotted",
+   "finish": "black worn to steel",
+   "size_mm": [
+    8,
+    1
+   ],
+   "count": 96,
+   "where": "top leg of both nosings every 300",
+   "photos": [
+    "g4-foodhinge"
+   ]
+  },
+  {
+   "id": "board-nail",
+   "type": "flooring nail, set and filled",
+   "head": "flat",
+   "drive": "none",
+   "finish": "dark filler",
+   "size_mm": [
+    4,
+    0
+   ],
+   "count": 180,
+   "where": "two per board end",
+   "photos": [
+    "g30-floor-oldpine"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Pale oak boards",
+   "scan": [
+    "Planks021",
+    "wood_floor_worn",
+    "Wood026",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    130,
+    103,
+    75
+   ],
+   "roughness": [
+    0.4,
+    0.78
+   ],
+   "wear": [
+    {
+     "what": "colour change",
+     "where": "board to board",
+     "how": "about five tones from honey to grey-brown, as in the original strip G21_wood"
+    },
+    {
+     "what": "walk path or water edge",
+     "where": "middle of the surface or along the wall",
+     "how": "grey dull lane, or a brown ring where water stood"
+    },
+    {
+     "what": "open joints",
+     "where": "between boards",
+     "how": "1 to 3 wide, filled with black dirt"
+    },
+    {
+     "what": "nail and filler dots",
+     "where": "two at each bearing",
+     "how": "dark round dots 4 across, some sunk 0.5"
+    },
+    {
+     "what": "tape rests",
+     "where": "speaker place",
+     "how": "two grey glue crosses 150 wide"
+    }
+   ],
+   "uv": "1024 px per m; one sheet of 14 different boards 2 by 2 m, each room starts at another board; second UV set for the path"
+  },
+  {
+   "name": "Red-brown wood trim",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    102,
+    46,
+    17
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed varnish",
+     "where": "hand height and every outer edge",
+     "how": "paler orange-brown wood, dull, 5 to 30 wide"
+    },
+    {
+     "what": "dents and shoe marks",
+     "where": "lowest 200",
+     "how": "black rubber strokes and small pressed dents with bright rims"
+    },
+    {
+     "what": "dust line",
+     "where": "upper ledges and against the wall",
+     "how": "grey film with finger wipes"
+    },
+    {
+     "what": "open joints",
+     "where": "mitres and butt joints",
+     "how": "dark gap 0.5 to 1.5, varnish chipped beside it"
+    }
+   ],
+   "uv": "grain runs with the length of each strip; trim sheet 1024 px per m, every length starts at another place of the sheet"
+  },
+  {
+   "name": "Black painted steel frame",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    48,
+    48,
+    48
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners from 300 to 1700",
+     "how": "dark grey steel shows as a line 1 to 3 wide"
+    },
+    {
+     "what": "cleaner film",
+     "where": "beside the glass",
+     "how": "pale dried run marks and wipe arcs"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and at door posts",
+     "how": "bare spots 3 to 15, a few with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces of level bars",
+     "how": "grey film, thick where no hand reaches"
+    },
+    {
+     "what": "polished nosing",
+     "where": "front edge in the middle 2 m",
+     "how": "bright bare steel with fine scratches"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m along the bar, each bar offset; edge wear from a curvature mask in the second UV set"
+  },
+  {
+   "name": "Tan riser paint",
+   "scan": [
+    "PaintedPlaster016",
+    "painted_plaster_wall",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    111,
+    95,
+    78
+   ],
+   "roughness": [
+    0.6,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "edge dirt",
+     "where": "inner corners, wall foot and wall head",
+     "how": "soft brown-grey gradient 150 to 400 wide, as the grime sheet genIntWall01 of the original draws it"
+    },
+    {
+     "what": "shoulder and hand grease",
+     "where": "900 to 1500 above the floor beside doors, switches and outer corners",
+     "how": "darker, smoother clouds with a faint sheen"
+    },
+    {
+     "what": "chair and trolley scrapes",
+     "where": "250 to 950 above the floor",
+     "how": "level grey strokes 60 to 500 long, a few cut through to white filler"
+    },
+    {
+     "what": "hairline cracks",
+     "where": "from upper corners of openings",
+     "how": "0.2 to 0.6 wide, two or three branches, dirt in the line"
+    }
+   ],
+   "uv": "level world mapping, 512 px per m on a 4 by 4 m sheet, own offset for every wall; second UV set at 128 px per m for dirt placed by hand"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Pale oak boards",
+   "Red-brown wood trim",
+   "Black painted steel frame"
+  ],
+  "labels and print": {
+   "absent": "no words on the platform"
+  },
+  "seams and panel gaps": [
+   "top-boards",
+   "border",
+   "nosings"
+  ],
+  "vents and grilles": {
+   "absent": "closed box without vents"
+  },
+  "hinges and latches": {
+   "absent": "no hatch in the original"
+  },
+  "feet and casters": [
+   "risers"
+  ],
+  "cables and strain relief": {
+   "absent": "cables are laid by the press devices, not by the stage"
+  },
+  "welds": {
+   "absent": "nosings are screwed"
+  },
+  "screens and lights": {
+   "absent": "no lamp in it"
+  },
+  "back": [
+   "border"
+  ],
+  "underside": [
+   "nosings"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1250,
+   "keeps": "mitred border, nosings with radius, screws, single boards near the front"
+  },
+  {
+   "triangles": 520,
+   "keeps": "nosing as box, boards as texture"
+  },
+  {
+   "triangles": 180,
+   "keeps": "two stacked boxes with bevelled front edge"
+  },
+  {
+   "triangles": 60,
+   "keeps": "two plain boxes with one texture"
+  }
+ ],
+ "steps": [
+  "Take the two outlines of the steps from the original and build two flat boxes open below.",
+  "Lay the diagonal board field and cut it to the inner line of the border.",
+  "Add border planks with mitres and the lower tread on three sides.",
+  "Sweep the steel nosing along both step edges with mitred corners and screws every 300.",
+  "Set risers 15 back so the nosing throws a shadow line.",
+  "Paint lanes, dents, tape rests and polished nosing middle in the second UV set."
+ ],
+ "proof": [
+  "Three quarter view from the seats, same angle as the original picture.",
+  "Corner of both steps close: nosing, riser, border mitre.",
+  "Top from above: diagonal boards run the same way as the original.",
+  "Worn middle of the front step at 1 m.",
+  "Joint to the back wall with foot strip and carpet."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Is the top carpet or wood?",
+   "chosen": "wood boards with a red-brown border",
+   "why": "the texture is the board strip G21_wood with a wood border; the first note that called it carpet was wrong"
+  }
+ ],
+ "open": [],
+ "repeats": "one copy",
+ "max_distance_to_old_surface_mm": 5,
+ "openings": [],
+ "photo_sources": {
+  "g27-news-usda": {
+   "object": "news set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:20110523-FSA-RBN-0513_-_Flickr_-_USDAgov.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g27-pf-anchor": {
+   "object": "news desk platform",
+   "source": "https://cdn.shopify.com/s/files/1/0272/6992/2952/files/anchor-desk.pdf (page 5)",
+   "license": "unstated, reference use only"
+  },
+  "g27-set-sofa": {
+   "object": "news desk",
+   "source": "https://commons.wikimedia.org/wiki/File:D%C3%A9cor.png",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-boone": {
+   "object": "courtroom",
+   "source": "https://commons.wikimedia.org/wiki/File:Boone_County_Courthouse_courtroom_front.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-dojjury": {
+   "object": "courtroom",
+   "source": "https://www.justice.gov/usao/justice-101/courtroom-image-gallery",
+   "license": "unstated, reference use only"
+  },
+  "g30-oed-plank": {
+   "object": "administrative office shell",
+   "source": "https://urbex.nl/amtsgerichtsgefangnis-oederan",
+   "license": "unstated, reference use only"
+  },
+  "g30-floor-oldpine": {
+   "object": "administrative office shell",
+   "source": "https://inspectapedia.com/interiors/Age_of_Flooring.php",
+   "license": "unstated, reference use only"
+  },
+  "g36-tb-corner": {
+   "object": "ribbed wood",
+   "source": "https://andorwillow.com/products/super-flexible-ribbed-wood-panels",
+   "license": "unstated, reference use only"
+  },
+  "g4-woodscuff": {
+   "object": "isolation door",
+   "source": "https://taraloubadger.com/2019/08/04/repairing-scratches-on-wood/",
+   "license": "unstated, reference use only"
+  },
+  "g25-po-carpetedge": {
+   "object": "dance pole stage",
+   "source": "https://www.1stdibs.com/furniture/rugs-carpets/moroccan-rugs/shag-rug-50-x-70/id-f_41348752",
+   "license": "unstated, reference use only"
+  },
+  "g4-boxbuild": {
+   "object": "transverse beam",
+   "source": "https://shellysavonlea.net/how-to-create-box-beam-ceiling/",
+   "license": "unstated, reference use only"
+  },
+  "g4-wooddooredge": {
+   "object": "isolation door",
+   "source": "https://www.refinishingtouch.co.uk/repairs/door-repairs/",
+   "license": "unstated, reference use only"
+  },
+  "g4-foodhinge": {
+   "object": "metal door",
+   "source": "https://www.tmhardware.com/Hager-Architectural-Full-Surface-Hvy-Wt-Prison-Pass-Through-Hinge-with-Stop.html",
+   "license": "unstated, reference use only"
+  }
+ }
+}

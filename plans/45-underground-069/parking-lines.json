@@ -1,0 +1,409 @@
+{
+ "object": "Worn white parking marks on the cave garage floor",
+ "slug": "parking-lines",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   3869,
+   29,
+   6935
+  ],
+  "features": [
+   "ladder shaped mark 3869 x 6935 with two long lines and seven cross lines, bent a little",
+   "line width about 160 to 200",
+   "broken corners and gaps",
+   "grey white 73,73,73 average with much alpha, layered reading 0,0,0 is wrong because the mark is mostly clear"
+  ],
+  "places": [
+   "Parking corner in the west of the great hall. 3 in sr2_ug_chunk069_cv (object at x, height, z in metres): 3054 at -1129.0, -37.8, 760.8; 3055 at -1131.7, -37.8, 751.1; 3067 at -1130.4, -37.8, 755.7"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Brush painted road marking on rough concrete, two coats, driven over",
+  "why": "road mark photos show brush strip edges, cracks, stones showing through and missing pieces",
+  "sources": [
+   "Photos listed below, each opened and looked at",
+   "g29-mk-stall: painted parking mark on black asphalt - https://commons.wikimedia.org/wiki/File:2008-07-30_Misoriented_manhole_cover_in_a_handicapped_parking_space_at_UNC.jpg",
+   "g29-mk-worn: worn white line close up, bare stones in the paint, yellow paint edge - https://commons.wikimedia.org/wiki/File:2008_05_29_-_Bowie_-_MD564_over_CSX_-_Pavement_marking.JPG",
+   "g29-mk-crack: white line paint split by an asphalt crack, cracked thick paint - https://commons.wikimedia.org/wiki/File:(20250222)_Germany_09.jpg",
+   "g29-mk-twenty: thick yellow number with wear, edges of the brush strips - https://commons.wikimedia.org/wiki/File:20_(pavement_marking).jpg",
+   "g29-as-block: block cracks in old grey asphalt - https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (page 13)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic painted parking mark; no product page was matched",
+   "note": "brushed or rolled road paint; the form has stayed the same for decades because it is joined by hand from ordinary stock material"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole mark (3869 x 29 x 6935)",
+   "mm": [
+    3869,
+    29,
+    6935
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Line width",
+   "mm": 180,
+   "from": "read from the original picture"
+  },
+  {
+   "what": "Cross line spacing",
+   "mm": 1080,
+   "from": "read from the original picture"
+  },
+  {
+   "what": "Side margin outside the lines",
+   "mm": 120,
+   "from": "read from the original picture"
+  },
+  {
+   "what": "Paint thickness",
+   "mm": 1,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Gap at broken corners (200 to 350)",
+   "mm": [
+    200,
+    350
+   ],
+   "from": "read from the original picture"
+  }
+ ],
+ "views": {
+  "front": [
+   "g29-mk-stall",
+   "g29-mk-worn"
+  ],
+  "back": {
+   "none": "No photo of this face was found in the pictures that were looked through",
+   "tried": [
+    "picture lists of all groups for road marks"
+   ],
+   "instead": "paint has no back, the floor below belongs to concrete-walks-and-stairs and the cave floor"
+  },
+  "side": [
+   "g29-mk-crack"
+  ],
+  "top": [
+   "g29-mk-worn",
+   "g29-mk-twenty"
+  ],
+  "underside": {
+   "none": "No photo of this face was found in the pictures that were looked through",
+   "tried": [
+    "picture lists of all groups for road marks"
+   ],
+   "instead": "no underside is made; the mark lies 1 above the floor and follows its bumps"
+  }
+ },
+ "parts": [
+  {
+   "id": "long-lines",
+   "shape": "Two long lines 180 wide with soft brush edges, slightly bent, broken in three places",
+   "size_mm": [
+    180,
+    1,
+    6900
+   ],
+   "joins": "lie on the floor, follow its bumps",
+   "photos": [
+    "g29-mk-stall",
+    "g29-mk-worn"
+   ],
+   "material": "Worn white road paint",
+   "details": [
+    "stones show through"
+   ]
+  },
+  {
+   "id": "cross-lines",
+   "shape": "Seven cross lines set at a slant of 8 degrees, one nearly gone",
+   "size_mm": [
+    3300,
+    1,
+    170
+   ],
+   "joins": "meet the long lines with overlap",
+   "photos": [
+    "g29-mk-stall"
+   ],
+   "material": "Worn white road paint",
+   "details": [
+    "tyre rub, black"
+   ]
+  },
+  {
+   "id": "overlap-corners",
+   "shape": "Double paint where lines cross, thicker and whiter with a small ridge",
+   "size_mm": [
+    190,
+    2,
+    190
+   ],
+   "joins": "one coat over the other",
+   "photos": [
+    "g29-mk-twenty"
+   ],
+   "material": "Worn white road paint",
+   "details": [
+    "chipped corner pieces"
+   ]
+  },
+  {
+   "id": "cracks",
+   "shape": "Thin floor cracks 2 to 4 wide that split the paint, broken paint edges lifted by 1",
+   "size_mm": [
+    2400,
+    1,
+    4
+   ],
+   "joins": "follow the floor cracks",
+   "photos": [
+    "g29-mk-crack"
+   ],
+   "material": "Worn white road paint",
+   "details": [
+    "dirt line"
+   ]
+  },
+  {
+   "id": "stains",
+   "shape": "Flat oil drops 20 to 200 wide and two curved tyre marks over the paint in the stall middle",
+   "size_mm": [
+    700,
+    1,
+    500
+   ],
+   "joins": "above the paint layer",
+   "photos": [
+    "g29-as-block"
+   ],
+   "material": "Oil stain layer",
+   "details": [
+    "soft edge"
+   ]
+  },
+  {
+   "id": "floor-contact",
+   "shape": "Back of the mark: decal mesh 1 above the floor that copies its bumps",
+   "size_mm": [
+    3869,
+    1,
+    6935
+   ],
+   "joins": "floor of the parking corner",
+   "photos": [
+    "g29-mk-worn"
+   ],
+   "material": "Worn white road paint",
+   "details": [
+    "no floating edge"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Worn white road paint",
+   "scan": [
+    "Smear005",
+    "Concrete048",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.588,
+    0.584,
+    0.565
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    },
+    {
+     "what": "worn through",
+     "where": "wheel lanes",
+     "how": "floor shows in dots, 50 to 80 percent gone"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Oil stain layer",
+   "scan": [
+    "Smear005",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.133,
+    0.122,
+    0.11
+   ],
+   "roughness": [
+    0.25,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "drops",
+     "where": "stall middle",
+     "how": "round dark dots"
+    },
+    {
+     "what": "spread",
+     "where": "round big drops",
+     "how": "brown halo"
+    },
+    {
+     "what": "dust",
+     "where": "old stains",
+     "how": "matt grey film"
+    }
+   ],
+   "uv": "decal atlas 1024 px, 512 px per m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Worn white road paint",
+   "Oil stain layer"
+  ],
+  "labels and print": [
+   "long-lines"
+  ],
+  "seams and panel gaps": [
+   "overlap-corners"
+  ],
+  "vents and grilles": {
+   "absent": "no openings for air"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": {
+   "absent": "it has no feet or casters of its own, it lies, hangs or is fixed"
+  },
+  "cables and strain relief": {
+   "absent": "no electricity in it"
+  },
+  "welds": {
+   "absent": "no welded joint"
+  },
+  "screens and lights": {
+   "absent": "gives no light"
+  },
+  "back": [
+   "floor-contact"
+  ],
+  "underside": [
+   "floor-contact"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 300,
+   "keeps": "follows floor bumps"
+  },
+  {
+   "triangles": 100,
+   "keeps": "coarser grid"
+  },
+  {
+   "triangles": 20,
+   "keeps": "flat card, same outline"
+  },
+  {
+   "triangles": 4,
+   "keeps": "flat card, half picture"
+  }
+ ],
+ "steps": [
+  "Redraw the ladder mark sharp from the game picture.",
+  "Add brush edges, overlaps, chips and the worn wheel lanes.",
+  "Project it on the new cave floor and add oil stains.",
+  "Bevel every outer edge that a player can see from 1 m, unwrap by material and bake the fine shapes into the lower detail levels.",
+  "Paint the wear listed with each material from its cause: ceiling drips, hands, feet and damp ground; no even noise.",
+  "Place all copies from the original positions and give each its own turn of wear and drips."
+ ],
+ "proof": [
+  "Top view beside the original.",
+  "Low view: no gap to the floor.",
+  "Close-up from 0.5 m at the joints and fasteners: every part touches or is held by the part named in the plan.",
+  "Back and underside pictures show finished faces without holes or missing sides.",
+  "Same camera and light as the original picture: outline, colour and proportions agree side by side."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "How bright is the paint?",
+   "chosen": "grey white 150,149,144 where it is left",
+   "why": "the texture average with clear parts is 73; the solid paint in the picture is brighter"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g29-mk-stall": {
+   "object": "painted ground markings",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-07-30_Misoriented_manhole_cover_in_a_handicapped_parking_space_at_UNC.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-mk-worn": {
+   "object": "painted ground markings",
+   "source": "https://commons.wikimedia.org/wiki/File:2008_05_29_-_Bowie_-_MD564_over_CSX_-_Pavement_marking.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g29-mk-crack": {
+   "object": "painted ground markings",
+   "source": "https://commons.wikimedia.org/wiki/File:(20250222)_Germany_09.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-mk-twenty": {
+   "object": "painted ground markings",
+   "source": "https://commons.wikimedia.org/wiki/File:20_(pavement_marking).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-as-block": {
+   "object": "asphalt road",
+   "source": "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (page 13)",
+   "license": "unstated, reference use only"
+  }
+ }
+}

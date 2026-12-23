@@ -1,0 +1,773 @@
+{
+ "object": "roof cooling boxes, two kinds: zinc box on a stand and white double box on a slab (named roof hatch in the list)",
+ "frame": "Each kind has its own origin on the roof at the middle of its base, Z up, recessed panel facing plus X.",
+ "covers": "Kind Z (ComRoofZ): 41, 431 and the shorter 257 of sr2_chunk151, about 11 pieces on the cell roof. Kind Y (ComRoofY): 432, 109 and about 8 pieces. Build both kinds from this plan; 257 is kind Z with its own sizes.",
+ "original": {
+  "size_mm": [
+   2810,
+   1928,
+   2147
+  ],
+  "features": [
+   "kind Z: blotchy zinc box with one large recessed panel, low lid on the roof, small side hood with sloped bottom",
+   "kind Z: stands on four stacked block feet joined by two rail frames",
+   "kind Y: a higher and a lower white box side by side, each with recessed panel, roof lid and small side box",
+   "kind Y: stepped dark grey slab below both boxes"
+  ],
+  "places": [
+   "cell block roof in sr2_chunk140",
+   "roofs in sr2_chunk151"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet",
+   "game mesh: recessed panels are blank, no way for air to enter, lids and hoods are plain boxes"
+  ],
+  "keep": [
+   "outer sizes, lid and hood places, zinc and white colors, stacked feet and slab"
+  ]
+ },
+ "counterpart": {
+  "period": {
+   "introduced": "before 1970",
+   "source": "Kind Z: photo g17-ev-eilat, dated 1960 to 1970 on its page, shows this louvered cooler box; commercial makers by 1936 per Pima County Library, https://www.library.pima.gov/content/evaporative-coolers/. Kind Y: roof top unit patent AU525841B2, priority 1977, https://patents.google.com/patent/AU525841B2/en",
+   "note": "Sure for both types. The photo g17-ev-co is from 2010 and shows the same louver panel box; its model year was not found, so the 1960s photo leads for the frame shape."
+  },
+  "variant": "Kind Z: large evaporative roof cooler with louvered pad panel on a stand. Kind Y: pair of packaged rooftop units on one slab",
+  "why": "Neither object opens or leads down: both are closed sheet boxes with a framed panel, lid and hood. Photographed evaporative coolers have exactly one framed louver panel per side, and packaged roof units match the white boxes with hood.",
+  "sources": [
+   "Commons photos g17-ev-co, g17-ev-eilat",
+   "Commons photo g17-ah-pack",
+   "Openverse photo g17-ah-fl1",
+   "Library photo g10-uc-under"
+  ]
+ },
+ "dimensions": [
+  {
+   "what": "kind Z whole with hood",
+   "mm": [
+    2810,
+    1928,
+    2147
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "kind Z rail frame, two pieces",
+   "mm": [
+    2278,
+    1841,
+    112
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "kind Z foot",
+   "mm": [
+    235,
+    235,
+    648
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "short kind Z (257): body",
+   "mm": [
+    2475,
+    1698,
+    1298
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "short kind Z: frame and foot",
+   "mm": [
+    [
+     2006,
+     1621,
+     98
+    ],
+    [
+     207,
+     207,
+     549
+    ]
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "kind Y high box",
+   "mm": [
+    2250,
+    1930,
+    1686
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "kind Y low box",
+   "mm": [
+    2005,
+    1747,
+    1199
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "kind Y slab",
+   "mm": [
+    4421,
+    2410,
+    261
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "louver blade pitch and depth",
+   "mm": [
+    38,
+    25
+   ],
+   "from": "estimate from g17-ev-co"
+  },
+  {
+   "what": "panel frame width",
+   "mm": 70,
+   "from": "estimate from g17-ev-eilat"
+  },
+  {
+   "what": "sheet joint",
+   "mm": 4,
+   "from": "estimate from g17-ah-pack"
+  }
+ ],
+ "views": {
+  "front": [
+   "g17-ev-eilat",
+   "g17-ah-pack"
+  ],
+  "back": [
+   "g17-ah-fl1"
+  ],
+  "side": [
+   "g17-ev-co",
+   "g17-ev-eilat"
+  ],
+  "top": [
+   "g17-ah-pack",
+   "g17-ah-fl1"
+  ],
+  "underside": [
+   "g17-ev-co"
+  ]
+ },
+ "parts": [
+  {
+   "id": "H1-z-body",
+   "count": 1,
+   "shape": "Kind Z cabinet of folded zinc sheet with rounded corner folds of 20, roof sheet turned down 40, bottom pan 180 deep.",
+   "size_mm": [
+    2380,
+    1928,
+    1500
+   ],
+   "joins": "pan screwed on the upper rail frame",
+   "photos": [
+    "g17-ev-co",
+    "g17-ev-eilat"
+   ],
+   "material": "Blotchy zinc sheet",
+   "details": [
+    "corner posts",
+    "vertical seam in the back",
+    "drain plug 30 in the pan",
+    "overflow stain",
+    "roof lid 60 high with four screws"
+   ]
+  },
+  {
+   "id": "H2-z-panel",
+   "count": 1,
+   "shape": "Recessed louver panel in kind Z: frame 70 wide around four columns of pressed louvers, set 45 back as the original recess.",
+   "size_mm": [
+    45,
+    1700,
+    1300
+   ],
+   "joins": "hangs in lower channel, two clips above",
+   "photos": [
+    "g17-ev-co",
+    "g17-ev-eilat"
+   ],
+   "material": "Blotchy zinc sheet",
+   "details": [
+    "four columns of about 30 slots",
+    "pad fibre visible in the slots",
+    "lime crust at the lower edge",
+    "one bent blade"
+   ]
+  },
+  {
+   "id": "H3-z-hood",
+   "count": 1,
+   "shape": "Small square side hood of folded sheet with closed cheeks and a sloped lower edge, open below.",
+   "size_mm": [
+    430,
+    680,
+    900
+   ],
+   "joins": "flange with screws on the cabinet side",
+   "photos": [
+    "g17-ah-pack"
+   ],
+   "material": "Blotchy zinc sheet",
+   "details": [
+    "bird mesh from below",
+    "drip fold",
+    "soot and lime stain on the cabinet underneath"
+   ]
+  },
+  {
+   "id": "H4-z-stand",
+   "count": 1,
+   "shape": "Stand: two rectangular rail frames of 112 high angle steel, one above the other with a gap, running into the feet.",
+   "size_mm": [
+    2278,
+    1841,
+    420
+   ],
+   "joins": "bolted into the block feet",
+   "photos": [
+    "g17-gr-frame",
+    "g10-ph-channel"
+   ],
+   "material": "Zinc coated stand steel",
+   "details": [
+    "angle profile open below",
+    "bolt at each end",
+    "rust at cut ends"
+   ]
+  },
+  {
+   "id": "H5-z-foot",
+   "count": 4,
+   "shape": "Foot of stacked square blocks: three blocks 235 wide with 12 deep joints and one wider base block on a rubber pad.",
+   "size_mm": [
+    235,
+    235,
+    648
+   ],
+   "joins": "rails end in the joints, pad on the roof",
+   "photos": [
+    "g11-pf-basecr",
+    "g17-ah-fl1"
+   ],
+   "material": "Weathered block concrete",
+   "details": [
+    "chipped corners",
+    "joint shadow",
+    "moss in the lower joint",
+    "rubber pad 20 high"
+   ]
+  },
+  {
+   "id": "H6-y-high",
+   "count": 1,
+   "shape": "High white cabinet with corner posts, base rail, folded roof and recessed panel divided in one louver field and one service door.",
+   "size_mm": [
+    2250,
+    1930,
+    1686
+   ],
+   "joins": "base rail screwed on slab H8",
+   "photos": [
+    "g17-ah-pack",
+    "g17-ah-fl1"
+   ],
+   "material": "White painted unit sheet",
+   "details": [
+    "door with two latches",
+    "louver field with 40 deep blades",
+    "roof lid 60 high on gasket",
+    "side box 350 deep with hood slope",
+    "screws every 250"
+   ]
+  },
+  {
+   "id": "H7-y-low",
+   "count": 1,
+   "shape": "Low white cabinet with the same construction, its lid and side box smaller, joined to the high one by a cover strip.",
+   "size_mm": [
+    2005,
+    1747,
+    1199
+   ],
+   "joins": "base rail on slab, strip to H6",
+   "photos": [
+    "g17-ah-pack",
+    "g17-ah-fl1"
+   ],
+   "material": "White painted unit sheet",
+   "details": [
+    "coil field behind guard wires in the recess",
+    "roof lid",
+    "short pipe loop between both cabinets"
+   ]
+  },
+  {
+   "id": "H8-y-slab",
+   "count": 1,
+   "shape": "Two-step concrete slab, lower step 130 and upper step 131 high, edges broken.",
+   "size_mm": [
+    4421,
+    2410,
+    261
+   ],
+   "joins": "lies on the roof on a felt strip",
+   "photos": [
+    "g11-pf-basecr",
+    "g17-ah-fl1"
+   ],
+   "material": "Weathered block concrete",
+   "details": [
+    "step 60 wide",
+    "edge chips to 60",
+    "water line",
+    "hairline crack across the middle"
+   ]
+  },
+  {
+   "id": "H9-service",
+   "count": 1,
+   "shape": "Water pipe with stop valve for kind Z, conduit and switch box for kind Y.",
+   "size_mm": [
+    300,
+    120,
+    900
+   ],
+   "joins": "clamped to the cabinet, runs to the roof",
+   "photos": [
+    "g17-ev-co",
+    "g17-ah-pack"
+   ],
+   "material": "Zinc coated stand steel",
+   "details": [
+    "flexible conduit",
+    "valve with small handle",
+    "clamp every 500",
+    "stays inside the hood depth"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "sheet-screws",
+   "type": "hex washer head screw 1/4 in",
+   "head": "8 across flats, 5 high",
+   "drive": "hex",
+   "finish": "zinc, rusty",
+   "size_mm": [
+    14,
+    14,
+    5
+   ],
+   "count": 120,
+   "where": "panel edges, lid and hood flanges",
+   "photos": [
+    "g17-ah-pack"
+   ]
+  },
+  {
+   "id": "stand-bolts",
+   "type": "hex bolt M12 with washer",
+   "head": "18 across flats, 8 high",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    24,
+    24,
+    8
+   ],
+   "count": 16,
+   "where": "rail ends at the feet",
+   "photos": [
+    "g10-ph-bolt"
+   ]
+  },
+  {
+   "id": "panel-clips",
+   "type": "spring clip",
+   "head": "40 x 18",
+   "drive": "none",
+   "finish": "zinc",
+   "size_mm": [
+    40,
+    18,
+    6
+   ],
+   "count": 2,
+   "where": "upper edge of the louver panel",
+   "photos": [
+    "g17-ev-co"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "H2-z-panel",
+   "travel": "lifts out, fixed in the game",
+   "gap_mm": "4"
+  },
+  {
+   "part": "H6-y-high door",
+   "travel": "closed",
+   "gap_mm": "4"
+  }
+ ],
+ "marks": [
+  {
+   "id": "maker-z",
+   "text": "GREEN EYE",
+   "source": "Library/brands/logos/green-eye-natural-future-technology.png, game texture c45_adv3_pl",
+   "size_mm": [
+    60,
+    60,
+    0
+   ],
+   "place": "upper right of the louver frame, kind Z",
+   "sits": "riveted plate, scratched",
+   "brand": "Green Eye Natural Future Technology",
+   "file": "Library/brands/logos/green-eye-natural-future-technology.png",
+   "texture": "c45_adv3_pl"
+  },
+  {
+   "id": "maker-y",
+   "text": "GREEN EYE",
+   "source": "same artwork as above",
+   "size_mm": [
+    60,
+    60,
+    0
+   ],
+   "place": "service door of the high white box",
+   "sits": "flat label, sun faded",
+   "brand": "Green Eye Natural Future Technology",
+   "file": "Library/brands/logos/green-eye-natural-future-technology.png",
+   "texture": "c45_adv3_pl"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Blotchy zinc sheet",
+   "scan": [
+    "Metal041A",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.52,
+    0.53,
+    0.52
+   ],
+   "roughness": [
+    0.35,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "white rust",
+     "where": "pan, below louvers and hood",
+     "how": "chalk blotches 50 to 300 as in the original texture"
+    },
+    {
+     "what": "lime crust",
+     "where": "lower louver rows and drain",
+     "how": "pale crust 1 to 3 thick"
+    },
+    {
+     "what": "brown rust",
+     "where": "cut edges and screws",
+     "how": "thin rims and tears"
+    },
+    {
+     "what": "dents",
+     "where": "lower corners",
+     "how": "shallow"
+    }
+   ],
+   "uv": "Panels share one 2 m repeating sheet at 1 px per mm, second detail picture at 4 px per mm for close views, dirt and rust in vertex color masks",
+   "scan_use": "spangle size kept at 10 to 30 mm"
+  },
+  {
+   "name": "White painted unit sheet",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.76,
+    0.76,
+    0.72
+   ],
+   "roughness": [
+    0.4,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rust at folds",
+     "where": "base rail and lower panel edges",
+     "how": "brown edge 5 to 30"
+    },
+    {
+     "what": "soot fans",
+     "where": "below louvers",
+     "how": "grey, to 400 long"
+    },
+    {
+     "what": "puddle rings",
+     "where": "roof and lids",
+     "how": "dried dirt lines"
+    }
+   ],
+   "uv": "Panels share one 2 m repeating sheet at 1 px per mm, second detail picture at 4 px per mm for close views, dirt and rust in vertex color masks",
+   "scan_use": ""
+  },
+  {
+   "name": "Zinc coated stand steel",
+   "scan": [
+    "Metal041A"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.5,
+    0.51,
+    0.5
+   ],
+   "roughness": [
+    0.4,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "edge rust",
+     "where": "cut ends and bolt holes",
+     "how": "orange rims"
+    },
+    {
+     "what": "white rust",
+     "where": "level legs of the angle",
+     "how": "pale stain"
+    },
+    {
+     "what": "dirt",
+     "where": "inside the angle",
+     "how": "grey dust"
+    }
+   ],
+   "uv": "Strip along the member at 1 px per mm",
+   "scan_use": ""
+  },
+  {
+   "name": "Weathered block concrete",
+   "scan": [
+    "Concrete034",
+    "concrete_wall_008",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.55,
+    0.55,
+    0.5
+   ],
+   "roughness": [
+    0.75,
+    0.97
+   ],
+   "wear": [
+    {
+     "what": "rust stains",
+     "where": "around steel that enters it",
+     "how": "brown fans running down"
+    },
+    {
+     "what": "green film",
+     "where": "lowest 300 mm and shaded sides",
+     "how": "thin algae with soft upper edge"
+    },
+    {
+     "what": "chips",
+     "where": "edges and corners",
+     "how": "broken pits 10 to 60 mm with visible gravel"
+    },
+    {
+     "what": "water lines",
+     "where": "below ledges",
+     "how": "grey vertical streaks"
+    }
+   ],
+   "uv": "Repeats every 2 m at 1 px per mm, detail picture at 4 px per mm, chips on edges are real geometry at the first level",
+   "scan_use": ""
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Blotchy zinc sheet",
+   "White painted unit sheet",
+   "Weathered block concrete"
+  ],
+  "labels and print": [
+   "H2-z-panel",
+   "H6-y-high"
+  ],
+  "seams and panel gaps": [
+   "H1-z-body",
+   "H6-y-high"
+  ],
+  "vents and grilles": [
+   "H2-z-panel",
+   "H6-y-high",
+   "H7-y-low"
+  ],
+  "hinges and latches": [
+   "H6-y-high"
+  ],
+  "feet and casters": [
+   "H5-z-foot",
+   "H8-y-slab"
+  ],
+  "cables and strain relief": [
+   "H9-service"
+  ],
+  "welds": [
+   "H4-z-stand"
+  ],
+  "screens and lights": {
+   "absent": "no lamp or display in the original"
+  },
+  "back": [
+   "H1-z-body",
+   "H6-y-high"
+  ],
+  "underside": [
+   "H1-z-body",
+   "H3-z-hood"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "per kind: louver blades, screws, stand angles, lids with gasket, block joints"
+  },
+  {
+   "triangles": 1700,
+   "keeps": "louvers as relief picture, no screws, stand rails as boxes"
+  },
+  {
+   "triangles": 520,
+   "keeps": "boxes with recess, lid, hood, feet and frames"
+  },
+  {
+   "triangles": 150,
+   "keeps": "outer boxes, hood, four feet or slab"
+  }
+ ],
+ "lod_check": "outline difference at most 1, 2 and 4 percent of the length, checked for each kind and for 257",
+ "steps": [
+  "Make three files from the measured boxes: kind Z, short kind Z (257) and kind Y, and compare with the original views.",
+  "Build the folded cabinet of kind Z with posts, pan, roof sheet and lid.",
+  "Build one louver column with real blades, repeat it four times inside the recess and add clips and frame.",
+  "Build hood, two rail frames and one stacked foot, repeat the foot four times.",
+  "Rebuild sheet lengths for 257 instead of scaling, so louver pitch and screws keep their size.",
+  "Build both white cabinets of kind Y with base rail, door, louver and coil field, lids and side boxes on the stepped slab.",
+  "Add service lines and label plates, paint wear with three rust layouts so neighbors on the roof differ.",
+  "Make levels 1 to 3 per kind and compare outlines."
+ ],
+ "proof": [
+  "Both kinds and 257 beside the originals",
+  "Louver panel at 0.5 m",
+  "Stand and foot from a low angle",
+  "Hood from below",
+  "Kind Y back and gap between the cabinets",
+  "Group of six on the roof to check that repeats do not show",
+  "Levels 0 to 3"
+ ],
+ "reuse": [
+  "base rail, door latch, louver and screws from roof-air-unit",
+  "zinc sheet from roof-air-unit"
+ ],
+ "decisions": [
+  {
+   "question": "Is this a hatch?",
+   "chosen": "No, build cooling boxes",
+   "why": "The list name does not fit: the meshes named ComRoofY and ComRoofZ are closed roof units on a slab or stand."
+  },
+  {
+   "question": "Two kinds in one plan",
+   "chosen": "One plan, two model files plus the short one",
+   "why": "The list groups them as one object; they share sheets, screws, louvers and label."
+  },
+  {
+   "question": "Blank recessed panels",
+   "chosen": "Fill them with louvers, door or coil inside the same recess",
+   "why": "A closed blank panel has no purpose on a roof unit; the recess depth and outline remain."
+  },
+  {
+   "question": "Block feet",
+   "chosen": "Stacked concrete blocks",
+   "why": "The original shows stepped joints in the feet that match stacked blocks."
+  }
+ ],
+ "file": "none yet",
+ "slug": "roof-hatch",
+ "open": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "photo_sources": {
+  "g17-ev-eilat": {
+   "object": "roof hatch",
+   "source": "https://commons.wikimedia.org/wiki/File:95531_eilat_desert_cooler_PikiWiki_Israel.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-ah-pack": {
+   "object": "roof air unit",
+   "source": "https://commons.wikimedia.org/wiki/File:Rooftop_Packaged_Units.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g17-ah-fl1": {
+   "object": "roof air unit",
+   "source": "https://www.flickr.com/photos/36016325@N04/6947653816",
+   "license": "unstated, reference use only"
+  },
+  "g17-ev-co": {
+   "object": "roof hatch",
+   "source": "https://commons.wikimedia.org/wiki/File:Evaporative_cooler,_CO,_IMG_5681.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g17-gr-frame": {
+   "object": "loading grate",
+   "source": "https://commons.wikimedia.org/wiki/File:Stahlbau_mit_Gitterrosten.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-channel": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Building_technologies_(9068735082),_pipe_clamp.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-basecr": {
+   "object": "yard park fence",
+   "source": "https://www.simplifiedbuilding.com/projects/attaching-railing-to-a-concrete-base-or-wall",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bolt": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Bolt_Nice_Light.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

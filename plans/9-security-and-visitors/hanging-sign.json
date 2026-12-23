@@ -1,0 +1,526 @@
+{
+ "object": "Hanging steel room sign",
+ "slug": "hanging-sign",
+ "file": "none, no remake exists yet",
+ "original": {
+  "size_mm": [
+   1442,
+   51,
+   442
+  ],
+  "features": [
+   "mint green board with folded edge, about 50 deep",
+   "large worn white stencil letters in two lines or one",
+   "two dark rods 1376 apart up to the ceiling",
+   "dark bolt at both upper corners",
+   "bare dark steel back"
+  ],
+  "places": [
+   "MESS HALL and FACILITIES signs in sr2_intsrmisprison; the same picture sheet also holds YARD, SHOWERS, INFIRMARY, CELL BLOCKS and more"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake exists; letter picture is coarse, rods end in the air, back is one flat sheet over the folds"
+  ],
+  "keep": [
+   "place, turn and outer size of every copy in the game"
+  ]
+ },
+ "counterpart": {
+  "variant": "US painted steel sheet sign with folded edges, stencil lettered by the prison shop, on two ceiling rods",
+  "why": "Photographed 1960s to 1990s steel signs give the green paint with cracked white letters, chipped edges, rust rings at the holes and the bare or painted back. No photo of a sign with exactly this wording was found, so the letters follow the game picture.",
+  "sources": [
+   "1stDibs f_42844302: steel double sided green street sign",
+   "1stDibs f_28730672: 1960s green and white painted steel sign, front, back and edge",
+   "1stDibs f_32422032: box shaped green exit sign",
+   "abandoned Los Angeles jail photo set: wall stencil C BLOCK",
+   "game meshes and picture sheet PI_IntSignage"
+  ],
+  "period": {
+   "introduced": "before 1970",
+   "source": "https://www.1stdibs.com item f_28730672 (green and white painted steel sign, dated 1960s by the dealer, front, back and edge)",
+   "note": "Painted sheet steel sign with turned edges, dated 1960s. Stencil letters and two ceiling rods add nothing newer."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "MESS HALL board",
+   "mm": [
+    1442.0,
+    51.0,
+    442.0
+   ],
+   "note": "1442 wide, 51 deep, 442 high",
+   "from": "game mesh 399"
+  },
+  {
+   "what": "FACILITIES board",
+   "mm": [
+    1442.0,
+    342.0
+   ],
+   "note": "1442 wide, 342 high",
+   "from": "game mesh 401"
+  },
+  {
+   "what": "bolts",
+   "mm": 32.0,
+   "note": "32 across",
+   "from": "game mesh"
+  },
+  {
+   "what": "rods",
+   "mm": [
+    18.0,
+    685.0,
+    1376.0
+   ],
+   "note": "18 thick, 685 long, 1376 apart",
+   "from": "game mesh 398 with its 45 degree turn taken out"
+  },
+  {
+   "what": "letters",
+   "mm": 160.0,
+   "note": "about 160 high in two lines",
+   "from": "read from the front picture of the game mesh"
+  },
+  {
+   "what": "sheet",
+   "mm": [
+    1.5,
+    5.0
+   ],
+   "note": "1.5 thick with a 5 bend radius",
+   "from": "estimate for a shop made sign"
+  },
+  {
+   "what": "stencil bridges",
+   "mm": [
+    10.0,
+    14.0
+   ],
+   "note": "10 to 14",
+   "from": "estimate from the game picture and the wall stencil photo"
+  }
+ ],
+ "views": {
+  "front": [
+   "g9-sign-norte",
+   "g9-stencil-wall"
+  ],
+  "back": [
+   "g9-sign-back"
+  ],
+  "side": [
+   "g9-sign-flat",
+   "g9-sign-edge"
+  ],
+  "top": [
+   "g9-sign-box"
+  ],
+  "underside": [
+   "g9-sign-box"
+  ]
+ },
+ "parts": [
+  {
+   "id": "board",
+   "shape": "Steel tray 1.5 thick with 51 deep folded sides and 5 bend radius, face wavy by 2.",
+   "size_mm": [
+    1442,
+    51,
+    442
+   ],
+   "joins": "corner joints spot welded",
+   "photos": [
+    "g9-sign-norte",
+    "g9-sign-box"
+   ],
+   "material": "Mint green sign paint",
+   "details": [
+    "corners open by 1",
+    "dent near the lower right"
+   ]
+  },
+  {
+   "id": "letters",
+   "shape": "Flat stencil paint, no thickness, bridges in every closed letter.",
+   "size_mm": [
+    1300,
+    0.1,
+    380
+   ],
+   "joins": "sprayed on the face",
+   "photos": [
+    "g9-stencil-wall",
+    "g9-sign-norte"
+   ],
+   "material": "White stencil paint",
+   "details": [
+    "line spacing uneven by 4",
+    "MESS HALL in two lines, FACILITIES in one"
+   ]
+  },
+  {
+   "id": "back-lips",
+   "shape": "Open back with 20 wide inner lips on all four sides and one flat stiffener in the middle.",
+   "size_mm": [
+    1442,
+    20,
+    442
+   ],
+   "joins": "folded from the same sheet",
+   "photos": [
+    "g9-sign-back"
+   ],
+   "material": "Dark bare steel",
+   "details": [
+    "rust runs from both bolts",
+    "green overspray at the lips"
+   ]
+  },
+  {
+   "id": "rods",
+   "shape": "Two round rods 18 thick with a flattened eye 32 wide at the lower end.",
+   "size_mm": [
+    18,
+    18,
+    685
+   ],
+   "joins": "bolted behind the upper corners",
+   "photos": [
+    "g9-sign-back"
+   ],
+   "material": "Dark bare steel",
+   "details": [
+    "slightly bent, not equal",
+    "threaded last 60 mm at the top"
+   ]
+  },
+  {
+   "id": "ceiling-plates",
+   "shape": "Round steel ceiling plates 80 across and 6 thick with a hexagon nut in the middle and two screw holes.",
+   "size_mm": [
+    80,
+    80,
+    6
+   ],
+   "joins": "at the top end of each rod against the ceiling",
+   "photos": [
+    "g9-sign-edge"
+   ],
+   "material": "Dark bare steel",
+   "details": [
+    "added, since the rods end bare in the original",
+    "two screws each"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "corner-bolts",
+   "type": "hexagon bolt with washer",
+   "head": "32 across the washer, bolt 19 across",
+   "drive": "hexagon",
+   "finish": "dark, rusty",
+   "size_mm": [
+    32,
+    32,
+    34
+   ],
+   "count": 2,
+   "where": "upper corners, 25 from the edges",
+   "photos": [
+    "g9-sign-norte",
+    "g9-sign-edge"
+   ]
+  },
+  {
+   "id": "plate-screws",
+   "type": "round head screw",
+   "head": "dome 9 across",
+   "drive": "slotted",
+   "finish": "dark",
+   "size_mm": [
+    9,
+    9,
+    3
+   ],
+   "count": 4,
+   "where": "two in every ceiling plate",
+   "photos": [
+    "g9-sign-edge"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "mess",
+   "text": "MESS HALL",
+   "source": "game picture sheet PI_IntSignage",
+   "size_mm": [
+    1300,
+    380
+   ],
+   "place": "front, two lines",
+   "sits": "white stencil paint"
+  },
+  {
+   "id": "fac",
+   "text": "FACILITIES",
+   "source": "game picture sheet PI_IntSignage",
+   "size_mm": [
+    1300,
+    190
+   ],
+   "place": "front, one line",
+   "sits": "white stencil paint"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Mint green sign paint",
+   "scan": [
+    "PaintedMetal009",
+    "Rust004",
+    "Scratches003",
+    "SurfaceImperfections013"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.25,
+    0.42,
+    0.33
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "fine cracks",
+     "where": "whole face",
+     "how": "thin crazing lines as on the photographed green sign"
+    },
+    {
+     "what": "chips",
+     "where": "edges and around the bolts",
+     "how": "brown steel with a pale primer rim"
+    },
+    {
+     "what": "dust",
+     "where": "upper fold",
+     "how": "grey"
+    },
+    {
+     "what": "smoke film",
+     "where": "upper half",
+     "how": "slightly yellow"
+    }
+   ],
+   "uv": "front sheet at 1.6 px per mm"
+  },
+  {
+   "name": "White stencil paint",
+   "scan": [
+    "PaintedMetal001",
+    "Scratches003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.7,
+    0.7,
+    0.66
+   ],
+   "roughness": [
+    0.45,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "worn letters",
+     "where": "lower parts of the letters",
+     "how": "patches gone to green"
+    },
+    {
+     "what": "overspray",
+     "where": "round the letters",
+     "how": "soft rim 4 mm"
+    },
+    {
+     "what": "drip",
+     "where": "one letter",
+     "how": "one run of 30 mm"
+    }
+   ],
+   "uv": "letters as a mask over the green at the same 1.6 px per mm"
+  },
+  {
+   "name": "Dark bare steel",
+   "scan": [
+    "Metal041A",
+    "Rust004",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.105,
+    0.12,
+    0.13
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "rust runs",
+     "where": "below the bolts",
+     "how": "brown lines"
+    },
+    {
+     "what": "surface rust",
+     "where": "lower fold",
+     "how": "orange film"
+    },
+    {
+     "what": "scratches",
+     "where": "middle",
+     "how": "pale lines"
+    },
+    {
+     "what": "dust",
+     "where": "lip",
+     "how": "grey"
+    }
+   ],
+   "uv": "back and rods share a 1 px per mm layout"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Mint green sign paint",
+   "White stencil paint",
+   "Dark bare steel"
+  ],
+  "labels and print": [
+   "letters"
+  ],
+  "seams and panel gaps": [
+   "board"
+  ],
+  "vents and grilles": {
+   "absent": "closed sheet"
+  },
+  "hinges and latches": {
+   "absent": "hangs fixed on its rods"
+  },
+  "feet and casters": {
+   "absent": "hangs from the ceiling"
+  },
+  "cables and strain relief": {
+   "absent": "no wiring"
+  },
+  "welds": {
+   "absent": "spot welds are hidden under paint"
+  },
+  "screens and lights": {
+   "absent": "no lamp or screen here"
+  },
+  "back": [
+   "back-lips"
+  ],
+  "underside": [
+   "board",
+   "back-lips"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 900,
+   "keeps": "folds, lips, bolts, rods with 12 sides"
+  },
+  {
+   "triangles": 340,
+   "keeps": "rods with 8 sides, no lips"
+  },
+  {
+   "triangles": 90,
+   "keeps": "box, rods with 4 sides"
+  },
+  {
+   "triangles": 20,
+   "keeps": "one box, two strips"
+  }
+ ],
+ "steps": [
+  "Build the tray of 399, then shorten it for 401.",
+  "Add lips, stiffener, bolts, rods with eyes and ceiling plates.",
+  "Redraw the stencil alphabet of the game sheet as clean outlines with bridges.",
+  "Set the words MESS HALL and FACILITIES at the places of the original.",
+  "Wear the letters with one mask, chips and cracks from the photographs.",
+  "Give every word its own dents and rust runs.",
+  "Keep the alphabet and arrows for the other signs of the sheet."
+ ],
+ "proof": [
+  "Front of both signs beside the originals",
+  "Letter edge at 300 mm",
+  "Corner bolt and rod",
+  "Back side",
+  "Lower fold from below",
+  "Hanging in the hall"
+ ],
+ "reuse": [
+  "stencil letters and arrows for all other words of the PI_IntSignage sheet"
+ ],
+ "decisions": [
+  {
+   "question": "Wood or steel?",
+   "chosen": "Steel sheet",
+   "why": "The game picture of face and back is worn metal."
+  },
+  {
+   "question": "Add ceiling plates?",
+   "chosen": "Yes, two small ones",
+   "why": "The rods end in the air in the original; the plates close the joint to the ceiling."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g9-sign-norte": {
+   "object": "hanging sign",
+   "source": "https://www.1stdibs.com/furniture/wall-decorations/decorative-art/steel-double-sided-25-ave-north-street-sign/id-f_42844302",
+   "license": "unstated, reference use only"
+  },
+  "g9-stencil-wall": {
+   "object": "hanging sign",
+   "source": "https://fran-sacchetta-wbdp.squarespace.com/blog/2019/8/20/exploring-abandoned-los-angeles-jail-now-used-for-police-training",
+   "license": "unstated, reference use only"
+  },
+  "g9-sign-back": {
+   "object": "hanging sign",
+   "source": "https://www.1stdibs.com/furniture/folk-art/signs/1960s-green-white-painted-steel-two-hour-parking-street-sign/id-f_28730672",
+   "license": "unstated, reference use only"
+  },
+  "g9-sign-flat": {
+   "object": "hanging sign",
+   "source": "https://www.1stdibs.com/furniture/folk-art/signs/1960s-green-white-painted-steel-two-hour-parking-street-sign/id-f_28730672",
+   "license": "unstated, reference use only"
+  },
+  "g9-sign-edge": {
+   "object": "hanging sign",
+   "source": "https://www.1stdibs.com/furniture/folk-art/signs/1960s-green-white-painted-steel-two-hour-parking-street-sign/id-f_28730672",
+   "license": "unstated, reference use only"
+  },
+  "g9-sign-box": {
+   "object": "hanging sign",
+   "source": "https://www.1stdibs.com/furniture/folk-art/signs/vintage-green-metal-exit-uit-sign/id-f_32422032",
+   "license": "unstated, reference use only"
+  }
+ }
+}

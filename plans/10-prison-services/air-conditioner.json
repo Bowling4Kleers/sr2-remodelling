@@ -1,0 +1,514 @@
+{
+ "object": "Sagging cable pairs with wall clips for the cooling units",
+ "slug": "air-conditioner",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   7597,
+   205,
+   536
+  ],
+  "features": [
+   "two dark cables 39 across hang close together in soft bows",
+   "each bow has its own length and sag",
+   "small upright clips 205 high at each high point",
+   "one large run hangs free from the roof in four deep bows"
+  ],
+  "places": [
+   "sr2_intsrmisprison: 1195 DCHS_ACD04 at 1638.6, 42.4, -1096.5, 1196 DCHS_ACD03 at 1642.8, 42.9, -1091.8, and free run 90 near 1669, 42.4, -1057"
+  ],
+  "frame": "x along the wall, y out from the wall, z up; origin at the first clip center"
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, only game meshes",
+   "cables are four-sided strips, clips are plain blocks, ends stop in the air"
+  ],
+  "keep": [
+   "pair spacing, clip places, sag of each bow, dark look"
+  ]
+ },
+ "counterpart": {
+  "variant": "US flexible metal conduit and rubber power cable pair for commercial cooling units, trade size 1-1/4 in, on strut clips, 1960s to 1980s",
+  "why": "A pair of thick lines to a cooling unit is one power cable and one flexible conduit. The photos show ribbed conduit sagging between supports, the bent saddle clamp with screw and the way such lines enter walls.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Electrical_conduit (clamp, sagging flexible conduit, wall entry)",
+   "https://www.mcmaster.com/products/flexible-metal-conduit (trade sizes)",
+   "plan 10-prison-services/wall-fan for the cooling unit they feed"
+  ],
+  "year": "1970s",
+  "period": {
+   "introduced": "by 1899",
+   "source": "https://patents.google.com/patent/US630501/en (US patent 630501, Metallic conduit for electric wires, granted 1899-08-08)",
+   "note": "Greenfield flexible metal conduit with a wound ribbed steel strip was patented in 1899. Rubber covered power cable, strut clips and saddle clamps of the 1960s to 1980s add nothing newer."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "cable outside",
+   "mm": 39,
+   "from": "original meshes 1195 and 1196; 1-1/4 in flexible conduit is 38 to 40"
+  },
+  {
+   "what": "run 1195 length and drop",
+   "mm": [
+    7597,
+    536
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "run 1196 length and drop",
+   "mm": [
+    10951,
+    453
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "clip block",
+   "mm": [
+    205,
+    53,
+    43
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "clips per run",
+   "mm": [
+    4,
+    5
+   ],
+   "from": "original meshes"
+  },
+  {
+   "what": "conduit rib spacing",
+   "mm": 7.5,
+   "from": "photo ca-clamp and ca-sag, about five ribs per cable width"
+  },
+  {
+   "what": "gap cable to wall",
+   "mm": 8,
+   "from": "clip base thickness"
+  },
+  {
+   "what": "free run 90",
+   "mm": [
+    12900,
+    9100,
+    2300
+   ],
+   "from": "original mesh 90"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-ca-sag"
+  ],
+  "back": {
+   "none": "No photo shows the wall side of a hung cable pair; the lines sit 8 mm from the wall and that side is only seen at grazing angles.",
+   "tried": [
+    "flexible metal conduit wall side",
+    "sagging cable behind view",
+    "strut clamp back view",
+    "cable saddle rear side"
+   ],
+   "instead": "The ribs continue all round, the clip back is a flat strut piece with one anchor head, dust line on the wall."
+  },
+  "side": [
+   "g10-ca-bends",
+   "g10-ca-hole"
+  ],
+  "top": [
+   "g10-ca-clamp"
+  ],
+  "underside": [
+   "g10-ca-sag"
+  ]
+ },
+ "parts": [
+  {
+   "id": "ribbed-conduit",
+   "shape": "Round ribbed metal hose 39 across, ribs 7.5 apart and 1.4 high, following the front line of the original bows.",
+   "size_mm": [
+    7597,
+    39,
+    536
+   ],
+   "joins": "through all clips, connector at each end",
+   "photos": [
+    "g10-ca-sag",
+    "g10-ca-clamp"
+   ],
+   "material": "Dull ribbed zinc",
+   "details": [
+    "spiral ribs",
+    "two flat dents",
+    "paint overspray near the wall",
+    "8 sides near with ribs in the normal map"
+   ]
+  },
+  {
+   "id": "rubber-cable",
+   "shape": "Smooth black cable 36 across, second line, 6 to 14 beside the hose and up to 40 lower in the bows so both lines do not look copied.",
+   "size_mm": [
+    7597,
+    36,
+    560
+   ],
+   "joins": "through all clips, gland at each end",
+   "photos": [
+    "g10-ca-bends",
+    "g10-ca-hole"
+   ],
+   "material": "Black cable rubber",
+   "details": [
+    "faint length lines",
+    "one tape wrap 90 long",
+    "tight bend shine"
+   ]
+  },
+  {
+   "id": "clip-rail",
+   "shape": "Upright steel strut piece 205 high, 41 wide and 21 deep with slot and one anchor bolt.",
+   "size_mm": [
+    21,
+    41,
+    205
+   ],
+   "joins": "bolted flat to the wall",
+   "photos": [
+    "g10-ph-strut",
+    "g10-ca-clamp"
+   ],
+   "material": "Dull ribbed zinc",
+   "details": [
+    "slot with turned lips",
+    "cut ends",
+    "rust at the anchor"
+   ],
+   "count": 4
+  },
+  {
+   "id": "saddle-clamps",
+   "shape": "Two bent sheet saddles 38 wide and 2 thick on each rail, one per cable, closed with one screw at the side.",
+   "size_mm": [
+    60,
+    38,
+    62
+   ],
+   "joins": "hook in the rail lips, press the cable",
+   "photos": [
+    "g10-ca-clamp"
+   ],
+   "material": "Dull ribbed zinc",
+   "details": [
+    "ear and screw as in the photo",
+    "rubber edge strip",
+    "gap 0.5 into the hose"
+   ],
+   "count": 8
+  },
+  {
+   "id": "end-fittings",
+   "shape": "Connector with hex 55 across and lock nut for the hose, round gland 52 across for the cable.",
+   "size_mm": [
+    70,
+    55,
+    55
+   ],
+   "joins": "screwed in the cooling unit or the wall sleeve",
+   "photos": [
+    "g10-ca-hole",
+    "g10-pb-conduits"
+   ],
+   "material": "Dull ribbed zinc",
+   "details": [
+    "thread turns",
+    "set screw",
+    "sealing putty"
+   ],
+   "count": 2
+  },
+  {
+   "id": "wall-sleeve",
+   "shape": "Steel pipe sleeve 114 across, 12 out of the wall, filled with grey putty, where the pair ends without a unit.",
+   "size_mm": [
+    12,
+    114,
+    114
+   ],
+   "joins": "set in the wall over the cable ends",
+   "photos": [
+    "g10-ca-hole"
+   ],
+   "material": "Dull ribbed zinc",
+   "details": [
+    "finger marks in the putty",
+    "broken plaster rim",
+    "dirt"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "anchor-bolts",
+   "type": "hex anchor 3/8 in with washer",
+   "head": "14 across flats, washer 25",
+   "drive": "hex",
+   "finish": "zinc, rusty edge",
+   "size_mm": [
+    25,
+    25,
+    10
+   ],
+   "count": 4,
+   "where": "one in the middle of each clip rail",
+   "photos": [
+    "g10-ph-strut"
+   ]
+  },
+  {
+   "id": "clamp-screws",
+   "type": "hex slotted screw 1/4 in",
+   "head": "11 across flats",
+   "drive": "slot",
+   "finish": "zinc",
+   "size_mm": [
+    11,
+    12,
+    25
+   ],
+   "count": 8,
+   "where": "side ear of each saddle",
+   "photos": [
+    "g10-ca-clamp"
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "Dull ribbed zinc",
+   "scan": [
+    "Metal040",
+    "Metal027",
+    "Rust002",
+    "SurfaceImperfections014"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.36,
+    0.37,
+    0.37
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "oxide",
+     "where": "whole hose",
+     "how": "cloudy grey, darker in the grooves"
+    },
+    {
+     "what": "rust",
+     "where": "clamps and dents",
+     "how": "brown specks and thin runs"
+    },
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "grey film over the ribs"
+    },
+    {
+     "what": "paint",
+     "where": "near the wall",
+     "how": "cream overspray"
+    }
+   ],
+   "uv": "2 px per mm along the hose, tiling 1000 long",
+   "scan_use": "ribs as normal detail from a small modeled piece"
+  },
+  {
+   "name": "Black cable rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections014",
+    "Scratches003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.035,
+    0.035,
+    0.035
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "grey film, ends cleaner"
+    },
+    {
+     "what": "rub marks",
+     "where": "at the clamps",
+     "how": "smooth dull bands"
+    },
+    {
+     "what": "paint drips",
+     "where": "two places",
+     "how": "cream drops running down"
+    }
+   ],
+   "uv": "2 px per mm along the cable",
+   "scan_use": "fine rubber grain"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dull ribbed zinc",
+   "Black cable rubber"
+  ],
+  "labels and print": {
+   "absent": "no print in the original; cable print would be too small to see"
+  },
+  "seams and panel gaps": [
+   "clip-rail"
+  ],
+  "vents and grilles": {
+   "absent": "solid lines with no vent"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens on this run"
+  },
+  "feet and casters": [
+   "clip-rail"
+  ],
+  "cables and strain relief": [
+   "ribbed-conduit",
+   "rubber-cable",
+   "end-fittings"
+  ],
+  "welds": {
+   "absent": "rolled and screwed pieces, no weld"
+  },
+  "screens and lights": {
+   "absent": "nothing here lights up"
+  },
+  "back": [
+   "clip-rail"
+  ],
+  "underside": [
+   "ribbed-conduit",
+   "rubber-cable"
+  ]
+ },
+ "kit_table": {
+  "pieces": {
+   "line pair": "both lines on one curve set",
+   "clip": "rail with two saddles",
+   "end": "connector and gland, or wall sleeve"
+  },
+  "originals": {
+   "1195": "3 bows, 4 clips, 7597 long",
+   "1196": "4 bows and short end, 5 clips, 10951 long",
+   "90": "free run: 4 deep bows from roof hooks, one line pair, no wall clips, ring hook 60 across at each high point",
+   "99": "the two angle brackets belong to plan wall-fan"
+  }
+ },
+ "lods": [
+  {
+   "triangles": 3400,
+   "keeps": "10 sides, 14 cuts per bow, clamps and fittings, ribs in the normal map"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "6 sides, 8 cuts per bow"
+  },
+  {
+   "triangles": 420,
+   "keeps": "4 sides, block clips"
+  },
+  {
+   "triangles": 110,
+   "keeps": "3 sides, 4 cuts per bow, no clips"
+  }
+ ],
+ "steps": [
+  "Take the center line of each original strip and rebuild every bow as a smooth hanging curve through the same low point.",
+  "Offset the second line and let it hang up to 40 lower.",
+  "Build one rail with two saddles and place it at the original clips.",
+  "Sweep both lines with even length units so ribs keep 7.5 spacing.",
+  "Add fittings into the cooling unit, or sleeve and putty where the pair ends at the wall.",
+  "Make run 90 with roof hooks from the same parts.",
+  "Unwrap along the length, paint dust on the upper side only, bake.",
+  "Reduce to four levels and check that clips stay on the wall."
+ ],
+ "proof": [
+  "Run 1195 over the original",
+  "Clip with both lines at 150",
+  "End at the cooling unit",
+  "Wall sleeve with putty",
+  "Run 90 from below",
+  "Run 1196 along the wall"
+ ],
+ "reuse": [
+  "pipe-hangers strut piece for the rail",
+  "wall-fan plan holds the cooling unit itself"
+ ],
+ "decisions": [
+  {
+   "question": "Is this the air conditioner?",
+   "chosen": "No, only its cables",
+   "why": "The names DCHS_ACD03 and ACD04 show cables in the pictures; the cooling unit objects 98 to 107 are in plan wall-fan."
+  },
+  {
+   "question": "Two equal cables or two kinds?",
+   "chosen": "One ribbed hose and one rubber cable",
+   "why": "The pair then reads as real supply lines and does not look copied."
+  },
+  {
+   "question": "Who holds run 90?",
+   "chosen": "It stays in this cable plan",
+   "why": "It is listed with the gratings by name but the mesh is only hanging cable."
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g10-ca-sag": {
+   "object": "air conditioner",
+   "source": "https://commons.wikimedia.org/wiki/File:Coils_law.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ca-hole": {
+   "object": "air conditioner",
+   "source": "https://commons.wikimedia.org/wiki/File:Cambrian_college_no_firestop_14.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ca-clamp": {
+   "object": "air conditioner",
+   "source": "https://commons.wikimedia.org/wiki/File:B%C3%BCgelschelle_rund_mit_Kabelschutzschlauch.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-strut": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Static_Detonation_Chamber_1200_(52730006567),_pipe_clamp.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-conduits": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Conduit_busduct.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

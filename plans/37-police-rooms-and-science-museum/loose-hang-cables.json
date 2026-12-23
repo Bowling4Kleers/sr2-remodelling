@@ -1,0 +1,434 @@
+{
+ "object": "Hang wires for the show planes: four rods, four leg wire spreaders and small pads with hooks",
+ "slug": "loose-hang-cables",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   3752,
+   2998,
+   3806
+  ],
+  "features": [
+   "one upright wire that splits at a short sleeve into four slanted legs",
+   "small version with a small foot pad and pin at each leg end",
+   "group of four plain upright rods",
+   "many small pads with pins on plane parts in the hall",
+   "light grey steel",
+   "game colors, 0 to 255 on screen: TT_Metal02D_me: tint.py 186,186,186 | A05_DrainPipe2_tm: tint.py 80,80,81 (seen on the faces with its layers 78,79,79) | Ter_Concrete03_co: tint.py 108,112,111 (seen on the faces with its layers 108,111,110) | The_carpet03_ca: seen on the faces 60,92,127 (bb-blend1-ns_s, tint.py leaves this tint out) | The_carpet03_ca: tint.py 51,73,105 (seen on the faces with its layers 51,73,104) | The_carpet03_ca: tint.py 82,84,87"
+  ],
+  "places": [
+   "sr2_intmumisscimus, 5 object(s), world x, height, z in metres: object 46 -791.3, 66.6, -1604.5; object 49 -816.8, 68.0, -1623.9; object 50 -815.0, 66.1, -1628.7; object 1334 -742.6, 49.7, -1521.7; object 1411 -712.1, 55.0, -1498.1. M46 is the open spreader, M49 and M50 end on small pads, M1334 are four plain rods, M1411 joins 124 small pieces for the planes"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "steel wire rope four leg bridle with master ring, pressed sleeves and load pads",
+  "why": "a four leg bridle is the usual rigging for a load hung at four points; sleeve, legs and pads stand at the same places in the original",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wire_rope - thimbles, ferrules, clips (read)",
+   "https://en.wikipedia.org/wiki/Turnbuckle (read)",
+   "photos g37-cs-hang, g37-mu-stuka, g20-tb-eye, g37-cr-wire (seen)"
+  ],
+  "period": {
+   "introduced": 1834,
+   "source": "https://en.wikipedia.org/wiki/Wire_rope (read: Albert 1831 to 1834)",
+   "note": "wire rope rigging is far older than 2008"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Open spreader (3752 x 2998 x 3806)",
+   "mm": [
+    3752,
+    2998,
+    3806
+   ],
+   "from": "original object 46"
+  },
+  {
+   "what": "Spreader with pads (1674 x 3930 x 1430)",
+   "mm": [
+    1674,
+    3930,
+    1430
+   ],
+   "from": "original object 50"
+  },
+  {
+   "what": "Four rods, height",
+   "mm": 3326,
+   "from": "original object 1334"
+  },
+  {
+   "what": "Pad with pin (110 x 90 x 100)",
+   "mm": [
+    110,
+    90,
+    100
+   ],
+   "from": "original piece list of object 1411"
+  },
+  {
+   "what": "Wire across",
+   "mm": 8,
+   "from": "estimated; the original uses 10 to 20"
+  },
+  {
+   "what": "Sleeve (30 x 160)",
+   "mm": [
+    30,
+    160
+   ],
+   "from": "original picture, estimated"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-cs-hang"
+  ],
+  "back": [
+   "g37-mu-stuka"
+  ],
+  "side": [
+   "g37-cs-hang"
+  ],
+  "top": [
+   "g24-an-ring"
+  ],
+  "underside": [
+   "g37-mu-stuka"
+  ]
+ },
+ "parts": [
+  {
+   "id": "main-wire",
+   "shape": "Twisted wire rope with light twist in the normal map, loop with thimble at the roof end",
+   "size_mm": [
+    8,
+    1100,
+    8
+   ],
+   "joins": "shackle at the roof clamp",
+   "photos": [
+    "g37-cr-wire",
+    "g37-cs-hang"
+   ],
+   "material": "Thin steel wire",
+   "details": [
+    "thimble",
+    "pressed sleeve",
+    "dust",
+    "loose end strands"
+   ]
+  },
+  {
+   "id": "master-ring",
+   "shape": "Forged ring and two shackles in place of the plain sleeve, all four legs meet here",
+   "size_mm": [
+    60,
+    140,
+    40
+   ],
+   "joins": "shackle pins with split rings",
+   "photos": [
+    "g24-an-ring",
+    "g37-mu-stuka"
+   ],
+   "material": "Dull steel fittings",
+   "details": [
+    "forge line",
+    "shackle pins",
+    "rub marks"
+   ]
+  },
+  {
+   "id": "legs",
+   "shape": "Four slanted wires with a turnbuckle each near the lower end",
+   "size_mm": [
+    8,
+    2900,
+    8
+   ],
+   "joins": "thimble loops at both ends",
+   "photos": [
+    "g20-tb-eye",
+    "g37-cs-hang"
+   ],
+   "material": "Thin steel wire",
+   "details": [
+    "turnbuckles",
+    "lock wire",
+    "different tension"
+   ]
+  },
+  {
+   "id": "load-pads",
+   "shape": "Round plate 100 across with a welded eye and a rubber washer under it",
+   "size_mm": [
+    110,
+    90,
+    100
+   ],
+   "joins": "bolted through to the frame of the show piece",
+   "photos": [
+    "g37-bp-hang",
+    "g20-tb-eye"
+   ],
+   "material": "Dull steel fittings",
+   "details": [
+    "bolt head",
+    "rubber edge",
+    "paint cracked round the plate"
+   ]
+  },
+  {
+   "id": "plain-rods",
+   "shape": "Group of four straight round rods 10 across with a coupling nut at half length",
+   "size_mm": [
+    10,
+    3326,
+    10
+   ],
+   "joins": "nutted in roof clamp and exhibit",
+   "photos": [
+    "g37-cs-hang"
+   ],
+   "material": "Dull steel fittings",
+   "details": [
+    "coupling nuts",
+    "thread marks",
+    "one slightly bent"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "pad-bolt",
+   "type": "bolt with washer",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    10,
+    40
+   ],
+   "count": 4,
+   "where": "load pads",
+   "photos": [
+    "g20-tb-eye"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Thin steel wire",
+   "scan": [
+    "Metal049B",
+    "Metal048C",
+    "Scratches002",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    186,
+    186,
+    186
+   ],
+   "roughness": [
+    0.22,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull film",
+     "where": "whole surface, less on ridges",
+     "how": "fine grey oxide with soft clouds"
+    },
+    {
+     "what": "fine scratches",
+     "where": "length direction and round fasteners",
+     "how": "hair lines 10 to 80 long"
+    },
+    {
+     "what": "finger marks",
+     "where": "within reach of visitors",
+     "how": "dark prints with dull edges"
+    },
+    {
+     "what": "dust",
+     "where": "upward faces",
+     "how": "grey film with a clean line at each joint"
+    }
+   ],
+   "uv": "brush direction runs with the length of the part, 1024 px per m; second UV set for dust and heat stains"
+  },
+  {
+   "name": "Dull steel fittings",
+   "scan": [
+    "Metal049B",
+    "Metal048C",
+    "Scratches002",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    186,
+    186,
+    186
+   ],
+   "roughness": [
+    0.22,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull film",
+     "where": "whole surface, less on ridges",
+     "how": "fine grey oxide with soft clouds"
+    },
+    {
+     "what": "fine scratches",
+     "where": "length direction and round fasteners",
+     "how": "hair lines 10 to 80 long"
+    },
+    {
+     "what": "finger marks",
+     "where": "within reach of visitors",
+     "how": "dark prints with dull edges"
+    },
+    {
+     "what": "dust",
+     "where": "upward faces",
+     "how": "grey film with a clean line at each joint"
+    }
+   ],
+   "uv": "brush direction runs with the length of the part, 1024 px per m; second UV set for dust and heat stains"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Thin steel wire",
+   "Dull steel fittings"
+  ],
+  "labels and print": {
+   "absent": "no words on it in the original"
+  },
+  "seams and panel gaps": [
+   "legs"
+  ],
+  "vents and grilles": {
+   "absent": "no openings for air on it"
+  },
+  "hinges and latches": {
+   "absent": "no moving joint on it"
+  },
+  "feet and casters": [
+   "load-pads"
+  ],
+  "cables and strain relief": [
+   "main-wire",
+   "legs"
+  ],
+  "welds": [
+   "load-pads"
+  ],
+  "screens and lights": {
+   "absent": "no lamp belongs to it"
+  },
+  "back": [
+   "legs"
+  ],
+  "underside": [
+   "load-pads"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1400,
+   "keeps": "wires 6 sided, ring, shackles, thimbles, turnbuckles, pads"
+  },
+  {
+   "triangles": 520,
+   "keeps": "wires 4 sided, fittings as simple blocks"
+  },
+  {
+   "triangles": 110,
+   "keeps": "wires 3 sided"
+  },
+  {
+   "triangles": 20,
+   "keeps": "wires as four strips"
+  }
+ ],
+ "steps": [
+  "List both end points of every wire from the original pieces.",
+  "Find the show piece that each pad belongs to and move the pad onto its remade surface.",
+  "Build ring, shackle, thimble, sleeve, turnbuckle and pad once.",
+  "Place wires straight between their ends.",
+  "Add dust on slanted wires and a dull film on all fittings.",
+  "Check every upper end at the roof frame."
+ ],
+ "proof": [
+  "No wire ends in the air.",
+  "Pads sit on plane skins without a gap.",
+  "Wires do not flicker at 40 m.",
+  "Four legs meet in one ring.",
+  "Rods upright within one degree."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Ring in place of the sleeve",
+   "chosen": "ring and shackles",
+   "why": "a plain sleeve cannot carry four legs"
+  },
+  {
+   "question": "Relation to the hang points of the planes",
+   "chosen": "same parts",
+   "why": "the plans of the planes name three eye bolts; use the wires of this plan and set the eyes at their ends"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g37-cs-hang": {
+   "object": "yellow high wing plane",
+   "source": "https://commons.wikimedia.org/wiki/File:Timm-Cook_Cessna_172_LV_NV.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-mu-stuka": {
+   "object": "museum",
+   "source": "https://commons.wikimedia.org/wiki/File:Junkers_Ju_87_%22Stuka%22.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g24-an-ring": {
+   "object": "ship anchor",
+   "source": "https://www.1stdibs.com/furniture/building-garden/garden-ornaments/very-large-18th-century-iron-ships-anchor/id-f_47963542/",
+   "license": "unstated, reference use only"
+  },
+  "g37-cr-wire": {
+   "object": "workshop",
+   "source": "https://commons.wikimedia.org/wiki/File:Steel_wire_reel_in_Finland.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g20-tb-eye": {
+   "object": "admin building small pieces",
+   "source": "https://oldwestiron.com/products/5-8-dia-eye-to-eye-turnbuckles",
+   "license": "unstated, reference use only"
+  },
+  "g37-bp-hang": {
+   "object": "yellow biplane",
+   "source": "https://commons.wikimedia.org/wiki/File:16_19_061_PT17.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+name: Tracker
+on:
+  issues:
+    types: [opened, edited, closed, reopened]
+  push:
+    branches: [main]
+    paths: ['remakes/**', 'data/progress.json', 'data/plans.json', 'tools/**']
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: tracker
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/test_update.py
+      - run: python3 tools/update.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git add data README.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update claims and count"
+          git pull --rebase && git push

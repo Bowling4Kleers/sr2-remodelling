@@ -1,0 +1,573 @@
+{
+ "object": "Very long four deck shelf of steel tubes with round joints",
+ "slug": "tall-pipe-shelf",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   6429,
+   4288,
+   1475
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: tallshelf_me [107 107 107] in set shelf. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it",
+   "high open shelf 6.4 m long with four thin decks",
+   "vertical round tubes with ball shaped joints at every deck",
+   "dirty grey steel with a large stain layer",
+   "stands free on the floor"
+  ],
+  "places": [
+   "World position x, height, z in metres. 3 in sr2_intfamismeatplant: object 788 at -538.6, 7.0, 568.2; object 789 at -547.0, 17.9, 618.6; object 807 at -535.7, 17.9, 602.2. One stands in the hall next to the loading side."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "tube and clamp storage frame with sheet decks",
+  "why": "Pipe clamp photos show round sleeves with set screws at every crossing, base flanges and end caps, which explain the round joints of the original.",
+  "sources": [
+   "eight glass railing post types - https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 1)",
+   "glass clamps in halves with gasket, pin and screws; slot in the glass - https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 14)",
+   "post feet: base plates on concrete, steel and wood, anchors, cover - https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 9)",
+   "rail saddle with screws below the rail tube - https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 12)",
+   "open units with back and side cross braces; bolted post ends - https://www.cisco-eagle.com/storage/shelving/Steelshelving/ClipperShelvingInstallation.pdf#page=2"
+  ],
+  "period": {
+   "introduced": "by 1960",
+   "source": "https://en.wikipedia.org/wiki/Adjustable_shelving (Wikipedia, Adjustable shelving)",
+   "note": "Page opened and the year read there. The page describes the bolted slotted angle steel system by Demetrius Comino."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (6429 x 4288 x 1475)",
+   "mm": [
+    6429,
+    4288,
+    1475
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "deck pitch",
+   "mm": 1290,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "deck (1322 x 72 x 6333)",
+   "mm": [
+    1322,
+    72,
+    6333
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "upright with joints (128 x 4288 x 116)",
+   "mm": [
+    128,
+    4288,
+    116
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "tube across",
+   "mm": 60,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "foot flange across",
+   "mm": 150,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "sheet joint pitch",
+   "mm": 1600,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-gr-whole",
+   "g34-ss-open"
+  ],
+  "back": [
+   "g37-gr-whole"
+  ],
+  "side": [
+   "g37-gr-posts",
+   "g37-gr-clamp"
+  ],
+  "top": {
+   "none": "no photo looks down on such a high frame",
+   "tried": [
+    "Flickr tag fishcrate",
+    "Flickr tags shrimp market",
+    "Flickr tags clams market",
+    "Flickr tag cardboardbox",
+    "Flickr tag woodencrate",
+    "Flickr tag palletjack"
+   ],
+   "instead": "build deck sheets with joints, dust, stains and open tube caps"
+  },
+  "underside": {
+   "none": "no photo shows the lower side of tube frame decks",
+   "tried": [
+    "Flickr tag fishcrate",
+    "Flickr tags shrimp market",
+    "Flickr tags clams market",
+    "Flickr tag cardboardbox",
+    "Flickr tag woodencrate",
+    "Flickr tag palletjack"
+   ],
+   "instead": "build two angle ribs under each deck, screw ends and clamp rings"
+  }
+ },
+ "parts": [
+  {
+   "id": "uprights",
+   "shape": "Round steel tubes 60 across in two rows of four, closed with flat caps on top.",
+   "size_mm": [
+    60,
+    4288,
+    60
+   ],
+   "joins": "pass through the joint sleeves, set in foot flanges",
+   "photos": [
+    "g37-gr-posts",
+    "g37-gr-whole"
+   ],
+   "material": "Dirty tube steel",
+   "details": [
+    "caps",
+    "hammer dents",
+    "hand marks to 1800"
+   ]
+  },
+  {
+   "id": "joints",
+   "shape": "Rounded cast sleeve joints 110 across at each deck crossing with two set screws.",
+   "size_mm": [
+    128,
+    120,
+    116
+   ],
+   "joins": "clamped on upright and deck beam",
+   "photos": [
+    "g37-gr-clamp",
+    "g37-gr-saddle"
+   ],
+   "material": "Cast joint metal",
+   "details": [
+    "cast line",
+    "set screw sunk 3",
+    "rust ring"
+   ]
+  },
+  {
+   "id": "beams",
+   "shape": "Round tubes along the long sides and across the ends under each deck.",
+   "size_mm": [
+    6300,
+    60,
+    60
+   ],
+   "joins": "end in the joints",
+   "photos": [
+    "g37-gr-rail",
+    "g37-gr-whole"
+   ],
+   "material": "Dirty tube steel",
+   "details": [
+    "scraped by crates",
+    "light sag of 8"
+   ]
+  },
+  {
+   "id": "decks",
+   "shape": "Four sheet decks of 1600 long pieces with folded edges, resting on the tubes.",
+   "size_mm": [
+    6333,
+    72,
+    1322
+   ],
+   "joins": "screwed on the cross tubes",
+   "photos": [
+    "g34-ss-open",
+    "g34-ss-parts"
+   ],
+   "material": "Stained deck sheet",
+   "details": [
+    "joint gaps 3",
+    "bent lip",
+    "dried brown stain"
+   ]
+  },
+  {
+   "id": "feet",
+   "shape": "Round foot flanges with four holes below each upright. Cast ring with a short collar that takes the tube end.",
+   "size_mm": [
+    150,
+    20,
+    150
+   ],
+   "joins": "set screw at the tube, floor anchors",
+   "photos": [
+    "g37-gr-base"
+   ],
+   "material": "Cast joint metal",
+   "details": [
+    "rust ring",
+    "one missing anchor"
+   ]
+  },
+  {
+   "id": "end-braces",
+   "shape": "Two diagonal tubes at the short ends to stop the frame from leaning.",
+   "size_mm": [
+    42,
+    1900,
+    42
+   ],
+   "joins": "clamp joints at both ends",
+   "photos": [
+    "g37-gr-clamp"
+   ],
+   "material": "Dirty tube steel",
+   "details": [
+    "paint drops",
+    "scrape"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "set-screw",
+   "type": "sunk set screw",
+   "head": "none",
+   "drive": "hex socket",
+   "finish": "dull zinc",
+   "size_mm": [
+    10,
+    10,
+    10
+   ],
+   "count": 64,
+   "where": "two at each joint",
+   "photos": [
+    "g37-gr-clamp"
+   ]
+  },
+  {
+   "id": "anchor",
+   "type": "anchor bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    13,
+    16,
+    13
+   ],
+   "count": 32,
+   "where": "foot flanges",
+   "photos": [
+    "g37-gr-base"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dirty tube steel",
+   "scan": [
+    "Metal027",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.42,
+    0.42,
+    0.42
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "above the feet and below joints",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "hand dirt",
+     "where": "900 to 1600 height",
+     "how": "darker greasy patch with single finger ovals 12 to 18 wide"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper sides",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "scratches",
+     "where": "beam fronts",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Cast joint metal",
+   "scan": [
+    "Metal041A",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.376,
+    0.373,
+    0.361
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "set screws and rims",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "old grease",
+     "where": "lower joints",
+     "how": "brown-black smooth film that catches dust, soft edge"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "zinc skin at the edges",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Stained deck sheet",
+   "scan": [
+    "Metal027",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.42,
+    0.408,
+    0.384
+   ],
+   "roughness": [
+    0.4,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "brown stains",
+     "where": "one large brown spread per deck",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    },
+    {
+     "what": "scratches",
+     "where": "pull marks",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "rust",
+     "where": "joints",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "grey dust",
+     "where": "rear half",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dirty tube steel",
+   "Cast joint metal",
+   "Stained deck sheet",
+   "Dull zinc hardware"
+  ],
+  "labels and print": {
+   "absent": "plain part without any text in the original"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "decks"
+  ],
+  "vents and grilles": {
+   "absent": "open frame"
+  },
+  "hinges and latches": {
+   "absent": "clamped, nothing turns"
+  },
+  "feet and casters": [
+   "feet"
+  ],
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": {
+   "absent": "clamped frame without welds"
+  },
+  "back": [
+   "uprights",
+   "beams"
+  ],
+  "underside": [
+   "decks",
+   "beams"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "round joints with screws, tubes 14 sides, deck lips"
+  },
+  {
+   "triangles": 2100,
+   "keeps": "tubes 8 sides, joints as short sleeves"
+  },
+  {
+   "triangles": 560,
+   "keeps": "tubes 4 sides, decks"
+  },
+  {
+   "triangles": 120,
+   "keeps": "four decks and eight lines"
+  }
+ ],
+ "steps": [
+  "Set eight uprights and four decks on the original lines",
+  "Build joint, foot and cap once and copy them",
+  "Add beams, end braces and deck sheets with real gaps",
+  "Bake set screws and folded lips for the far levels",
+  "Paint stain, rust and dust by place, mirror nothing",
+  "Check free passage and floor contact of each foot"
+ ],
+ "proof": [
+  "Front and end beside the original",
+  "Joint with set screws close",
+  "Deck joint and lip from below",
+  "Foot flange with rust ring",
+  "Whole shelf from the hall floor",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Are the end braces in the original?",
+   "chosen": "No, added as real safety part, kept thin",
+   "why": "A free frame of 4.3 m height without any brace would not stand; they change the outline only at the ends."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g37-gr-whole": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g34-ss-open": {
+   "object": "steel shelf rack",
+   "source": "https://www.cisco-eagle.com/storage/shelving/Steelshelving/ClipperShelvingInstallation.pdf#page=2",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-posts": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 2)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-clamp": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 14)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-saddle": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 12)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-rail": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 4)",
+   "license": "unstated, reference use only"
+  },
+  "g34-ss-parts": {
+   "object": "steel shelf rack",
+   "source": "https://www.cisco-eagle.com/storage/shelving/Steelshelving/ClipperShelvingInstallation.pdf#page=1",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-base": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 9)",
+   "license": "unstated, reference use only"
+  }
+ }
+}

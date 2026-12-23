@@ -1,0 +1,443 @@
+{
+ "object": "Large steel cover plate of the indoor fence",
+ "slug": "fence-gate-indoor",
+ "file": "none, no remake exists yet",
+ "original": {
+  "size_mm": [
+   2762,
+   3068,
+   43
+  ],
+  "features": [
+   "nearly square plate lying flat, 2762 x 3068",
+   "upper face plain rusty steel",
+   "lower face worn diamond plate inside a rusty frame about 120 wide",
+   "thin edge 43 high"
+  ],
+  "places": [
+   "1 plate in sr2_intsrmisprison, lying at height 47.8"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake exists; faces are flat pictures, the frame has no depth, the name says gate but it lies flat"
+  ],
+  "keep": [
+   "place, turn and outer size of every copy in the game"
+  ]
+ },
+ "counterpart": {
+  "variant": "Shop made steel floor plate on an angle frame with stiffeners, after a floor access door leaf",
+  "why": "The object is a flat cover, not a gate. A photographed steel floor door shows how the plate, angle frame and stiffeners below are joined; the diamond plate follows photographed sheets.",
+  "sources": [
+   "accessdoorsandpanels.com: Type Q steel floor hatch, open",
+   "bestaccessdoors.com: floor hatch drawing",
+   "photo of diamond plate sheets",
+   "game mesh b4"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://bestaccessdoors.com (floor hatch drawing) and the photo of plain diamond plate sheets",
+   "note": "A shop welded floor plate of angle steel, stiffeners and raised pattern sheet. It is not a product with a model; rolled pattern plate and angle frames have looked the same since the early 20th century."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "plate",
+   "mm": [
+    2762.0,
+    3068.0
+   ],
+   "note": "2762 x 3068",
+   "from": "game mesh"
+  },
+  {
+   "what": "whole depth",
+   "mm": 43,
+   "from": "game mesh"
+  },
+  {
+   "what": "frame width",
+   "mm": 120.0,
+   "note": "about 120",
+   "from": "read from the picture of the underside"
+  },
+  {
+   "what": "top sheet",
+   "mm": 6,
+   "from": "estimate, usual floor plate"
+  },
+  {
+   "what": "angle frame",
+   "mm": [
+    120.0,
+    37.0,
+    8.0
+   ],
+   "note": "120 x 37 x 8",
+   "from": "estimate that fills the depth of the original"
+  },
+  {
+   "what": "diamond pitch",
+   "mm": 30.0,
+   "note": "about 30",
+   "from": "estimate for plate with one direction pairs"
+  },
+  {
+   "what": "sheet joint",
+   "mm": 1534.0,
+   "note": "at 1534",
+   "from": "estimate: two sheets, since 2762 x 3068 is wider than common sheets"
+  }
+ ],
+ "views": {
+  "front": [
+   "g9-tread-sheets"
+  ],
+  "top": [
+   "g9-tread-sheets"
+  ],
+  "back": [
+   "g9-hatch-open"
+  ],
+  "side": [
+   "g9-hatch-draw"
+  ],
+  "underside": [
+   "g9-hatch-open"
+  ]
+ },
+ "parts": [
+  {
+   "id": "top-sheets",
+   "shape": "Two steel sheets 6 thick with a 3 joint across the middle, edges ground to 1.",
+   "size_mm": [
+    2762,
+    1532,
+    6
+   ],
+   "joins": "welded on the frame",
+   "photos": [
+    "g9-hatch-draw",
+    "g9-tread-sheets"
+   ],
+   "material": "Rusted plate steel",
+   "details": [
+    "sag of 4 in the middle",
+    "two lift holes 25 across near one side"
+   ]
+  },
+  {
+   "id": "frame",
+   "shape": "Welded angle frame 120 wide with butt joints at the corners.",
+   "size_mm": [
+    2762,
+    3068,
+    37
+   ],
+   "joins": "round the lower side",
+   "photos": [
+    "g9-hatch-open"
+   ],
+   "material": "Rusted plate steel",
+   "details": [
+    "inner edge is a real step 31 deep",
+    "corner welds visible"
+   ]
+  },
+  {
+   "id": "diamond-sheets",
+   "shape": "Diamond plate 5 thick inside the frame, raised pattern facing down.",
+   "size_mm": [
+    2522,
+    2828,
+    5
+   ],
+   "joins": "welded to the stiffeners",
+   "photos": [
+    "g9-tread-sheets"
+   ],
+   "material": "Worn diamond plate",
+   "details": [
+    "pattern in the normal map, real relief 1.2",
+    "joint at the same line as the top"
+   ]
+  },
+  {
+   "id": "stiffeners",
+   "shape": "Three straight flat steel bars 8 thick and 26 high, evenly spaced across the inside.",
+   "size_mm": [
+    2522,
+    8,
+    26
+   ],
+   "joins": "welded between both sheets",
+   "photos": [
+    "g9-hatch-open"
+   ],
+   "material": "Rusted plate steel",
+   "details": [
+    "hidden; seen only through the lift holes"
+   ]
+  },
+  {
+   "id": "weld-beads",
+   "shape": "Weld beads 8 wide, 50 long with 100 gaps along the inner frame edge.",
+   "size_mm": [
+    50,
+    8,
+    4
+   ],
+   "joins": "between frame and diamond sheet",
+   "photos": [
+    "g9-hatch-open"
+   ],
+   "material": "Weld seams",
+   "details": [
+    "uneven lengths, spatter near the corners"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "hold-screws",
+   "type": "flat head machine screw",
+   "head": "dome 18 across",
+   "drive": "hex socket",
+   "finish": "rusty",
+   "size_mm": [
+    18,
+    18,
+    1
+   ],
+   "count": 12,
+   "where": "four on each long side, two on each short side, 60 from the edge",
+   "photos": [
+    "g9-hatch-open"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Rusted plate steel",
+   "scan": [
+    "Rust006",
+    "rusty_metal_sheet",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.12,
+    0.08,
+    0.055
+   ],
+   "roughness": [
+    0.68,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "walked paths",
+     "where": "middle",
+     "how": "smoother dark steel"
+    },
+    {
+     "what": "blue grey rests",
+     "where": "edges and corners",
+     "how": "thin mill scale islands"
+    },
+    {
+     "what": "water marks",
+     "where": "round the lift holes",
+     "how": "pale rings"
+    },
+    {
+     "what": "scratches",
+     "where": "lengthwise",
+     "how": "bright fine lines"
+    }
+   ],
+   "uv": "top as one island at .8 px per mm with tiled close detail"
+  },
+  {
+   "name": "Worn diamond plate",
+   "scan": [
+    "DiamondPlate001",
+    "Rust003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.3,
+    0.28,
+    0.25
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "bright tips",
+     "where": "raised diamonds",
+     "how": "bare steel"
+    },
+    {
+     "what": "rust film",
+     "where": "between the diamonds",
+     "how": "brown"
+    },
+    {
+     "what": "dark patches",
+     "where": "irregular",
+     "how": "oil and soot as in the original"
+    }
+   ],
+   "uv": "pattern at true size, 30 mm pitch, tiled, stains at .5 px per mm"
+  },
+  {
+   "name": "Weld seams",
+   "scan": [
+    "Metal053C",
+    "Rust004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.16,
+    0.12,
+    0.095
+   ],
+   "roughness": [
+    0.55,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "whole bead",
+     "how": "brown"
+    },
+    {
+     "what": "spatter",
+     "where": "beside the bead",
+     "how": "dots 1 to 2 mm"
+    },
+    {
+     "what": "soot",
+     "where": "heat zone",
+     "how": "dark rim"
+    }
+   ],
+   "uv": "bead strip at 3 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Rusted plate steel",
+   "Worn diamond plate",
+   "Weld seams"
+  ],
+  "labels and print": {
+   "absent": "bare steel, no print in the original"
+  },
+  "seams and panel gaps": [
+   "top-sheets"
+  ],
+  "vents and grilles": {
+   "absent": "closed plate"
+  },
+  "hinges and latches": {
+   "absent": "fixed plate without hinges"
+  },
+  "feet and casters": {
+   "absent": "rests on the structure"
+  },
+  "cables and strain relief": {
+   "absent": "no wiring"
+  },
+  "welds": [
+   "weld-beads"
+  ],
+  "screens and lights": {
+   "absent": "no lamp or screen here"
+  },
+  "back": [
+   "frame"
+  ],
+  "underside": [
+   "diamond-sheets",
+   "frame"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 720,
+   "keeps": "frame step, beads, lift holes, screws"
+  },
+  {
+   "triangles": 220,
+   "keeps": "frame step, no beads"
+  },
+  {
+   "triangles": 60,
+   "keeps": "frame step only"
+  },
+  {
+   "triangles": 24,
+   "keeps": "box with edge step"
+  }
+ ],
+ "steps": [
+  "Copy the outline of b4 at its place and height.",
+  "Build top sheets with joint, sag and lift holes.",
+  "Add the angle frame below with a real step.",
+  "Set the diamond sheets into the frame, pattern down.",
+  "Add weld beads and countersunk screws.",
+  "Paint walked paths above and oil patches below as in the original.",
+  "Check from the floor below, because that side is seen most."
+ ],
+ "proof": [
+  "Top beside the original",
+  "Underside beside the original",
+  "Frame corner with welds at 400 mm",
+  "Lift hole and joint",
+  "Edge from the side",
+  "In place at the indoor fence"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Gate or plate?",
+   "chosen": "Flat plate, kept fixed",
+   "why": "The mesh lies level at 47.8 with different pictures above and below and no hinge."
+  },
+  {
+   "question": "Which side carries the diamond pattern?",
+   "chosen": "The lower side, as in the original",
+   "why": "Real floors have it on top, but the visible side from below shows it in the game."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g9-tread-sheets": {
+   "object": "fence gate indoor",
+   "source": "https://www.metalsupermarkets.com/what-is-a-checker-plate/",
+   "license": "unstated, reference use only"
+  },
+  "g9-hatch-open": {
+   "object": "fence gate indoor",
+   "source": "https://accessdoorsandpanels.com/30-x-48-type-q-steel-floor-hatch-angle-frame",
+   "license": "unstated, reference use only"
+  },
+  "g9-hatch-draw": {
+   "object": "fence gate indoor",
+   "source": "https://www.bestaccessdoors.com/48-x-48-steel-floor-access-door-300-lbsqft-loading",
+   "license": "unstated, reference use only"
+  }
+ }
+}

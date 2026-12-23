@@ -1,0 +1,683 @@
+{
+ "object": "Free standing stone clad stage wall with a round Ultor sun relief",
+ "slug": "ultor-sun-stage-wall",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   2095,
+   6323,
+   5805
+  ],
+  "features": [
+   "box like wall 5805 wide, 6323 high and 2095 deep, open at the back",
+   "front and top of dark grey stone slabs laid diagonally with thin pale joints and brown vertical drip dirt (C31_Marble with body tint .569 gives RGB 97,97,97, joints 195",
+   "tint.py prints 168 because it skips this shader)",
+   "both sides of plain dark brown metal",
+   "round relief on the front, 2970 across, 145 deep: outer disc brown (RGB 94,85,78), pale rim ring (RGB 161,157,154), eight small sun rays with leaf like heads, a yellow ring line (RGB 191,154,53)",
+   "centre of the relief at about 3400 high"
+  ],
+  "places": [
+   "sr2_ug_chunk159_mall_int A99, 8 copies beside the four stages"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Stone clad steel frame wall with a cut metal wall emblem",
+  "why": "cut metal letters and emblems on stone lobby walls are usual; the form is the Ultor sun of the game",
+  "sources": [
+   "Original mesh A99: outline of rays and rings",
+   "Library photos g27-mw-slabs, g27-mw-polish, g35-gt-tile, g40-ev-nix",
+   "library.py brand ULTOR: cut/ultor-security.png for comparison of the sun"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic stone cladding and cut metal emblem; no product",
+   "note": "usual well before 2008 by general knowledge"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Wall (2095 x 6323 x 5805)",
+   "mm": [
+    2095,
+    6323,
+    5805
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Relief across (2970 to 3000)",
+   "mm": [
+    2970,
+    3000
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Relief depth",
+   "mm": 145,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Inner disc (1520 across)",
+   "mm": [
+    1520
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Yellow line ring (2810 across)",
+   "mm": [
+    2810
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Slab (800 x 800, turned 45 degrees)",
+   "mm": [
+    800,
+    800,
+    45
+   ],
+   "from": "read from the front view"
+  },
+  {
+   "what": "Slab thickness",
+   "mm": 20,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Side sheet",
+   "mm": 2,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g40-ev-nix",
+   "g27-mw-polish"
+  ],
+  "back": [
+   "g27-pf-frame",
+   "g10-ph-strut"
+  ],
+  "side": [
+   "g27-mw-slabs",
+   "g37-el-entr"
+  ],
+  "top": [
+   "g35-gt-tile"
+  ],
+  "underside": [
+   "g27-pf-frame"
+  ]
+ },
+ "parts": [
+  {
+   "id": "stone-front",
+   "shape": "Dark grey polished slabs 800 by 800 set on the diagonal, joints 4, cut triangles along all edges, front corners with a dark metal angle",
+   "size_mm": [
+    20,
+    6323,
+    5630
+   ],
+   "joins": "mortar and pins on a backing board",
+   "photos": [
+    "g40-ev-nix",
+    "g27-mw-polish",
+    "g35-gt-tile"
+   ],
+   "material": "Dark grey stone slab",
+   "details": [
+    "drip lines from the top",
+    "three cracked slabs",
+    "hand film low"
+   ]
+  },
+  {
+   "id": "stone-top",
+   "shape": "Same dark slabs 800 by 800 laid flat on the level top, front edge mitred to the front slabs, side edges flush with the metal",
+   "size_mm": [
+    1930,
+    20,
+    5630
+   ],
+   "joins": "laid on the frame",
+   "photos": [
+    "g27-mw-slabs"
+   ],
+   "material": "Dark grey stone slab",
+   "details": [
+    "thick dust",
+    "one forgotten cable tie"
+   ]
+  },
+  {
+   "id": "sides",
+   "shape": "Plain brown metal sheets in three heights with folded front edge 25 and flat joints",
+   "size_mm": [
+    2030,
+    6320,
+    2
+   ],
+   "joins": "screwed to the frame",
+   "photos": [
+    "g37-el-entr",
+    "g40-ev-hansen2"
+   ],
+   "material": "Dark brown metal",
+   "details": [
+    "kick dents",
+    "tape rests",
+    "screw line"
+   ]
+  },
+  {
+   "id": "back-frame",
+   "shape": "Open back with square tubes 80, three level rails, diagonal braces and the bare rear of the backing board",
+   "size_mm": [
+    1900,
+    6200,
+    5500
+   ],
+   "joins": "floor plates with anchors",
+   "photos": [
+    "g27-pf-frame",
+    "g10-ph-strut"
+   ],
+   "material": "Black frame steel",
+   "details": [
+    "weld beads",
+    "chalk marks",
+    "dust and a paper cup on the rail"
+   ]
+  },
+  {
+   "id": "disc",
+   "shape": "Truly round brown metal disc 2970 across standing 60 off the stone with a rounded edge radius 6",
+   "size_mm": [
+    60,
+    2970,
+    2970
+   ],
+   "joins": "eight hidden studs",
+   "photos": [
+    "g37-el-entr"
+   ],
+   "material": "Dark brown metal",
+   "details": [
+    "lower half with finger film",
+    "dust on the upper edge"
+   ]
+  },
+  {
+   "id": "rim-ring",
+   "shape": "Pale metal ring 110 wide round the disc, 145 deep in all, inner and outer edges rounded radius 4",
+   "size_mm": [
+    145,
+    2970,
+    2970
+   ],
+   "joins": "bolted through the disc",
+   "photos": [
+    "g37-el-entr"
+   ],
+   "material": "Brushed pale steel",
+   "details": [
+    "brush lines run round",
+    "two joints"
+   ]
+  },
+  {
+   "id": "sun-rays",
+   "shape": "Eight cut pale metal rays with the leaf like heads of the original on one ring, 36 thick",
+   "size_mm": [
+    36,
+    2200,
+    2200
+   ],
+   "joins": "pinned 12 off the disc",
+   "photos": [
+    "g40-sg-cache",
+    "g40-sg-media"
+   ],
+   "material": "Brushed pale steel",
+   "details": [
+    "sharp clean outline",
+    "shadow gap",
+    "dust on the level edges"
+   ]
+  },
+  {
+   "id": "yellow-line",
+   "shape": "Thin yellow metal ring 2810 across and 30 wide inside the rim, and a second round the inner disc 1520",
+   "size_mm": [
+    8,
+    2810,
+    2810
+   ],
+   "joins": "glued and pinned",
+   "photos": [
+    "g40-sg-media"
+   ],
+   "material": "Yellow painted metal",
+   "details": [
+    "scratches",
+    "paint gone at one pin"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "side-screw",
+   "type": "countersunk screw",
+   "head": "flat",
+   "drive": "cross slot",
+   "finish": "dull steel",
+   "size_mm": [
+    9,
+    0
+   ],
+   "count": 36,
+   "where": "side sheets",
+   "photos": [
+    "g37-el-entr"
+   ]
+  },
+  {
+   "id": "floor-anchor",
+   "type": "hex nut on stud",
+   "head": "hex",
+   "drive": "hex 19",
+   "finish": "zinc",
+   "size_mm": [
+    19,
+    10
+   ],
+   "count": 8,
+   "where": "floor plates",
+   "photos": [
+    "g10-ph-bolt"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "ultor-sun",
+   "text": "",
+   "symbol": "Ultor sun: eight rays with leaf heads round a ring",
+   "source": "original mesh A99",
+   "size_mm": [
+    2970,
+    2970
+   ],
+   "place": "middle of the front, centre 3400 high",
+   "sits": "raised metal relief 145 deep",
+   "brand": "ULTOR",
+   "brand_file": "cut/ultor-security.png",
+   "brand_texture": "outline from the mesh, no picture needed"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Dark grey stone slab",
+   "scan": [
+    "Granite004A",
+    "Granite006B",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.38,
+    0.38,
+    0.38
+   ],
+   "roughness": [
+    0.15,
+    0.45
+   ],
+   "wear": [
+    {
+     "what": "pale joints",
+     "where": "all joints",
+     "how": "3 wide, pale grey filler with dirt in the lower half"
+    },
+    {
+     "what": "hand film",
+     "where": "900 to 1500 high or walked lane",
+     "how": "dull clouds on the polish"
+    },
+    {
+     "what": "chips",
+     "where": "free corners",
+     "how": "small pale shells 4 to 12"
+    },
+    {
+     "what": "drip dirt",
+     "where": "below ledges",
+     "how": "thin brown vertical lines"
+    }
+   ],
+   "uv": "1024 px per slab, eight different slabs turned at random; second UV set for drips"
+  },
+  {
+   "name": "Dark brown metal",
+   "scan": [
+    "Metal041A",
+    "PaintedMetal012",
+    "Fingerprints006",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.369,
+    0.333,
+    0.306
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "kick dents",
+     "where": "lowest 400",
+     "how": "soft dents with bright scratch"
+    },
+    {
+     "what": "finger film",
+     "where": "900 to 1500",
+     "how": "dull"
+    },
+    {
+     "what": "dust",
+     "where": "upper edges",
+     "how": "grey"
+    }
+   ],
+   "uv": "512 px per m, one sheet per side"
+  },
+  {
+   "name": "Brushed pale steel",
+   "scan": [
+    "Metal009",
+    "Metal049B",
+    "Fingerprints006",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.631,
+    0.616,
+    0.604
+   ],
+   "roughness": [
+    0.28,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "where hands reach, 850 to 1500 above the floor",
+     "how": "darker cloudy prints on the brush lines"
+    },
+    {
+     "what": "fine scratches",
+     "where": "lower half and edges",
+     "how": "short bright lines across the brush direction"
+    },
+    {
+     "what": "dirt in corners",
+     "where": "against frames, screws and joints",
+     "how": "grey-brown line 2 to 6 wide"
+    },
+    {
+     "what": "cleaning runs",
+     "where": "below level edges",
+     "how": "thin pale dried streaks"
+    }
+   ],
+   "uv": "brush lines run with the length of each strip; trim sheet 1024 px per m, every piece starts at another place; second UV set for prints and dirt"
+  },
+  {
+   "name": "Yellow painted metal",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal012",
+    "Scratches003",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.749,
+    0.604,
+    0.208
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Black frame steel",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.15,
+    0.15,
+    0.155
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners from 300 to 1700",
+     "how": "dark grey steel shows as a line 1 to 3 wide"
+    },
+    {
+     "what": "cleaner film",
+     "where": "beside the glass",
+     "how": "pale dried run marks and wipe arcs"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and at door posts",
+     "how": "bare spots 3 to 15, a few with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces of level bars",
+     "how": "grey film, thick where no hand reaches"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m along the bar, each bar offset; edge wear from a curvature mask in the second UV set"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark grey stone slab",
+   "Dark brown metal",
+   "Brushed pale steel"
+  ],
+  "labels and print": [
+   "sun-rays"
+  ],
+  "seams and panel gaps": [
+   "stone-front",
+   "sides"
+  ],
+  "vents and grilles": {
+   "absent": "open at the back"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": [
+   "back-frame"
+  ],
+  "cables and strain relief": {
+   "absent": "no wire: the original relief is not lit"
+  },
+  "welds": [
+   "back-frame"
+  ],
+  "screens and lights": {
+   "absent": "not lit in the original"
+  },
+  "back": [
+   "back-frame"
+  ],
+  "underside": [
+   "back-frame",
+   "rim-ring"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 6800,
+   "keeps": "rings 96 sided, ray outline with edges and gap, frame with braces"
+  },
+  {
+   "triangles": 2900,
+   "keeps": "rings 48 sided"
+  },
+  {
+   "triangles": 820,
+   "keeps": "rings 24 sided, rays flat"
+  },
+  {
+   "triangles": 110,
+   "keeps": "box with sun picture"
+  }
+ ],
+ "steps": [
+  "Trace rays, rings and slab net from A99 and smooth every round line.",
+  "Build the tube frame and backing with floor plates.",
+  "Lay the slabs diagonally from the relief centre outward.",
+  "Turn disc and rings, cut the rays and pin them with a shadow gap.",
+  "Fold the side sheets and screw them to the frame.",
+  "Paint drips from the top edge and dust on all level edges."
+ ],
+ "proof": [
+  "Front beside the original, sun not mirrored.",
+  "Low angle over the relief.",
+  "Open back with frame.",
+  "Corner of stone and metal.",
+  "Whole wall beside the stage."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Colour of the slabs",
+   "chosen": "dark grey about RGB 97",
+   "why": "the picture C31 is dark; its tints here are 1.0 and .569, which gives pale joints on dark slabs"
+  },
+  {
+   "question": "Open back of the wall",
+   "chosen": "kept and finished as a frame",
+   "why": "the mesh has no rear wall and the back can be walked round"
+  }
+ ],
+ "open": [],
+ "repeats": "Repeats are hidden in three ways: slab turn and drip dirt are drawn new for two versions; neighbouring pieces start at a different offset; the second UV set carries one-off dirt drawn for this place only.",
+ "max_distance_to_old_surface_mm": 15,
+ "openings": [],
+ "photo_sources": {
+  "g40-ev-nix": {
+   "object": "lobby elevator blocks",
+   "source": "https://www.loc.gov/item/2010718961/",
+   "license": "unstated, reference use only"
+  },
+  "g27-mw-polish": {
+   "object": "morning set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Granite_slab_in_a_warehouse_in_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g27-pf-frame": {
+   "object": "news desk platform",
+   "source": "https://www.pioneerdrama.com/Newsletter/Articles/Stage_Platform.asp",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-strut": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Static_Detonation_Chamber_1200_(52730006567),_pipe_clamp.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g27-mw-slabs": {
+   "object": "morning set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Slabs_of_granite_(Berlin_2008).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-el-entr": {
+   "object": "elevator doors",
+   "source": "https://cfm.va.gov/cfm/til/sDetail/Div14ConveyEquip/SD142100-08.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g35-gt-tile": {
+   "object": "granite tile",
+   "source": "https://solidshape.com/collections/gray-tile/products/gris-carmel-12x12-speckled-granite-tile",
+   "license": "unstated, reference use only"
+  },
+  "g40-ev-hansen2": {
+   "object": "lobby elevator blocks",
+   "source": "https://www.loc.gov/item/2020724047/",
+   "license": "unstated, reference use only"
+  },
+  "g40-sg-cache": {
+   "object": "rounds square sign",
+   "source": "https://commons.wikimedia.org/wiki/File:Cache_Store;_Southern_Park_Mall;_Boardman_OH.png",
+   "license": "unstated, reference use only"
+  },
+  "g40-sg-media": {
+   "object": "rounds square sign",
+   "source": "https://commons.wikimedia.org/wiki/File:Closeup_of_Media_Play_Logo;_Cincinnati_Mills;_Cincinnati_OH.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bolt": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Bolt_Nice_Light.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,465 @@
+{
+ "object": "Poker hand, five cards face down",
+ "slug": "playing-cards",
+ "file": "PrisonNext/Review/game/LOD0/10429.glb",
+ "simple": true,
+ "original": {
+  "size_mm": [
+   140,
+   171,
+   3
+  ],
+  "features": [
+   "five cards fanned, backs up",
+   "white border around a green picture",
+   "sea picture: trident pointing down on one side, upright mermaid on the other, seaweed between, pale coral in the corners",
+   "face in the texture is a jack of clubs"
+  ],
+  "places": [
+   "prison interior, sr2_intsrmisprison02, at 1637.8, 37.5, -1092.3"
+  ]
+ },
+ "current": {
+  "faults": [
+   "back is a green checker pattern; the original has a picture",
+   "cards look like thick plastic plates",
+   "no print on the faces",
+   "all cards perfectly flat and clean"
+  ],
+  "keep": [
+   "fan position of the five cards",
+   "white border",
+   "green color"
+  ]
+ },
+ "counterpart": {
+  "variant": "Large playing cards with one-color mermaid back, French Line deck as print reference",
+  "why": "The old deck shows the same kind of drawing: mermaids and sea life in one color with a white border. The game uses green, a trident and one mermaid, which are kept.",
+  "sources": [
+   "https://www.chairish.com/product/32241910/vintage-french-line-playing-cards",
+   "https://commons.wikimedia.org/wiki/File:Playing_Cards,_USS_Arkansas_(BB-33)_(28681511792).jpg"
+  ],
+  "period": {
+   "introduced": "before 1970",
+   "source": "https://www.chairish.com/product/32241910/vintage-french-line-playing-cards",
+   "note": "Dealers do not agree: this deck is listed as early 20th century or 1930s, and a like French Line deck is offered as about 1962. All dates are older than 1970; no printed year was found."
+  }
+ },
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "moving": [],
+ "fasteners": [],
+ "open": [],
+ "dimensions": [
+  {
+   "what": "card",
+   "mm": [
+    120,
+    71
+   ],
+   "from": "original mesh, middle card lies straight"
+  },
+  {
+   "what": "card thickness",
+   "mm": 0.3,
+   "from": "usual playing card board; the original has flat sheets"
+  },
+  {
+   "what": "fan angles",
+   "mm": [
+    20,
+    10,
+    0,
+    -10,
+    -20
+   ],
+   "from": "computed from the box size of each card in the original mesh"
+  },
+  {
+   "what": "card centers x",
+   "mm": [
+    7.5,
+    1,
+    1,
+    1,
+    7.5
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "card centers y",
+   "mm": [
+    -59,
+    -42.5,
+    -27.5,
+    -9.5,
+    4
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "whole height",
+   "mm": 3,
+   "from": "original mesh, from z -12 to -9"
+  },
+  {
+   "what": "corner radius",
+   "mm": 4,
+   "from": "measured in g5-card-edges relative to the card, scaled"
+  },
+  {
+   "what": "border at the long sides and at the ends",
+   "mm": [
+    5.3,
+    7
+   ],
+   "from": "original texture mapped on the card"
+  }
+ ],
+ "views": {
+  "front": [
+   "g5-card-fan"
+  ],
+  "back": [
+   "g5-card-deck"
+  ],
+  "side": [
+   "g5-card-edges"
+  ],
+  "top": [
+   "g5-card-mermaid"
+  ],
+  "underside": [
+   "g5-card-face"
+  ]
+ },
+ "parts": [
+  {
+   "id": "cards",
+   "shape": "Five card sheets 120 x 71 x 0.3 mm with 4 mm corner radius. Each lies on the one below at the given center and angle, bowed along its length by 0.8 to 2 mm, all different.",
+   "size_mm": [
+    120,
+    71,
+    0.3
+   ],
+   "joins": "Lie on each other; lowest touches the table at two edges",
+   "photos": [
+    "g5-card-fan",
+    "g5-card-edges",
+    "g5-card-box"
+   ],
+   "material": "CardBack",
+   "details": [
+    "edge as a real 0.3 mm side with cream core",
+    "top card has one bent corner lifted 2 mm",
+    "one card with a pressed fold across a corner",
+    "no two cards cut through each other"
+   ]
+  },
+  {
+   "id": "faces",
+   "shape": "Printed lower sides of the five cards with index at two corners and court figures mirrored about the middle.",
+   "size_mm": [
+    106,
+    60,
+    0.01
+   ],
+   "joins": "Same sheets seen from below",
+   "photos": [
+    "g5-card-face"
+   ],
+   "material": "CardFace",
+   "details": [
+    "picture frame line 0.4 mm",
+    "white border as on the back"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "back-picture",
+   "symbol": "sea picture: dark blue-green ground 31, 92, 99; left a trident with three prongs down, 88 mm long; right an upright mermaid, head and torso in the upper third with one arm raised to the right, narrow waist, tail with pale scale marks tapering down to a two-point fin; tall seaweed between them and along both edges; pale green coral branches in all four corners; plain green frame 74, 132, 104. Heads point to -X on the table",
+   "source": "SR2 texture cards1 for the layout, g5-card-mermaid for the line drawing style; draw new, no lettering",
+   "size_mm": [
+    106,
+    60
+   ],
+   "place": "upper side of all five cards, white border 5.3 mm at the sides, 7 mm at the ends",
+   "sits": "flat print in two greens and white lines 0.4 mm"
+  },
+  {
+   "id": "jack",
+   "text": "J of clubs",
+   "source": "SR2 texture cards1; index J with club at two corners, figure with red and yellow coat mirrored",
+   "size_mm": [
+    106,
+    60
+   ],
+   "place": "lower side of the top card",
+   "sits": "flat print"
+  },
+  {
+   "id": "other-faces",
+   "text": "J of diamonds, 8 of spades, 8 of hearts, 3 of diamonds",
+   "source": "own choice so the hand is possible; standard pip layout of the 52-card deck: 8 = two columns of three with two middle pips, 3 = one column",
+   "size_mm": [
+    106,
+    60
+   ],
+   "place": "lower sides of the other four cards, from top to bottom",
+   "sits": "flat print, black 30, 30, 32 and red 176, 34, 34"
+  }
+ ],
+ "materials": [
+  {
+   "name": "CardBack",
+   "scan": [
+    "Plastic013B",
+    "Scratches002",
+    "Fingerprints002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    74,
+    132,
+    104
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "uv": "Each card own island at 12 px per mm; linen relief of 0.5 mm grid, 0.02 mm deep.",
+   "wear": [
+    {
+     "what": "worn white edge",
+     "where": "corners and long edges",
+     "how": "print gone 0.5 to 2 mm"
+    },
+    {
+     "what": "crease",
+     "where": "second card, right corner",
+     "how": "white line 18 mm long"
+    },
+    {
+     "what": "finger grease",
+     "where": "lower halves",
+     "how": "smooth dull patches"
+    },
+    {
+     "what": "coffee ring part",
+     "where": "top card",
+     "how": "brown arc 30 mm long"
+    }
+   ]
+  },
+  {
+   "name": "CardFace",
+   "scan": [
+    "Plastic013B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    225,
+    221,
+    209
+   ],
+   "roughness": [
+    0.38,
+    0.58
+   ],
+   "uv": "Each face own island at 12 px per mm.",
+   "wear": [
+    {
+     "what": "grey rub",
+     "where": "raised middle of the bow",
+     "how": "light grey haze"
+    },
+    {
+     "what": "dirty corners",
+     "where": "index corners",
+     "how": "grey-brown fade"
+    },
+    {
+     "what": "scratches",
+     "where": "across the picture",
+     "how": "fine dull lines"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "CardBack",
+   "CardFace"
+  ],
+  "labels and print": [
+   "faces"
+  ],
+  "seams and panel gaps": {
+   "absent": "single sheets without seams"
+  },
+  "vents and grilles": {
+   "absent": "thin sheets without openings"
+  },
+  "hinges and latches": {
+   "absent": "nothing hinged, cards lie loose"
+  },
+  "feet and casters": {
+   "absent": "cards lie flat on the table"
+  },
+  "cables and strain relief": {
+   "absent": "nothing electrical"
+  },
+  "welds": {
+   "absent": "paper board, no welds"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "cards"
+  ],
+  "underside": [
+   "faces"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1000,
+   "keeps": "five bowed cards with round corners and both faces"
+  },
+  {
+   "triangles": 400,
+   "keeps": "five cards with fewer steps"
+  },
+  {
+   "triangles": 120,
+   "keeps": "five cards with cut corners"
+  },
+  {
+   "triangles": 20,
+   "keeps": "five flat cards"
+  }
+ ],
+ "steps": [
+  "Make one card 120 x 71 x 0.3 mm with rounded corners and enough rows to bend.",
+  "Place five copies at the original centers and angles.",
+  "Bend each one differently and settle them so none cut into another, total height 3 mm.",
+  "Draw the sea picture new as vector art over the enlarged original and in the line style of the French Line deck.",
+  "Draw the five faces with standard pips and one court figure each for the jacks.",
+  "Add linen relief, worn edges, crease and stain.",
+  "Make four distance levels, import again and render the proof pictures."
+ ],
+ "proof": [
+  "top view beside the original fan",
+  "close-up of the back picture beside the enlarged original texture",
+  "low side view: thickness, bows and shadows",
+  "from below: five faces",
+  "bent corner close-up"
+ ],
+ "reuse": [
+  "card sheet and faces can serve further decks"
+ ],
+ "decisions": [
+  {
+   "question": "What does the back picture show?",
+   "chosen": "A trident and a mermaid with coral",
+   "why": "At 64 px the shapes read as a fork with its prongs down and an upright scaled figure with a two-point tail fin. This is my reading of a blurred picture, the French Line deck supports it."
+  },
+  {
+   "question": "Real poker size is 89 x 64 mm. Shrink the cards?",
+   "chosen": "No, keep 120 x 71 mm",
+   "why": "That is the size in the game, close to tarot-size cards; the group must keep its outline."
+  },
+  {
+   "question": "All five cards use the same jack in the game. Repeat it?",
+   "chosen": "Use five different cards",
+   "why": "Five equal jacks of clubs would look like a mistake if a card is turned."
+  }
+ ],
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "card corners",
+   "original": "Cut square",
+   "real": "Punched with round corners",
+   "photos": [
+    "g5-card-fan",
+    "g5-card-edges"
+   ],
+   "build": "Corners rounded 4 on every card"
+  },
+  {
+   "feature": "card sheets",
+   "original": "Stiff flat plates",
+   "real": "Thin sheets, bowed by the hand",
+   "photos": [
+    "g5-card-fan",
+    "g5-card-edges"
+   ],
+   "build": "Thin curved cards that rest on one another without cutting"
+  },
+  {
+   "feature": "back picture",
+   "original": "Blurred green picture of 64 dots",
+   "real": "Fine line print in one color",
+   "photos": [
+    "g5-card-edges",
+    "g5-card-box"
+   ],
+   "build": "Trident and mermaid drawn again as sharp fine lines"
+  },
+  {
+   "feature": "faces",
+   "original": "The same jack on all",
+   "real": "Printed faces with index and figures",
+   "photos": [
+    "g5-card-face"
+   ],
+   "build": "Five different faces printed on the lower side"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has fine sharp lines and clear white borders",
+   "kept": "Sharp fine line print and white borders stay, now with the sea picture"
+  }
+ ],
+ "shared": {
+  "single": "One hand of five cards on the dining table of the prison, and its copy in the riot version of the same room."
+ },
+ "photo_sources": {
+  "g5-card-fan": {
+   "object": "playing cards",
+   "source": "https://commons.wikimedia.org/wiki/File:Playing_Cards,_USS_Arkansas_(BB-33)_(28681511792).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-card-deck": {
+   "object": "playing cards",
+   "source": "https://commons.wikimedia.org/wiki/File:Poker_night_(5822559208).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-card-edges": {
+   "object": "playing cards",
+   "source": "https://www.chairish.com/product/32241910/vintage-french-line-playing-cards",
+   "license": "unstated, reference use only"
+  },
+  "g5-card-mermaid": {
+   "object": "playing cards",
+   "source": "https://www.chairish.com/product/32241910/vintage-french-line-playing-cards",
+   "license": "unstated, reference use only"
+  },
+  "g5-card-face": {
+   "object": "playing cards",
+   "source": "https://www.chairish.com/product/32241910/vintage-french-line-playing-cards",
+   "license": "unstated, reference use only"
+  },
+  "g5-card-box": {
+   "object": "playing cards",
+   "source": "https://www.chairish.com/product/32241910/vintage-french-line-playing-cards",
+   "license": "unstated, reference use only"
+  }
+ }
+}

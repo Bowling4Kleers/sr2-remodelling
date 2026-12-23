@@ -1,0 +1,460 @@
+{
+ "object": "Long oval grey rail ring under the freezer ceiling",
+ "slug": "freezer-ring-rail",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1512,
+   1393,
+   17039
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: TT_DiamondPlateD_me [118 116 111] in set ring, B16_groundtest_co [77 82 84] in set ring, TT_Metal02D_me [210 211 210] in set ring. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: TT_Metal02D_me [210 211 210] looks like [110 109 109] on the faces that use it. Compare the finished model with these second numbers",
+   "long flat ring with round ends made of steel tube",
+   "rods up to the ceiling",
+   "grey diamond plate and light steel surfaces",
+   "hooks for sides of beef below"
+  ],
+  "places": [
+   "World position x, height, z in metres. 2 in sr2_intfamismeatplant: object 1061 at -538.4, 8.2, 615.2; object 1083 at -539.0, 8.2, 612.2. The ring hangs in the freezer room under the ceiling, 17 m long."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "closed loop meat rail in a cold room",
+  "why": "Real cold rooms use a bolted flat or tube rail on ceiling hangers; the carcass rail photo shows the use, the scale photo the hanger bolts.",
+  "sources": [
+   "row of beef sides on hooks under a rail - https://waltons.com/categories/trollies-rails",
+   "flat bar rail with wheel trolley, scale frame and hook - https://waltons.com/categories/trollies-rails",
+   "flat bar rail end with trolley on it - https://waltons.com/categories/trollies-rails",
+   "beef trolley: grooved wheel in a strap, swivel and round hook - https://waltons.com/categories/trollies-rails",
+   "old concrete cold room with coils near ceiling and stained floor - https://genemco.com/products/walk-in-freezer-door-with-refrigeration-coils-swvf389"
+  ],
+  "period": {
+   "introduced": 1974,
+   "source": "https://patents.google.com/patent/US3820195A/en (US patent, Meat hanging apparatus and the like, published 1974)",
+   "note": "Patent page opened, title and dates read there. Meat hook and hanging apparatus for rails."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (1512 x 1393 x 17039)",
+   "mm": [
+    1512,
+    1393,
+    17039
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "tube across",
+   "mm": 60,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "end radius",
+   "mm": 726,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "rod length",
+   "mm": 1250,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "rod across",
+   "mm": 20,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "ceiling plate (160 x 160)",
+   "mm": [
+    160,
+    160
+   ],
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "clamp width",
+   "mm": 80,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "joint sleeve",
+   "mm": 140,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-rl-carcass",
+   "g39-rl-scale"
+  ],
+  "back": [
+   "g39-rl-scale2"
+  ],
+  "side": [
+   "g39-rl-scale",
+   "g39-rl-carcass"
+  ],
+  "top": {
+   "none": "cold room rails were only photographed from below",
+   "tried": [
+    "Flickr tags coldstorage door",
+    "genemco.com collection evaporators",
+    "Flickr tags icicles pipe",
+    "Flickr tags frozen fish",
+    "Commons search cold storage door"
+   ],
+   "instead": "build rod nuts, plates and frost on the upper side of the tube"
+  },
+  "underside": [
+   "g39-rl-carcass",
+   "g39-rl-scale2"
+  ]
+ },
+ "parts": [
+  {
+   "id": "ring-tube",
+   "shape": "Round steel tube 60 across bent to a long ring with half circles at both ends and sleeve joints each 3000.",
+   "size_mm": [
+    1512,
+    60,
+    17039
+   ],
+   "joins": "sleeves with two set screws",
+   "photos": [
+    "g39-rl-carcass",
+    "g39-rl-scale"
+   ],
+   "material": "Light cold steel",
+   "details": [
+    "bright lower line",
+    "sleeve gaps",
+    "frost on top"
+   ]
+  },
+  {
+   "id": "rods",
+   "shape": "Threaded steel rods 20 across, straight up to the ceiling, pairs at each joint.",
+   "size_mm": [
+    20,
+    1250,
+    20
+   ],
+   "joins": "nut and washer at clamp and ceiling plate",
+   "photos": [
+    "g39-rl-scale",
+    "g39-rl-scale2"
+   ],
+   "material": "Light cold steel",
+   "details": [
+    "free thread 30 below the nut",
+    "ice bead"
+   ]
+  },
+  {
+   "id": "clamps",
+   "shape": "Two half shells round the tube with one bolt and an eye for the rod.",
+   "size_mm": [
+    80,
+    90,
+    80
+   ],
+   "joins": "bolted round the tube, rod goes through the eye",
+   "photos": [
+    "g39-rl-scale2"
+   ],
+   "material": "Dark cold plate",
+   "details": [
+    "bolt",
+    "chipped zinc",
+    "frost in the gap"
+   ]
+  },
+  {
+   "id": "ceiling-plates",
+   "shape": "Square plates 160 wide with four anchors and a welded nut. Plate 8 thick with rounded corners of 10.",
+   "size_mm": [
+    160,
+    8,
+    160
+   ],
+   "joins": "anchored in the concrete ceiling, seal line all round",
+   "photos": [
+    "g39-rl-scale"
+   ],
+   "material": "Dark cold plate",
+   "details": [
+    "rust ring on the ceiling",
+    "two paint drops"
+   ]
+  },
+  {
+   "id": "stops",
+   "shape": "Small end stops welded on the tube near the doors that keep hooks from sliding.",
+   "size_mm": [
+    60,
+    70,
+    20
+   ],
+   "joins": "welded across the upper half of the tube",
+   "photos": [
+    "g39-rl-trolley"
+   ],
+   "material": "Light cold steel",
+   "details": [
+    "bright hit mark",
+    "weld bead"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "rod-nut",
+   "type": "hex nut with washer",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    30,
+    16,
+    30
+   ],
+   "count": 24,
+   "where": "clamps and ceiling plates",
+   "photos": [
+    "g39-rl-scale"
+   ]
+  },
+  {
+   "id": "anchor",
+   "type": "anchor bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    13,
+    16,
+    13
+   ],
+   "count": 48,
+   "where": "ceiling plates, 4 each",
+   "photos": [
+    "g39-rl-scale2"
+   ]
+  },
+  {
+   "id": "clamp-bolt",
+   "type": "hex bolt with nut",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    13,
+    30,
+    13
+   ],
+   "count": 12,
+   "where": "clamp halves",
+   "photos": [
+    "g39-rl-scale2"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Light cold steel",
+   "scan": [
+    "Metal009",
+    "Metal010",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.804,
+    0.808,
+    0.804
+   ],
+   "roughness": [
+    0.25,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "rubbed bright",
+     "where": "lower running line",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    },
+    {
+     "what": "white frost",
+     "where": "upper half",
+     "how": "fine crystal film, thickest in inner corners"
+    },
+    {
+     "what": "rust",
+     "where": "threads and sleeves",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "dried blood",
+     "where": "three drops below hook places",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    }
+   ],
+   "uv": "Along the tube on a strip at 10.24 px per cm"
+  },
+  {
+   "name": "Dark cold plate",
+   "scan": [
+    "Metal041A",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.463,
+    0.455,
+    0.435
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "edges",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "white frost",
+     "where": "inner corners",
+     "how": "fine crystal film, thickest in inner corners"
+    },
+    {
+     "what": "dents",
+     "where": "one plate",
+     "how": "shallow dished spots 10 to 60 across, seen in the shine"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Light cold steel",
+   "Dark cold plate"
+  ],
+  "labels and print": {
+   "absent": "plain part without any text in the original"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "ring-tube"
+  ],
+  "vents and grilles": {
+   "absent": "plain tube"
+  },
+  "hinges and latches": {
+   "absent": "fixed ring"
+  },
+  "feet and casters": {
+   "absent": "hangs from the ceiling"
+  },
+  "cables and strain relief": {
+   "absent": "fixed ring without any wire"
+  },
+  "welds": [
+   "stops",
+   "ceiling-plates"
+  ],
+  "back": [
+   "ring-tube"
+  ],
+  "underside": [
+   "ring-tube",
+   "clamps"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3800,
+   "keeps": "tube 14 sides, clamps, nuts"
+  },
+  {
+   "triangles": 1700,
+   "keeps": "tube 10 sides, clamps as blocks"
+  },
+  {
+   "triangles": 520,
+   "keeps": "tube 6 sides, rods 3 sides"
+  },
+  {
+   "triangles": 120,
+   "keeps": "flat strip ring"
+  }
+ ],
+ "steps": [
+  "Bend the ring from the original points with true half circles",
+  "Set sleeves, clamps, rods and plates at the original hanger points",
+  "Add stops at both long sides near the doors",
+  "Paint the bright lower line, frost on top and rust at the anchors",
+  "Connect to the hooks of the overhead rail plan at the same height",
+  "Check distance to the ceiling fans and pipes"
+ ],
+ "proof": [
+  "Whole ring beside the original",
+  "Close view of clamp, rod and nut with frost",
+  "Round end from below",
+  "Ceiling plate with rust ring",
+  "Beef sides hanging on the ring",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Does the ring move?",
+   "chosen": "No, it stands still",
+   "why": "It has no scrolling material, unlike the green rail."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-rl-carcass": {
+   "object": "green overhead rail",
+   "source": "https://waltons.com/categories/trollies-rails",
+   "license": "unstated, reference use only"
+  },
+  "g39-rl-scale": {
+   "object": "green overhead rail",
+   "source": "https://waltons.com/categories/trollies-rails",
+   "license": "unstated, reference use only"
+  },
+  "g39-rl-scale2": {
+   "object": "green overhead rail",
+   "source": "https://waltons.com/categories/trollies-rails",
+   "license": "unstated, reference use only"
+  },
+  "g39-rl-trolley": {
+   "object": "green overhead rail",
+   "source": "https://waltons.com/categories/trollies-rails",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,832 @@
+{
+ "object": "Reading light",
+ "slug": "reading-light",
+ "file": "Ward02/game/LOD0/Light.glb",
+ "original": {
+  "features": [
+   "Long wood box with rounded front corners at both ends, orange-brown vertical and lengthwise grain",
+   "Pale grey-white panel set back below the wood top on the room side",
+   "End blocks thicker than the top, with a small step inward at the lower corners",
+   "Open bottom between the end blocks",
+   "Framed opening on the wall side"
+  ],
+  "places": [
+   "overBED_light_A04 over the bed row, lower edge 1734 mm over the floor",
+   "one per bed A02 to A06 at the head wall, turned with the beds"
+  ],
+  "size_mm": [
+   155.5,
+   1744.7,
+   186.4
+  ],
+  "game_mesh": "overBED_light_A04",
+  "game_triangles": 62
+ },
+ "current": {
+  "faults": [
+   "Panel is a flat strip on a slanted face; the game has a straight panel below a flat wood top",
+   "Smooth plastic-like wood, end blocks with a different color",
+   "No pull chain, no channel, no tubes, nothing on the back",
+   "Not lit"
+  ],
+  "keep": "Length and the idea of a wood case with white lens",
+  "picture": "reading-light.jpg"
+ },
+ "counterpart": {
+  "variant": "Simkar 101 two-lamp fluorescent fixture with real wood ends and rails, used as overbed wall light with pull chains",
+  "why": "Real 4 foot fluorescent fixture with solid wood end boards and white acrylic lens. A box of this form on the wall over a hospital bed is shown in patent drawings of 1979 and 1963; the overbed lights with wood ends show pull chains and wood color.",
+  "sources": [
+   "https://www.walmart.com/ip/Simkar-Fluorescent-Light-Fixture-2-Bulb-4-Ft-Solid-Oak-Ends/181983231",
+   "https://www.msecompany.net/hospital-durable-medical-equipment/hospital-room-lights/hospital-overbed-lights/",
+   "https://oldnorthinteriors.com/product-category/various/page/4/ (wood box, open bottom)",
+   "https://www.mebulbs.com/fxh656 (channel and sockets)",
+   "https://web.archive.org/web/20030619213317/http://www.simkar.com:80/specmain/specpage/qv/specs/decorative.pdf (sheet of 2003)",
+   "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4149222 (bed light box, 1979)",
+   "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3084247 (hospital bed light, 1963)"
+  ],
+  "period": {
+   "introduced": "by 2003",
+   "source": "Simkar decorative light sheets, page 145 Economical Wraparounds 101, WRW, WRCO, file of 3 March 2003, archived 19 June 2003: https://web.archive.org/web/20030619213317/http://www.simkar.com:80/specmain/specpage/qv/specs/decorative.pdf",
+   "note": "Fluorescent box lights on the wall over hospital beds are older: US 4,149,222 filed 1977 and US 3,084,247 filed 1961. The maker showed solid oak lights on its web site on 5 February 1998."
+  },
+  "chain_period": {
+   "introduced": "generic",
+   "source": "Plain ball chain on a pull switch",
+   "note": "Ball chains on lamp pull switches are a plain old form, sold without change for most of the twentieth century."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "overall length, depth, height",
+   "mm": [
+    1745,
+    155.5,
+    186.4
+   ],
+   "from": "game mesh measured"
+  },
+  {
+   "what": "end block thickness",
+   "mm": 48,
+   "from": "game mesh side view, 14 px of 3.6 mm"
+  },
+  {
+   "what": "top board thickness",
+   "mm": 42,
+   "from": "game mesh side view, 12 px"
+  },
+  {
+   "what": "panel visible size",
+   "mm": [
+    1640,
+    140
+   ],
+   "from": "game mesh side view"
+  },
+  {
+   "what": "panel set back from the front",
+   "mm": 26,
+   "from": "game mesh, angled view"
+  },
+  {
+   "what": "corner radius of the end blocks",
+   "mm": 14,
+   "from": "game mesh, cut corner"
+  },
+  {
+   "what": "lens thickness",
+   "mm": 3,
+   "from": "usual acrylic sheet, edge seen in g2-reading-light-framed"
+  },
+  {
+   "what": "tube diameter",
+   "mm": 26,
+   "from": "standard T8 lamp as sold with the fixture in the source"
+  },
+  {
+   "what": "pull chain ball",
+   "mm": 2.4,
+   "from": "standard number 3 ball chain of pull switches, 2.4 mm balls (3/32 inch)"
+  }
+ ],
+ "views": {
+  "front": [
+   "g2-reading-light-oak",
+   "g2-reading-light-wood-trim",
+   "g2-reading-light-framed",
+   "g2-reading-light-ward"
+  ],
+  "back": [
+   "g2-reading-light-channel"
+  ],
+  "side": [
+   "g2-reading-light-simkar-sheet",
+   "g2-reading-light-bed-box-drawing",
+   "g2-reading-light-mahogany",
+   "g2-reading-light-oak"
+  ],
+  "top": [
+   "g2-reading-light-ward",
+   "g2-reading-light-mahogany"
+  ],
+  "underside": [
+   "g2-reading-light-simkar-sheet",
+   "g2-reading-light-teak-box"
+  ]
+ },
+ "parts": [
+  {
+   "id": "top-board",
+   "shape": "Wood board 1649 x 155 x 42 mm between the end blocks, front edge rounded 5 mm, grain lengthwise, small gap 0.6 mm to the ends.",
+   "size_mm": [
+    1649,
+    155,
+    42
+   ],
+   "joins": "Glued and screwed to the end blocks from inside",
+   "photos": [
+    "g2-reading-light-teak-box",
+    "g2-reading-light-oak"
+   ],
+   "material": "Orange-brown wood",
+   "details": [
+    "edge radius 5",
+    "joint line dark",
+    "slight cup of 1 mm"
+   ]
+  },
+  {
+   "id": "end-blocks",
+   "shape": "Two solid wood blocks 48 x 155 x 186 mm, front vertical edges rounded 14 mm, inner step 10 x 26 mm at the bottom as in the game, grain upright.",
+   "size_mm": [
+    48,
+    155,
+    186
+   ],
+   "joins": "Screwed to top board and steel channel, two plugs on the outside",
+   "photos": [
+    "g2-reading-light-simkar-sheet",
+    "g2-reading-light-oak"
+   ],
+   "material": "Orange-brown wood",
+   "details": [
+    "wood plugs 10 mm",
+    "end grain at top and bottom",
+    "knocked lower corner"
+   ]
+  },
+  {
+   "id": "lens",
+   "shape": "White acrylic front panel 1648 x 146 x 3 mm, straight, 26 mm behind the front edge, lower edge bent back 12 mm.",
+   "size_mm": [
+    1648,
+    15,
+    146
+   ],
+   "joins": "Slides in grooves of the end blocks, rests on two clips",
+   "photos": [
+    "g2-reading-light-simkar-sheet",
+    "g2-reading-light-framed"
+   ],
+   "material": "White acrylic lens",
+   "details": [
+    "groove shadow 2 mm",
+    "thin crack at one clip",
+    "dead insects as dark spots inside the lower bend"
+   ]
+  },
+  {
+   "id": "channel",
+   "shape": "White steel channel 1640 x 95 x 42 mm along the wall with knockouts, ballast cover and wire holes.",
+   "size_mm": [
+    1640,
+    42,
+    95
+   ],
+   "joins": "Four screws to the wall, end blocks screwed to its end plates",
+   "photos": [
+    "g2-reading-light-channel",
+    "g2-reading-light-bobrick-drawing"
+   ],
+   "material": "White enamel steel",
+   "details": [
+    "knockouts 22 mm",
+    "sheet folds 1.5 mm",
+    "heat-brown spot above the ballast"
+   ]
+  },
+  {
+   "id": "lamp-tubes",
+   "shape": "Two T8 tubes 1213 x 26 mm, one above the other, metal end caps, two pin sockets.",
+   "size_mm": [
+    1213,
+    26,
+    26
+   ],
+   "joins": "Pins in white sockets on the channel",
+   "photos": [
+    "g2-reading-light-channel",
+    "g2-reading-light-teak-box"
+   ],
+   "material": "White acrylic lens",
+   "details": [
+    "caps 16 mm long",
+    "grey rings at the ends",
+    "one end a little darker"
+   ]
+  },
+  {
+   "id": "sockets",
+   "shape": "Four white lamp sockets 24 x 18 x 38 mm with round face, pin slot and turn ring, corners rounded 3 mm.",
+   "size_mm": [
+    24,
+    18,
+    38
+   ],
+   "joins": "Snapped in slots of the channel ends",
+   "photos": [
+    "g2-reading-light-channel"
+   ],
+   "material": "White enamel steel",
+   "details": [
+    "slot for the pins 3 mm",
+    "wire pair"
+   ]
+  },
+  {
+   "id": "up-slot",
+   "shape": "Slot 14 mm between wood top and wall for a line of light upward and warm air.",
+   "size_mm": [
+    1600,
+    14,
+    42
+   ],
+   "joins": "Left open by the depth of the board",
+   "photos": [
+    "g2-reading-light-ward"
+   ],
+   "material": "Orange-brown wood",
+   "details": [
+    "heat-dark wood edge",
+    "dust roll in the slot"
+   ]
+  },
+  {
+   "id": "pull-chains",
+   "shape": "Two ball chains 180 and 235 mm long with small white ends, coming from the lower channel side right of the middle.",
+   "size_mm": [
+    4,
+    4,
+    235
+   ],
+   "joins": "Screwed in the chain switches behind the lens edge",
+   "photos": [
+    "g2-reading-light-wood-trim",
+    "g2-reading-light-mahogany"
+   ],
+   "material": "Dull chrome",
+   "details": [
+    "balls 2.4 mm",
+    "bell ends 8 x 14",
+    "one chain with a knot"
+   ]
+  },
+  {
+   "id": "wall-cable",
+   "shape": "Short grey cable from the channel knockout into a wall box behind, seen from above only.",
+   "size_mm": [
+    9,
+    40,
+    9
+   ],
+   "joins": "Clamp ring in the knockout",
+   "photos": [
+    "g2-reading-light-channel",
+    "g2-reading-light-bed-box-drawing"
+   ],
+   "material": "White enamel steel",
+   "details": [
+    "clamp ring 24 mm",
+    "plaster edge"
+   ]
+  },
+  {
+   "id": "switch-knob",
+   "shape": "Small round knob 14 mm next to the chains for the night light.",
+   "size_mm": [
+    14,
+    12,
+    14
+   ],
+   "joins": "Nut on the lower channel lip",
+   "photos": [
+    "g2-reading-light-wood-trim"
+   ],
+   "material": "White acrylic lens",
+   "details": [
+    "knurled rim",
+    "finger dirt"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "wall-screw",
+   "type": "wood screw 5 mm with washer",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc",
+   "size_mm": [
+    14,
+    14,
+    4
+   ],
+   "count": 4,
+   "where": "channel to the wall",
+   "photos": [
+    "g2-reading-light-channel"
+   ]
+  },
+  {
+   "id": "end-screw",
+   "type": "wood screw 4 mm",
+   "head": "countersunk",
+   "drive": "Phillips",
+   "finish": "zinc",
+   "size_mm": [
+    8,
+    8,
+    1
+   ],
+   "count": 8,
+   "where": "inside of the end blocks through the channel plates",
+   "photos": [
+    "g2-reading-light-channel",
+    "g2-reading-light-bobrick-drawing"
+   ]
+  },
+  {
+   "id": "lens-clip",
+   "type": "spring clip with screw 3 mm",
+   "head": "flat",
+   "drive": "slot",
+   "finish": "zinc",
+   "size_mm": [
+    18,
+    9,
+    5
+   ],
+   "count": 2,
+   "where": "lower lens edge, 300 mm from the ends",
+   "photos": [
+    "g2-reading-light-framed"
+   ]
+  },
+  {
+   "id": "wood-plug",
+   "type": "wood plug 10 mm",
+   "head": "flat",
+   "drive": "none",
+   "finish": "wood",
+   "size_mm": [
+    10,
+    10,
+    0.4
+   ],
+   "count": 4,
+   "where": "outer sides of the end blocks",
+   "photos": [
+    "g2-reading-light-oak"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "pull-chains",
+   "travel": "pull down 9 mm",
+   "gap_mm": "6 to the lens edge"
+  },
+  {
+   "part": "lens",
+   "travel": "lifts 6 mm and swings out for a new tube",
+   "gap_mm": "1 in the grooves"
+  },
+  {
+   "part": "switch-knob",
+   "travel": "push 4 mm",
+   "gap_mm": "0.4"
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "lens",
+   "color": "warm white 255,240,214, about 40 percent of a full lamp",
+   "where": "over the whole panel, 12 percent brighter along the tube, darker 90 mm at both ends"
+  },
+  {
+   "part": "lamp-tubes",
+   "color": "warm white 255,246,228",
+   "where": "seen from below through the open bottom"
+  },
+  {
+   "part": "up-slot",
+   "color": "same light, weak",
+   "where": "line on the wall above the lamp, fades within 300 mm"
+  }
+ ],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "rating",
+   "text": "ULTOR  120 VOLTS  60 HZ  2 LAMPS 32 WATT  F32T8  DRY LOCATIONS ONLY",
+   "source": "normal words on fixture labels of this type; maker line replaced by ULTOR",
+   "size_mm": [
+    76,
+    38
+   ],
+   "place": "channel, seen from below",
+   "sits": "paper label 0.15 mm, browned by heat",
+   "only_here": false
+  },
+  {
+   "id": "chain-tag",
+   "text": "PULL",
+   "source": "own small tag on the longer chain",
+   "size_mm": [
+    22,
+    12
+   ],
+   "place": "end of the chain",
+   "sits": "plastic tag, letters pressed in",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Orange-brown wood",
+   "scan": [
+    "cherry_veneer",
+    "Scratches003",
+    "Fingerprints009"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    142,
+    86,
+    50
+   ],
+   "roughness": [
+    0.36,
+    0.58
+   ],
+   "uv": "Board lengthwise, blocks upright with end grain, 5 px per mm",
+   "wear": [
+    {
+     "what": "lighter edge",
+     "where": "front edge of the board",
+     "how": "rubbed lacquer"
+    },
+    {
+     "what": "heat dark",
+     "where": "slot side",
+     "how": "brown shade 20 mm wide"
+    },
+    {
+     "what": "dust",
+     "where": "top",
+     "how": "grey, wiped in one arc"
+    },
+    {
+     "what": "knocks",
+     "where": "lower corners",
+     "how": "light dents 3 to 6 mm"
+    },
+    {
+     "what": "lacquer cracks",
+     "where": "one end block",
+     "how": "fine lines"
+    }
+   ]
+  },
+  {
+   "name": "White acrylic lens",
+   "scan": [
+    "Plastic013B",
+    "Scratches005"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    224,
+    222,
+    212
+   ],
+   "roughness": [
+    0.25,
+    0.45
+   ],
+   "uv": "Flat, 4 px per mm, glow in the same layout",
+   "wear": [
+    {
+     "what": "yellowed",
+     "where": "near the tube middle",
+     "how": "slight"
+    },
+    {
+     "what": "dust and insects",
+     "where": "lower bend inside",
+     "how": "dark specks"
+    },
+    {
+     "what": "scratches",
+     "where": "near the clips",
+     "how": "fine arcs"
+    }
+   ]
+  },
+  {
+   "name": "White enamel steel",
+   "scan": [
+    "PaintedMetal012",
+    "SurfaceImperfections016"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    205,
+    205,
+    198
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "uv": "Channel unfolded, 3 px per mm",
+   "wear": [
+    {
+     "what": "heat stain",
+     "where": "over the ballast",
+     "how": "brown"
+    },
+    {
+     "what": "dust",
+     "where": "upper lip",
+     "how": "grey felt"
+    },
+    {
+     "what": "chips",
+     "where": "knockouts",
+     "how": "steel"
+    }
+   ]
+  },
+  {
+   "name": "Dull chrome",
+   "scan": [
+    "Metal049B",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    164,
+    164,
+    160
+   ],
+   "roughness": [
+    0.25,
+    0.5
+   ],
+   "uv": "Chain on one small strip, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "dull",
+     "where": "lower 50 mm",
+     "how": "finger grease"
+    },
+    {
+     "what": "rust",
+     "where": "knot",
+     "how": "brown dots"
+    },
+    {
+     "what": "missing plate",
+     "where": "some balls",
+     "how": "yellow brass"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "top-board",
+   "end-blocks",
+   "lens"
+  ],
+  "labels and print": [
+   "channel"
+  ],
+  "seams and panel gaps": [
+   "top-board",
+   "end-blocks",
+   "lens"
+  ],
+  "vents and grilles": [
+   "up-slot"
+  ],
+  "hinges and latches": {
+   "absent": "Lens lifts out of grooves, there is no hinge"
+  },
+  "feet and casters": {
+   "absent": "Fixed to the wall by the channel"
+  },
+  "cables and strain relief": [
+   "wall-cable",
+   "pull-chains"
+  ],
+  "welds": {
+   "absent": "Folded steel channel and screwed wood without welds"
+  },
+  "screens and lights": [
+   "lens",
+   "lamp-tubes",
+   "up-slot"
+  ],
+  "back": [
+   "channel",
+   "wall-cable"
+  ],
+  "underside": [
+   "lamp-tubes",
+   "channel",
+   "lens"
+  ]
+ },
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 5200,
+   "keeps": "all parts, chains as beads"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 2000,
+   "keeps": "chains as strips, tubes simple"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 500,
+   "keeps": "wood case, lens, one tube shape"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 70,
+   "keeps": "box with front texture and glow"
+  }
+ ],
+ "steps": [
+  "Set the game mesh as guide: board, end blocks, panel depth and open bottom.",
+  "Shape the end blocks with 14 mm corners, inner step, plugs and end grain; add the board with a dark joint line.",
+  "Fold the steel channel, add ballast cover, sockets and two tubes with rings at the ends.",
+  "Add the lens in its grooves with the bent lower edge and two clips.",
+  "Add chains, knob, cable to the wall box and four wall screws.",
+  "Unwrap with wood grain in the right direction on every part, 2048 sheet.",
+  "Paint wood, lens and steel from the scans, then heat shade, dust, knocks and insects.",
+  "Bake the glow with tube stripe and dark ends; set a weak line of light on the wall above.",
+  "Place one per bed, change chain length, dust and one dead dark lamp in the row A02 to A06.",
+  "Make lower levels with the glow kept."
+ ],
+ "proof": [
+  "Front angle beside the game picture",
+  "Straight front, lit, in a dark ward",
+  "From below: tubes, channel, label, chains",
+  "From above: dust, slot and wall line",
+  "End block close with grain, plug and knock"
+ ],
+ "reuse": [
+  "ball chain and tag shared with bed trapeze and other ward lamps",
+  "fluorescent tube and socket shared with the ceiling lights"
+ ],
+ "decisions": [
+  {
+   "question": "Is the lamp on",
+   "chosen": "On, soft warm light at 40 percent, one lamp in the row dark",
+   "why": "A ward reading light with a white lens; if the game room shows them off, only the glow strength has to be set to zero"
+  },
+  {
+   "question": "Curved hospital lens or straight box",
+   "chosen": "Straight wood box of the game",
+   "why": "The mesh is a box with a flat panel; modern overbed lights only give chains and use"
+  },
+  {
+   "question": "Tube length",
+   "chosen": "Two 4 foot tubes in the 1.75 m case",
+   "why": "The case is longer than a 4 foot and shorter than an 8 foot lamp; the dark ends of the glow show that"
+  },
+  {
+   "question": "Which light gives the form",
+   "chosen": "Simkar 101 and WRCO with real wood ends from the sheet of 2003",
+   "why": "The picture of an LED overbed light with a color number of 4000 K was newer than 2008 and is no longer used. Tubes, lens, ends and chains now follow fluorescent types with a date."
+  }
+ ],
+ "open": [],
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "box edges",
+   "original": "Two square blocks and a square bar",
+   "real": "Solid wood with rounded edges and end grain",
+   "photos": [
+    "g2-reading-light-teak-box",
+    "g2-reading-light-oak",
+    "g2-reading-light-mahogany"
+   ],
+   "build": "Ends rounded 14, front edge 5, end grain on the end faces and a fine joint"
+  },
+  {
+   "feature": "lamp panel",
+   "original": "A flat painted grey strip",
+   "real": "White acrylic panel with light tubes behind",
+   "photos": [
+    "g2-reading-light-framed",
+    "g2-reading-light-simkar-sheet",
+    "g2-reading-light-channel"
+   ],
+   "build": "Panel 3 thick with bent lower edge, lit softly brighter where the tubes are"
+  },
+  {
+   "feature": "chain",
+   "original": "Missing, nothing to switch it with",
+   "real": "Two ball chains with white ends",
+   "photos": [
+    "g2-reading-light-wood-trim",
+    "g2-reading-light-mahogany"
+   ],
+   "build": "Two ball chains and a small round knob"
+  },
+  {
+   "feature": "rear",
+   "original": "An open hole",
+   "real": "White steel channel with tubes, sockets and wire",
+   "photos": [
+    "g2-reading-light-channel",
+    "g2-reading-light-bobrick-drawing",
+    "g2-reading-light-bed-box-drawing"
+   ],
+   "build": "Steel channel with tubes and sockets seen from below"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has rich red brown wood round a bright cream lens, a strong and warm pair",
+   "kept": "Warm red brown wood with clear grain round a softly lit warm lens"
+  },
+  {
+   "better": "The rebuilt version has a deep frame and chains",
+   "kept": "Frame depth and chains are kept"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary over every bed",
+   "mission hospital",
+   "hospital in chunk 171",
+   "34 lights in 4 parts of the game"
+  ]
+ },
+ "photo_sources": {
+  "g2-reading-light-oak": {
+   "object": "reading light",
+   "source": "https://www.walmart.com/ip/Simkar-Fluorescent-Light-Fixture-2-Bulb-4-Ft-Solid-Oak-Ends/181983231",
+   "license": "unstated, reference use only"
+  },
+  "g2-reading-light-wood-trim": {
+   "object": "reading light",
+   "source": "https://www.msecompany.net/hospital-overbed-lights/",
+   "license": "unstated, reference use only"
+  },
+  "g2-reading-light-framed": {
+   "object": "reading light",
+   "source": "https://www.medicalexpo.com/prod/new-star-lighting/product-115328-774339.html",
+   "license": "unstated, reference use only"
+  },
+  "g2-reading-light-ward": {
+   "object": "reading light",
+   "source": "https://valleymed.ca/product-category/patient-room-lighting/",
+   "license": "unstated, reference use only"
+  },
+  "g2-reading-light-channel": {
+   "object": "reading light",
+   "source": "https://www.mebulbs.com/fxh656",
+   "license": "unstated, reference use only"
+  },
+  "g2-reading-light-mahogany": {
+   "object": "reading light",
+   "source": "https://www.msecompany.net/hospital-overbed-lights/",
+   "license": "unstated, reference use only"
+  },
+  "g2-reading-light-teak-box": {
+   "object": "reading light",
+   "source": "https://oldnorthinteriors.com/product-category/various/page/4/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

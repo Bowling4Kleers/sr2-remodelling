@@ -1,0 +1,572 @@
+{
+ "object": "Tall open dark server rack with shelves, small servers, power bricks and red-black cables",
+ "slug": "server-rack",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1091,
+   2041,
+   674
+  ],
+  "features": [
+   "dark blue-grey cabinet without doors, open on two sides",
+   "six shelves with grey-black server boxes, some with rows of yellow-green lamps",
+   "row of upright dark modules in the middle",
+   "pairs of round dark power bricks on the lowest shelf",
+   "twisted red and black wires between boxes and bricks",
+   "small label plate high on the side",
+   "game colors, 0 to 255 on screen: popmchnin_me: tint.py 48,48,48 | CompCam_d: tint.py 54,59,57 (seen on the faces with its layers 68,68,71) | popmchnesd_me: tint.py 57,64,69 | popmchn_rtn_me: tint.py 64,64,64 (seen on the faces with its layers 56,57,56) | popmchnwire_pl: tint.py 75,55,54 (seen on the faces with its layers 75,56,54) | serverLight: seen on the faces 186,248,2 (sr2-illumscroll1_s, tint.py leaves this tint out)"
+  ],
+  "places": [
+   "sr2_intmumisscimus, 12 object(s), world x, height, z in metres: object 613 -799.5, 60.3, -1620.7; object 614 -798.6, 60.3, -1624.6; object 615 -798.0, 60.3, -1626.7; object 616 -797.1, 60.3, -1630.7; object 617 -793.0, 60.3, -1629.8; object 618 -788.7, 60.3, -1628.7; object 619 -789.6, 60.3, -1624.8; object 620 -790.1, 60.3, -1622.7; object 621 -791.1, 60.3, -1618.7; object 622 -795.4, 60.3, -1619.7; object 623 -794.9, 60.3, -1621.8; object 624 -793.7, 60.3, -1627.7"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "19 inch rack cabinet with sheet shelves, tower and rack servers of about 2000 to 2006",
+  "why": "rack form and unit height come from the read page; photos show side by side cabinets, cable mess and shelves",
+  "sources": [
+   "https://en.wikipedia.org/wiki/19-inch_rack - unit of 1.75 inch, standard by AT&T around 1922 (read)",
+   "photos g37-sr-rear, g37-sr-rows, g37-rf-aisle (seen)",
+   "original textures popmchnesd_me, CompCam_d, serverLight (seen)"
+  ],
+  "period": {
+   "introduced": 1922,
+   "source": "https://en.wikipedia.org/wiki/19-inch_rack (read)",
+   "note": "rack servers with drive lamps ordinary by 2000"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Rack (1091 x 2041 x 674)",
+   "mm": [
+    1091,
+    2041,
+    674
+   ],
+   "from": "original object 613"
+  },
+  {
+   "what": "Server box (480 x 140 x 420)",
+   "mm": [
+    480,
+    140,
+    420
+   ],
+   "from": "original picture, estimated"
+  },
+  {
+   "what": "Unit height",
+   "mm": 44.45,
+   "from": "https://en.wikipedia.org/wiki/19-inch_rack (read: 1.75 inch)"
+  },
+  {
+   "what": "Shelf thickness",
+   "mm": 25,
+   "from": "original picture, estimated"
+  },
+  {
+   "what": "Post hole pitch",
+   "mm": 15.9,
+   "from": "general knowledge, not read"
+  },
+  {
+   "what": "Wire across",
+   "mm": 8,
+   "from": "original picture, estimated"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-sr-rows",
+   "g37-rf-aisle"
+  ],
+  "back": [
+   "g37-sr-rear"
+  ],
+  "side": [
+   "g37-sr-rows"
+  ],
+  "top": [
+   "g37-rf-aisle"
+  ],
+  "underside": [
+   "g37-rf-open",
+   "g37-rf-below"
+  ]
+ },
+ "parts": [
+  {
+   "id": "cabinet",
+   "shape": "Sheet cabinet: two side panels, roof with cable slot, base frame, corner posts with square holes",
+   "size_mm": [
+    1091,
+    2041,
+    674
+   ],
+   "joins": "welded frame, panels on quarter turn locks",
+   "photos": [
+    "g37-sr-rows",
+    "g37-rf-aisle"
+   ],
+   "material": "Blue-grey rack paint",
+   "details": [
+    "square hole rows",
+    "panel gaps",
+    "cage nuts",
+    "scratches"
+   ]
+  },
+  {
+   "id": "shelves",
+   "shape": "Six slotted sheet shelves with folded front lip, slots 60 by 6 in rows, lip 15 high, a cable cut-out in the rear edge",
+   "size_mm": [
+    1000,
+    25,
+    560
+   ],
+   "joins": "four screws in cage nuts",
+   "photos": [
+    "g37-sr-rear"
+   ],
+   "material": "Black rack metal",
+   "details": [
+    "slots",
+    "bent lip",
+    "dust"
+   ]
+  },
+  {
+   "id": "servers",
+   "shape": "Nine server boxes in three face types: drive bays, lamp row, switch with ports; each with rear sockets",
+   "size_mm": [
+    480,
+    140,
+    420
+   ],
+   "joins": "stand on shelves",
+   "photos": [
+    "g37-sr-rear",
+    "g37-sr-rows"
+   ],
+   "material": "Dark server face",
+   "details": [
+    "drive latches",
+    "lamp row",
+    "vent holes",
+    "asset label ULTOR"
+   ]
+  },
+  {
+   "id": "modules",
+   "shape": "Five upright modem or drive modules in a small frame, each with a pull handle, two lamps and a slot, one stands 10 forward",
+   "size_mm": [
+    70,
+    150,
+    220
+   ],
+   "joins": "slide in the frame",
+   "photos": [
+    "g37-sr-rows"
+   ],
+   "material": "Dark server face",
+   "details": [
+    "handles",
+    "slots",
+    "one empty bay"
+   ]
+  },
+  {
+   "id": "bricks",
+   "shape": "Round edged power supplies on the bottom shelf with cable at both ends",
+   "size_mm": [
+    100,
+    190,
+    100
+   ],
+   "joins": "stand loose on the lowest shelf",
+   "photos": [
+    "g37-ps-strip"
+   ],
+   "material": "Black rack metal",
+   "details": [
+    "label",
+    "dust",
+    "cable boots"
+   ]
+  },
+  {
+   "id": "cables",
+   "shape": "Real cables from each server to brick, strip and floor hole; colors red-brown and black with some network cables grey",
+   "size_mm": [
+    900,
+    1700,
+    8
+   ],
+   "joins": "plugs in real sockets, tied at the post",
+   "photos": [
+    "g37-sr-rear",
+    "g37-rf-open"
+   ],
+   "material": "Red-black cable jacket",
+   "details": [
+    "ties",
+    "loops",
+    "plug boots",
+    "one loose end marked with tape"
+   ]
+  },
+  {
+   "id": "feet",
+   "shape": "Four levelling feet and plinth on the raised floor, plinth 60 high with a round cable hole of 100 behind",
+   "size_mm": [
+    60,
+    40,
+    60
+   ],
+   "joins": "threaded into the base frame",
+   "photos": [
+    "g37-rf-open",
+    "g37-rf-below"
+   ],
+   "material": "Black rack metal",
+   "details": [
+    "foot thread",
+    "cable hole in the floor panel"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "rack-screw",
+   "type": "rack screw with cage nut",
+   "head": "pan",
+   "drive": "cross",
+   "finish": "black",
+   "size_mm": [
+    6,
+    16
+   ],
+   "count": 48,
+   "where": "shelves",
+   "photos": [
+    "g37-sr-rows"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "servers",
+   "color": "yellow-green 186,248,2; power lamps steady, drive lamps blink irregular in short bursts as with real disk access",
+   "where": "rows on the server faces; the original texture serverIllum scrolls over the lamps, so they blink there too"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "servers",
+   "standard": "C14 inlet 27 x 20, 17 deep, three pins; RJ45 openings 12 x 7, 13 deep",
+   "depth_mm": 17
+  }
+ ],
+ "marks": [
+  {
+   "id": "side-label",
+   "text": "ULTOR DATA SYSTEMS",
+   "symbol": "",
+   "source": "own text, original label unreadable",
+   "size_mm": [
+    120,
+    40
+   ],
+   "place": "side panel at 1850 height",
+   "sits": "metal plate",
+   "brand": "ULTOR",
+   "brand_file": "",
+   "brand_texture": ""
+  }
+ ],
+ "materials": [
+  {
+   "name": "Blue-grey rack paint",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    57,
+    64,
+    69
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "dust film",
+     "where": "all upward faces, thickest where no cloth reaches",
+     "how": "soft grey layer with a few wipe lanes"
+    },
+    {
+     "what": "chips",
+     "where": "edges of panels, screw heads, steps and handles",
+     "how": "bare metal spots 1 to 6 with a darker rim"
+    },
+    {
+     "what": "oily fingers",
+     "where": "hatches, handles and edges within reach",
+     "how": "darker smooth prints"
+    },
+    {
+     "what": "faded side",
+     "where": "the side that faces the big windows",
+     "how": "slightly paler and duller color"
+    }
+   ],
+   "uv": "one trim sheet with panels, rivet rows and seams at 512 px per m on large skins and 1024 px per m on parts at eye level; second UV set for dust and streaks"
+  },
+  {
+   "name": "Black rack metal",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    48,
+    48,
+    48
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "dust film",
+     "where": "all upward faces, thickest where no cloth reaches",
+     "how": "soft grey layer with a few wipe lanes"
+    },
+    {
+     "what": "chips",
+     "where": "edges of panels, screw heads, steps and handles",
+     "how": "bare metal spots 1 to 6 with a darker rim"
+    },
+    {
+     "what": "oily fingers",
+     "where": "hatches, handles and edges within reach",
+     "how": "darker smooth prints"
+    },
+    {
+     "what": "faded side",
+     "where": "the side that faces the big windows",
+     "how": "slightly paler and duller color"
+    }
+   ],
+   "uv": "one trim sheet with panels, rivet rows and seams at 512 px per m on large skins and 1024 px per m on parts at eye level; second UV set for dust and streaks"
+  },
+  {
+   "name": "Dark server face",
+   "scan": [
+    "Plastic012A",
+    "Plastic004",
+    "Fingerprints002",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    68,
+    68,
+    71
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "buttons, edges and handles",
+     "how": "smooth dark film"
+    },
+    {
+     "what": "scratches",
+     "where": "corners",
+     "how": "white hair lines"
+    },
+    {
+     "what": "dust",
+     "where": "joints and slots",
+     "how": "grey line"
+    }
+   ],
+   "uv": "box mapping at 1024 px per m; second UV set for finger film"
+  },
+  {
+   "name": "Red-black cable jacket",
+   "scan": [
+    "Plastic012A",
+    "Plastic004",
+    "Fingerprints002",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    75,
+    56,
+    54
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "buttons, edges and handles",
+     "how": "smooth dark film"
+    },
+    {
+     "what": "scratches",
+     "where": "corners",
+     "how": "white hair lines"
+    },
+    {
+     "what": "dust",
+     "where": "joints and slots",
+     "how": "grey line"
+    }
+   ],
+   "uv": "box mapping at 1024 px per m; second UV set for finger film"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Blue-grey rack paint",
+   "Black rack metal",
+   "Dark server face"
+  ],
+  "labels and print": [
+   "servers"
+  ],
+  "seams and panel gaps": [
+   "cabinet"
+  ],
+  "vents and grilles": [
+   "servers",
+   "shelves"
+  ],
+  "hinges and latches": {
+   "absent": "no door in the original"
+  },
+  "feet and casters": [
+   "feet"
+  ],
+  "cables and strain relief": [
+   "cables"
+  ],
+  "welds": {
+   "absent": "no weld is visible on it"
+  },
+  "screens and lights": [
+   "servers"
+  ],
+  "back": [
+   "servers"
+  ],
+  "underside": [
+   "feet"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "server faces with latches, cables as tubes, square holes in the texture"
+  },
+  {
+   "triangles": 2000,
+   "keeps": "cables 4 sided, faces in the normal map"
+  },
+  {
+   "triangles": 480,
+   "keeps": "cabinet, shelves, box servers"
+  },
+  {
+   "triangles": 60,
+   "keeps": "box with picture"
+  }
+ ],
+ "steps": [
+  "Read shelf heights and box places from object 613.",
+  "Build cabinet with posts, slots and base.",
+  "Model three server faces and two rear faces.",
+  "Run cables between real sockets.",
+  "Bake hole rows and vents; paint dust and rub marks.",
+  "Make four fill variants for the 12 racks and set lamp groups."
+ ],
+ "proof": [
+  "Shelf heights the same as in the original.",
+  "Every cable has two ends in sockets.",
+  "Lamps small and sharp at 3 m.",
+  "Rear differs from front.",
+  "Racks in a row are not twins."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Choice of doors",
+   "chosen": "none, as in the original",
+   "why": "the original is open"
+  },
+  {
+   "question": "Rack depth and width",
+   "chosen": "kept, as in the original",
+   "why": "1091 by 674 as in the game"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g37-sr-rows": {
+   "object": "workshop",
+   "source": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_08.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-rf-aisle": {
+   "object": "museum shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Cabinet_Asile.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-sr-rear": {
+   "object": "workshop",
+   "source": "https://commons.wikimedia.org/wiki/File:DL380sREAR.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-rf-open": {
+   "object": "museum shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Tile-lifter-in-use-raised-floor.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-rf-below": {
+   "object": "museum shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Beneath-the-raised-floor-0a.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-ps-strip": {
+   "object": "office",
+   "source": "https://commons.wikimedia.org/wiki/File:Surge_suppressor.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

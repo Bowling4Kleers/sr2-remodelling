@@ -1,0 +1,576 @@
+{
+ "object": "Raised script words on walls: museum name, Customer Service, burger bar name",
+ "slug": "raised-letter-signs",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   11976,
+   1108,
+   782
+  ],
+  "features": [
+   "narrow slanted script letters with thick and thin strokes",
+   "museum name glows bright turquoise-green on all faces",
+   "Customer Service glows weak pale blue-grey",
+   "bright red with rough burnt edges for the burger bar",
+   "letters stand free on the wall",
+   "game colors, 0 to 255 on screen: neon_01_TOD_gl: seen on the faces 19,223,156 (sr2-simplediffuse1_s, tint.py leaves this tint out) | misc-white: tint.py 185,7,7"
+  ],
+  "places": [
+   "sr2_intmumisscimus, 3 object(s), world x, height, z in metres: object 342 -701.8, 31.7, -1492.5; object 336 -700.9, 29.8, -1490.8; object 1241 -730.4, 47.3, -1531.3"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "lit channel letters with coloured lens faces on studs with 25 stand-off",
+  "why": "single thick letters on a wall whose faces give light are channel letters with tubes inside",
+  "sources": [
+   "original meshes 342, 336, 1241 (words read in pictures)",
+   "photos g32-let-canyon, g29-si-durham (seen)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "original meshes; photos of cut letters",
+   "note": "stud mounted letters are older than 2008"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Museum name (11976 x 1108)",
+   "mm": [
+    11976,
+    1108
+   ],
+   "from": "original object 342"
+  },
+  {
+   "what": "Customer Service (3463 x 493 x 40)",
+   "mm": [
+    3463,
+    493,
+    40
+   ],
+   "from": "original object 336"
+  },
+  {
+   "what": "Burger name (6750 x 774 x 39)",
+   "mm": [
+    6750,
+    774,
+    39
+   ],
+   "from": "original object 1241"
+  },
+  {
+   "what": "Letter thickness",
+   "mm": 38,
+   "from": "original objects 336 and 1241"
+  },
+  {
+   "what": "Stand-off",
+   "mm": 25,
+   "from": "estimated"
+  },
+  {
+   "what": "Stud",
+   "mm": 6,
+   "from": "estimated"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-let-canyon",
+   "g29-si-durham"
+  ],
+  "back": {
+   "none": "The back faces the wall with a gap of only 25 and is not seen",
+   "tried": [
+    "Wikipedia article images Museum",
+    "Wikipedia article images Museum of Science and Industry (Chicago)"
+   ],
+   "instead": "closed flat backs with studs are built only where the gap can be seen from the side"
+  },
+  "side": [
+   "g32-let-canyon"
+  ],
+  "top": [
+   "g32-let-canyon"
+  ],
+  "underside": [
+   "g29-si-durham"
+  ]
+ },
+ "parts": [
+  {
+   "id": "museum-letters",
+   "shape": "Slanted script letters as closed metal boxes 60 deep with turquoise-green lens faces and black returns, bent back along the wall curve as in the original",
+   "size_mm": [
+    11976,
+    1108,
+    60
+   ],
+   "joins": "four studs per letter with spacer tubes",
+   "photos": [
+    "g32-let-canyon"
+   ],
+   "material": "Lit turquoise letter face",
+   "details": [
+    "trim cap 8 wide round each lens",
+    "two faces a little weaker near a tired tube",
+    "dust on top edges",
+    "one letter slightly turned"
+   ]
+  },
+  {
+   "id": "service-letters",
+   "shape": "Slanted script letters 38 thick with pale blue-white lens faces that glow softly, joined outlines, 2 bevel",
+   "size_mm": [
+    3463,
+    493,
+    38
+   ],
+   "joins": "studs and spacers",
+   "photos": [
+    "g32-let-canyon"
+   ],
+   "material": "Pale lit letter face",
+   "details": [
+    "edge line",
+    "glue drops",
+    "paler wall ghost",
+    "dead insects as dots behind the lens"
+   ]
+  },
+  {
+   "id": "burger-letters",
+   "shape": "Bright red letters whose upper outline is cut ragged like burnt paper, flat faces and brown sprayed edges",
+   "size_mm": [
+    6750,
+    774,
+    39
+   ],
+   "joins": "studs and spacers",
+   "photos": [
+    "g29-si-durham"
+   ],
+   "material": "Bright red letter paint",
+   "details": [
+    "ragged edge kept as real cut",
+    "brown sprayed edges",
+    "grease film"
+   ]
+  },
+  {
+   "id": "studs",
+   "shape": "Threaded steel studs 6 thick with 25 long spacer tubes, three or four behind every letter",
+   "size_mm": [
+    6,
+    45,
+    6
+   ],
+   "joins": "into wall plugs",
+   "photos": [
+    "g32-let-canyon"
+   ],
+   "material": "Dull steel fittings",
+   "details": [
+    "spacer tube",
+    "plug edge"
+   ]
+  },
+  {
+   "id": "wall-shadow",
+   "shape": "Dust and paint ghost on the wall behind letters, as a flat decal",
+   "size_mm": [
+    12000,
+    1200,
+    1
+   ],
+   "joins": "flat on the wall",
+   "photos": [
+    "g32-let-canyon"
+   ],
+   "material": "Black letter paint",
+   "details": [
+    "grey dust line above",
+    "clean area below"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "museum-letters",
+   "color": "turquoise-green, 6,232,156 on screen, steady, strong",
+   "where": "all letter faces; green cold cathode tubes behind the lens; self light 1.0 in the original"
+  },
+  {
+   "part": "service-letters",
+   "color": "pale blue-white, 127,143,152 on screen, steady, weak",
+   "where": "all letter faces; self light 1.0 in the original with a dim colour"
+  },
+  {
+   "part": "burger-letters",
+   "color": "red, steady, strong",
+   "where": "letter faces; self light of 0.8 in the original, built as neon behind red plastic faces"
+  }
+ ],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "museum-name",
+   "text": "Stilwater Science Center",
+   "symbol": "none",
+   "source": "mesh of object 342",
+   "size_mm": [
+    11976,
+    1108
+   ],
+   "place": "hall wall",
+   "sits": "raised on studs",
+   "brand": "Stilwater Science Center",
+   "brand_file": "none",
+   "brand_texture": "none"
+  },
+  {
+   "id": "service",
+   "text": "Customer Service",
+   "symbol": "none",
+   "source": "mesh of object 336",
+   "size_mm": [
+    3463,
+    493
+   ],
+   "place": "above the service desk",
+   "sits": "raised on studs",
+   "brand": "none",
+   "brand_file": "none",
+   "brand_texture": "none"
+  },
+  {
+   "id": "burger",
+   "text": "Charred Hard Burgers",
+   "symbol": "ragged letters",
+   "source": "mesh of object 1241",
+   "size_mm": [
+    6750,
+    774
+   ],
+   "place": "above the burger counter",
+   "sits": "raised on studs",
+   "brand": "Charred Hard Burgers (game brand)",
+   "brand_file": "see library.py brand Charred Hard",
+   "brand_texture": "none"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Lit turquoise letter face",
+   "scan": [
+    "Plastic012A",
+    "Plastic004",
+    "Fingerprints002",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    6,
+    232,
+    156
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "buttons, edges and handles",
+     "how": "smooth dark film"
+    },
+    {
+     "what": "scratches",
+     "where": "corners",
+     "how": "white hair lines"
+    },
+    {
+     "what": "dust",
+     "where": "joints and slots",
+     "how": "grey line"
+    }
+   ],
+   "uv": "box mapping at 1024 px per m; second UV set for finger film"
+  },
+  {
+   "name": "Pale lit letter face",
+   "scan": [
+    "Plastic012A",
+    "Plastic004",
+    "Fingerprints002",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    127,
+    143,
+    152
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "buttons, edges and handles",
+     "how": "smooth dark film"
+    },
+    {
+     "what": "scratches",
+     "where": "corners",
+     "how": "white hair lines"
+    },
+    {
+     "what": "dust",
+     "where": "joints and slots",
+     "how": "grey line"
+    }
+   ],
+   "uv": "box mapping at 1024 px per m; second UV set for finger film"
+  },
+  {
+   "name": "Black letter paint",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    39,
+    39,
+    39
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "dust film",
+     "where": "all upward faces, thickest where no cloth reaches",
+     "how": "soft grey layer with a few wipe lanes"
+    },
+    {
+     "what": "chips",
+     "where": "edges of panels, screw heads, steps and handles",
+     "how": "bare metal spots 1 to 6 with a darker rim"
+    },
+    {
+     "what": "oily fingers",
+     "where": "hatches, handles and edges within reach",
+     "how": "darker smooth prints"
+    },
+    {
+     "what": "faded side",
+     "where": "the side that faces the big windows",
+     "how": "slightly paler and duller color"
+    }
+   ],
+   "uv": "one trim sheet with panels, rivet rows and seams at 512 px per m on large skins and 1024 px per m on parts at eye level; second UV set for dust and streaks"
+  },
+  {
+   "name": "Bright red letter paint",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    185,
+    7,
+    7
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "dust film",
+     "where": "all upward faces, thickest where no cloth reaches",
+     "how": "soft grey layer with a few wipe lanes"
+    },
+    {
+     "what": "chips",
+     "where": "edges of panels, screw heads, steps and handles",
+     "how": "bare metal spots 1 to 6 with a darker rim"
+    },
+    {
+     "what": "oily fingers",
+     "where": "hatches, handles and edges within reach",
+     "how": "darker smooth prints"
+    },
+    {
+     "what": "faded side",
+     "where": "the side that faces the big windows",
+     "how": "slightly paler and duller color"
+    }
+   ],
+   "uv": "one trim sheet with panels, rivet rows and seams at 512 px per m on large skins and 1024 px per m on parts at eye level; second UV set for dust and streaks"
+  },
+  {
+   "name": "Dull steel fittings",
+   "scan": [
+    "Metal049B",
+    "Metal048C",
+    "Scratches002",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    173,
+    175,
+    177
+   ],
+   "roughness": [
+    0.22,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull film",
+     "where": "whole surface, less on ridges",
+     "how": "fine grey oxide with soft clouds"
+    },
+    {
+     "what": "fine scratches",
+     "where": "length direction and round fasteners",
+     "how": "hair lines 10 to 80 long"
+    },
+    {
+     "what": "finger marks",
+     "where": "within reach of visitors",
+     "how": "dark prints with dull edges"
+    },
+    {
+     "what": "dust",
+     "where": "upward faces",
+     "how": "grey film with a clean line at each joint"
+    }
+   ],
+   "uv": "brush direction runs with the length of the part, 1024 px per m; second UV set for dust and heat stains"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Lit turquoise letter face",
+   "Pale lit letter face",
+   "Bright red letter paint",
+   "Black letter paint"
+  ],
+  "labels and print": [
+   "museum-letters",
+   "service-letters",
+   "burger-letters"
+  ],
+  "seams and panel gaps": [
+   "museum-letters"
+  ],
+  "vents and grilles": {
+   "absent": "no openings for air on it"
+  },
+  "hinges and latches": {
+   "absent": "no moving joint on it"
+  },
+  "feet and casters": {
+   "absent": "it has no feet of its own"
+  },
+  "cables and strain relief": [
+   "burger-letters"
+  ],
+  "welds": {
+   "absent": "no weld is visible on it"
+  },
+  "screens and lights": [
+   "museum-letters",
+   "service-letters",
+   "burger-letters"
+  ],
+  "back": [
+   "studs"
+  ],
+  "underside": [
+   "service-letters"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3400,
+   "keeps": "smooth curves, 2 bevel, studs; the small sign 1300"
+  },
+  {
+   "triangles": 1400,
+   "keeps": "fewer curve steps, no studs"
+  },
+  {
+   "triangles": 500,
+   "keeps": "front and top faces only"
+  },
+  {
+   "triangles": 24,
+   "keeps": "alpha cards"
+  }
+ ],
+ "steps": [
+  "Take the letter outlines from the original meshes.",
+  "Redraw them with smooth curves and even stroke width changes.",
+  "Extrude, bevel and place on studs.",
+  "Check the reading direction from the visitor side.",
+  "Paint and add dust lines and wall ghost.",
+  "Make the other three detail levels, set the origin as in the original object and compare from the visitor places."
+ ],
+ "proof": [
+  "Words correct and not mirrored from the visitor side.",
+  "Ragged burger edge equal to the original.",
+  "Shadow gap visible from 4 m.",
+  "Curves smooth at 3 m.",
+  "Letters do not float: studs seen from the side."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Lit letters",
+   "chosen": "all three signs are lit",
+   "why": "museum name and Customer Service use the game neon material with self light 1.0, the burger letters have 0.8"
+  },
+  {
+   "question": "Mirrored pictures",
+   "chosen": "words are right in the game",
+   "why": "our picture of object 1241 was taken from behind"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g32-let-canyon": {
+   "object": "raised letters",
+   "source": "https://signsofthetimes.com/installing-dimensional-letters/",
+   "license": "unstated, reference use only"
+  },
+  "g29-si-durham": {
+   "object": "painted stencil signs",
+   "source": "https://www.nps.gov/orgs/1739/upload/preservation-brief-25-signs.pdf (page 7)",
+   "license": "unstated, reference use only"
+  }
+ }
+}

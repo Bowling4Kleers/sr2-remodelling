@@ -1,0 +1,927 @@
+{
+ "object": "Utility cart",
+ "slug": "utility-cart",
+ "file": "PrisonNext/Review/Ward/game/Infirmary_LOD0.glb, node \"Utility cart\"",
+ "original": {
+  "features": [
+   "Two thin grey steel shelves with cut corners",
+   "Four square light grey legs passing through the lower shelf",
+   "Two off-white flat rails one over the other round the top shelf, one single rail over the lower shelf between the legs",
+   "A dark blue-grey bar handle at both ends on two bent arms",
+   "Tall posts of the rail at the corners",
+   "Four small casters in light housings with dark wheels"
+  ],
+  "places": [
+   "Hos_KartA01 at x 1639.61, y 1076.25, turned 8.5 degrees",
+   "A03 at x 1629.4, y 1065.78 in the lower ward",
+   "Free standing, seen from above and all sides"
+  ],
+  "size_mm": [
+   625.5,
+   1102.1,
+   1104.8
+  ],
+  "game_mesh": "Hos_KartA01",
+  "game_triangles": 472
+ },
+ "current": {
+  "faults": [
+   "No bolts, folds or stiffeners at the shelves",
+   "Rails look like plain wires without corner fittings",
+   "Clean steel without use",
+   "Casters without fork and brake"
+  ],
+  "keep": "General form with two shelves and two handles",
+  "picture": "utility-cart.jpg"
+ },
+ "counterpart": {
+  "variant": "Pedigo CDS-145 utility cart with two-end grips, rails as on a double-rail hospital instrument trolley",
+  "why": "The Pedigo has the same rare feature of a straight dark grip on arms at both ends; the double-rail trolley gives the two rails round the top and the single one below.",
+  "sources": [
+   "https://surgicaldiscounters.com/Pedigo-Utility-Cart-A-Frame-Design-41-x-22-x-37-Stainless",
+   "https://dremed.com/product/pedigo-cds-145-utility-cart/",
+   "https://bestran.en.made-in-china.com/product/yQsYScwgEhWm/ (double rail, used)",
+   "https://wincom.en.made-in-china.com/product/dKhEliScMjVI/ (rails on both shelves)",
+   "https://www.elakeside.com/healthcare/product/lakeside-353-multi-shelf-cart-4-shelf-18-x-31-all-edges-turned-do (corner)",
+   "https://web.archive.org/web/20031009150436/http://pedigo-usa.com:80/Images/CDS-145.jpg (maker picture of 2003)"
+  ],
+  "period": {
+   "introduced": "by 2000",
+   "source": "Pedigo utility carts page, copyright 2000, archived 1 October 2000: https://web.archive.org/web/20001001072923/http://www.pedigo-usa.com:80/UtilityCarts.htm",
+   "note": "The page lists the CDS-145 with 41-1/2 x 22 x 37-1/4 in; the maker picture of the CDS-145 is archived on 9 October 2003."
+  },
+  "rail_period": {
+   "introduced": "generic",
+   "source": "Plain guard rails on posts, seen on many instrument trolleys",
+   "note": "Flat strips on short posts around a shelf are a plain form without a maker or year; the photos of newer trolleys are used only for how the posts are fixed."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "overall with handles",
+   "mm": [
+    626,
+    1102,
+    1105
+   ],
+   "from": "game mesh measured"
+  },
+  {
+   "what": "shelf outside",
+   "mm": [
+    620,
+    870,
+    18
+   ],
+   "from": "game mesh top view, 180 x 252 px"
+  },
+  {
+   "what": "top shelf height",
+   "mm": 1013,
+   "from": "game mesh side view"
+  },
+  {
+   "what": "lower shelf height",
+   "mm": 335,
+   "from": "game mesh side view"
+  },
+  {
+   "what": "leg",
+   "mm": [
+    30,
+    30
+   ],
+   "from": "game mesh"
+  },
+  {
+   "what": "rail strips",
+   "mm": [
+    18,
+    4
+   ],
+   "from": "game mesh; flat strips, lower one 38 and upper one 72 mm over the shelf"
+  },
+  {
+   "what": "handle bar",
+   "mm": [
+    372,
+    34,
+    28
+   ],
+   "from": "game mesh top view, 108 px"
+  },
+  {
+   "what": "handle arm rod",
+   "mm": 12,
+   "from": "game mesh"
+  },
+  {
+   "what": "caster wheel",
+   "mm": 75,
+   "from": "photo proportion in g2-utility-cart-table, small casters"
+  },
+  {
+   "what": "shelf sheet",
+   "mm": 1.2,
+   "from": "photo of the fold in g2-utility-cart-corner"
+  }
+ ],
+ "views": {
+  "front": [
+   "g2-utility-cart-pedigo",
+   "g2-utility-cart-rails"
+  ],
+  "back": [
+   "g2-utility-cart-rails-open"
+  ],
+  "side": [
+   "g2-utility-cart-double-rail",
+   "g2-utility-cart-table"
+  ],
+  "top": [
+   "g2-utility-cart-handle",
+   "g2-utility-cart-rails"
+  ],
+  "underside": [
+   "g2-utility-cart-upside",
+   "g2-utility-cart-caster",
+   "g2-utility-cart-corner"
+  ]
+ },
+ "parts": [
+  {
+   "id": "top-shelf",
+   "shape": "Folded sheet 870 x 620 x 18 mm, corners rounded 28 mm, edge down with 10 mm return, surface with 1.5 mm hollow.",
+   "size_mm": [
+    870,
+    620,
+    18
+   ],
+   "joins": "Bolted to brackets on the four legs",
+   "photos": [
+    "g2-utility-cart-pedigo",
+    "g2-utility-cart-handle",
+    "g2-utility-cart-corner"
+   ],
+   "material": "Worn steel sheet",
+   "details": [
+    "fold radius 2",
+    "two hat stiffeners below",
+    "corner welds ground smooth"
+   ]
+  },
+  {
+   "id": "lower-shelf",
+   "shape": "Same sheet with square leg cut-outs 34 mm at the corners, 335 mm over the floor.",
+   "size_mm": [
+    870,
+    620,
+    18
+   ],
+   "joins": "Bolted to leg brackets",
+   "photos": [
+    "g2-utility-cart-rails",
+    "g2-utility-cart-table",
+    "g2-utility-cart-corner"
+   ],
+   "material": "Worn steel sheet",
+   "details": [
+    "cut-out rims",
+    "wheel dirt along the edge",
+    "dull boot marks"
+   ]
+  },
+  {
+   "id": "legs",
+   "shape": "Four square tubes 30 x 30 x 1.5 mm, 930 mm long, corner radius 3 mm, plastic plug at the top.",
+   "size_mm": [
+    30,
+    30,
+    930
+   ],
+   "joins": "Welded brackets at both shelves",
+   "photos": [
+    "g2-utility-cart-pedigo",
+    "g2-utility-cart-rails-open"
+   ],
+   "material": "Light grey enamel",
+   "details": [
+    "weld beads 3 mm",
+    "socket for the caster stem",
+    "chips at bed height"
+   ]
+  },
+  {
+   "id": "top-rails",
+   "shape": "Two off-white strips 18 x 4 mm, 38 and 72 mm above the shelf, bent at 24 mm radius round the corners, held by eight flat posts.",
+   "size_mm": [
+    850,
+    600,
+    76
+   ],
+   "joins": "Post feet with one screw each through the shelf edge",
+   "photos": [
+    "g2-utility-cart-double-rail",
+    "g2-utility-cart-rails"
+   ],
+   "material": "Off-white enamel",
+   "details": [
+    "rounded strip edges",
+    "post feet",
+    "one strip bowed 5 mm outward"
+   ]
+  },
+  {
+   "id": "lower-rail",
+   "shape": "Single strip 18 x 4 mm between the legs, 76 mm over the lower shelf, open corners at the legs.",
+   "size_mm": [
+    770,
+    520,
+    18
+   ],
+   "joins": "Bent tabs screwed to the legs",
+   "photos": [
+    "g2-utility-cart-rails-open",
+    "g2-utility-cart-double-rail"
+   ],
+   "material": "Off-white enamel",
+   "details": [
+    "tab ends",
+    "scratched upper edge"
+   ]
+  },
+  {
+   "id": "handles",
+   "shape": "Bar 372 x 34 x 28 mm, dark blue-grey, rounded 8 mm edges, end caps, at both short ends.",
+   "size_mm": [
+    372,
+    34,
+    28
+   ],
+   "joins": "Screws from below into two arms",
+   "photos": [
+    "g2-utility-cart-pedigo",
+    "g2-utility-cart-handle"
+   ],
+   "material": "Blue-grey grip plastic",
+   "details": [
+    "molding line below",
+    "shiny middle",
+    "end cap joint"
+   ]
+  },
+  {
+   "id": "handle-arms",
+   "shape": "Bent rods 12 mm, up 55 mm and outward 95 mm, flattened foot with two holes.",
+   "size_mm": [
+    12,
+    100,
+    60
+   ],
+   "joins": "Flat foot bolted under the top shelf",
+   "photos": [
+    "g2-utility-cart-pedigo",
+    "g2-utility-cart-rails"
+   ],
+   "material": "Black enamel rod",
+   "details": [
+    "bend radius 25",
+    "rubbed paint"
+   ]
+  },
+  {
+   "id": "casters",
+   "shape": "Stem swivel casters with 75 mm grey tire, light plate housing, two brakes diagonal.",
+   "size_mm": [
+    75,
+    46,
+    102
+   ],
+   "joins": "Stem pushed in the leg with expander",
+   "photos": [
+    "g2-utility-cart-caster",
+    "g2-utility-cart-caster2",
+    "g2-utility-cart-table"
+   ],
+   "material": "Grey caster rubber",
+   "details": [
+    "two bearing plates",
+    "axle nut",
+    "hair at the axle"
+   ]
+  },
+  {
+   "id": "stiffeners",
+   "shape": "Two hat sections 60 x 14 mm along each shelf underside, spot welded.",
+   "size_mm": [
+    820,
+    60,
+    14
+   ],
+   "joins": "Spot welds every 90 mm",
+   "photos": [
+    "g2-utility-cart-upside",
+    "g2-utility-cart-corner"
+   ],
+   "material": "Worn steel sheet",
+   "details": [
+    "weld dimples 5 mm",
+    "raw edge"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "shelf-bolt",
+   "type": "machine screw M6 with washer nut",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc",
+   "size_mm": [
+    11,
+    11,
+    5
+   ],
+   "count": 16,
+   "where": "shelf corners, two per leg as in the corner photo",
+   "photos": [
+    "g2-utility-cart-corner",
+    "g2-utility-cart-caster"
+   ]
+  },
+  {
+   "id": "rail-screw",
+   "type": "machine screw M4",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc",
+   "size_mm": [
+    8,
+    8,
+    3
+   ],
+   "count": 8,
+   "where": "rail post feet",
+   "photos": [
+    "g2-utility-cart-double-rail"
+   ]
+  },
+  {
+   "id": "tab-screw",
+   "type": "self-drilling screw 4 mm",
+   "head": "hex washer",
+   "drive": "7 mm wrench",
+   "finish": "zinc",
+   "size_mm": [
+    9,
+    9,
+    4
+   ],
+   "count": 8,
+   "where": "lower rail tabs",
+   "photos": [
+    "g2-utility-cart-rails-open"
+   ]
+  },
+  {
+   "id": "handle-screw",
+   "type": "machine screw M5",
+   "head": "countersunk",
+   "drive": "Phillips",
+   "finish": "black",
+   "size_mm": [
+    9,
+    9,
+    1
+   ],
+   "count": 4,
+   "where": "below the grip bars",
+   "photos": [
+    "g2-utility-cart-handle"
+   ]
+  },
+  {
+   "id": "axle",
+   "type": "axle bolt M8 with lock nut",
+   "head": "hex",
+   "drive": "13 mm wrench",
+   "finish": "zinc",
+   "size_mm": [
+    13,
+    60,
+    13
+   ],
+   "count": 4,
+   "where": "casters",
+   "photos": [
+    "g2-utility-cart-caster2"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "casters",
+   "travel": "swivel 360, wheels roll, brake tab 25 degrees",
+   "gap_mm": "2.5 in the fork, 12 to the leg"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "name",
+   "text": "ULTOR",
+   "source": "place of the small shelf sign in g2-utility-cart-table; name replaced",
+   "size_mm": [
+    40,
+    14
+   ],
+   "place": "front edge of the top shelf, middle",
+   "sits": "thin foil 0.25 mm, scratched",
+   "only_here": false
+  },
+  {
+   "id": "stock",
+   "text": "INF 12",
+   "source": "own stock number for the infirmary, painted by hand",
+   "size_mm": [
+    36,
+    12
+   ],
+   "place": "leg, lower third",
+   "sits": "stencil paint, thin",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Worn steel sheet",
+   "scan": [
+    "Metal009",
+    "Scratches005",
+    "Fingerprints006"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    142,
+    144,
+    142
+   ],
+   "roughness": [
+    0.32,
+    0.58
+   ],
+   "uv": "Flat plates, grain lengthwise, 4 px per mm",
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "top middle",
+     "how": "fine in both directions"
+    },
+    {
+     "what": "stains",
+     "where": "two rings, one brown spill edge",
+     "how": "thin"
+    },
+    {
+     "what": "grime",
+     "where": "round rail feet",
+     "how": "dark dots"
+    },
+    {
+     "what": "dull zone",
+     "where": "lower shelf",
+     "how": "boot and box rubs"
+    }
+   ]
+  },
+  {
+   "name": "Light grey enamel",
+   "scan": [
+    "PaintedMetal014",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    163,
+    165,
+    161
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "uv": "One strip per leg, 6 px per mm",
+   "wear": [
+    {
+     "what": "chips",
+     "where": "450 to 700 mm high",
+     "how": "steel spots"
+    },
+    {
+     "what": "rust",
+     "where": "caster end",
+     "how": "brown rim"
+    },
+    {
+     "what": "dirt",
+     "where": "shelf joint",
+     "how": "dark line"
+    }
+   ]
+  },
+  {
+   "name": "Off-white enamel",
+   "scan": [
+    "PaintedMetal012",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    193,
+    192,
+    183
+   ],
+   "roughness": [
+    0.38,
+    0.58
+   ],
+   "uv": "Long strips, 8 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "upper strip",
+     "how": "grey metal"
+    },
+    {
+     "what": "yellowed",
+     "where": "one long side",
+     "how": "slight"
+    },
+    {
+     "what": "chips",
+     "where": "corners",
+     "how": "2 mm"
+    }
+   ]
+  },
+  {
+   "name": "Blue-grey grip plastic",
+   "scan": [
+    "Plastic010",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    72,
+    86,
+    94
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "uv": "Bar unfolded, 8 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "polish",
+     "where": "middle 200 mm",
+     "how": "smooth"
+    },
+    {
+     "what": "grime",
+     "where": "edges",
+     "how": "brown-grey"
+    },
+    {
+     "what": "knock marks",
+     "where": "end caps",
+     "how": "pale"
+    }
+   ]
+  },
+  {
+   "name": "Black enamel rod",
+   "scan": [
+    "Metal027",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    44,
+    45,
+    45
+   ],
+   "roughness": [
+    0.45,
+    0.65
+   ],
+   "uv": "Strips, 8 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "rubs",
+     "where": "bend",
+     "how": "grey steel"
+    },
+    {
+     "what": "dust",
+     "where": "foot",
+     "how": "grey"
+    },
+    {
+     "what": "chip",
+     "where": "one foot",
+     "how": "rust dot"
+    }
+   ]
+  },
+  {
+   "name": "Grey caster rubber",
+   "scan": [
+    "Rubber002",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    98,
+    102,
+    104
+   ],
+   "roughness": [
+    0.6,
+    0.85
+   ],
+   "uv": "Tread strip and side disc, 6 px per mm",
+   "wear": [
+    {
+     "what": "flat worn",
+     "where": "tread",
+     "how": "smooth"
+    },
+    {
+     "what": "lint",
+     "where": "axle",
+     "how": "grey-brown"
+    },
+    {
+     "what": "scuff",
+     "where": "side",
+     "how": "dark"
+    }
+   ]
+  },
+  {
+   "name": "Bare zinc steel",
+   "scan": [
+    "Metal041A",
+    "Rust002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    152,
+    150,
+    143
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "uv": "Small islands, 8 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "rust",
+     "where": "forks",
+     "how": "brown dots"
+    },
+    {
+     "what": "oil dust",
+     "where": "bearing plates",
+     "how": "dark ring"
+    },
+    {
+     "what": "tool marks",
+     "where": "nuts",
+     "how": "bright"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "top-shelf",
+   "top-rails",
+   "handles"
+  ],
+  "labels and print": [
+   "top-shelf",
+   "legs"
+  ],
+  "seams and panel gaps": [
+   "handles",
+   "top-shelf"
+  ],
+  "vents and grilles": {
+   "absent": "Open cart without any housing"
+  },
+  "hinges and latches": {
+   "absent": "No folding or swinging part"
+  },
+  "feet and casters": [
+   "casters"
+  ],
+  "cables and strain relief": {
+   "absent": "Unpowered cart"
+  },
+  "welds": [
+   "legs",
+   "stiffeners"
+  ],
+  "screens and lights": {
+   "absent": "No lamp on the cart"
+  },
+  "back": [
+   "handles",
+   "lower-rail"
+  ],
+  "underside": [
+   "stiffeners",
+   "casters"
+  ]
+ },
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 7000,
+   "keeps": "all parts with folds and bolts"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 2800,
+   "keeps": "bolts as texture, casters simple"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 800,
+   "keeps": "shelves, legs, rails, bars, wheels"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 140,
+   "keeps": "shelves, legs and flat rails"
+  }
+ ],
+ "steps": [
+  "Set the game mesh as guide and take over the plan of shelves, legs, rails and arms.",
+  "Fold both shelves with cut corners and hat stiffeners below.",
+  "Set four legs with brackets, plugs and welds; bolt the shelves.",
+  "Bend top rails with eight posts and the lower rail with tabs; bow one strip slightly.",
+  "Bend handle arms and mold both grip bars with caps.",
+  "Add stem casters at different angles, two with brake.",
+  "Add every screw and the two marks.",
+  "Unwrap on one 2048 sheet, grain along the shelves.",
+  "Paint from scans; add scratches, rings, chips on legs, polished grips and caster lint.",
+  "Make lower levels and a second dirt variant for the copy A03."
+ ],
+ "proof": [
+  "Front corner beside the game picture",
+  "End view with handle and arm",
+  "Top straight down with rail corners",
+  "Underside with stiffeners and stems",
+  "Close view of rail foot and corner",
+  "Caster beside g2-utility-cart-caster"
+ ],
+ "reuse": [
+  "caster and steel sheet shared with four-shelf-cart"
+ ],
+ "decisions": [
+  {
+   "question": "Tube rails or flat strips",
+   "chosen": "Flat strips 18 x 4 mm, double at the top",
+   "why": "The game mesh has flat off-white strips and two rows, only the fixing comes from real carts"
+  },
+  {
+   "question": "A-frame legs of the Pedigo",
+   "chosen": "Straight square legs",
+   "why": "The game legs are straight; the Pedigo gives grips, arms and shelf folds"
+  },
+  {
+   "question": "Handle color",
+   "chosen": "Dark blue-grey",
+   "why": "Color of the original texture"
+  }
+ ],
+ "open": [],
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "corners",
+   "original": "Shelf corners cut straight and rails with hard corners",
+   "real": "Folded sheet with rounded corners and rails bent in a curve",
+   "photos": [
+    "g2-utility-cart-rails",
+    "g2-utility-cart-table",
+    "g2-utility-cart-double-rail"
+   ],
+   "build": "Shelf corners rounded 28 and rails bent 24, no cut corners"
+  },
+  {
+   "feature": "casters",
+   "original": "Small blocks with six sided wheels",
+   "real": "Round grey tire on a black core in a pressed fork",
+   "photos": [
+    "g2-utility-cart-caster",
+    "g2-utility-cart-caster2",
+    "g2-utility-cart-corner"
+   ],
+   "build": "Round wheels of 28 sides near in a pressed fork with axle bolt and two brakes"
+  },
+  {
+   "feature": "handle arms",
+   "original": "Bent sticks with one corner",
+   "real": "Round rod in a smooth bend with a flat screwed foot",
+   "photos": [
+    "g2-utility-cart-pedigo",
+    "g2-utility-cart-rails"
+   ],
+   "build": "Round rod with a 30 radius bend and flattened foot with two screws"
+  },
+  {
+   "feature": "shelf underside",
+   "original": "A plain flat face",
+   "real": "Turned edges and stiffening sections with spot welds",
+   "photos": [
+    "g2-utility-cart-upside",
+    "g2-utility-cart-corner"
+   ],
+   "build": "Returned edges and two hat sections on each shelf"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has bright steel trays with clear colored rails, a fresh look that shows the shape",
+   "kept": "Rails are a clear off white over darker brushed steel, with dark blue grey grips as the color point; the trays stay steel and not grey concrete"
+  },
+  {
+   "better": "The rebuilt version has double rails, forks and grips of the right build",
+   "kept": "Rails, forks and grips are kept as built"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison riot and infirmary rooms (sr2_intsrmisprison02), three carts"
+  ]
+ },
+ "photo_sources": {
+  "g2-utility-cart-pedigo": {
+   "object": "utility cart",
+   "source": "https://surgicaldiscounters.com/Pedigo-Utility-Cart-A-Frame-Design-41-x-22-x-37-Stainless",
+   "license": "unstated, reference use only"
+  },
+  "g2-utility-cart-rails": {
+   "object": "utility cart",
+   "source": "https://wincom.en.made-in-china.com/product/dKhEliScMjVI/",
+   "license": "unstated, reference use only"
+  },
+  "g2-utility-cart-rails-open": {
+   "object": "utility cart",
+   "source": "https://selectpatientcare.com.au/products/carts-trolleys/stainless-trolleys/stainless-two-shelves-trolley",
+   "license": "unstated, reference use only"
+  },
+  "g2-utility-cart-double-rail": {
+   "object": "utility cart",
+   "source": "https://bestran.en.made-in-china.com/product/yQsYScwgEhWm/",
+   "license": "unstated, reference use only"
+  },
+  "g2-utility-cart-table": {
+   "object": "utility cart",
+   "source": "https://surgicaldiscounters.com/Pedigo-Utility-Table-with-Shelf-and-Rail",
+   "license": "unstated, reference use only"
+  },
+  "g2-utility-cart-handle": {
+   "object": "utility cart",
+   "source": "https://www.elakeside.com/healthcare/product/lakeside-351-multi-shelf-cart-3-shelf-18-x-31-all-edges-turned-do",
+   "license": "unstated, reference use only"
+  },
+  "g2-utility-cart-upside": {
+   "object": "utility cart",
+   "source": "https://www.instructables.com/Metal-A-Frame-Storage-Cart/",
+   "license": "unstated, reference use only"
+  },
+  "g2-utility-cart-caster": {
+   "object": "utility cart",
+   "source": "https://www.webstaurantstore.com/lakeside-316-stainless-steel-three-shelf-utility-cart",
+   "license": "unstated, reference use only"
+  },
+  "g2-utility-cart-corner": {
+   "object": "utility cart",
+   "source": "https://www.elakeside.com/healthcare/product/lakeside-353-multi-shelf-cart-4-shelf-18-x-31-all-edges-turned-do",
+   "license": "unstated, reference use only"
+  },
+  "g2-utility-cart-caster2": {
+   "object": "utility cart",
+   "source": "https://www.webstaurantstore.com/lakeside-422-medium-duty",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,664 @@
+{
+ "object": "Plank balcony with timber balustrade in the junk room",
+ "slug": "junk-room-balcony",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   9809,
+   5250,
+   8176
+  ],
+  "features": [
+   "eight sided platform between house and tower with one cut corner",
+   "thick edge of 450 with dark planks on top and below",
+   "posts with one slanted brace in each bay, leaning by turns left and right, and a flat hand rail",
+   "two tall posts that carry a second rail high up",
+   "thin strip where the planks meet the tower stair"
+  ],
+  "places": [
+   "the junk room of the prison lighthouse, sr2_intpicriblighthouse; object 67 PICribLh_floor0101 at 1565.86, 13.92, -1266.07; 212 PICribLh_Crailing01 at 1566.60, 16.48, -1265.79; 18 Object16 at 1570.60, 15.71, -1269.35; 64 Object42 at 1561.00, 14.14, -1268.03"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Mill loft floor: planks on joists inside an edge beam, with a pegged timber balustrade of posts and zigzag braces",
+  "why": "The mill and barn surveys show such loft floors with beam edges, wide boards and braced rails; the outline, thickness and brace pattern are those of the original.",
+  "sources": [
+   "https://www.loc.gov/item/ky0167/",
+   "https://www.loc.gov/item/nc0486/",
+   "https://www.loc.gov/item/md1089/",
+   "https://www.loc.gov/item/ma1385/"
+  ],
+  "period": {
+   "introduced": 1870,
+   "source": "Historic American Engineering Record HAER KY-1-A, Guyn's Mill, https://www.loc.gov/item/ky0167/ (page opened: mill built after 1870), and HABS TN-194, John Fain Barn, https://www.loc.gov/item/tn0144/ (page opened: heavy timber frame of the 1890s)",
+   "note": "Mortised posts with paired braces are an old carpenter method; both records are far older than 2008."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "platform outline x, z",
+   "mm": [
+    9809,
+    8176
+   ],
+   "from": "measured on the original mesh, x 1560.95 to 1570.76, z -1270.15 to -1261.98"
+  },
+  {
+   "what": "platform thickness",
+   "mm": [
+    450
+   ],
+   "from": "measured on the original mesh, 13.70 to 14.15 m"
+  },
+  {
+   "what": "cut corner",
+   "mm": [
+    2560,
+    2540
+   ],
+   "from": "measured on the original mesh, from x 1568.20 z -1261.98 to x 1570.76 z -1264.52"
+  },
+  {
+   "what": "balustrade post section and height",
+   "mm": [
+    150,
+    150,
+    1185
+   ],
+   "from": "measured on the original mesh, object 212"
+  },
+  {
+   "what": "hand rail height above the planks, upper edge",
+   "mm": [
+    1110
+   ],
+   "from": "measured on the original mesh, 15.10 to 15.26 m"
+  },
+  {
+   "what": "slanted brace, eight pieces",
+   "mm": [
+    2215,
+    139,
+    113
+   ],
+   "from": "measured on the original mesh"
+  },
+  {
+   "what": "two tall posts, top",
+   "mm": [
+    4750
+   ],
+   "from": "measured on the original mesh, up to height 18.9 m; upper rails at 17.43 to 17.98 m"
+  },
+  {
+   "what": "single post at the south wall",
+   "mm": [
+    140,
+    3360,
+    148
+   ],
+   "from": "measured on the original mesh, object 18"
+  },
+  {
+   "what": "edge strip at the stair",
+   "mm": [
+    4246,
+    112,
+    61
+   ],
+   "from": "measured on the original mesh, object 64"
+  },
+  {
+   "what": "plank width",
+   "mm": [
+    240
+   ],
+   "from": "estimate; the texture shows ten boards per repeat, drawn wider on this mesh"
+  }
+ ],
+ "views": {
+  "front": [
+   "g31-tf-mdarch",
+   "g31-tf-ncshop"
+  ],
+  "back": [
+   "g31-tf-kyloft"
+  ],
+  "side": [
+   "g31-tf-tnpost",
+   "g31-tf-kyposts"
+  ],
+  "top": [
+   "g31-fl-ncplank",
+   "g31-tf-kyroom",
+   "g11-td-hatch"
+  ],
+  "underside": [
+   "g31-tf-mdlow",
+   "g31-ws-mdcellar",
+   "g31-lh-blockbeam"
+  ]
+ },
+ "parts": [
+  {
+   "id": "deck-planks",
+   "shape": "Boards 200 to 270 wide and 45 thick laid east to west, cut in a slant along the cut corner, gaps 4 to 10 through which light falls, ends 20 over the edge beam",
+   "size_mm": [
+    9809,
+    45,
+    8176
+   ],
+   "joins": "Nailed to joists; meets the south wall with a 15 gap",
+   "photos": [
+    "g31-fl-ncplank",
+    "g31-tf-kyroom"
+   ],
+   "material": "dark dirty loft planks",
+   "details": [
+    "gaps with light",
+    "worn lane from door to stair",
+    "patch of sheet iron 400 x 300",
+    "split end",
+    "wax and paint spots"
+   ]
+  },
+  {
+   "id": "edge-beam",
+   "shape": "Beam 300 x 180 along the free edges, corners halved over each other, hewn outer face; together with planks and lower boards it gives the 450 edge",
+   "size_mm": [
+    2560,
+    300,
+    180
+   ],
+   "joins": "Carried by the four braced posts, holds the joist ends",
+   "photos": [
+    "g31-tf-kybrace",
+    "g31-tf-mdlow"
+   ],
+   "material": "dark dry frame timber",
+   "details": [
+    "halved corners",
+    "axe marks",
+    "rope groove",
+    "bolt heads"
+   ]
+  },
+  {
+   "id": "joists-and-lower-boards",
+   "shape": "Lower boards 25 thick between edge beams, three boards missing at the east side so joists 200 x 75 at 610 are seen",
+   "size_mm": [
+    9300,
+    275,
+    7700
+   ],
+   "joins": "Nailed up to the joists",
+   "photos": [
+    "g31-ws-mdcellar",
+    "g31-lh-under"
+   ],
+   "material": "dark dirty loft planks",
+   "details": [
+    "three missing boards",
+    "cobwebs",
+    "water stain ring",
+    "nail points",
+    "lamp hook"
+   ]
+  },
+  {
+   "id": "rail-posts",
+   "shape": "Six short posts 150 square standing on the edge beam, tops cut to 10 roof slope under the rail, foot notched over the beam",
+   "size_mm": [
+    150,
+    1185,
+    150
+   ],
+   "joins": "Notch and bolt at the foot, tenon in the rail",
+   "photos": [
+    "g31-tf-tnpost",
+    "g31-tf-shpost"
+   ],
+   "material": "dark dry frame timber",
+   "details": [
+    "notch and bolt",
+    "greasy tops",
+    "knife marks",
+    "one post tied with wire"
+   ]
+  },
+  {
+   "id": "hand-rail",
+   "shape": "Flat plank rail 160 high in two layers, upper edge rounded and shiny from hands, joints over posts",
+   "size_mm": [
+    8185,
+    160,
+    150
+   ],
+   "joins": "Mortised on the posts, nailed from above",
+   "photos": [
+    "g31-tf-kyposts",
+    "g25-po-floor"
+   ],
+   "material": "dark dry frame timber",
+   "details": [
+    "hand shine",
+    "splice with two bolts",
+    "cup rings",
+    "nail heads"
+   ]
+  },
+  {
+   "id": "slanted-braces",
+   "shape": "Eight braces 139 x 113, one in each bay, from the foot of one post to the head of the next, leaning by turns so they form a zigzag; ends run 160 past the posts and lie flat on them",
+   "size_mm": [
+    2215,
+    1000,
+    113
+   ],
+   "joins": "Let 20 into the posts, two nails at each end",
+   "photos": [
+    "g31-tf-mdtruss",
+    "g31-tf-shroof"
+   ],
+   "material": "dark dry frame timber",
+   "details": [
+    "flat laid ends",
+    "split end",
+    "gap at shoulder",
+    "hanging string"
+   ]
+  },
+  {
+   "id": "tall-posts-and-upper-rails",
+   "shape": "Two corner posts up to 18.9 m with one brace of 1660, the single post at the south wall and upper rails at 17.43 to 17.98 m that tie them to the roof beams",
+   "size_mm": [
+    140,
+    4750,
+    148
+   ],
+   "joins": "Stand on the edge beam, bolted to the roof beams of the frame plan",
+   "photos": [
+    "g31-tf-tnframe",
+    "g31-tf-kyloft"
+   ],
+   "material": "dark dry frame timber",
+   "details": [
+    "bolt plates",
+    "old pulley groove",
+    "lean of 15",
+    "dust on rails"
+   ]
+  },
+  {
+   "id": "stair-strip",
+   "shape": "Hard wood strip 112 x 61 where the balcony meets the wooden steps, worn hollow by 6 in the middle",
+   "size_mm": [
+    112,
+    61,
+    4246
+   ],
+   "joins": "Screwed on the edge beam, level with the top step at 14.15",
+   "photos": [
+    "g31-st-shaft",
+    "g31-st-grips"
+   ],
+   "material": "dark dirty loft planks",
+   "details": [
+    "hollow middle",
+    "five slotted screws",
+    "split corner",
+    "dirt packed joint"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "deck-nails",
+   "type": "cut nail",
+   "head": "flat oval 9",
+   "drive": "hammer",
+   "finish": "dark",
+   "size_mm": [
+    4,
+    90
+   ],
+   "count": 420,
+   "where": "two at each joist",
+   "photos": [
+    "g31-fl-ncplank"
+   ]
+  },
+  {
+   "id": "post-bolts",
+   "type": "bolt with square nut and plate",
+   "head": "square 28",
+   "drive": "wrench",
+   "finish": "rusty",
+   "size_mm": [
+    16,
+    340
+   ],
+   "count": 8,
+   "where": "one at each post foot",
+   "photos": [
+    "g31-tf-ncshop"
+   ]
+  },
+  {
+   "id": "strip-screws",
+   "type": "countersunk screw",
+   "head": "flat 12",
+   "drive": "slotted",
+   "finish": "worn bright",
+   "size_mm": [
+    6,
+    70
+   ],
+   "count": 5,
+   "where": "stair strip",
+   "photos": [
+    "g11-td-hatch"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "dark dirty loft planks",
+   "scan": [
+    "old_planks_02",
+    "dark_planks",
+    "wood_floor_worn",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    74,
+    66,
+    65
+   ],
+   "roughness": [
+    0.6,
+    0.94
+   ],
+   "wear": [
+    {
+     "what": "worn lane",
+     "where": "door to stair",
+     "how": "104,92,82, roughness .5"
+    },
+    {
+     "what": "dirt in gaps",
+     "where": "all joints",
+     "how": "34,30,28"
+    },
+    {
+     "what": "water rings",
+     "where": "below the roof leak at the cut corner",
+     "how": "52,46,42 with pale rim"
+    },
+    {
+     "what": "grey green paint rests",
+     "where": "planks along the wall",
+     "how": "92,98,88 flakes"
+    }
+   ],
+   "uv": "Same plank trim sheet as the house floor with its own dark tint mask, 700 px per metre; random strip, start and end for every board"
+  },
+  {
+   "name": "dark dry frame timber",
+   "scan": [
+    "Wood066",
+    "rough_wood",
+    "weathered_brown_planks",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    82,
+    68,
+    61
+   ],
+   "roughness": [
+    0.62,
+    0.94
+   ],
+   "wear": [
+    {
+     "what": "drying cracks",
+     "where": "along every long face",
+     "how": "42,34,30, 1 to 5 wide, up to 1.8 m long"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "142,132,118 thick film"
+    },
+    {
+     "what": "soot",
+     "where": "near chimney and roof",
+     "how": "48,42,38"
+    },
+    {
+     "what": "hand grease",
+     "where": "posts from 0.9 to 1.6 m",
+     "how": "66,54,46, roughness .5"
+    },
+    {
+     "what": "water marks",
+     "where": "post feet and roof ends",
+     "how": "56,46,40 with pale border"
+    }
+   ],
+   "uv": "Shared timber sheet, 700 px per metre, rail top on its own strip at 1024"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "dark dirty loft planks",
+   "dark dry frame timber"
+  ],
+  "labels and print": {
+   "absent": "no text on the original balcony"
+  },
+  "seams and panel gaps": [
+   "deck-planks",
+   "joists-and-lower-boards"
+  ],
+  "vents and grilles": {
+   "absent": "only gaps between planks"
+  },
+  "hinges and latches": {
+   "absent": "no gate in the original rail"
+  },
+  "feet and casters": [
+   "rail-posts",
+   "edge-beam"
+  ],
+  "cables and strain relief": {
+   "absent": "wires are planned in group 24"
+  },
+  "welds": {
+   "absent": "wood and bolts"
+  },
+  "screens and lights": {
+   "absent": "no own light; daylight from the south door falls through the plank gaps"
+  },
+  "back": [
+   "edge-beam",
+   "rail-posts"
+  ],
+  "underside": [
+   "joists-and-lower-boards"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 11800,
+   "keeps": "deck with real gaps 2900, edge beam 900, joists in the open bay 700, 8 posts 1700, rail 1200, braces 2300, tall posts 900, strip and bolts 800"
+  },
+  {
+   "triangles": 4600,
+   "keeps": "deck flat with four gaps, posts and braces with one chamfer"
+  },
+  {
+   "triangles": 1200,
+   "keeps": "platform box, posts and braces as boxes"
+  },
+  {
+   "triangles": 260,
+   "keeps": "the original has 260; same boxes"
+  }
+ ],
+ "steps": [
+  "Load the four objects as guide, lock the platform outline and the 14.15 top",
+  "Build edge beam, joists and lower boards with three boards left out",
+  "Lay the deck planks with gaps, cut the slanted corner, sink the patch plate",
+  "Set posts, rail and slanted braces at the old places",
+  "Add the tall posts, the single wall post and the upper rails and tie them to the frame plan",
+  "Fit the worn strip to the top step of spiral-stair-steps",
+  "Paint lane, hand shine and dust; check that couch, bed and poster props of group 24 stand on 14.15",
+  "Make four levels and compare with the original"
+ ],
+ "proof": [
+  "Balcony from the floor beside original j_low3",
+  "Deck from standing height with the worn lane",
+  "Rail corner at the cut edge close",
+  "Underside with missing boards beside g31-ws-mdcellar",
+  "Joint of strip and top step close",
+  "Four levels in clay"
+ ],
+ "reuse": [
+  "plank sheet of junk-room-walls-and-floors, timber sheet of junk-room-timber-frame"
+ ],
+ "decisions": [
+  {
+   "question": "How is the 450 thick slab built?",
+   "chosen": "Planks 45, joists 200 behind a 300 beam, lower boards 25 and a dark gap",
+   "why": "The original is a solid block; a timber floor of the same height needs no change in outline"
+  },
+  {
+   "question": "Missing lower boards",
+   "chosen": "Three boards at the east side",
+   "why": "Gives a view of the real joists where the player looks up, without touching the outline"
+  },
+  {
+   "question": "How was the colour chosen?",
+   "chosen": "Texture mean times tint plus every stain layer, then lifted by 1.3 for the base colour",
+   "why": "The game draws these materials with stain layers at 0.4 to 1.0 opacity; group 24 used the same lift for the chimney of the same stone, so both match side by side."
+  },
+  {
+   "question": "How far may the new surface leave the old plane?",
+   "chosen": "Deck top 0 to 3 mm above 14.15 and never below, rail within 5 mm",
+   "why": "Props of the finished groups stand against the old planes, so nothing may push through them or leave a visible gap."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g31-tf-mdarch": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/md1089/",
+   "license": "unstated, reference use only"
+  },
+  "g31-tf-ncshop": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/nc0486/",
+   "license": "unstated, reference use only"
+  },
+  "g31-tf-kyloft": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/ky0167/",
+   "license": "unstated, reference use only"
+  },
+  "g31-tf-tnpost": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/tn0144/",
+   "license": "unstated, reference use only"
+  },
+  "g31-tf-kyposts": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/ky0167/",
+   "license": "unstated, reference use only"
+  },
+  "g31-fl-ncplank": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/nc0486/",
+   "license": "unstated, reference use only"
+  },
+  "g31-tf-kyroom": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/ky0167/",
+   "license": "unstated, reference use only"
+  },
+  "g11-td-hatch": {
+   "object": "tower door",
+   "source": "https://www.alamy.com/stock-photo/trap-door.html",
+   "license": "unstated, reference use only"
+  },
+  "g31-tf-mdlow": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/md1104/",
+   "license": "unstated, reference use only"
+  },
+  "g31-ws-mdcellar": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/md1089/",
+   "license": "unstated, reference use only"
+  },
+  "g31-tf-kybrace": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/ky0167/",
+   "license": "unstated, reference use only"
+  },
+  "g31-lh-under": {
+   "object": "lighthouse tower inside",
+   "source": "https://www.loc.gov/item/nc0610/",
+   "license": "unstated, reference use only"
+  },
+  "g31-tf-shpost": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/ma1385/",
+   "license": "unstated, reference use only"
+  },
+  "g25-po-floor": {
+   "object": "dance pole stage",
+   "source": "https://commons.wikimedia.org/wiki/File:012015Mary_vertical_gymnastics.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g31-tf-mdtruss": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/md1104/",
+   "license": "unstated, reference use only"
+  },
+  "g31-tf-shroof": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/ma1385/",
+   "license": "unstated, reference use only"
+  },
+  "g31-tf-tnframe": {
+   "object": "timber frame",
+   "source": "https://www.loc.gov/item/tn0144/",
+   "license": "unstated, reference use only"
+  },
+  "g31-st-shaft": {
+   "object": "wooden stair",
+   "source": "https://buildingconservation.com/articles/timber-staircases/timber-staircases.htm",
+   "license": "unstated, reference use only"
+  },
+  "g31-st-grips": {
+   "object": "wooden stair",
+   "source": "https://buildingconservation.com/articles/timber-staircases/timber-staircases.htm",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "object": "Burnt spring mattress, flat and folded",
+ "slug": "junk-mattress",
+ "file": "none yet: no remake exists, only the original game model drawn in original/",
+ "original": {
+  "size_mm": [
+   1414,
+   2032,
+   207
+  ],
+  "features": [
+   "Thin old spring mattress with rounded corners and a soft wave along its length",
+   "One big burnt hole, broad at one end and running to a point at two thirds of the length",
+   "Rows of dark spring rings in the hole, seven to eight across and about fifteen long",
+   "Yellow foam showing at the edge of the hole",
+   "Grey-beige ticking with brown and green stains",
+   "Second pose folded over a rail like a roof, 1489 by 965 by 829"
+  ],
+  "places": [
+   "Four copies in the riot version (sr2_intsrmisprisonriot): flat 1639.9, 41.4, -1048.8 (object 14) and 1643.3, 40.5, -1066.5 (object 112, under a burning heap); folded 1657.7, 37.2, -1075.2 (object 20) and 1635.0, 37.7, -1051.6 (object 21)"
+  ]
+ },
+ "counterpart": {
+  "variant": "Thin institutional innerspring mattress with open coils, tufted ticking and foam pad, burnt from above",
+  "why": "The Commons photographs show one burnt spring mattress from above, whole and close at the end: open wire coils in a black crust, scalloped burnt ticking and a yellow foam strip, bent over a fence rail. That is the picture and even the folded pose of the original",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Colch%C3%A3o_de_molas_queimado_01.jpg",
+   "https://commons.wikimedia.org/wiki/File:Colch%C3%A3o_de_molas_queimado_03.jpg",
+   "https://thebattlecast.com/2023/07/20/the-definitive-historical-atlas-of-the-new-mexico-state-penitentiary-riot/"
+  ],
+  "period": {
+   "introduced": "by 1931",
+   "source": "https://patents.google.com/patent/US1791237/en (US patent 1791237, Mattress, granted 1931-02-03); https://patents.google.com/patent/US2265426/en (US patent 2265426, Spring filling for mattresses and cushions, granted 1941-12-09)",
+   "note": "Tufted innerspring mattresses with open coils, lacing and border are shown in patents of 1931 and 1941. The photographed burnt mattress is of the same construction."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "flat pose",
+   "mm": [
+    1414,
+    2032,
+    207
+   ],
+   "from": "measured on the original mesh JunkMattressA04 (riot object 14), height includes the wave"
+  },
+  {
+   "what": "folded pose",
+   "mm": [
+    1489,
+    965,
+    829
+   ],
+   "from": "measured on the original mesh JunkMattressA03 (riot object 20)"
+  },
+  {
+   "what": "mattress thickness",
+   "mm": 150,
+   "from": "measured on the original mesh JunkMattressA04 (riot object 14), between top and bottom face"
+  },
+  {
+   "what": "burnt hole",
+   "mm": [
+    1180,
+    1650
+   ],
+   "from": "measured on the original texture, 7 to 8 spring rows wide, scaled to the mesh"
+  },
+  {
+   "what": "spring ring",
+   "mm": [
+    85,
+    85,
+    120
+   ],
+   "from": "estimate from ring size against the border strip in g8-mattress-burnt-top"
+  },
+  {
+   "what": "spring wire",
+   "mm": 2.2,
+   "from": "estimate, usual 13 gauge coil wire"
+  },
+  {
+   "what": "border rod",
+   "mm": 4.5,
+   "from": "estimate from g8-mattress-burnt-end against the coils"
+  },
+  {
+   "what": "foam layer",
+   "mm": 22,
+   "from": "estimate from the thickness of the strip in g8-mattress-burnt-end"
+  }
+ ],
+ "views": {
+  "front": [
+   "g8-mattress-burnt-whole"
+  ],
+  "back": [
+   "g8-mattress-burnt-end"
+  ],
+  "side": [
+   "g8-mattress-burnt-whole"
+  ],
+  "top": [
+   "g8-mattress-burnt-top"
+  ],
+  "underside": {
+   "none": "the burnt mattress in the photos lies on the ground and no other burnt one was found turned over",
+   "tried": [
+    "Commons: burned mattress",
+    "web: burned mattress innerspring coils exposed photo dumped charred springs",
+    "web: burnt mattress innerspring coils fire investigation NIST full-scale",
+    "web: abandoned prison photo mattress burned springs cell floor"
+   ],
+   "instead": "Underside ticking mostly whole, 3 scorched through-holes 90 to 240 across under the main hole with coil ends showing, dirt imprint of the floor, border seam 8 wide all round and four air vents with 14 mm eyelets on the sides"
+  }
+ },
+ "parts": [
+  {
+   "id": "ticking",
+   "shape": "Cloth shell of both faces, border and rounded corners of 90 radius. The outline keeps the wave of the original; the remaining cloth is puffed by 24 between tufts and pulled down 14 at each of twelve tufts, with long loose folds 4 to 9 high running to the hole",
+   "size_mm": [
+    1414,
+    2032,
+    150
+   ],
+   "joins": "Sewn along the border seam; its burnt edge curls up 6 to 30 round the hole",
+   "photos": [
+    "g8-mattress-burnt-top",
+    "g8-mattress-burnt-whole"
+   ],
+   "material": "Stained ticking",
+   "details": [
+    "quilted wave pattern pressed into the cloth",
+    "twelve tufts with flat buttons 16 across",
+    "loose threads at two corners"
+   ]
+  },
+  {
+   "id": "burnt-edge",
+   "shape": "Separate strip 25 to 70 wide round the whole hole: scalloped line of bays 60 to 200 wide, cloth 1.2 thick rolling upward, black at the rim, then brown, then yellow-brown fading into the cloth",
+   "size_mm": [
+    1180,
+    1650,
+    30
+   ],
+   "joins": "Grows out of the ticking shell, overlaps coils and foam",
+   "photos": [
+    "g8-mattress-burnt-top",
+    "g8-mattress-burnt-end"
+   ],
+   "material": "Charred cloth",
+   "details": [
+    "torn flaps 40 to 110 long at five places",
+    "holes 5 to 25 behind the rim"
+   ]
+  },
+  {
+   "id": "foam",
+   "shape": "Foam pad 22 thick between ticking and springs, visible as a melted yellow edge 20 to 120 wide mostly along the left side and one lower corner, surface with round melted hollows, one strip 480 long standing up along the border",
+   "size_mm": [
+    1180,
+    1650,
+    22
+   ],
+   "joins": "Lies on the coil unit under the cloth",
+   "photos": [
+    "g8-mattress-burnt-end",
+    "g8-mattress-burnt-top"
+   ],
+   "material": "Scorched foam",
+   "details": [
+    "melted hollows 10 to 40 across",
+    "brown to black skin on the free edge",
+    "bubbles 2 to 6 at the dark rim"
+   ]
+  },
+  {
+   "id": "coils",
+   "shape": "Rows of hourglass springs with 85 wide top ring at 112 pitch along and 148 across as in the original, about 78 shown, wire 2.2. Each is a closed top ring of 12 segments, one waist turn and a lower ring; every spring has its own lean up to 18 degrees and height loss up to 60, a quarter are pressed flat",
+   "size_mm": [
+    1180,
+    1650,
+    120
+   ],
+   "joins": "Tied by the lacing wires, held at the outside by the border rod",
+   "photos": [
+    "g8-mattress-burnt-top",
+    "g8-mattress-burnt-end"
+   ],
+   "material": "Burnt spring wire",
+   "details": [
+    "knotted ring ends",
+    "leaning and flattened springs",
+    "orange rust on upper rings"
+   ]
+  },
+  {
+   "id": "lacing",
+   "shape": "Thin spiral wires 6 across running between the coil rows, 15 across the mattress, shown as 5-sided wavy rods; three are broken and stand up with 60 to 140 long ends",
+   "size_mm": [
+    1180,
+    1650,
+    8
+   ],
+   "joins": "Wound round neighboring top rings",
+   "photos": [
+    "g8-mattress-burnt-top",
+    "g8-mattress-burnt-end"
+   ],
+   "material": "Burnt spring wire",
+   "details": [
+    "three broken ends",
+    "sag of 8 between springs"
+   ]
+  },
+  {
+   "id": "border-rod",
+   "shape": "Steel rod 4.5 across along the outline at upper level, visible in the hole at the wide end for 1100 where the cloth is burnt off, bent outward 35 in the middle",
+   "size_mm": [
+    1380,
+    2000,
+    5
+   ],
+   "joins": "Clipped to the outer springs with sheet clips 12 wide every 180",
+   "photos": [
+    "g8-mattress-burnt-end"
+   ],
+   "material": "Burnt spring wire",
+   "details": [
+    "flat sheet clips",
+    "outward bend"
+   ]
+  },
+  {
+   "id": "char-crust",
+   "shape": "Broken black layer of burnt filling between the springs, 5 to 70 deep, in plates of 40 to 180 with rough edges, thicker in the narrow end of the hole, with grey-white ash in its hollows and six loose lumps beside the mattress",
+   "size_mm": [
+    1100,
+    1500,
+    70
+   ],
+   "joins": "Rests on the lower ticking, coils stick through it",
+   "photos": [
+    "g8-mattress-burnt-top"
+   ],
+   "material": "Char and ash",
+   "details": [
+    "cracked plates",
+    "white ash hollows",
+    "six loose flakes on the floor"
+   ]
+  },
+  {
+   "id": "border",
+   "shape": "Side strip 150 high with 5 cord edge above and below, four eyelet vents 14 across and two cloth handles 180 long, one torn off at one end; vents and handles are estimates, usual on old spring mattresses and not visible in the photos",
+   "size_mm": [
+    1414,
+    2032,
+    150
+   ],
+   "joins": "Sewn to both faces with a 8 wide seam",
+   "photos": [
+    "g8-mattress-burnt-whole",
+    "g8-mattress-burnt-top"
+   ],
+   "material": "Stained ticking",
+   "details": [
+    "cord edge",
+    "eyelets",
+    "torn handle"
+   ]
+  }
+ ],
+ "cushions": [
+  {
+   "part": "ticking",
+   "crown_mm": 30,
+   "sag_mm": 22,
+   "creases": "wave of the original plus nine long folds to the hole, 4 to 9 deep",
+   "seams": "5 cord edge above and below, twelve tufts"
+  }
+ ],
+ "marks": [],
+ "glow": [],
+ "materials": [
+  {
+   "name": "Stained ticking",
+   "scan": [
+    "Fabric076",
+    "Fabric048",
+    "Smear006",
+    "SurfaceImperfections012"
+   ],
+   "finish": "textured",
+   "rgb": [
+    158,
+    151,
+    132
+   ],
+   "roughness": [
+    0.82,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "brown and green stains with dark rims",
+     "where": "both sides of the hole and two large ones at the closed end",
+     "how": "ring masks 200 to 500 across"
+    },
+    {
+     "what": "scorch yellowing",
+     "where": "150 wide round the hole",
+     "how": "distance gradient to the hole edge"
+    },
+    {
+     "what": "floor dirt",
+     "where": "lower edge, underside and corners",
+     "how": "height mask"
+    },
+    {
+     "what": "soot film",
+     "where": "upper face beside the hole",
+     "how": "soft grey, 25 percent"
+    }
+   ],
+   "uv": "Top, bottom and border as one sheet at 1.2 px per mm, weave and quilting tiled at 8 px per mm"
+  },
+  {
+   "name": "Charred cloth",
+   "scan": [
+    "Fabric032",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    33,
+    29,
+    26
+   ],
+   "roughness": [
+    0.85,
+    0.97
+   ],
+   "wear": [
+    {
+     "what": "brown to black change",
+     "where": "across the strip",
+     "how": "gradient with noise"
+    },
+    {
+     "what": "ash white rim",
+     "where": "outermost 3",
+     "how": "thin broken line"
+    },
+    {
+     "what": "holes",
+     "where": "behind the rim",
+     "how": "alpha cut"
+    }
+   ],
+   "uv": "Strip along the hole edge, length along the edge"
+  },
+  {
+   "name": "Scorched foam",
+   "scan": [
+    "Foam001",
+    "Foam002",
+    "SurfaceImperfections011"
+   ],
+   "finish": "textured",
+   "rgb": [
+    196,
+    152,
+    72
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "brown skin",
+     "where": "free edge",
+     "how": "gradient 10 to 40 wide"
+    },
+    {
+     "what": "black bubbles",
+     "where": "near the char",
+     "how": "spots 2 to 6"
+    },
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "light grey"
+    }
+   ],
+   "uv": "Planar from above, 2 px per mm"
+  },
+  {
+   "name": "Burnt spring wire",
+   "scan": [
+    "Metal046A",
+    "Rust004"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    84,
+    80,
+    76
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "fresh orange rust",
+     "where": "upper rings and broken ends",
+     "how": "noise mask 35 percent"
+    },
+    {
+     "what": "soot",
+     "where": "lower turns",
+     "how": "darker downward"
+    },
+    {
+     "what": "white ash dust",
+     "where": "on the upper side of flat springs",
+     "how": "normal-up mask"
+    }
+   ],
+   "uv": "All wires share one narrow strip along their length"
+  },
+  {
+   "name": "Char and ash",
+   "scan": [
+    "burned_ground_01"
+   ],
+   "finish": "textured",
+   "rgb": [
+    27,
+    26,
+    26
+   ],
+   "roughness": [
+    0.9,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "grey-white ash",
+     "where": "hollows",
+     "how": "cavity mask"
+    },
+    {
+     "what": "shiny tar spots",
+     "where": "narrow end",
+     "how": "roughness 0.5 on 5 percent"
+    },
+    {
+     "what": "brown unburnt fibers",
+     "where": "edges to the ticking",
+     "how": "color patches 10 to 30"
+    }
+   ],
+   "uv": "Planar from above with triplanar sides, 2 px per mm"
+  }
+ ],
+ "coverage": {
+  "back": [
+   "border",
+   "ticking"
+  ],
+  "underside": [
+   "ticking",
+   "border"
+  ],
+  "materials and aging": [
+   "Stained ticking",
+   "Burnt spring wire",
+   "Char and ash"
+  ],
+  "labels and print": {
+   "absent": "the sewn law label burnt off together with this end of the cover"
+  },
+  "seams and panel gaps": [
+   "border",
+   "burnt-edge"
+  ],
+  "vents and grilles": [
+   "border"
+  ],
+  "hinges and latches": {
+   "absent": "a mattress has no hinges or latches"
+  },
+  "feet and casters": {
+   "absent": "a mattress lies directly on the floor"
+  },
+  "cables and strain relief": {
+   "absent": "no electric parts"
+  },
+  "welds": [
+   "coils",
+   "border-rod"
+  ],
+  "screens and lights": {
+   "absent": "the burning mattress uses the fire effect of the game, nothing on it shines by itself"
+  }
+ },
+ "lods": [
+  {
+   "triangles": 9800,
+   "keeps": "78 springs with 12-segment top ring and waist turn, 3-sided wire, foam edge, curled cloth, lacing"
+  },
+  {
+   "triangles": 3400,
+   "keeps": "Springs as top ring only with 8 segments, lacing in the picture, cloth curl kept"
+  },
+  {
+   "triangles": 900,
+   "keeps": "Springs as alpha picture sheets at two heights, char relief, cloth outline"
+  },
+  {
+   "triangles": 180,
+   "keeps": "Outline with wave, hole as 25 deep hollow with baked picture"
+  }
+ ],
+ "steps": [
+  "Load both original poses in clay and copy outline, wave and the drawn hole as guides",
+  "Model the flat shell, puff it 24, pull 12 tufts down and cut the hole along the drawn scalloped line",
+  "Curl the burnt edge strip and place five torn flaps",
+  "Lay foam edge pieces and the char crust below",
+  "Place springs on the 148 by 112 grid with random lean, press a quarter flat, add lacing with three broken wires and the border rod",
+  "Add seam cords, vents, handles and loose flakes",
+  "Unwrap and paint; blend scorch by distance to the hole",
+  "Make the folded pose with a bend along the measured ridge line, open the lower side 40 and close the inner folds, then sag both hanging halves",
+  "Build all levels for both poses and check that no wire goes through floor or rail",
+  "Place the four copies and compare with the original positions, object 112 together with the fire heap"
+ ],
+ "proof": [
+  "Flat pose from the original q1 view beside it",
+  "Straight from above beside the original texture and g8-mattress-burnt-top: outline of the hole and spring rows",
+  "Close-up of burnt edge, foam and springs beside g8-mattress-burnt-end",
+  "Folded pose beside original matB q1 and q2",
+  "Underside with scorch holes",
+  "Side view: thickness 150, crown and wave",
+  "Both poses, four levels each, in clay with counts"
+ ],
+ "reuse": [
+  "ticking pattern shared with the mattresses of cell-bunk-bed",
+  "char crust shared with burning-barrel"
+ ],
+ "decisions": [
+  {
+   "question": "One model or two?",
+   "chosen": "One build with two poses",
+   "why": "Both originals share one texture and outline; the second is only folded"
+  },
+  {
+   "question": "Real spring size or the wider rows of the original picture?",
+   "chosen": "Real 85 rings on the row spacing of the original",
+   "why": "Seven to eight rows are what one sees from a distance, and fewer springs save triangles"
+  },
+  {
+   "question": "Mattress is 1414 wide, twice a cell bunk",
+   "chosen": "Keep the size of the original",
+   "why": "It fills its places in the riot cells; a real cell mattress would be 760 wide"
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "sockets": [],
+ "open": [],
+ "current": {
+  "faults": [
+   "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
+  ],
+  "keep": "outline, proportions and colors of the original"
+ },
+ "photo_sources": {
+  "g8-mattress-burnt-whole": {
+   "object": "mattress",
+   "source": "https://commons.wikimedia.org/wiki/File:Colch%C3%A3o_de_molas_queimado_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g8-mattress-burnt-end": {
+   "object": "mattress",
+   "source": "https://commons.wikimedia.org/wiki/File:Colch%C3%A3o_de_molas_queimado_03.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g8-mattress-burnt-top": {
+   "object": "mattress",
+   "source": "https://commons.wikimedia.org/wiki/File:Colch%C3%A3o_de_molas_queimado_02.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

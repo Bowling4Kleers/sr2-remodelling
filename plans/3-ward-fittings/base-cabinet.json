@@ -1,0 +1,816 @@
+{
+ "object": "Base cabinet",
+ "slug": "base-cabinet",
+ "file": "PrisonNext/Review/Ward/game/Infirmary_LOD0.glb, node \"Base cabinet\"",
+ "original": {
+  "size_mm": [
+   3788,
+   665,
+   892
+  ],
+  "features": [
+   "White case 3640 mm long with six bays in three pairs, same rhythm as the wall cabinet above.",
+   "Outer four bays: drawer front 512 x 175 mm above a door; two middle bays: full-height doors.",
+   "Brown laminate top 39 mm thick, overhanging 74 mm at the ends and 10 mm at the front.",
+   "Bow pulls: upright on doors, lying and hanging down on drawers.",
+   "Case reaches the floor without a toe space."
+  ],
+  "places": [
+   "Two on the ward floor below the wall cabinets."
+  ]
+ },
+ "current": {
+  "faults": [
+   "Drawers and doors are thin plates in one plane.",
+   "Top is an even brown board without edge joint or wear.",
+   "No hinges, no floor contact, no dirt at the pulls."
+  ],
+  "keep": "Outer size, bay layout and positions."
+ },
+ "counterpart": {
+  "variant": "Kewaunee Scientific welded steel base cabinets, drawer-over-door type, 35 in high with plastic laminate top",
+  "why": "Same steel line as the wall run: inset fronts, bow pulls, five-knuckle hinges. The laminate top gives the brown surface of the original.",
+  "sources": [
+   "https://kewaunee.com/steel-casework/",
+   "https://ipf.msu.edu/sites/default/files/2018-08/CS_TEC_2004_123110_METAL_LABORATORY_CASEWORK.PDF",
+   "https://shop.unigreenscheme.co.uk/general-laboratory/laboratory-furniture/laboratory-cupboards/4-x-white-laboratory-cupboards-cabinets-drawers-lab",
+   "https://web.archive.org/web/20060320093023/http://www.kewaunee.com/documents/PDFs/Brochures/Steel%20Furniture%20Brochure.pdf"
+  ],
+  "period": {
+   "introduced": "by 2002",
+   "source": "Kewaunee brochure Steel Laboratory Furniture, printed 08/02, copyright 2002: https://web.archive.org/web/20060320093023/http://www.kewaunee.com/documents/PDFs/Brochures/Steel%20Furniture%20Brochure.pdf",
+   "note": "Style 01 with inset fronts, wire pulls and five-knuckle hinges is shown there. On sale in 2002 at the latest; steel casework of this kind is much older."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole",
+   "mm": [
+    3788,
+    665,
+    892
+   ],
+   "from": "mesh 607 measured"
+  },
+  {
+   "what": "Case",
+   "mm": [
+    3640,
+    636,
+    853
+   ],
+   "from": "mesh 607"
+  },
+  {
+   "what": "Top",
+   "mm": [
+    3788,
+    665,
+    39
+   ],
+   "from": "mesh 607"
+  },
+  {
+   "what": "Drawer front",
+   "mm": [
+    512,
+    16,
+    175
+   ],
+   "from": "mesh 607: 642 to 817 mm high"
+  },
+  {
+   "what": "Short door",
+   "mm": [
+    512,
+    16,
+    563
+   ],
+   "from": "mesh 607: 36 to 599 mm high"
+  },
+  {
+   "what": "Tall door",
+   "mm": [
+    512,
+    16,
+    781
+   ],
+   "from": "mesh 607: 36 to 817 mm high"
+  },
+  {
+   "what": "Rail between drawer and door",
+   "mm": 43,
+   "from": "mesh 607: 599 to 642"
+  },
+  {
+   "what": "Door pull",
+   "mm": [
+    13,
+    28,
+    112
+   ],
+   "from": "mesh 607, 290 to 402 mm on short doors, 540 to 652 on tall ones"
+  },
+  {
+   "what": "Drawer pull",
+   "mm": [
+    111,
+    28,
+    13
+   ],
+   "from": "mesh 607, at 750 mm height"
+  },
+  {
+   "what": "Front gaps",
+   "mm": 2.4,
+   "from": "casework specification: 1/16 to 3/32 in"
+  }
+ ],
+ "views": {
+  "front": [
+   "g3-lab-run",
+   "g3-kew-2002-inset"
+  ],
+  "side": [
+   "g3-lab-side"
+  ],
+  "top": [
+   "g3-casework-run",
+   "g3-kew-2002-open"
+  ],
+  "back": [
+   "g3-lab-side"
+  ],
+  "underside": [
+   "g3-leveler"
+  ]
+ },
+ "parts": [
+  {
+   "id": "case",
+   "shape": "Three welded steel boxes, joints at 1225 and 2433 mm from the left. End panels 636 mm deep, face down to the floor, lower 36 mm front rail flush.",
+   "size_mm": [
+    3640,
+    636,
+    853
+   ],
+   "joins": "Bolted side by side, top screwed on from inside",
+   "photos": [
+    "g3-kew-2002-inset",
+    "g3-kew-2002-open",
+    "g3-lab-run"
+   ],
+   "material": "White enamel",
+   "details": [
+    "Right box stands 1.5 mm higher",
+    "Spot weld dimples every 150 mm on the end panels",
+    "Blind dark box behind the gaps"
+   ]
+  },
+  {
+   "id": "face-frame",
+   "shape": "Front frame flush with the fronts: end stiles 91 and 74, stiles between pairs 153, rail inside a pair 33, drawer rail 43, top rail 36 mm.",
+   "size_mm": [
+    3640,
+    19,
+    853
+   ],
+   "joins": "Welded to the case",
+   "photos": [
+    "g3-kew-2002-inset",
+    "g3-kew-2002-open"
+   ],
+   "material": "White enamel",
+   "details": [
+    "Corners ground smooth",
+    "Kicked dents 1 to 2 mm deep in the lowest rail"
+   ]
+  },
+  {
+   "id": "short-door",
+   "shape": "Hollow steel door 512 x 16 x 563 mm, four pieces, folded edges with 1.6 mm radius, bowed 0.6 mm.",
+   "size_mm": [
+    512,
+    16,
+    563
+   ],
+   "joins": "Two hinges at the right, magnet catch at the left",
+   "photos": [
+    "g3-kew-2002-inset",
+    "g3-kew-2002-open"
+   ],
+   "material": "White enamel",
+   "details": [
+    "Door 1 hangs 2 mm low",
+    "Shoe scuffs up to 180 mm height"
+   ]
+  },
+  {
+   "id": "tall-door",
+   "shape": "Hollow steel door 512 x 16 x 781 mm, two pieces in the middle bays, with a cylinder lock 19 mm wide in the left one.",
+   "size_mm": [
+    512,
+    16,
+    781
+   ],
+   "joins": "Three hinges at the right, magnet catch at the left",
+   "photos": [
+    "g3-lab-run",
+    "g3-kew-2002-open"
+   ],
+   "material": "White enamel",
+   "details": [
+    "Lock face with key slot, 3 mm proud",
+    "Dent 40 mm wide, 1.5 mm deep near the floor"
+   ]
+  },
+  {
+   "id": "drawer",
+   "shape": "Drawer front 512 x 16 x 175 mm of folded steel, four pieces, box and slide behind it left out except for a 40 mm dark return.",
+   "size_mm": [
+    512,
+    56,
+    175
+   ],
+   "joins": "Hangs on roller slides; front sits inside the frame",
+   "photos": [
+    "g3-kew-2002-open",
+    "g3-lab-drawer",
+    "g3-kew-2002-inset"
+   ],
+   "material": "White enamel",
+   "details": [
+    "Drawer 3 stands 9 mm open",
+    "Card holder rest: two screw holes 60 mm apart on drawer 2"
+   ]
+  },
+  {
+   "id": "hinge",
+   "shape": "Inset five-knuckle hinge 64 mm, barrel 8 mm, same part as on the wall cabinet.",
+   "size_mm": [
+    14,
+    9,
+    64
+   ],
+   "joins": "Screwed out of sight between frame and door",
+   "photos": [
+    "g3-casework-hinges"
+   ],
+   "material": "Satin steel",
+   "details": [
+    "Fourteen pieces",
+    "Lower ones rust stained"
+   ]
+  },
+  {
+   "id": "pull",
+   "shape": "Bow pull of 9 mm wire, 112 mm long, 28 mm high, 14 mm bends, 13 mm flanges; same part as on the wall cabinet, lying on drawers.",
+   "size_mm": [
+    112,
+    28,
+    13
+   ],
+   "joins": "Two screws from inside, 96 mm apart",
+   "photos": [
+    "g3-lab-drawer",
+    "g3-kew-2002-inset"
+   ],
+   "material": "Satin steel",
+   "details": [
+    "Drawer pulls sag 4 mm in the middle as in the original",
+    "One flange loose with 0.5 mm gap"
+   ]
+  },
+  {
+   "id": "top",
+   "shape": "Laminate counter 3788 x 665 x 39 mm: particle board with brown matte laminate, square front edge with separate strip and a 1.2 mm dark joint line, rounded corners 5 mm.",
+   "size_mm": [
+    3788,
+    665,
+    39
+   ],
+   "joins": "Screwed to the case; sealant bead to the wall",
+   "photos": [
+    "g3-casework-run",
+    "g3-lab-side"
+   ],
+   "material": "Brown laminate",
+   "details": [
+    "Seam at 1900 mm, 0.4 mm open",
+    "Edge strip missing for 70 mm at the right front, chipboard visible",
+    "Swollen edge 1.5 mm near the seam"
+   ]
+  },
+  {
+   "id": "sealant",
+   "shape": "Grey white silicone bead along the wall, 6 mm wide, hollow face.",
+   "size_mm": [
+    3788,
+    6,
+    6
+   ],
+   "joins": "Fills the joint between top and wall",
+   "photos": [
+    "g3-casework-run"
+   ],
+   "material": "Sealant",
+   "details": [
+    "Black mold specks along 600 mm",
+    "Pulled loose for 200 mm"
+   ]
+  },
+  {
+   "id": "levelers",
+   "shape": "Four per box: triangular 2 mm gusset plate with 70 mm legs in each lower corner, 10 mm threaded bolt through it and a round black foot 32 mm wide.",
+   "size_mm": [
+    70,
+    70,
+    45
+   ],
+   "joins": "Gusset welded between the 25 mm lower flanges, bolt screwed through",
+   "photos": [
+    "g3-leveler"
+   ],
+   "material": "White enamel",
+   "details": [
+    "Foot and bolt black, set 3 mm below the panels",
+    "Box floor is a loose panel above them"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "pull-screw",
+   "type": "machine screw #8-32",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc",
+   "size_mm": [
+    7,
+    2.4,
+    19
+   ],
+   "count": 20,
+   "where": "inside the fronts, hidden",
+   "photos": [
+    "g3-lab-drawer"
+   ]
+  },
+  {
+   "id": "hinge-screw",
+   "type": "sheet-metal screw no. 8",
+   "head": "flat",
+   "drive": "Phillips",
+   "finish": "nickel",
+   "size_mm": [
+    7.5,
+    2.5,
+    10
+   ],
+   "count": 56,
+   "where": "under the closed leaves",
+   "photos": [
+    "g3-casework-hinges"
+   ]
+  },
+  {
+   "id": "top-screw",
+   "type": "wood screw no. 10",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc",
+   "size_mm": [
+    9.5,
+    3,
+    28
+   ],
+   "count": 18,
+   "where": "upward through the case flange, hidden",
+   "photos": [
+    "g3-kew-2002-open"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "short-door",
+   "travel": "swings 170 degrees right",
+   "gap_mm": "2.4 all round"
+  },
+  {
+   "part": "tall-door",
+   "travel": "swings 170 degrees right",
+   "gap_mm": "2.4 all round"
+  },
+  {
+   "part": "drawer",
+   "travel": "pulls out 480 mm",
+   "gap_mm": "2.4 all round, 3 above the slide"
+  }
+ ],
+ "marks": [
+  {
+   "id": "lock",
+   "source": "cylinder lock of g3-lab-run, key number line",
+   "size_mm": [
+    12,
+    3
+   ],
+   "place": "lock face on the left tall door",
+   "sits": "stamped 0.2 mm deep",
+   "text": "ULTOR 4",
+   "only_here": false
+  },
+  {
+   "id": "property",
+   "source": "next number after the wall run sticker",
+   "size_mm": [
+    50,
+    25
+   ],
+   "place": "left end panel, upper front",
+   "sits": "printed sticker, flat",
+   "text": "ULTOR / PROPERTY NO. 004173 / INFIRMARY",
+   "only_here": false
+  },
+  {
+   "id": "pen",
+   "source": "hand-written tape labels placed as in a used store cupboard",
+   "size_mm": [
+    60,
+    19
+   ],
+   "place": "drawers 1, 3 and 4 above the pull",
+   "sits": "felt pen on cream tape, flat",
+   "text": "GAUZE   TAPE   SYRINGES",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "White enamel",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal012",
+    "Metal041A",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    204,
+    202,
+    192
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "shoe scuffs",
+     "where": "lowest 200 mm",
+     "how": "black and brown strokes"
+    },
+    {
+     "what": "mop line",
+     "where": "lowest 60 mm",
+     "how": "yellow grey tide"
+    },
+    {
+     "what": "grease",
+     "where": "around the pulls",
+     "how": "brown grey clouds"
+    },
+    {
+     "what": "chips with rust",
+     "where": "lower corners and rails",
+     "how": "grey steel, orange rim"
+    },
+    {
+     "what": "drips",
+     "where": "under the top edge",
+     "how": "thin brown runs"
+    }
+   ],
+   "uv": "Two 4096 sheets: fronts 2.2 px per mm, case 1.2 px per mm; every front own space"
+  },
+  {
+   "name": "Satin steel",
+   "scan": [
+    "Metal041A",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    148,
+    145,
+    138
+   ],
+   "roughness": [
+    0.3,
+    0.52
+   ],
+   "wear": [
+    {
+     "what": "rubbed bright",
+     "where": "pull middle",
+     "how": "roughness 0.2"
+    },
+    {
+     "what": "rust",
+     "where": "lower hinges",
+     "how": "brown film"
+    },
+    {
+     "what": "paint slips",
+     "where": "barrels",
+     "how": "white specks"
+    }
+   ],
+   "uv": "512 sheet, 5 px per mm"
+  },
+  {
+   "name": "Brown laminate",
+   "scan": [
+    "Plastic011",
+    "Wood067",
+    "Scratches004",
+    "SurfaceImperfections006"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    112,
+    76,
+    60
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "cut marks",
+     "where": "work zones 400 to 1200 mm",
+     "how": "fine paler lines"
+    },
+    {
+     "what": "cup rings",
+     "where": "two spots",
+     "how": "dark thin rings"
+    },
+    {
+     "what": "worn matte",
+     "where": "front 150 mm",
+     "how": "paler, roughness 0.55"
+    },
+    {
+     "what": "bleach spots",
+     "where": "near the middle",
+     "how": "pink pale 10 to 30 mm"
+    }
+   ],
+   "uv": "4096 x 1024 sheet along the length, 1.1 px per mm plus tiled fine grain; edge strip separate"
+  },
+  {
+   "name": "Sealant",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections010"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    190,
+    186,
+    174
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "mold",
+     "where": "lower edge",
+     "how": "black dots"
+    },
+    {
+     "what": "dust",
+     "where": "bead top",
+     "how": "grey"
+    },
+    {
+     "what": "yellowing",
+     "where": "all along",
+     "how": "8 percent"
+    }
+   ],
+   "uv": "1024 x 64 px strip along the 3.8 m bead, repeated three times, 0.8 px per mm along, 5 across"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "White enamel",
+   "Brown laminate"
+  ],
+  "labels and print": [
+   "case",
+   "drawer"
+  ],
+  "seams and panel gaps": [
+   "case",
+   "top",
+   "drawer"
+  ],
+  "vents and grilles": {
+   "absent": "closed steel cabinets have no vents"
+  },
+  "hinges and latches": [
+   "hinge",
+   "tall-door"
+  ],
+  "feet and casters": [
+   "case"
+  ],
+  "cables and strain relief": {
+   "absent": "no cables on this cabinet"
+  },
+  "welds": [
+   "case",
+   "face-frame"
+  ],
+  "screens and lights": {
+   "absent": "no lamp or screen on it"
+  },
+  "back": [
+   "case",
+   "sealant"
+  ],
+  "underside": [
+   "case"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 15000,
+   "keeps": "case, fourteen fronts with gaps, pulls, hinges, top with edge strip, levelers"
+  },
+  {
+   "triangles": 5000,
+   "keeps": "hinges simplified, pulls 6-sided"
+  },
+  {
+   "triangles": 1400,
+   "keeps": "fronts with bevels, flat pulls"
+  },
+  {
+   "triangles": 170,
+   "keeps": "case and top blocks"
+  }
+ ],
+ "steps": [
+  "Build the three boxes and level them with the listed 1.5 mm offset of the right one.",
+  "Close the open lower side with 25 mm flanges, corner gussets and the four leveling feet of each box.",
+  "Build the frame with rails and stiles, and cut six bays: four with drawer opening, two full height.",
+  "Model the three front types with folded edges, then place them with sag, dent and the 9 mm open drawer.",
+  "Add blind box, hinges at the right, upright pulls at the left and lying pulls centered on the drawers.",
+  "Add the top with edge strip, seam, chipped piece and swollen edge; keep 74 mm end overhang.",
+  "Add sealant bead, lock, stickers and tape labels.",
+  "Unwrap every front on its own, paint grease, scuffs, mop line, chips and drips.",
+  "Make the second run with other tape words, another dent and shifted masks.",
+  "Bake three simpler versions, check from 3 m below the wall run."
+ ],
+ "proof": [
+  "Same view as Cabinet.png",
+  "Straight front with the wall run above: stiles line up",
+  "Drawer and pull close-up with tape label",
+  "Lower edge with scuffs, mop line and floor contact",
+  "Top at a grazing angle: seam, rings, cuts",
+  "End panel and overhang",
+  "Lock and tall doors"
+ ],
+ "reuse": [
+  "Hinge, pull and White enamel come from wall-cabinet"
+ ],
+ "decisions": [
+  {
+   "question": "Add the toe space of real cabinets?",
+   "chosen": "No toe space, flush rail",
+   "why": "The original stands flat on the floor; 36 mm lower rail stays."
+  },
+  {
+   "question": "What is the brown top?",
+   "chosen": "Matte plastic laminate",
+   "why": "Its flat brown pink tone fits laminate better than wood or stone."
+  },
+  {
+   "question": "Open a drawer?",
+   "chosen": "One drawer 9 mm open",
+   "why": "A small sign of use that still keeps the front line of the original."
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "open": [],
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "doors and drawers",
+   "original": "Thin lines painted on one flat face",
+   "real": "Hollow steel fronts with folded edges and real gaps",
+   "photos": [
+    "g3-kew-2002-inset",
+    "g3-kew-2002-open",
+    "g3-lab-run"
+   ],
+   "build": "Separate fronts 16 thick with rounded folds and 2.5 dark gaps"
+  },
+  {
+   "feature": "pulls",
+   "original": "Dark strokes in the picture",
+   "real": "Bent wire pulls on flanges",
+   "photos": [
+    "g3-lab-drawer",
+    "g3-kew-2002-inset"
+   ],
+   "build": "Round 9 wire pulls with smooth bends standing 28 out"
+  },
+  {
+   "feature": "hinges",
+   "original": "Missing, doors hang on nothing",
+   "real": "Five knuckle hinges at every door",
+   "photos": [
+    "g3-casework-hinges"
+   ],
+   "build": "Two hinges per door with round barrels"
+  },
+  {
+   "feature": "counter top",
+   "original": "A brown board with sharp edges",
+   "real": "Laminate on board with an edge strip and a joint line",
+   "photos": [
+    "g3-casework-run",
+    "g3-lab-side"
+   ],
+   "build": "Board with edge strip, dark joint line and slightly broken edges"
+  },
+  {
+   "feature": "foot",
+   "original": "Case fades into the floor",
+   "real": "Box stands on levelers behind a rail",
+   "photos": [
+    "g3-leveler",
+    "g3-lab-side"
+   ],
+   "build": "Flush lower rail kept, with a real 4 shadow gap at the floor"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has clean white doors under a warm wood like top, a clear and pleasant contrast",
+   "kept": "Doors stay a clear warm white and the top gets a rich brown with fine grain; no grey cement look"
+  },
+  {
+   "better": "The rebuilt version has bent pulls, broken edge spots and sealant",
+   "kept": "Pulls, edge damage and sealant are kept"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary, two runs",
+   "multiplayer copy of the prison"
+  ]
+ },
+ "photo_sources": {
+  "g3-lab-run": {
+   "object": "base cabinet",
+   "source": "https://shop.unigreenscheme.co.uk/general-laboratory/laboratory-furniture/laboratory-cupboards/4-x-white-laboratory-cupboards-cabinets-drawers-lab",
+   "license": "unstated, reference use only"
+  },
+  "g3-lab-side": {
+   "object": "base cabinet",
+   "source": "https://shop.unigreenscheme.co.uk/general-laboratory/laboratory-furniture/laboratory-cupboards/4-x-white-laboratory-cupboards-cabinets-drawers-lab",
+   "license": "unstated, reference use only"
+  },
+  "g3-casework-run": {
+   "object": "wall cabinet",
+   "source": "https://kewaunee.com/steel-casework/",
+   "license": "unstated, reference use only"
+  },
+  "g3-leveler": {
+   "object": "base cabinet",
+   "source": "https://www.onepointesolutions.com/wp-content/uploads/2021/03/OPS-Casework-Installation-Guide.pdf#page=8",
+   "license": "unstated, reference use only"
+  },
+  "g3-lab-drawer": {
+   "object": "base cabinet",
+   "source": "https://shop.unigreenscheme.co.uk/general-laboratory/laboratory-furniture/laboratory-cupboards/4-x-white-laboratory-cupboards-cabinets-drawers-lab",
+   "license": "unstated, reference use only"
+  },
+  "g3-casework-hinges": {
+   "object": "wall cabinet",
+   "source": "https://kewaunee.com/steel-casework/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

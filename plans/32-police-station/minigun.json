@@ -1,0 +1,687 @@
+{
+ "object": "Hand carried rotary gun on display (MiniGunA01)",
+ "slug": "minigun",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   961,
+   440,
+   282
+  ],
+  "features": [
+   "six barrels 561 long and 31 across in a ring, held by a square block, a pale ring and two thin plates near the front",
+   "body with round housing, motor below left and feed housing to the right",
+   "grey-green paint with worn bright metal",
+   "blue-grey pistol grip at the rear on a bent bar",
+   "bent tube frame over the body with a long side handle 370 wide with black rubber grip",
+   "thin rod with knob at the rear",
+   "small red-white label and a yellow label",
+   "dark barrel openings"
+  ],
+  "places": [
+   "World position x, height, z in metres. 1 in sr2_intsrmispolice02: object 1261 at -622.4, -1.9, 389.0. In the fourth field of the cop-of-the-month-case."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "six barrel electric machine gun in the form of the M134 with film style carry frame",
+  "why": "The M134 has the same barrel ring with clamps, housing, motor and feeder; the carrying frame, side handle and pistol grip are inventions of the game and are taken from the original only.",
+  "sources": [
+   "modernfirearms M134 page - https://modernfirearms.net/en/machineguns/u-s-a-machineguns/m134-minigun-eng/",
+   "gun from the left - https://modernfirearms.net/en/machineguns/u-s-a-machineguns/m134-minigun-eng/",
+   "gun on tripod - https://modernfirearms.net/en/machineguns/u-s-a-machineguns/m134-minigun-eng/",
+   "gun from the rear quarter - https://modernfirearms.net/en/machineguns/u-s-a-machineguns/m134-minigun-eng/"
+  ],
+  "period": {
+   "introduced": "by 1969",
+   "source": "https://modernfirearms.net/en/machineguns/u-s-a-machineguns/m134-minigun-eng/",
+   "note": "The opened page shows a gun described as Vietnam war era, late 1960s, as well as one of current manufacture."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "gun (961 x 440 x 282)",
+   "mm": [
+    961,
+    440,
+    282
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "barrel (561 x 31)",
+   "mm": [
+    561,
+    31
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "barrel ring",
+   "mm": 110,
+   "from": "mesh picture from the front, 4 exact"
+  },
+  {
+   "what": "side handle (168 long, frame to 370)",
+   "mm": [
+    168,
+    370
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "frame bar",
+   "mm": 16,
+   "from": "mesh"
+  },
+  {
+   "what": "body (154 x 151 x 153)",
+   "mm": [
+    154,
+    151,
+    153
+   ],
+   "from": "mesh pieces"
+  },
+  {
+   "what": "barrel opening",
+   "mm": 8,
+   "from": "7.62 calibre of the real gun, own rounding"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-mg-black",
+   "g32-mg-naval"
+  ],
+  "back": [
+   "g32-mg-vehicle"
+  ],
+  "side": [
+   "g32-mg-left",
+   "g32-mg-feed"
+  ],
+  "top": {
+   "none": "No clear photo from above was found on the opened pages.",
+   "tried": [
+    "m134 minigun top view",
+    "minigun from above feeder",
+    "dillon m134d top photo",
+    "rotary gun receiver top"
+   ],
+   "instead": "Follow the top view of the original for frame and housings; barrel clamps and screws as in the side photos."
+  },
+  "underside": {
+   "none": "No photo from below was found on the opened pages.",
+   "tried": [
+    "m134 minigun underside",
+    "minigun bottom view motor",
+    "m134 ejection chute below",
+    "rotary gun receiver bottom"
+   ],
+   "instead": "Round housing goes on below, a closed slot 60 x 20 and four screws; the gun lies on pegs and hides it."
+  }
+ },
+ "parts": [
+  {
+   "id": "barrels",
+   "shape": "Six round tubes with thicker front ends and real openings 25 deep, dark inside.",
+   "size_mm": [
+    561,
+    31,
+    31
+   ],
+   "joins": "held in the rear block and three clamps",
+   "photos": [
+    "g32-mg-left",
+    "g32-mg-black"
+   ],
+   "material": "Dark gun metal",
+   "details": [
+    "one shared barrel model",
+    "fine rings from turning"
+   ]
+  },
+  {
+   "id": "clamps",
+   "shape": "Square rear block, pale round ring and two thin plates, each with six round cutouts and screws.",
+   "size_mm": [
+    60,
+    110,
+    110
+   ],
+   "joins": "slid over all barrels, clamp screws",
+   "photos": [
+    "g32-mg-left",
+    "g32-mg-feed"
+   ],
+   "material": "Worn bright gun metal",
+   "details": [
+    "plates 6 thick"
+   ]
+  },
+  {
+   "id": "housing",
+   "shape": "Round receiver 150 across with three raised ribs, two flat covers and small screw heads along the edges.",
+   "size_mm": [
+    154,
+    110,
+    151
+   ],
+   "joins": "barrel ring turns in its front bearing",
+   "photos": [
+    "g32-mg-left",
+    "g32-mg-vehicle"
+   ],
+   "material": "Grey-green gun paint",
+   "details": [
+    "edges worn to metal"
+   ]
+  },
+  {
+   "id": "motor",
+   "shape": "Round electric motor below at the left with end cap, cable and vent slots.",
+   "size_mm": [
+    170,
+    75,
+    75
+   ],
+   "joins": "two straps on the housing",
+   "photos": [
+    "g32-mg-left",
+    "g32-mg-feed"
+   ],
+   "material": "Grey-green gun paint",
+   "details": [
+    "yellow label on its side"
+   ]
+  },
+  {
+   "id": "feeder",
+   "shape": "Flat shaped box at the right with an empty belt opening 60 x 25.",
+   "size_mm": [
+    150,
+    90,
+    95
+   ],
+   "joins": "four screws on the housing",
+   "photos": [
+    "g32-mg-feed",
+    "g32-mg-black"
+   ],
+   "material": "Grey-green gun paint",
+   "details": [
+    "opening dark inside"
+   ]
+  },
+  {
+   "id": "carry-frame",
+   "shape": "Bent round tubes 16 across that run over the body and to the rear grip, bends with radius 30.",
+   "size_mm": [
+    390,
+    190,
+    110
+   ],
+   "joins": "clamped to housing and block",
+   "photos": [
+    "g32-mg-left"
+   ],
+   "material": "Worn bright gun metal",
+   "details": [
+    "weld beads at the joints"
+   ]
+  },
+  {
+   "id": "side-handle",
+   "shape": "Straight round tube to the side with a black ribbed rubber grip 30 across and a rounded closed end.",
+   "size_mm": [
+    30,
+    168,
+    30
+   ],
+   "joins": "pressed on the frame tube",
+   "photos": [
+    "g32-mg-vehicle"
+   ],
+   "material": "Black grip rubber",
+   "details": [
+    "ribs worn in the middle"
+   ]
+  },
+  {
+   "id": "rear-grip",
+   "shape": "Blue-grey pistol grip with finger waves and a trigger with guard wire.",
+   "size_mm": [
+    45,
+    32,
+    110
+   ],
+   "joins": "screwed on the bent rear bar",
+   "photos": [
+    "g32-mg-vehicle"
+   ],
+   "material": "Blue-grey grip plastic",
+   "details": [
+    "fine chequering in the normal texture"
+   ]
+  },
+  {
+   "id": "rear-rod",
+   "shape": "Thin straight rod with a round knob 14 across at the rear and a round cable connector with a ring nut.",
+   "size_mm": [
+    100,
+    14,
+    14
+   ],
+   "joins": "thread in the housing",
+   "photos": [
+    "g32-mg-left"
+   ],
+   "material": "Dark gun metal",
+   "details": [
+    "cable end cut and taped"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "H1",
+   "type": "cap screw",
+   "head": "round 9",
+   "drive": "hex socket",
+   "finish": "black",
+   "size_mm": [
+    9,
+    9,
+    6
+   ],
+   "count": 22,
+   "where": "clamps, housing, feeder",
+   "photos": [
+    "g32-mg-left"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "barrel ring",
+   "travel": "could turn about its axis; stands still here",
+   "gap_mm": 1
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "label1",
+   "text": "STONK TOUGH TOOLS",
+   "symbol": "",
+   "source": "brand list of the project library; the red-white label of the texture cannot be read",
+   "size_mm": [
+    34,
+    0.1,
+    14
+   ],
+   "place": "upper side of the housing",
+   "sits": "sticker, scratched",
+   "brand": "Stonk Tough Tools"
+  },
+  {
+   "id": "label2",
+   "text": "28 V DC",
+   "symbol": "",
+   "source": "own words on the yellow label",
+   "size_mm": [
+    40,
+    0.1,
+    22
+   ],
+   "place": "motor",
+   "sits": "sticker"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Grey-green gun paint",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.13,
+    0.155,
+    0.12
+   ],
+   "roughness": [
+    0.45,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "worn edges",
+     "where": "all corners",
+     "how": "bright metal 1 to 3 wide"
+    },
+    {
+     "what": "scratches",
+     "where": "housing sides",
+     "how": "grey lines"
+    },
+    {
+     "what": "oil film",
+     "where": "motor and bearing",
+     "how": "darker shine"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Dark gun metal",
+   "scan": [
+    "Metal030",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.1,
+    0.11,
+    0.105
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "heat tint",
+     "where": "front ends",
+     "how": "brown-blue"
+    },
+    {
+     "what": "scratches",
+     "where": "clamps area",
+     "how": "rings"
+    },
+    {
+     "what": "dust",
+     "where": "upper barrels",
+     "how": "grey"
+    }
+   ],
+   "uv": "Along the barrel at 20 px per cm"
+  },
+  {
+   "name": "Worn bright gun metal",
+   "scan": [
+    "Metal041A",
+    "Scratches003",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.42,
+    0.42,
+    0.4
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "dull film",
+     "where": "bends",
+     "how": "grey"
+    },
+    {
+     "what": "scratches",
+     "where": "clamps",
+     "how": "fine lines"
+    },
+    {
+     "what": "dirt",
+     "where": "screw heads",
+     "how": "black rings"
+    }
+   ],
+   "uv": "Trim sheet at 20 px per cm"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.055,
+    0.055,
+    0.057
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey floor dust",
+     "where": "lower half",
+     "how": "fine grey film with rubbed tracks"
+    },
+    {
+     "what": "flattened edge",
+     "where": "floor contact ring",
+     "how": "smoother, 1 to 3 wide"
+    },
+    {
+     "what": "dry pale bloom",
+     "where": "sides",
+     "how": "slightly paler clouds"
+    }
+   ],
+   "uv": "Along the length on a shared strip at 10.24 px per cm"
+  },
+  {
+   "name": "Black grip rubber",
+   "scan": [
+    "Rubber004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "roughness": [
+    0.6,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "shine",
+     "where": "middle",
+     "how": "smoother"
+    },
+    {
+     "what": "nick",
+     "where": "end",
+     "how": "small cut"
+    },
+    {
+     "what": "dust",
+     "where": "ribs",
+     "how": "grey"
+    }
+   ],
+   "uv": "Ribs 4 apart, 20 px per cm"
+  },
+  {
+   "name": "Blue-grey grip plastic",
+   "scan": [
+    "Plastic013B",
+    "Plastic004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.16,
+    0.17,
+    0.23
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "near the lamp",
+     "how": "warm tone"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "pale film"
+    },
+    {
+     "what": "hairline crack",
+     "where": "one corner",
+     "how": "thin dark line"
+    }
+   ],
+   "uv": "World-size mapping, 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey-green gun paint",
+   "Dark gun metal",
+   "Worn bright gun metal"
+  ],
+  "labels and print": [
+   "motor",
+   "housing"
+  ],
+  "seams and panel gaps": [
+   "housing",
+   "feeder"
+  ],
+  "vents and grilles": [
+   "motor"
+  ],
+  "hinges and latches": {
+   "absent": "no opening cover in the original"
+  },
+  "feet and casters": {
+   "absent": "lies on pegs of the case"
+  },
+  "cables and strain relief": [
+   "motor",
+   "rear-rod"
+  ],
+  "welds": [
+   "carry-frame"
+  ],
+  "screens and lights": {
+   "absent": "not lit, it has no lamp"
+  },
+  "back": [
+   "rear-grip",
+   "rear-rod"
+  ],
+  "underside": [
+   "motor",
+   "housing"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 7800,
+   "keeps": "barrels round with openings, clamps, frame bends, labels"
+  },
+  {
+   "triangles": 3000,
+   "keeps": "barrels with 10 sides, screws in the normal texture"
+  },
+  {
+   "triangles": 800,
+   "keeps": "barrels with 6 sides, frame with 4 sides"
+  },
+  {
+   "triangles": 140,
+   "keeps": "barrel ring as one tube, body as boxes"
+  }
+ ],
+ "steps": [
+  "Set barrel ring, body blocks and frame on the original pieces",
+  "Build one barrel and one clamp and repeat them",
+  "Build housing, motor and feeder with details from the photos",
+  "Add frame, side handle, rear grip and rod as in the original",
+  "Add the two labels, oil film, scratches and worn edges",
+  "Lay it on the pegs in the case at its original place",
+  "Compare every view with the original pictures and correct what differs"
+ ],
+ "proof": [
+  "Both sides, top, front and rear view beside the original",
+  "Close view of the barrel ends",
+  "Close view of motor, label and frame joint",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Real gun or game shape first?",
+   "chosen": "Game shape with real detail",
+   "why": "The outline with frame and side handle is what the player knows."
+  },
+  {
+   "question": "Ammunition belt?",
+   "chosen": "No belt is added",
+   "why": "The original has none."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g32-mg-black": {
+   "object": "minigun",
+   "source": "https://modernfirearms.net/en/machineguns/u-s-a-machineguns/m134-minigun-eng/",
+   "license": "unstated, reference use only"
+  },
+  "g32-mg-naval": {
+   "object": "minigun",
+   "source": "https://modernfirearms.net/en/machineguns/u-s-a-machineguns/m134-minigun-eng/",
+   "license": "unstated, reference use only"
+  },
+  "g32-mg-vehicle": {
+   "object": "minigun",
+   "source": "https://modernfirearms.net/en/machineguns/u-s-a-machineguns/m134-minigun-eng/",
+   "license": "unstated, reference use only"
+  },
+  "g32-mg-left": {
+   "object": "minigun",
+   "source": "https://modernfirearms.net/en/machineguns/u-s-a-machineguns/m134-minigun-eng/",
+   "license": "unstated, reference use only"
+  },
+  "g32-mg-feed": {
+   "object": "minigun",
+   "source": "https://modernfirearms.net/en/machineguns/u-s-a-machineguns/m134-minigun-eng/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

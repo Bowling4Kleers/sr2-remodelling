@@ -1,0 +1,420 @@
+{
+ "object": "Paper towel roll",
+ "slug": "paper-towels",
+ "file": "PrisonNext/Review/game/LOD0/10494.glb",
+ "simple": true,
+ "original": {
+  "size_mm": [
+   116,
+   132,
+   209
+  ],
+  "features": [
+   "white standing roll",
+   "loose outer sheet as a pointed flap on one side",
+   "dark core hole at both ends",
+   "no print"
+  ],
+  "places": [
+   "prison interior, sr2_intsrmisprison02, at 1638.9, 37.8, -1087.5"
+  ]
+ },
+ "current": {
+  "faults": [
+   "smooth like plaster, no embossing",
+   "flap is a thick board",
+   "top face has no paper layers",
+   "core is a flat colored disc"
+  ],
+  "keep": [
+   "roll size",
+   "loose sheet",
+   "plain white look"
+  ]
+ },
+ "counterpart": {
+  "variant": "White dot-embossed two-ply kitchen paper towel roll, partly used",
+  "why": "Standing plain white roll with a loose last sheet as in g5-towel-desk; dot embossing and core come from the close photos.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:K%C3%BCchenrolle_1.jpg",
+   "https://commons.wikimedia.org/wiki/File:Bed_Bath_%26_Beyond_Miracle_Marketplace_is_Closed_-_Desk.jpg"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "",
+   "note": "A plain white two-ply kitchen roll on a card tube has no maker, model or feature that belongs to a later year. The dot embossing is a long used common pattern; the photos are recent and only show paper, core and loose sheet."
+  }
+ },
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "moving": [],
+ "fasteners": [],
+ "open": [],
+ "dimensions": [
+  {
+   "what": "roll diameter and height",
+   "mm": [
+    116,
+    209
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "depth with flap",
+   "mm": 132,
+   "from": "original mesh"
+  },
+  {
+   "what": "core hole",
+   "mm": 34,
+   "from": "original mesh, two discs of 34 mm"
+  },
+  {
+   "what": "core wall",
+   "mm": 1.2,
+   "from": "estimate from g5-towel-end against the paper layers"
+  },
+  {
+   "what": "sheet thickness with embossing",
+   "mm": 0.4,
+   "from": "estimate for two-ply towel"
+  },
+  {
+   "what": "dot size, spacing, height",
+   "mm": [
+    2,
+    5,
+    0.35
+   ],
+   "from": "estimates by eye from g5-towel-roll"
+  },
+  {
+   "what": "flap stand-off",
+   "mm": 18,
+   "from": "original mesh, radius 77 against 59"
+  }
+ ],
+ "views": {
+  "front": [
+   "g5-towel-desk"
+  ],
+  "back": [
+   "g5-towel-kitchen"
+  ],
+  "side": [
+   "g5-towel-roll"
+  ],
+  "top": [
+   "g5-towel-end"
+  ],
+  "underside": [
+   "g5-towel-end"
+  ]
+ },
+ "parts": [
+  {
+   "id": "roll",
+   "shape": "Wound paper cylinder with slightly soft outline: waist 1.5 mm thinner in the middle, one flat pressed place 40 mm wide, edges bulged 0.5 mm.",
+   "size_mm": [
+    116,
+    116,
+    206
+   ],
+   "joins": "Wound around the core",
+   "photos": [
+    "g5-towel-desk",
+    "g5-towel-roll",
+    "g5-towel-kitchen"
+   ],
+   "material": "TowelPaper",
+   "details": [
+    "dot rows as real relief on the outline",
+    "end faces show about 100 spiral layers",
+    "layers up to 1.5 mm higher or lower at the ends"
+   ]
+  },
+  {
+   "id": "loose-sheet",
+   "shape": "Last sheet leaving the roll along one side, 230 mm of it free, curling outward to 18 mm distance. Lower corner bent up 12 mm. Two layers visible at the edge.",
+   "size_mm": [
+    90,
+    20,
+    209
+   ],
+   "joins": "Leaves the roll tangent without a step",
+   "photos": [
+    "g5-towel-desk",
+    "g5-towel-end"
+   ],
+   "material": "TowelPaper",
+   "details": [
+    "perforation edge: teeth 1 mm every 6 mm",
+    "back of the sheet has dots pressed inward",
+    "modeled two-sided"
+   ]
+  },
+  {
+   "id": "core",
+   "shape": "Grey card tube with a spiral joint, open through the whole roll and 1 mm below the paper on top.",
+   "size_mm": [
+    34,
+    34,
+    206
+   ],
+   "joins": "Inside of the roll, paper glued to it",
+   "photos": [
+    "g5-towel-end"
+   ],
+   "material": "CoreCard",
+   "details": [
+    "spiral joint line at 30 degrees",
+    "end edge fuzzy and pressed oval by 1 mm"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "core-print",
+   "text": "ULTOR 0494",
+   "source": "product carries ULTOR as the brief asks; plain ink jet line as used on core tubes",
+   "size_mm": [
+    36,
+    5
+   ],
+   "place": "inside the core near the top",
+   "sits": "small grey print, broken dots"
+  }
+ ],
+ "materials": [
+  {
+   "name": "TowelPaper",
+   "scan": [
+    "PaintedPlaster016",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    212,
+    211,
+    206
+   ],
+   "roughness": [
+    0.88,
+    0.98
+   ],
+   "uv": "Wall unrolled at 6 px per mm with dot arcs laid as in g5-towel-roll; end faces as discs with spiral lines.",
+   "wear": [
+    {
+     "what": "water spots",
+     "where": "lower 40 mm",
+     "how": "wavy greyer edge, embossing softened"
+    },
+    {
+     "what": "dirty finger marks",
+     "where": "free edge of the sheet",
+     "how": "light grey smudges"
+    },
+    {
+     "what": "dust and rub",
+     "where": "standing face",
+     "how": "grey rim"
+    }
+   ]
+  },
+  {
+   "name": "CoreCard",
+   "scan": [
+    "PaintedPlaster016",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    151,
+    141,
+    126
+   ],
+   "roughness": [
+    0.85,
+    0.97
+   ],
+   "uv": "Tube unrolled at 6 px per mm.",
+   "wear": [
+    {
+     "what": "fuzzy end",
+     "where": "upper edge",
+     "how": "light fibers"
+    },
+    {
+     "what": "dent",
+     "where": "one side of the opening",
+     "how": "fold line"
+    },
+    {
+     "what": "dust",
+     "where": "inside lower part",
+     "how": "grey"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "TowelPaper"
+  ],
+  "labels and print": [
+   "core"
+  ],
+  "seams and panel gaps": [
+   "loose-sheet",
+   "core"
+  ],
+  "vents and grilles": {
+   "absent": "open core only"
+  },
+  "hinges and latches": {
+   "absent": "nothing hinged"
+  },
+  "feet and casters": [
+   "roll"
+  ],
+  "cables and strain relief": {
+   "absent": "nothing electrical"
+  },
+  "welds": {
+   "absent": "paper, no welds"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "roll"
+  ],
+  "underside": [
+   "roll",
+   "core"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2300,
+   "keeps": "round roll, loose curled sheet, open core, rounded edges"
+  },
+  {
+   "triangles": 800,
+   "keeps": "roll, sheet, core"
+  },
+  {
+   "triangles": 250,
+   "keeps": "roll, sheet, core as a sunk disc"
+  },
+  {
+   "triangles": 80,
+   "keeps": "simple roll"
+  }
+ ],
+ "steps": [
+  "Build the soft cylinder 116 x 206 mm with waist and pressed place.",
+  "Cut the core through and add the tube wall with spiral joint.",
+  "Make spiral layers on both end faces with uneven heights.",
+  "Pull the last sheet off tangent, curl it, bend the corner and cut the perforated edge.",
+  "Press the dot arcs in as height map, inward on the back of the sheet.",
+  "Add water spots, smudges and the core print.",
+  "Make four distance levels, import again and render the proof pictures."
+ ],
+ "proof": [
+  "front view beside the original with flap on the same side",
+  "raking light close-up of the dots",
+  "top view of layers and open core",
+  "loose edge with teeth from the side",
+  "from below"
+ ],
+ "reuse": [
+  "paper relief can serve napkins and towels"
+ ],
+ "decisions": [
+  {
+   "question": "Pure white or grey?",
+   "chosen": "Off-white 212, 211, 206",
+   "why": "The original tint is 82 percent grey-white; pure white would stand out."
+  },
+  {
+   "question": "Which embossing?",
+   "chosen": "Dots in curved rows",
+   "why": "The original is plain; the close photos show this common pattern best."
+  }
+ ],
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "roll outline",
+   "original": "A post with eight sides",
+   "real": "Soft round roll with a pressed place",
+   "photos": [
+    "g5-towel-roll",
+    "g5-towel-desk"
+   ],
+   "build": "Round roll of 40 points with soft edges and one dent"
+  },
+  {
+   "feature": "loose sheet",
+   "original": "A stiff flat triangle",
+   "real": "Thin sheet curling away",
+   "photos": [
+    "g5-towel-desk",
+    "g5-towel-end"
+   ],
+   "build": "Thin curved sheet with a bent corner, both sides visible"
+  },
+  {
+   "feature": "paper surface",
+   "original": "Plain smooth white",
+   "real": "Pressed dot pattern and fine layers",
+   "photos": [
+    "g5-towel-roll",
+    "g5-towel-end"
+   ],
+   "build": "Dot pattern in the relief map and wound layers on both ends"
+  },
+  {
+   "feature": "card core",
+   "original": "A dark dot",
+   "real": "Open grey card tube inside",
+   "photos": [
+    "g5-towel-end"
+   ],
+   "build": "Open tube through the whole roll with a spiral joint"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake is truly round with fine pressed paper and an open core",
+   "kept": "Round form, pressed paper and open core stay; the loose sheet becomes thin and curled"
+  }
+ ],
+ "shared": {
+  "single": "Stands on the kitchen cabinet of the prison dayroom, and as a copy in the riot version of the same room."
+ },
+ "photo_sources": {
+  "g5-towel-desk": {
+   "object": "paper towels",
+   "source": "https://commons.wikimedia.org/wiki/File:Bed_Bath_%26_Beyond_Miracle_Marketplace_is_Closed_-_Desk.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-towel-kitchen": {
+   "object": "paper towels",
+   "source": "https://commons.wikimedia.org/wiki/File:Home_kitchen_details_June_2023_-_corner_by_kitchen_sink_with_filtered_water_and_towels.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-towel-roll": {
+   "object": "paper towels",
+   "source": "https://commons.wikimedia.org/wiki/File:K%C3%BCchenrolle_2.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-towel-end": {
+   "object": "paper towels",
+   "source": "https://commons.wikimedia.org/wiki/File:K%C3%BCchenrolle_1.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

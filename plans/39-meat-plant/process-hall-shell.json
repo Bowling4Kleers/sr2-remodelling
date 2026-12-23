@@ -1,0 +1,808 @@
+{
+ "object": "L shaped process hall with gable roof, window row and brick bands",
+ "slug": "process-hall-shell",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   29265,
+   13382,
+   37626
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: B28_roofmetal2_me [113 114 112] in set hall, tw_brix4_co [232 231 231] in set hall, Ter_Concrete03_co [160 159 147] in set floor, I08_metal2bla_me [147 143 140] in set floor, TT_DiamondPlateD_me [118 116 111] in set floor, E02_conbase_dw [153 154 153] in set floor. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: B28_roofmetal2_me [113 114 112] looks like [97 92 89] through genBldGrime01*0.80; tw_brix4_co [232 231 231] looks like [144 143 137] on the faces that use it; Ter_Concrete03_co [160 159 147] looks like [129 128 120] through genIntWall01*1.00; I08_metal2bla_me [147 143 140] looks like [93 87 79] through I08_roofdirt2_co*1.00, J02_ceiling_dec01*0.90; TT_DiamondPlateD_me [118 116 111] looks like [104 99 94] through D36_d_decal*0.80, D36_d_rust*0.30; E02_conbase_dw [153 154 153] looks like [85 79 71] through B28_d_detail*0.80, genBldGrime01*0.80. Compare the finished model with these second numbers",
+   "L shaped hall with low gable roof in grey corrugated sheet",
+   "white brick above, grey green brick below with dark post and beam lines",
+   "row of nine tall openings on one side",
+   "rust door fields",
+   "floor from brown stained concrete with plate and light patches",
+   "short pillars"
+  ],
+  "places": [
+   "World position x, height, z in metres. 5 in sr2_intfamismeatplant02: object 90 at -580.3, 11.6, 608.7; object 99 at -580.3, 11.6, 608.7; object 140 at -596.1, 7.7, 617.1; object 143 at -599.2, 7.6, 616.3; object 144 at -599.2, 7.6, 616.3. Second area of the plant, x -601 to -560, z 595 to 627 and h 4.8 to 18.5."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "packing house process hall with steel roof",
+  "why": "The factory hall photos show roof lower side, wall frame, window rows, sheet laps and patched floors.",
+  "sources": [
+   "hall with stairs, green and yellow wall and roof light - https://www.flickr.com/photos/bobgott/33609393633/",
+   "abandoned hall with mushroom columns and wet floor - https://www.flickr.com/photos/jgurbisz/55687109479/",
+   "saw tooth roof trusses from inside; glazing bars; corrugated sheet from below - https://commons.wikimedia.org/wiki/File:Detail_view_of_saw_tooth_truss_roof_of_main_section,_looking_west._-_College_Heights_Lemon_Packing_House,_519-532_West_First_Street,_Claremont,_Los_Angeles_County,_CA_HAER_CA-318-16.tif",
+   "dark corrugated wall with window band under the eaves - http://www.hudsonvalleyruins.org/yasinsac/anon/steel1.html",
+   "concrete floors and columns with broken edges; steel bars; window frames - http://www.hudsonvalleyruins.org/yasinsac/MI/packard-2.html",
+   "brick outer wall with tall steel sash windows and grilles, peeled paint on brick - https://commons.wikimedia.org/wiki/File:Ohio_State_Reformatory_Mansfield_02.jpg",
+   "corrugated rusty roof with dormers and worn brick wall on Alcatraz - https://commons.wikimedia.org/wiki/File:DETAIL_OF_ROOF_-_Alcatraz,_Sally_Port,_Alcatraz_Island,_San_Francisco_Bay,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-ALCA,1-K-6_(CT).tif",
+   "worn diamond plate with bolts - https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg",
+   "sixty year old concrete slabs with open cracks and lost corner - https://commons.wikimedia.org/wiki/File:2023-04-26_14_26_46_60-year_old_concrete_driveway_severely_cracked_and_buckled_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg"
+  ],
+  "period": {
+   "introduced": 1829,
+   "source": "https://en.wikipedia.org/wiki/Corrugated_galvanised_iron (Wikipedia, Corrugated galvanised iron)",
+   "note": "Page opened and the year read there. The page gives 1829 for the patent of corrugated sheets."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "hall (29265 x 13382 x 37626)",
+   "mm": [
+    29265,
+    13382,
+    37626
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "floor (29394 x 37626)",
+   "mm": [
+    29394,
+    37626
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "posts (3512 x 5641 x 8219)",
+   "mm": [
+    3512,
+    5641,
+    8219
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "header (3495 x 100 x 8300)",
+   "mm": [
+    3495,
+    100,
+    8300
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "roof rise",
+   "mm": 3100,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "window opening (1500 x 2500)",
+   "mm": [
+    1500,
+    2500
+   ],
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "beam line height",
+   "mm": 6700,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "roof sheet pitch",
+   "mm": 76,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "post section",
+   "mm": 200,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-gh-truss",
+   "g30-osr-winwall"
+  ],
+  "back": [
+   "g23-cf-frame"
+  ],
+  "side": [
+   "g23-mill-corr",
+   "g39-gh-wet"
+  ],
+  "top": [
+   "g17-sp-alcroof",
+   "g29-co-old"
+  ],
+  "underside": [
+   "g23-st-inside",
+   "g23-st-inside2"
+  ]
+ },
+ "parts": [
+  {
+   "id": "wall-frame",
+   "shape": "Concrete posts and beams that stand 60 before the brick, chamfered, in the original grid.",
+   "size_mm": [
+    700,
+    10200,
+    700
+   ],
+   "joins": "cast frame",
+   "photos": [
+    "g23-cf-frame",
+    "g23-cf-inside"
+   ],
+   "material": "Dark grimy concrete",
+   "details": [
+    "broken edges",
+    "board marks",
+    "soot"
+   ]
+  },
+  {
+   "id": "brick-fields",
+   "shape": "Painted brick with sunk joints, white above and grey green below the beam line.",
+   "size_mm": [
+    6200,
+    4900,
+    300
+   ],
+   "joins": "mortared in the frame",
+   "photos": [
+    "g30-osr-winwall",
+    "g30-cw-brick"
+   ],
+   "material": "Painted white grey brick",
+   "details": [
+    "flakes",
+    "runs",
+    "two repaired fields",
+    "joints are 10 wide and sunk by 4"
+   ]
+  },
+  {
+   "id": "windows",
+   "shape": "Nine tall openings with rest of steel frames, reveal 180, sloped sill.",
+   "size_mm": [
+    1500,
+    2500,
+    180
+   ],
+   "joins": "frames in putty",
+   "photos": [
+    "g39-bw-panes",
+    "g23-cw-broken"
+   ],
+   "material": "Dirty window glass",
+   "details": [
+    "missing panes",
+    "bars bent",
+    "glass bits"
+   ]
+  },
+  {
+   "id": "rust-doors",
+   "shape": "Two closed corrugated door fields in worn rails set in the wall.",
+   "size_mm": [
+    3000,
+    4200,
+    120
+   ],
+   "joins": "hung on a level rail, floor guide",
+   "photos": [
+    "g23-mill-corr",
+    "g23-cr-lap"
+   ],
+   "material": "Rusty sheet door",
+   "details": [
+    "bent lower edge",
+    "hanger wheels",
+    "rust fields"
+   ]
+  },
+  {
+   "id": "roof",
+   "shape": "Low gable roof with broken lines, corrugated sheets on purlins, valley at the inner corner of the L.",
+   "size_mm": [
+    29265,
+    3100,
+    37626
+   ],
+   "joins": "hook bolts round the purlins, ridge cap",
+   "photos": [
+    "g23-st-inside",
+    "g17-sp-alcroof"
+   ],
+   "material": "Grey corrugated roof sheet",
+   "details": [
+    "laps",
+    "pin holes",
+    "valley gutter",
+    "rust rings"
+   ]
+  },
+  {
+   "id": "floor",
+   "shape": "Concrete floor with fields, diamond plate covers, light new patches and drains.",
+   "size_mm": [
+    29394,
+    120,
+    37626
+   ],
+   "joins": "cast, plates in sunk frames",
+   "photos": [
+    "g39-gh-wet",
+    "g29-co-old",
+    "g10-gr-plate"
+   ],
+   "material": "Brown stained hall floor",
+   "details": [
+    "patch edges",
+    "plate frames",
+    "blood near drains"
+   ]
+  },
+  {
+   "id": "pillars-and-header",
+   "shape": "Slim concrete posts with dark foot and top, joined by thin header strips.",
+   "size_mm": [
+    200,
+    5641,
+    200
+   ],
+   "joins": "cast on the floor, header plate on top",
+   "photos": [
+    "g23-cf-frame",
+    "g17-cc-board"
+   ],
+   "material": "Dark grimy concrete",
+   "details": [
+    "chipped edges",
+    "dark foot band",
+    "the header strip is 100 thick and lies on every post"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "roof-bolt",
+   "type": "hook bolt with nut and washer",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    18,
+    16,
+    18
+   ],
+   "count": 2300,
+   "where": "purlins",
+   "photos": [
+    "g23-cr-bolt"
+   ]
+  },
+  {
+   "id": "door-bolt",
+   "type": "round head bolt",
+   "head": "domed",
+   "drive": "none",
+   "finish": "rusty",
+   "size_mm": [
+    16,
+    7,
+    16
+   ],
+   "count": 72,
+   "where": "rust doors",
+   "photos": [
+    "g23-cr-lap"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "windows",
+   "color": "cold daylight, stronger than in the great hall, as in the original",
+   "where": "nine openings"
+  }
+ ],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dark grimy concrete",
+   "scan": [
+    "Concrete034",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.6,
+    0.604,
+    0.6
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "grime",
+     "where": "corners and beam lines",
+     "how": "dark grey-brown greasy layer 5 to 80 wide, thickest in corners and low places"
+    },
+    {
+     "what": "rust runs",
+     "where": "below beams",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "cart height",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Painted white grey brick",
+   "scan": [
+    "PaintedBricks001",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.91,
+    0.906,
+    0.906
+   ],
+   "roughness": [
+    0.65,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "peeling paint",
+     "where": "foot",
+     "how": "curled flakes 5 to 60 with the older layer showing"
+    },
+    {
+     "what": "rust runs",
+     "where": "sills",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    },
+    {
+     "what": "soot and grime",
+     "where": "below the roof",
+     "how": "black-grey soft shading 20 to 200 wide"
+    },
+    {
+     "what": "scuffs",
+     "where": "lower band",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    }
+   ],
+   "uv": "2.56 px per cm with detail map at 10.24, lower band grey green 128 138 130"
+  },
+  {
+   "name": "Dirty window glass",
+   "scan": [
+    "Fingerprints006",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.369,
+    0.388,
+    0.38
+   ],
+   "roughness": [
+    0.1,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "grey dust",
+     "where": "corners",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "fine cracks",
+     "where": "most panes",
+     "how": "dark hair lines 10 to 200 long, branching"
+    },
+    {
+     "what": "rust runs",
+     "where": "frame",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Rusty sheet door",
+   "scan": [
+    "CorrugatedSteel002",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.443,
+    0.361,
+    0.298
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "whole field",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "dents",
+     "where": "lower 1500",
+     "how": "shallow dished spots 10 to 60 across, seen in the shine"
+    },
+    {
+     "what": "rust runs",
+     "where": "screws",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Grey corrugated roof sheet",
+   "scan": [
+    "CorrugatedSteel002",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.443,
+    0.447,
+    0.439
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "laps and valley",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "grey dust",
+     "where": "lower side",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "rust runs",
+     "where": "from bolts",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Brown stained hall floor",
+   "scan": [
+    "Concrete048",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.576,
+    0.561,
+    0.549
+   ],
+   "roughness": [
+    0.4,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "dried blood",
+     "where": "drain lines",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    },
+    {
+     "what": "scuffs",
+     "where": "cart lanes",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    },
+    {
+     "what": "water marks",
+     "where": "below broken panes",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    },
+    {
+     "what": "fine cracks",
+     "where": "fields",
+     "how": "dark hair lines 10 to 200 long, branching"
+    }
+   ],
+   "uv": "2.56 px per cm with detail map at 10.24"
+  },
+  {
+   "name": "Rust worn deck steel",
+   "scan": [
+    "DiamondPlate001",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.463,
+    0.455,
+    0.435
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rubbed bright",
+     "where": "lane",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    },
+    {
+     "what": "rust",
+     "where": "frame",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "dark dirt line",
+     "where": "pattern",
+     "how": "1 to 8 wide, thickest in the corner"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark grimy concrete",
+   "Painted white grey brick",
+   "Dirty window glass",
+   "Rusty sheet door",
+   "Grey corrugated roof sheet",
+   "Brown stained hall floor",
+   "Rust worn deck steel",
+   "Dull zinc hardware"
+  ],
+  "labels and print": {
+   "absent": "no words on the shell"
+  },
+  "screens and lights": [
+   "windows"
+  ],
+  "seams and panel gaps": [
+   "roof",
+   "rust-doors"
+  ],
+  "vents and grilles": {
+   "absent": "broken windows only"
+  },
+  "hinges and latches": {
+   "absent": "doors slide on a rail and stand shut"
+  },
+  "feet and casters": [
+   "pillars-and-header"
+  ],
+  "cables and strain relief": {
+   "absent": "lines have their own plan"
+  },
+  "welds": {
+   "absent": "cast, bricked and bolted"
+  },
+  "back": [
+   "brick-fields"
+  ],
+  "underside": [
+   "roof"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 42000,
+   "keeps": "chamfers, reveals, window rests, wave roof edge, plate frames"
+  },
+  {
+   "triangles": 18000,
+   "keeps": "waves in the map, bars baked"
+  },
+  {
+   "triangles": 5000,
+   "keeps": "walls, roof planes, openings"
+  },
+  {
+   "triangles": 850,
+   "keeps": "closed L box"
+  }
+ ],
+ "steps": [
+  "Trace L plan, roof break lines, openings and posts from the original",
+  "Build frame, brick fields and reveals",
+  "Build roof sheets with purlins, ridge, valley and laps",
+  "Build floor with drains, plates and patches",
+  "Build sliding rust doors with rail and guide",
+  "Paint runs below the broken windows and blood to the drains",
+  "Match with frame, pipes and corridor plans at every contact"
+ ],
+ "proof": [
+  "Both legs beside the original",
+  "Roof valley from below",
+  "Window opening with sill",
+  "Floor plate and patch",
+  "Rust door with rail",
+  "Pillar foot",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Do the rust fields open?",
+   "chosen": "No, closed sliding doors",
+   "why": "The original has only a flat rusty field in the wall there."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-gh-truss": {
+   "object": "great hall shell",
+   "source": "https://www.flickr.com/photos/bobgott/33609393633/",
+   "license": "unstated, reference use only"
+  },
+  "g30-osr-winwall": {
+   "object": "mess hall brick atrium",
+   "source": "https://commons.wikimedia.org/wiki/File:Ohio_State_Reformatory_Mansfield_02.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g23-cf-frame": {
+   "object": "concrete loft shell and roof",
+   "source": "http://www.hudsonvalleyruins.org/yasinsac/MI/packard-2.html",
+   "license": "unstated, reference use only"
+  },
+  "g23-mill-corr": {
+   "object": "stone hall shell and roof",
+   "source": "http://www.hudsonvalleyruins.org/yasinsac/anon/steel1.html",
+   "license": "unstated, reference use only"
+  },
+  "g39-gh-wet": {
+   "object": "great hall shell",
+   "source": "https://www.flickr.com/photos/jgurbisz/55687109479/",
+   "license": "unstated, reference use only"
+  },
+  "g17-sp-alcroof": {
+   "object": "stone tower",
+   "source": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_ROOF_-_Alcatraz,_Sally_Port,_Alcatraz_Island,_San_Francisco_Bay,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-ALCA,1-K-6_(CT).tif",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-old": {
+   "object": "harbour apron",
+   "source": "https://commons.wikimedia.org/wiki/File:2023-04-26_14_26_46_60-year_old_concrete_driveway_severely_cracked_and_buckled_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g23-st-inside": {
+   "object": "stone hall shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Detail_view_of_saw_tooth_truss_roof_of_main_section,_looking_west._-_College_Heights_Lemon_Packing_House,_519-532_West_First_Street,_Claremont,_Los_Angeles_County,_CA_HAER_CA-318-16.tif",
+   "license": "unstated, reference use only"
+  },
+  "g23-st-inside2": {
+   "object": "stone hall shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Detail_view_of_saw_tooth_truss_roof_in_mezzanine,_looking_northeast._-_College_Heights_Lemon_Packing_House,_519-532_West_First_Street,_Claremont,_Los_Angeles_County,_CA_HAER_CA-318-19.tif",
+   "license": "unstated, reference use only"
+  },
+  "g23-cf-inside": {
+   "object": "concrete loft shell and roof",
+   "source": "http://www.hudsonvalleyruins.org/yasinsac/amsterdam/",
+   "license": "unstated, reference use only"
+  },
+  "g30-cw-brick": {
+   "object": "service corridor and west stair hall",
+   "source": "https://commons.wikimedia.org/wiki/File:Castle_Williams_Cells.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g39-bw-panes": {
+   "object": "boarded windows",
+   "source": "https://www.flickr.com/photos/david-farreny/4534156562/",
+   "license": "unstated, reference use only"
+  },
+  "g23-cw-broken": {
+   "object": "concrete loft windows doors and steps",
+   "source": "http://www.hudsonvalleyruins.org/yasinsac/PA/stnicholas-1.html",
+   "license": "unstated, reference use only"
+  },
+  "g23-cr-lap": {
+   "object": "stone hall shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Amager_koblingsstation_hans_chr._hansen_7.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-plate": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-board": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Dingleton_Boiler_House_-_detail_of_board-marked_concrete.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g23-cr-bolt": {
+   "object": "stone hall shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Kaltes_Blech_(87615833).jpeg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

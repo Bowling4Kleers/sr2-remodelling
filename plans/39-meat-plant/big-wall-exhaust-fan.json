@@ -1,0 +1,604 @@
+{
+ "object": "Very large round wall fan with five blades",
+ "slug": "big-wall-exhaust-fan",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   811,
+   3036,
+   3036
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: J02_parkmetal01_dif [52 52 47] in set fan, TT_Metal01D_me [141 139 135] in set fan, I08_metal2bla_me [147 143 140] in set fan. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: I08_metal2bla_me [147 143 140] looks like [97 91 83] through I08_roofdirt2_co*1.00, J02_ceiling_dec01*0.90. Compare the finished model with these second numbers",
+   "round dark drum 3036 across and 811 deep",
+   "five broad dark blades on a wheel of 2690",
+   "light grey round hub",
+   "grey closed rear disc",
+   "dirty grime"
+  ],
+  "places": [
+   "World position x, height, z in metres. 4 in sr2_intfamismeatplant: object 374 at -545.3, 17.0, 550.4; object 382 at -545.3, 17.0, 550.4; object 383 at -561.7, 19.2, 561.0; object 384 at -545.3, 17.0, 550.9. Two or more fans sit in the outer wall of the great hall, one with a light shaft in front."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "cast iron and sheet steel propeller wall fan",
+  "why": "The big old fan photos show ring depth, broad riveted blades, hub, bearing arms, belt drive and flaked paint.",
+  "sources": [
+   "old big fan in square wood and steel frame with mesh guard and six blades - https://genemco.com/products/large-fan-aanf306",
+   "old round industrial fan: thick ring, hub, flaked blades - https://www.flickr.com/photos/_xs4all/53488670929/",
+   "belt driven wall fan with broad blades, motor and pulley - https://genemco.com/products/window-mount-power-exhaust-fan-mdfc0650",
+   "square wall fan with grille and dark blades in a concrete wall - https://www.flickr.com/photos/skipmoore/53141178079/",
+   "row of large fans with broad blades and hub - https://commons.wikimedia.org/wiki/File:Fan-3645379_1920.jpg",
+   "large axial fans with motors; depth of the ring - https://commons.wikimedia.org/wiki/File:Fabriko_de_Sichuan_Jinxing_Compressor_Manufacturing_Co.,_Ltd_13.jpg"
+  ],
+  "period": {
+   "introduced": "by 1849",
+   "source": "https://en.wikipedia.org/wiki/Fan_(machine) (Wikipedia, Fan (machine))",
+   "note": "Page opened and the year read there. The page names a powered fan of 6 m radius from 1849."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (811 x 3036 x 3036)",
+   "mm": [
+    811,
+    3036,
+    3036
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "wheel across",
+   "mm": 2690,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "hub across",
+   "mm": 520,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "blade width outside",
+   "mm": 900,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "blade thickness",
+   "mm": 8,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "ring thickness",
+   "mm": 12,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "rib spacing round the ring",
+   "mm": 475,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "gap to the ring",
+   "mm": 60,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-fn-solo",
+   "g39-fn-big"
+  ],
+  "back": [
+   "g10-vf-house",
+   "g39-fn-winq"
+  ],
+  "side": [
+   "g10-vf-red",
+   "g39-fn-bigroom"
+  ],
+  "top": [
+   "g10-vf-red"
+  ],
+  "underside": {
+   "none": "no photo looks at a wall fan ring from below",
+   "tried": [
+    "Flickr tags highvoltage sign",
+    "library search conduit, switch box, voltage",
+    "Flickr tag exhaustfan",
+    "Flickr tags industrial fan abandoned",
+    "Flickr tags steelcage"
+   ],
+   "instead": "build the ring bottom with rust line, two drain holes and grease drops"
+  }
+ },
+ "parts": [
+  {
+   "id": "ring",
+   "shape": "Round steel drum with rolled flanges on both ends, truly round with 48 sides, lap joint on top.",
+   "size_mm": [
+    811,
+    3036,
+    3036
+   ],
+   "joins": "sixteen bolts in the wall frame",
+   "photos": [
+    "g39-fn-solo",
+    "g10-vf-red"
+   ],
+   "material": "Dark olive fan paint",
+   "details": [
+    "lap joint",
+    "rivets",
+    "grime below"
+   ]
+  },
+  {
+   "id": "blades",
+   "shape": "Five broad blades, twisted from hub to tip, edges rounded, riveted on cast arms.",
+   "size_mm": [
+    140,
+    1080,
+    900
+   ],
+   "joins": "six rivets each on the arms",
+   "photos": [
+    "g39-fn-solo",
+    "g10-vf-row"
+   ],
+   "material": "Dark olive fan paint",
+   "details": [
+    "flaked paint",
+    "grease on the front edge"
+   ]
+  },
+  {
+   "id": "hub",
+   "shape": "Cast hub with domed cap, set screws and five arms. Dome 80 high with a rounded rim, arms get thinner outward.",
+   "size_mm": [
+    260,
+    520,
+    520
+   ],
+   "joins": "keyed on the shaft",
+   "photos": [
+    "g39-fn-solo",
+    "g39-fn-big"
+   ],
+   "material": "Light grey hub metal",
+   "details": [
+    "cast lines",
+    "cap bolt",
+    "grease ring"
+   ]
+  },
+  {
+   "id": "bearing-arms",
+   "shape": "Three heavy arms from hub bearing to the ring behind the wheel.",
+   "size_mm": [
+    100,
+    1450,
+    160
+   ],
+   "joins": "bolted to the ring",
+   "photos": [
+    "g39-fn-big",
+    "g10-vf-house"
+   ],
+   "material": "Dark olive fan paint",
+   "details": [
+    "bolts",
+    "grease cup",
+    "the arms are cast in a T section and get wider toward the ring"
+   ]
+  },
+  {
+   "id": "rear-disc",
+   "shape": "Closed grey sheet on the outer side with radial seams and one hatch.",
+   "size_mm": [
+    20,
+    3000,
+    3000
+   ],
+   "joins": "bolted to the rear flange",
+   "photos": [
+    "g10-vf-red",
+    "g39-fn-bigroom"
+   ],
+   "material": "Rusty grey back sheet",
+   "details": [
+    "seams",
+    "rust runs",
+    "light slit at one edge"
+   ]
+  },
+  {
+   "id": "guard",
+   "shape": "Wide wire guard with rings and spokes in front, 60 before the blades.",
+   "size_mm": [
+    40,
+    2950,
+    2950
+   ],
+   "joins": "hooks at the ring",
+   "photos": [
+    "g39-fn-big",
+    "g39-fn-winq"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "one spoke bent",
+    "dust fur",
+    "rings stand 90 apart, held by twelve spokes"
+   ]
+  },
+  {
+   "id": "drive",
+   "shape": "Motor on a bracket with belt and pulley at the ring side, cable in conduit to the wall box.",
+   "size_mm": [
+    420,
+    520,
+    420
+   ],
+   "joins": "bracket bolted to the ring",
+   "photos": [
+    "g39-fn-win",
+    "g39-fn-winq"
+   ],
+   "material": "Light grey hub metal",
+   "details": [
+    "belt dust",
+    "pulley",
+    "gland"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "ring-bolt",
+   "type": "hex bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    30,
+    18,
+    30
+   ],
+   "count": 16,
+   "where": "front flange",
+   "photos": [
+    "g39-fn-solo"
+   ]
+  },
+  {
+   "id": "blade-rivet",
+   "type": "round rivet",
+   "head": "domed",
+   "drive": "none",
+   "finish": "painted over",
+   "size_mm": [
+    20,
+    8,
+    20
+   ],
+   "count": 30,
+   "where": "blade roots",
+   "photos": [
+    "g10-vf-row"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "wheel",
+   "travel": "can turn as the original has wheel and ring as separate objects; speed estimate 60 turns per minute if it is moved, otherwise it stands",
+   "gap_mm": "60"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "maker",
+   "text": "ULTOR",
+   "symbol": "",
+   "source": "plain ULTOR letters drawn as outline text, the allowed filler company of the game",
+   "size_mm": [
+    300,
+    75
+   ],
+   "place": "hub cap ring",
+   "sits": "raised cast letters 4 high",
+   "brand": "ULTOR",
+   "brand_file": "",
+   "brand_texture": ""
+  }
+ ],
+ "materials": [
+  {
+   "name": "Dark olive fan paint",
+   "scan": [
+    "PaintedMetal010",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.204,
+    0.204,
+    0.184
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "peeling paint",
+     "where": "blade fronts",
+     "how": "curled flakes 5 to 60 with the older layer showing"
+    },
+    {
+     "what": "old grease",
+     "where": "blade edges and lower ring",
+     "how": "brown-black smooth film that catches dust, soft edge"
+    },
+    {
+     "what": "rust",
+     "where": "rivets and lap",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "grey dust",
+     "where": "ribs",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Light grey hub metal",
+   "scan": [
+    "Metal041A",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.553,
+    0.545,
+    0.529
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "old grease",
+     "where": "middle",
+     "how": "brown-black smooth film that catches dust, soft edge"
+    },
+    {
+     "what": "rust",
+     "where": "bolt holes",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper side",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Rusty grey back sheet",
+   "scan": [
+    "Metal027",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.576,
+    0.561,
+    0.549
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "seams",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "brown stains",
+     "where": "lower third",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    },
+    {
+     "what": "grey dust",
+     "where": "whole face",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark olive fan paint",
+   "Light grey hub metal",
+   "Rusty grey back sheet",
+   "Dull zinc hardware"
+  ],
+  "labels and print": [
+   "hub"
+  ],
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "ring",
+   "rear-disc"
+  ],
+  "vents and grilles": [
+   "guard"
+  ],
+  "hinges and latches": [
+   "rear-disc"
+  ],
+  "feet and casters": {
+   "absent": "set in the wall"
+  },
+  "cables and strain relief": [
+   "drive"
+  ],
+  "welds": [
+   "ring"
+  ],
+  "back": [
+   "rear-disc",
+   "bearing-arms"
+  ],
+  "underside": [
+   "ring"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "ring 48 sides, twisted blades with rivets, guard wires"
+  },
+  {
+   "triangles": 2200,
+   "keeps": "ring 32 sides, guard as cut out"
+  },
+  {
+   "triangles": 640,
+   "keeps": "ring 20 sides, flat twisted blades"
+  },
+  {
+   "triangles": 120,
+   "keeps": "disc with five blade shapes"
+  }
+ ],
+ "steps": [
+  "Turn ring and hub on the original centre",
+  "Twist one blade with rounded edges and copy it five times",
+  "Add arms, rear disc, guard and drive",
+  "Lead the motor cable in conduit to the wall box",
+  "Paint grease, flaked paint and rust runs",
+  "Test one turn for free gap to ring, arms and guard",
+  "Match the light shaft plan to the opening"
+ ],
+ "proof": [
+  "Front three quarter beside the original",
+  "Blade root and hub close",
+  "Side view with depth of the ring",
+  "Rear with arms and disc",
+  "Motor with belt and conduit",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Does the wheel turn?",
+   "chosen": "Built to turn, still by default",
+   "why": "Wheel and ring are separate objects in the game, but I found no proof of motion in the files."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-fn-solo": {
+   "object": "big wall exhaust fan",
+   "source": "https://www.flickr.com/photos/_xs4all/53488670929/",
+   "license": "unstated, reference use only"
+  },
+  "g39-fn-big": {
+   "object": "big wall exhaust fan",
+   "source": "https://genemco.com/products/large-fan-aanf306",
+   "license": "unstated, reference use only"
+  },
+  "g10-vf-house": {
+   "object": "ventilation fan",
+   "source": "https://commons.wikimedia.org/wiki/File:INTERIOR_VIEW_OF_NEW_FAN_HOUSE_LOOKING_SOUTH_The_single_entry_Duplex_Conoidal_fan_had_a_disk_fan,_pictured_here,_which_drew_air_from_the_No._4_(Baltimore)_shaft_up_the_airway_into_HAER_PA,40-WILB,5-21.tif",
+   "license": "unstated, reference use only"
+  },
+  "g39-fn-winq": {
+   "object": "big wall exhaust fan",
+   "source": "https://genemco.com/products/window-mount-power-exhaust-fan-mdfc0650",
+   "license": "unstated, reference use only"
+  },
+  "g10-vf-red": {
+   "object": "ventilation fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Fabriko_de_Sichuan_Jinxing_Compressor_Manufacturing_Co.,_Ltd_13.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g39-fn-bigroom": {
+   "object": "big wall exhaust fan",
+   "source": "https://genemco.com/products/large-fan-aanf306",
+   "license": "unstated, reference use only"
+  },
+  "g10-vf-row": {
+   "object": "ventilation fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Fan-3645379_1920.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g39-fn-win": {
+   "object": "big wall exhaust fan",
+   "source": "https://genemco.com/products/window-mount-power-exhaust-fan-mdfc0650",
+   "license": "unstated, reference use only"
+  }
+ }
+}

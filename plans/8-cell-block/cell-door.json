@@ -1,0 +1,654 @@
+{
+ "object": "Barred cell door with open food slot and lock plate",
+ "slug": "cell-door",
+ "file": "none yet: no remake exists, only the original game model drawn in original/",
+ "original": {
+  "size_mm": [
+   62,
+   1340,
+   2280
+  ],
+  "features": [
+   "Thin upright frame with six widely spaced round bars and four flat crossbars",
+   "Open slot 854 wide and 170 high between the two middle crossbars where three bars are cut away",
+   "Square lock box on one edge, directly under the upper-middle crossbar",
+   "Dark rust-brown frame, crossbars and lock box against pale bare-metal round bars"
+  ],
+  "places": [
+   "One in the front of every cell: 38 copies in the prison cell block, SR2 object 100 onward (sr2_intsrmisprison02); the same mesh is used 38 times in the riot version as Slide_door"
+  ]
+ },
+ "counterpart": {
+  "variant": "American flat-frame jail door of the 1920s-1930s, seven-eighths inch round bars through punched flat crossbars, Folger Adams type screwed lock plate",
+  "why": "The photographed door has the same build as the original: flat edge frame, four flat crossbars with one close pair at mid height, round bars passing through them and a square lock plate hung under the pair at one edge. The Ohio door shows how the sliding version of the same build looks behind and at the corners",
+  "sources": [
+   "https://www.1stdibs.com/furniture/wall-decorations/wall-mounted-sculptures/1920s-1930s-american-jail-door/id-f_3806632 (80 H x 43 W x 5 D in, photographed from every side)",
+   "https://www.1stdibs.com id-f_27104772 sliding jail door from an Ohio jail (96 x 24 x 2 in)"
+  ],
+  "period": {
+   "introduced": "by 1911",
+   "source": "https://patents.google.com/patent/US1007316/en (US patent 1007316, Prison-cell-door mechanism, granted 1911-10-31)",
+   "note": "Flat bar frame, round bars and flat crossbars as in the Van Dorn cell door patent of 1911. The photographed doors are dated 1920s to 1930s by the dealers."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole door depth, width, height",
+   "mm": [
+    62,
+    1340,
+    2280
+   ],
+   "from": "measured on the original mesh (SR2 object 100)"
+  },
+  {
+   "what": "frame bar face and depth",
+   "mm": [
+    31,
+    62
+   ],
+   "from": "measured on the original mesh (SR2 object 100)"
+  },
+  {
+   "what": "crossbar depth and height",
+   "mm": [
+    57,
+    30
+   ],
+   "from": "measured on the original mesh (SR2 object 100)"
+  },
+  {
+   "what": "crossbar undersides above floor",
+   "mm": [
+    333,
+    1025,
+    1225,
+    1730
+   ],
+   "from": "measured on the original mesh (SR2 object 100)"
+  },
+  {
+   "what": "round bar diameter",
+   "mm": 23,
+   "from": "measured on the original mesh (SR2 object 100); real 7/8 inch bar is 22.2"
+  },
+  {
+   "what": "bar centers from the middle",
+   "mm": [
+    -544,
+    -323,
+    -107,
+    113,
+    334,
+    554
+   ],
+   "from": "measured on the original mesh (SR2 object 100)"
+  },
+  {
+   "what": "food slot width and height",
+   "mm": [
+    854,
+    170
+   ],
+   "from": "measured on the original mesh (SR2 object 100)"
+  },
+  {
+   "what": "lock box width, height, depth",
+   "mm": [
+    294,
+    283,
+    36
+   ],
+   "from": "measured on the original mesh (SR2 object 100)"
+  },
+  {
+   "what": "real door size",
+   "mm": [
+    1092,
+    2032
+   ],
+   "from": "seller listing of the photographed door, 43 x 80 inches"
+  }
+ ],
+ "views": {
+  "front": [
+   "g8-door-jail-door-front",
+   "g8-door-ohio-whole"
+  ],
+  "back": [
+   "g8-door-ohio-lock-rear"
+  ],
+  "side": [
+   "g8-door-jail-door-room",
+   "g8-door-jail-door-lock-edge"
+  ],
+  "top": [
+   "g8-door-ohio-hanger"
+  ],
+  "underside": {
+   "none": "No seller photographs the bottom edge of a jail door from below; it stands on casters, a wall or the floor in each picture",
+   "tried": [
+    "1stdibs jail door gallery id-f_3806632",
+    "1stdibs Ohio jail door gallery id-f_27104772",
+    "1stdibs steel jail house door gallery id-f_10046511",
+    "ukaa.com prison door 4717 gallery",
+    "Southern Folger sliding cell door manuals"
+   ],
+   "instead": "Build the bottom as the photographed top bar turned over: one solid flat bar 1340 x 62 with 1.5 mm worn edges, round bar ends showing as six flush 23 mm weld discs ground flat, and a bright rubbed track 14 wide along the middle where it runs over the sill"
+  }
+ },
+ "parts": [
+  {
+   "id": "frame",
+   "shape": "Four solid flat bars forming one open rectangle: two uprights and top and bottom bars, each 31 wide on the face and 62 deep, square section with 1.5 radius edges. Corners are butt joints, uprights running full height and the top and bottom bars set between them, with a fillet weld 6 wide inside each corner ground flush on the face",
+   "size_mm": [
+    62,
+    1340,
+    2280
+   ],
+   "joins": "Welded at four corners; crossbars and round bars end in it",
+   "photos": [
+    "g8-door-jail-door-front",
+    "g8-door-jail-door-room",
+    "g8-door-ohio-hanger"
+   ],
+   "material": "Rust-brown paint",
+   "details": [
+    "weld fillet 6 wide with small ripples inside each corner",
+    "two filled old bolt holes 11 across on the lock edge at 980 and 1100 up",
+    "paint run 40 long under the upper lock-side corner"
+   ]
+  },
+  {
+   "id": "crossbars",
+   "shape": "Four flat bars laid level, 57 deep and 30 high with 2 radius edges, undersides at 333, 1025, 1225 and 1730 above the floor. Each is punched with 25 mm round holes at the six bar centers; the punch leaves a 1 mm rolled lip on the upper face. The 1025 and 1225 bars have no holes used between -335 and 125 because the slot bars stop there",
+   "size_mm": [
+    57,
+    1278,
+    30
+   ],
+   "joins": "Ends welded to the uprights; the round bars run through the punched holes",
+   "photos": [
+    "g8-door-jail-door-bars",
+    "g8-door-jail-door-crossbar",
+    "g8-door-jail-door-lockbox"
+   ],
+   "material": "Rust-brown paint",
+   "details": [
+    "thick paint filling the hole edges as a soft ring 2 wide",
+    "scratched tally marks and short words along the upper faces",
+    "flat bars bowed up to 2 mm along their length"
+   ]
+  },
+  {
+   "id": "long-bars",
+   "shape": "Two full-height round bars at -544 and 334, 23 across with 16 sides at the nearest level, from 28 above the bottom to 2252. The bar at 554 is cut in two pieces, 28 to 740 and 1053 to 2252, because the lock box fills the gap between",
+   "size_mm": [
+    23,
+    23,
+    2224
+   ],
+   "joins": "Pass through all four crossbars; ends butt into top and bottom frame bars with a ring weld 4 wide",
+   "photos": [
+    "g8-door-jail-door-front",
+    "g8-door-jail-door-bars"
+   ],
+   "material": "Bare bar steel",
+   "details": [
+    "0 to 1.5 mm sideways bow, different on each bar",
+    "ring weld at both ends",
+    "hand-polished stretch between 1100 and 1700 up"
+   ]
+  },
+  {
+   "id": "short-bars",
+   "shape": "Six round pieces 23 across at -323, -107 and 113: three from 28 to 1025 below the food slot and three from 1255 to 2252 above it. Their slot ends are sawn flat and welded flush into the crossbar holes, visible as slightly domed 23 mm discs on the slot side",
+   "size_mm": [
+    23,
+    23,
+    1001
+   ],
+   "joins": "Ends welded in the crossbar holes and to the frame bars",
+   "photos": [
+    "g8-door-jail-door-front",
+    "g8-door-ohio-lock-plate"
+   ],
+   "material": "Bare bar steel",
+   "details": [
+    "six domed weld discs facing the slot, 2 high",
+    "grinder marks 30 long round each disc"
+   ]
+  },
+  {
+   "id": "lock-box",
+   "shape": "Shallow folded steel box 294 wide, 283 high and 36 deep, 5 thick plate front and rear, from 345 to 639 across and 742 to 1026 up. The front plate is flat with 1 mm eased edges, overlaps the box by 0 and shows a 0.8 dark seam all round where it meets the folded sides",
+   "size_mm": [
+    36,
+    294,
+    283
+   ],
+   "joins": "Fills the gap between upper-middle crossbar and frame upright; screwed to a 6 thick flat bar welded beside it",
+   "photos": [
+    "g8-door-jail-door-lockbox",
+    "g8-door-jail-door-lock-edge",
+    "g8-door-ohio-lock-plate"
+   ],
+   "material": "Rust-brown paint",
+   "details": [
+    "two empty bolt holes 9 across at the inner corners",
+    "flat bar 8 wide beside the plate with rust bleeding from the joint",
+    "plate sits 0.5 proud at the lower corner where it was pried"
+   ]
+  },
+  {
+   "id": "lock-cylinder",
+   "shape": "Round lock nose at 118 from the inner edge and 92 above the bottom of the plate: a bare steel ring 46 across and 3 high, a turned cylinder 30 across standing 8 proud and a flat keyway bar slot 22 by 5 cut 12 deep across it, turned 35 degrees clockwise",
+   "size_mm": [
+    14,
+    46,
+    46
+   ],
+   "joins": "Sits in a 32 mm hole in the front plate, held from behind",
+   "photos": [
+    "g8-door-jail-door-lockbox",
+    "g8-door-jail-door-lock-edge"
+   ],
+   "material": "Worn brass and steel",
+   "details": [
+    "paint rubbed off in an uneven ring 70 across around it",
+    "two 5 mm dimples above and below the ring",
+    "keyway walls real depth, not a painted line"
+   ]
+  },
+  {
+   "id": "rear-plate",
+   "shape": "Plain blank steel plate closing the back of the lock box, 294 by 283 by 5, with six countersunk screws on a 262 by 250 pattern and one 14 mm emergency key hole at the same place as the cylinder in front",
+   "size_mm": [
+    5,
+    294,
+    283
+   ],
+   "joins": "Screwed to the box sides, flush with the rear faces of the crossbars",
+   "photos": [
+    "g8-door-ohio-lock-rear",
+    "g8-door-ohio-lock-plate"
+   ],
+   "material": "Rust-brown paint",
+   "details": [
+    "key hole with a bare scratched halo 25 across",
+    "thick paint bridging three of the six screw slots"
+   ]
+  },
+  {
+   "id": "bolt-bar",
+   "shape": "Square lock bolt end showing through the outer upright: a 38 high and 16 thick steel bar with rounded nose standing 14 proud of the frame edge in a 40 by 18 slot, 860 above the floor",
+   "size_mm": [
+    16,
+    30,
+    38
+   ],
+   "joins": "Slides through the slot in the upright into the lock box",
+   "photos": [
+    "g8-door-ohio-lock-plate",
+    "g8-door-ohio-hanger"
+   ],
+   "material": "Worn brass and steel",
+   "details": [
+    "bright rubbed nose",
+    "slot edges burred outward 0.5 mm"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plate-bolts",
+   "type": "machine bolt",
+   "head": "hex head, 14 across flats, 6 high, on a flat washer",
+   "drive": "external hex",
+   "finish": "paint chipped to bare zinc",
+   "size_mm": [
+    8,
+    20
+   ],
+   "count": 4,
+   "where": "front lock plate, 24 in from each corner",
+   "photos": [
+    "g8-door-jail-door-lockbox",
+    "g8-door-jail-door-lock-edge"
+   ]
+  },
+  {
+   "id": "rear-screws",
+   "type": "machine screw",
+   "head": "flat countersunk 13 across",
+   "drive": "single slot",
+   "finish": "painted over",
+   "size_mm": [
+    8,
+    16
+   ],
+   "count": 6,
+   "where": "rear lock plate, two rows of three",
+   "photos": [
+    "g8-door-ohio-lock-plate"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "whole door",
+   "travel": "slides 1340 sideways behind the bars of the next panel, as the riot copy is named Slide_door",
+   "gap_mm": "2 under the header bar, 5 at each side, 8 over the floor"
+  },
+  {
+   "part": "bolt-bar",
+   "travel": "slides 14 in and out",
+   "gap_mm": "1 all round in the slot"
+  },
+  {
+   "part": "lock-cylinder",
+   "travel": "turns 90 degrees",
+   "gap_mm": "0.4 ring gap"
+  }
+ ],
+ "marks": [
+  {
+   "id": "scratched-words",
+   "text": "rows of five-stroke tally marks and initials",
+   "symbol": "tally marks",
+   "source": "g8-door-jail-door-bars shows words and strokes scratched through the paint on the crossbars",
+   "size_mm": [
+    180,
+    14
+   ],
+   "place": "upper faces of the 1025 and 1225 crossbars, cell side",
+   "sits": "cut 0.2 into the paint through roughness, color and normal detail, not a flat decal"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Rust-brown paint",
+   "scan": [
+    "PaintedMetal014",
+    "Rust006",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    82,
+    58,
+    46
+   ],
+   "roughness": [
+    0.42,
+    0.72
+   ],
+   "wear": [
+    {
+     "what": "rubbed to dark bare steel",
+     "where": "front edges of the lock-side upright 800 to 1500 up and both slot edges",
+     "how": "edge mask widened by hand height, up to 9 wide"
+    },
+    {
+     "what": "orange rust and short runs",
+     "where": "under crossbars, round the lock box seam and at bar holes",
+     "how": "drip mask 10 to 60 long starting at each joint"
+    },
+    {
+     "what": "scratches showing tan primer",
+     "where": "front lock plate round the keyhole",
+     "how": "scan scratches at 30 percent, densest within 80 of the keyway"
+    },
+    {
+     "what": "grey floor grime",
+     "where": "lowest 120 of the frame",
+     "how": "height gradient multiplied by noise"
+    }
+   ],
+   "uv": "Frame and bars unwrapped as straight strips along their length, 8 px per mm on the lock box and 4 px per mm elsewhere; grain follows the bar"
+  },
+  {
+   "name": "Bare bar steel",
+   "scan": [
+    "Metal055A",
+    "Metal023",
+    "Scratches001"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    139,
+    136,
+    129
+   ],
+   "roughness": [
+    0.28,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "polished by hands",
+     "where": "between 1050 and 1700 up on the four bars nearest the slot",
+     "how": "roughness lowered to 0.28 with soft ends"
+    },
+    {
+     "what": "brown rust freckles",
+     "where": "top 150 and bottom 200 of every bar and beside each crossbar",
+     "how": "spot mask 1 to 6 wide, 12 percent cover"
+    },
+    {
+     "what": "dark grease rings",
+     "where": "where bars enter the crossbars",
+     "how": "4 wide dark ring with uneven edge"
+    },
+    {
+     "what": "dents and nicks",
+     "where": "scattered on the lower half, three or four per bar",
+     "how": "normal detail 2 to 5 long"
+    }
+   ],
+   "uv": "Each bar is one strip, 6 px per mm, seam turned to the rear; brushed grain along the bar"
+  },
+  {
+   "name": "Worn brass and steel",
+   "scan": [
+    "Metal054A",
+    "Scratches002",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    118,
+    106,
+    82
+   ],
+   "roughness": [
+    0.25,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "key scratches",
+     "where": "fan round the keyway",
+     "how": "curved scratches 4 to 15 long"
+    },
+    {
+     "what": "polished high edges",
+     "where": "bolt nose and cylinder rim",
+     "how": "edge mask, roughness 0.25"
+    },
+    {
+     "what": "rust in the gap",
+     "where": "ring joint and bolt slot",
+     "how": "dark brown line 1 wide"
+    }
+   ],
+   "uv": "Small parts share a 256 mm square of sheet at 10 px per mm"
+  }
+ ],
+ "coverage": {
+  "back": [
+   "rear-plate",
+   "frame",
+   "crossbars"
+  ],
+  "underside": [
+   "frame"
+  ],
+  "materials and aging": [
+   "Rust-brown paint",
+   "Bare bar steel",
+   "Worn brass and steel"
+  ],
+  "labels and print": {
+   "absent": "the photographed doors carry no label; only scratched marks, listed under marks"
+  },
+  "seams and panel gaps": [
+   "lock-box",
+   "rear-plate"
+  ],
+  "vents and grilles": {
+   "absent": "an open barred door has no vents or grilles"
+  },
+  "hinges and latches": [
+   "lock-box",
+   "lock-cylinder",
+   "bolt-bar"
+  ],
+  "feet and casters": {
+   "absent": "the original leaf has neither feet nor casters, the casters in the Ohio photo are a later display stand"
+  },
+  "cables and strain relief": {
+   "absent": "purely mechanical door without wiring"
+  },
+  "welds": [
+   "frame",
+   "short-bars",
+   "long-bars"
+  ],
+  "screens and lights": {
+   "absent": "no lamp or screen on the door"
+  }
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "All bars with 12 sides, punched hole rings, real lock box, bolts, cylinder with keyway, rear plate and bolt"
+  },
+  {
+   "triangles": 1900,
+   "keeps": "Bars with 8 sides, hole rings and screws baked, lock box and cylinder still separate shapes"
+  },
+  {
+   "triangles": 620,
+   "keeps": "Bars with 5 sides, frame, crossbars and lock box as plain boxes, everything else baked"
+  },
+  {
+   "triangles": 208,
+   "keeps": "Same triangle count as the original: bars with 3 or 4 sides, slot and lock box outline kept"
+  }
+ ],
+ "steps": [
+  "Set the scene to millimeters, load the original mesh in clay beside the build and lock the origin at the floor under the middle of the leaf",
+  "Lay the frame: two uprights 62 x 31 x 2280 and top and bottom bars between them, 1.5 edge radius, then add 6 mm fillet welds inside the corners",
+  "Place the four crossbars at 333, 1025, 1225 and 1730 and model the ring of paint at each bar hole as an 8-sided torus slice 2 high",
+  "Add the round bars at the six centers, cut three of them at the food slot and one at the lock box, bow each by its own 0 to 1.5 mm",
+  "Build the lock box from 5 mm plates with the 0.8 seam, add cylinder with a 12 deep keyway, four washered hex bolts, two empty holes and the rear plate with six slotted screws",
+  "Cut the bolt slot in the outer upright and place the bolt end 14 proud",
+  "Unwrap every bar as a straight strip with the seam behind, pack paint, bare steel and lock parts in one 2048 sheet",
+  "Bake edge, cavity and height masks and paint the wear list in the order rust, chips, hand polish, scratches, grime",
+  "Make the lower detail levels from the same outline, compare silhouettes at 5 and 20 meters and reuse the finished door for Slide_door"
+ ],
+ "proof": [
+  "Front view beside original nx and the photographed jail door: bar spacing, open slot, lock box place",
+  "Rear three-quarter: blank plate with six slotted screws and crossbars flush behind it",
+  "Close-up of the lock plate beside g8-door-jail-door-lockbox: bolts, empty holes, keyway with depth, rust at the seam",
+  "Close-up of a crossbar with bar holes, paint rings and scratched tally marks",
+  "Low view of the bottom edge and floor gap with grime",
+  "Door in its place in the cell front with the header bar and next panel, showing the 2 and 5 mm gaps",
+  "All four detail levels side by side in clay"
+ ],
+ "reuse": [
+  "bar, crossbar and paint materials shared with cell-bars",
+  "tally mark scratches shared with cell-bars",
+  "finished door reused unchanged as riot-sliding-door"
+ ],
+ "decisions": [
+  {
+   "question": "Keep the thick 30 high crossbars of the game or thin real 10 mm flats?",
+   "chosen": "Keep 30 high as in the original",
+   "why": "The outline is what is recognised from across the cell block; thin flats would change the look of all 38 doors"
+  },
+  {
+   "question": "Red lock plate as photographed or rust brown as in the game?",
+   "chosen": "Rust brown as in the original",
+   "why": "The red comes from one repainted antique; the original door has one dark color for frame and lock box"
+  },
+  {
+   "question": "Add hinges or a slider arm?",
+   "chosen": "Neither, a plain leaf as in the original",
+   "why": "The original has no hinge and its copy is called Slide_door; the header bar of the cell front hides the track"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "open": [],
+ "current": {
+  "faults": [
+   "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
+  ],
+  "keep": "outline, proportions and colors of the original"
+ },
+ "photo_sources": {
+  "g8-door-jail-door-front": {
+   "object": "door",
+   "source": "https://www.1stdibs.com/furniture/wall-decorations/wall-mounted-sculptures/1920s-1930s-american-jail-door/id-f_3806632",
+   "license": "unstated, reference use only"
+  },
+  "g8-door-ohio-whole": {
+   "object": "door",
+   "source": "https://www.1stdibs.com/furniture/building-garden/architectural-elements/authentic-industrial-heavy-iron-jail-door-on-casters/id-f_27104772",
+   "license": "unstated, reference use only"
+  },
+  "g8-door-ohio-lock-rear": {
+   "object": "door",
+   "source": "https://www.1stdibs.com/furniture/building-garden/architectural-elements/authentic-industrial-heavy-iron-jail-door-on-casters/id-f_27104772",
+   "license": "unstated, reference use only"
+  },
+  "g8-door-jail-door-room": {
+   "object": "door",
+   "source": "https://www.1stdibs.com/furniture/wall-decorations/wall-mounted-sculptures/1920s-1930s-american-jail-door/id-f_3806632",
+   "license": "unstated, reference use only"
+  },
+  "g8-door-jail-door-lock-edge": {
+   "object": "door",
+   "source": "https://www.1stdibs.com/furniture/wall-decorations/wall-mounted-sculptures/1920s-1930s-american-jail-door/id-f_3806632",
+   "license": "unstated, reference use only"
+  },
+  "g8-door-ohio-hanger": {
+   "object": "door",
+   "source": "https://www.1stdibs.com/furniture/building-garden/architectural-elements/authentic-industrial-heavy-iron-jail-door-on-casters/id-f_27104772",
+   "license": "unstated, reference use only"
+  },
+  "g8-door-jail-door-bars": {
+   "object": "door",
+   "source": "https://www.1stdibs.com/furniture/wall-decorations/wall-mounted-sculptures/1920s-1930s-american-jail-door/id-f_3806632",
+   "license": "unstated, reference use only"
+  },
+  "g8-door-jail-door-crossbar": {
+   "object": "door",
+   "source": "https://www.1stdibs.com/furniture/wall-decorations/wall-mounted-sculptures/1920s-1930s-american-jail-door/id-f_3806632",
+   "license": "unstated, reference use only"
+  },
+  "g8-door-jail-door-lockbox": {
+   "object": "door",
+   "source": "https://www.1stdibs.com/furniture/wall-decorations/wall-mounted-sculptures/1920s-1930s-american-jail-door/id-f_3806632",
+   "license": "unstated, reference use only"
+  },
+  "g8-door-ohio-lock-plate": {
+   "object": "door",
+   "source": "https://www.1stdibs.com/furniture/building-garden/architectural-elements/authentic-industrial-heavy-iron-jail-door-on-casters/id-f_27104772",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,772 @@
+{
+ "object": "Wide steel stair kit: flights, landings, rails and a wood-tread version",
+ "slug": "steel-stairs",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   6835,
+   5205,
+   9779
+  ],
+  "features": [
+   "very wide flights, 2482 to 2657 across, with a deep flat side beam on each side",
+   "treads 335 apart and 200 up, straight through, dark blue-grey steel",
+   "thin round hand rail on slim posts, its lower end bent back in a hook",
+   "one flight has old plank treads, some split across the middle",
+   "large triangular plates below the foot of flight 443"
+  ],
+  "places": [
+   "sr2_intsrmisprison: 417 PI_VKP_Stairs14, 443 Stairs12, 524 Stairs19 with four flights, 1407 Stairs18 with planks, landings 547 and 548"
+  ],
+  "frame": "x up the flight, y across, z up; origin at the front edge of the first tread, middle of the width"
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, only the game meshes",
+   "treads and landings are thin sheets without brackets, rails float beside the beams"
+  ],
+  "keep": [
+   "step size 200 by 335, widths, beam depth, rail line and hook ends, plank flight"
+  ]
+ },
+ "counterpart": {
+  "variant": "US prison and plant stair in riveted steel, 14 in side beams, folded plate treads on angle brackets, 1-1/4 in pipe rails, 1930s; planks on angles for the old flight",
+  "why": "The photographed prison wing stair and boiler house stair have the same straight side beams, tread brackets, pipe rails and landings. The game width is about twice the real one, so a hidden middle beam is added to carry the treads.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Prison_cell_blocks (prison wing stair and galleries)",
+   "https://commons.wikimedia.org/wiki/Category:Metal_stairs (plate and grating stairs, view from below)",
+   "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.25 (US stair rules for size comparison)"
+  ],
+  "year": "1930s",
+  "period": {
+   "introduced": "before 1940",
+   "source": "https://commons.wikimedia.org/wiki/Category:Prison_cell_blocks (photographed stairs and galleries of historic prisons)",
+   "note": "Riveted plate treads on angle brackets with pipe rails, as in the prison wings of the 1930s that are photographed in the sources. A dated drawing of exactly this stair was not found."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "step height",
+   "mm": 200.5,
+   "from": "original meshes 443 and 1407, tread levels 2616, 2816, 3017 and so on"
+  },
+  {
+   "what": "step height of the three upper flights in 524",
+   "mm": 147,
+   "from": "original mesh 524, tread levels 4990 to 10500"
+  },
+  {
+   "what": "step depth, going",
+   "mm": 335,
+   "from": "original mesh 443"
+  },
+  {
+   "what": "flight widths",
+   "mm": [
+    2482,
+    2633,
+    2657
+   ],
+   "from": "original meshes 524, 417 and 443"
+  },
+  {
+   "what": "side beam depth and width",
+   "mm": [
+    360,
+    129
+   ],
+   "from": "original mesh 417; 280 on the upper flights of 524, 214 by 142 on 1407"
+  },
+  {
+   "what": "rail post",
+   "mm": [
+    31,
+    24,
+    913
+   ],
+   "from": "original meshes 417 and 524"
+  },
+  {
+   "what": "hand rail pipe",
+   "mm": 42,
+   "from": "1-1/4 in pipe"
+  },
+  {
+   "what": "tread plate",
+   "mm": [
+    6,
+    325,
+    38
+   ],
+   "from": "1/4 in checker plate with 38 folded nose"
+  },
+  {
+   "what": "plank",
+   "mm": [
+    45,
+    280,
+    2824
+   ],
+   "from": "original 1407: 35 high, two boards of 280 and 53 per step"
+  },
+  {
+   "what": "landing",
+   "mm": [
+    6465,
+    3073,
+    174
+   ],
+   "from": "original mesh 547"
+  },
+  {
+   "what": "beam plate",
+   "mm": 10,
+   "from": "web of a 14 in channel"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-st-prison",
+   "g10-st-boiler"
+  ],
+  "back": [
+   "g10-st-side",
+   "g10-st-under"
+  ],
+  "side": [
+   "g10-st-open",
+   "g10-st-side",
+   "g10-st-block"
+  ],
+  "top": [
+   "g10-st-down",
+   "g10-gr-landing",
+   "g10-st-rails"
+  ],
+  "underside": [
+   "g10-st-under"
+  ]
+ },
+ "parts": [
+  {
+   "id": "S1-side-beam",
+   "shape": "Rolled channel 360 deep, 89 flanges turned outward, 10 web; cut level at the floor and upright at the landing. Lower versions 280 and 214 deep.",
+   "size_mm": [
+    7743,
+    129,
+    360
+   ],
+   "joins": "foot plate on the floor, two angle clips and bolts at the landing",
+   "photos": [
+    "g10-st-boiler",
+    "g10-st-side",
+    "g10-st-rust"
+   ],
+   "material": "Blue-grey stair paint",
+   "details": [
+    "flange radius",
+    "bolt groups at every tread",
+    "paint runs",
+    "rust on the lower flange"
+   ]
+  },
+  {
+   "id": "S2-plate-tread",
+   "shape": "One checker plate 325 deep, 6 thick, front folded down 38 and back up 38, width value 2300 to 2480.",
+   "size_mm": [
+    325,
+    2480,
+    82
+   ],
+   "joins": "sits on angle brackets S3, four bolts each side",
+   "photos": [
+    "g10-st-open",
+    "g10-st-down",
+    "g10-gr-plate"
+   ],
+   "material": "Worn tread steel",
+   "details": [
+    "raised lozenges 28 by 11 by 1.5",
+    "bare worn path 600 wide on each side",
+    "nose polished",
+    "135 open below"
+   ],
+   "count": 21
+  },
+  {
+   "id": "S3-tread-bracket",
+   "shape": "Angle 50 by 50 by 6, 270 long, bolted level on the beam web below each tread end.",
+   "size_mm": [
+    270,
+    50,
+    50
+   ],
+   "joins": "two bolts to the web, two to the tread",
+   "photos": [
+    "g10-st-under",
+    "g10-st-rust"
+   ],
+   "material": "Blue-grey stair paint",
+   "details": [
+    "visible from below",
+    "dirt in the corner",
+    "rust ring at bolts"
+   ],
+   "count": 42
+  },
+  {
+   "id": "S4-middle-beam",
+   "shape": "Flat bar beam 150 deep and 12 thick under the middle of the treads with a small angle at each step.",
+   "size_mm": [
+    7500,
+    60,
+    150
+   ],
+   "joins": "welded to a cross plate at foot and landing",
+   "photos": [
+    "g10-st-under"
+   ],
+   "material": "Blue-grey stair paint",
+   "details": [
+    "seen from below only",
+    "weld lumps",
+    "cobweb dirt"
+   ]
+  },
+  {
+   "id": "S5-foot-plate",
+   "shape": "Plate 220 by 180 by 12 with two anchor bolts below each side beam, plus the triangular side plate of flight 443, 10 thick with bent edge.",
+   "size_mm": [
+    220,
+    180,
+    12
+   ],
+   "joins": "welded to the beam, bolted to the concrete",
+   "photos": [
+    "g10-st-side",
+    "g10-st-under"
+   ],
+   "material": "Blue-grey stair paint",
+   "details": [
+    "grout bed 15",
+    "rust edge",
+    "triangle plate follows original outline"
+   ]
+  },
+  {
+   "id": "S6-hand-rail",
+   "shape": "Pipe 42 across along the flight 900 above the nose line, lower end bent back in a round hook of 110 radius, upper end turned level for 300.",
+   "size_mm": [
+    8478,
+    300,
+    1740
+   ],
+   "joins": "welded on post heads; hook end returns to the last post",
+   "photos": [
+    "g10-st-boiler",
+    "g10-st-rails",
+    "g10-gr-landing"
+   ],
+   "material": "Hand-worn rail paint",
+   "details": [
+    "ground welds",
+    "paint worn to steel on top",
+    "middle rail of 27 pipe at 450"
+   ]
+  },
+  {
+   "id": "S7-post",
+   "shape": "Flat bar post 31 by 24, 913 high, with a bolted shoe 120 by 60 by 8 on the beam top flange; every 1175.",
+   "size_mm": [
+    120,
+    60,
+    913
+   ],
+   "joins": "two bolts in the beam, weld at the rail",
+   "photos": [
+    "g10-st-rails",
+    "g10-gr-landing",
+    "g10-st-rust"
+   ],
+   "material": "Blue-grey stair paint",
+   "details": [
+    "shoe bolts",
+    "bent slightly on one",
+    "chips at knee height"
+   ],
+   "count": 7
+  },
+  {
+   "id": "S8-landing",
+   "shape": "Checker plate deck 6465 by 3073 on a frame of 174 channels with cross beams every 900, toe plate 100 high at open edges.",
+   "size_mm": [
+    6465,
+    3073,
+    174
+   ],
+   "joins": "flights hang on its edge beams; wall brackets on two sides",
+   "photos": [
+    "g10-gr-landing",
+    "g10-st-rails",
+    "g10-st-block"
+   ],
+   "material": "Worn tread steel",
+   "details": [
+    "plate joints with 3 gap and bolt rows",
+    "underside with cross beams",
+    "toe plate chips"
+   ]
+  },
+  {
+   "id": "S9-plank-tread",
+   "shape": "Pine plank 280 by 45 and front strip 53 by 45 with 4 gap, laid on the brackets; on five steps the plank is two pieces met on a middle bracket.",
+   "size_mm": [
+    337,
+    2824,
+    45
+   ],
+   "joins": "coach bolts from above into angle S3",
+   "photos": [
+    "g10-st-down",
+    "g10-st-open"
+   ],
+   "material": "Old stair plank",
+   "details": [
+    "worn hollow of 6 in the walking line",
+    "split 400 long",
+    "round bolt heads",
+    "dark edges"
+   ],
+   "count": 18
+  },
+  {
+   "id": "S10-edge-clip",
+   "shape": "Angle clip 100 by 100 by 10, 240 high that joins beam and landing, with eight bolts.",
+   "size_mm": [
+    100,
+    100,
+    240
+   ],
+   "joins": "between S1 and S8",
+   "photos": [
+    "g10-st-boiler",
+    "g10-st-prison"
+   ],
+   "material": "Blue-grey stair paint",
+   "details": [
+    "mixed old rivets and newer bolts",
+    "rust stripe below"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "beam-bolts",
+   "type": "hex bolt 5/8 in with nut and washer",
+   "head": "23.8 across flats, washer 34",
+   "drive": "hex",
+   "finish": "painted, some rusty",
+   "size_mm": [
+    24,
+    27,
+    40
+   ],
+   "count": 96,
+   "where": "pairs at each tread bracket on the outside of the beams",
+   "photos": [
+    "g10-st-rust",
+    "g10-st-side"
+   ]
+  },
+  {
+   "id": "clip-rivets",
+   "type": "button head rivet 3/4 in",
+   "head": "32 across, 14 high",
+   "drive": "none",
+   "finish": "painted",
+   "size_mm": [
+    32,
+    32,
+    14
+   ],
+   "count": 24,
+   "where": "edge clips and landing frame",
+   "photos": [
+    "g10-st-block"
+   ]
+  },
+  {
+   "id": "plank-bolts",
+   "type": "coach bolt 1/2 in",
+   "head": "30 across, 7 high dome",
+   "drive": "none",
+   "finish": "rusty",
+   "size_mm": [
+    30,
+    30,
+    60
+   ],
+   "count": 72,
+   "where": "four per plank",
+   "photos": [
+    "g10-st-down"
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "Blue-grey stair paint",
+   "scan": [
+    "PaintedMetal009",
+    "PaintedMetal012",
+    "Rust004",
+    "Metal009"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.17,
+    0.21,
+    0.25
+   ],
+   "roughness": [
+    0.4,
+    0.72
+   ],
+   "wear": [
+    {
+     "what": "chips",
+     "where": "beam edges and shoes",
+     "how": "older red-brown primer rim with bare center"
+    },
+    {
+     "what": "rust run",
+     "where": "below bolts and clips",
+     "how": "short brown streaks"
+    },
+    {
+     "what": "shoe scuffs",
+     "where": "beam web beside treads",
+     "how": "black arcs"
+    },
+    {
+     "what": "dust",
+     "where": "flange tops and brackets",
+     "how": "thick grey line"
+    }
+   ],
+   "uv": "1 px per mm on tiling beam strips, 2 px per mm on shoes and clips",
+   "scan_use": "paint grain only faint, colour from the original"
+  },
+  {
+   "name": "Worn tread steel",
+   "scan": [
+    "DiamondPlate006A",
+    "DiamondPlate008A",
+    "Metal009",
+    "Rust002",
+    "SurfaceImperfections014"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.34,
+    0.35,
+    0.36
+   ],
+   "roughness": [
+    0.3,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "polish",
+     "where": "two walking lines",
+     "how": "lozenge tops bright and lower"
+    },
+    {
+     "what": "dirt",
+     "where": "between lozenges and at back edge",
+     "how": "dark packed film"
+    },
+    {
+     "what": "rust",
+     "where": "unused sides and joints",
+     "how": "brown bloom"
+    },
+    {
+     "what": "paint remains",
+     "where": "back corners",
+     "how": "blue-grey patches"
+    }
+   ],
+   "uv": "1.5 px per mm, pattern size set by the scan so lozenges are 28 long",
+   "scan_use": "height from DiamondPlate006A, checked against photo gr-plate"
+  },
+  {
+   "name": "Hand-worn rail paint",
+   "scan": [
+    "PaintedMetal014",
+    "Metal009",
+    "Scratches003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.2,
+    0.23,
+    0.26
+   ],
+   "roughness": [
+    0.25,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "hand wear",
+     "where": "top of the rail near both ends",
+     "how": "smooth bare steel band with soft edge"
+    },
+    {
+     "what": "chips",
+     "where": "hook and welds",
+     "how": "small spots"
+    },
+    {
+     "what": "grime",
+     "where": "underside",
+     "how": "dark greasy film"
+    }
+   ],
+   "uv": "2 px per mm along the pipe",
+   "scan_use": "almost no grain"
+  },
+  {
+   "name": "Old stair plank",
+   "scan": [
+    "WoodFloor040",
+    "PaintedWood005",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.31,
+    0.24,
+    0.17
+   ],
+   "roughness": [
+    0.5,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "walk wear",
+     "where": "two hollow lines",
+     "how": "pale fibres"
+    },
+    {
+     "what": "oil stain",
+     "where": "middle",
+     "how": "dark soft patches"
+    },
+    {
+     "what": "splinters",
+     "where": "front edge",
+     "how": "pale missing chips"
+    },
+    {
+     "what": "rust ring",
+     "where": "bolts",
+     "how": "black-brown halo"
+    }
+   ],
+   "uv": "1.5 px per mm, grain across the stair, each plank from another place",
+   "scan_use": "grain visible, nap low"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Blue-grey stair paint",
+   "Worn tread steel",
+   "Hand-worn rail paint",
+   "Old stair plank"
+  ],
+  "labels and print": {
+   "absent": "the original stairs carry no sign and none is added"
+  },
+  "seams and panel gaps": [
+   "S1-side-beam",
+   "S8-landing"
+  ],
+  "vents and grilles": {
+   "absent": "open steelwork without any vent"
+  },
+  "hinges and latches": {
+   "absent": "no opening part on the stairs"
+  },
+  "feet and casters": [
+   "S5-foot-plate"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable runs on the stairs"
+  },
+  "welds": [
+   "S6-hand-rail",
+   "S7-post"
+  ],
+  "screens and lights": {
+   "absent": "nothing on the stairs lights up"
+  },
+  "back": [
+   "S1-side-beam",
+   "S5-foot-plate"
+  ],
+  "underside": [
+   "S3-tread-bracket",
+   "S4-middle-beam",
+   "S8-landing"
+  ]
+ },
+ "kit_table": {
+  "pieces": {
+   "S1": "side beam",
+   "S2": "plate tread",
+   "S3": "bracket",
+   "S4": "middle beam",
+   "S5": "foot",
+   "S6": "hand rail",
+   "S7": "post",
+   "S8": "landing",
+   "S9": "plank tread",
+   "S10": "edge clip"
+  },
+  "originals": {
+   "417": "19 steps, 2 S1 of 7743 by 360, S2, 1 S6 with 7 S7 on one side; stored upside down in the mesh but turned upright where it is placed",
+   "443": "21 steps, 2 S1 of 8478, triangle foot plates, 1 S6 on the wall side",
+   "524": "four flights of 13 steps, the lowest with 200 rise, the three upper ones with a low rise of 147, beams 364 below and 280 above, 6 rails, 23 posts of 864 to 944, one level rail of 3869",
+   "1407": "18 steps, S9 planks, beams 7271 by 214 by 142, no rail",
+   "547 548": "1 S8 each",
+   "696 697": "belong to the lights, see plan hanging-shade-lamp"
+  }
+ },
+ "lods": [
+  {
+   "triangles": 9800,
+   "keeps": "flight 443: channel beams, folded treads, brackets, bolts as domes, 12-sided rail; landing 2400"
+  },
+  {
+   "triangles": 3600,
+   "keeps": "no brackets bolts, 8-sided rail, folded nose kept"
+  },
+  {
+   "triangles": 1100,
+   "keeps": "treads as bent sheets, box beams, 5-sided rail"
+  },
+  {
+   "triangles": 260,
+   "keeps": "slope with step texture kept as real big steps, flat rails"
+  }
+ ],
+ "steps": [
+  "Lay a step grid of 335 by 200.5 (147 high in the upper flights of 524) for each flight from the original tread levels.",
+  "Build beams S1 with real channel section and cut both ends on the grid.",
+  "Make one tread, bracket and bolt set, repeat along the grid; fit the hidden middle beam.",
+  "Build foot plates, triangle plates and edge clips and check them against flight 443.",
+  "Draw the rail line 900 above the noses, bend hook and level end, set posts at original places.",
+  "Build the landing with frame, cross beams, plates and toe plate.",
+  "Make planks for 1407 with three wear shapes and five split steps.",
+  "Join 524 from four flights and both landings at world places, check no gap over 3.",
+  "Unwrap to tiling strips and one sheet for small parts, paint wear along the walking lines, bake.",
+  "Reduce to four levels, test from below and from the top landing."
+ ],
+ "proof": [
+  "Flight 443 whole beside the original",
+  "From below with brackets and middle beam",
+  "Tread nose and walking line at 200",
+  "Rail hook and post shoe",
+  "Plank flight 1407",
+  "Four flights 524 with landings",
+  "Upright check of 417 in the world"
+ ],
+ "reuse": [
+  "floor-grating shares the checker plate material and post shoes",
+  "pipe rails of 11-yard use the same pipe section"
+ ],
+ "decisions": [
+  {
+   "question": "Add a rail on the second side of flights 417 and 443?",
+   "chosen": "Keep it on one side",
+   "why": "The other side stands against a wall in the game and the original has one rail."
+  },
+  {
+   "question": "Plate or grating treads?",
+   "chosen": "Closed checker plate",
+   "why": "The original top view shows closed sheets with a plate pattern, and closed treads cost fewer triangles."
+  },
+  {
+   "question": "Is a middle beam needed?",
+   "chosen": "Added below, not visible from above",
+   "why": "A 2650 wide plate without support would look too weak from the hall floor."
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g10-st-prison": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Prison_(4692413655).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-boiler": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Chaudi%C3%A8re_COMPTE.R.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-side": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_71.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-under": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_72.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-open": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(07).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-block": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Prison_cell_block.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-down": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(08).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-landing": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Laufgitter_Treppe_und_Laufgitter-Gang_P4420737-HDR.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-rails": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Dreigeschossiger_Zellentrakt.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-rust": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:2016-05-01_15-00-52_JST_0232.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-plate": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

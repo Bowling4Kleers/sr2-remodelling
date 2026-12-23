@@ -1,0 +1,452 @@
+{
+ "object": "Beaker C",
+ "slug": "beaker-c",
+ "file": "InfirmaryKit/game/LOD0/beakerDrugC01.glb",
+ "simple": true,
+ "original": {
+  "size_mm": [
+   174,
+   164,
+   160
+  ],
+  "features": [
+   "Closed grey metal body, not see-through.",
+   "Eight-sided cup, narrowest at 78 mm height, widest at the rim.",
+   "Pressed spout 67 mm wide that sticks out 19 mm.",
+   "Chamfered foot, dark lower third with brown reflections."
+  ],
+  "places": [
+   "On the lab island beside the glass beaker."
+  ]
+ },
+ "current": {
+  "faults": [
+   "Turned into a teal glass beaker, metal look lost.",
+   "Spout too small.",
+   "No seam, roll or scale."
+  ],
+  "keep": "Outer size and spout direction."
+ },
+ "counterpart": {
+  "variant": "Sampling Systems A866-2000 beaker with spout, 2000 ml, drawn stainless steel 316L",
+  "why": "It is a plain steel beaker with a large pressed spout, a turned-over rim and scale lines inside, just what the grey original shows. Real size 153 mm wide and 171 mm high, only 11 mm taller than the original.",
+  "sources": [
+   "https://sampling.com/316-stainless-beakers-with-spouts.html",
+   "https://sampling.com/download/specification_sheets/A866-2000_spec_sheet.pdf",
+   "https://web.archive.org/web/20040626050121/http://www.polarware.com:80/PolarwareInternet.nsf/Files/2000B_Beaker/$FILE/2000B_thumbnail.jpg?OpenElement"
+  ],
+  "period": {
+   "introduced": "by 2004",
+   "source": "Polar Ware picture of the 2000 ml stainless beaker, stored 26 June 2004: https://web.archive.org/web/20040626050121/http://www.polarware.com:80/PolarwareInternet.nsf/Files/2000B_Beaker/$FILE/2000B_thumbnail.jpg?OpenElement",
+   "note": "Same drawn steel beaker with turned rim and spout. The Sampling Systems A866-2000 used for the scale lines has no dated page."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Foot and lower body diameter",
+   "mm": [
+    135,
+    154
+   ],
+   "from": "mesh 716: at the table and at 10 mm height"
+  },
+  {
+   "what": "Waist diameter",
+   "mm": 150,
+   "from": "mesh 716 at 78 mm, inward bow kept to 2 mm"
+  },
+  {
+   "what": "Rim diameter",
+   "mm": 164,
+   "from": "mesh 716"
+  },
+  {
+   "what": "Height",
+   "mm": 160,
+   "from": "mesh 716"
+  },
+  {
+   "what": "Spout reach, width, depth",
+   "mm": [
+    19,
+    67,
+    25
+   ],
+   "from": "mesh 716: from 155 to 174 mm, starts 121 mm high"
+  },
+  {
+   "what": "Sheet",
+   "mm": 1.0,
+   "from": "estimate: 800 g over the listed surface gives about 1 mm"
+  },
+  {
+   "what": "Rim roll",
+   "mm": 4,
+   "from": "photo proportion"
+  },
+  {
+   "what": "Lines for 1000, 1500, 2000 ml",
+   "mm": [
+    58.6,
+    87.1,
+    114.8
+   ],
+   "from": "computed from the inner profile; same three marks as the specification sheet"
+  }
+ ],
+ "views": {
+  "front": [
+   "g3-beaker-polar"
+  ],
+  "side": [
+   "g3-steel-spout"
+  ],
+  "top": [
+   "g3-beaker-polar"
+  ],
+  "back": [
+   "g3-beaker-polar"
+  ],
+  "underside": [
+   "g3-steel-spec"
+  ]
+ },
+ "parts": [
+  {
+   "id": "cup",
+   "shape": "Deep-drawn round cup of 1 mm sheet, 154 mm wide at the foot, 150 at the middle, opening to 160 below the rim; lower radius 10 mm.",
+   "size_mm": [
+    154,
+    154,
+    156
+   ],
+   "joins": "Stands on a 126 mm ring",
+   "photos": [
+    "g3-beaker-polar"
+   ],
+   "material": "Brushed steel",
+   "details": [
+    "Dent 18 mm wide, 1.5 mm deep at the lower left",
+    "Fine turning lines around the body"
+   ]
+  },
+  {
+   "id": "rim",
+   "shape": "Edge rolled outward to a 4 mm bead that runs into the spout sides and thins out there.",
+   "size_mm": [
+    164,
+    164,
+    4
+   ],
+   "joins": "Folded from the same sheet",
+   "photos": [
+    "g3-steel-spout"
+   ],
+   "material": "Brushed steel",
+   "details": [
+    "Bead flattened for 15 mm",
+    "Dark gap 0.3 mm under the roll"
+   ]
+  },
+  {
+   "id": "spout",
+   "shape": "Pressed V-spout 67 mm wide at the rim, 19 mm long, starting 39 mm below the rim, folded edge 1.5 mm, soft creases at both sides.",
+   "size_mm": [
+    19,
+    67,
+    39
+   ],
+   "joins": "Pressed from the cup wall",
+   "photos": [
+    "g3-steel-spout"
+   ],
+   "material": "Brushed steel",
+   "details": [
+    "Tip bent 1 mm down",
+    "Brown dried run inside"
+   ]
+  },
+  {
+   "id": "scale",
+   "shape": "Three pressed lines inside, 22 mm long and 0.3 mm deep, with numbers in 5 mm height; seen from above.",
+   "size_mm": [
+    40,
+    1,
+    62
+   ],
+   "joins": "Pressed in the wall opposite the spout",
+   "photos": [
+    "g3-steel-spout"
+   ],
+   "material": "Brushed steel",
+   "details": [
+    "1000, 1500, 2000",
+    "Dirt sits in the grooves"
+   ]
+  },
+  {
+   "id": "film",
+   "shape": "Dry inside with a thin brown film on the floor and three dried drops at the wall.",
+   "size_mm": [
+    130,
+    130,
+    0.2
+   ],
+   "joins": "Painted on the steel",
+   "photos": [
+    "g3-steel-spout"
+   ],
+   "material": "Brown film",
+   "details": [
+    "Ring at 12 mm height"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "scale",
+   "source": "scale lines inside the steel spout beaker; heights computed",
+   "size_mm": [
+    14,
+    62
+   ],
+   "place": "inside, opposite the spout",
+   "sits": "pressed 0.3 mm",
+   "text": "1000 1500 2000 ml",
+   "only_here": false
+  },
+  {
+   "id": "stamp",
+   "source": "usual steel mark, brand rule",
+   "size_mm": [
+    42,
+    12
+   ],
+   "place": "middle of the underside",
+   "sits": "stamped 0.2 mm",
+   "text": "ULTOR 18-8 STAINLESS 2000 ML",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Brushed steel",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    150,
+    149,
+    143
+   ],
+   "roughness": [
+    0.22,
+    0.45
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "inside floor and wall",
+     "how": "crossing arcs"
+    },
+    {
+     "what": "dull band",
+     "where": "lower third",
+     "how": "roughness 0.45"
+    },
+    {
+     "what": "blue-brown heat tint",
+     "where": "foot",
+     "how": "soft 25 mm rim"
+    },
+    {
+     "what": "fingerprints",
+     "where": "below the spout",
+     "how": "smears"
+    }
+   ],
+   "uv": "2048 x 1024 px unrolled, 4 px per mm, turning lines level; floor as a round piece"
+  },
+  {
+   "name": "Brown film",
+   "scan": [
+    "SurfaceImperfections010",
+    "SurfaceImperfections011"
+   ],
+   "finish": "textured",
+   "rgb": [
+    84,
+    56,
+    36
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "ring",
+     "where": "at 12 mm",
+     "how": "dark edge"
+    },
+    {
+     "what": "drops",
+     "where": "wall",
+     "how": "thin rims"
+    },
+    {
+     "what": "wiped arc",
+     "where": "floor",
+     "how": "clean streak"
+    }
+   ],
+   "uv": "512 sheet on the floor, 4 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Brushed steel"
+  ],
+  "labels and print": [
+   "scale"
+  ],
+  "seams and panel gaps": [
+   "rim",
+   "spout"
+  ],
+  "vents and grilles": {
+   "absent": "open cup"
+  },
+  "hinges and latches": {
+   "absent": "nothing moves"
+  },
+  "feet and casters": [
+   "cup"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "drawn from one sheet, no weld"
+  },
+  "screens and lights": {
+   "absent": "no light"
+  },
+  "back": [
+   "cup"
+  ],
+  "underside": [
+   "cup"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2400,
+   "keeps": "round cup with inner face, rolled rim, spout with creases"
+  },
+  {
+   "triangles": 780,
+   "keeps": "cup of 24 sides with rim and spout"
+  },
+  {
+   "triangles": 240,
+   "keeps": "cup of 12 sides with spout"
+  },
+  {
+   "triangles": 76,
+   "keeps": "cup of 8 sides"
+  }
+ ],
+ "steps": [
+  "Turn the cup profile with 1 mm wall and rolled rim.",
+  "Pull and crease the spout to the measured 19 x 67 x 39 mm.",
+  "Press scale lines into the inner wall at the computed heights.",
+  "Add the dent, flattened bead and raised floor.",
+  "Paint turning lines, scratches, heat tint and film.",
+  "Compare its reflections in the lab light, then bake simpler versions."
+ ],
+ "proof": [
+  "Same view as Kit_21.png",
+  "Spout close-up like g3-steel-spout",
+  "From above into the cup with the scale",
+  "Lower third with dent and tint",
+  "Underside with stamp"
+ ],
+ "decisions": [
+  {
+   "question": "Glass or metal?",
+   "chosen": "Stainless steel",
+   "why": "The original has a closed metal picture on it, not the glass one of its neighbors."
+  },
+  {
+   "question": "Keep the inward waist?",
+   "chosen": "Yes, softened to 2 mm",
+   "why": "It belongs to the original outline, yet eight sharp corners become round."
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "reuse": [],
+ "open": [],
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "outline",
+   "original": "Eight straight sides with a hard waist",
+   "real": "Drawn steel cup, round with straight smooth walls",
+   "photos": [
+    "g3-beaker-polar"
+   ],
+   "build": "Truly round cup of 40 sides near with a waist of only 2"
+  },
+  {
+   "feature": "spout",
+   "original": "A square notch pulled out",
+   "real": "Pressed V spout with soft creases",
+   "photos": [
+    "g3-steel-spout"
+   ],
+   "build": "Spout pressed out of the round rim with soft creases"
+  },
+  {
+   "feature": "rim edge",
+   "original": "A thin cut edge",
+   "real": "Edge rolled outward to a bead",
+   "photos": [
+    "g3-steel-spout",
+    "g3-beaker-polar"
+   ],
+   "build": "Rolled 4 bead running into the spout"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake is really round with the right proportions",
+   "kept": "The round form stays, now as steel and not as glass"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary lab islands",
+   "bamboo mission hospital and warehouse where the drug kitchen set stands"
+  ]
+ },
+ "photo_sources": {
+  "g3-steel-spout": {
+   "object": "beaker c",
+   "source": "https://sampling.com/316-stainless-beakers-with-spouts.html",
+   "license": "unstated, reference use only"
+  },
+  "g3-steel-spec": {
+   "object": "beaker c",
+   "source": "https://sampling.com/download/specification_sheets/A866-2000_spec_sheet.pdf#page=1",
+   "license": "unstated, reference use only"
+  }
+ }
+}

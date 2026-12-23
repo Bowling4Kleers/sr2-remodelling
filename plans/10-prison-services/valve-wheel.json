@@ -1,0 +1,435 @@
+{
+ "object": "Cast valve hand wheel with stem",
+ "slug": "valve-wheel",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   333,
+   333,
+   177
+  ],
+  "features": [
+   "rusty round rim 333 across and 28 thick",
+   "one straight bar across the middle, so only two spokes",
+   "thick square stem hub 52 across and 177 long standing out behind the rim"
+  ],
+  "places": [
+   "sr2_intsrmisprison 594 at 1634.9, 42.6, -1036.8 and 1148 at 1633.0, 33.8, -1036.5, on the pipe runs near the north wall"
+  ],
+  "frame": "wheel plane x and y, stem along z, z 0 at the pipe"
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, only the 120 triangle game mesh",
+   "rim is a ring of prisms, stem is a plain block"
+  ],
+  "keep": [
+   "outside size, two-spoke bar, long stem"
+  ]
+ },
+ "counterpart": {
+  "variant": "US cast iron hand wheel for a 6 in gate valve, about 13 in, square bore on a bronze stem, 1930s to 1950s",
+  "why": "A 333 wheel is the 13 in class used on pipes of the size next to it. The photographed old wheels have the same round-topped rim, thick hub and nut on the stem.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Handwheels (photographed cast wheels)",
+   "https://www.mcmaster.com/products/rod-hangers (hex nut sizes)"
+  ],
+  "year": "1930s",
+  "period": {
+   "introduced": "by 1915",
+   "source": "https://patents.google.com/patent/US1149057/en (US patent 1149057, Gate-valve, granted 1915-08-03)",
+   "note": "The gate valve patent of 1915 shows the spoked cast hand wheel on a rising stem with gland and bonnet."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "wheel diameter",
+   "mm": 333,
+   "from": "original mesh"
+  },
+  {
+   "what": "rim section",
+   "mm": [
+    28,
+    24
+   ],
+   "from": "original 28; oval section as in g10-vw-edge"
+  },
+  {
+   "what": "spoke bar at hub and at rim",
+   "mm": [
+    34,
+    24
+   ],
+   "from": "original bar 25, widened toward the hub as cast spokes are"
+  },
+  {
+   "what": "hub diameter and height",
+   "mm": [
+    58,
+    46
+   ],
+   "from": "proportion of g10-vw-rusty"
+  },
+  {
+   "what": "total length with stem",
+   "mm": 177,
+   "from": "original mesh"
+  },
+  {
+   "what": "stem diameter and square end",
+   "mm": [
+    25.4,
+    19
+   ],
+   "from": "1 in stem with 3/4 in square, proportion of g10-vw-old"
+  },
+  {
+   "what": "stem nut across flats",
+   "mm": 28.6,
+   "from": "3/4 in hex nut, 1-1/8 in"
+  }
+ ],
+ "simple": true,
+ "views": {
+  "front": [
+   "g10-vw-rusty",
+   "g10-vw-wall"
+  ],
+  "back": [
+   "g10-vw-hub"
+  ],
+  "side": [
+   "g10-vw-gate",
+   "g10-vw-edge"
+  ],
+  "top": [
+   "g10-vw-edge"
+  ],
+  "underside": [
+   "g10-vw-old"
+  ]
+ },
+ "parts": [
+  {
+   "id": "wheel",
+   "shape": "One casting: oval rim 28 by 24, two opposite spokes with a raised rib on the back, blending into a round hub with 9 radius fillets. The rim is flatter on the pipe side. The hub has a tapered square bore.",
+   "size_mm": [
+    333,
+    333,
+    46
+   ],
+   "joins": "square bore sits on the stem end, held by the nut",
+   "photos": [
+    "g10-vw-rusty",
+    "g10-vw-pile",
+    "g10-vw-hub"
+   ],
+   "material": "Rusted cast iron",
+   "details": [
+    "parting line around the rim ground down",
+    "grip side worn smoother",
+    "small casting pit on one spoke",
+    "chipped edge 12 long"
+   ]
+  },
+  {
+   "id": "stem",
+   "shape": "Round stem 25.4 with a coarse square thread 5 pitch over 60, a 19 square end and a short plain neck.",
+   "size_mm": [
+    25.4,
+    25.4,
+    140
+   ],
+   "joins": "enters the packing gland, carries the wheel",
+   "photos": [
+    "g10-vw-gate",
+    "g10-vw-old"
+   ],
+   "material": "Dull bronze",
+   "details": [
+    "dry grease in the thread",
+    "bright wear at the gland",
+    "end turned to a dome"
+   ]
+  },
+  {
+   "id": "gland-and-bonnet",
+   "shape": "Hex packing nut 60 across flats and 26 high on a short bonnet collar 78 across and 34 high that closes the gap to the pipe body.",
+   "size_mm": [
+    78,
+    78,
+    60
+   ],
+   "joins": "seated on the pipe tee at z 0",
+   "photos": [
+    "g10-vw-old",
+    "g10-vw-gate"
+   ],
+   "material": "Rusted cast iron",
+   "details": [
+    "rounded hex corners",
+    "rust ring",
+    "old paint in the thread groove"
+   ]
+  },
+  {
+   "id": "stem-nut",
+   "shape": "Hex nut 28.6 across flats with a round washer 38 across on the wheel face.",
+   "size_mm": [
+    38,
+    38,
+    20
+   ],
+   "joins": "clamps the wheel on the square",
+   "photos": [
+    "g10-vw-rusty",
+    "g10-vw-old",
+    "g10-vw-wall"
+   ],
+   "material": "Dull bronze",
+   "details": [
+    "one flat chewed",
+    "washer slightly cupped"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "wheel-nut",
+   "type": "hex nut 3/4 in with washer",
+   "head": "28.6 across flats, 15 high",
+   "drive": "hex",
+   "finish": "dull bronze",
+   "size_mm": [
+    28.6,
+    33,
+    15
+   ],
+   "count": 1,
+   "where": "center of the wheel face",
+   "photos": [
+    "g10-vw-old",
+    "g10-vw-gate"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "wheel with nut and stem",
+   "travel": "turns round z, eight turns, rises 5 a turn",
+   "gap_mm": "9 between hub back and packing nut when closed"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Rusted cast iron",
+   "scan": [
+    "Metal063",
+    "PaintedMetal009",
+    "Rust004",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.27,
+    0.19,
+    0.14
+   ],
+   "roughness": [
+    0.5,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "red paint remains",
+     "where": "spoke sides and hub fillets, 20 percent",
+     "how": "dull red islands .33 .09 .06 with ragged edge"
+    },
+    {
+     "what": "hand polish",
+     "where": "outer rim top",
+     "how": "darker and smoother band"
+    },
+    {
+     "what": "rust run",
+     "where": "below the packing nut",
+     "how": "orange streak 60 long"
+    },
+    {
+     "what": "pitting",
+     "where": "rim back",
+     "how": "small dark dimples in the normal map"
+    }
+   ],
+   "uv": "3 px per mm, wheel front and back unwrapped apart",
+   "scan_use": "Metal063 base, Rust004 bright patches, PaintedMetal009 edge shapes of paint remains"
+  },
+  {
+   "name": "Dull bronze",
+   "scan": [
+    "Metal049B",
+    "Metal009",
+    "SurfaceImperfections013"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.38,
+    0.29,
+    0.17
+   ],
+   "roughness": [
+    0.32,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "green film",
+     "where": "thread roots",
+     "how": "thin dull tint"
+    },
+    {
+     "what": "bright wear",
+     "where": "stem at the gland",
+     "how": "smooth ring"
+    },
+    {
+     "what": "grease",
+     "where": "thread",
+     "how": "black matt fill"
+    }
+   ],
+   "uv": "4 px per mm in a shared corner of the sheet",
+   "scan_use": "scans give grain, colour from rgb"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Rusted cast iron",
+   "Dull bronze"
+  ],
+  "labels and print": {
+   "absent": "cast letters are left off, the game wheel is plain"
+  },
+  "seams and panel gaps": [
+   "gland-and-bonnet"
+  ],
+  "vents and grilles": {
+   "absent": "solid casting"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": {
+   "absent": "sits on a pipe"
+  },
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": {
+   "absent": "cast piece"
+  },
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "wheel",
+   "gland-and-bonnet"
+  ],
+  "underside": [
+   "gland-and-bonnet",
+   "stem"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1700,
+   "keeps": "rim 28 segments by 8, filleted spokes, nut, thread rings"
+  },
+  {
+   "triangles": 700,
+   "keeps": "rim 20 by 6, thread baked"
+  },
+  {
+   "triangles": 240,
+   "keeps": "rim 14 by 4, square stem"
+  },
+  {
+   "triangles": 90,
+   "keeps": "rim 10 by 3 and two bars"
+  }
+ ],
+ "steps": [
+  "Sweep the oval rim section on a 305 center circle, 28 segments.",
+  "Pull two spokes from the hub to the rim with fillets of 9 and the back rib.",
+  "Cut the square bore, add stem with thread rings, nut and washer.",
+  "Add packing nut and bonnet collar so that the stem ends in a real part at z 0.",
+  "Set the origin on the stem axis at z 0 and check total length 177.",
+  "Unwrap, paint rust, paint remains and polish, bake at 1024.",
+  "Reduce to four levels and place both copies on their pipes."
+ ],
+ "proof": [
+  "Same view as original q1",
+  "Edge view with rim section and stem length",
+  "Hub, nut and square at 100",
+  "Back with rib and packing nut",
+  "Wheel on pipe at 1148"
+ ],
+ "reuse": [
+  "stem nut shares the hex nut mesh of pipe-hangers scaled to 28.6"
+ ],
+ "decisions": [
+  {
+   "question": "Two spokes or four?",
+   "chosen": "Two, like the original",
+   "why": "The single bar is the only thing that sets this wheel apart from common ones."
+  },
+  {
+   "question": "Paint colour",
+   "chosen": "Mostly rust with old red remains",
+   "why": "The original is plain rust; red remains explain why it was bare iron and help the eye find it."
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g10-vw-rusty": {
+   "object": "valve wheel",
+   "source": "https://commons.wikimedia.org/wiki/File:Old_Farm_Machinery_(2623772674)_(2).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-vw-wall": {
+   "object": "valve wheel",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_System_Valve_Handle.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-vw-hub": {
+   "object": "valve wheel",
+   "source": "https://commons.wikimedia.org/wiki/File:G%C5%82%C3%B3wny_budynek_Tarnowskich_Wodoci%C4%85g%C3%B3w_(13143847173).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-vw-gate": {
+   "object": "valve wheel",
+   "source": "https://commons.wikimedia.org/wiki/File:NYC_Transit_Weather_Preparations_(52490933726).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-vw-edge": {
+   "object": "valve wheel",
+   "source": "https://commons.wikimedia.org/wiki/File:Dsc02174_Jpg_(151032207).jpeg",
+   "license": "unstated, reference use only"
+  },
+  "g10-vw-old": {
+   "object": "valve wheel",
+   "source": "https://commons.wikimedia.org/wiki/File:Transformer_oil_valve_at_Massarelos_Power_Station,_Porto.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-vw-pile": {
+   "object": "valve wheel",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Antique_Store_3_-_Get_a_Handle_on_It_(36273901073).jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

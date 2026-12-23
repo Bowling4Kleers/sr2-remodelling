@@ -1,0 +1,680 @@
+{
+ "object": "Tall double door of the conference halls with its wood lined frame",
+ "slug": "conference-door-and-frame",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   3969,
+   3765,
+   320
+  ],
+  "features": [
+   "leaf 1876 wide and 3639 high, frame for two leaves 3889 wide (3969 for the four wider ones) and 3765 high",
+   "red-brown wood leaf (tint.py car_woodtop RGB 102,51,20) with one wide hinge stile and four cross rails",
+   "three pale brushed steel fields (tint.py TT_Metal02 RGB 187,188,187) that run on to the free edge of the leaf",
+   "three steel hinge plates",
+   "on both faces two level round bars above each other, 420 long and 70 apart, on the second rail about 1.25 m above the floor near the free edge",
+   "frame of wood about 60 wide with a grey steel sill and edge plate (RGB 157,157,157)"
+  ],
+  "places": [
+   "sr2_ug_chunk159_mall_int A0 and 15 more leaves, A25 (12 frames), A28 (4 frames); doorways of the four conference halls"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Wood veneered flush door with three recessed stainless steel fields and back to back double level pull bars, on ball bearing butt hinges",
+  "why": "high veneered doors with metal inlays and bar pulls are the usual entrance of hotel and conference halls; stiles, rails and fields follow the original one for one",
+  "sources": [
+   "library photo g4-hinge5-sheet: drawing sheet of five knuckle butt hinges",
+   "library photo g34-gd-pulls: drawings of door pulls"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic veneered hall door; no product page was matched",
+   "note": "veneered doors with steel fields, five knuckle hinges and bar pulls were normal in 1970s to 1990s hotels"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Leaf (1876 x 3639 x 100)",
+   "mm": [
+    1876,
+    3639,
+    100
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Frame (3889 x 3765 x 244)",
+   "mm": [
+    3889,
+    3765,
+    244
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Wide frame",
+   "mm": 3969,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Over both handles",
+   "mm": 320,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Frame face width",
+   "mm": 60,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Hinge (118 x 330)",
+   "mm": [
+    118,
+    330
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Pull bars (26 round, 420 long, 70 apart, 110 deep)",
+   "mm": [
+    26,
+    420,
+    70,
+    110
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Gap leaf to frame",
+   "mm": 4,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Field recess depth",
+   "mm": 6,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g4-woodknock",
+   "g34-gd-pulls"
+  ],
+  "back": [
+   "g4-woodscuff",
+   "door0_8"
+  ],
+  "side": [
+   "g4-wooddooredge",
+   "g4-hinge5-sheet"
+  ],
+  "top": [
+   "g4-casedopening"
+  ],
+  "underside": [
+   "g4-woodbottom"
+  ]
+ },
+ "parts": [
+  {
+   "id": "leaf-frame",
+   "shape": "Hinge stile 530 wide, four cross rails 190 to 260 high, no stile on the free edge; faces flat, all outer edges radius 2, thin solid wood edge strip all round with a visible joint line 6 from the face",
+   "size_mm": [
+    1876,
+    3639,
+    56
+   ],
+   "joins": "hangs on three hinges in the wood frame",
+   "photos": [
+    "g4-woodknock",
+    "g4-wooddooredge",
+    "g4-woodcore"
+   ],
+   "material": "Red-brown veneer wood",
+   "details": [
+    "grain upright in the stile, level in the rails",
+    "hairline joint where rail meets stile",
+    "lower rail worn dull by shoes and mops"
+   ]
+  },
+  {
+   "id": "metal-fields",
+   "shape": "Three sheet steel plates in shallow recesses between the rails, folded round the free edge of the leaf so that the edge is steel there; bend radius 2, recess depth 6",
+   "size_mm": [
+    1340,
+    880,
+    1.5
+   ],
+   "joins": "glued into the recess, held at the edge by two small screws each",
+   "photos": [
+    "door3_1",
+    "g4-treadkick"
+   ],
+   "material": "Brushed pale steel",
+   "details": [
+    "brush lines level",
+    "two or three shallow dents at trolley height",
+    "dark line of dirt round each plate"
+   ]
+  },
+  {
+   "id": "hinges",
+   "shape": "Big steel butt hinge 330 high with rounded outer corners, five knuckles, pin 16 with flat button tips, ten countersunk screws; lower one starts 510 above the floor, then 1660 and 2820",
+   "size_mm": [
+    118,
+    330,
+    16
+   ],
+   "joins": "screwed to hinge stile and frame, leaves let in flush",
+   "photos": [
+    "g4-hinge5-sheet"
+   ],
+   "material": "Dull hinge steel",
+   "details": [
+    "one screw replaced by a brighter one",
+    "black oil line below the lowest knuckle",
+    "paint free"
+   ]
+  },
+  {
+   "id": "pulls",
+   "shape": "Two level round bars 26 across and 420 long, one 70 above the other; both ends of each bar bend back to the leaf in an even slanted curve, 110 deep in all; the same pair on the other face, bolted through back to back",
+   "size_mm": [
+    420,
+    96,
+    110
+   ],
+   "joins": "two M10 bolts go through the hinge-free rail into the pull of the other face",
+   "photos": [
+    "g34-gd-pulls",
+    "g34-gd-bars",
+    "g4-pull212"
+   ],
+   "material": "Dull hinge steel",
+   "details": [
+    "bar ends have a small round foot flange 46 across",
+    "bright rubbed middle of the bar, dark ends",
+    "prints on the steel behind it"
+   ]
+  },
+  {
+   "id": "frame",
+   "shape": "Two jambs and a head of solid wood 60 by 244 with a stop strip 16 by 36 in the middle, mitred head corners, thin dark seal strip in the stop",
+   "size_mm": [
+    3889,
+    3765,
+    244
+   ],
+   "joins": "screwed into the wall opening with plugged holes every 600",
+   "photos": [
+    "g4-casedopening",
+    "g4-casingfloor"
+   ],
+   "material": "Red-brown veneer wood",
+   "details": [
+    "open mitre 0.5 to 1.5",
+    "round wood plugs 12 across slightly darker",
+    "foot of the jambs dented and black from mops"
+   ]
+  },
+  {
+   "id": "steel-lining",
+   "shape": "Grey steel strip 3 thick on the edges of the opening and across the floor as a sill, sill 244 deep with rounded front edges 3 and four countersunk screws per metre",
+   "size_mm": [
+    3769,
+    3,
+    244
+   ],
+   "joins": "screwed to frame and floor",
+   "photos": [
+    "g36-dr-threshold",
+    "g34-gd-hardware"
+   ],
+   "material": "Grey sill steel",
+   "details": [
+    "scraped bright lane in the middle",
+    "dirt packed along both sides",
+    "screw heads worn almost smooth"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "hinge-screw",
+   "type": "countersunk wood screw",
+   "head": "flat",
+   "drive": "cross slot",
+   "finish": "dull steel",
+   "size_mm": [
+    9,
+    0
+   ],
+   "count": 30,
+   "where": "ten per hinge",
+   "photos": [
+    "g4-hinge5-sheet"
+   ]
+  },
+  {
+   "id": "plate-screw",
+   "type": "oval head screw",
+   "head": "oval",
+   "drive": "cross slot",
+   "finish": "dull steel",
+   "size_mm": [
+    7,
+    1
+   ],
+   "count": 6,
+   "where": "two at the free edge of each field",
+   "photos": [
+    "g13-hnd-kick-corner"
+   ]
+  },
+  {
+   "id": "pull-bolt",
+   "type": "through bolt hidden by the post",
+   "head": "none",
+   "drive": "set screw in the post side",
+   "finish": "dull steel",
+   "size_mm": [
+    10,
+    0
+   ],
+   "count": 2,
+   "where": "each pull post",
+   "photos": [
+    "g34-gd-pulls"
+   ]
+  },
+  {
+   "id": "sill-screw",
+   "type": "countersunk screw",
+   "head": "flat",
+   "drive": "cross slot",
+   "finish": "worn steel",
+   "size_mm": [
+    10,
+    0
+   ],
+   "count": 16,
+   "where": "sill",
+   "photos": [
+    "g36-dr-threshold"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "leaf",
+   "travel": "turns 0 to 100 degrees on the hinge axis",
+   "gap_mm": 4
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Red-brown veneer wood",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.2,
+    0.078
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed varnish",
+     "where": "hand height and every outer edge",
+     "how": "paler orange-brown wood, dull, 5 to 30 wide"
+    },
+    {
+     "what": "dents and shoe marks",
+     "where": "lowest 200",
+     "how": "black rubber strokes and small pressed dents with bright rims"
+    },
+    {
+     "what": "dust line",
+     "where": "upper ledges and against the wall",
+     "how": "grey film with finger wipes"
+    },
+    {
+     "what": "open joints",
+     "where": "mitres and butt joints",
+     "how": "dark gap 0.5 to 1.5, varnish chipped beside it"
+    }
+   ],
+   "uv": "grain runs with the length of each strip; trim sheet 1024 px per m, every length starts at another place of the sheet"
+  },
+  {
+   "name": "Brushed pale steel",
+   "scan": [
+    "Metal009",
+    "Metal049B",
+    "Fingerprints006",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.733,
+    0.737,
+    0.733
+   ],
+   "roughness": [
+    0.28,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "where hands reach, 850 to 1500 above the floor",
+     "how": "darker cloudy prints on the brush lines"
+    },
+    {
+     "what": "fine scratches",
+     "where": "lower half and edges",
+     "how": "short bright lines across the brush direction"
+    },
+    {
+     "what": "dirt in corners",
+     "where": "against frames, screws and joints",
+     "how": "grey-brown line 2 to 6 wide"
+    },
+    {
+     "what": "cleaning runs",
+     "where": "below level edges",
+     "how": "thin pale dried streaks"
+    }
+   ],
+   "uv": "brush lines run with the length of each strip; trim sheet 1024 px per m, every piece starts at another place; second UV set for prints and dirt"
+  },
+  {
+   "name": "Grey sill steel",
+   "scan": [
+    "Metal009",
+    "Metal049B",
+    "Fingerprints006",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.616,
+    0.616,
+    0.616
+   ],
+   "roughness": [
+    0.28,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "where hands reach, 850 to 1500 above the floor",
+     "how": "darker cloudy prints on the brush lines"
+    },
+    {
+     "what": "fine scratches",
+     "where": "lower half and edges",
+     "how": "short bright lines across the brush direction"
+    },
+    {
+     "what": "dirt in corners",
+     "where": "against frames, screws and joints",
+     "how": "grey-brown line 2 to 6 wide"
+    },
+    {
+     "what": "cleaning runs",
+     "where": "below level edges",
+     "how": "thin pale dried streaks"
+    },
+    {
+     "what": "trolley tracks",
+     "where": "middle of the sill",
+     "how": "long bright crossing lines"
+    }
+   ],
+   "uv": "brush lines run with the length of each strip; trim sheet 1024 px per m, every piece starts at another place; second UV set for prints and dirt"
+  },
+  {
+   "name": "Dull hinge steel",
+   "scan": [
+    "Metal048C",
+    "Metal049B",
+    "Scratches002",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.588,
+    0.588,
+    0.58
+   ],
+   "roughness": [
+    0.34,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "finger polish",
+     "where": "900 to 1400",
+     "how": "smoother, darker with prints"
+    },
+    {
+     "what": "scratches",
+     "where": "lowest 600 and round the locks",
+     "how": "fine bright lines in all directions"
+    },
+    {
+     "what": "brown corners",
+     "where": "welded corners and floor ends",
+     "how": "thin rust film 10 to 40 wide"
+    },
+    {
+     "what": "run marks",
+     "where": "below level bars",
+     "how": "thin pale streaks from cleaning"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m, brushed direction along the bar; second UV set for grime as in genGrdGrime01"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Red-brown veneer wood",
+   "Brushed pale steel",
+   "Grey sill steel",
+   "Dull hinge steel"
+  ],
+  "labels and print": {
+   "absent": "the original door carries no words"
+  },
+  "seams and panel gaps": [
+   "leaf-frame",
+   "metal-fields",
+   "frame"
+  ],
+  "vents and grilles": {
+   "absent": "no opening in the leaf"
+  },
+  "hinges and latches": [
+   "hinges"
+  ],
+  "feet and casters": {
+   "absent": "the leaf hangs free 6 above the sill"
+  },
+  "cables and strain relief": {
+   "absent": "no electric part on the door"
+  },
+  "welds": {
+   "absent": "the pulls are turned and bolted, no weld shows"
+  },
+  "screens and lights": {
+   "absent": "no lamp on it"
+  },
+  "back": [
+   "leaf-frame",
+   "pulls"
+  ],
+  "underside": [
+   "leaf-frame",
+   "steel-lining"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "round bars and hinges, field recess, frame stop, bent steel edge"
+  },
+  {
+   "triangles": 1900,
+   "keeps": "pulls 8 sided, hinge as box with round knuckle, stop strip kept"
+  },
+  {
+   "triangles": 520,
+   "keeps": "leaf box with recess, simple pulls, frame boxes"
+  },
+  {
+   "triangles": 90,
+   "keeps": "leaf and frame as flat boxes, pulls in the texture"
+  }
+ ],
+ "steps": [
+  "Read leaf and frame outlines from A0 and A25 and put the hinge axis on the outer leaf corner.",
+  "Build one leaf with rails, recesses and the edge strips; mirror it for the other hand.",
+  "Fit the three steel plates and bend them round the free edge.",
+  "Model hinge, pin and screws once and place three per leaf in let-in pockets.",
+  "Bend the four level bars with their foot flanges and through bolts and set them on the second rail from below.",
+  "Build jambs, head, stop and seal; then lining and sill with their screws; make the 3969 wide frame by moving the jambs only.",
+  "Unwrap, bake edge masks, paint prints round the pulls and black marks at the foot."
+ ],
+ "proof": [
+  "Closed pair beside A0 with A25 from the same camera.",
+  "Leaf turned 90 degrees: hinges stay together and no wood crosses the frame.",
+  "Close view of pull, bolt side and prints on the steel.",
+  "Free edge with bent steel and field joint.",
+  "Leaf seen from below with the sill and the 6 gap.",
+  "Both frame widths in the game position."
+ ],
+ "reuse": [
+  "The wood and steel sheet also serves the screens, planters and shell trims of this group."
+ ],
+ "decisions": [
+  {
+   "question": "Which way the metal fields run",
+   "chosen": "to the free edge",
+   "why": "measured in the mesh: no wood stile on that side"
+  },
+  {
+   "question": "Leaf thickness",
+   "chosen": "56 in the remake with the handles filling the old depth",
+   "why": "the 2008 mesh is about 100 thick, a real leaf this high is 45 to 60; outline from the front stays the same"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g4-woodknock": {
+   "object": "isolation door",
+   "source": "https://www.plastic-surgeon.co.uk/door-repairs/wooden/",
+   "license": "unstated, reference use only"
+  },
+  "g34-gd-pulls": {
+   "object": "glass panel doors",
+   "source": "https://dahp.wa.gov/sites/default/files/AcmeStorefrontsEntrances_1961.pdf#page=7",
+   "license": "unstated, reference use only"
+  },
+  "g4-woodscuff": {
+   "object": "isolation door",
+   "source": "https://taraloubadger.com/2019/08/04/repairing-scratches-on-wood/",
+   "license": "unstated, reference use only"
+  },
+  "door0_8": {
+   "object": "Steel-faced interior door",
+   "source": "https://www.doorsmebel.com/doors.php?doorkategoriid=1",
+   "license": "unstated, reference use only"
+  },
+  "g4-wooddooredge": {
+   "object": "isolation door",
+   "source": "https://www.refinishingtouch.co.uk/repairs/door-repairs/",
+   "license": "unstated, reference use only"
+  },
+  "g4-hinge5-sheet": {
+   "object": "metal door",
+   "source": "https://static1.squarespace.com/static/58fe002c37c5811d5b89a0ce/t/590a0adb414fb5faa93bf26f/1493830378576/hingesSeries.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g4-casedopening": {
+   "object": "door frame",
+   "source": "https://www.pineandprospecthome.com/1930s-cased-opening-tutorial/",
+   "license": "unstated, reference use only"
+  },
+  "g4-woodbottom": {
+   "object": "isolation door",
+   "source": "https://grandentrydoors.com/blog/what-is-an-engineered-core-wood-door/",
+   "license": "unstated, reference use only"
+  },
+  "g4-woodcore": {
+   "object": "isolation door",
+   "source": "https://www.climadoor.co.uk/blog/understanding-timber-door-construction-choosing-the-right-type-for-your-home/",
+   "license": "unstated, reference use only"
+  },
+  "door3_1": {
+   "object": "Brown powder-coated steel double door",
+   "source": "https://www.bastion-s.ru/ne-zakryivaetsya-vxodnaya-dver-chto-delat.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-treadkick": {
+   "object": "isolation door",
+   "source": "https://www.tread-ware.com/collections/metal-door-trim",
+   "license": "unstated, reference use only"
+  },
+  "g34-gd-bars": {
+   "object": "glass panel doors",
+   "source": "https://dahp.wa.gov/sites/default/files/AcmeStorefrontsEntrances_1961.pdf#page=7",
+   "license": "unstated, reference use only"
+  },
+  "g4-pull212": {
+   "object": "metal door",
+   "source": "https://www.accesshardware.com.au/media/downloads/Southern_Folger_-_Access_Hardware.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g4-casingfloor": {
+   "object": "door frame",
+   "source": "https://mpglobalproducts.com/how-to-fill-a-gap-between-baseboard-doors-and-flooring/",
+   "license": "unstated, reference use only"
+  },
+  "g36-dr-threshold": {
+   "object": "lobby outer doors",
+   "source": "https://absupply.net/pdf/Kawneer_2001_Hardware_List.pdf (page 15)",
+   "license": "unstated, reference use only"
+  },
+  "g34-gd-hardware": {
+   "object": "glass panel doors",
+   "source": "https://dahp.wa.gov/sites/default/files/AcmeStorefrontsEntrances_1961.pdf#page=8",
+   "license": "unstated, reference use only"
+  },
+  "g13-hnd-kick-corner": {
+   "object": "hnd",
+   "source": "https://atkinsoninspection.com/what-is-a-kick-plate/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

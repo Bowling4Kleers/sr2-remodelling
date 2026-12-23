@@ -1,0 +1,536 @@
+{
+ "object": "Short round bollard with louvred lit head",
+ "slug": "lit-bollard",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   370,
+   1156,
+   370
+  ],
+  "features": [
+   "round post 300 across, twelve sided in the old mesh, 1156 high with a domed cap",
+   "head of three slanted louvre rings 370 across with three thin lit gaps between them (lit RGB 144,142,135 before glow)",
+   "old grey-green paint (B28_generator tint.py RGB 98,104,93) with one vertical seam of rust and small rust dots"
+  ],
+  "places": [
+   "sr2_ug_chunk158_mall_int, 12 copies of B385 at x -218.2, z -1582.8 to -1566.6, height 22.7 to 23.8 m"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Cast aluminium garden and walk bollard with cone louvres, domed cap and one lamp",
+  "why": "the design patent of 27 October 1998 shows the same head: domed cap over louvre rings; the older patent of 1980 shows the lamp inside the rings",
+  "sources": [
+   "US D400,278 (27 October 1998), opened",
+   "US 4,231,080 (1980), opened",
+   "US 7,182,547 (filed 2005), opened: sections of cap, rings and lamp",
+   "McGraw-Edison BSL/BRL bollard page, opened: cast aluminium, three anchor bolts 1/2 by 12 1/2 inch, 24 to 42 inches"
+  ],
+  "period": {
+   "introduced": 1998,
+   "source": "US D400,278 of 27 October 1998, opened: louvred bollard head with domed cap",
+   "note": "louvred bollard lamps are older: US 4,231,080 of 1980"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Post across",
+   "mm": 300,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Louvre ring across",
+   "mm": 370,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Height",
+   "mm": 1156,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Lit gaps (905 to 945, 960 to 995, 1010 to 1050 high)",
+   "mm": [
+    905,
+    945,
+    960,
+    995,
+    1010,
+    1050
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Cap start",
+   "mm": 1065,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Ring wall",
+   "mm": 4,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Post wall",
+   "mm": 4,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g40-bo-we",
+   "g40-bo-pat1"
+  ],
+  "back": [
+   "g40-bo-pat1"
+  ],
+  "side": [
+   "g40-bo-pat3",
+   "g40-bo-kim"
+  ],
+  "top": [
+   "g40-bo-wetop",
+   "g40-bo-kimtop"
+  ],
+  "underside": [
+   "g16-bp-foot",
+   "g40-bo-pat4"
+  ]
+ },
+ "parts": [
+  {
+   "id": "post",
+   "shape": "Truly round tube 300 across and 905 high with one fine vertical seam and a cast foot ring 12 high",
+   "size_mm": [
+    300,
+    905,
+    300
+   ],
+   "joins": "sits over the anchor plate, three set screws",
+   "photos": [
+    "g40-bo-we",
+    "g16-bp-plates"
+   ],
+   "material": "Old grey-green paint",
+   "details": [
+    "rust tears along the seam",
+    "shoe scuffs low",
+    "scratch from a trolley at 500"
+   ]
+  },
+  {
+   "id": "louvre-rings",
+   "shape": "Three slanted cone rings 370 outside and 300 inside, 4 wall, rolled drip edge radius 2, stacked on three hidden rods with 40 lit gaps",
+   "size_mm": [
+    370,
+    145,
+    370
+   ],
+   "joins": "spacer sleeves on the rods",
+   "photos": [
+    "g40-bo-pat3",
+    "g40-bo-kim",
+    "g40-bo-pat4"
+   ],
+   "material": "Old grey-green paint",
+   "details": [
+    "dead insects inside",
+    "edges rubbed bare"
+   ]
+  },
+  {
+   "id": "lens",
+   "shape": "Clear ribbed glass tube 180 across behind the rings with white cloudy inside, visible through the gaps",
+   "size_mm": [
+    180,
+    160,
+    180
+   ],
+   "joins": "gaskets above and below",
+   "photos": [
+    "g40-bo-pat3"
+   ],
+   "material": "Lit lens",
+   "details": [
+    "yellow edge",
+    "dust line"
+   ]
+  },
+  {
+   "id": "cap",
+   "shape": "Domed cast cap turned as one even low dome, 106 high, with a small rolled rim that overlaps the top louvre ring by 10",
+   "size_mm": [
+    300,
+    106,
+    300
+   ],
+   "joins": "three screws from below the rim",
+   "photos": [
+    "g40-bo-wetop",
+    "g40-bo-we"
+   ],
+   "material": "Old grey-green paint",
+   "details": [
+    "bird dirt streak",
+    "paint worn on the crown"
+   ]
+  },
+  {
+   "id": "lamp",
+   "shape": "Upright lamp in a porcelain holder on a round plate, seen only with the cap off",
+   "size_mm": [
+    80,
+    170,
+    80
+   ],
+   "joins": "plate on two studs",
+   "photos": [
+    "g40-bo-pat4",
+    "g40-bo-kim"
+   ],
+   "material": "Lit lens",
+   "details": [
+    "black heat spot over the lamp",
+    "cable tail"
+   ]
+  },
+  {
+   "id": "anchor-plate",
+   "shape": "Round plate 260 across with three anchor bolts and supply conduit in the middle, hidden in the foot",
+   "size_mm": [
+    260,
+    12,
+    260
+   ],
+   "joins": "grouted to the floor slab",
+   "photos": [
+    "g16-bp-foot"
+   ],
+   "material": "Zinc plated steel",
+   "details": [
+    "rusty nuts",
+    "grout rim 5 seen outside"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "set-screw",
+   "type": "round set screw",
+   "head": "flat",
+   "drive": "hex socket 5",
+   "finish": "steel",
+   "size_mm": [
+    8,
+    0
+   ],
+   "count": 3,
+   "where": "post foot",
+   "photos": [
+    "g40-bo-pat4"
+   ]
+  },
+  {
+   "id": "cap-screw",
+   "type": "tamper button screw",
+   "head": "dome",
+   "drive": "hex socket with pin",
+   "finish": "steel",
+   "size_mm": [
+    10,
+    4
+   ],
+   "count": 3,
+   "where": "below the cap rim",
+   "photos": [
+    "g40-bo-pat4"
+   ]
+  },
+  {
+   "id": "anchor",
+   "type": "hex nut on stud",
+   "head": "hex",
+   "drive": "hex 19",
+   "finish": "rusty zinc",
+   "size_mm": [
+    19,
+    11
+   ],
+   "count": 3,
+   "where": "anchor plate",
+   "photos": [
+    "g16-bp-foot"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "lens",
+   "color": "warm white RGB 255,240,214 estimated",
+   "where": "three gaps between the rings, steady"
+  }
+ ],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Old grey-green paint",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal014",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.384,
+    0.408,
+    0.365
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    },
+    {
+     "what": "seam rust",
+     "where": "vertical seam",
+     "how": "red-brown tears and dots as in B28_generator"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Lit lens",
+   "scan": [
+    "SurfaceImperfections003",
+    "Fingerprints009"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.925,
+    0.886,
+    0.784
+   ],
+   "roughness": [
+    0.2,
+    0.45
+   ],
+   "wear": [
+    {
+     "what": "insects",
+     "where": "lower rim",
+     "how": "dark specks"
+    },
+    {
+     "what": "yellow edge",
+     "where": "upper rim",
+     "how": "heat tint"
+    },
+    {
+     "what": "dust",
+     "where": "ribs",
+     "how": "grey"
+    }
+   ],
+   "uv": "one strip round the lens with glow map"
+  },
+  {
+   "name": "Zinc plated steel",
+   "scan": [
+    "Metal049B",
+    "Metal041A",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.52,
+    0.51,
+    0.48
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dull bloom",
+     "where": "flat faces",
+     "how": "chalky grey film"
+    },
+    {
+     "what": "brown rust",
+     "where": "slots and edges",
+     "how": "orange-brown points"
+    },
+    {
+     "what": "driver marks",
+     "where": "slots",
+     "how": "bright burrs"
+    }
+   ],
+   "uv": "one 512 sheet for all small steel parts, 2048 px per m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Old grey-green paint",
+   "Lit lens"
+  ],
+  "labels and print": {
+   "absent": "no words on the original"
+  },
+  "seams and panel gaps": [
+   "post",
+   "cap"
+  ],
+  "vents and grilles": [
+   "louvre-rings"
+  ],
+  "hinges and latches": {
+   "absent": "cap is screwed"
+  },
+  "feet and casters": [
+   "anchor-plate"
+  ],
+  "cables and strain relief": [
+   "lamp",
+   "anchor-plate"
+  ],
+  "welds": {
+   "absent": "castings with screws"
+  },
+  "screens and lights": [
+   "lens",
+   "lamp"
+  ],
+  "back": [
+   "post"
+  ],
+  "underside": [
+   "anchor-plate",
+   "louvre-rings"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1900,
+   "keeps": "48 sided post, three hollow rings with drip edges, lens behind"
+  },
+  {
+   "triangles": 820,
+   "keeps": "24 sided, rings flat"
+  },
+  {
+   "triangles": 240,
+   "keeps": "12 sided, glowing bands"
+  },
+  {
+   "triangles": 48,
+   "keeps": "8 sided post with picture"
+  }
+ ],
+ "steps": [
+  "Copy heights and widths from B385 and make every ring round.",
+  "Turn cap, rings and post as separate shells with real gaps.",
+  "Put the ribbed lens and lamp behind the rings.",
+  "Add rods, screws, foot ring and grout.",
+  "Paint seam rust, scuffs and bird dirt, two versions.",
+  "Light the ground with a soft ring of three bands below 2 m."
+ ],
+ "proof": [
+  "Beside B385 from the side.",
+  "Head from slightly below with glow between the rings.",
+  "Top of the dome.",
+  "Cap off with lamp.",
+  "Row of twelve at night."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Twelve sides",
+   "chosen": "truly round",
+   "why": "post and rings are round in the real type"
+  },
+  {
+   "question": "Material of the post",
+   "chosen": "cast alloy shell with steel seam rust kept",
+   "why": "the rust tears are part of the original picture and stay"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g40-bo-we": {
+   "object": "lit bollard",
+   "source": "https://patents.google.com/patent/USD400278S/en (page 2)",
+   "license": "unstated, reference use only"
+  },
+  "g40-bo-pat1": {
+   "object": "lit bollard",
+   "source": "https://patents.google.com/patent/US7182547B1/en",
+   "license": "unstated, reference use only"
+  },
+  "g40-bo-pat3": {
+   "object": "lit bollard",
+   "source": "https://patents.google.com/patent/US7182547B1/en",
+   "license": "unstated, reference use only"
+  },
+  "g40-bo-kim": {
+   "object": "lit bollard",
+   "source": "https://patents.google.com/patent/US4231080A/en",
+   "license": "unstated, reference use only"
+  },
+  "g40-bo-wetop": {
+   "object": "lit bollard",
+   "source": "https://patents.google.com/patent/USD400278S/en (page 3)",
+   "license": "unstated, reference use only"
+  },
+  "g40-bo-kimtop": {
+   "object": "lit bollard",
+   "source": "https://patents.google.com/patent/US4231080A/en",
+   "license": "unstated, reference use only"
+  },
+  "g16-bp-foot": {
+   "object": "barrier pole",
+   "source": "https://surplus-steel.com/steel-surplus-metal-products/steel-pipe-bollards/",
+   "license": "unstated, reference use only"
+  },
+  "g40-bo-pat4": {
+   "object": "lit bollard",
+   "source": "https://patents.google.com/patent/US7182547B1/en",
+   "license": "unstated, reference use only"
+  },
+  "g16-bp-plates": {
+   "object": "barrier pole",
+   "source": "https://surplus-steel.com/steel-surplus-metal-products/steel-pipe-bollards/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,752 @@
+{
+ "object": "Privacy screen",
+ "slug": "privacy-screen",
+ "file": "PrisonNext/Review/Ward/game/Infirmary_LOD0.glb, node \"Privacy screen\"",
+ "original": {
+  "features": [
+   "Four linked panels in a zigzag",
+   "Tube frame with a cut-corner hoop above the cloth and a gap below the hoop",
+   "Second cross tube right above and right below the cloth, legs straight to the floor",
+   "Flat pale white-green cloth without gathers",
+   "Two dark stripes near the lower hem",
+   "Pairs of clamps between the panels at the height of upper and lower tubes",
+   "Small casters on the leg ends"
+  ],
+  "places": [
+   "FoldingScreen group at x 1628.8 to 1629.7, y 1062.5 to 1065.3",
+   "stands free between the ward beds, both faces seen"
+  ],
+  "size_mm": [
+   3495.8,
+   1827.7,
+   2349.4
+  ],
+  "game_mesh": "FoldingScreenAA01,FoldingScreenBA01,FoldingScreenCA01,FoldingScreenDA01",
+  "game_triangles": 1104
+ },
+ "current": {
+  "faults": [
+   "Only one panel shown as a unit, the game has four linked ones",
+   "Cloth is light blue, the game cloth is pale white-green",
+   "Checker band at the bottom, the game has two plain dark stripes",
+   "Cloth has no hems, seams or tension folds"
+  ],
+  "keep": "Hoop form, two cross tubes, clamp idea",
+  "picture": "privacy-screen.jpg"
+ },
+ "counterpart": {
+  "variant": "Winco 364 four-panel folding ward screen on the caster legs of the same maker, bent steel tube, cloth between cross tubes",
+  "why": "Four panels of bent tube hoops with clamps at two heights and cloth between two cross tubes. The maker sold the same frame on casters as in the game; the 1960s to 1970s four-panel screen in the photos shows the straight caster legs and the wear.",
+  "sources": [
+   "https://picclick.co.uk/254606920724 (used old four-panel screen)",
+   "https://www.medicalexpo.com/prod/winco-mfg-llc/product-114295-760927.html (painted frame)",
+   "https://www.medicalexpo.com/prod/timo/product-104322-744426.html (flat cream cloth)",
+   "https://web.archive.org/web/20070212202449/http://www.wincomfg.com:80/Equipment.aspx/Screens.aspx/364.aspx (Winco 364, four panels)",
+   "https://web.archive.org/web/20020507211046/http://wincomfg.com:80/images/3panelprivacy.jpg (Winco screen on casters)"
+  ],
+  "period": {
+   "introduced": "by 2002",
+   "source": "Winco Mfg. web pictures panelfolding.jpg, archived 6 March 2002, and 3panelprivacy.jpg on casters, archived 7 May 2002: https://web.archive.org/web/20020306084738/http://wincomfg.com:80/images/panelfolding.jpg",
+   "note": "The four-panel model 364 is listed on the maker page archived in February and August 2007. Hinged tube screens for wards are much older: US patent 1,300,722 of 1919, and the used four-panel screen on casters in the photos is of the 1960s to 1970s."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole zigzag",
+   "mm": [
+    3496,
+    1828,
+    2349
+   ],
+   "from": "game mesh measured, four panels"
+  },
+  {
+   "what": "one panel width over tubes",
+   "mm": 985,
+   "from": "3496 x 1828 zigzag over four panels, front view of the sheet"
+  },
+  {
+   "what": "tube diameter",
+   "mm": 30,
+   "from": "game mesh, 25 mm tube of a real screen times 1.2"
+  },
+  {
+   "what": "hoop cut corner",
+   "mm": [
+    150,
+    150
+   ],
+   "from": "game mesh front view"
+  },
+  {
+   "what": "cloth height",
+   "mm": 1430,
+   "from": "game mesh front view: 340 to 1770 mm less the hem"
+  },
+  {
+   "what": "gap under hoop",
+   "mm": 240,
+   "from": "game mesh front view"
+  },
+  {
+   "what": "leg below the lower cross tube",
+   "mm": 480,
+   "from": "game mesh front view"
+  },
+  {
+   "what": "stripes",
+   "mm": [
+    985,
+    26
+   ],
+   "from": "game mesh texture strip, 38 mm between them"
+  },
+  {
+   "what": "caster wheel",
+   "mm": [
+    62,
+    46
+   ],
+   "from": "game mesh and g2-privacy-screen-caster"
+  }
+ ],
+ "views": {
+  "front": [
+   "g2-privacy-screen-winco",
+   "g2-privacy-screen-flat",
+   "g2-privacy-screen-cloth",
+   "g2-privacy-screen-vintage",
+   "g2-privacy-screen-four"
+  ],
+  "back": [
+   "g2-privacy-screen-hinges",
+   "g2-privacy-screen-white"
+  ],
+  "side": [
+   "g2-privacy-screen-painted",
+   "g2-privacy-screen-white"
+  ],
+  "top": {
+   "none": "No picture from above of such a screen; only tube tops and hinge clamps would show there.",
+   "tried": [
+    "folding hospital privacy screen caster hinge detail",
+    "underside of folding medical screen legs casters upside down tube frame",
+    "hospital screen on casters four panels",
+    "vintage hospital folding screen chrome tube cloth"
+   ],
+   "instead": "Hoop top is a plain tube, top of the clamps is built from the clamps at both heights in g2-privacy-screen-winco and g2-privacy-screen-painted"
+  },
+  "underside": [
+   "g2-privacy-screen-caster",
+   "g2-privacy-screen-hinges"
+  ]
+ },
+ "parts": [
+  {
+   "id": "hoops",
+   "shape": "Four hoops of 30 mm tube with one smooth bend of 110 mm radius at each upper corner, wall ends open into the legs.",
+   "size_mm": [
+    985,
+    30,
+    2280
+   ],
+   "joins": "Casters plug in the legs, cross tubes welded",
+   "photos": [
+    "g2-privacy-screen-flat",
+    "g2-privacy-screen-hinges",
+    "g2-privacy-screen-painted"
+   ],
+   "material": "Pale enamel",
+   "details": [
+    "bends slightly flattened 2 mm",
+    "weld rings",
+    "hoop top scratched by stacking"
+   ]
+  },
+  {
+   "id": "cross-tubes",
+   "shape": "Three cross tubes per panel, 22 mm: cloth top, cloth bottom, and lower tie 60 mm below the hem.",
+   "size_mm": [
+    925,
+    22,
+    22
+   ],
+   "joins": "Welded to the uprights with small beads",
+   "photos": [
+    "g2-privacy-screen-flat",
+    "g2-privacy-screen-white"
+   ],
+   "material": "Pale enamel",
+   "details": [
+    "beads 4 mm",
+    "end caps none",
+    "tie tube bent 3 mm on panel 3"
+   ]
+  },
+  {
+   "id": "cloth",
+   "shape": "Four cloth panels 905 x 1430 mm, flat and tight, closed by tubes in top and bottom channel, hem 45 mm, side hem 12 mm.",
+   "size_mm": [
+    905,
+    8,
+    1430
+   ],
+   "joins": "Channel seams over the cross tubes, two ties per side",
+   "photos": [
+    "g2-privacy-screen-cloth",
+    "g2-privacy-screen-flat",
+    "g2-privacy-screen-winco",
+    "g2-privacy-screen-vintage"
+   ],
+   "material": "Pale green-white cloth",
+   "details": [
+    "double stitch lines",
+    "tension folds from the corners 4 to 9 mm deep",
+    "one mended tear 60 mm",
+    "loose thread"
+   ]
+  },
+  {
+   "id": "stripes",
+   "shape": "Two woven dark stripes 26 mm high near the lower hem, straight, slightly wavy at the side hems.",
+   "size_mm": [
+    905,
+    1,
+    90
+   ],
+   "joins": "Woven in the cloth",
+   "photos": [
+    "g2-privacy-screen-cloth"
+   ],
+   "material": "Pale green-white cloth",
+   "details": [
+    "edge one thread soft",
+    "faded on two panels"
+   ]
+  },
+  {
+   "id": "clamps",
+   "shape": "Hinge clamps of 2 mm sheet, 38 mm high, folded round both tubes, gap 14 mm, one screw and nut each; two heights per joint.",
+   "size_mm": [
+    82,
+    34,
+    38
+   ],
+   "joins": "Clamp two uprights, turn round both",
+   "photos": [
+    "g2-privacy-screen-winco",
+    "g2-privacy-screen-vintage",
+    "g2-privacy-screen-painted",
+    "g2-privacy-screen-hinges"
+   ],
+   "material": "Bare zinc sheet",
+   "details": [
+    "rolled edges",
+    "screw 5 mm",
+    "worn ring on the tube below"
+   ]
+  },
+  {
+   "id": "casters",
+   "shape": "Twin casters 62 mm with stem insert in the tube end, dark hoods.",
+   "size_mm": [
+    62,
+    58,
+    92
+   ],
+   "joins": "Stem insert presses in the leg tube",
+   "photos": [
+    "g2-privacy-screen-caster",
+    "g2-privacy-screen-winco",
+    "g2-privacy-screen-vintage",
+    "g2-privacy-screen-hinges"
+   ],
+   "material": "Dark caster plastic",
+   "details": [
+    "two wheels 16 mm with 14 mm gap",
+    "hair in the gap",
+    "one hood cracked"
+   ]
+  },
+  {
+   "id": "end-plugs",
+   "shape": "Dark plug collar between tube end and caster stem, 6 mm visible.",
+   "size_mm": [
+    31,
+    31,
+    6
+   ],
+   "joins": "In the tube end",
+   "photos": [
+    "g2-privacy-screen-caster"
+   ],
+   "material": "Dark caster plastic",
+   "details": [
+    "rim 2 mm",
+    "dust line"
+   ]
+  },
+  {
+   "id": "ties",
+   "shape": "Eight thin cloth ties, two per side hem, wound round the uprights in small knots.",
+   "size_mm": [
+    10,
+    40,
+    60
+   ],
+   "joins": "Sewn in the side hem",
+   "photos": [
+    "g2-privacy-screen-white",
+    "g2-privacy-screen-cloth"
+   ],
+   "material": "Pale green-white cloth",
+   "details": [
+    "knot 14 mm",
+    "ends frayed"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "clamp-screw",
+   "type": "machine screw M5 with nut",
+   "head": "pan",
+   "drive": "slot",
+   "finish": "zinc",
+   "size_mm": [
+    9,
+    9,
+    4
+   ],
+   "count": 6,
+   "where": "one per clamp, three joints with two clamps",
+   "photos": [
+    "g2-privacy-screen-winco",
+    "g2-privacy-screen-vintage",
+    "g2-privacy-screen-painted"
+   ]
+  },
+  {
+   "id": "hem-stitch",
+   "type": "double seam",
+   "head": "thread",
+   "drive": "sewn",
+   "finish": "white thread",
+   "size_mm": [
+    2.6,
+    0.4,
+    0.3
+   ],
+   "count": 8,
+   "where": "top and bottom hem of each cloth",
+   "photos": [
+    "g2-privacy-screen-cloth"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "clamps",
+   "travel": "panels fold 0 to 350 degrees",
+   "gap_mm": "14 between the uprights"
+  },
+  {
+   "part": "casters",
+   "travel": "swivel 360",
+   "gap_mm": "5 to the tube end"
+  },
+  {
+   "part": "cloth",
+   "travel": "moves in the air up to 15 mm",
+   "gap_mm": "12 from the side hem to the upright"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "laundry-mark",
+   "text": "WARD A",
+   "source": "own laundry stamp as used on hospital linen",
+   "size_mm": [
+    70,
+    16
+   ],
+   "place": "lower corner of each cloth, inner face",
+   "sits": "ink stamp soaked in the weave, washed out",
+   "only_here": false
+  },
+  {
+   "id": "maker-tag",
+   "text": "ULTOR",
+   "source": "small sewn label at the hem; real screens carry a maker label there",
+   "size_mm": [
+    34,
+    14
+   ],
+   "place": "top hem, left end of panel 1",
+   "sits": "woven label sewn at two ends, one end loose",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Pale enamel",
+   "scan": [
+    "PaintedMetal012",
+    "SurfaceImperfections016"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    186,
+    190,
+    184
+   ],
+   "roughness": [
+    0.32,
+    0.55
+   ],
+   "uv": "Tubes as strips, seam at the back, 4 px per mm",
+   "wear": [
+    {
+     "what": "chips",
+     "where": "clamps and knee height",
+     "how": "grey steel, brown rim"
+    },
+    {
+     "what": "rust",
+     "where": "leg ends, weld beads",
+     "how": "brown spots"
+    },
+    {
+     "what": "scratches",
+     "where": "hoop tops",
+     "how": "lengthwise lines"
+    }
+   ]
+  },
+  {
+   "name": "Pale green-white cloth",
+   "scan": [
+    "Fabric032",
+    "cotton_jersey"
+   ],
+   "finish": "textured",
+   "rgb": [
+    186,
+    204,
+    190
+   ],
+   "roughness": [
+    0.84,
+    0.97
+   ],
+   "uv": "Each cloth flat in its own area, 13 threads per mm in the small normal, 3 px per mm",
+   "wear": [
+    {
+     "what": "yellowed",
+     "where": "lower hem",
+     "how": "pale brown soft edge"
+    },
+    {
+     "what": "stains",
+     "where": "one each on panels 2 and 3",
+     "how": "washed rings 50 to 90 mm"
+    },
+    {
+     "what": "thin worn",
+     "where": "over the tubes",
+     "how": "weave more open, darker line"
+    },
+    {
+     "what": "grey hands",
+     "where": "side edges at 1.1 to 1.5 m",
+     "how": "soft grey"
+    }
+   ]
+  },
+  {
+   "name": "Bare zinc sheet",
+   "scan": [
+    "Metal041A",
+    "Rust002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    150,
+    150,
+    145
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "uv": "Small islands, 6 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "white rust",
+     "where": "folds",
+     "how": "pale"
+    },
+    {
+     "what": "tool marks",
+     "where": "screws",
+     "how": "bright"
+    },
+    {
+     "what": "grease",
+     "where": "turning ring",
+     "how": "dark"
+    }
+   ]
+  },
+  {
+   "name": "Dark caster plastic",
+   "scan": [
+    "Plastic012B",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    44,
+    45,
+    46
+   ],
+   "roughness": [
+    0.5,
+    0.75
+   ],
+   "uv": "Small islands, 6 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "scuffs",
+     "where": "hoods",
+     "how": "grey"
+    },
+    {
+     "what": "dust",
+     "where": "gap",
+     "how": "lint"
+    },
+    {
+     "what": "worn",
+     "where": "tread",
+     "how": "smooth grey"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "hoops",
+   "cloth",
+   "clamps",
+   "casters"
+  ],
+  "labels and print": [
+   "cloth"
+  ],
+  "seams and panel gaps": [
+   "cloth",
+   "ties"
+  ],
+  "vents and grilles": {
+   "absent": "Open frame with cloth, there is no closed case"
+  },
+  "hinges and latches": [
+   "clamps"
+  ],
+  "feet and casters": [
+   "casters"
+  ],
+  "cables and strain relief": {
+   "absent": "The screen has no electric parts"
+  },
+  "welds": [
+   "cross-tubes",
+   "hoops"
+  ],
+  "screens and lights": {
+   "absent": "The screen has no lamp"
+  },
+  "back": [
+   "cloth",
+   "hoops"
+  ],
+  "underside": [
+   "casters",
+   "end-plugs"
+  ]
+ },
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 13500,
+   "keeps": "four panels, cloth with folds, clamps"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 5000,
+   "keeps": "cloth folds in the normal map, 8 sided tubes"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 1300,
+   "keeps": "5 sided tubes, flat cloth, casters as blocks"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 180,
+   "keeps": "four cards with frame in the texture"
+  }
+ ],
+ "steps": [
+  "Set the four game panels as guide and keep every joint place and angle.",
+  "Sweep the hoops with the cut corners, add cross tubes with weld beads.",
+  "Build the cloth as thin closed sheet with channels, hems and ties; settle it with tight top and bottom tubes and add corner folds.",
+  "Add clamps with screws, plugs and casters, each caster turned to its own angle.",
+  "Unwrap: cloths on one 2048 sheet, frame on 1024.",
+  "Paint the cloth from the woven scan, put in the two stripes, then stains, mended tear and hand grime.",
+  "Paint frame chips at clamps and legs; rust at the welds.",
+  "Give all four panels different folds and stains; make lower levels."
+ ],
+ "proof": [
+  "Zigzag from the front beside the game picture",
+  "Other face with hems and ties",
+  "Joint close: both tubes, clamp, screw and gap",
+  "Lower hem with two stripes and stain",
+  "Caster and leg end from low"
+ ],
+ "reuse": [
+  "caster form shared with other small ward stands",
+  "cotton weave shared with hospital bed",
+  "laundry stamp style shared with bed linen"
+ ],
+ "decisions": [
+  {
+   "question": "Cloth color",
+   "chosen": "Pale green-white, not blue",
+   "why": "The game texture is near white and shows slightly green on the mesh"
+  },
+  {
+   "question": "Stripes or checker",
+   "chosen": "Two plain dark stripes",
+   "why": "The game sheet shows two straight dark bands in every panel"
+  },
+  {
+   "question": "Real or game size",
+   "chosen": "Game size 2349 mm high",
+   "why": "It hides the big game bed; a real one of 1750 mm would look small there"
+  },
+  {
+   "question": "Which maker the screen follows",
+   "chosen": "Winco 364 four-panel frame with the caster legs of the Winco three-panel screen",
+   "why": "The first reference had no year at all. The Winco screens are on dated pages of 2002 and 2007, and the form of the original stays the same."
+  }
+ ],
+ "open": [],
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "hoops",
+   "original": "Corners cut straight with one slanted piece",
+   "real": "Steel tube bent in a smooth curve",
+   "photos": [
+    "g2-privacy-screen-flat",
+    "g2-privacy-screen-hinges",
+    "g2-privacy-screen-white"
+   ],
+   "build": "Round tube with one smooth bend of 110 radius at each upper corner"
+  },
+  {
+   "feature": "cloth",
+   "original": "A flat card with two dark lines",
+   "real": "Cloth pulled tight with hems, small folds at the ties and open weave",
+   "photos": [
+    "g2-privacy-screen-cloth",
+    "g2-privacy-screen-vintage",
+    "g2-privacy-screen-winco"
+   ],
+   "build": "Cloth sheet with hems, slight sag, tension folds and light coming through"
+  },
+  {
+   "feature": "casters",
+   "original": "Little dark cubes",
+   "real": "Round twin wheels with stem and hood",
+   "photos": [
+    "g2-privacy-screen-caster",
+    "g2-privacy-screen-winco"
+   ],
+   "build": "Round casters of 20 sides, each turned differently"
+  },
+  {
+   "feature": "clamps",
+   "original": "Dark spots between the panels",
+   "real": "Folded sheet clamps with screw and nut",
+   "photos": [
+    "g2-privacy-screen-winco",
+    "g2-privacy-screen-hinges",
+    "g2-privacy-screen-painted"
+   ],
+   "build": "Clamps folded round both tubes with a real gap, screw and nut"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The rebuilt version has a clear light blue cloth and smooth round hoops that look good beside the beds",
+   "kept": "Smooth hoops stay; the cloth gets a fresh pale green tone instead of plain grey white"
+  },
+  {
+   "better": "Its casters and corner clamps are detailed and believable",
+   "kept": "Casters and clamps stay, with less brown dirt on the tubes"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison riot and infirmary room (sr2_intsrmisprison02), several panels"
+  ]
+ },
+ "photo_sources": {
+  "g2-privacy-screen-flat": {
+   "object": "privacy screen",
+   "source": "https://www.medicalexpo.com/prod/vog-medical/product-4577991-2797712.html",
+   "license": "unstated, reference use only"
+  },
+  "g2-privacy-screen-cloth": {
+   "object": "privacy screen",
+   "source": "https://www.medicalexpo.com/prod/timo/product-104322-744426.html",
+   "license": "unstated, reference use only"
+  },
+  "g2-privacy-screen-vintage": {
+   "object": "privacy screen",
+   "source": "https://picclick.co.uk/Vintage-1960s-70s-Four-Panel-Folding-Hospital-Screen-or-254606920724.html",
+   "license": "unstated, reference use only"
+  },
+  "g2-privacy-screen-four": {
+   "object": "privacy screen",
+   "source": "https://www.zafety.co.uk/medical-privacy-screen-4-fold-chrome-frame-with-blue-curtains/",
+   "license": "unstated, reference use only"
+  },
+  "g2-privacy-screen-hinges": {
+   "object": "privacy screen",
+   "source": "https://www.medicalexpo.com/prod/carina/product-67957-1184527.html",
+   "license": "unstated, reference use only"
+  },
+  "g2-privacy-screen-white": {
+   "object": "privacy screen",
+   "source": "https://www.medicalexpo.com/prod/tali-medical/product-121859-888897.html",
+   "license": "unstated, reference use only"
+  },
+  "g2-privacy-screen-painted": {
+   "object": "privacy screen",
+   "source": "https://www.medicalexpo.com/prod/winco-mfg-llc/product-114295-760927.html",
+   "license": "unstated, reference use only"
+  },
+  "g2-privacy-screen-caster": {
+   "object": "privacy screen",
+   "source": "https://ocelco.com/healthline-replacement-twin-wheel-composite-caster-set/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,576 @@
+{
+ "object": "Three frame waiting bench with brown expanded metal seat and back",
+ "slug": "perforated-bench",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   781,
+   1047,
+   3107
+  ],
+  "features": [
+   "three dark green box frames with bent back posts and splayed legs",
+   "two spans of brown diamond mesh",
+   "seat and back as separate rolled sheets with solid edges",
+   "gap between seat and back",
+   "straight square feet",
+   "no arm rests"
+  ],
+  "places": [
+   "corridors and lobby along the walls",
+   "15 objects in sr2_intdtmishospital, world x, height, z in metres: object 9 at -690.4, 26.0, -1270.5; object 10 at -694.4, 26.0, -1270.5; object 11 at -690.4, 26.0, -1282.8; object 12 at -708.6, 26.0, -1237.8; object 13 at -722.6, 26.0, -1237.8; object 14 at -726.9, 26.0, -1233.8; object 15 at -717.2, 26.0, -1233.8; object 16 at -705.3, 26.0, -1233.8; object 17 at -725.8, 26.0, -1237.8; object 18 at -694.4, 26.0, -1273.7; object 19 at -690.4, 26.0, -1273.7; object 20 at -687.1, 26.0, -1258.8; object 21 at -698.2, 26.0, -1258.8; object 22 at -698.2, 26.0, -1233.8; the other 1 are listed in ../list.md",
+   "5 objects in sr2_intdtmishospital02, world x, height, z in metres: object 147 at -729.4, 26.0, -1245.4; object 148 at -729.4, 26.0, -1254.5; object 149 at -733.4, 26.0, -1254.5; object 150 at -733.4, 26.0, -1247.0; object 151 at -733.4, 26.0, -1243.8"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Coated expanded metal site bench with bolted side frames, Wabash Valley Signature / Courtyard kind",
+  "why": "The mesh spans, rolled edges and frame bolts are the same construction; the leaning back post with square leg is seen on the YO1113C frame.",
+  "sources": [
+   "https://www.wabashvalley.com/collections/metal-benches",
+   "https://wabashvalley.com/pages/parks-recreation",
+   "https://www.picnicfurniture.com/bench-with-back-8-ft-plastic-coated-rolled-expanded",
+   "https://www.americanparkscompany.com/expanded-metal-bench-with-back.html (pictures opened, page text refused later)",
+   "https://patents.google.com/patent/USD351290S/en"
+  ],
+  "period": {
+   "introduced": "by 1994",
+   "source": "https://patents.google.com/patent/USD351290S/en",
+   "note": "A bench design patent published 11 October 1994 was opened for a dated bench; it is not this bench. The makers pages opened give no launch year for coated mesh benches; that a bench of this kind was sold before 2008 is taken from the game texture itself, whose name is busbench01."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole",
+   "mm": [
+    781,
+    1047,
+    3107
+   ],
+   "from": "measured on the original mesh"
+  },
+  {
+   "what": "frame posts",
+   "mm": [
+    85,
+    85
+   ],
+   "from": "measured on the original side picture, 9 mm accuracy"
+  },
+  {
+   "what": "mesh span",
+   "mm": [
+    1420
+   ],
+   "from": "measured on the original front picture, 9 mm accuracy"
+  },
+  {
+   "what": "back sheet height",
+   "mm": [
+    480
+   ],
+   "from": "measured on the original front picture, 9 mm accuracy"
+  },
+  {
+   "what": "seat depth",
+   "mm": [
+    430
+   ],
+   "from": "measured on the original picture from below, 9 mm accuracy"
+  },
+  {
+   "what": "diamond",
+   "mm": [
+    75,
+    32
+   ],
+   "from": "from the original texture on the mesh, counted in the picture from below"
+  },
+  {
+   "what": "coating",
+   "mm": [
+    3
+   ],
+   "from": "estimate from the named photo, scaled by the original size"
+  },
+  {
+   "what": "seat height",
+   "mm": [
+    440
+   ],
+   "from": "measured on the original side picture, 9 mm accuracy"
+  }
+ ],
+ "views": {
+  "front": [
+   "g34-pb-frame",
+   "g34-pb-green",
+   "g34-pb-cast"
+  ],
+  "back": [
+   "g34-pb-castback",
+   "g34-pb-long"
+  ],
+  "side": [
+   "g34-pb-blue",
+   "g34-pb-long"
+  ],
+  "top": [
+   "g18-cw-xmesh",
+   "g34-pb-beige"
+  ],
+  "underside": [
+   "g34-pb-blue",
+   "g34-pb-beige"
+  ]
+ },
+ "parts": [
+  {
+   "id": "side-frames",
+   "shape": "Three cast frames of 85 x 60 box section: front leg, curved knee, seat rail and back post leaning 17 degrees, edges radius 6",
+   "size_mm": [
+    781,
+    1047,
+    85
+   ],
+   "joins": "Stand on the floor; carry both sheets with bolts",
+   "photos": [
+    "g34-pb-frame",
+    "g34-pb-cast",
+    "g34-pb-castback"
+   ],
+   "material": "dark green frame paint",
+   "details": [
+    "knee curve",
+    "casting line",
+    "pads for bolts",
+    "chipped foot"
+   ]
+  },
+  {
+   "id": "seat-sheets",
+   "shape": "Two sheets of expanded steel 1420 x 430, diamonds 75 x 32 with twisted strands 6 wide and 3 thick, front edge rolled 32 down",
+   "size_mm": [
+    1420,
+    60,
+    430
+   ],
+   "joins": "Welded to a flat edge strap, bolted on the frame pads",
+   "photos": [
+    "g18-cw-xmesh",
+    "g34-pb-blue",
+    "g34-pb-beige"
+   ],
+   "material": "brown mesh coating",
+   "details": [
+    "real open diamonds",
+    "twisted strands",
+    "rolled edge",
+    "coat drops below"
+   ]
+  },
+  {
+   "id": "back-sheets",
+   "shape": "Two sheets 1420 x 480 of the same mesh, leaning 17 degrees, upper edge rolled to the rear",
+   "size_mm": [
+    1420,
+    480,
+    45
+   ],
+   "joins": "Bolted on the back posts",
+   "photos": [
+    "g34-pb-blue",
+    "g34-pb-long"
+   ],
+   "material": "brown mesh coating",
+   "details": [
+    "rolled edge",
+    "slight dent by shoulders",
+    "worn high strands"
+   ]
+  },
+  {
+   "id": "edge-straps",
+   "shape": "Flat steel strap 40 x 5 around each sheet with rounded corners radius 38 and coating thicker in the corner",
+   "size_mm": [
+    1420,
+    40,
+    5
+   ],
+   "joins": "Mesh ends welded on the inner face",
+   "photos": [
+    "g34-pb-green",
+    "g34-pb-blue"
+   ],
+   "material": "brown mesh coating",
+   "details": [
+    "weld dots",
+    "thick coat",
+    "chips at bolts"
+   ]
+  },
+  {
+   "id": "under-braces",
+   "shape": "Two flat bars 30 x 6 below each seat sheet, bent up at the ends, one centre rib 1380 long",
+   "size_mm": [
+    1380,
+    45,
+    30
+   ],
+   "joins": "Welded to the straps, bolted at the frames",
+   "photos": [
+    "g34-pb-beige",
+    "g34-pb-long"
+   ],
+   "material": "brown mesh coating",
+   "details": [
+    "bent ends",
+    "weld beads",
+    "old gum"
+   ]
+  },
+  {
+   "id": "foot-pads",
+   "shape": "Black plastic foot 88 x 64 x 12 pushed in each leg end with rounded rim",
+   "size_mm": [
+    88,
+    12,
+    64
+   ],
+   "joins": "Two ribs press in the leg",
+   "photos": [
+    "g34-pb-frame"
+   ],
+   "material": "worn black foot plastic",
+   "details": [
+    "split corner",
+    "grit",
+    "gap line"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "carriage-bolt",
+   "type": "round head M10 x 90",
+   "head": "24",
+   "drive": "square neck, plain head",
+   "finish": "brown coated",
+   "size_mm": [
+    10,
+    90
+   ],
+   "count": 24,
+   "where": "four per sheet end",
+   "photos": [
+    "g34-pb-cast",
+    "g34-pb-castback"
+   ]
+  },
+  {
+   "id": "nut",
+   "type": "domed nut M10",
+   "head": "17",
+   "drive": "hex 17",
+   "finish": "zinc",
+   "size_mm": [
+    17,
+    14
+   ],
+   "count": 24,
+   "where": "rear of the frame pads",
+   "photos": [
+    "g34-pb-castback"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "dark green frame paint",
+   "scan": [
+    "PaintedMetal003",
+    "Rust003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    66,
+    84,
+    72
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "chips",
+     "where": "front knees",
+     "how": "grey primer then rust"
+    },
+    {
+     "what": "rub shine",
+     "where": "top of back posts",
+     "how": "smoother"
+    },
+    {
+     "what": "mop dirt",
+     "where": "lowest 60 mm",
+     "how": "brown-grey line"
+    }
+   ],
+   "uv": "Own 1024 sheet for one frame, 700 px per metre"
+  },
+  {
+   "name": "brown mesh coating",
+   "scan": [
+    "Plastic013A",
+    "Rust004"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    92,
+    78,
+    52
+   ],
+   "roughness": [
+    0.35,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "worn high strands",
+     "where": "seat middle",
+     "how": "dark steel dots"
+    },
+    {
+     "what": "thick drops",
+     "where": "below the strands",
+     "how": "smooth beads"
+    },
+    {
+     "what": "rust bleed",
+     "where": "cuts and bolts",
+     "how": "orange-brown lines"
+    }
+   ],
+   "uv": "Trim strip for strands with even length"
+  },
+  {
+   "name": "worn black foot plastic",
+   "scan": [
+    "Plastic012A",
+    "SurfaceImperfections014"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    34,
+    34,
+    33
+   ],
+   "roughness": [
+    0.5,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "grind",
+     "where": "contact edge",
+     "how": "grey"
+    },
+    {
+     "what": "grit",
+     "where": "upper seam",
+     "how": "sand colour"
+    },
+    {
+     "what": "split",
+     "where": "corner",
+     "how": "sharp line"
+    }
+   ],
+   "uv": "Own strip on the shared sheet of this prop, 700 px per metre, seams on hidden edges"
+  },
+  {
+   "name": "bolt metal",
+   "scan": [
+    "Metal009",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    150,
+    150,
+    146
+   ],
+   "roughness": [
+    0.3,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "white bloom",
+     "where": "head rims",
+     "how": "dull pale spots"
+    },
+    {
+     "what": "rust",
+     "where": "slots",
+     "how": "brown dots"
+    },
+    {
+     "what": "tool slips",
+     "where": "drives",
+     "how": "bright nicks"
+    }
+   ],
+   "uv": "Own strip on the shared sheet of this prop, 700 px per metre, seams on hidden edges"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "dark green frame paint",
+   "brown mesh coating"
+  ],
+  "labels and print": {
+   "absent": "no word on the original and none is added"
+  },
+  "seams and panel gaps": [
+   "side-frames",
+   "edge-straps"
+  ],
+  "vents and grilles": [
+   "seat-sheets",
+   "back-sheets"
+  ],
+  "hinges and latches": {
+   "absent": "fixed bench"
+  },
+  "feet and casters": [
+   "foot-pads"
+  ],
+  "cables and strain relief": {
+   "absent": "no power"
+  },
+  "welds": [
+   "edge-straps",
+   "under-braces"
+  ],
+  "screens and lights": {
+   "absent": "no lamp or screen on it"
+  },
+  "back": [
+   "back-sheets"
+  ],
+  "underside": [
+   "under-braces"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 14800,
+   "keeps": "open diamonds as thin twisted strands, bolts, braces"
+  },
+  {
+   "triangles": 5200,
+   "keeps": "strands flat with four faces, bolts flat"
+  },
+  {
+   "triangles": 1400,
+   "keeps": "mesh as cut-out picture with depth, frames kept"
+  },
+  {
+   "triangles": 260,
+   "keeps": "mesh cut-out, frames 4 sided"
+  }
+ ],
+ "steps": [
+  "Import D9 and take frame places, lean and sheet edges",
+  "Build one frame with knee curves and copy it twice with own chips",
+  "Make one diamond tile with twisted strands and repeat it without mirror",
+  "Trim mesh to straps with rounded corners and weld points",
+  "Add bolts, under braces, weld beads and plastic feet",
+  "Paint seat wear for three seats on each side",
+  "Make four levels, keep the see-through look at every level",
+  "Compare front, side, q1 and the view from below"
+ ],
+ "proof": [
+  "Front and q1 beside the original",
+  "Diamond close view against light",
+  "Frame knee and bolt close view",
+  "View from below with braces",
+  "Two benches side by side with different wear"
+ ],
+ "reuse": [
+  "11-yard fence kit: expanded mesh strand profile"
+ ],
+ "decisions": [
+  {
+   "question": "Mesh as picture or real holes?",
+   "chosen": "Real holes near the camera",
+   "why": "The bench stands beside the player and is seen from below and against light."
+  },
+  {
+   "question": "Name perforated or expanded?",
+   "chosen": "Expanded metal",
+   "why": "The texture shows diamonds with slanted strands, not punched holes."
+  },
+  {
+   "question": "Is there a maker word?",
+   "chosen": "No word added",
+   "why": "The original shows no word or plate on the bench."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g34-pb-frame": {
+   "object": "perforated bench",
+   "source": "https://www.wabashvalley.com/collections/metal-benches",
+   "license": "unstated, reference use only"
+  },
+  "g34-pb-green": {
+   "object": "perforated bench",
+   "source": "https://www.americanparkscompany.com/expanded-metal-bench-with-back.html",
+   "license": "unstated, reference use only"
+  },
+  "g34-pb-cast": {
+   "object": "perforated bench",
+   "source": "https://wabashvalley.com/pages/parks-recreation",
+   "license": "unstated, reference use only"
+  },
+  "g34-pb-castback": {
+   "object": "perforated bench",
+   "source": "https://wabashvalley.com/pages/parks-recreation",
+   "license": "unstated, reference use only"
+  },
+  "g34-pb-long": {
+   "object": "perforated bench",
+   "source": "https://www.wabashvalley.com/collections/metal-benches",
+   "license": "unstated, reference use only"
+  },
+  "g34-pb-blue": {
+   "object": "perforated bench",
+   "source": "https://www.americanparkscompany.com/expanded-metal-bench-with-back.html",
+   "license": "unstated, reference use only"
+  },
+  "g18-cw-xmesh": {
+   "object": "catwalk",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-08-28_Metal_mesh.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g34-pb-beige": {
+   "object": "perforated bench",
+   "source": "https://www.picnicfurniture.com/bench-with-back-8-ft-plastic-coated-rolled-expanded",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,785 @@
+{
+ "object": "Corrugated guard booth at harbor gate 1A, shell with floor and desk",
+ "slug": "guard-booth-shell",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   7100,
+   5670,
+   5120
+  ],
+  "features": [
+   "small booth 5.4 x 3.6 m under one slanted roof 7.1 x 5.1 m",
+   "blue grey corrugated sheet, ribs level below the windows and upright above",
+   "dark posts",
+   "wide window band on all sides, open door gap",
+   "tread plate floor",
+   "L shaped desk with plate top",
+   "concrete base",
+   "roof of three rows of ribbed sheet with deep overhang"
+  ],
+  "places": [
+   "2 objects, number, list name and place x, height, z in metres; sr2_chunk140 (2): 110 PI140_GSAP1A_MedS01 at 1518.0, -0.6, -1052.5; 111 PI140_GSAP1A_Hull01 at 1519.4, 0.8, -1051.0"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Steel frame gatehouse with corrugated sheet walls, single slope sheet roof and concrete base",
+  "why": "The old shell shows corrugated sheets on slim posts with a dark trim band, as in old steel sheds and lane booths in the photos. The parts for glass, air conditioner and lamps are planned in group 14 and need these openings unchanged.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Corrugated_galvanised_iron (opened; patent of 1829 for indented or corrugated metallic sheets; mild steel replaced wrought iron from about the 1890s)",
+   "https://commons.wikimedia.org/wiki/File:Corrugated_iron_building.jpg (photo g29-gb-shed)",
+   "https://commons.wikimedia.org/wiki/File:Colors_of_neglect_(4044035653).jpg (photo g29-gb-patch)"
+  ],
+  "period": {
+   "introduced": 1829,
+   "source": "https://en.wikipedia.org/wiki/Corrugated_galvanised_iron",
+   "note": "Patent year of corrugated sheet; steel sheet from about the 1890s. Trade screws and tread plate are shown without a brand."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "booth body",
+   "mm": [
+    5400,
+    3600
+   ],
+   "from": "original mesh 140/111 turned to its own axes"
+  },
+  {
+   "what": "roof",
+   "mm": [
+    7100,
+    5120
+   ],
+   "from": "same"
+  },
+  {
+   "what": "floor above the lowest point",
+   "mm": 1000,
+   "from": "floor y -1.07, lowest point y -2.07"
+  },
+  {
+   "what": "sill above the floor",
+   "mm": 1020,
+   "from": "y -0.05"
+  },
+  {
+   "what": "window head above the floor",
+   "mm": 2800,
+   "from": "y 1.73"
+  },
+  {
+   "what": "ceiling above the floor",
+   "mm": 3500,
+   "from": "y 2.43"
+  },
+  {
+   "what": "roof low and high edge above the floor",
+   "mm": [
+    3660,
+    4670
+   ],
+   "from": "y 2.59 and 3.60"
+  },
+  {
+   "what": "desk",
+   "mm": [
+    3350,
+    1920,
+    950
+   ],
+   "from": "original mesh 140/110, L form"
+  },
+  {
+   "what": "door gap between the posts",
+   "mm": [
+    2000,
+    2780
+   ],
+   "from": "original mesh, posts at -1.34 and 0.66 m on the front"
+  },
+  {
+   "what": "wall thickness",
+   "mm": 200,
+   "from": "inner to outer face, 1.09 against 0.89"
+  },
+  {
+   "what": "sheet wave",
+   "mm": [
+    76,
+    18
+   ],
+   "from": "estimate; original texture shows about 77 between waves"
+  },
+  {
+   "what": "roof rib pitch",
+   "mm": 95,
+   "from": "original texture, about 15 ribs in 1.43 m"
+  }
+ ],
+ "views": {
+  "front": [
+   "g29-gb-lane",
+   "g29-gb-guard",
+   "g29-gb-shed"
+  ],
+  "back": [
+   "g29-gb-wall",
+   "g29-gb-patch"
+  ],
+  "side": [
+   "g29-gb-shed",
+   "g29-gb-guard"
+  ],
+  "top": {
+   "none": "No picture of a booth roof from above was found.",
+   "tried": [
+    "Commons category Guard houses in the United States",
+    "Commons category Corrugated metal buildings",
+    "Commons category Security checkpoints",
+    "Commons category Toll booths"
+   ],
+   "instead": "Build three rows of ribbed sheet with laps, screws with washers and folded edge trim from the old roof picture x_b4 and wall photo g29-gb-patch."
+  },
+  "underside": {
+   "none": "No picture of the lower roof side was found.",
+   "tried": [
+    "Commons category Guard houses in the United States",
+    "Commons category Corrugated metal buildings",
+    "Commons category Security checkpoints",
+    "Commons category Toll booths"
+   ],
+   "instead": "Overhang shows the plain back of the sheet on five steel purlins of 100 x 50 with clips; inside there is a flat painted ceiling at y 2.43."
+  }
+ },
+ "parts": [
+  {
+   "id": "frame-posts",
+   "shape": "Square posts at corners, door and window splits with sill and head rails, painted dark.",
+   "size_mm": [
+    80,
+    80,
+    3500
+   ],
+   "joins": "foot plates with two bolts on the concrete base; rails welded to posts",
+   "photos": [
+    "g29-gb-guard",
+    "g29-gb-shed"
+   ],
+   "material": "dark steel posts and trim",
+   "details": [
+    "rounded tube edge 6",
+    "door posts with strike plate",
+    "screw heads each 300",
+    "rust at the feet"
+   ]
+  },
+  {
+   "id": "wall-sheets-low",
+   "shape": "Corrugated sheets with level waves below the windows, outside and inside, with lap joints.",
+   "size_mm": [
+    5400,
+    1020,
+    18
+   ],
+   "joins": "screwed to the frame, tucked behind the sill trim, 10 above the base",
+   "photos": [
+    "g29-gb-wall",
+    "g29-gb-red",
+    "g29-gb-patch"
+   ],
+   "material": "blue grey corrugated wall sheet",
+   "details": [
+    "lap shadow",
+    "screws in valleys",
+    "dent at the lane corner",
+    "GATE 1A painted over the waves"
+   ]
+  },
+  {
+   "id": "wall-sheets-high",
+   "shape": "Corrugated sheets with upright waves above the windows up to the roof line, cut to the slope.",
+   "size_mm": [
+    5400,
+    1870,
+    18
+   ],
+   "joins": "behind the head trim and below the eave trim",
+   "photos": [
+    "g29-gb-red",
+    "g29-gb-shed"
+   ],
+   "material": "blue grey corrugated wall sheet",
+   "details": [
+    "cut edge rust",
+    "foam strip in the waves at the top",
+    "SECURITY and CHECKPOINT painted on it"
+   ]
+  },
+  {
+   "id": "trim-bands",
+   "shape": "Head band, sill cap, corner angles and the double dark band under the eave.",
+   "size_mm": [
+    5500,
+    180,
+    30
+   ],
+   "joins": "laps over sheets and posts",
+   "photos": [
+    "g29-gb-red",
+    "g29-gb-shed"
+   ],
+   "material": "dark steel posts and trim",
+   "details": [
+    "folded edge 12",
+    "miter gap 3 with old sealant",
+    "one end bent out"
+   ]
+  },
+  {
+   "id": "roof-sheets",
+   "shape": "Single slope roof of three rows of ribbed sheet with wide overhang and folded edge trim.",
+   "size_mm": [
+    7100,
+    1010,
+    5120
+   ],
+   "joins": "on five purlins; fixed by screws with rubber washers",
+   "photos": [
+    "g29-gb-patch",
+    "g29-gb-wall",
+    "g29-gb-shed"
+   ],
+   "material": "brown grey ribbed roof sheet",
+   "details": [
+    "two lap lines as in the original",
+    "rust runs from screws",
+    "GATE 1A for the tower guards",
+    "bent eave corner"
+   ]
+  },
+  {
+   "id": "base",
+   "shape": "Concrete base 1 m high to the lowest point, most of it in the ground, top edge 180 above the harbor floor.",
+   "size_mm": [
+    5400,
+    3600,
+    1000
+   ],
+   "joins": "stands in the asphalt with 15 bitumen joint; curb of asphalt-road touches it",
+   "photos": [
+    "g29-co-seacap",
+    "g29-cu-edge"
+   ],
+   "material": "cast concrete base",
+   "details": [
+    "rounded edge 8",
+    "anchor bolts",
+    "two vertical cracks",
+    "dirt splash line"
+   ]
+  },
+  {
+   "id": "floor",
+   "shape": "Tread plate floor in two plates with worn lane from door to desk.",
+   "size_mm": [
+    5000,
+    3400,
+    6
+   ],
+   "joins": "on the base, screwed at the corners",
+   "photos": [
+    "g29-gt-detail",
+    "g29-as-ravel"
+   ],
+   "material": "dark brown tread plate",
+   "details": [
+    "plate joint 4 filled with dirt",
+    "edge angle at the door",
+    "cigarette burns"
+   ]
+  },
+  {
+   "id": "desk",
+   "shape": "L shaped built in desk with plate top, corrugated front and folded edge, under the windows.",
+   "size_mm": [
+    3350,
+    950,
+    1920
+   ],
+   "joins": "screwed to posts, stands on two square legs",
+   "photos": [
+    "g29-gb-red",
+    "g29-gt-detail"
+   ],
+   "material": "dark brown tread plate",
+   "details": [
+    "edge polished by arms",
+    "cable hole with rubber ring",
+    "shelf below",
+    "scratches",
+    "one drawer slot"
+   ]
+  },
+  {
+   "id": "door-frame",
+   "shape": "Open door gap with frame, threshold strip and hinge leaves; no door leaf in the original.",
+   "size_mm": [
+    2000,
+    2780,
+    200
+   ],
+   "joins": "between two posts",
+   "photos": [
+    "g29-gb-guard",
+    "g29-gb-shed"
+   ],
+   "material": "dark steel posts and trim",
+   "details": [
+    "three hinge leaves painted over",
+    "threshold worn bright",
+    "hook to hold a door"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "sheet-screw",
+   "type": "sheet screw with washer",
+   "head": "low hexagon",
+   "drive": "wrench",
+   "finish": "zinc plated steel, dull",
+   "size_mm": [
+    14,
+    14,
+    6
+   ],
+   "count": 340,
+   "where": "valleys of the wall sheets, each 300; crests of the roof",
+   "photos": [
+    "g29-gb-patch"
+   ]
+  },
+  {
+   "id": "anchor-bolt",
+   "type": "anchor bolt with nut",
+   "head": "hexagon",
+   "drive": "wrench",
+   "finish": "rusted steel",
+   "size_mm": [
+    22,
+    22,
+    30
+   ],
+   "count": 16,
+   "where": "two at each post foot",
+   "photos": [
+    "g29-gb-shed"
+   ]
+  },
+  {
+   "id": "floor-screw",
+   "type": "countersunk screw",
+   "head": "flat round",
+   "drive": "cross",
+   "finish": "steel",
+   "size_mm": [
+    12,
+    12,
+    3
+   ],
+   "count": 24,
+   "where": "floor plate corners and edges each 600",
+   "photos": [
+    "g29-gt-detail"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "booth-1",
+   "text": "CHECKPOINT",
+   "symbol": "none",
+   "source": "original mesh letters, see painted-stencil-signs",
+   "size_mm": [
+    2700,
+    400
+   ],
+   "place": "front, below the eave",
+   "sits": "paint on the ribs of the sheet",
+   "brand": "none",
+   "brand_file": null,
+   "brand_texture": null
+  },
+  {
+   "id": "booth-2",
+   "text": "SECURITY",
+   "symbol": "none",
+   "source": "original mesh letters, see painted-stencil-signs",
+   "size_mm": [
+    3500,
+    650
+   ],
+   "place": "front, head band",
+   "sits": "paint on the ribs of the sheet",
+   "brand": "none",
+   "brand_file": null,
+   "brand_texture": null
+  },
+  {
+   "id": "booth-3",
+   "text": "GATE 1A",
+   "symbol": "none",
+   "source": "original mesh letters, see painted-stencil-signs",
+   "size_mm": [
+    1000,
+    1000
+   ],
+   "place": "left front foot, back wall and roof",
+   "sits": "paint on the ribs of the sheet",
+   "brand": "none",
+   "brand_file": null,
+   "brand_texture": null
+  }
+ ],
+ "materials": [
+  {
+   "name": "blue grey corrugated wall sheet",
+   "scan": [
+    "corrugated_iron_02",
+    "worn_corrugated_iron",
+    "Rust005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.27,
+    0.32,
+    0.35
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "blue paint left",
+     "where": "valleys of the sheet",
+     "how": "old blue paint in flakes, zinc grey on the crests"
+    },
+    {
+     "what": "rust feet",
+     "where": "lowest 80 and screw rows",
+     "how": "brown rust from cut edges"
+    },
+    {
+     "what": "dents",
+     "where": "door side, 400 to 900 height",
+     "how": "flattened crests, bare metal"
+    }
+   ],
+   "uv": "sheet strips of 0.9 m from four forms, 1024 px/m, no two equal side by side"
+  },
+  {
+   "name": "brown grey ribbed roof sheet",
+   "scan": [
+    "rusty_corrugated_iron",
+    "corrugated_iron",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.31,
+    0.31,
+    0.28
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "rust field",
+     "where": "lower eave and laps",
+     "how": "brown film with orange rim"
+    },
+    {
+     "what": "gull droppings",
+     "where": "upper edge",
+     "how": "white runs"
+    },
+    {
+     "what": "water line",
+     "where": "along each lap",
+     "how": "dark band 40 wide"
+    }
+   ],
+   "uv": "three sheet rows as in the original, 512 px/m plus detail at 1024 px/m"
+  },
+  {
+   "name": "dark steel posts and trim",
+   "scan": [
+    "PaintedMetal010",
+    "Rust004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.17,
+    0.18,
+    0.17
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "worn paint",
+     "where": "door posts at hand height",
+     "how": "dull steel with thumb dirt"
+    },
+    {
+     "what": "rust runs",
+     "where": "below screw heads",
+     "how": "thin brown lines"
+    },
+    {
+     "what": "chips",
+     "where": "sill edge",
+     "how": "2 to 15 across"
+    }
+   ],
+   "uv": "trim strip for six profiles, 1024 px/m"
+  },
+  {
+   "name": "dark brown tread plate",
+   "scan": [
+    "DiamondPlate008C",
+    "Rust006"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.19,
+    0.16,
+    0.14
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "polished studs",
+     "where": "door and desk front",
+     "how": "bright tops"
+    },
+    {
+     "what": "packed dirt",
+     "where": "between studs",
+     "how": "brown grey"
+    },
+    {
+     "what": "boot scuffs",
+     "where": "below the desk",
+     "how": "black lines"
+    }
+   ],
+   "uv": "1 m tile, plates of 1.2 x 2.4 with real joints, 1024 px/m"
+  },
+  {
+   "name": "cast concrete base",
+   "scan": [
+    "Concrete046",
+    "dirty_concrete"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.5,
+    0.5,
+    0.46
+   ],
+   "roughness": [
+    0.75,
+    0.93
+   ],
+   "wear": [
+    {
+     "what": "splash zone",
+     "where": "lowest 250",
+     "how": "brown grey dirt"
+    },
+    {
+     "what": "chipped corner",
+     "where": "drive side",
+     "how": "stones show, yellow paint trace"
+    },
+    {
+     "what": "rust runs",
+     "where": "below anchor bolts",
+     "how": "brown lines"
+    }
+   ],
+   "uv": "one island per side, 1024 px/m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "blue grey corrugated wall sheet",
+   "brown grey ribbed roof sheet",
+   "dark steel posts and trim",
+   "dark brown tread plate",
+   "cast concrete base"
+  ],
+  "labels and print": [
+   "wall-sheets-low",
+   "wall-sheets-high"
+  ],
+  "seams and panel gaps": [
+   "trim-bands",
+   "roof-sheets"
+  ],
+  "vents and grilles": {
+   "absent": "the air conditioner of group 14 is the only vent; its wall sleeve hole is cut here"
+  },
+  "hinges and latches": [
+   "door-frame"
+  ],
+  "feet and casters": [
+   "frame-posts",
+   "base"
+  ],
+  "cables and strain relief": [
+   "desk"
+  ],
+  "welds": [
+   "frame-posts"
+  ],
+  "screens and lights": {
+   "absent": "no lamp in this plan; wedge lamps and ceiling lights are lit in 14-docks/booth-windows-and-shell"
+  },
+  "back": [
+   "wall-sheets-low"
+  ],
+  "underside": [
+   "roof-sheets"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 8200,
+   "keeps": "waves as real geometry only at sheet ends and roof edge, screws as low domes"
+  },
+  {
+   "triangles": 3400,
+   "keeps": "flat sheets with height, edge waves kept"
+  },
+  {
+   "triangles": 900,
+   "keeps": "as the old shell with trims"
+  },
+  {
+   "triangles": 220,
+   "keeps": "box, posts and roof"
+  }
+ ],
+ "steps": [
+  "Build posts, rails and base from the old measures so that all thirteen parts of the group 14 fittings stand in their old places.",
+  "Fit wall sheets with level waves below and upright waves above, laps every 0.9 m and real wave edge at openings.",
+  "Lay the roof in three rows with two laps, purlins below and a folded trim round it.",
+  "Set floor plates, desk and shelf inside, with worn lanes from the door to the seat.",
+  "Cut the opening for the air conditioner sleeve and the two lamp brackets by the group 14 plan.",
+  "Place the painted words from painted-stencil-signs over the waves so that the paint follows each rib.",
+  "Add dents, rust feet, dust on the roof and dirt splash on the base by position masks.",
+  "Compare from the cameras of e_b1 and e_b2 and check that the gate and the curb still fit."
+ ],
+ "proof": [
+  "Group 14 panes sit in the openings with less than 5 gap on each side.",
+  "Words read right way round on both sides and follow the ribs.",
+  "Edge view of a sheet shows the wave, not a flat line.",
+  "Roof edge height 3660 and 4670 above the floor.",
+  "Door gap is free to walk through, 2.8 m high."
+ ],
+ "reuse": [
+  "panes, air conditioner, wedge lamps, ceiling lights: 14-docks/booth-windows-and-shell",
+  "words: painted-stencil-signs"
+ ],
+ "decisions": [
+  {
+   "question": "Add a door leaf to the gap?",
+   "chosen": "No leaf, frame with empty hinges",
+   "why": "the original is open and used to walk through"
+  },
+  {
+   "question": "Keep the 2.8 m high openings?",
+   "chosen": "keep the old height",
+   "why": "window parts of group 14 are planned to this size"
+  },
+  {
+   "question": "Is the shell covered by group 14?",
+   "chosen": "No, only its fittings are",
+   "why": "that plan lists glass, air conditioner and lamps; walls, roof, floor and desk were missing"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g29-gb-lane": {
+   "object": "guard booth shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Border_Patrol_Agents_conduct_operations_at_the_Interstate_8_Checkpoint_near_Yuma,_AZ_(48756225637).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-gb-guard": {
+   "object": "guard booth shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Border_Patrol_Agents_conduct_operations_at_the_Interstate_8_Checkpoint_near_Yuma,_AZ_(48756224537).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-gb-shed": {
+   "object": "guard booth shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Corrugated_iron_building.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-gb-wall": {
+   "object": "guard booth shell",
+   "source": "https://commons.wikimedia.org/wiki/File:John_Salzarulo_2015_(Unsplash).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-gb-patch": {
+   "object": "guard booth shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Colors_of_neglect_(4044035653).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-gb-red": {
+   "object": "guard booth shell",
+   "source": "https://commons.wikimedia.org/wiki/File:B%C3%B8lgjeblekk.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-seacap": {
+   "object": "harbour apron",
+   "source": "https://commons.wikimedia.org/wiki/File:FL_St_Augustine_seawall01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-cu-edge": {
+   "object": "asphalt road",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-08-14_19_05_03_A_freshly-edged_concrete_curb_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-gt-detail": {
+   "object": "pit with steel grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Detail_of_building_grating,_Avenida_de_Roma,_Lisbon,_Portugal_julesvernex2.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-as-ravel": {
+   "object": "asphalt road",
+   "source": "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (page 39)",
+   "license": "unstated, reference use only"
+  }
+ }
+}

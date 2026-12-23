@@ -1,0 +1,563 @@
+{
+ "object": "Flask",
+ "slug": "flask",
+ "file": "InfirmaryKit/game/LOD0/beakerDrugA08.glb",
+ "simple": true,
+ "original": {
+  "size_mm": [
+   161,
+   157,
+   206
+  ],
+  "features": [
+   "Cone flask, widest 162 mm at 14 mm height.",
+   "Straight cone to 59 mm at 156 mm, then a neck opening to 71 mm at the rim.",
+   "Brown liquid up to about 27 mm.",
+   "Dark clear glass."
+  ],
+  "places": [
+   "One beside the scale on the bench, one on the lab island."
+  ]
+ },
+ "current": {
+  "faults": [
+   "Neck and cone meet in a hard line.",
+   "Teal glass, brown block as liquid.",
+   "Scale does not follow the cone."
+  ],
+  "keep": "Height, widest point, neck width and liquid height."
+ },
+ "counterpart": {
+  "variant": "Kimble Kimax 26650 / Corning Pyrex 5100 type wide mouth heavy duty Erlenmeyer flask, 2000 ml size",
+  "why": "A wide neck flask of this diameter; the original is lower than the real one, so its body holds about 1500 ml and the scale is computed for that.",
+  "sources": [
+   "https://www.dwk.com/pyrex-flasks-conical-wide-neck-heavy-duty-2000-ml-5100-2l",
+   "https://www.homesciencetools.com/product/erlenmeyer-flask-2000-ml/",
+   "https://commons.wikimedia.org/wiki/File:250_mL_Erlenmeyer_flask.jpg",
+   "https://web.archive.org/web/19990901211422/http://www.kimble-kontes.com:80/html/pg-26650.html",
+   "https://web.archive.org/web/20060313120453/http://www.corning.com/lifesciences/pdf/lg_PyrexBeakersErlenmeyerFlasks_%20SS.pdf"
+  ],
+  "period": {
+   "introduced": "by 1999",
+   "source": "Kimble-Kontes page 26650 Erlenmeyer, Wide Mouth, Heavy-Duty Tooled Top, with Capacity Scale, stored 1 September 1999: https://web.archive.org/web/19990901211422/http://www.kimble-kontes.com:80/html/pg-26650.html",
+   "note": "Same wide mouth flask with heavy rim. The Pyrex 5100 number itself has no dated page; Corning lists the 2000 ml narrow type in a leaflet of 12/04."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Height",
+   "mm": 206,
+   "from": "mesh 714"
+  },
+  {
+   "what": "Widest diameter",
+   "mm": 160,
+   "from": "mesh 714 at 14 mm height"
+  },
+  {
+   "what": "Neck, narrowest",
+   "mm": 59,
+   "from": "mesh 714 at 156 mm"
+  },
+  {
+   "what": "Rim",
+   "mm": 71,
+   "from": "mesh 714"
+  },
+  {
+   "what": "Wall and floor",
+   "mm": [
+    2.3,
+    4
+   ],
+   "from": "heavy duty glass; estimate"
+  },
+  {
+   "what": "Shoulder radius to the neck",
+   "mm": 22,
+   "from": "photo proportion"
+  },
+  {
+   "what": "Heights of 400, 600, 800, 1000, 1200, 1400 ml",
+   "mm": [
+    26.1,
+    38.4,
+    52.4,
+    69.0,
+    90.0,
+    120.5
+   ],
+   "from": "computed from the inner profile"
+  },
+  {
+   "what": "Liquid level",
+   "mm": 27,
+   "from": "mesh 714, equals 415 ml"
+  },
+  {
+   "what": "Rim bead",
+   "mm": 4,
+   "from": "photo proportion"
+  }
+ ],
+ "views": {
+  "front": [
+   "g3-flask-kimble",
+   "g3-flask-print"
+  ],
+  "side": [
+   "g3-flask-kimble",
+   "g3-flask-liquid"
+  ],
+  "back": [
+   "g3-flask-kimble"
+  ],
+  "top": [
+   "g3-flask-print"
+  ],
+  "underside": [
+   "g3-flask-floor"
+  ]
+ },
+ "parts": [
+  {
+   "id": "glass",
+   "shape": "Double-faced cone with 12 mm lower radius and 22 mm soft change into the neck, 2.3 mm wall, floor 4 mm and raised 3 mm in the middle.",
+   "size_mm": [
+    160,
+    160,
+    206
+   ],
+   "joins": "Stands on a 134 mm ring",
+   "photos": [
+    "g3-flask-kimble",
+    "g3-flask-floor"
+   ],
+   "material": "Clear glass",
+   "details": [
+    "Neck 1 mm off center",
+    "Faint mold line on the foot"
+   ]
+  },
+  {
+   "id": "rim",
+   "shape": "Neck opens from 59 to 71 mm with a 4 mm thick round bead, fire polished.",
+   "size_mm": [
+    71,
+    71,
+    14
+   ],
+   "joins": "One piece with the neck",
+   "photos": [
+    "g3-flask-print"
+   ],
+   "material": "Clear glass",
+   "details": [
+    "Two tiny chips 1.5 mm",
+    "Dull ring where a stopper sat"
+   ]
+  },
+  {
+   "id": "print",
+   "shape": "Upright line with rungs at 400 to 1400 ml that follow the cone, print block and 26 x 20 mm writing field left of it.",
+   "size_mm": [
+    70,
+    2,
+    100
+   ],
+   "joins": "Printed outside",
+   "photos": [
+    "g3-flask-print",
+    "g3-flask-kimble"
+   ],
+   "material": "White print",
+   "details": [
+    "Rungs 13 mm long, spacing grows upward",
+    "Numbers 5.5 mm high"
+   ]
+  },
+  {
+   "id": "liquid",
+   "shape": "Dark brown liquid to 27 mm with 2 mm climbing edge; amber where thin at the rim of the floor.",
+   "size_mm": [
+    150,
+    150,
+    23
+   ],
+   "joins": "Fits the inner glass face",
+   "photos": [
+    "g3-flask-liquid"
+   ],
+   "material": "Brown liquid",
+   "details": [
+    "Film on the wall to 60 mm on one side, from swirling",
+    "Foam bubbles 1 to 3 mm at the edge"
+   ]
+  },
+  {
+   "id": "tape",
+   "shape": "Cream marking tape 45 x 19 mm around the neck with a folded end.",
+   "size_mm": [
+    45,
+    1,
+    19
+   ],
+   "joins": "Stuck on the neck",
+   "photos": [
+    "g3-flask-print"
+   ],
+   "material": "Cream tape",
+   "details": [
+    "End lifted 4 mm"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "scale",
+   "source": "rungs like the Pyrex flask photo, heights computed for this lower body",
+   "size_mm": [
+    16,
+    100
+   ],
+   "place": "right of the upright line",
+   "sits": "white print",
+   "text": "400 600 800 1000 1200 1400",
+   "only_here": false
+  },
+  {
+   "id": "block",
+   "source": "print of the Pyrex flask with brand and size replaced",
+   "size_mm": [
+    30,
+    16
+   ],
+   "place": "above the writing field",
+   "sits": "white print",
+   "text": "ULTOR  1500 ml  APPROX",
+   "only_here": false
+  },
+  {
+   "id": "tape",
+   "source": "hand note fitting the brown liquid",
+   "size_mm": [
+    38,
+    7
+   ],
+   "place": "neck tape",
+   "sits": "black felt pen",
+   "text": "IODINE WASH",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Clear glass",
+   "scan": [
+    "Scratches003",
+    "Fingerprints006",
+    "SurfaceImperfections011"
+   ],
+   "finish": "clear",
+   "rgb": [
+    236,
+    242,
+    240
+   ],
+   "roughness": [
+    0.03,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "spots",
+     "where": "lower cone",
+     "how": "lime rings"
+    },
+    {
+     "what": "hand grease",
+     "where": "neck",
+     "how": "film"
+    },
+    {
+     "what": "scratches",
+     "where": "foot ring",
+     "how": "white rub"
+    },
+    {
+     "what": "stain",
+     "where": "inside above the liquid",
+     "how": "amber film"
+    }
+   ],
+   "uv": "2048 sheet with the cone unrolled as a fan, 4 px per mm; IOR 1.47"
+  },
+  {
+   "name": "White print",
+   "scan": [
+    "Paint001"
+   ],
+   "finish": "textured",
+   "rgb": [
+    226,
+    225,
+    216
+   ],
+   "roughness": [
+    0.5,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "worn",
+     "where": "rungs 800 to 1000",
+     "how": "gaps"
+    },
+    {
+     "what": "pinholes",
+     "where": "field",
+     "how": "dots"
+    },
+    {
+     "what": "grey",
+     "where": "edges",
+     "how": "dirt"
+    }
+   ],
+   "uv": "Mask 14 px per mm on the fan"
+  },
+  {
+   "name": "Brown liquid",
+   "scan": [
+    "SurfaceImperfections009"
+   ],
+   "finish": "clear",
+   "rgb": [
+    66,
+    34,
+    18
+   ],
+   "roughness": [
+    0.02,
+    0.15
+   ],
+   "wear": [
+    {
+     "what": "film",
+     "where": "wall on one side",
+     "how": "amber, fading up"
+    },
+    {
+     "what": "foam",
+     "where": "edge",
+     "how": "bubbles"
+    },
+    {
+     "what": "skin",
+     "where": "surface",
+     "how": "dull patch"
+    }
+   ],
+   "uv": "512 sheet on the surface, 3 px per mm; light falls to 10 percent through 25 mm"
+  },
+  {
+   "name": "Cream tape",
+   "scan": [
+    "Paper002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    206,
+    192,
+    155
+   ],
+   "roughness": [
+    0.7,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "dirty edge",
+     "where": "both",
+     "how": "grey"
+    },
+    {
+     "what": "wrinkle",
+     "where": "middle",
+     "how": "two folds"
+    },
+    {
+     "what": "ink bleed",
+     "where": "letters",
+     "how": "soft rim"
+    }
+   ],
+   "uv": "512 x 256 px, 11 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Clear glass",
+   "Brown liquid"
+  ],
+  "labels and print": [
+   "tape",
+   "print"
+  ],
+  "seams and panel gaps": [
+   "rim"
+  ],
+  "vents and grilles": {
+   "absent": "open neck"
+  },
+  "hinges and latches": {
+   "absent": "nothing moves"
+  },
+  "feet and casters": [
+   "glass"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "blown glass"
+  },
+  "screens and lights": {
+   "absent": "no light"
+  },
+  "back": [
+   "glass"
+  ],
+  "underside": [
+   "glass"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2500,
+   "keeps": "round double wall, bead, soft neck, raised floor, liquid, tape"
+  },
+  {
+   "triangles": 800,
+   "keeps": "double wall of 22 sides, liquid, tape"
+  },
+  {
+   "triangles": 250,
+   "keeps": "single wall of 12 sides, liquid"
+  },
+  {
+   "triangles": 80,
+   "keeps": "closed cone and neck of 8 sides"
+  }
+ ],
+ "steps": [
+  "Turn the profile from the measured heights and round foot and shoulder.",
+  "Add the inner face, raised floor and rim bead.",
+  "Fill in the liquid, its edge, wall film and foam.",
+  "Put rungs at the computed heights and bend the print to the cone.",
+  "Wrap the tape with the lifted end.",
+  "Paint spots, grease and scratches; make a second flask with 300 ml, no tape and turned print.",
+  "Bake simpler versions and check both against the lab light."
+ ],
+ "proof": [
+  "Same view as Kit_19.png",
+  "Scale straight on with ruler",
+  "Neck, bead and tape close-up",
+  "Liquid edge and film at eye height",
+  "From below through the floor",
+  "Both flasks in place"
+ ],
+ "reuse": [
+  "Clear glass and White print are shared with beaker-b and graduated-cylinder"
+ ],
+ "decisions": [
+  {
+   "question": "Print 2000 ml like the real one?",
+   "chosen": "1500 ml, the true volume of this body",
+   "why": "The original is 206 mm high; a 2000 ml scale would run into the neck."
+  },
+  {
+   "question": "Should a stopper close it?",
+   "chosen": "No stopper, only its ring mark",
+   "why": "The original flask is open."
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "open": [],
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "outline",
+   "original": "Eight straight sides from foot to neck",
+   "real": "Blown glass is round and flows softly into the neck",
+   "photos": [
+    "g3-flask-kimble",
+    "g3-flask-print"
+   ],
+   "build": "Truly round body of 40 sides near with a soft 22 change into the neck"
+  },
+  {
+   "feature": "rim and neck",
+   "original": "A second straight cone with a cut edge",
+   "real": "A round fire polished bead",
+   "photos": [
+    "g3-flask-print",
+    "g3-flask-kimble"
+   ],
+   "build": "Neck opening softly to a 4 thick round bead"
+  },
+  {
+   "feature": "glass",
+   "original": "Dark blue grey walls",
+   "real": "Clear glass, green at the edges, with a raised thick floor",
+   "photos": [
+    "g3-flask-floor",
+    "g3-flask-kimble"
+   ],
+   "build": "Clear double wall with green edges and raised floor"
+  },
+  {
+   "feature": "liquid",
+   "original": "A brown block with straight sides",
+   "real": "Liquid following the glass, thin and amber at the edge",
+   "photos": [
+    "g3-flask-liquid"
+   ],
+   "build": "Round liquid body, darker in the middle and amber at the edge"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake is really round with a scale line and a good outline",
+   "kept": "Round outline and scale stay, with a soft neck and clear glass"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary lab islands",
+   "multiplayer copy of the prison",
+   "mission hospital and a warehouse with the same drug kitchen set"
+  ]
+ },
+ "photo_sources": {
+  "g3-flask-print": {
+   "object": "flask",
+   "source": "https://commons.wikimedia.org/wiki/File:250_mL_Erlenmeyer_flask.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-flask-liquid": {
+   "object": "flask",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_Liquor.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-flask-floor": {
+   "object": "flask",
+   "source": "https://commons.wikimedia.org/wiki/File:Artistic_Crystallization,_Bottom_View.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

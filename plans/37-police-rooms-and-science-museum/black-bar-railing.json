@@ -1,0 +1,456 @@
+{
+ "object": "Black round tube railing with four thin level bars",
+ "slug": "black-bar-railing",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   33,
+   1300,
+   1550
+  ],
+  "features": [
+   "round black hand rail 33 across that bends in soft curves at the corners",
+   "posts of the same tube every 1.5 m with a thin 14 pin under the hand rail",
+   "four thin bars 13 across at even steps of 175 that run through all posts",
+   "bent corner pieces where rail and thin bars turn together",
+   "long sloped runs on both sides of the upper stair and level runs along the galleries",
+   "game colors, 0 to 255 on screen: TT_Metal02D_me: tint.py 48,48,48"
+  ],
+  "places": [
+   "sr2_intsrmispolice01 A618 (galleries and black stair, x -625.2 to -613.1, z 380.2 to 399.2, y 6.5 to 17.5) and A665 (three posts near the lobby, x -675.1 to -673.5, z 379.1 to 381.2, foot y -2.70)"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Pipe railing with multi line bars, shop welded, 1950s to 1970s",
+  "why": "the Parker Center stair sheet draws round pipe rails with bent corners; thin through bars are the common simple filling of the time and match the original",
+  "sources": [
+   "HABS CA-2923 stair sheet, https://www.loc.gov/item/ca4333/ (seen)",
+   "CRL post railing manual: clamps for 12 and 14 mm glass, post spacing (read)",
+   "VA stair guard detail SD055100-01, dated 03/01/23 (drawing seen, used only for guard shape)"
+  ],
+  "period": {
+   "introduced": "before 1980",
+   "source": "https://en.wikipedia.org/wiki/Curtain_wall_(architecture) (read there) for steel glazing with 1/4 in glass; HABS IL-1105 photos of 1951 stairs and steel members (seen)",
+   "note": "plain welded steel plate work has no product year; the bolt-through glass clamps follow the CRL manual that was read, whose own print year was not noted"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Hand rail diameter",
+   "mm": 34,
+   "from": "original A665"
+  },
+  {
+   "what": "Post diameter",
+   "mm": 34,
+   "from": "original A665"
+  },
+  {
+   "what": "Post height",
+   "mm": 1260,
+   "from": "original A618"
+  },
+  {
+   "what": "Thin bar diameter",
+   "mm": 13,
+   "from": "original A665"
+  },
+  {
+   "what": "Thin bar step",
+   "mm": 175,
+   "from": "original A665: -1.75, -1.92, -2.10"
+  },
+  {
+   "what": "Post spacing",
+   "mm": 1510,
+   "from": "original A618: z 381.8, 383.3, 384.85"
+  },
+  {
+   "what": "Neck pin (14 x 80)",
+   "mm": [
+    14,
+    80
+   ],
+   "from": "original A665"
+  },
+  {
+   "what": "Hand rail top above floor",
+   "mm": 1340,
+   "from": "original A665, -1.36 over -2.70"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-pk-stairdet",
+   "g10-st-rails"
+  ],
+  "back": [
+   "g10-st-prison"
+  ],
+  "side": [
+   "g37-st-guard",
+   "g10-st-side"
+  ],
+  "top": [
+   "g10-st-down",
+   "g37-gr-rail"
+  ],
+  "underside": [
+   "g37-gr-base",
+   "g37-gr-saddle"
+  ]
+ },
+ "parts": [
+  {
+   "id": "hand-rail",
+   "shape": "Round tube 34 across, 24 segments near, bends of 120 radius at the corners, ends closed by a flat disc",
+   "size_mm": [
+    34,
+    34,
+    6000
+   ],
+   "joins": "welded on the neck pins, butt welds ground",
+   "photos": [
+    "g37-pk-stairdet",
+    "g37-st-guard"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "paint polished to dark metal along the top",
+    "ground weld ring every 6000",
+    "ring scratches"
+   ]
+  },
+  {
+   "id": "neck-pins",
+   "shape": "Round pins 14 across and 80 long that stand in the middle of each post head and carry the rail",
+   "size_mm": [
+    14,
+    80,
+    14
+   ],
+   "joins": "welded at both ends",
+   "photos": [
+    "g37-st-guard",
+    "g37-gr-rail"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "weld bead ring",
+    "dust on the post head"
+   ]
+  },
+  {
+   "id": "posts",
+   "shape": "Round tubes 34 across, 1260 high, closed heads with a 2 bevel",
+   "size_mm": [
+    34,
+    1260,
+    34
+   ],
+   "joins": "welded on a foot plate or let into the tread end",
+   "photos": [
+    "g37-gr-posts",
+    "g37-gr-base"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "kick marks at 200",
+    "chips to grey primer"
+   ]
+  },
+  {
+   "id": "thin-bars",
+   "shape": "Four round bars 13 across that pass through drilled holes in each post, bent with the rail at corners with 60 radius",
+   "size_mm": [
+    13,
+    13,
+    6000
+   ],
+   "joins": "tack welded in the post holes",
+   "photos": [
+    "g10-st-rails",
+    "g37-pk-stairdet"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "one bar bowed by 8 between two posts",
+    "paint cracks at the holes"
+   ]
+  },
+  {
+   "id": "foot-plates",
+   "shape": "Round plates 90 across and 8 thick with three countersunk screws and a small weld round the post",
+   "size_mm": [
+    90,
+    8,
+    90
+   ],
+   "joins": "screwed into the steel edge or terrazzo",
+   "photos": [
+    "g37-gr-base",
+    "g25-po-flange"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "mop dirt ring",
+    "one screw head bare",
+    "scratches"
+   ]
+  },
+  {
+   "id": "sloped-runs",
+   "shape": "Same rail along the stair slope with vertical posts at the tread ends, level return of 300 at head and foot",
+   "size_mm": [
+    7770,
+    5030,
+    34
+   ],
+   "joins": "posts bolted to the side bars of the stair",
+   "photos": [
+    "g37-st-guard",
+    "g10-st-side"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "stronger hand wear at the stair foot",
+    "bolts with washers"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "foot-screw",
+   "type": "countersunk screw",
+   "head": "flat",
+   "drive": "slotted",
+   "finish": "black paint, slot bright",
+   "size_mm": [
+    10,
+    0
+   ],
+   "count": 3,
+   "where": "per foot plate",
+   "photos": [
+    "g37-gr-base"
+   ]
+  },
+  {
+   "id": "side-bolt",
+   "type": "hex bolt with washer",
+   "head": "hex",
+   "drive": "none",
+   "finish": "black paint, chipped",
+   "size_mm": [
+    17,
+    8
+   ],
+   "count": 2,
+   "where": "per post on the stair side",
+   "photos": [
+    "g37-gr-fascia"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Black painted steel frame",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    48,
+    48,
+    48
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners from 300 to 1700",
+     "how": "dark grey steel shows as a line 1 to 3 wide"
+    },
+    {
+     "what": "cleaner film",
+     "where": "beside the glass",
+     "how": "pale dried run marks and wipe arcs"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and at door posts",
+     "how": "bare spots 3 to 15, a few with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces of level bars",
+     "how": "grey film, thick where no hand reaches"
+    },
+    {
+     "what": "hand polish",
+     "where": "upper third of the hand rail",
+     "how": "smooth dark metal shine, 20 wide, soft edge"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m along the bar, each bar offset; edge wear from a curvature mask in the second UV set"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Black painted steel frame"
+  ],
+  "labels and print": {
+   "absent": "no words on it"
+  },
+  "seams and panel gaps": [
+   "hand-rail",
+   "sloped-runs"
+  ],
+  "vents and grilles": {
+   "absent": "open bars"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": [
+   "foot-plates"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": [
+   "neck-pins",
+   "posts",
+   "thin-bars"
+  ],
+  "screens and lights": {
+   "absent": "no lamp on it"
+  },
+  "back": [
+   "thin-bars",
+   "posts"
+  ],
+  "underside": [
+   "foot-plates"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1500,
+   "keeps": "per bay of three posts: tubes 24 sided, bars 10 sided, bends, foot plates"
+  },
+  {
+   "triangles": 560,
+   "keeps": "tubes 12 sided, bars 6 sided"
+  },
+  {
+   "triangles": 190,
+   "keeps": "tubes 6 sided, bars 3 sided"
+  },
+  {
+   "triangles": 24,
+   "keeps": "one alpha plane with rail as strip"
+  }
+ ],
+ "steps": [
+  "Take the centre line of the rail from A665 and A618 with its bend points.",
+  "Sweep the hand rail tube along it with 120 radius bends.",
+  "Set posts at the original spacing and sweep the four thin bars through them.",
+  "Add pins, foot plates and stair returns.",
+  "Unwrap tubes as long strips with the seam on the lower side.",
+  "Paint hand polish on top, kicks at the foot and one bowed bar per long run."
+ ],
+ "proof": [
+  "Three post piece in the lobby beside the original.",
+  "Corner bend of rail and thin bars.",
+  "Foot plate with weld and screws.",
+  "Stair run from below against the light.",
+  "Hand rail top with polish from 1 m."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Round tubes",
+   "chosen": "24 sides near instead of 8",
+   "why": "real pipe rails are round"
+  }
+ ],
+ "open": [],
+ "repeats": "one small run and two long ones",
+ "max_distance_to_old_surface_mm": 5,
+ "openings": [],
+ "photo_sources": {
+  "g10-st-rails": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Dreigeschossiger_Zellentrakt.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-prison": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Prison_(4692413655).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-st-guard": {
+   "object": "open tread stair",
+   "source": "https://www.wbdg.org/FFC/VA/VACAD/vadetails_division05.pdf (page 3)",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-side": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_71.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-down": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(08).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-rail": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 4)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-base": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 9)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-saddle": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 12)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-posts": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 2)",
+   "license": "unstated, reference use only"
+  },
+  "g25-po-flange": {
+   "object": "dance pole stage",
+   "source": "https://sweets.construction.com/Manufacturer/KegWorks-NST154579/products/5--Heavy-Duty-Floor---Ceiling-Flange---Polished-Brass---2--OD-NST762009-P",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-fascia": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 10)",
+   "license": "unstated, reference use only"
+  }
+ }
+}

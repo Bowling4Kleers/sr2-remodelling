@@ -1,0 +1,461 @@
+{
+ "object": "Heap of dark rubbish bags with cans, boxes and food packs",
+ "slug": "trash-heap",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1086,
+   495,
+   1303
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: AllTrash_01_pl [98 92 82] in set heap, trashbags2_pl [59 60 63] in set heap. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: AllTrash_01_pl [98 92 82] looks like [86 73 65] on the faces that use it. Compare the finished model with these second numbers",
+   "low heap of dark blue black tied bags",
+   "torn middle with crushed boxes, bottles and cans in white red, orange and grey",
+   "one white box with red print",
+   "spread fringe on the floor"
+  ],
+  "places": [
+   "World position x, height, z in metres. 1 in sr2_intfamismeatplant: object 823 at -560.8, 5.4, 606.3. One heap lies in a corner of the hall."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "polythene refuse sacks with loose waste",
+  "why": "The bag photos show knots, stretch folds, shine lines, holes and mixed cartons; the litter photos show flat cups and papers on the floor.",
+  "sources": [
+   "big heap of tied plastic bags against a brick wall - https://www.flickr.com/photos/stevebarrowphotography/55155290709/",
+   "white and black tied bags with cardboard - https://www.flickr.com/photos/samuelandaudreymedianetwork/55143697444/",
+   "heap of clear and dark bags - https://www.flickr.com/photos/stevebarrowphotography/55155053086/",
+   "heap of thrown away bags and cartons beside a path - https://commons.wikimedia.org/wiki/File:2023-06-08,_Viewpoint_Park,_Tacoma,_Washington,_009.jpg",
+   "loose cups and papers on worn asphalt round a bin; torn bag beside it - https://commons.wikimedia.org/wiki/File:2023-06-08,_Viewpoint_Park,_Tacoma,_Washington,_005.jpg"
+  ],
+  "period": {
+   "introduced": 1950,
+   "source": "https://en.wikipedia.org/wiki/Bin_bag (Wikipedia, Bin bag)",
+   "note": "Page opened and the year read there. The page gives 1950 for black plastic bags."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (1086 x 495 x 1303)",
+   "mm": [
+    1086,
+    495,
+    1303
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "single bag (520 x 380 x 480)",
+   "mm": [
+    520,
+    380,
+    480
+   ],
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "film fold",
+   "mm": 6,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "knot height",
+   "mm": 70,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "can across",
+   "mm": 66,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "carton (230 x 160 x 60)",
+   "mm": [
+    230,
+    160,
+    60
+   ],
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "torn hole (300 x 220)",
+   "mm": [
+    300,
+    220
+   ],
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-tr-blue",
+   "g39-tr-alley"
+  ],
+  "back": [
+   "g39-tr-white"
+  ],
+  "side": [
+   "g39-tr-alley",
+   "g29-li-bags"
+  ],
+  "top": [
+   "g29-li-bags",
+   "g39-tr-white"
+  ],
+  "underside": {
+   "none": "the lower side of a heap is never seen in photos",
+   "tried": [
+    "Flickr tag tarpaulin",
+    "Flickr tags rug striped",
+    "library search rug, tarp, velvet",
+    "Flickr tags blood floor",
+    "Flickr tag garbagebags"
+   ],
+   "instead": "build closed bag bodies with flat floor contact and a wet dark ring on the floor"
+  }
+ },
+ "parts": [
+  {
+   "id": "bags",
+   "shape": "Five soft bags with pressed contact faces, sharp stretch folds that run to the knot and bulges from the content.",
+   "size_mm": [
+    520,
+    380,
+    480
+   ],
+   "joins": "lie on the floor and on each other",
+   "photos": [
+    "g39-tr-blue",
+    "g39-tr-alley"
+   ],
+   "material": "Dark bag film",
+   "details": [
+    "knot with ears",
+    "small holes",
+    "shine lines"
+   ]
+  },
+  {
+   "id": "torn-bag",
+   "shape": "One bag ripped open with film rags round the hole, content rolls out.",
+   "size_mm": [
+    560,
+    300,
+    520
+   ],
+   "joins": "lies in the middle of the heap",
+   "photos": [
+    "g39-tr-white",
+    "g29-li-bags"
+   ],
+   "material": "Dark bag film",
+   "details": [
+    "rag edges",
+    "stretched film",
+    "content seen in the depth"
+   ]
+  },
+  {
+   "id": "cartons",
+   "shape": "Crushed food boxes and one white box with red stripes, corners pressed.",
+   "size_mm": [
+    230,
+    160,
+    60
+   ],
+   "joins": "lie in the hole and on the bags",
+   "photos": [
+    "g29-li-binbase",
+    "g39-tr-white"
+   ],
+   "material": "Printed waste packs",
+   "details": [
+    "crease lines",
+    "grease spots",
+    "open flap"
+   ]
+  },
+  {
+   "id": "cans-and-bottles",
+   "shape": "Dented cans, two plastic bottles and one glass bottle, each at its own angle.",
+   "size_mm": [
+    66,
+    122,
+    66
+   ],
+   "joins": "lie on two or three contact points",
+   "photos": [
+    "g29-li-bags",
+    "g29-li-paper"
+   ],
+   "material": "Printed waste packs",
+   "details": [
+    "dents",
+    "open tab",
+    "sticky rest"
+   ]
+  },
+  {
+   "id": "floor-litter",
+   "shape": "Flat papers, cups and lids round the heap edge. Papers are bent sheets, cups are crushed cones with a rolled rim.",
+   "size_mm": [
+    200,
+    6,
+    150
+   ],
+   "joins": "lie on the floor with one raised edge",
+   "photos": [
+    "g29-li-binbase",
+    "g29-li-paper"
+   ],
+   "material": "Printed waste packs",
+   "details": [
+    "footprint",
+    "torn edge"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "none-knot",
+   "type": "tied film knot",
+   "head": "soft",
+   "drive": "none",
+   "finish": "same film",
+   "size_mm": [
+    60,
+    70,
+    60
+   ],
+   "count": 5,
+   "where": "top of each bag",
+   "photos": [
+    "g39-tr-blue"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "pack",
+   "text": "Freckle Bitch's 50 wide, Bubbleburp 32 wide, Real High Soda Pop 29 wide, Pulp 45 32 wide",
+   "symbol": "",
+   "source": "game brand library, inside the sharp size of each logo, the original print is unreadable",
+   "size_mm": [
+    50,
+    20
+   ],
+   "place": "boxes and cups",
+   "sits": "flat print",
+   "brand": "Freckle Bitch's",
+   "brand_file": "",
+   "brand_texture": ""
+  }
+ ],
+ "materials": [
+  {
+   "name": "Dark bag film",
+   "scan": [
+    "Plastic012B",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.231,
+    0.235,
+    0.247
+   ],
+   "roughness": [
+    0.15,
+    0.45
+   ],
+   "wear": [
+    {
+     "what": "creases",
+     "where": "whole film to the knot",
+     "how": "sharp fold lines with pale broken colour"
+    },
+    {
+     "what": "tears and frays",
+     "where": "hole and two small spots",
+     "how": "ragged edge with loose threads 5 to 40 long"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper folds",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "water marks",
+     "where": "lower rim",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    }
+   ],
+   "uv": "10.24 px per cm, folds from a baked high detail bag"
+  },
+  {
+   "name": "Printed waste packs",
+   "scan": [
+    "Cardboard003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.384,
+    0.361,
+    0.322
+   ],
+   "roughness": [
+    0.4,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "creases",
+     "where": "corners",
+     "how": "sharp fold lines with pale broken colour"
+    },
+    {
+     "what": "old grease",
+     "where": "food boxes",
+     "how": "brown-black smooth film that catches dust, soft edge"
+    },
+    {
+     "what": "tears and frays",
+     "where": "flaps",
+     "how": "ragged edge with loose threads 5 to 40 long"
+    },
+    {
+     "what": "dark dirt line",
+     "where": "floor side",
+     "how": "1 to 8 wide, thickest in the corner"
+    }
+   ],
+   "uv": "One shared sheet of twelve packs, colours white red, orange and grey as in the original"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark bag film",
+   "Printed waste packs"
+  ],
+  "labels and print": [
+   "cartons"
+  ],
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "bags"
+  ],
+  "vents and grilles": {
+   "absent": "closed bags, holes only from damage"
+  },
+  "hinges and latches": {
+   "absent": "loose heap"
+  },
+  "feet and casters": [
+   "bags"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "film and board"
+  },
+  "back": [
+   "bags"
+  ],
+  "underside": [
+   "bags"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3400,
+   "keeps": "five bag bodies with folds and knots, twelve packs"
+  },
+  {
+   "triangles": 1450,
+   "keeps": "folds baked, eight packs"
+  },
+  {
+   "triangles": 420,
+   "keeps": "heap body with four packs"
+  },
+  {
+   "triangles": 90,
+   "keeps": "one heap body"
+  }
+ ],
+ "steps": [
+  "Sculpt three bags full of content and let them settle by cloth simulation",
+  "Bake folds, build knots and rags as geometry",
+  "Make twelve packs from the shared sheet",
+  "Build the heap on the original outline and height with real contact",
+  "Add floor litter and a wet dark ring",
+  "Check that no pack hangs in the air"
+ ],
+ "proof": [
+  "Heap from four sides beside the original",
+  "Torn bag with content close",
+  "Knot and film folds",
+  "Pack prints close",
+  "Edge of the heap on the floor",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Which names stand on the packs?",
+   "chosen": "Food names of the game only",
+   "why": "The original texture is a blur; real brands are not allowed."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-tr-blue": {
+   "object": "trash heap",
+   "source": "https://www.flickr.com/photos/stevebarrowphotography/55155290709/",
+   "license": "unstated, reference use only"
+  },
+  "g39-tr-alley": {
+   "object": "trash heap",
+   "source": "https://www.flickr.com/photos/stevebarrowphotography/55155053086/",
+   "license": "unstated, reference use only"
+  },
+  "g39-tr-white": {
+   "object": "trash heap",
+   "source": "https://www.flickr.com/photos/samuelandaudreymedianetwork/55143697444/",
+   "license": "unstated, reference use only"
+  },
+  "g29-li-bags": {
+   "object": "litter patches",
+   "source": "https://commons.wikimedia.org/wiki/File:2023-06-08,_Viewpoint_Park,_Tacoma,_Washington,_009.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-li-binbase": {
+   "object": "litter patches",
+   "source": "https://commons.wikimedia.org/wiki/File:2023-06-08,_Viewpoint_Park,_Tacoma,_Washington,_005.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-li-paper": {
+   "object": "litter patches",
+   "source": "https://commons.wikimedia.org/wiki/File:AFTERMATH_OF_THE_%22OLD_MILWAUKEE_DAYS%22_CIRCUS_PARADE_IN_DOWNTOWN_MILWAUKEE._SPECTATORS_DEPART,_TONS_OF_LITTER_REMAIN_-_NARA_-_549579.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

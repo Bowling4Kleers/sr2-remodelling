@@ -1,0 +1,645 @@
+{
+ "original": {
+  "size_mm": [
+   3300,
+   3200,
+   2700
+  ],
+  "features": [
+   "about nine blunt block shapes with flat broken faces, used again and again at other sizes and turns",
+   "sizes from 0.3 to 10.6 m corner to corner, most between 2 and 5 m",
+   "seven tints from dark cool grey (.28,.29,.29) to pale tan (.45,.43,.40)",
+   "heaps with a high middle and single blocks at the water edge"
+  ],
+  "places": [
+   "134 groups in sr2_chunk140 and sr2_chunk151: PI151_12rocks 66, PI140_02war_rocks 41, PI140_4rocks 6, PI140_6rocks 5, PI140_08_rock 4, PI140_7rocks 3, PI151_4rocks 2, PI151_08_rock01 and 01a, and one each of PI140_12rocks, PI140_02rocks, PI_rockyrock01, PI_newRocksJS01, PI151_7rocks",
+   "1,550 rocks at the foot of the cliffs, in the bays and on the slopes; a few garden stones stand in the yard; the size above is the most used middle rock (x, z, y)"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the game rocks have 92 to 134 triangles each and look like the same flat cut stone",
+   "the texture runs through the edges without any broken corner, bed or dirt line",
+   "no wet foot, algae or small stones between the blocks"
+  ],
+  "keep": [
+   "place, size, turn and tint of each rock",
+   "the heap outlines"
+  ]
+ },
+ "counterpart": {
+  "variant": "Fallen blocks of layered Silurian dolostone below a Niagara Escarpment cliff, Georgian Bay shore",
+  "why": "The rocks lie under the dolostone cliffs of the same island and share their texture in SR2; real blocks there break along beds and cracks into the same flat sided blunt blocks.",
+  "sources": [
+   "https://planetearth.utsc.utoronto.ca/georgianbay/mod7.html (read: dolostone caprock, broken blocks at the cliff base, old white cedars rooted in the cracks)",
+   "https://en.wikipedia.org/wiki/Niagara_Escarpment (read: dolostone cap over weaker shale, undercut into a cliff; Bruce Peninsula, Manitoulin, Door Peninsula)",
+   "https://planetearth.utsc.utoronto.ca/georgianbay/news/Nottawasaga_2021_10_10.html (read: layers under 1 cm, jointed and broken dolostone blocks)",
+   "https://en.wikipedia.org/wiki/Cladophora (read: branching green thread algae in lakes with hard alkaline water)",
+   "https://en.wikipedia.org/wiki/Verrucaria_nigrescens (read: dark brown to black crust 0.1 to 0.5 mm thick on limestone and dolostone)",
+   "https://commons.wikimedia.org/wiki/File:20150704_-_048_-_Flowerpot_Island%2C_Fathom_Five_National_Marine_Park%2C_Ont._-_Crown_Prince_of_the_Island.jpg (photo)",
+   "https://commons.wikimedia.org/wiki/File:20150704_-_037_-_Flowerpot_Island%2C_Fathom_Five_National_Marine_Park%2C_Ont._-_King_of_the_Island.jpg (photo)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://en.wikipedia.org/wiki/Niagara_Escarpment (read: dolostone cap over weaker shale, undercut into a cliff; Bruce Peninsula, Manitoulin, Door Peninsula)",
+   "note": "Natural bedrock and loose stone. It was formed long before any building and has no maker or year."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "most used rock width x depth x height",
+   "mm": [
+    3300,
+    3200,
+    2700
+   ],
+   "from": "measured on the SR2 mesh, zero is its lowest point, about one fifth of it is buried"
+  },
+  {
+   "what": "rocks from 1 to 2 m corner to corner",
+   "mm": 295,
+   "from": "counted on the SR2 meshes, number of rocks"
+  },
+  {
+   "what": "rocks from 2 to 3 m corner to corner",
+   "mm": 574,
+   "from": "counted on the SR2 meshes, number of rocks"
+  },
+  {
+   "what": "rocks from 3 to 5 m corner to corner",
+   "mm": 541,
+   "from": "counted on the SR2 meshes, number of rocks"
+  },
+  {
+   "what": "largest rock corner to corner",
+   "mm": 10600,
+   "from": "measured in PI_rockyrock01"
+  },
+  {
+   "what": "smallest garden stone",
+   "mm": 300,
+   "from": "measured in PI140_08_rock05 to 12"
+  },
+  {
+   "what": "bed lines on a block",
+   "mm": [
+    60,
+    400
+   ],
+   "from": "estimate from g28-rock-gull, taking the gull as 450 mm long"
+  },
+  {
+   "what": "broken corner radius",
+   "mm": [
+    15,
+    90
+   ],
+   "from": "estimate from g28-rock-slabs"
+  },
+  {
+   "what": "solution pits",
+   "mm": [
+    20,
+    200
+   ],
+   "from": "estimate from g28-rock-pit"
+  },
+  {
+   "what": "largest move of the new surface",
+   "mm": [
+    80,
+    120
+   ],
+   "from": "chosen: 80 mm out, 120 mm in, scaled with the rock"
+  }
+ ],
+ "views": {
+  "front": [
+   "g28-rock-slabs",
+   "g28-rock-beach",
+   "g28-rock-boulder"
+  ],
+  "back": [
+   "g28-rock-shore"
+  ],
+  "side": [
+   "g28-rock-pile"
+  ],
+  "top": [
+   "g28-rock-talus",
+   "g28-rock-shoal",
+   "g28-rock-algae"
+  ],
+  "underside": {
+   "none": "No photo shows the lower side of a lying block, it is pressed into gravel or water in every picture found.",
+   "tried": [
+    "Flowerpot Island rocks",
+    "Bruce Peninsula National Park rocks",
+    "Cyprus Lake Grotto boulders",
+    "talus Niagara Escarpment"
+   ],
+   "instead": "Build a rough flat bed face with soil and gravel stuck to it and a dark damp rim 100 mm high at the ground."
+  }
+ },
+ "parts": [
+  {
+   "id": "block-body",
+   "shape": "Nine sculpted blocks, one over each SR2 base shape: flat bed faces above and below, broken upright faces with steps, one long crack, blunt corners.",
+   "size_mm": [
+    3300,
+    3200,
+    2700
+   ],
+   "joins": "sinks one fifth into gravel or leans on other blocks as in SR2",
+   "photos": [
+    "g28-rock-gull",
+    "g28-rock-slabs",
+    "g28-rock-pile",
+    "g28-rock-orange"
+   ],
+   "material": "DarkDolostone",
+   "details": [
+    "two to five bed lines around each block",
+    "one face with thin stacked layers",
+    "one fresh pale break on every fifth copy"
+   ]
+  },
+  {
+   "id": "pale-blocks",
+   "shape": "Copies with the pale layered rock for the lighter tints, broken from the thin beds; flatter, with board like edges.",
+   "size_mm": [
+    3000,
+    2600,
+    1200
+   ],
+   "joins": "mixed into the heaps where SR2 has pale tints",
+   "photos": [
+    "g28-rock-talus",
+    "g28-rock-slabs",
+    "g28-rock-beach"
+   ],
+   "material": "PaleBeds",
+   "details": [
+    "layers 30 to 120 mm",
+    "sharp board ends",
+    "thin loose plate on top of some"
+   ]
+  },
+  {
+   "id": "solution-pits",
+   "shape": "Round holes and hollows eaten into some upper faces, joined to short channels; real dents on the near model, painted depth farther away.",
+   "size_mm": [
+    200,
+    200,
+    90
+   ],
+   "joins": "cut into upward faces of three of the nine blocks",
+   "photos": [
+    "g28-rock-pit"
+   ],
+   "material": "DarkDolostone",
+   "details": [
+    "rims rounded",
+    "dirt and dead leaves in the bottom",
+    "holes 20 to 200 mm wide"
+   ]
+  },
+  {
+   "id": "chips",
+   "shape": "Loose broken pieces and plates between and under the blocks that close the gaps of each heap.",
+   "size_mm": [
+    250,
+    180,
+    70
+   ],
+   "joins": "lie on gravel in the gaps, 12 to 30 pieces for each heap",
+   "photos": [
+    "g28-rock-talus",
+    "g28-rock-gull",
+    "g28-rub-wall"
+   ],
+   "material": "CliffGravel",
+   "details": [
+    "angular flat plates",
+    "a few stand on edge",
+    "smaller ones collect at the foot"
+   ]
+  },
+  {
+   "id": "water-edge",
+   "shape": "Dark wet zone and green hair algae on blocks that stand in the water, from the bed up to 0.6 m above it.",
+   "size_mm": [
+    3300,
+    3200,
+    900
+   ],
+   "joins": "follows water height y -6.0 on every block, not the block itself",
+   "photos": [
+    "g28-rock-weed",
+    "g28-rock-algae",
+    "g28-rock-shoal"
+   ],
+   "material": "WaterLineRock",
+   "details": [
+    "hair 20 to 150 mm long on cards",
+    "pale dry line above",
+    "bare rubbed corners between"
+   ]
+  },
+  {
+   "id": "lichen-and-marks",
+   "shape": "Orange rings, black film and white droppings on the top faces of the highest block of a heap.",
+   "size_mm": [
+    600,
+    600,
+    1
+   ],
+   "joins": "thin layers and flat decals on the rock surface",
+   "photos": [
+    "g28-rock-orange",
+    "g28-guano-splat",
+    "g28-guano-lichen"
+   ],
+   "material": "BirdDroppings",
+   "details": [
+    "only on tops that stand free",
+    "never the same splash twice in one heap",
+    "none below 0.7 m above water"
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "DarkDolostone",
+   "scan": [
+    "Rock051",
+    "Rock028",
+    "Rock044"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.28,
+    0.29,
+    0.29
+   ],
+   "roughness": [
+    0.62,
+    0.92
+   ],
+   "uv": "Each of the nine rocks has its own 2048 px baked sheet at about 0.4 px per mm plus the world scale scans (repeat 1.3 m and 3.1 m) on top; each copy gets a random turn and shift of the scan, so no two neighbors show the same marks.",
+   "wear": [
+    {
+     "what": "black crust lichen",
+     "where": "sunny upper faces and block tops",
+     "how": "sharp edged black film patches 0.1 to 1.5 m wide, almost no height, as in g28-cliff-black"
+    },
+    {
+     "what": "orange lichen",
+     "where": "ledges and top blocks where birds sit",
+     "how": "rings 20 to 150 mm wide, open in the middle, as in g28-cliff-orange"
+    },
+    {
+     "what": "rust runs",
+     "where": "below cracks and bed joints",
+     "how": "brown orange streaks 0.3 to 2 m long that fade downward"
+    },
+    {
+     "what": "rain pits",
+     "where": "upward faces",
+     "how": "round pits 5 to 40 mm wide in groups"
+    },
+    {
+     "what": "fresh breaks",
+     "where": "edges and below overhangs, about one block in twenty",
+     "how": "pale grey tan faces with sharp edges and no lichen"
+    }
+   ],
+   "scan_use": "Rock051 for thick beds, Rock028 for jointed faces, Rock044 only as the second mix so no pattern repeats"
+  },
+  {
+   "name": "PaleBeds",
+   "scan": [
+    "Rock063",
+    "Rock022",
+    "Rock045"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.39,
+    0.39,
+    0.38
+   ],
+   "roughness": [
+    0.66,
+    0.93
+   ],
+   "uv": "The same world mapping as the dark rock, but the bed lines of the scan are turned level and stretched only along the face; the pale zone is painted by the mask between y -3.0 and y -1.0 with a wavy edge of 0.4 m.",
+   "wear": [
+    {
+     "what": "thin shadow lines",
+     "where": "every bed joint",
+     "how": "dark lines 5 to 30 mm deep, broken at the cracks"
+    },
+    {
+     "what": "tan zones",
+     "where": "one third of the pale zone",
+     "how": "warm tint (.47,.45,.43) in lens shapes 3 to 9 m long"
+    },
+    {
+     "what": "wash marks",
+     "where": "lower half of the zone",
+     "how": "smooth pale faces with rounded edges from waves"
+    },
+    {
+     "what": "green film",
+     "where": "shaded wet joints",
+     "how": "thin grey green film in the lower 20 mm of each joint"
+    }
+   ],
+   "scan_use": "Rock063 and Rock022 give the thin level beds, Rock045 gives the uneven broken fronts"
+  },
+  {
+   "name": "WaterLineRock",
+   "scan": [
+    "Rock058",
+    "Rock035",
+    "low_tide_rocks"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.2,
+    0.19,
+    0.16
+   ],
+   "roughness": [
+    0.12,
+    0.55
+   ],
+   "uv": "World mapping as above; the mask is driven by height: water stands at y -6.0, the dark wet zone reaches 0.6 m above and all rock below it.",
+   "wear": [
+    {
+     "what": "green thread algae",
+     "where": "from 0.1 m above to 1.5 m below the water",
+     "how": "hair 20 to 150 mm long on cards and as a green normal map deeper down, as in g28-rock-weed"
+    },
+    {
+     "what": "brown film",
+     "where": "from 1 m to 8 m below the water",
+     "how": "matt olive brown film that hides the bed lines"
+    },
+    {
+     "what": "dry line",
+     "where": "0.6 to 0.9 m above the water",
+     "how": "pale chalky edge 50 to 200 mm wide, broken by splash marks"
+    }
+   ],
+   "scan_use": "Rock058 and Rock035 are wet looking dark rock; low_tide_rocks gives the algae edge"
+  },
+  {
+   "name": "CliffGravel",
+   "scan": [
+    "Gravel043",
+    "river_small_rocks",
+    "Rocks023"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.39,
+    0.39
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "uv": "World mapping seen from above, 2.2 m and 5.3 m repeats mixed by noise; loose stones of real mesh hide the edge to the rock.",
+   "wear": [
+    {
+     "what": "dirt between stones",
+     "where": "flat tops and ledges",
+     "how": "grey brown fill (.30,.28,.24) in the low spots"
+    },
+    {
+     "what": "pale dust",
+     "where": "dry upper gravel",
+     "how": "light film on upward faces"
+    },
+    {
+     "what": "dark wet stones",
+     "where": "under and near the water",
+     "how": "darker by half and shinier up to 0.4 m above the water"
+    }
+   ],
+   "scan_use": "Gravel043 for tops and the foot, river_small_rocks under water, Rocks023 for bigger stones"
+  },
+  {
+   "name": "BirdDroppings",
+   "scan": [
+    "Plaster001"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.8,
+    0.79,
+    0.74
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "uv": "Decal sheet of 24 different splashes and runs, 1024 px, 1 px per mm; no splash is used twice within 6 m.",
+   "wear": [
+    {
+     "what": "rain washed runs",
+     "where": "below sitting ledges",
+     "how": "thin streaks 0.2 to 1.5 m long that fade"
+    },
+    {
+     "what": "old grey layer",
+     "where": "tops used for years",
+     "how": "flat grey white crust with cracks"
+    },
+    {
+     "what": "fresh splash",
+     "where": "a few edges",
+     "how": "white center with a dark spot"
+    }
+   ],
+   "scan_use": "only the fine crust grain of the scan is used, the shapes come from the photos g28-guano-face and g28-guano-splat"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "DarkDolostone",
+   "WaterLineRock"
+  ],
+  "labels and print": {
+   "absent": "natural rock, nothing written or printed on it"
+  },
+  "seams and panel gaps": [
+   "block-body",
+   "solution-pits"
+  ],
+  "vents and grilles": {
+   "absent": "solid natural rock without grilles"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens on natural rock"
+  },
+  "feet and casters": {
+   "absent": "the rock grows out of or lies on the ground"
+  },
+  "cables and strain relief": {
+   "absent": "nothing electrical on the rock"
+  },
+  "welds": {
+   "absent": "no metal in the rock"
+  },
+  "screens and lights": {
+   "absent": "nothing lit on the rock"
+  },
+  "back": [
+   "block-body",
+   "pale-blocks"
+  ],
+  "underside": [
+   "block-body",
+   "chips"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1500,
+   "keeps": "one block closer than 25 m: beds, steps, crack, broken corners"
+  },
+  {
+   "triangles": 450,
+   "keeps": "25 to 70 m: outline and big steps, cracks in the normal map"
+  },
+  {
+   "triangles": 130,
+   "keeps": "70 to 180 m: as many triangles as the SR2 rock, new baked shading"
+  },
+  {
+   "triangles": 40,
+   "keeps": "farther than 180 m: hull only, whole heap joined to one mesh"
+  }
+ ],
+ "steps": [
+  "Read each of the 1,550 rocks from the SR2 groups with its place, turn, size and tint and name which of the nine base shapes it is.",
+  "Sculpt nine dolostone blocks, each inside the hull of one base shape, never more than 80 mm out or 120 mm in on the 3.3 m size.",
+  "Cut bed lines level in the block and then turn some blocks, so fallen ones show upright and slanted beds.",
+  "Bake height, hollow, edge and up direction masks at 2048 px and make the four detail levels.",
+  "Place the new blocks with the SR2 matrices as copies of nine meshes; give each copy its tint, a random scan shift and its own lichen amount.",
+  "Add chips and plates in the gaps, lay the blocks into the gravel and hide the contact with gravel cards and a dark damp rim.",
+  "Make the wet zone by world height, add hair algae cards only between y -7.5 and y -5.9 and bird marks on the free tops.",
+  "Check that no two copies of the same block stand side by side with the same turn; swap one if they do."
+ ],
+ "proof": [
+  "one block from five sides next to the SR2 block",
+  "heap PI140_02war_rocks20 beside the original from the same place",
+  "whole rock beach at boat height with wet line",
+  "close view of beds, pits, lichen and algae",
+  "distance map of new against old surface",
+  "four detail levels at their switch distance"
+ ],
+ "reuse": [
+  "rock scans, bed list, wet zone and droppings from island-cliffs",
+  "the same nine blocks serve sea-stack rubble and the four garden stone groups at small size"
+ ],
+ "cost": "1,550 copies of nine blocks: 2.3 million triangles only if every rock stood at level 1, 202,000 at level 3 and 62,000 at level 4. A bay view with 40 rocks near, 150 middle and the rest far costs about 230,000 triangles (estimate).",
+ "decisions": [
+  {
+   "question": "Keep single rocks or joined heaps?",
+   "chosen": "Copies of nine meshes with the SR2 matrices",
+   "why": "saves memory and keeps every place exact"
+  },
+  {
+   "question": "Are the garden stones a separate object?",
+   "chosen": "They use the small pale block at SR2 size",
+   "why": "only 14 stones of 0.3 to 1.2 m, same look"
+  },
+  {
+   "question": "PI151_08_rock01 and 01a have a cliff like extent of 47 m, what are they?",
+   "chosen": "Boulder groups",
+   "why": "they hold 31 and 33 separate rocks up to 5.7 m"
+  }
+ ],
+ "object": "Fallen dolostone boulders at the cliff foot (134 groups, 1,550 rocks)",
+ "slug": "cliff-boulders",
+ "file": "none yet",
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g28-rock-slabs": {
+   "object": "cliff boulders",
+   "source": "https://commons.wikimedia.org/wiki/File:20150704_-_057_-_Flowerpot_Island%2C_Fathom_Five_National_Marine_Park%2C_Ont._-_Rocky_Shore.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-rock-beach": {
+   "object": "cliff boulders",
+   "source": "https://commons.wikimedia.org/wiki/File:Bruce_Peninsula_National_Park_%E2%80%93_Boulder_Beach%E2%80%93_Tobermory_%E2%80%93Ontario.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-rock-boulder": {
+   "object": "cliff boulders",
+   "source": "https://commons.wikimedia.org/wiki/File:Bruce_Trail_Boulder_Beach_1.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g28-rock-shore": {
+   "object": "cliff boulders",
+   "source": "https://commons.wikimedia.org/wiki/File:Bruce_Peninsula_National_Park_in_November.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-rock-pile": {
+   "object": "cliff boulders",
+   "source": "https://commons.wikimedia.org/wiki/File:20150704_-_037_-_Flowerpot_Island%2C_Fathom_Five_National_Marine_Park%2C_Ont._-_King_of_the_Island.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-rock-talus": {
+   "object": "cliff boulders",
+   "source": "https://commons.wikimedia.org/wiki/File:Canchal%2C_Flowerpot_Island%2C_Canad%C3%A1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-rock-shoal": {
+   "object": "cliff boulders",
+   "source": "https://commons.wikimedia.org/wiki/File:Boulder_Beach%2C_Bruce_National_Park%2C_May_2018.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-rock-algae": {
+   "object": "cliff boulders",
+   "source": "https://www.inaturalist.org/observations/173530181",
+   "license": "unstated, reference use only"
+  },
+  "g28-rock-gull": {
+   "object": "cliff boulders",
+   "source": "https://commons.wikimedia.org/wiki/File:20150704_-_048_-_Flowerpot_Island%2C_Fathom_Five_National_Marine_Park%2C_Ont._-_Crown_Prince_of_the_Island.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-rock-pit": {
+   "object": "cliff boulders",
+   "source": "https://commons.wikimedia.org/wiki/File:Alvar_near_Singing_Sands.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g28-rock-weed": {
+   "object": "cliff boulders",
+   "source": "https://www.inaturalist.org/observations/110386325",
+   "license": "unstated, reference use only"
+  },
+  "g28-guano-splat": {
+   "object": "cliff boulders",
+   "source": "https://commons.wikimedia.org/wiki/File:Bird_feces.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-guano-lichen": {
+   "object": "cliff boulders",
+   "source": "https://commons.wikimedia.org/wiki/File:Bird_Droppings_-_Killarney%2C_Ontario.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

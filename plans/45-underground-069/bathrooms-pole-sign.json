@@ -1,0 +1,490 @@
+{
+ "object": "Bathrooms sign on a dark steel pole",
+ "slug": "bathrooms-pole-sign",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   519,
+   2746,
+   59
+  ],
+  "features": [
+   "white sign with rounded corners, man and woman figures in black, blue band with the word Bathrooms",
+   "dark brown-grey square tube pole",
+   "sign sits on the front near the top, pole shows 40 above it",
+   "flat plate, no foot flange drawn",
+   "sign 215,219,224, pole 87,82,82 with layers"
+  ],
+  "places": [
+   "Great hall, beside the portable toilets. 1 in sr2_ug_chunk069_cv (object at x, height, z in metres): 984 at -992.2, -87.5, 605.1"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Aluminium restroom pictogram sign bolted to a square perforated steel sign post",
+  "why": "a flat aluminium panel with rounded corners on a square tube with two bolts is the standard way such path signs are put up",
+  "sources": [
+   "US patent of 1978 sign post (library photo g14-sign-pat78)",
+   "US patent of 1999 back of a sign on a post (library photo g14-sign-pat99)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic square tube sign post; no product page was matched",
+   "note": "post and bolts as in the sign post patents of 1978 and 1999; the form has stayed the same for decades because it is joined by hand from ordinary stock material"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole sign (519 x 2746 x 59)",
+   "mm": [
+    519,
+    2746,
+    59
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Panel (519 x 640)",
+   "mm": [
+    519,
+    640
+   ],
+   "from": "read from the front picture on the measured height"
+  },
+  {
+   "what": "Pole (59 x 59)",
+   "mm": [
+    59,
+    59
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Pole above the panel",
+   "mm": 40,
+   "from": "read from the front picture"
+  },
+  {
+   "what": "Panel thickness",
+   "mm": 3,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Corner radius",
+   "mm": 38,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Blue band height",
+   "mm": 150,
+   "from": "read from the front picture"
+  },
+  {
+   "what": "Bolt distance",
+   "mm": 440,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-let-rest",
+   "g14-sign-face"
+  ],
+  "back": [
+   "g14-sign-pat99"
+  ],
+  "side": [
+   "g14-sign-pat78",
+   "g14-sign-post"
+  ],
+  "top": [
+   "g14-sign-post"
+  ],
+  "underside": [
+   "g14-sign-kit",
+   "g11-pf-base"
+  ]
+ },
+ "parts": [
+  {
+   "id": "panel",
+   "shape": "Flat aluminium sheet 3 thick with corners radius 38 and a 1 round edge",
+   "size_mm": [
+    519,
+    640,
+    3
+   ],
+   "joins": "two bolts through the pole with a washer behind",
+   "photos": [
+    "g14-sign-face",
+    "g14-sign-pat99"
+   ],
+   "material": "Printed white panel",
+   "details": [
+    "thin black border line 12 from the edge",
+    "one corner bent back 8"
+   ]
+  },
+  {
+   "id": "pole",
+   "shape": "Square steel tube 59 with 3 wall, closed by a pressed cap on top; holes 11 round every 50 on front and back",
+   "size_mm": [
+    59,
+    2746,
+    59
+   ],
+   "joins": "foot stands 250 deep in a rough concrete plug",
+   "photos": [
+    "g14-sign-post",
+    "g14-sign-pat78"
+   ],
+   "material": "Dark painted steel",
+   "details": [
+    "cap with rounded rim",
+    "holes go right through"
+   ]
+  },
+  {
+   "id": "floor-plug",
+   "shape": "Round grout plug around the pole foot, 220 across, 15 above the cave floor and broken on one side",
+   "size_mm": [
+    220,
+    15,
+    220
+   ],
+   "joins": "cast round the pole foot",
+   "photos": [
+    "g11-pf-base",
+    "g11-pf-basecr"
+   ],
+   "material": "Damp cast concrete",
+   "details": [
+    "crack from the pole corner outward"
+   ]
+  },
+  {
+   "id": "post-cap",
+   "shape": "Pressed square cap with a 12 deep skirt over the open tube end, slightly domed top and rounded corners",
+   "size_mm": [
+    63,
+    14,
+    63
+   ],
+   "joins": "tapped onto the pole end, held by four dimples",
+   "photos": [
+    "g14-sign-post"
+   ],
+   "material": "Dark painted steel",
+   "details": [
+    "paint cracked round the dimples"
+   ]
+  },
+  {
+   "id": "back-washers",
+   "shape": "Two square steel washers 40 by 3 behind the pole spread the bolt load",
+   "size_mm": [
+    40,
+    40,
+    3
+   ],
+   "joins": "pressed flat by the nuts",
+   "photos": [
+    "g14-sign-kit"
+   ],
+   "material": "Dark painted steel",
+   "details": [
+    "rust ring on the paint"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "panel-bolts",
+   "type": "hex bolt",
+   "head": "hex 13",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    8,
+    75
+   ],
+   "count": 2,
+   "where": "panel middle line, 100 below the top and above the band",
+   "photos": [
+    "g14-sign-kit"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "word",
+   "text": "Bathrooms",
+   "symbol": "man and woman figure",
+   "source": "original texture toiletsign",
+   "size_mm": [
+    480,
+    110
+   ],
+   "place": "blue band at the foot of the panel",
+   "sits": "printed flat white on blue",
+   "brand": "unbranded",
+   "brand_file": "",
+   "brand_texture": "toiletsign"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Printed white panel",
+   "scan": [
+    "PaintedMetal014",
+    "Scratches003",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.843,
+    0.859,
+    0.878
+   ],
+   "roughness": [
+    0.3,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "mineral drip film",
+     "where": "below ceiling drips, upper faces and one flank",
+     "how": "pale grey-tan crust in thin runs and dots, dull against the paint"
+    },
+    {
+     "what": "hand dirt",
+     "where": "blue band and lower edge",
+     "how": "grey smears"
+    },
+    {
+     "what": "scratches",
+     "where": "lower half",
+     "how": "fine grey lines"
+    }
+   ],
+   "uv": "one 1024 by 1260 picture, redrawn from toiletsign; back plain metal on the trim sheet"
+  },
+  {
+   "name": "Dark painted steel",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal012",
+    "Scratches003",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.341,
+    0.322,
+    0.322
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    },
+    {
+     "what": "damp foot",
+     "where": "lowest 60 to 200",
+     "how": "darker band with a pale salt edge"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Damp cast concrete",
+   "scan": [
+    "Concrete034",
+    "Concrete048",
+    "SurfaceImperfections008",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.514,
+    0.502,
+    0.471
+   ],
+   "roughness": [
+    0.7,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "water stain",
+     "where": "below edges and joints",
+     "how": "dark tongues with a pale lime rim"
+    },
+    {
+     "what": "worn lane",
+     "where": "middle of walking faces",
+     "how": "smoother, stones of the mix showing"
+    },
+    {
+     "what": "chips",
+     "where": "outer edges",
+     "how": "rough pale breaks 10 to 80 across"
+    },
+    {
+     "what": "lime crust",
+     "where": "drip lines",
+     "how": "white-tan raised dots and runs"
+    }
+   ],
+   "uv": "world mapping at 512 px per m on a 4 by 4 m sheet; second UV set at 128 px per m for stains placed by hand"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Printed white panel",
+   "Dark painted steel",
+   "Damp cast concrete"
+  ],
+  "labels and print": [
+   "panel"
+  ],
+  "seams and panel gaps": [
+   "pole"
+  ],
+  "vents and grilles": {
+   "absent": "no openings for air"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": [
+   "floor-plug"
+  ],
+  "cables and strain relief": {
+   "absent": "no electricity in it"
+  },
+  "welds": {
+   "absent": "no welded joint"
+  },
+  "screens and lights": {
+   "absent": "gives no light"
+  },
+  "back": [
+   "back-washers",
+   "pole"
+  ],
+  "underside": [
+   "floor-plug",
+   "pole"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 900,
+   "keeps": "holes, washers, bolts"
+  },
+  {
+   "triangles": 260,
+   "keeps": "holes only in the texture"
+  },
+  {
+   "triangles": 90,
+   "keeps": "square pole and panel"
+  },
+  {
+   "triangles": 24,
+   "keeps": "two crossing flat shapes"
+  }
+ ],
+ "steps": [
+  "Draw the panel picture new from toiletsign: figures, thin border, blue band, word Bathrooms.",
+  "Cut the panel with radius 38 corners and bend one corner.",
+  "Model the tube with cap and punch the hole rows.",
+  "Cast the broken floor plug and bolt the panel on.",
+  "Bevel every outer edge that a player can see from 1 m, unwrap by material and bake the fine shapes into the lower detail levels.",
+  "Paint the wear listed with each material from its cause: ceiling drips, hands, feet and damp ground; no even noise.",
+  "Place all copies from the original positions and give each its own turn of wear and drips."
+ ],
+ "proof": [
+  "Front beside the original: figures and the word Bathrooms readable.",
+  "Back with bolts, washers and holes.",
+  "Foot in the plug.",
+  "Close-up from 0.5 m at the joints and fasteners: every part touches or is held by the part named in the plan.",
+  "Back and underside pictures show finished faces without holes or missing sides.",
+  "Same camera and light as the original picture: outline, colour and proportions agree side by side."
+ ],
+ "reuse": [],
+ "decisions": [],
+ "open": [],
+ "photo_sources": {
+  "g32-let-rest": {
+   "object": "raised letters",
+   "source": "https://officesigncompany.com/dimensional-signs-stud-mount-install.aspx",
+   "license": "unstated, reference use only"
+  },
+  "g14-sign-face": {
+   "object": "traffic signal",
+   "source": "https://www.safetysign.com/products/8411/chevron-alignment-sign",
+   "license": "unstated, reference use only"
+  },
+  "g14-sign-pat99": {
+   "object": "traffic signal",
+   "source": "https://patentimages.storage.googleapis.com/pdfs/US5957425.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g14-sign-pat78": {
+   "object": "traffic signal",
+   "source": "https://patentimages.storage.googleapis.com/pdfs/US4126403.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g14-sign-post": {
+   "object": "traffic signal",
+   "source": "https://www.safetysign.com/products/8411/chevron-alignment-sign",
+   "license": "unstated, reference use only"
+  },
+  "g14-sign-kit": {
+   "object": "traffic signal",
+   "source": "https://www.safetysign.com/products/8411/chevron-alignment-sign",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-base": {
+   "object": "yard park fence",
+   "source": "https://info.isescorp.com/blog/building-designs-and-maintainability-working-together-in-harmony",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-basecr": {
+   "object": "yard park fence",
+   "source": "https://www.simplifiedbuilding.com/projects/attaching-railing-to-a-concrete-base-or-wall",
+   "license": "unstated, reference use only"
+  }
+ }
+}

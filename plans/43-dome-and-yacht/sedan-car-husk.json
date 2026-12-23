@@ -1,0 +1,577 @@
+{
+ "object": "Blue-grey wrecked four door sedan shell with loose doors and trunk lid",
+ "slug": "sedan-car-husk",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1919,
+   1375,
+   4882
+  ],
+  "features": [
+   "low four door sedan body without glass, lamps, wheels or bumper covers, doors out",
+   "trunk and hood folded up in the middle, roof slightly crushed",
+   "steering wheel and dash still there",
+   "loose front door D416, loose rear door D431 and bent trunk lid D430 as separate objects",
+   "outside dull blue-grey with dark red-brown stain layer, inside and floor rusty brown",
+   "base metal texture (mean of the whole picture) times tint: paint 87,90,96, brown 92,69,55",
+   "with the stain layer paint 76,78,77, brown 82,64,51, floor 56,43,35",
+   "tint.py lists only the stain picture here"
+  ],
+  "places": [
+   "sr2_intarmisdome01 D433 (body), D431, D416 (doors), D430 (trunk lid) and their copies in both arena areas, 68 objects lying and stacked round the track"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "American mid size four door unibody sedan of the late 1980s to early 1990s, stripped and wrecked in a demolition derby",
+  "why": "sloped nose, flat trunk, thin pillars and flush doors belong to that generation; no single model is copied and no maker badge is left",
+  "sources": [
+   "https://depts.washington.edu/vehfire/fire-pattern/index.html - University of Washington, vehicle fire patterns (photos of burnt cars)",
+   "https://patents.google.com/patent/US4328642A/en - car door, 1982 (figures seen)",
+   "https://motoiq.com/demolition-derby-tech - two derby sedans with pictures"
+  ],
+  "period": {
+   "introduced": "before 1993",
+   "source": "https://depts.washington.edu/vehfire/fire-pattern/index.html - University of Washington, vehicle fire patterns (photos of burnt cars); the page shows burnt sedans of this generation without naming the year",
+   "note": "year is an estimate from the body style; no maker page was opened"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Body (1919 x 1375 x 4882)",
+   "mm": [
+    1919,
+    1375,
+    4882
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Rear door (335 x 1147 x 986)",
+   "mm": [
+    335,
+    1147,
+    986
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Front door, lying (1214 x 1162 x 734)",
+   "mm": [
+    1214,
+    1162,
+    734
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Trunk lid, bent (1381 x 643 x 281)",
+   "mm": [
+    1381,
+    643,
+    281
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Steering wheel block (161 x 133 x 26)",
+   "mm": [
+    161,
+    133,
+    26
+   ],
+   "from": "measured, small piece of D433"
+  },
+  {
+   "what": "Sheet thickness shown",
+   "mm": 1.5,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Returned edge",
+   "mm": 12,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Pillar B width",
+   "mm": 55,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Wheel arch radius",
+   "mm": 330,
+   "from": "read from the original side view"
+  },
+  {
+   "what": "Door gap where a door still fits",
+   "mm": 5,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g43-car-burnfront",
+   "g43-car-wreckfront"
+  ],
+  "back": [
+   "g43-derby-chain"
+  ],
+  "side": [
+   "g43-car-burnside",
+   "g43-car-burnred"
+  ],
+  "top": [
+   "g43-car-cabin",
+   "g43-derby-trunk"
+  ],
+  "underside": [
+   "g43-car-under",
+   "g43-car-pan",
+   "g43-dd-flip"
+  ]
+ },
+ "parts": [
+  {
+   "id": "body-shell",
+   "shape": "Folded sheet body: roof, six pillars, fenders, rear quarters, sills; roof middle pressed 60 down, rear quarters buckled, each opening with a returned spot welded edge",
+   "size_mm": [
+    1919,
+    1375,
+    4882
+   ],
+   "joins": "one welded unit; pillars run into sills and roof rails",
+   "photos": [
+    "g43-car-burnside",
+    "g43-car-sill"
+   ],
+   "material": "Faded blue-grey car paint",
+   "details": [
+    "spot weld dimples every 40 along openings",
+    "drip rail",
+    "fuel filler hole",
+    "antenna hole"
+   ]
+  },
+  {
+   "id": "nose",
+   "shape": "Hood folded upward 180 in a ridge, open slot where the grille sat, two square lamp holes, bent radiator support behind",
+   "size_mm": [
+    1700,
+    520,
+    1150
+   ],
+   "joins": "hood hangs in one hinge; support welded to the fender aprons",
+   "photos": [
+    "g43-car-burnfront",
+    "g43-car-wreckfront",
+    "g43-car-yellow"
+   ],
+   "material": "Faded blue-grey car paint",
+   "details": [
+    "hood ribs on the underside",
+    "torn latch",
+    "two broken bumper brackets"
+   ]
+  },
+  {
+   "id": "tail",
+   "shape": "Trunk floor and rear panel pushed in 120, four tail lamp holes, plate recess without plate, lid missing",
+   "size_mm": [
+    1680,
+    560,
+    900
+   ],
+   "joins": "welded to rear quarters and floor",
+   "photos": [
+    "g43-derby-trunk",
+    "g43-derby-chain"
+   ],
+   "material": "Faded blue-grey car paint",
+   "details": [
+    "spare wheel well",
+    "two lid hinge arms",
+    "latch loop"
+   ]
+  },
+  {
+   "id": "floor",
+   "shape": "Pressed floor pan with tunnel, cross ribs, seat rails, jacking points, tank recess and folded sills, seen from both sides",
+   "size_mm": [
+    1480,
+    240,
+    3900
+   ],
+   "joins": "spot welded to sills and bulkhead",
+   "photos": [
+    "g43-car-under",
+    "g43-car-pan",
+    "g43-derby-trunk"
+   ],
+   "material": "Bare rusted floor steel",
+   "details": [
+    "drain holes 25 across with missing plugs",
+    "ripped brake line clips",
+    "exhaust hanger stubs"
+   ]
+  },
+  {
+   "id": "bulkhead-and-dash",
+   "shape": "Bulkhead sheet with pipe and cable holes, bare dash frame, three spoke steering wheel rim on its column",
+   "size_mm": [
+    1400,
+    560,
+    420
+   ],
+   "joins": "welded between the front pillars; column on two bolts",
+   "photos": [
+    "g43-car-bulkhead",
+    "g43-car-cabin",
+    "g43-car-floor"
+   ],
+   "material": "Bare rusted floor steel",
+   "details": [
+    "wheel rim with melted cover",
+    "pedal arms",
+    "heater hole"
+   ]
+  },
+  {
+   "id": "seat-frame",
+   "shape": "One front seat frame with zigzag springs, burnt foam at two corners",
+   "size_mm": [
+    520,
+    850,
+    560
+   ],
+   "joins": "bolted to floor rails with four bolts",
+   "photos": [
+    "g43-car-floor"
+   ],
+   "material": "Burnt seat steel and springs",
+   "details": [
+    "six zigzag springs",
+    "recline lever stub"
+   ]
+  },
+  {
+   "id": "loose-doors",
+   "shape": "Front and rear door as hollow shells: outer skin, inner panel with three openings, window frame, crash beam, glass channel; handles torn out",
+   "size_mm": [
+    74,
+    1160,
+    1000
+   ],
+   "joins": "lie free; two hinge halves with cut bolts on the front edge",
+   "photos": [
+    "g43-dr-fig",
+    "g43-dr-inside",
+    "g43-dr-hinge"
+   ],
+   "material": "Faded blue-grey car paint",
+   "details": [
+    "lock hole",
+    "handle hole pair",
+    "hem fold round the skin",
+    "drain slots at the lower edge"
+   ]
+  },
+  {
+   "id": "trunk-lid",
+   "shape": "Lid skin with ribbed inner frame bent to about 75 degrees across the middle",
+   "size_mm": [
+    1381,
+    643,
+    281
+   ],
+   "joins": "lies free; two hinge plates with bolt holes",
+   "photos": [
+    "g43-derby-chain",
+    "g43-derby-trunk"
+   ],
+   "material": "Faded blue-grey car paint",
+   "details": [
+    "chain hole hacked beside the latch",
+    "torn hem at one end"
+   ]
+  },
+  {
+   "id": "wire-stubs",
+   "shape": "Cut harness ends at bulkhead, lamp holes and door pillars, burnt to bare copper on the engine side",
+   "size_mm": [
+    9,
+    9,
+    160
+   ],
+   "joins": "come out of rubber sleeves in the holes",
+   "photos": [
+    "g43-car-bulkhead",
+    "g43-car-engine"
+   ],
+   "material": "Bare rusted floor steel",
+   "details": [
+    "six to nine thin wires per stub, no two alike"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "hinge-bolts",
+   "type": "hex bolt",
+   "head": "flanged hex 13",
+   "drive": "hex",
+   "finish": "rusty steel",
+   "size_mm": [
+    8,
+    22
+   ],
+   "count": 8,
+   "where": "hinge halves on doors and pillars",
+   "photos": [
+    "g43-dr-hinge"
+   ]
+  },
+  {
+   "id": "seat-bolts",
+   "type": "hex bolt",
+   "head": "flanged hex 15",
+   "drive": "hex",
+   "finish": "rusty steel",
+   "size_mm": [
+    10,
+    30
+   ],
+   "count": 4,
+   "where": "seat frame feet",
+   "photos": [
+    "g43-car-floor"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Faded blue-grey car paint",
+   "scan": [
+    "PaintedMetal004",
+    "rusty_painted_metal",
+    "Rust007",
+    "Smear005",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.298,
+    0.306,
+    0.302
+   ],
+   "roughness": [
+    0.38,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "rust runs",
+     "where": "below window lines, roof edge and handles",
+     "how": "dark red-brown streaks 20 to 160 long as in the original decal layer"
+    },
+    {
+     "what": "burnt patch",
+     "where": "roof, hood and trunk middle",
+     "how": "purple-brown core with orange rim, paint gone"
+    },
+    {
+     "what": "hits",
+     "where": "corners and doors",
+     "how": "folds with bare grey crease, rubber marks and foreign paint"
+    },
+    {
+     "what": "chalking",
+     "where": "roof and trunk",
+     "how": "pale dull film, roughness .85"
+    }
+   ],
+   "uv": "outside unfolded on two 2048 sheets; left and right side are not mirrored; doors and lid on a third sheet of 1024"
+  },
+  {
+   "name": "Bare rusted floor steel",
+   "scan": [
+    "rusty_metal_02",
+    "Rust004",
+    "Smear007",
+    "Metal049A"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.271,
+    0.212,
+    0.169
+   ],
+   "roughness": [
+    0.6,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "flaked brown rust",
+     "where": "floor and wheel arches",
+     "how": "raised scabs 1 to 3 thick"
+    },
+    {
+     "what": "track mud",
+     "where": "floor pan, sills",
+     "how": "dried clay 92,74,54 in the pressings"
+    },
+    {
+     "what": "old oil",
+     "where": "engine bay, tunnel",
+     "how": "black-brown damp film, roughness .4"
+    },
+    {
+     "what": "seam sealer",
+     "where": "joints",
+     "how": "cracked grey bead, partly gone"
+    }
+   ],
+   "uv": "floor from above and below on one 2048 sheet, bulkhead and dash on 1024"
+  },
+  {
+   "name": "Burnt seat steel and springs",
+   "scan": [
+    "Rust003",
+    "Metal064",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.235,
+    0.18,
+    0.149
+   ],
+   "roughness": [
+    0.55,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "scale",
+     "where": "springs and frame",
+     "how": "grey-brown crust"
+    },
+    {
+     "what": "burnt foam",
+     "where": "corners",
+     "how": "black hard lumps"
+    },
+    {
+     "what": "ash",
+     "where": "flat parts",
+     "how": "pale dust"
+    }
+   ],
+   "uv": "springs as cards and tubes on one 512 sheet, frame at 512 px per m"
+  }
+ ],
+ "coverage": {
+  "vents and grilles": {
+   "absent": "grille and louvres were torn out; only body openings are left"
+  },
+  "cables and strain relief": [
+   "wire-stubs"
+  ],
+  "screens and lights": {
+   "absent": "lamps are gone, only empty lamp holes remain"
+  },
+  "materials and aging": [
+   "Faded blue-grey car paint",
+   "Bare rusted floor steel"
+  ],
+  "labels and print": {
+   "absent": "no numbers, badges or words on the original"
+  },
+  "seams and panel gaps": [
+   "body-shell",
+   "loose-doors"
+  ],
+  "hinges and latches": [
+   "loose-doors",
+   "trunk-lid",
+   "nose"
+  ],
+  "feet and casters": [
+   "floor"
+  ],
+  "welds": [
+   "body-shell",
+   "floor"
+  ],
+  "back": [
+   "tail",
+   "trunk-lid"
+  ],
+  "underside": [
+   "floor"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 12500,
+   "keeps": "double sheet edges, ribs, springs, open door insides, wire stubs"
+  },
+  {
+   "triangles": 4600,
+   "keeps": "single sheet with thick edges, ribs in normal map"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "near the original outline, open cabin"
+  },
+  {
+   "triangles": 260,
+   "keeps": "closed outline with dark window areas"
+  }
+ ],
+ "steps": [
+  "Draw the side outline of a late 1980s sedan over the mesh pictures and set the four wheel arches at the measured places.",
+  "Build the shell as thin folded sheet: outer panel, returned edge of 12 and inner panel, never a solid block.",
+  "Press floor ribs, tunnel, tank well and sills, then set the bulkhead with its open holes.",
+  "Bend pillars, roof edge and nose as the mesh shows, then add small secondary folds of 5 to 40.",
+  "Model the loose pieces: front door, rear door and folded trunk lid, each with its own inside, hinges and latch hole.",
+  "Put rust tears where water collects and cut them through with thin torn edges.",
+  "Bake and paint base colour, the original stain layer, mud and soot until the sheet average meets 76,78,77 outside and 82,64,51 inside.",
+  "Set each copy with its original turn and tilt, let it stand on floor pan or tires without sinking more than 20."
+ ],
+ "proof": [
+  "Side, front and top beside D433 in the same scale and turn.",
+  "Look through the door opening: floor, seat, dash, no solid block.",
+  "From below: pressed pan, tunnel, sills.",
+  "Loose front and rear door from both sides beside D416 and D431.",
+  "Trunk lid beside D430 from the side showing the same bend."
+ ],
+ "reuse": [
+  "14-docks/car-husk: rust, floor and mud sheets, shape is new"
+ ],
+ "decisions": [
+  {
+   "question": "Names in the list",
+   "chosen": "part names corrected",
+   "why": "the picture files trunk and hood show two doors; the bent sheet called door is the trunk lid"
+  },
+  {
+   "question": "Racing number or derby paint",
+   "chosen": "none is added",
+   "why": "the original shells carry no numbers; words would be an invention"
+  }
+ ],
+ "open": [],
+ "photo_sources": {}
+}

@@ -1,0 +1,490 @@
+{
+ "object": "Dark steel door frames and crossbar exit devices of the arena exits",
+ "slug": "arena-door-surrounds",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   8412,
+   4125,
+   2800
+  ],
+  "features": [
+   "large outer frame bent in plan by a few degrees in the middle: 8251 wide and 4125 high at double exits, 3252 wide at single ones, square dark steel posts and lintel",
+   "inner door frame 2813 by 2406 (double) or 1563 wide (single), about 110 deep",
+   "crossbar at waist height on each leaf: round-looking bar 907 long, 47 by 55 thick, between two angled end arms 160 by 161 by 63",
+   "all in dark blue-grey steel, texture times tint 51,56,60 and with layers 50 to 51, 55 to 56, 58 to 60",
+   "one set (D398) has wrongly coloured end faces"
+  ],
+  "places": [
+   "sr2_intarmisdome01 D389 to D402, the same in sr2_intarmisdome_cars, 28 objects: 4 exits per area, two double and three single door sets"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Structural steel portal frames and hollow metal door frames with crossbar type exit devices on lever arms",
+  "why": "bar between two angled arms on end cases is the classic crossbar exit device in photo g43-pb-bar; frame profile is plain square steel",
+  "sources": [
+   "https://www.rbadoor.com/von-duprin-88-panic-device.html - dealer page with the product photo; the statement that the type is around since the 1950s was seen only in a search result",
+   "https://idighardware.com/2017/06/the-story-behind-von-duprin/ - read: a reader comment there dates the first fire exit bolt to 1904 with a patent in 1905",
+   "https://idighardware.com/2023/10/tbt-original-panic-hardware/ - photo of an old exit door bar"
+  ],
+  "period": {
+   "introduced": "before 1961",
+   "source": "https://idighardware.com/2017/06/the-story-behind-von-duprin/ - the page gives 1909 to 1961 as years when exit devices of this maker were cast by others",
+   "note": "exit bars were in production long before 1961; the exact year of the crossbar shape was seen only in a search result (1950s)"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Double outer frame (8251 x 4125 x 473)",
+   "mm": [
+    8251,
+    4125,
+    473
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Single outer frame (374 x 4125 x 3252)",
+   "mm": [
+    374,
+    4125,
+    3252
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Double door frame (2813 x 2406 x 118)",
+   "mm": [
+    2813,
+    2406,
+    118
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Single door frame (107 x 2406 x 1563)",
+   "mm": [
+    107,
+    2406,
+    1563
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Bar (907 x 47 x 55)",
+   "mm": [
+    907,
+    47,
+    55
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "End arm (63 x 160 x 161)",
+   "mm": [
+    63,
+    160,
+    161
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Bar height above the floor (about 1000)",
+   "mm": [
+    1000
+   ],
+   "from": "difference of the measured positions -105.9 and -106.9"
+  },
+  {
+   "what": "Profile of the posts (about 160 wide)",
+   "mm": [
+    160
+   ],
+   "from": "read from the original front view"
+  },
+  {
+   "what": "Case size (70 x 200 x 45)",
+   "mm": [
+    70,
+    200,
+    45
+   ],
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Steel wall",
+   "mm": 5,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g43-pb-bar",
+   "g34-dr-kick2"
+  ],
+  "back": [
+   "g43-pb-old"
+  ],
+  "side": [
+   "g43-pb-old",
+   "g43-pb-bar"
+  ],
+  "top": [
+   "g43-pb-bar"
+  ],
+  "underside": [
+   "g34-dr-kick2",
+   "g43-pb-bar"
+  ]
+ },
+ "parts": [
+  {
+   "id": "outer-frame",
+   "shape": "Portal of two square steel posts and a lintel with a bend in the middle, corners welded and ground, base plates at the foot; two widths",
+   "size_mm": [
+    8251,
+    4125,
+    473
+   ],
+   "joins": "base plates bolted to the floor, lintel anchored in the wall",
+   "photos": [
+    "g37-ro-steeldoor",
+    "g37-dr-steel"
+   ],
+   "material": "Blue-grey steel paint",
+   "details": [
+    "weld bead at the corners",
+    "paint worn at 900 to 1400",
+    "rust foot"
+   ]
+  },
+  {
+   "id": "door-frame",
+   "shape": "Pressed door frame with stop step, middle post at the double set, anchors in the filling wall; sizes 2813 and 1563 wide",
+   "size_mm": [
+    2813,
+    2406,
+    118
+   ],
+   "joins": "screwed to filling and portal, sealant line round it",
+   "photos": [
+    "g37-dr-steel",
+    "g34-dr-kick2"
+   ],
+   "material": "Blue-grey steel paint",
+   "details": [
+    "strike plate with a worn bolt hole at bar height"
+   ]
+  },
+  {
+   "id": "crossbar",
+   "shape": "Steel tube 32 across in a slightly larger sleeve look, 907 long, sagging 4, worn bright in the middle third",
+   "size_mm": [
+    907,
+    47,
+    55
+   ],
+   "joins": "pressed and pinned into both lever arms",
+   "photos": [
+    "g43-pb-bar"
+   ],
+   "material": "Worn bar metal",
+   "details": [
+    "tape scraps at one end",
+    "flat dent",
+    "paint left near the arms"
+   ]
+  },
+  {
+   "id": "lever-arms",
+   "shape": "Forged angled arms that come out of the case and turn down to the bar like the bent shape of the original, thickness 14",
+   "size_mm": [
+    63,
+    160,
+    161
+   ],
+   "joins": "turn on a pin in the case",
+   "photos": [
+    "g43-pb-bar",
+    "g43-pb-old"
+   ],
+   "material": "Worn bar metal",
+   "details": [
+    "pin head peened",
+    "scratch arc at the case"
+   ]
+  },
+  {
+   "id": "end-cases",
+   "shape": "Two upright cast cases with rounded cover, latch side with a sloped bolt, hinge side plain; 45 deep",
+   "size_mm": [
+    70,
+    200,
+    45
+   ],
+   "joins": "two screws above and below into the door leaf",
+   "photos": [
+    "g43-pb-old",
+    "g43-pb-bar"
+   ],
+   "material": "Worn bar metal",
+   "details": [
+    "paint flaked to grey cast metal",
+    "slotted screws"
+   ]
+  },
+  {
+   "id": "strike",
+   "shape": "Small roller strike on the frame that takes the latch bolt, with real pocket behind",
+   "size_mm": [
+    35,
+    75,
+    30
+   ],
+   "joins": "two screws on the door frame stop",
+   "photos": [
+    "g43-pb-bar",
+    "g43-pb-old"
+   ],
+   "material": "Worn bar metal",
+   "details": [
+    "groove worn by the bolt"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "case-screws",
+   "type": "oval head machine screw",
+   "head": "oval 11",
+   "drive": "slotted",
+   "finish": "worn steel",
+   "size_mm": [
+    6,
+    40
+   ],
+   "count": 4,
+   "where": "per bar, above and below each case",
+   "photos": [
+    "g43-pb-old"
+   ]
+  },
+  {
+   "id": "base-bolts",
+   "type": "anchor bolt with nut",
+   "head": "hex 24",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    16,
+    120
+   ],
+   "count": 4,
+   "where": "per post base plate",
+   "photos": [
+    "g37-dr-steel"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "crossbar",
+   "travel": "pushes down and in by 55 and springs back",
+   "gap_mm": 3
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Blue-grey steel paint",
+   "scan": [
+    "PaintedMetal012",
+    "Rust003",
+    "Smear005",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.2,
+    0.22,
+    0.235
+   ],
+   "roughness": [
+    0.45,
+    0.82
+   ],
+   "wear": [
+    {
+     "what": "cloudy grey",
+     "where": "wide faces",
+     "how": "as the original sheet"
+    },
+    {
+     "what": "hand grease",
+     "where": "900 to 1500 high",
+     "how": "dark shiny"
+    },
+    {
+     "what": "chips",
+     "where": "edges by the walkway",
+     "how": "bare steel and red primer"
+    },
+    {
+     "what": "rust",
+     "where": "base plates",
+     "how": "brown rings"
+    }
+   ],
+   "uv": "posts on a strip 512 by 4096 with a different start per post"
+  },
+  {
+   "name": "Worn bar metal",
+   "scan": [
+    "Metal049A",
+    "Scratches002",
+    "Rust003",
+    "Smear005"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.376,
+    0.384,
+    0.384
+   ],
+   "roughness": [
+    0.28,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "polish",
+     "where": "middle of the bar",
+     "how": "bright grey 140"
+    },
+    {
+     "what": "grime",
+     "where": "arms and case corners",
+     "how": "black-brown"
+    },
+    {
+     "what": "rust",
+     "where": "screws",
+     "how": "brown"
+    }
+   ],
+   "uv": "bar 1024 by 128, cases and arms 512 sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Blue-grey steel paint",
+   "Worn bar metal"
+  ],
+  "labels and print": {
+   "absent": "no words on the original bars"
+  },
+  "seams and panel gaps": [
+   "outer-frame",
+   "door-frame"
+  ],
+  "vents and grilles": {
+   "absent": "plain steel parts"
+  },
+  "hinges and latches": [
+   "lever-arms"
+  ],
+  "feet and casters": [
+   "outer-frame"
+  ],
+  "cables and strain relief": {
+   "absent": "no wires on them"
+  },
+  "welds": [
+   "outer-frame"
+  ],
+  "screens and lights": {
+   "absent": "no lamp on them"
+  },
+  "back": [
+   "end-cases",
+   "door-frame"
+  ],
+  "underside": [
+   "crossbar",
+   "outer-frame"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 4800,
+   "keeps": "one double set: frames, two bars with arms, cases, strikes"
+  },
+  {
+   "triangles": 1700,
+   "keeps": "arms simple, round bar with 10 sides"
+  },
+  {
+   "triangles": 380,
+   "keeps": "frames as boxes, bars 6 sided"
+  },
+  {
+   "triangles": 80,
+   "keeps": "frames and flat bars"
+  }
+ ],
+ "steps": [
+  "Trace the four frame outlines with their bend angles from D389, D392, D394 and D396.",
+  "Build the frame profile once and sweep it with mitred corners and base plates.",
+  "Make one exit bar set with case, arms, tube, latch and strike; mirror it for left leaves.",
+  "Fit bar height and length to D390 and D395; ends must touch the arms.",
+  "Paint grease, polish, chips and rust.",
+  "Place all sets in both areas; D398 and its copy get the normal steel."
+ ],
+ "proof": [
+  "Double exit from the front beside the original group.",
+  "Single exit at an angle with the bent lintel.",
+  "Close-up of one arm, pin and case.",
+  "Strike with latch bolt in its pocket.",
+  "Polished bar from the side with sag."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Which doors do the bars belong to?",
+   "chosen": "to the door leaves of the same exits",
+   "why": "the bars stand at 1.0 m in front of the leaf plane of each inner frame"
+  },
+  {
+   "question": "Maker marks",
+   "chosen": "none are used",
+   "why": "the real makers on the photos may not be named; ULTOR only as a small stamp is not needed here"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g34-dr-kick2": {
+   "object": "ward doors",
+   "source": "https://commons.wikimedia.org/wiki/File:Canaan_Valley_National_Wildlife_Refuge_Entry_front_door_installed_with_kick_plate_(49552714812).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-steeldoor": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/mt0338",
+   "license": "unstated, reference use only"
+  },
+  "g37-dr-steel": {
+   "object": "fire door with bar",
+   "source": "https://commons.wikimedia.org/wiki/File:Art_K-s_Daimy%C5%8D_The_fire_door_on_the_5th_floor_Daimy%C5%8D_1-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_20250630.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

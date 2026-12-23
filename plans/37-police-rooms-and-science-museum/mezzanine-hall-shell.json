@@ -1,0 +1,1065 @@
+{
+ "object": "Mezzanine hall and recreation room",
+ "slug": "mezzanine-hall-shell",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   90739,
+   4597,
+   38825
+  ],
+  "features": [
+   "pale oak boards over the whole hall with a grey steel border strip along every free edge",
+   "big blue-green carpet field 19.6 by 15.8 m for the recreation room",
+   "a rectangular opening with a stair beside it",
+   "slab edge 490 high in dark steel or bare concrete, grey tile ceiling on its underside",
+   "inner walls: red-brown foot band 590 high, white scored panel to 1.6 m, coursed stone above and a red-brown head 790 high",
+   "concrete back faces",
+   "game colors, 0 to 255 on screen: The_CeilTile_dw: tint.py 164,165,164 | genIntWall01: seen on the faces 132,104,76 (bb-simplediffusedecal_s, tint.py leaves this tint out) | The_carpet03_ca: tint.py 126,153,160 (seen on the faces with its layers 113,134,139) | TT_Metal02D_me: tint.py 48,48,48 | TT_Metal02D_me: tint.py 155,156,155 (seen on the faces with its layers 130,130,129) | Ter_Concrete03_co: tint.py 160,159,147 (seen on the faces with its layers 143,142,131) | genIntWall01: seen on the faces 101,45,17 (bb-simplediffusedecal_s, tint.py leaves this tint out) | C02_wallco_co: tint.py 190,185,177 (seen on the faces with its layers 180,176,168) | tw_block1_co: tint.py 231,221,211 (seen on the faces with its layers 132,122,106)"
+  ],
+  "places": [
+   "sr2_intsrmispolice01 A594 and sr2_intsrmispolice02 B1063 B1247 B1401 B1417; x -675 to -584, z 369 to 413, floor y 1.49, underside 1.00"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Mezzanine lounge floor of a 1950s to 1990s American police headquarters, after Parker Center",
+  "why": "Parker Center had staff lounges and corridors with wood wall boards, hard floors and mineral tile ceilings in a steel frame with thin slab edges; the original floor has the same build-up",
+  "sources": [
+   "https://www.loc.gov/item/ca4333/ - HABS CA-2923 Parker Center, drawings (seen)",
+   "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca4300/ca4333/data/ca4333data.pdf - written data pages (read)"
+  ],
+  "period": {
+   "introduced": "1955",
+   "source": "HABS CA-2923, written data pages, Library of Congress: Parker Center, Los Angeles police headquarters, built 1952 to 1955 (read there)",
+   "note": "lobby with terrazzo floor and marble walls, wood wall boards, mineral tile ceilings, glass partitions over wood panels, metal framed glass doors: all long before 2008"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Slab edge height",
+   "mm": 490,
+   "from": "original B1063, 1.00 to 1.49"
+  },
+  {
+   "what": "Carpet field (19650 x 15790)",
+   "mm": [
+    19650,
+    15790
+   ],
+   "from": "original B1063"
+  },
+  {
+   "what": "Opening in the floor (4800 x 11920)",
+   "mm": [
+    4800,
+    11920
+   ],
+   "from": "original, x -642.76 to -637.96, z 390.39 to 402.31"
+  },
+  {
+   "what": "Border strip width",
+   "mm": 330,
+   "from": "original A594, floor against edge lines"
+  },
+  {
+   "what": "Foot band height",
+   "mm": 590,
+   "from": "original B1417, 1.09 to 1.68, 190 above the floor"
+  },
+  {
+   "what": "White panel top above floor",
+   "mm": 1570,
+   "from": "original B1417, 3.06"
+  },
+  {
+   "what": "Stone field height",
+   "mm": 2080,
+   "from": "original B1417"
+  },
+  {
+   "what": "Wood head height",
+   "mm": 790,
+   "from": "original B1247, 4.84 to 5.63"
+  },
+  {
+   "what": "Ceiling tile field",
+   "mm": 1000,
+   "from": "original texture scale"
+  },
+  {
+   "what": "Board width",
+   "mm": 214,
+   "from": "original texture scale 3 m per 14 boards"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-ro-bare",
+   "g35-pn-gallery"
+  ],
+  "back": [
+   "g37-ro-tall2",
+   "g35-ro-corr"
+  ],
+  "side": [
+   "g37-pk-stairdet",
+   "g37-gr-fascia"
+  ],
+  "top": [
+   "g30-oed-plank",
+   "g27-op-office"
+  ],
+  "underside": [
+   "g37-ct-tile",
+   "g37-ct-grid",
+   "g4-ceilstain"
+  ]
+ },
+ "parts": [
+  {
+   "id": "board-floor",
+   "shape": "Pale oak boards 214 wide, 20 thick, running along the hall, ends staggered by 600, 2 joints",
+   "size_mm": [
+    53800,
+    20,
+    31700
+   ],
+   "joins": "nailed to battens, ends at the border strip",
+   "photos": [
+    "g30-oed-plank",
+    "g30-floor-oldpine"
+   ],
+   "material": "Pale oak boards",
+   "details": [
+    "gray lanes from stair to doors",
+    "chair dents near the machines",
+    "two boards replaced and yellower"
+   ]
+  },
+  {
+   "id": "border-strip",
+   "shape": "Flat steel plate 330 wide and 6 thick along each free edge, flush with the boards, joints every 3000",
+   "size_mm": [
+    3000,
+    6,
+    330
+   ],
+   "joins": "countersunk screws into the slab edge channel, rail posts stand on it",
+   "photos": [
+    "g36-dr-threshold",
+    "g37-gr-base"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "paint worn to bright steel beside the posts",
+    "dirt line at the boards"
+   ]
+  },
+  {
+   "id": "carpet-field",
+   "shape": "Blue-green loop carpet laid into the board floor, 9 thick, seams every 3660",
+   "size_mm": [
+    19650,
+    9,
+    15790
+   ],
+   "joins": "glued to the slab, brass strip at the boards",
+   "photos": [
+    "g27-op-seam",
+    "g25-po-carpetedge"
+   ],
+   "material": "Worn blue-green office carpet",
+   "details": [
+    "trodden ring round the game tables",
+    "coffee spots",
+    "soot specks before the hearth"
+   ]
+  },
+  {
+   "id": "slab-edge",
+   "shape": "Folded dark steel channel 490 high on the hall side, bare concrete edge on the outer sides, small drip groove under it",
+   "size_mm": [
+    3000,
+    490,
+    60
+   ],
+   "joins": "bolted to the slab every 600",
+   "photos": [
+    "g37-pk-stairdet",
+    "g37-gr-fascia",
+    "g19-co-lifts"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "joints with 4 bolts",
+    "dust",
+    "paint runs",
+    "one scraped length at the stair"
+   ]
+  },
+  {
+   "id": "foot-band",
+   "shape": "Red-brown wood boards 400 high above the floor in front of the walls, top edge rounded 3",
+   "size_mm": [
+    3000,
+    400,
+    20
+   ],
+   "joins": "screwed and plugged to the wall core",
+   "photos": [
+    "g36-ct-witness",
+    "g4-woodscuff"
+   ],
+   "material": "Red-brown wood trim",
+   "details": [
+    "shoe marks",
+    "swollen joint",
+    "chair knocks"
+   ]
+  },
+  {
+   "id": "white-panels",
+   "shape": "White scored panels 1380 high, level grooves every 500, between foot band and stone",
+   "size_mm": [
+    2000,
+    1380,
+    25
+   ],
+   "joins": "fixed to the core, 3 joints",
+   "photos": [
+    "g30-wains-school",
+    "g35-ab-surgery"
+   ],
+   "material": "White scored wall panel",
+   "details": [
+    "chair rub at 800",
+    "crack beside a door",
+    "tape rests"
+   ]
+  },
+  {
+   "id": "stone-fields",
+   "shape": "Coursed split stone 2080 high above the panels with corner stones at the ends",
+   "size_mm": [
+    17220,
+    2080,
+    60
+   ],
+   "joins": "mortared to the core",
+   "photos": [
+    "g33-sw-face",
+    "g37-gw-hearth"
+   ],
+   "material": "Coursed rubble stone facing",
+   "details": [
+    "dust ledges, plugged holes, greasy corner"
+   ]
+  },
+  {
+   "id": "wood-head",
+   "shape": "Red-brown board 790 high under the ceiling, 20 proud of the stone, lower edge rounded 3, joints every 2400",
+   "size_mm": [
+    2400,
+    790,
+    20
+   ],
+   "joins": "screwed to the core",
+   "photos": [
+    "g27-ac-panel",
+    "g36-tb-corner"
+   ],
+   "material": "Red-brown wood trim",
+   "details": [
+    "dried pale zone by the lamps",
+    "open joints"
+   ]
+  },
+  {
+   "id": "concrete-backs",
+   "shape": "Bare concrete rear faces of the short walls, form joints every 1200",
+   "size_mm": [
+    7530,
+    3750,
+    300
+   ],
+   "joins": "same body as the wall core",
+   "photos": [
+    "g17-cc-board",
+    "g37-ro-ceilhole"
+   ],
+   "material": "Grey poured concrete",
+   "details": [
+    "tie holes",
+    "pencil lines",
+    "dust"
+   ]
+  },
+  {
+   "id": "ceiling-tiles",
+   "shape": "Flat mineral fibre boards laid in the grid, one per 1000 by 1000 field, 16 thick, square edge resting on the bar flanges; one scored line each way so that a field reads as four smaller tiles; edge visible as a dark 1 line all round",
+   "size_mm": [
+    988,
+    16,
+    988
+   ],
+   "joins": "lies on the flanges of the ceiling bars, 6 play at each side",
+   "photos": [
+    "g37-ct-tile",
+    "g4-fissured",
+    "g4-ceilstain2",
+    "g37-ro-ceilhole"
+   ],
+   "material": "Fissured ceiling tile",
+   "details": [
+    "about one tile in thirty sits 2 to 4 crooked",
+    "cut border tiles at the walls with a rough grey cut edge",
+    "wet tiles hang 3 to 8 in the middle"
+   ]
+  },
+  {
+   "id": "ceiling-bars",
+   "shape": "Pressed steel tee bars, visible face 24 wide with a flat flange; main bars run the long way, cross tees click into slots every 1000; ends of main bars show a splice line",
+   "size_mm": [
+    24,
+    38,
+    3600
+   ],
+   "joins": "cross tees hook into the slots of the main bars; wires every 1200 hold the main bars",
+   "photos": [
+    "g37-ct-grid",
+    "g37-ct-tee",
+    "g4-ceilstain"
+   ],
+   "material": "White ceiling bar",
+   "details": [
+    "splice line every 3600",
+    "cross tee end laps 1 over the main flange",
+    "yellowed paint, brown rust dots near wet tiles"
+   ]
+  },
+  {
+   "id": "wall-angle",
+   "shape": "Pressed steel L strip 24 by 24 nailed level round the room, bars and cut tiles rest on it, mitred or lapped in the corners",
+   "size_mm": [
+    24,
+    24,
+    3050
+   ],
+   "joins": "nailed to the wall every 400, carries the ends of bars and tiles",
+   "photos": [
+    "g37-ct-grid",
+    "g4-tbargrid"
+   ],
+   "material": "White ceiling bar",
+   "details": [
+    "nail heads 6 across",
+    "gap of 1 to 4 against the uneven wall with a dirt line",
+    "lap joint in corners"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plug-screw",
+   "type": "wood screw under wood plug",
+   "head": "plugged",
+   "drive": "none",
+   "finish": "wood plug",
+   "size_mm": [
+    10,
+    1
+   ],
+   "count": 120,
+   "where": "wood strips every 600",
+   "photos": [
+    "g4-woodbottom"
+   ]
+  },
+  {
+   "id": "edge-bolt",
+   "type": "round head bolt",
+   "head": "dome",
+   "drive": "none",
+   "finish": "black paint, chipped",
+   "size_mm": [
+    18,
+    8
+   ],
+   "count": 210,
+   "where": "edge channel joints and every 600",
+   "photos": [
+    "g37-gr-fascia"
+   ]
+  },
+  {
+   "id": "strip-screw",
+   "type": "countersunk screw",
+   "head": "flat",
+   "drive": "slotted",
+   "finish": "bright worn steel",
+   "size_mm": [
+    10,
+    0
+   ],
+   "count": 300,
+   "where": "border strip every 300",
+   "photos": [
+    "g36-dr-threshold"
+   ]
+  },
+  {
+   "id": "angle-nail",
+   "type": "round head nail",
+   "head": "flat",
+   "drive": "none",
+   "finish": "painted over",
+   "size_mm": [
+    8,
+    1
+   ],
+   "count": 160,
+   "where": "wall angle of the ceiling every 400",
+   "photos": [
+    "g37-ct-grid"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Pale oak boards",
+   "scan": [
+    "Planks021",
+    "wood_floor_worn",
+    "Wood026",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    132,
+    104,
+    76
+   ],
+   "roughness": [
+    0.4,
+    0.78
+   ],
+   "wear": [
+    {
+     "what": "colour change",
+     "where": "board to board",
+     "how": "about five tones from honey to grey-brown, as in the original strip G21_wood"
+    },
+    {
+     "what": "walk path or water edge",
+     "where": "middle of the surface or along the wall",
+     "how": "grey dull lane, or a brown ring where water stood"
+    },
+    {
+     "what": "open joints",
+     "where": "between boards",
+     "how": "1 to 3 wide, filled with black dirt"
+    },
+    {
+     "what": "nail and filler dots",
+     "where": "two at each bearing",
+     "how": "dark round dots 4 across, some sunk 0.5"
+    }
+   ],
+   "uv": "boards 214 wide as on the 3 m sheet of the original, 1024 px per m, other start in every bay; second UV set for lanes"
+  },
+  {
+   "name": "Black painted steel frame",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    48,
+    48,
+    48
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners from 300 to 1700",
+     "how": "dark grey steel shows as a line 1 to 3 wide"
+    },
+    {
+     "what": "cleaner film",
+     "where": "beside the glass",
+     "how": "pale dried run marks and wipe arcs"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and at door posts",
+     "how": "bare spots 3 to 15, a few with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces of level bars",
+     "how": "grey film, thick where no hand reaches"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m along the bar, each bar offset; edge wear from a curvature mask in the second UV set"
+  },
+  {
+   "name": "Worn blue-green office carpet",
+   "scan": [
+    "Carpet002",
+    "Carpet012",
+    "Fabric030",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    113,
+    134,
+    139
+   ],
+   "roughness": [
+    0.82,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "trodden lane",
+     "where": "door to door and before desks",
+     "how": "pile pressed flat, 10 percent darker and slightly shiny"
+    },
+    {
+     "what": "spots",
+     "where": "near tables and seats",
+     "how": "coffee and gum spots 20 to 120 across with a darker rim"
+    },
+    {
+     "what": "edge dust",
+     "where": "against walls and furniture",
+     "how": "grey soft line 20 to 60 wide"
+    },
+    {
+     "what": "seam",
+     "where": "every 3660 (12 ft roll width)",
+     "how": "fine straight line with a few pulled loops"
+    },
+    {
+     "what": "hearth specks",
+     "where": "1500 round the fireplace",
+     "how": "tiny burnt points with melted rims"
+    }
+   ],
+   "uv": "1024 px per m on a 2 by 2 m loop sheet turned with the roll; second UV set at 128 px per m for lanes and spots"
+  },
+  {
+   "name": "Red-brown wood trim",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    101,
+    45,
+    17
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed varnish",
+     "where": "hand height and every outer edge",
+     "how": "paler orange-brown wood, dull, 5 to 30 wide"
+    },
+    {
+     "what": "dents and shoe marks",
+     "where": "lowest 200",
+     "how": "black rubber strokes and small pressed dents with bright rims"
+    },
+    {
+     "what": "dust line",
+     "where": "upper ledges and against the wall",
+     "how": "grey film with finger wipes"
+    },
+    {
+     "what": "open joints",
+     "where": "mitres and butt joints",
+     "how": "dark gap 0.5 to 1.5, varnish chipped beside it"
+    }
+   ],
+   "uv": "grain runs with the length of each strip; trim sheet 1024 px per m, every length starts at another place of the sheet"
+  },
+  {
+   "name": "White scored wall panel",
+   "scan": [
+    "Concrete046",
+    "Plaster002",
+    "PaintedPlaster016",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    199,
+    193,
+    181
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "dirt in grooves",
+     "where": "all level grooves",
+     "how": "grey-brown line, darker below 1500"
+    },
+    {
+     "what": "shoe and mop marks",
+     "where": "lowest 200",
+     "how": "black strokes and a brown splash edge"
+    },
+    {
+     "what": "bench rub",
+     "where": "400 to 950 where seats stand",
+     "how": "grey polished band 80 to 150 high"
+    },
+    {
+     "what": "chipped arrises",
+     "where": "groove edges near doors",
+     "how": "white core shows 3 to 15"
+    }
+   ],
+   "uv": "1024 px per m; four grooves on 2 by 2 m as in the texture C02_wallco; second UV set for dirt"
+  },
+  {
+   "name": "Coursed rubble stone facing",
+   "scan": [
+    "stone_tile_wall",
+    "sandstone_blocks_05",
+    "Bricks112B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    132,
+    122,
+    106
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "dark joints",
+     "where": "all mortar joints",
+     "how": "grey-brown mortar 8 to 15 wide, set back 6 to 12, dirt in the lower edge"
+    },
+    {
+     "what": "dust on ledges",
+     "where": "upper edge of every stone",
+     "how": "pale grey line, thicker below 1500"
+    },
+    {
+     "what": "hand polish",
+     "where": "900 to 1500 at outer corners and beside doors",
+     "how": "smoother, darker stone"
+    },
+    {
+     "what": "chips",
+     "where": "outer corners and near the floor",
+     "how": "lighter fresh breaks 10 to 40 across"
+    }
+   ],
+   "uv": "1024 px per m on a 4 by 4 m sheet with about 90 stones; corners get real corner stones so no course is cut; second UV set for dirt"
+  },
+  {
+   "name": "Grey poured concrete",
+   "scan": [
+    "Concrete034",
+    "Concrete046",
+    "SurfaceImperfections010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    143,
+    142,
+    131
+   ],
+   "roughness": [
+    0.65,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "all level faces",
+     "how": "grey soft layer with foot marks and wiped lines"
+    },
+    {
+     "what": "pour marks",
+     "where": "undersides and faces",
+     "how": "fine board or sheet joint every 1200, small air holes 2 to 8"
+    },
+    {
+     "what": "water stains",
+     "where": "round pipe holes and edges",
+     "how": "brown-black rims 100 to 500 across"
+    },
+    {
+     "what": "chips",
+     "where": "outer edges",
+     "how": "lighter breaks 10 to 40"
+    }
+   ],
+   "uv": "512 px per m on a 4 by 4 m sheet; second UV set for stains"
+  },
+  {
+   "name": "Fissured ceiling tile",
+   "scan": [
+    "OfficeCeiling001",
+    "OfficeCeiling005",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    164,
+    165,
+    164
+   ],
+   "roughness": [
+    0.85,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "water rings",
+     "where": "one tile in twelve, in groups of two or three",
+     "how": "tan rings with a darker edge, crossing the bar into the next tile"
+    },
+    {
+     "what": "dust streaks",
+     "where": "round vents and lamps",
+     "how": "soft grey fans 200 to 500 long"
+    },
+    {
+     "what": "sag",
+     "where": "wet tiles and the biggest spans",
+     "how": "middle hangs 3 to 8, thin shadow at the bar"
+    },
+    {
+     "what": "finger dirt",
+     "where": "tiles that were lifted",
+     "how": "grey prints and a crumbled corner 10 to 30"
+    }
+   ],
+   "uv": "tile 1000 by 1000 cells as painted in the original, each cell split by a scored line; 512 px per m, sixteen different tiles; second UV set for rings"
+  },
+  {
+   "name": "White ceiling bar",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal014",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    164,
+    165,
+    164
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "whole bar",
+     "how": "cream tone, warmer near lamps"
+    },
+    {
+     "what": "rust dots",
+     "where": "near wet tiles and splices",
+     "how": "brown points 1 to 4"
+    },
+    {
+     "what": "finger dirt",
+     "where": "beside lifted tiles",
+     "how": "grey smears"
+    }
+   ],
+   "uv": "trim strip 1024 px per m along the bar, lengths offset"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Pale oak boards",
+   "Worn blue-green office carpet",
+   "White scored wall panel"
+  ],
+  "labels and print": {
+   "absent": "no words in the shell"
+  },
+  "seams and panel gaps": [
+   "board-floor",
+   "border-strip",
+   "slab-edge",
+   "wood-head"
+  ],
+  "vents and grilles": {
+   "absent": "grilles are own objects"
+  },
+  "hinges and latches": {
+   "absent": "doors are own families"
+  },
+  "feet and casters": [
+   "foot-band"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable in the shell"
+  },
+  "welds": {
+   "absent": "channels are bolted"
+  },
+  "screens and lights": {
+   "absent": "ceiling lamps are own objects"
+  },
+  "back": [
+   "concrete-backs"
+  ],
+  "underside": [
+   "ceiling-tiles",
+   "slab-edge"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 9600,
+   "keeps": "channel with bolts, grooves, strips, sagging tiles, stone corners"
+  },
+  {
+   "triangles": 3900,
+   "keeps": "strips as boxes, tiles in the normal map"
+  },
+  {
+   "triangles": 1400,
+   "keeps": "slab with opening, walls with openings"
+  },
+  {
+   "triangles": 400,
+   "keeps": "slab and walls as planes"
+  }
+ ],
+ "steps": [
+  "Join A594 and B1063 to one slab outline with its opening and keep the edge height of 490.",
+  "Lay boards, steel border strip and carpet field in the slab top.",
+  "Fold the edge channel round every hall side with joints and bolts, leave concrete on the outer sides.",
+  "Hang the ceiling grid under the slab and place the stained and sagging tiles in groups.",
+  "Build the inner walls in their four level zones with door openings.",
+  "Paint lanes, dents, specks and edge wear in the second UV set and make four detail levels."
+ ],
+ "proof": [
+  "Hall along the boards with opening and rail line.",
+  "Recreation room carpet with fireplace and columns in place.",
+  "Slab edge from the ground hall with channel and tiles.",
+  "Wall zones at a door: foot band, panel, stone, head.",
+  "Plan view over the original outline."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Board width differs from other rooms",
+   "chosen": "214 here, 143 elsewhere",
+   "why": "the original stretches the same board picture over 3 m on this level; its look is kept"
+  },
+  {
+   "question": "Doubled ceilings in B1063",
+   "chosen": "one ceiling",
+   "why": "several faces of the original lie on top of each other"
+  }
+ ],
+ "open": [],
+ "repeats": "one level",
+ "max_distance_to_old_surface_mm": 5,
+ "openings": [
+  {
+   "what": "floor opening",
+   "place": "x -642.8 to -638.0, z 390.4 to 402.3",
+   "size_mm": [
+    4800,
+    11920
+   ]
+  },
+  {
+   "what": "hall doors",
+   "place": "B1417 x -655.3 to -652.9 and B1247 z 396.8 to 399.3",
+   "size_mm": [
+    2400,
+    2450
+   ]
+  }
+ ],
+ "photo_sources": {
+  "g37-ro-bare": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/nj1755",
+   "license": "unstated, reference use only"
+  },
+  "g35-pn-gallery": {
+   "object": "hospital shell",
+   "source": "https://www.loc.gov/item/va1823/",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-tall2": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/ca3424",
+   "license": "unstated, reference use only"
+  },
+  "g35-ro-corr": {
+   "object": "hospital shell",
+   "source": "https://www.loc.gov/item/va1521/",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-fascia": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 10)",
+   "license": "unstated, reference use only"
+  },
+  "g30-oed-plank": {
+   "object": "administrative office shell",
+   "source": "https://urbex.nl/amtsgerichtsgefangnis-oederan",
+   "license": "unstated, reference use only"
+  },
+  "g27-op-office": {
+   "object": "oval carpet platform",
+   "source": "https://commons.wikimedia.org/wiki/File:BP1_IS1_Carpeting.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-ceilstain": {
+   "object": "ward walls and floor",
+   "source": "https://www.uksuspendedceilings.co.uk/ceiling-tiles/replacement-ceiling-tiles-grid/",
+   "license": "unstated, reference use only"
+  },
+  "g30-floor-oldpine": {
+   "object": "administrative office shell",
+   "source": "https://inspectapedia.com/interiors/Age_of_Flooring.php",
+   "license": "unstated, reference use only"
+  },
+  "g36-dr-threshold": {
+   "object": "lobby outer doors",
+   "source": "https://absupply.net/pdf/Kawneer_2001_Hardware_List.pdf (page 15)",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-base": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 9)",
+   "license": "unstated, reference use only"
+  },
+  "g27-op-seam": {
+   "object": "oval carpet platform",
+   "source": "https://commons.wikimedia.org/wiki/File:Carpet_detail.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g25-po-carpetedge": {
+   "object": "dance pole stage",
+   "source": "https://www.1stdibs.com/furniture/rugs-carpets/moroccan-rugs/shag-rug-50-x-70/id-f_41348752",
+   "license": "unstated, reference use only"
+  },
+  "g19-co-lifts": {
+   "object": "concrete",
+   "source": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-witness": {
+   "object": "courtroom",
+   "source": "https://commons.wikimedia.org/wiki/File:Witness_stand_in_a_courtroom.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-woodscuff": {
+   "object": "isolation door",
+   "source": "https://taraloubadger.com/2019/08/04/repairing-scratches-on-wood/",
+   "license": "unstated, reference use only"
+  },
+  "g30-wains-school": {
+   "object": "administrative office shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Bethel_School_Marion_Co_Kansas_interior.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g35-ab-surgery": {
+   "object": "hospital shell",
+   "source": "https://www.cbsnews.com/pictures/worlds-most-eerie-abandoned-hospitals",
+   "license": "unstated, reference use only"
+  },
+  "g33-sw-face": {
+   "object": "south shore stone wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Mission_Park_Wall_2017.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-hearth": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g27-ac-panel": {
+   "object": "wood shell armchair",
+   "source": "https://www.1stdibs.com/furniture/seating/lounge-chairs/modernist-rosewood-leather-lounge-chair/id-f_15285581",
+   "license": "unstated, reference use only"
+  },
+  "g36-tb-corner": {
+   "object": "ribbed wood",
+   "source": "https://andorwillow.com/products/super-flexible-ribbed-wood-panels",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-board": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Dingleton_Boiler_House_-_detail_of_board-marked_concrete.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-ceilhole": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/ca3424",
+   "license": "unstated, reference use only"
+  },
+  "g4-fissured": {
+   "object": "ward walls and floor",
+   "source": "https://www.grainger.com/product/ARMSTRONG-Ceiling-Tile-Fissured-5NGK3",
+   "license": "unstated, reference use only"
+  },
+  "g4-ceilstain2": {
+   "object": "ward walls and floor",
+   "source": "https://www.istockphoto.com/photos/acoustic-ceiling-photos",
+   "license": "unstated, reference use only"
+  },
+  "g4-tbargrid": {
+   "object": "ward walls and floor",
+   "source": "https://engineeringdiscoveries.com/how-to-install-a-suspended-ceiling/",
+   "license": "unstated, reference use only"
+  },
+  "g4-woodbottom": {
+   "object": "isolation door",
+   "source": "https://grandentrydoors.com/blog/what-is-an-engineered-core-wood-door/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

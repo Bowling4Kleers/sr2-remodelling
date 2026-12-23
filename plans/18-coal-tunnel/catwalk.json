@@ -1,0 +1,852 @@
+{
+ "object": "Steel mesh walkways with rails and two stairs",
+ "slug": "catwalk",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   14077,
+   6697,
+   1335
+  ],
+  "features": [
+   "open diamond mesh floor on a frame of rusty beams",
+   "thin rails of square look, one top rail on posts about every 1.5 to 2 m",
+   "two wide steep stairs with 17 dark raised-pattern treads and open backs",
+   "rail ends turned back in a loop at the stair foot",
+   "upright mesh panels closing some sides",
+   "one lower stair ends on a frame that stands on the floor"
+  ],
+  "places": [
+   "frames 151_cr 12 and 15, 151 917 and 918",
+   "decks 151_cr 31, 42, 44, 45 and 65, 151 915 and 916",
+   "upright mesh 151_cr 43 and 151 912",
+   "stairs 151_cr 14 and 151 914"
+  ],
+  "frame": "each original keeps its origin, z up, walkway surface is the top of the mesh"
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, the mesh is a 32 pixel picture on a flat plane",
+   "frames are boxes and rails have four sides"
+  ],
+  "keep": [
+   "every length and height, stair rise and step count, mesh look, frame layout, rust color"
+  ]
+ },
+ "counterpart": {
+  "variant": "Industrial catwalk of welded channel frames with expanded metal grating, pipe rail and checkered plate stairs, 1950s",
+  "why": "Expanded metal grating was sold for catwalks and platforms and shows the same long diamonds as the game picture. Photos give the twisted strands, rusty rails, checkered plate and open steel stairs.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Expanded_metal (use in catwalks)",
+   "https://www.expandedmetalcompany.com (company history: first British patent 1884)",
+   "https://patents.google.com/patent/US527242 (expanded metal, US patent number of 1894)",
+   "https://patents.google.com/patent/US2408082 (sheet described for overhead walkways in plants, published 24 September 1946)",
+   "https://commons.wikimedia.org/wiki/File:2008-08-28_Metal_mesh.jpg (rusty expanded metal)",
+   "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto,_Pozo_Rotilio_5.jpg (rusty stair and rails)"
+  ],
+  "year": "about 1955",
+  "period": {
+   "introduced": 1884,
+   "source": "https://www.expandedmetalcompany.com (history page, first patent of 1884)",
+   "note": "sure for the mesh; no dated page for the checkered floor plate was found, two searches gave only undated claims, it is taken as an older common mill product"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "decks",
+   "mm": [
+    [
+     4680,
+     3642
+    ],
+    [
+     9642,
+     3642
+    ],
+    [
+     3399,
+     3642
+    ],
+    [
+     6840,
+     5234
+    ]
+   ],
+   "from": "original meshes"
+  },
+  {
+   "what": "upright mesh panels",
+   "mm": [
+    [
+     2859,
+     4606
+    ],
+    [
+     3841,
+     534
+    ]
+   ],
+   "from": "original meshes"
+  },
+  {
+   "what": "edge beam",
+   "mm": [
+    230,
+    180
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "cross beam",
+   "mm": [
+    130,
+    130
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "rail post",
+   "mm": [
+    60,
+    60,
+    1060
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "rail height above the deck",
+   "mm": 1060,
+   "from": "original mesh"
+  },
+  {
+   "what": "top rail",
+   "mm": 42,
+   "from": "1-1/4 in pipe is 42.2 outside; the original box is 60 to 70"
+  },
+  {
+   "what": "stair cr 14",
+   "mm": [
+    2955,
+    5322,
+    5378
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "stair 914",
+   "mm": [
+    4118,
+    5409,
+    6106
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "treads",
+   "mm": [
+    17,
+    2830,
+    300,
+    65
+   ],
+   "from": "original mesh: count, width, depth, thickness; 3870 wide on 914"
+  },
+  {
+   "what": "rise and going",
+   "mm": [
+    300,
+    240
+   ],
+   "from": "original mesh, estimate from 17 treads over the height"
+  },
+  {
+   "what": "stair foot frame",
+   "mm": [
+    4117,
+    811,
+    267
+   ],
+   "from": "original mesh 914"
+  },
+  {
+   "what": "mesh opening",
+   "mm": [
+    35.4,
+    127,
+    15.9
+   ],
+   "from": "4.0 lb grating: 1.395 by 5.0 in pitch, 5/8 in thick, continentalsteel.com"
+  },
+  {
+   "what": "mesh in the game picture",
+   "mm": [
+    281,
+    165
+   ],
+   "from": "measured from the uv repeat: one diamond per tile of 281 by about half of 329"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-gr-landing",
+   "g18-cp-rustrun",
+   "g10-st-side"
+  ],
+  "back": [
+   "g10-st-under",
+   "g10-st-open"
+  ],
+  "side": [
+   "g10-st-side",
+   "g10-pp-run"
+  ],
+  "top": [
+   "g18-cw-xmesh",
+   "g10-gr-plate",
+   "g18-cw-gratestair"
+  ],
+  "underside": [
+   "g10-st-under",
+   "g18-sb-cut"
+  ]
+ },
+ "parts": [
+  {
+   "id": "deck-mesh",
+   "shape": "Raised expanded metal sheet: strands 8 wide and 5 thick lie slanted, joined at bonds 16 long; long way of the diamonds across the walkway. Panels of 1220 by 2440 with cut edges.",
+   "size_mm": [
+    2440,
+    1220,
+    16
+   ],
+   "joins": "welded to the frame at every fourth bond",
+   "photos": [
+    "g18-cw-xmesh",
+    "g18-cw-xpiece",
+    "g18-cw-xclose"
+   ],
+   "material": "Rusty walkway steel",
+   "details": [
+    "one panel sags 12 between cross beams",
+    "three broken strands bent down",
+    "flat bar seam 30 wide between panels"
+   ]
+  },
+  {
+   "id": "upright-mesh",
+   "shape": "Same sheet standing in an angle frame 40 by 40 by 4, corners welded.",
+   "size_mm": [
+    2859,
+    45,
+    4606
+   ],
+   "joins": "frame bolted to posts and beam",
+   "photos": [
+    "g18-cw-xmesh",
+    "g18-tg-adit"
+   ],
+   "material": "Rusty walkway steel",
+   "details": [
+    "one corner pulled open 60",
+    "dust veil in the lower openings"
+   ],
+   "count": 2
+  },
+  {
+   "id": "edge-beam",
+   "shape": "Channel 230 high with 75 flanges facing inward and a flat top bar 180 wide, sections up to 6 m, corners mitred and welded.",
+   "size_mm": [
+    6000,
+    180,
+    230
+   ],
+   "joins": "bolted to support columns or hung from hangers",
+   "photos": [
+    "g18-sb-cut",
+    "g18-sb-ends"
+   ],
+   "material": "Rusty walkway steel",
+   "details": [
+    "weld bead at joints",
+    "bolt holes left unused",
+    "toe strip 100 high on top"
+   ]
+  },
+  {
+   "id": "cross-beam",
+   "shape": "Rolled channel 130 high with 65 wide flanges, laid across the walkway about every 1.8 m, open side facing away from the stair.",
+   "size_mm": [
+    3660,
+    65,
+    130
+   ],
+   "joins": "fitted between the edge beams with angle clips and two bolts",
+   "photos": [
+    "g18-sb-cut",
+    "g18-cw-diamond"
+   ],
+   "material": "Rusty walkway steel",
+   "details": [
+    "end cope cut round",
+    "rust drip line below"
+   ]
+  },
+  {
+   "id": "rail-post",
+   "shape": "Pipe post 48 across with a flat foot plate 110 by 90 by 10, two bolts, hidden within the original 60 square.",
+   "size_mm": [
+    60,
+    60,
+    1060
+   ],
+   "joins": "bolted to the outer face of the edge beam",
+   "photos": [
+    "g10-gr-landing",
+    "g18-cw-foot"
+   ],
+   "material": "Rusty walkway steel",
+   "details": [
+    "weld ring at foot and head",
+    "one post leans 2 degrees"
+   ],
+   "count": 33
+  },
+  {
+   "id": "rail",
+   "shape": "Top pipe 42 across with welded mitres; a second pipe at 530 height made from the same mesh line where the original shows it only on stairs.",
+   "size_mm": [
+    42,
+    42,
+    6000
+   ],
+   "joins": "welded to post heads",
+   "photos": [
+    "g10-gr-landing",
+    "g10-st-rails",
+    "g18-cp-bends"
+   ],
+   "material": "Rusty walkway steel",
+   "details": [
+    "bright brown hand wear",
+    "dent 30 long at one place"
+   ]
+  },
+  {
+   "id": "stringer",
+   "shape": "Stair side channel 230 high, 70 flanges, cut level at foot and head, lower foot plate 200 by 120.",
+   "size_mm": [
+    70,
+    230,
+    7560
+   ],
+   "joins": "bolted to floor and edge beam",
+   "photos": [
+    "g10-st-side",
+    "g10-st-rust",
+    "g18-cp-rustrun"
+   ],
+   "material": "Rusty walkway steel",
+   "details": [
+    "rust holes near the foot",
+    "flakes along the lower flange"
+   ],
+   "count": 4
+  },
+  {
+   "id": "tread",
+   "shape": "Bent checkered plate 5 thick, front edge folded down 65, back edge folded up 15, raised lugs 25 by 9 by 1.5 at right angles.",
+   "size_mm": [
+    2830,
+    300,
+    65
+   ],
+   "joins": "clip angles with two bolts to each stringer, one middle bracket below",
+   "photos": [
+    "g10-gr-plate",
+    "g10-gr-rusty",
+    "g10-gr-close",
+    "g9-tread-sheets"
+   ],
+   "material": "Worn checkered plate",
+   "details": [
+    "lugs worn flat in the middle 700",
+    "front edge bright",
+    "one tread bent down 8"
+   ],
+   "count": 34
+  },
+  {
+   "id": "stair-rail-loop",
+   "shape": "Stair pipe rail that turns down and back to the post at the foot with bends of 120 radius.",
+   "size_mm": [
+    42,
+    1060,
+    7600
+   ],
+   "joins": "posts welded to stringer top flange, six per stair",
+   "photos": [
+    "g10-st-rails",
+    "g18-cp-bends"
+   ],
+   "material": "Rusty walkway steel",
+   "details": [
+    "grip worn at the first metre",
+    "weld ring at each post"
+   ],
+   "count": 4
+  },
+  {
+   "id": "foot-frame",
+   "shape": "Channel frame 4117 by 811 by 267 under the wide stair with four anchor plates.",
+   "size_mm": [
+    4117,
+    811,
+    267
+   ],
+   "joins": "stringers bolted on top, anchors in the floor",
+   "photos": [
+    "g18-sb-foot",
+    "g18-sb-base"
+   ],
+   "material": "Rusty walkway steel",
+   "details": [
+    "coal piled in the corner",
+    "anchor thread out 30"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "frame-bolts",
+   "type": "hex bolt 5/8 in with nut",
+   "head": "hex, 24 across flats, 10 high",
+   "drive": "hex",
+   "finish": "rust with paint",
+   "size_mm": [
+    24,
+    24,
+    10
+   ],
+   "count": 168,
+   "where": "two per beam clip, four per post foot group, stringer ends; count estimated from the pieces",
+   "photos": [
+    "g18-tg-bolt",
+    "g18-tb-yellowbolts"
+   ]
+  },
+  {
+   "id": "tread-bolts",
+   "type": "hex bolt 1/2 in",
+   "head": "hex, 19 across flats, 8 high",
+   "drive": "hex",
+   "finish": "rust",
+   "size_mm": [
+    19,
+    19,
+    8
+   ],
+   "count": 136,
+   "where": "two per tread end",
+   "photos": [
+    "g18-tg-bolt",
+    "g10-gr-plate"
+   ]
+  },
+  {
+   "id": "foot-anchors",
+   "type": "hex nut on 3/4 in anchor",
+   "head": "hex, 29 across flats",
+   "drive": "hex",
+   "finish": "rust, thread 30 out",
+   "size_mm": [
+    29,
+    29,
+    40
+   ],
+   "count": 12,
+   "where": "stringer feet and foot frame",
+   "photos": [
+    "g18-sb-foot"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "maker-tag",
+   "text": "KEMPF SCAFFOLD & GEAR",
+   "source": "kempf-scaffold-gear.png from game texture e04_foil_pl; full lines set again as text",
+   "size_mm": [
+    49,
+    26
+   ],
+   "place": "outer face of each stringer at 1.2 m height, and on one edge beam",
+   "sits": "thin pressed metal tag with two rivets, dull, corner bent",
+   "brand": "Kempf Scaffold & Gear",
+   "sharp_up_to_cm": 4.9
+  },
+  {
+   "id": "load-plate",
+   "text": "MAX LOAD 100 LBS PER SQ FT",
+   "source": "own choice, plain text",
+   "size_mm": [
+    300,
+    120
+   ],
+   "place": "edge beam beside the stair head",
+   "sits": "painted steel plate with four bolts, black letters on dull white, rust at the corners"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Rusty walkway steel",
+   "scan": [
+    "rusty_metal_sheet",
+    "Rust003",
+    "PaintedMetal010",
+    "Metal017"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.4,
+    0.33,
+    0.25
+   ],
+   "roughness": [
+    0.5,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "grey-green paint rests",
+     "where": "sheltered sides",
+     "how": "islands 10 to 120 as in the original"
+    },
+    {
+     "what": "orange rust",
+     "where": "welds and mesh edges",
+     "how": "powder lines"
+    },
+    {
+     "what": "hand polish",
+     "where": "top rails",
+     "how": "smooth brown steel over 60 of the round"
+    },
+    {
+     "what": "coal mud",
+     "where": "tread corners and lower flanges",
+     "how": "black crust 2 to 6"
+    }
+   ],
+   "uv": "beam and rail strips at 1.5 px per mm, 2048 by 1024, pieces shifted along the strip",
+   "scan_use": "rusty_metal_sheet color, Rust003 pits"
+  },
+  {
+   "name": "Worn checkered plate",
+   "scan": [
+    "DiamondPlate008C",
+    "DiamondPlate009",
+    "metal_grate_rusty",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.2,
+    0.22,
+    0.24
+   ],
+   "roughness": [
+    0.35,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "polished lug tops",
+     "where": "middle of the tread",
+     "how": "bright flat ovals"
+    },
+    {
+     "what": "coal mud",
+     "where": "between lugs and back fold",
+     "how": "black fill 1 deep"
+    },
+    {
+     "what": "rust",
+     "where": "tread ends",
+     "how": "orange film"
+    },
+    {
+     "what": "bent edge",
+     "where": "front fold",
+     "how": "dull silver line"
+    }
+   ],
+   "uv": "tread top at 3 px per mm: one tile of 512 for lugs plus a wear mask per tread",
+   "scan_use": "DiamondPlate008C lug height and color"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Rusty walkway steel",
+   "Worn checkered plate"
+  ],
+  "labels and print": [
+   "stringer",
+   "edge-beam"
+  ],
+  "seams and panel gaps": [
+   "deck-mesh",
+   "edge-beam",
+   "tread"
+  ],
+  "vents and grilles": [
+   "deck-mesh",
+   "upright-mesh"
+  ],
+  "hinges and latches": {
+   "absent": "rails and stairs are fixed"
+  },
+  "feet and casters": [
+   "foot-frame",
+   "rail-post",
+   "stringer"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable on the walkway in the original"
+  },
+  "welds": [
+   "rail",
+   "rail-post",
+   "edge-beam"
+  ],
+  "screens and lights": {
+   "absent": "nothing lights up; wall lamps are other objects"
+  },
+  "back": [
+   "upright-mesh",
+   "stringer"
+  ],
+  "underside": [
+   "deck-mesh",
+   "cross-beam",
+   "tread"
+  ]
+ },
+ "kit_table": {
+  "pieces": {
+   "DM": "deck mesh",
+   "UM": "upright mesh",
+   "EB": "edge beam",
+   "CB": "cross beam",
+   "RP": "rail post and rail",
+   "ST": "stair 2955",
+   "SW": "stair 4118 with foot frame"
+  },
+  "originals": {
+   "151_cr 31 42 and 151 915": "DM 4680 by 3642",
+   "151_cr 44 and 151 916": "DM 9642 by 3642",
+   "151_cr 45": "DM 3399 by 3642",
+   "151_cr 65": "DM 6840 by 5234",
+   "151_cr 43": "UM 2859 by 4606",
+   "151 912": "UM 3841 by 534",
+   "151_cr 12": "EB and RP, 7144 by 7182",
+   "151_cr 15": "EB, CB and RP, 17751 long",
+   "151 917": "EB, 2 CB and RP, 14077 long",
+   "151 918": "EB, CB and RP, 20029 long",
+   "151_cr 14": "ST",
+   "151 914": "SW"
+  }
+ },
+ "lods": [
+  {
+   "triangles": 21000,
+   "keeps": "stair with bent treads, lugs in the height map, bolts; walkway per 4 m 6000 with real strands within 3 m of the camera"
+  },
+  {
+   "triangles": 6200,
+   "keeps": "mesh as cut-out picture with two layers for thickness, posts 10 sides, bolts as heads"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "mesh as one cut-out plane, rails 5 sides, treads as folded strips"
+  },
+  {
+   "triangles": 320,
+   "keeps": "planes and strips, rails as thin crosses, mesh fades to a half clear flat color"
+  }
+ ],
+ "steps": [
+  "Lay beams, posts and rails on the original corner points and keep the walking height equal.",
+  "Build one mesh tile 127 by 35.4 with twisted strands, repeat it to panels and bake a cut-out picture with normal and thickness.",
+  "Place panels with flat bar seams and three damaged spots.",
+  "Weld and bolt the frame: clips, copes, foot plates.",
+  "Build one tread, copy it 17 times per stair at the original steps, widen it for the second stair.",
+  "Bend the rail loops and join all rails to posts.",
+  "Add stringer feet, the foot frame and anchors.",
+  "Texture strips, paint hand and foot wear along the walking line, coal mud at the back of treads.",
+  "Set the maker tags and load plate.",
+  "Check mesh shimmer from 15 m, then tune the fade of the far level."
+ ],
+ "proof": [
+  "Walkway with rail, same angle as q1 of 917",
+  "Mesh at 300 from above",
+  "Mesh and beams from below",
+  "Tread at 300",
+  "Stair front and side over the originals",
+  "Rail loop at the stair foot",
+  "Upright mesh panel corner"
+ ],
+ "reuse": [
+  "rail and tread parts for other coal room stairs",
+  "bolts of coal-pipes",
+  "checker plate scan known from 10-prison-services"
+ ],
+ "decisions": [
+  {
+   "question": "Mesh size: game picture or real one?",
+   "chosen": "Real 127 by 35 openings",
+   "why": "The game diamonds are 281 wide, too open to walk on; the smaller mesh keeps the look at a distance and is right up close."
+  },
+  {
+   "question": "Mesh as shapes everywhere?",
+   "chosen": "Shapes only within 3 m, picture beyond",
+   "why": "A full small deck has about 7600 openings, which would cost about 365000 triangles at 48 each."
+  },
+  {
+   "question": "Rails square or round?",
+   "chosen": "Round pipe",
+   "why": "The original boxes stand for thin pipes, and the rounded loops at the stair foot show a bent pipe."
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "open": [],
+ "photo_sources": {
+  "g10-gr-landing": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Laufgitter_Treppe_und_Laufgitter-Gang_P4420737-HDR.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-side": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_71.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-under": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_72.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-open": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(07).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-run": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto,_Pozo_Rotilio_5.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cw-xmesh": {
+   "object": "catwalk",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-08-28_Metal_mesh.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-plate": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cw-gratestair": {
+   "object": "catwalk",
+   "source": "https://commons.wikimedia.org/wiki/File:Trappa_ned_till_vattnet.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-cut": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:Stahltr%C3%A4ger_(steel_profile).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cw-xpiece": {
+   "object": "catwalk",
+   "source": "https://commons.wikimedia.org/wiki/File:Curtain_germany_detail_(2).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cw-xclose": {
+   "object": "catwalk",
+   "source": "https://commons.wikimedia.org/wiki/File:Massy_rue_Alexandra_David_Neel_18.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tg-adit": {
+   "object": "tunnel gate",
+   "source": "https://commons.wikimedia.org/wiki/File:Adit_at_New_World_Mine_Site_-_Gallatin_National_Forest_(3763641290).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-ends": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_3.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cw-diamond": {
+   "object": "catwalk",
+   "source": "https://commons.wikimedia.org/wiki/File:Grid_(13085874263).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cw-foot": {
+   "object": "catwalk",
+   "source": "https://commons.wikimedia.org/wiki/File:Nut_(210887747).jpeg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-rails": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Dreigeschossiger_Zellentrakt.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-bends": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord,_Hochofen_5_--_2026_--_1482.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-rust": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:2016-05-01_15-00-52_JST_0232.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-rusty": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Tread_metal_rusty.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-close": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Texture_P7150108.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g9-tread-sheets": {
+   "object": "fence gate indoor",
+   "source": "https://www.metalsupermarkets.com/what-is-a-checker-plate/",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-foot": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:I-Tr%C3%A4ger_feuerverzinkt_mit_H%C3%A4ngeloch.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-base": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:SteelBracedFrame.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g18-tg-bolt": {
+   "object": "tunnel gate",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Fix_(186287877).jpeg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tb-yellowbolts": {
+   "object": "train bumper",
+   "source": "https://commons.wikimedia.org/wiki/File:S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

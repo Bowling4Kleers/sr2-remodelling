@@ -1,0 +1,1001 @@
+{
+ "object": "Folding A-frame road barricade with amber warning light (named traffic barrier arm)",
+ "slug": "traffic-barrier-arm",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   734,
+   870,
+   1396
+  ],
+  "features": [
+   "Two leaning halves that meet at the top; the game stores them as two objects so that they fall apart when hit",
+   "Orange and white slanted stripes on a wide top board of each half",
+   "Plain white narrow board near the foot of each half",
+   "White painted legs with grey dirt",
+   "A round amber lamp with a red-brown box, on the right leg of the front half only"
+  ],
+  "places": [
+   "Five pairs at the coal road in sr2_chunk151: 998 with 999, 1000 with 1001 near x 1522 to 1525, z -1252; 1002 with 1003, 1004 with 1005, 1006 with 1007 near x 1533 to 1539, z -1276"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the game still shows its 2008 model with painted-on detail"
+  ],
+  "keep": [
+   "the split in two halves with 425 between their origins",
+   "size of boards, legs and lamp"
+  ]
+ },
+ "counterpart": {
+  "variant": "Type I plywood A-frame barricade, white 45 in steel legs, 1/2 in plywood boards, amber battery flasher with filament bulb and two lenses, 1980s to 1990s type",
+  "why": "Same build in every point: two hinged leg frames, one 8 to 10 in striped board per side, an unstriped low board, and a bolt-on amber light at one leg top.",
+  "sources": [
+   "https://www.trans-supply.com/pg/81/type-i-plywood-barricades",
+   "https://dev.tapconet.com/product/type-i-type-ii-barricades-with-wood-panels-galv-steel-legs",
+   "https://patents.google.com/patent/US3221300/en",
+   "https://www.collectorsweekly.com/stories/308401-two-barricade-light-flashers"
+  ],
+  "period": {
+   "introduced": "by 1965",
+   "source": "https://patents.google.com/patent/US3221300/en (US patent 3221300, Warning signal device, granted 1965-11-30); https://patents.google.com/patent/US2701127/en (US patent 2701127, Road barricade, granted 1955-02-01)",
+   "note": "The 1965 patent shows the folding barricade with the flasher on top; a folding road barricade is also in a 1955 patent."
+  }
+ },
+ "brand": {
+  "lookup": [
+   "library.py brand barrier",
+   "library.py brand lamp"
+  ],
+  "result": "No game brand listed for this item",
+  "chosen": "ULTOR",
+  "file": null,
+  "texture": null,
+  "shown": "ULTOR as a worn stencil on the inner side of the low board"
+ },
+ "dimensions": [
+  {
+   "what": "one half",
+   "mm": [
+    734,
+    450,
+    1116
+   ],
+   "from": "original mesh 998"
+  },
+  {
+   "what": "both halves, open",
+   "mm": [
+    734,
+    870,
+    1396
+   ],
+   "from": "origins of 998 and 999 are 425 apart in the placement; feet reach 450 each; lamp adds 280"
+  },
+  {
+   "what": "striped board",
+   "mm": [
+    734,
+    236
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "low board",
+   "mm": [
+    690,
+    115
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "board thickness",
+   "mm": 12.7,
+   "from": "1/2 in plywood in the seller texts; original draws 38"
+  },
+  {
+   "what": "leg",
+   "mm": [
+    40,
+    38
+   ],
+   "from": "original 40 wide; bent angle leg as in the photos"
+  },
+  {
+   "what": "leg slant",
+   "mm": 21.8,
+   "from": "degrees, from 410 over 1040 on the original"
+  },
+  {
+   "what": "lamp housing",
+   "mm": [
+    207,
+    61
+   ],
+   "from": "original mesh, height over all with neck 207"
+  },
+  {
+   "what": "lens",
+   "mm": 178,
+   "from": "7 in lens in the product text"
+  },
+  {
+   "what": "battery box",
+   "mm": [
+    92,
+    149,
+    115
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "stripe width",
+   "mm": 100,
+   "from": "estimate from the original texture, about 4 light and 4 orange stripes on 734"
+  }
+ ],
+ "views": {
+  "front": [
+   "g16-bc-plywood2",
+   "g16-bc-plywood",
+   "g16-bc-tapco"
+  ],
+  "back": [
+   "g16-bc-c5",
+   "g16-wl-old-back"
+  ],
+  "side": [
+   "g16-bc-angle",
+   "g16-bc-c18",
+   "g16-bc-c4",
+   "g16-wl-pat65-fold"
+  ],
+  "top": {
+   "none": "None of the barricade photos looks down on the hinge line.",
+   "tried": [
+    "web search: Type I A-frame folding barricade plywood boards",
+    "web search: Type A barricade warning light amber 7 inch lens",
+    "Commons category: Traffic barricades",
+    "Commons category: Traffic barricades in the United States"
+   ],
+   "instead": "Two leg ends lie side by side at each hinge, 6 apart, with one bolt across; the boards show only their 12.7 thick plywood edges with layers."
+  },
+  "underside": {
+   "none": "Barricades were only photographed standing; the feet ends are not visible from below.",
+   "tried": [
+    "web search: Type III barricade plywood boards steel telespar uprights angle iron feet",
+    "web search: Type I A-frame folding barricade plywood boards",
+    "Commons category: Construction barricades",
+    "Commons category: Traffic barricades"
+   ],
+   "instead": "Leave the angle legs open below: an L cut of 3 thick steel, ground at a slant, with bare rusty edges and tar."
+  }
+ },
+ "parts": [
+  {
+   "id": "legs",
+   "shape": "Angle steel 38 by 38 by 3, open to the inside, top end rounded and drilled for the hinge bolt, bottom cut to stand flat at the slant.",
+   "size_mm": [
+    40,
+    38,
+    1116
+   ],
+   "joins": "two legs per half carry both boards; the pairs meet at the hinge bolt",
+   "photos": [
+    "g16-bc-tapco",
+    "g16-bc-angle",
+    "g16-bc-c5",
+    "g16-bc-c18"
+   ],
+   "material": "White painted leg steel",
+   "details": [
+    "paint gone from the lowest 60",
+    "leg of the back half sits inside the front leg",
+    "a kink of 4 degrees in one leg",
+    "rows of spare holes 8 across"
+   ],
+   "count": 4
+  },
+  {
+   "id": "striped-boards",
+   "shape": "Plywood board with corners rounded by 12, five layers visible on the edge, stripe sheet glued on the outer side with a 3 mm border of bare white paint.",
+   "size_mm": [
+    734,
+    12.7,
+    236
+   ],
+   "joins": "two carriage bolts into each leg, outer side of the A",
+   "photos": [
+    "g16-bc-plywood2",
+    "g16-bc-tapco",
+    "g16-bc-c17",
+    "g16-bc-wood"
+   ],
+   "material": "Striped board",
+   "details": [
+    "stripes fall toward the traffic side",
+    "sheet lifted at one corner",
+    "scrape 200 long through the orange",
+    "layers split at the lower corner"
+   ],
+   "count": 2
+  },
+  {
+   "id": "low-boards",
+   "shape": "Plain narrow board without stripes, 340 above the ground, edges soft from water.",
+   "size_mm": [
+    690,
+    12.7,
+    115
+   ],
+   "joins": "one carriage bolt into each leg",
+   "photos": [
+    "g16-bc-plywood",
+    "g16-bc-tapco",
+    "g16-bc-c4"
+   ],
+   "material": "White painted plywood",
+   "details": [
+    "swollen lower edge",
+    "mud splashes",
+    "old job number painted over"
+   ],
+   "count": 2
+  },
+  {
+   "id": "hinge",
+   "shape": "Top crossing of front and back leg with a hex bolt, a washer between the legs and a locknut that leaves 1 mm of play.",
+   "size_mm": [
+    46,
+    96,
+    40
+   ],
+   "joins": "lets the halves fold flat; a stop tab bent from the leg keeps the 45 degree opening",
+   "photos": [
+    "g16-bc-angle",
+    "g16-bc-c18",
+    "g16-bc-c5",
+    "g16-wl-pat65-fold"
+   ],
+   "material": "White painted leg steel",
+   "details": [
+    "paint worn in a half moon",
+    "rust bleeding from the washer"
+   ],
+   "count": 2
+  },
+  {
+   "id": "lamp-box",
+   "shape": "Blow-molded battery box with rounded corners, a lid with overlapping lip, moulded ribs and a hollow foot, drilled across for the lamp bolt.",
+   "size_mm": [
+    92,
+    149,
+    115
+   ],
+   "joins": "stands on the right front leg; the lens head clicks into its top",
+   "photos": [
+    "g16-wl-pat65",
+    "g16-wl-old-close",
+    "g16-wl-old-front",
+    "g16-wl-old-back",
+    "g16-wl-pat65-cut"
+   ],
+   "material": "Lamp box plastic",
+   "details": [
+    "lid line 1.5",
+    "foot has a round hole on the back",
+    "dirt in ribs",
+    "scratched corner"
+   ],
+   "period": {
+    "introduced": "by 1965",
+    "source": "https://patents.google.com/patent/US3221300/en (US patent 3221300, Warning signal device, granted 1965-11-30)",
+    "note": "Battery flasher with plastic box, filament bulb and two lenses; the pictured orange collector unit has no printed year."
+   }
+  },
+  {
+   "id": "lamp-head",
+   "shape": "Round ring 207 across and 61 thick that holds two amber lenses of 178, each with a fine grid of vertical ribs and a center bull of plain rings; six small screw ears round the ring.",
+   "size_mm": [
+    207,
+    61,
+    207
+   ],
+   "joins": "neck of 60 width pressed into the box; ring halves screwed together",
+   "photos": [
+    "g16-wl-old-front",
+    "g16-wl-pat65",
+    "g16-wl-old-close",
+    "g16-wl-old-back",
+    "g16-wl-pat65-cut"
+   ],
+   "material": "Amber lens plastic",
+   "details": [
+    "ribs 3 apart",
+    "bull 45 across",
+    "one ear broken",
+    "dust between lens and ring"
+   ],
+   "period": {
+    "introduced": "by 1965",
+    "source": "https://patents.google.com/patent/US3221300/en (US patent 3221300, Warning signal device, granted 1965-11-30)",
+    "note": "Battery flasher with plastic box, filament bulb and two lenses; the pictured orange collector unit has no printed year."
+   }
+  },
+  {
+   "id": "lamp-bulb",
+   "shape": "Tiny round glass filament bulb in a brass socket on a clear neck, standing in the middle between the two lenses and seen as a brighter point behind the ribs.",
+   "size_mm": [
+    60,
+    24,
+    60
+   ],
+   "joins": "fixed on the neck between both lenses",
+   "photos": [
+    "g16-wl-pat65",
+    "g16-wl-pat65-cut"
+   ],
+   "material": "Lamp inner parts",
+   "details": [
+    "bulb glass 11 across",
+    "one wire in the neck",
+    "no reflector dish, light goes to both sides"
+   ],
+   "period": {
+    "introduced": "by 1965",
+    "source": "https://patents.google.com/patent/US3221300/en (US patent 3221300, Warning signal device, granted 1965-11-30)",
+    "note": "Battery flasher with plastic box, filament bulb and two lenses; the pictured orange collector unit has no printed year."
+   }
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "board-bolts",
+   "type": "carriage bolt 1/4 by 1 with nut",
+   "head": "low dome 15 across, 3.5 high",
+   "drive": "nut 11 across flats",
+   "finish": "zinc, rusty nut",
+   "size_mm": [
+    15,
+    15,
+    30
+   ],
+   "count": 12,
+   "where": "two per leg in the striped boards, one per leg in the low boards",
+   "photos": [
+    "g16-bc-tapco",
+    "g16-bc-plywood",
+    "g16-bc-c17"
+   ]
+  },
+  {
+   "id": "hinge-bolts",
+   "type": "hex bolt 1/2-13 by 1-1/2 with locknut",
+   "head": "19 across flats, 8 high",
+   "drive": "hex",
+   "finish": "zinc with paint",
+   "size_mm": [
+    19,
+    19,
+    48
+   ],
+   "count": 2,
+   "where": "top of both leg pairs",
+   "photos": [
+    "g16-bc-angle",
+    "g16-bc-c18"
+   ]
+  },
+  {
+   "id": "lamp-bolt",
+   "type": "tamper resistant bolt 1/2 by 5",
+   "head": "round cup washer 32 across",
+   "drive": "special socket, only its slot pair is visible",
+   "finish": "zinc",
+   "size_mm": [
+    32,
+    32,
+    140
+   ],
+   "count": 1,
+   "where": "through box foot and leg top",
+   "photos": [
+    "g16-wl-old-back",
+    "g16-wl-old-front"
+   ]
+  },
+  {
+   "id": "ring-screws",
+   "type": "self tapping screw 3.5 by 16",
+   "head": "round head 7 across",
+   "drive": "cross recess",
+   "finish": "zinc",
+   "size_mm": [
+    7,
+    7,
+    16
+   ],
+   "count": 6,
+   "where": "ears round the lens ring",
+   "photos": [
+    "g16-wl-old-front",
+    "g16-wl-pat65",
+    "g16-wl-old-close"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "front half and back half",
+   "travel": "turn 45 degrees against each other about the hinge bolts, or fall apart in the game",
+   "gap_mm": 1
+  },
+  {
+   "part": "lamp-head",
+   "travel": "turns 90 degrees on the box",
+   "gap_mm": 0.8
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "lamp-head",
+   "color": [
+    255,
+    150,
+    20
+   ],
+   "where": "lens, brightest in the center bull; flashes about once a second for a tenth of a second as Type A lights do; the lamp stands for all five barricades with small time shifts"
+  }
+ ],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "stripes",
+   "symbol": "alternating orange and white stripes slanted 45 degrees",
+   "source": "original texture BarricadeLG01_wo and photo g16-bc-plywood2",
+   "size_mm": [
+    734,
+    236
+   ],
+   "place": "outer side of both striped boards",
+   "sits": "flat sheet, no thickness"
+  },
+  {
+   "id": "owner",
+   "text": "ULTOR",
+   "source": "plain brand name; library lookups \"barrier\" and \"lamp\" list no fitting game brand",
+   "size_mm": [
+    120,
+    28
+   ],
+   "place": "inner side of the low board, front half",
+   "sits": "stencil paint in black, half worn"
+  }
+ ],
+ "materials": [
+  {
+   "name": "White painted leg steel",
+   "scan": [
+    "PaintedMetal004",
+    "Metal046B",
+    "Rust006"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.7,
+    0.7,
+    0.67
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "bolt holes and lowest 60",
+     "how": "brown bleeding with orange rim"
+    },
+    {
+     "what": "grey dirt",
+     "where": "inner corner",
+     "how": "dark film"
+    },
+    {
+     "what": "chips",
+     "where": "edges at board height",
+     "how": "bare steel 3 to 10 across"
+    }
+   ],
+   "uv": "each leg unrolled as an L strip at 1 px per mm"
+  },
+  {
+   "name": "Striped board",
+   "scan": [
+    "PaintedWood005",
+    "SurfaceImperfections010",
+    "Scratches003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.8,
+    0.42,
+    0.16
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "peeling",
+     "where": "corners and lower edge",
+     "how": "sheet lifted and curled, wood below"
+    },
+    {
+     "what": "faded orange",
+     "where": "upper third",
+     "how": "paler and pinkish"
+    },
+    {
+     "what": "scrapes",
+     "where": "center",
+     "how": "white lines to the wood"
+    },
+    {
+     "what": "rust runs",
+     "where": "below the bolts",
+     "how": "brown streak 60 long"
+    }
+   ],
+   "uv": "planar, whole board on 734 px, front and back separate"
+  },
+  {
+   "name": "White painted plywood",
+   "scan": [
+    "PaintedWood005",
+    "Wood049"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.66,
+    0.65,
+    0.6
+   ],
+   "roughness": [
+    0.6,
+    0.88
+   ],
+   "wear": [
+    {
+     "what": "water swelling",
+     "where": "lower edge",
+     "how": "open dark layers"
+    },
+    {
+     "what": "mud",
+     "where": "traffic side",
+     "how": "tan splashes"
+    },
+    {
+     "what": "peeling",
+     "where": "edges",
+     "how": "grey wood"
+    }
+   ],
+   "uv": "planar at 1 px per mm with grain lengthwise"
+  },
+  {
+   "name": "Lamp box plastic",
+   "scan": [
+    "Plastic010",
+    "SurfaceImperfections007"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.52,
+    0.12,
+    0.05
+   ],
+   "roughness": [
+    0.45,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "bleaching",
+     "where": "top",
+     "how": "paler and chalky"
+    },
+    {
+     "what": "scuffs",
+     "where": "corners",
+     "how": "light lines"
+    },
+    {
+     "what": "dirt",
+     "where": "ribs",
+     "how": "grey film"
+    }
+   ],
+   "uv": "six sided projection at 2 px per mm"
+  },
+  {
+   "name": "Amber lens plastic",
+   "scan": [
+    "Plastic006",
+    "SurfaceImperfections010"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.95,
+    0.46,
+    0.05
+   ],
+   "roughness": [
+    0.12,
+    0.35
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "ribs, lower half",
+     "how": "grey haze"
+    },
+    {
+     "what": "scratches",
+     "where": "lens middle",
+     "how": "fine lines"
+    },
+    {
+     "what": "water marks",
+     "where": "lower rim",
+     "how": "pale edge"
+    }
+   ],
+   "uv": "polar unwrap of the ring, planar for the lens at 2 px per mm"
+  },
+  {
+   "name": "Lamp inner parts",
+   "scan": [
+    "Plastic003",
+    "Metal049A"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.75,
+    0.74,
+    0.7
+   ],
+   "roughness": [
+    0.25,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "socket neck",
+     "how": "slightly warmer"
+    },
+    {
+     "what": "dust",
+     "where": "lower rim",
+     "how": "grey"
+    },
+    {
+     "what": "corrosion",
+     "where": "bulb foot",
+     "how": "green-white dots"
+    }
+   ],
+   "uv": "planar at 1 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Striped board",
+   "White painted leg steel",
+   "Amber lens plastic"
+  ],
+  "labels and print": [
+   "striped-boards",
+   "low-boards"
+  ],
+  "seams and panel gaps": [
+   "lamp-box",
+   "lamp-head"
+  ],
+  "vents and grilles": {
+   "absent": "closed boards and lamp, no vents"
+  },
+  "hinges and latches": [
+   "hinge"
+  ],
+  "feet and casters": [
+   "legs"
+  ],
+  "cables and strain relief": [
+   "lamp-bulb"
+  ],
+  "welds": {
+   "absent": "everything is bolted; the photographed legs show no weld"
+  },
+  "screens and lights": [
+   "lamp-head",
+   "lamp-bulb"
+  ],
+  "back": [
+   "low-boards",
+   "lamp-box",
+   "legs"
+  ],
+  "underside": [
+   "legs",
+   "lamp-box"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "both halves: angle legs, layered board edges, lens ribs in the normal map, box ribs and all bolts"
+  },
+  {
+   "triangles": 1900,
+   "keeps": "legs keep the L cut, bolts as low domes, lamp with 20 sides"
+  },
+  {
+   "triangles": 520,
+   "keeps": "legs as bars, boards as slabs, lamp with 10 sides"
+  },
+  {
+   "triangles": 110,
+   "keeps": "two leaning boards, four thin bars, one flat lamp disc"
+  }
+ ],
+ "steps": [
+  "Load 998 and 999 at their placed positions and lock them; mark the hinge line where the leg tops cross.",
+  "Bend the leg angle, drill it, copy it four times and nest the back pair inside the front pair.",
+  "Cut boards from 12.7 plywood with layered edges and place them on the outer sides.",
+  "Build the lamp from box, neck, ring, two lenses, filament bulb and through bolt.",
+  "Add all bolts with nuts on the inside and check that no nut touches the other half when folded.",
+  "Keep two separate exports, front half with lamp and back half, each with its own origin from the original.",
+  "Paint boards as sheet over wood, then scrape, peel and wash with dirt; stencil the owner name inside.",
+  "Set the lens glow and the flash with a different start time per copy.",
+  "Make the four levels and check the stripes at 30 m."
+ ],
+ "proof": [
+  "Both halves standing, front three quarter, beside the original pair",
+  "Side view with the A shape and open hinge",
+  "Lamp close, on and off",
+  "Board corner with layers and lifted sheet",
+  "Inner side with nuts and stencil",
+  "Both halves lying apart as after a hit"
+ ],
+ "reuse": [
+  "lamp is also used by the long barricade in 16-fences-gates-and-street/concrete-barrier"
+ ],
+ "decisions": [
+  {
+   "question": "Is this a gate arm?",
+   "chosen": "No, a folding barricade",
+   "why": "The mesh shows two leaning frames with boards and a lamp; the name comes from the object list."
+  },
+  {
+   "question": "Does the lamp blink?",
+   "chosen": "Yes, about once a second",
+   "why": "Real Type A lights flash 55 to 75 times a minute; the original itself shows it lit all the time."
+  },
+  {
+   "question": "Leg material?",
+   "chosen": "White painted steel angle",
+   "why": "The photographed legs of this size are bent steel; the original texture is plain white with dirt and would fit both."
+  },
+  {
+   "question": "One lamp or two?",
+   "chosen": "One, on the front half",
+   "why": "The original has a lamp only on halves 998, 1000, 1002, 1004 and 1006."
+  },
+  {
+   "question": "Steel legs give which board thickness?",
+   "chosen": "12.7 instead of the original 38",
+   "why": "Thick boards at a slant looked like toy blocks and the sellers give 1/2 in; the front face stays where it is."
+  },
+  {
+   "question": "Which warning lamp is old enough?",
+   "chosen": "battery flasher with a filament bulb between two amber lenses, as in the 1965 patent and on an old orange unit of collectors",
+   "why": "The first photos came from a page for diode lamps and one case carried a recent model mark. The old lamp has the same ring, ribbed lens, bull center and box as SR2. No maker name goes on the box."
+  }
+ ],
+ "placements": [
+  {
+   "piece": "front half with lamp",
+   "area": "sr2_chunk151",
+   "object": 998,
+   "at_m": [
+    1522.0,
+    3.8,
+    -1252.89
+   ],
+   "yaw_deg": -29.0
+  },
+  {
+   "piece": "front half with lamp",
+   "area": "sr2_chunk151",
+   "object": 1000,
+   "at_m": [
+    1525.41,
+    3.56,
+    -1252.18
+   ],
+   "yaw_deg": -28.4
+  },
+  {
+   "piece": "front half with lamp",
+   "area": "sr2_chunk151",
+   "object": 1002,
+   "at_m": [
+    1533.39,
+    2.51,
+    -1276.79
+   ],
+   "yaw_deg": 147.0
+  },
+  {
+   "piece": "front half with lamp",
+   "area": "sr2_chunk151",
+   "object": 1004,
+   "at_m": [
+    1535.02,
+    2.46,
+    -1275.09
+   ],
+   "yaw_deg": 155.0
+  },
+  {
+   "piece": "front half with lamp",
+   "area": "sr2_chunk151",
+   "object": 1006,
+   "at_m": [
+    1538.84,
+    2.1,
+    -1274.88
+   ],
+   "yaw_deg": 151.0
+  },
+  {
+   "piece": "back half",
+   "area": "sr2_chunk151",
+   "object": 999,
+   "at_m": [
+    1521.79,
+    3.78,
+    -1252.52
+   ],
+   "yaw_deg": -29.0
+  },
+  {
+   "piece": "back half",
+   "area": "sr2_chunk151",
+   "object": 1001,
+   "at_m": [
+    1525.21,
+    3.51,
+    -1251.81
+   ],
+   "yaw_deg": -28.4
+  },
+  {
+   "piece": "back half",
+   "area": "sr2_chunk151",
+   "object": 1003,
+   "at_m": [
+    1533.61,
+    2.41,
+    -1277.15
+   ],
+   "yaw_deg": 147.0
+  },
+  {
+   "piece": "back half",
+   "area": "sr2_chunk151",
+   "object": 1005,
+   "at_m": [
+    1535.19,
+    2.41,
+    -1275.47
+   ],
+   "yaw_deg": 155.0
+  },
+  {
+   "piece": "back half",
+   "area": "sr2_chunk151",
+   "object": 1007,
+   "at_m": [
+    1539.03,
+    2.0,
+    -1275.24
+   ],
+   "yaw_deg": 151.0
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g16-bc-plywood2": {
+   "object": "traffic barrier arm",
+   "source": "https://dev.tapconet.com/product/type-i-type-ii-barricades-with-wood-panels-galv-steel-legs",
+   "license": "unstated, reference use only"
+  },
+  "g16-bc-plywood": {
+   "object": "traffic barrier arm",
+   "source": "https://www.trans-supply.com/pg/81/type-i-plywood-barricades",
+   "license": "unstated, reference use only"
+  },
+  "g16-bc-tapco": {
+   "object": "traffic barrier arm",
+   "source": "https://dev.tapconet.com/product/type-i-type-ii-barricades-with-wood-panels-galv-steel-legs",
+   "license": "unstated, reference use only"
+  },
+  "g16-bc-c5": {
+   "object": "traffic barrier arm",
+   "source": "https://commons.wikimedia.org/wiki/File:2023_LLSWS_%E2%80%94_Day_4_(53106259490).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-wl-old-back": {
+   "object": "traffic barrier arm",
+   "source": "https://www.collectorsweekly.com/stories/308401-two-barricade-light-flashers",
+   "license": "unstated, reference use only"
+  },
+  "g16-bc-angle": {
+   "object": "traffic barrier arm",
+   "source": "https://dev.tapconet.com/product/type-i-type-ii-barricades-with-wood-panels-galv-steel-legs",
+   "license": "unstated, reference use only"
+  },
+  "g16-bc-c18": {
+   "object": "traffic barrier arm",
+   "source": "https://commons.wikimedia.org/wiki/File:Barricade_(17183577115).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-bc-c4": {
+   "object": "traffic barrier arm",
+   "source": "https://commons.wikimedia.org/wiki/File:2023_LLSWS_%E2%80%94_Day_4_(53105846731).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-wl-pat65-fold": {
+   "object": "traffic barrier arm",
+   "source": "https://patents.google.com/patent/US3221300/en",
+   "license": "unstated, reference use only"
+  },
+  "g16-bc-c17": {
+   "object": "traffic barrier arm",
+   "source": "https://commons.wikimedia.org/wiki/File:Canal_Street_New_Orleans_Hard_Rock_Hotel_9th_December_2019_01.png",
+   "license": "unstated, reference use only"
+  },
+  "g16-bc-wood": {
+   "object": "traffic barrier arm",
+   "source": "https://commons.wikimedia.org/wiki/File:2015-03-25_13_25_53_Barrier_and_Dead_End_sign_at_an_interruption_in_3rd_Street_in_Elko,_Nevada.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g16-wl-pat65": {
+   "object": "traffic barrier arm",
+   "source": "https://patents.google.com/patent/US3221300/en",
+   "license": "unstated, reference use only"
+  },
+  "g16-wl-old-close": {
+   "object": "traffic barrier arm",
+   "source": "https://www.collectorsweekly.com/stories/308401-two-barricade-light-flashers",
+   "license": "unstated, reference use only"
+  },
+  "g16-wl-old-front": {
+   "object": "traffic barrier arm",
+   "source": "https://www.collectorsweekly.com/stories/308401-two-barricade-light-flashers",
+   "license": "unstated, reference use only"
+  },
+  "g16-wl-pat65-cut": {
+   "object": "traffic barrier arm",
+   "source": "https://patents.google.com/patent/US3221300/en",
+   "license": "unstated, reference use only"
+  }
+ }
+}

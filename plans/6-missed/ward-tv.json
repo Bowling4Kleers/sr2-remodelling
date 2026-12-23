@@ -1,0 +1,1313 @@
+{
+ "object": "Infirmary ward TV",
+ "slug": "ward-tv",
+ "file": "InfirmaryFull/WardTV/game/WardTV_LOD0.glb",
+ "original": {
+  "size_mm": [
+   667,
+   538,
+   581
+  ],
+  "features": [
+   "Straight charcoal box, 385 from the front edge to the bend, then four sloped faces that end in a flat rear field 314 by 268",
+   "Large unlit grey glass 590 by 428 in a sunk dark frame, soft window reflection in the upper right",
+   "Two pairs of flat buttons at the lower left, one round power knob in a square recess at the lower right",
+   "Lower skirt 34 high, drawn in 27 at each side and 15 at front and rear",
+   "Each side has a sunk grip that is upright and deep at the front and runs out to the rear, with 13 upright slots below it",
+   "Rear field with 35 upright slots over a rounded sunk jack bay with red, white and yellow jacks"
+  ],
+  "places": "SR2 objects 1032 (TVA04) and 1202 (TVA03) in chunk sr2_intsrmisprison, the two televisions of the infirmary ward. Each stands on a wall bracket, objects 1033 and 1034, tray face 2009 above the floor, front turned to the room, rear 302 from the wall"
+ },
+ "current": {
+  "faults": [
+   "Mirrored: power knob at the left, buttons at the right, jacks yellow, white, red. It was built from a mirrored reference picture (10_TVA04_front.png)",
+   "Both materials Molded and Trim fail the surface check as flat",
+   "Glass is almost black with one hard white spot; the original is mid grey",
+   "Side grip is a rectangle; the original and the real sets have a wedge that runs out to the rear",
+   "No seam between front and rear shell, no side screws, no label, no aerial connector, no cord",
+   "Rear is a flat plate held by four screws; real sets have deep wells in the shell",
+   "Edges and corners look new, dust and rub marks are missing"
+  ],
+  "keep": [
+   "Outer size and the slope of the rear block",
+   "Zero point under the skirt",
+   "Shelf.glb as the place holder until the bracket of plan tv-bracket is built"
+  ]
+ },
+ "counterpart": {
+  "variant": "Samsung TX-C2716 of 1994 with the wedge grip of the Zenith C27J28B",
+  "why": "The same product as plan black-tv. Object 1032 of the ward and object 1001 of the office are one mesh: vertices agree within 0.07 mm, the texture coordinates are identical and both use material 215 with walltvuv_pl. The Samsung has the plain dark case, grey glass, buttons left, round power button right and a rounded jack bay; the Zenith and the Toshiba show the wedge grip over a slot field.",
+  "sources": [
+   "https://crtdatabase.com/crts/samsung/samsung-tx-c2716 (front, controls, top, sides, rear, label)",
+   "https://crtdatabase.com/crts/samsung/samsung-txc2516 (jack bay and label of the 25 inch sister set)",
+   "https://crtdatabase.com/crts/zenith/zenith-c27j28b (side grip, rear)",
+   "https://crtdatabase.com/crts/toshiba/toshiba-27a33 (side grip, wear)"
+  ],
+  "period": {
+   "introduced": "1994",
+   "source": "https://crtdatabase.com/crts/samsung/samsung-tx-c2716 (rating label photo g6-tv-label)",
+   "note": "The label of the photographed set reads MANUFACTURED AUGUST 1994. Side grip and wear come from Zenith and Toshiba tube sets on the same collector database."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "overall width, depth, height",
+   "mm": [
+    667,
+    538,
+    581
+   ],
+   "from": "measured on SR2 mesh 1032, all vertices"
+  },
+  {
+   "what": "front edge to the bend of the rear block",
+   "mm": 385,
+   "from": "measured on the mesh, z 264.5 to -120.4; the frame lip stands 4.3 further out"
+  },
+  {
+   "what": "rear field",
+   "mm": [
+    314,
+    268
+   ],
+   "from": "measured on the mesh, x -157.2 to 157.2, height -127.7 to 140.2"
+  },
+  {
+   "what": "glass opening",
+   "mm": [
+    590,
+    428
+   ],
+   "from": "measured on the mesh, x -294.9 to 294.9, height -174.3 to 254.2"
+  },
+  {
+   "what": "glass behind the frame lip",
+   "mm": 17,
+   "from": "measured on the mesh, 268.8 minus 251.9"
+  },
+  {
+   "what": "frame lip outline",
+   "mm": [
+    618,
+    452
+   ],
+   "from": "measured on the mesh; slope to the glass 14 wide at the sides and 12 at top and bottom"
+  },
+  {
+   "what": "band under the frame lip",
+   "mm": 70,
+   "from": "measured on the mesh, height -186.3 to -256.6"
+  },
+  {
+   "what": "skirt",
+   "mm": [
+    34,
+    27,
+    15
+   ],
+   "from": "measured on the mesh: height, draw in at the sides, draw in at front and rear"
+  },
+  {
+   "what": "side grip",
+   "mm": [
+    260,
+    24,
+    217
+   ],
+   "from": "texture walltvuv_pl over the mesh, 46 by 40 pixels, starts 82 behind the front edge and 168 below the top; depth 24 is an estimate from the finger room on g6-tv-grip"
+  },
+  {
+   "what": "grip height at its rear end",
+   "mm": 108,
+   "from": "texture walltvuv_pl over the mesh, 20 pixels"
+  },
+  {
+   "what": "side slot field",
+   "mm": [
+    153,
+    108
+   ],
+   "from": "texture walltvuv_pl over the mesh, 13 dark slots, pitch 11.3, starts 113 behind the front edge and 425 below the top"
+  },
+  {
+   "what": "rear slot field",
+   "mm": [
+    254,
+    105
+   ],
+   "from": "texture walltvuv_pl over the mesh, 35 dark slots, pitch 7.3, starts 27 from the left edge and 16 below the top of the rear field, seen from behind"
+  },
+  {
+   "what": "jack bay",
+   "mm": [
+    216,
+    101
+   ],
+   "from": "texture walltvuv_pl over the mesh, starts 48 from the left edge and 148 below the top of the rear field, seen from behind"
+  },
+  {
+   "what": "jack centres",
+   "mm": [
+    84,
+    117,
+    152
+   ],
+   "from": "texture walltvuv_pl over the mesh, distance from the left edge of the rear field seen from behind, red, white, yellow; 224 below its top"
+  },
+  {
+   "what": "button",
+   "mm": [
+    27,
+    5
+   ],
+   "from": "texture walltvuv_pl over the mesh, four bars, about 4.5 pixels wide each, first one starts 79 from the left edge of the front"
+  },
+  {
+   "what": "power knob centre",
+   "mm": [
+    546,
+    205
+   ],
+   "from": "texture walltvuv_pl over the mesh, distance from the left edge of the front and depth below the middle of the case; recess 47 wide"
+  }
+ ],
+ "views": {
+  "front": [
+   "g6-tv-front",
+   "g6-tv-controls"
+  ],
+  "back": [
+   "g6-tv-back",
+   "g6-tv-back2"
+  ],
+  "side": [
+   "g6-tv-side",
+   "g6-tv-grip",
+   "g6-tv-quarter"
+  ],
+  "top": [
+   "g6-tv-top"
+  ],
+  "underside": {
+   "none": "No photo of the underside of a glass tube television of this kind was found; owner pages and repair articles show the set standing or face down.",
+   "tried": [
+    "web: bottom of old CRT television upside down underside vents feet TV cabinet photo teardown",
+    "web: iFixit CRT TV back cover removal screws bottom of set turn over photo 27 inch television disassembly",
+    "web: hospital prison infirmary CRT television wall mount shelf photo rear",
+    "plan black-tv: CRT television underside photo bottom of TV cabinet vents feet; picture lists of twelve sets on crtdatabase.com"
+   ],
+   "instead": "Keep the flat plate of the SR2 mesh, 614 by 354. Sink it 16 inside a rim 18 wide. Add the seam of the two shells 122 behind the front, two rows of 14 slots 22 by 4 along the sides and four foot rings, in the form seen on library photo crt-m780-17, the underside of a CRT monitor of the same decade."
+  }
+ },
+ "parts": [
+  {
+   "id": "front-shell",
+   "shape": "Front frame shell with straight walls, outer edges radius 4, front face bowed 3 forward in the middle. A lip runs round the glass opening and slopes in 17 deep with radius 2 edges. Below it lies a flat control band 70 high, then the drawn in skirt",
+   "size_mm": [
+    667,
+    122,
+    581
+   ],
+   "joins": "Seam 0.9 wide and 1.6 deep to the rear shell, 122 behind the front",
+   "photos": [
+    "g6-tv-front",
+    "g6-tv-side"
+   ],
+   "material": "CaseCharcoal",
+   "details": [
+    "seam runs round the whole case",
+    "smooth sloped frame, fine leather grain on the walls",
+    "lower corners rubbed pale"
+   ]
+  },
+  {
+   "id": "rear-shell",
+   "shape": "Rear shell: straight for 268, then four sloped faces to the flat rear field. Faces bow out by 6 and the ridges between them are rounded 18, soft like moulded plastic. Wall 3 thick, seen in every slot",
+   "size_mm": [
+    663,
+    416,
+    577
+   ],
+   "joins": "Slides 4 inside the front shell, held by six screws in wells",
+   "photos": [
+    "g6-tv-side",
+    "g6-tv-quarter",
+    "g6-tv-back",
+    "g6-tv-back2"
+   ],
+   "material": "CaseCharcoal",
+   "details": [
+    "six wells 14 across and 30 deep",
+    "one pale chip on the upper rear edge",
+    "one shallow sink mark over an inner rib"
+   ]
+  },
+  {
+   "id": "glass",
+   "shape": "Tube face of thick grey glass, corner radius 26, 11 forward in the middle, rim turning back. The grey phosphor face lies 9 behind it with a dark border 9 wide. Never lit; it only mirrors the room",
+   "size_mm": [
+    590,
+    34,
+    428
+   ],
+   "joins": "Behind the frame, gap 0.8 all round with a black foam strip",
+   "photos": [
+    "g6-tv-front",
+    "g6-tv-controls"
+   ],
+   "material": "TubeGlass",
+   "details": [
+    "depth between glass and phosphor face can be seen from the side",
+    "cleaning arcs",
+    "grey dust line along the lower rim"
+   ]
+  },
+  {
+   "id": "buttons",
+   "shape": "Four flat bars in two pairs with radius 1.2 ends and a crowned face, 2.2 proud, in slots 0.4 wider. Small white words above each pair",
+   "size_mm": [
+    27,
+    5,
+    5
+   ],
+   "joins": "Behind the control band, first pair 79 from the left edge",
+   "photos": [
+    "g6-tv-controls"
+   ],
+   "material": "ButtonDark",
+   "details": [
+    "dark slot round each bar",
+    "second pair shiny from use",
+    "white words above, partly worn"
+   ]
+  },
+  {
+   "id": "power-knob",
+   "shape": "Round button in a square recess 47 wide with radius 6 corners and sloped walls 5 deep. Edge radius 2, face dished 1.2, one step ring at 24 across",
+   "size_mm": [
+    30,
+    14,
+    30
+   ],
+   "joins": "In the recess with 0.6 gap, centre 121 from the right edge",
+   "photos": [
+    "g6-tv-controls",
+    "g6-tv-front"
+   ],
+   "material": "ButtonDark",
+   "details": [
+    "sloped recess walls",
+    "dished face with grease shine",
+    "step ring holds dirt"
+   ]
+  },
+  {
+   "id": "sensor",
+   "shape": "Round dark red window for the remote control, 12 across with a crown of 1, and two lamp lenses 3 across at its right. All unlit as in the original",
+   "size_mm": [
+    12,
+    3,
+    12
+   ],
+   "joins": "Pressed into the band between buttons and knob, 440 from the left edge",
+   "photos": [
+    "g6-tv-controls"
+   ],
+   "material": "SensorRed",
+   "details": [
+    "crowned window",
+    "two small lenses",
+    "scratched face"
+   ]
+  },
+  {
+   "id": "side-grips",
+   "shape": "Sunk grip in each side wall: front wall upright and 24 deep with radius 5, upper and lower walls converge from 217 to 108, floor rises until it meets the side face 260 behind. A finger lip 8 high turns down behind the upper edge",
+   "size_mm": [
+    260,
+    24,
+    217
+   ],
+   "joins": "Moulded in the rear shell. Its front wall lies 82 behind the front edge, so the seam jogs round the front of the grip",
+   "photos": [
+    "g6-tv-grip",
+    "g6-tv-grip2"
+   ],
+   "material": "CaseCharcoal",
+   "details": [
+    "floor runs out to nothing at the rear",
+    "polished upper lip",
+    "dust on the floor"
+   ]
+  },
+  {
+   "id": "side-slots",
+   "shape": "Field of 13 upright slots per side, each 5.5 wide and 104 high with round ends, open through the 3 wall onto a dark inner shell 14 behind",
+   "size_mm": [
+    153,
+    17,
+    108
+   ],
+   "joins": "Cut in the shell below the grip",
+   "photos": [
+    "g6-tv-grip",
+    "g6-tv-grip2"
+   ],
+   "material": "CaseCharcoal",
+   "details": [
+    "real wall thickness in every slot",
+    "dust threads on the edges",
+    "one rib with a broken corner"
+   ]
+  },
+  {
+   "id": "rear-slots",
+   "shape": "Field of 35 upright slots 3.7 wide and 100 high at pitch 7.3. The ribs have radius 0.6 edges and stand 1.5 proud like the rib row on the Samsung cover",
+   "size_mm": [
+    254,
+    8,
+    105
+   ],
+   "joins": "In the rear field above the jack bay",
+   "photos": [
+    "g6-tv-back",
+    "g6-tv-label"
+   ],
+   "material": "CaseCharcoal",
+   "details": [
+    "open slots with dark inside",
+    "grey dust fans above the field",
+    "soft rib edges"
+   ]
+  },
+  {
+   "id": "jack-bay",
+   "shape": "Rounded bay with radius 14 corners and sloped walls 14 deep, holding a separate black plate with a 0.5 gap. White frames and words are printed on the plate",
+   "size_mm": [
+    216,
+    14,
+    101
+   ],
+   "joins": "Plate clipped behind the shell and held by one screw",
+   "photos": [
+    "g6-tv-jacks",
+    "g6-tv-plugged"
+   ],
+   "material": "BayBlack",
+   "details": [
+    "gap round the plate",
+    "white printed frames",
+    "pale scrapes round the jacks"
+   ]
+  },
+  {
+   "id": "jacks",
+   "shape": "Three phono jacks at 84, 117 and 152 from the left edge of the rear field in the order red, white, yellow: metal sleeve 8.3 across and 8 long, coloured ring 14 across, centre hole 3.2 across and 8 deep. All three are empty",
+   "size_mm": [
+    14,
+    9,
+    14
+   ],
+   "joins": "Through the bay plate, 224 below the top of the rear field",
+   "photos": [
+    "g6-tv-jacks",
+    "g6-tv-plugged"
+   ],
+   "material": "JackMetal",
+   "details": [
+    "coloured rings",
+    "split sleeves",
+    "dull film on the metal"
+   ]
+  },
+  {
+   "id": "aerial-connector",
+   "shape": "Threaded connector 9.5 across and 12 long with a flat nut, white insulator and centre hole. The aerial cable of the ward is screwed on here",
+   "size_mm": [
+    11,
+    12,
+    11
+   ],
+   "joins": "Through the bay plate, 30 left of its right edge",
+   "photos": [
+    "g6-tv-plugged",
+    "g6-tv-back"
+   ],
+   "material": "JackMetal",
+   "details": [
+    "thread of 1 pitch",
+    "nut 11 across flats",
+    "white insulator"
+   ]
+  },
+  {
+   "id": "speaker-switch",
+   "shape": "Push switch cap 7 square in a sunk opening 10 square, white frame with the words beside it",
+   "size_mm": [
+    10,
+    5,
+    10
+   ],
+   "joins": "In the bay plate between yellow jack and aerial connector",
+   "photos": [
+    "g6-tv-jacks"
+   ],
+   "material": "ButtonDark",
+   "details": [
+    "square cap",
+    "opening 3 deep",
+    "printed frame"
+   ]
+  },
+  {
+   "id": "rating-label",
+   "shape": "Silver label with radius 5 corners in a 0.4 deep bed, black print, one corner lifted 0.6",
+   "size_mm": [
+    86,
+    0.15,
+    60
+   ],
+   "joins": "Glued in its bed on the left slope of the rear, seen from behind",
+   "photos": [
+    "g6-tv-label",
+    "g6-tv-plugged"
+   ],
+   "material": "LabelSilver",
+   "details": [
+    "lifted corner",
+    "scratches across the print",
+    "grey glue edge"
+   ]
+  },
+  {
+   "id": "warning-panel",
+   "shape": "Moulded caution panel with a flash triangle, an exclamation triangle and the words between them, 0.4 proud",
+   "size_mm": [
+    110,
+    0.4,
+    34
+   ],
+   "joins": "Moulded in the right slope of the rear shell, seen from behind",
+   "photos": [
+    "g6-tv-back2",
+    "g6-tv-back"
+   ],
+   "material": "CaseCharcoal",
+   "details": [
+    "raised letters",
+    "dust between the letters"
+   ]
+  },
+  {
+   "id": "power-cord",
+   "shape": "Flat two wire cord with a ringed strain relief 22 long. It leaves the rear at the lower edge, runs under the tray along the bracket arm with two ties and ends in a two blade plug seated in the wall socket behind the set",
+   "size_mm": [
+    7,
+    4,
+    1100
+   ],
+   "joins": "Hole in the rear shell; plug fully seated in the socket",
+   "photos": [
+    "g6-tv-quarter",
+    "g6-tv-back2",
+    "ward-cord0"
+   ],
+   "material": "CableBlack",
+   "details": [
+    "ringed strain relief",
+    "groove along the cord",
+    "plug face flush on the socket"
+   ]
+  },
+  {
+   "id": "aerial-cable",
+   "shape": "Round black aerial cable 6.8 across with a crimped screw connector at each end, tied beside the power cord",
+   "size_mm": [
+    7,
+    7,
+    900
+   ],
+   "joins": "Screwed on the connector of the set and on a wall plate behind it",
+   "photos": [
+    "g6-tv-plugged"
+   ],
+   "material": "CableBlack",
+   "details": [
+    "crimped metal collar 9 long",
+    "smooth bend of radius 40",
+    "two black ties shared with the power cord"
+   ]
+  },
+  {
+   "id": "wall-point",
+   "shape": "Two steel cover plates side by side on the wall behind the set: a two way socket of plan outlet, and a blank plate 70 by 114 with one threaded aerial connector",
+   "size_mm": [
+    150,
+    8,
+    114
+   ],
+   "joins": "On the wall 60 above the bracket plate, hidden by the set from the front",
+   "photos": [
+    "g6-tv-plugged",
+    "ward-cord0"
+   ],
+   "material": "LabelSilver",
+   "details": [
+    "socket holes with real depth, copied from plan outlet",
+    "two oval head screws per plate",
+    "paint line round the edge"
+   ]
+  },
+  {
+   "id": "base-plate",
+   "shape": "Bottom: rim 18 wide, floor sunk 16 with seven long ribs 2 high, two rows of 14 slots, the shell seam, four round rubber feet 26 across and 5 high in rings",
+   "size_mm": [
+    614,
+    354,
+    34
+   ],
+   "joins": "Feet rest on the tray of the bracket at height 2009",
+   "photos": [
+    "crt-m780-17",
+    "g6-tv-side"
+   ],
+   "material": "CaseCharcoal",
+   "details": [
+    "drawn in rim",
+    "foot rings",
+    "scrape lines from the tray"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "shell-screws",
+   "type": "4 mm self tapping screw",
+   "head": "pan",
+   "drive": "Phillips no. 2",
+   "finish": "black oxide",
+   "size_mm": [
+    8.5,
+    8.5,
+    3
+   ],
+   "count": 6,
+   "where": "at the bottom of the rear wells: four at the corners of the rear block, one in each side wall near the seam",
+   "photos": [
+    "g6-tv-back",
+    "g6-tv-side"
+   ]
+  },
+  {
+   "id": "bay-screw",
+   "type": "3 mm self tapping screw",
+   "head": "pan",
+   "drive": "Phillips no. 2",
+   "finish": "black, bright cross",
+   "size_mm": [
+    6,
+    6,
+    2.2
+   ],
+   "count": 1,
+   "where": "between the red and the white jack, 16 above them",
+   "photos": [
+    "g6-tv-jacks"
+   ]
+  },
+  {
+   "id": "aerial-nut",
+   "type": "flat nut",
+   "head": "hexagon 11 across flats",
+   "drive": "spanner",
+   "finish": "dull nickel",
+   "size_mm": [
+    11,
+    2,
+    11
+   ],
+   "count": 1,
+   "where": "on the aerial connector",
+   "photos": [
+    "g6-tv-plugged"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "buttons",
+   "travel": "1.5 inward",
+   "gap_mm": "0.4 all round"
+  },
+  {
+   "part": "power-knob",
+   "travel": "3 inward",
+   "gap_mm": "0.6 all round"
+  },
+  {
+   "part": "speaker-switch",
+   "travel": "2 inward",
+   "gap_mm": "0.4 all round"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [
+  {
+   "part": "jacks",
+   "standard": "RCA phono jack, form as on g6-tv-jacks",
+   "depth_mm": 8
+  },
+  {
+   "part": "aerial-connector",
+   "standard": "F type 75 ohm connector, form as on g6-tv-plugged",
+   "depth_mm": 10
+  },
+  {
+   "part": "wall-point",
+   "standard": "NEMA 5-15 two way socket from plan 4-building/outlet and one F type connector",
+   "depth_mm": 18
+  }
+ ],
+ "marks": [
+  {
+   "id": "name",
+   "text": "ULTOR",
+   "source": "badge place on g6-tv-controls; artwork Prison_2007_Interiors/Midshift/Models/Office/Brand/wordmark.png",
+   "size_mm": [
+    23,
+    11
+   ],
+   "place": "middle of the band under the glass",
+   "sits": "raised metal letters 0.6",
+   "only_here": false
+  },
+  {
+   "id": "button-words",
+   "text": "MENU, VOLUME, CHANNEL, POWER",
+   "source": "words over the buttons on g6-tv-controls",
+   "size_mm": [
+    70,
+    2.5
+   ],
+   "place": "over the buttons and the knob",
+   "sits": "flat print, partly worn",
+   "only_here": false
+  },
+  {
+   "id": "jack-words",
+   "text": "VIDEO, (R) AUDIO (L), INPUT, SPEAKER, ON, OFF",
+   "source": "print on g6-tv-jacks",
+   "size_mm": [
+    90,
+    3
+   ],
+   "place": "bay plate",
+   "sits": "flat print",
+   "only_here": false
+  },
+  {
+   "id": "label-text",
+   "text": "ULTOR / MODEL NO.: TXU2716 / AC120V 60Hz 130 WATTS / MANUFACTURED: AUGUST, 1994 / ASSEMBLED IN MEXICO",
+   "source": "layout and values of the label on g6-tv-label, maker lines replaced; same words as plan black-tv",
+   "size_mm": [
+    80,
+    54
+   ],
+   "place": "rating label",
+   "sits": "flat print on the label",
+   "only_here": false
+  },
+  {
+   "id": "warning",
+   "text": "CAUTION / RISK OF ELECTRIC SHOCK / DO NOT OPEN",
+   "source": "caution panel on g6-tv-back2",
+   "size_mm": [
+    70,
+    20
+   ],
+   "place": "between the triangles of the warning panel",
+   "sits": "moulded 0.4 raised",
+   "only_here": false
+  },
+  {
+   "id": "triangles",
+   "symbol": "lightning flash in a triangle; exclamation mark in a triangle",
+   "source": "the two triangles on g6-tv-back2, standard signs IEC 60417-5036 and ISO 7000-0434",
+   "size_mm": [
+    20,
+    18
+   ],
+   "place": "left and right end of the warning panel",
+   "sits": "moulded 0.4 raised",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "CaseCharcoal",
+   "scan": [
+    "Plastic006",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    66,
+    67,
+    67
+   ],
+   "roughness": [
+    0.5,
+    0.72
+   ],
+   "uv": "Shell sheet 4096: front 3 px per mm, sides 2, rear slopes laid flat face by face at 2, one grain scale, shared with black-tv",
+   "wear": [
+    {
+     "what": "white rub marks",
+     "where": "upper rear edges and lower corners",
+     "how": "broken pale strokes 10 to 60 long as on g6-tv-grip2"
+    },
+    {
+     "what": "dust",
+     "where": "top face, slot edges and grip floors",
+     "how": "grey film, thickest at the rear because nobody reaches the high shelf"
+    },
+    {
+     "what": "hand shine",
+     "where": "upper lip of both grips",
+     "how": "smoother patch 90 wide"
+    },
+    {
+     "what": "wiping streaks",
+     "where": "front frame and band",
+     "how": "faint sideways arcs, roughness only"
+    }
+   ]
+  },
+  {
+   "name": "TubeGlass",
+   "scan": [
+    "Fingerprints006",
+    "SurfaceImperfections003"
+   ],
+   "finish": "clear",
+   "rgb": [
+    104,
+    106,
+    104
+   ],
+   "roughness": [
+    0.05,
+    0.28
+   ],
+   "uv": "Glass face as one flat island at 2.5 px per mm; phosphor face separate",
+   "wear": [
+    {
+     "what": "cleaning arcs",
+     "where": "middle of the glass",
+     "how": "wide soft arcs, roughness only"
+    },
+    {
+     "what": "dust",
+     "where": "lower rim",
+     "how": "grey band 6 high"
+    },
+    {
+     "what": "fine scratches",
+     "where": "lower right",
+     "how": "five hairlines 20 to 70 long"
+    }
+   ]
+  },
+  {
+   "name": "ButtonDark",
+   "scan": [
+    "Plastic012A"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    44,
+    44,
+    45
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "uv": "Buttons, knob and switch at 8 px per mm on their own islands",
+   "wear": [
+    {
+     "what": "finger shine",
+     "where": "face of the power knob",
+     "how": "roughness 0.25 patch"
+    },
+    {
+     "what": "dirt",
+     "where": "slot edges and step ring",
+     "how": "thin grey line"
+    },
+    {
+     "what": "print loss",
+     "where": "over the second pair",
+     "how": "broken letters"
+    }
+   ]
+  },
+  {
+   "name": "SensorRed",
+   "scan": [
+    "Plastic010"
+   ],
+   "finish": "clear",
+   "rgb": [
+    52,
+    16,
+    18
+   ],
+   "roughness": [
+    0.08,
+    0.25
+   ],
+   "uv": "Small round islands at 10 px per mm, laid flat",
+   "wear": [
+    {
+     "what": "dust",
+     "where": "rim of the window",
+     "how": "grey ring"
+    },
+    {
+     "what": "scratches",
+     "where": "face",
+     "how": "crossed hairlines"
+    },
+    {
+     "what": "finger mark",
+     "where": "right half",
+     "how": "dull patch"
+    }
+   ]
+  },
+  {
+   "name": "BayBlack",
+   "scan": [
+    "Plastic012B",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    28,
+    28,
+    29
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "uv": "Bay plate as one island at 6 px per mm with sharp print",
+   "wear": [
+    {
+     "what": "plug scrapes",
+     "where": "round the jacks",
+     "how": "pale arcs"
+    },
+    {
+     "what": "dust",
+     "where": "lower edge of the bay",
+     "how": "grey film"
+    },
+    {
+     "what": "print rub",
+     "where": "switch frame",
+     "how": "thin gaps"
+    }
+   ]
+  },
+  {
+   "name": "JackMetal",
+   "scan": [
+    "Metal049A"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    196,
+    190,
+    176
+   ],
+   "roughness": [
+    0.2,
+    0.45
+   ],
+   "uv": "Jacks and connector unrolled at 10 px per mm, rings coloured by mask",
+   "wear": [
+    {
+     "what": "dull film",
+     "where": "aerial connector",
+     "how": "grey, rough 0.45"
+    },
+    {
+     "what": "bright ring",
+     "where": "front edge of the sleeves",
+     "how": "polished by plugs"
+    },
+    {
+     "what": "dust",
+     "where": "inside the three empty jacks",
+     "how": "dark fill"
+    }
+   ]
+  },
+  {
+   "name": "LabelSilver",
+   "scan": [
+    "Metal010",
+    "Scratches005"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    176,
+    177,
+    176
+   ],
+   "roughness": [
+    0.3,
+    0.5
+   ],
+   "uv": "Label and wall plates at 10 px per mm as flat islands",
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "across the date",
+     "how": "bright lines"
+    },
+    {
+     "what": "glue edge",
+     "where": "all round the label",
+     "how": "grey brown line"
+    },
+    {
+     "what": "lifted corner",
+     "where": "lower right of the label",
+     "how": "bend and small shadow"
+    }
+   ]
+  },
+  {
+   "name": "CableBlack",
+   "scan": [
+    "Rubber004"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    32,
+    32,
+    33
+   ],
+   "roughness": [
+    0.5,
+    0.75
+   ],
+   "uv": "Cords as tubes at 3 px per mm, grain runs along the cord",
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper sides",
+     "how": "grey film"
+    },
+    {
+     "what": "kink",
+     "where": "behind the bracket arm",
+     "how": "pale bend"
+    },
+    {
+     "what": "scuff",
+     "where": "plug sides",
+     "how": "dull patch"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "CaseCharcoal",
+   "TubeGlass",
+   "BayBlack"
+  ],
+  "labels and print": [
+   "rating-label",
+   "jack-bay",
+   "buttons",
+   "warning-panel"
+  ],
+  "seams and panel gaps": [
+   "front-shell",
+   "rear-shell",
+   "jack-bay"
+  ],
+  "vents and grilles": [
+   "side-slots",
+   "rear-slots",
+   "base-plate"
+  ],
+  "hinges and latches": {
+   "absent": "the set has no door, lid or latch in the original or on the Samsung"
+  },
+  "feet and casters": [
+   "base-plate"
+  ],
+  "cables and strain relief": [
+   "power-cord",
+   "aerial-cable",
+   "wall-point"
+  ],
+  "welds": {
+   "absent": "moulded plastic case held by screws; welds of the bracket belong to plan tv-bracket"
+  },
+  "screens and lights": [
+   "glass",
+   "sensor"
+  ],
+  "back": [
+   "rear-shell",
+   "rear-slots",
+   "jack-bay",
+   "jacks",
+   "rating-label"
+  ],
+  "underside": [
+   "base-plate"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 24500,
+   "keeps": "open slots with wall depth, grip lips, wells, jacks, button gaps, bowed glass, both cables"
+  },
+  {
+   "triangles": 7200,
+   "keeps": "slots as recesses 1 deep, jacks 12 sided, shallow wells, cables 6 sided; outline within 1 percent"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "body, frame step, grips, bay and knob; slots in the normal map, no cables; outline within 2 percent"
+  },
+  {
+   "triangles": 260,
+   "keeps": "box, sloped rear block and glass face; outline within 4 percent"
+  }
+ ],
+ "steps": [
+  "Load the finished black-tv file if it exists and skip to step 8. If not, block the box, skirt and sloped rear block from the listed mesh numbers and lay blacktv_px.png over the front: buttons must be at the left.",
+  "Cut front and rear shell 122 behind the front, give edges radius 4 and 9 and add the seam 0.9 wide, led round the front of the side grips.",
+  "Build the sloped frame lip and the bowed glass with the phosphor face 9 behind it. The glass stays grey and unlit.",
+  "Cut the wedge grips and the 13 slots per side with 3 thick walls. Build one side and mirror it.",
+  "Build the control band: two button pairs from 79 to 218 from the left edge, sensor at 440, power knob in its recess at 546.",
+  "Cut the 35 rear slots and the jack bay. Add plate, three jacks, aerial connector, switch, print, the six wells and their screws.",
+  "Add label bed, label, caution panel and base plate with ribs, slots and feet. Join, unwrap at the stated densities, bake cavity and edge maps, then paint scan grain, edge rub, dust, scratches and print in this order.",
+  "Make the ward copy: same mesh and texture sheets, own wear mask with the dust of the high shelf, no phono plugs. Add power cord, aerial cable and wall point.",
+  "Stand the set on the bracket of plan tv-bracket at objects 1033 and 1034: feet on the tray at zero gap, rear 302 from the wall. Use the same file for objects 1032 and 1202 with a second wear mask for 1202.",
+  "Make the three simpler levels, then compare every level with the original from front, rear, side and below."
+ ],
+ "proof": [
+  "Front beside blacktv_px.png: buttons left, knob right, grey unlit glass",
+  "Rear beside blacktv_nx.png: 35 slots, bay, jack order red, white, yellow from the left",
+  "Side beside blacktv_py.png: wedge grip and 13 slots",
+  "Close-up of bay, empty jacks and the screwed on aerial cable",
+  "Rear three-quarter showing cords on the bracket arm and the plug seated in the wall socket",
+  "View from below with the tray hidden: ribs, slots, feet",
+  "Ward view of both sets on their brackets, wear not identical"
+ ],
+ "reuse": [
+  "The whole set is shared with 1-office/black-tv: one mesh, one set of textures, second wear mask",
+  "Bracket: 1-office/tv-bracket, same mesh as objects 1033 and 1034 (within 0.06 mm)",
+  "Wall socket: 4-building/outlet",
+  "Triangles and label method: 1-office/small-tv"
+ ],
+ "decisions": [
+  {
+   "question": "Can the ward set share the black-tv design?",
+   "chosen": "Yes, one model for objects 1001, 1032 and 1202",
+   "why": "All three meshes agree within 0.08 mm and use the same material 215 and texture coordinates."
+  },
+  {
+   "question": "Which way round are knob, buttons and jacks?",
+   "chosen": "Buttons left, knob right; from behind red, white, yellow",
+   "why": "The game data is left handed: with that reading the word SNACK on object 10052 reads correctly, and 1001, 1032 and the other props of both rooms have the same handedness. The picture 10_TVA04_front.png and the current model are mirrored."
+  },
+  {
+   "question": "How many slots are there?",
+   "chosen": "35 at the rear and 13 at each side",
+   "why": "Counted in the texture rows. Plan black-tv says 30 at the rear with pitch 8.5 and a side field of 180 by 122; use the numbers of this plan for both so that one mesh fits."
+  },
+  {
+   "question": "What do the power and aerial cables join?",
+   "chosen": "A socket and an aerial plate on the wall directly behind the set",
+   "why": "The original shows no cable and no socket near the sets; the nearest socket (1045) is 3.3 metres away, near the floor on another wall face. A point behind the set is hidden from the front and keeps the room picture unchanged."
+  },
+  {
+   "question": "Should the ward set have phono plugs?",
+   "chosen": "No, the three jacks stay empty",
+   "why": "No player and no cable object stands near 1032 or 1202; object 989 belongs only to the office set."
+  },
+  {
+   "question": "How dark should the case be?",
+   "chosen": "RGB 66, 67, 67 as in plan black-tv",
+   "why": "The texture averages 43 in the shadow painted original; the real sets photograph lighter, and the grain and wear need room to show. The builder must compare it in the ward light beside the original."
+  }
+ ],
+ "open": [],
+ "class": "device",
+ "limits": [
+  {
+   "feature": "screen",
+   "original": "A flat face with a painted window highlight",
+   "real": "Thick bulged glass over a grey phosphor face",
+   "photos": [
+    "g6-tv-front",
+    "g6-tv-controls"
+   ],
+   "build": "Glass bulged 11 with 9 of depth, highlights only from the room"
+  },
+  {
+   "feature": "rear body",
+   "original": "A pyramid of four flat plates with sharp ridges",
+   "real": "Moulded shell with bowed faces, a stepped cover and a rib row",
+   "photos": [
+    "g6-tv-back",
+    "g6-tv-quarter",
+    "g6-tv-side"
+   ],
+   "build": "Slopes bowed out by 6, ridges rounded 18, raised cover on the rear field"
+  },
+  {
+   "feature": "side grip",
+   "original": "A blurred dark shape on a flat side",
+   "real": "A deep moulded pocket for the hand",
+   "photos": [
+    "g6-tv-grip",
+    "g6-tv-grip2"
+   ],
+   "build": "Pocket 24 deep with an upright front wall and rising floor"
+  },
+  {
+   "feature": "jacks",
+   "original": "Three colored rings larger than any plug",
+   "real": "Metal sleeves in colored rings on a printed plate",
+   "photos": [
+    "g6-tv-jacks",
+    "g6-tv-plugged"
+   ],
+   "build": "Three real empty jacks with 14 rings on a printed plate"
+  },
+  {
+   "feature": "controls",
+   "original": "Four dashes and a smudged circle",
+   "real": "Separate keys with readable words",
+   "photos": [
+    "g6-tv-controls"
+   ],
+   "build": "Four crowned keys and a round power button with white words"
+  },
+  {
+   "feature": "cables",
+   "original": "None, the set has no way to get power",
+   "real": "A flat cord with strain relief and an aerial cable",
+   "photos": [
+    "g6-tv-quarter",
+    "g6-tv-back2",
+    "g6-tv-plugged"
+   ],
+   "build": "Cord and aerial cable along the bracket arm to plates on the wall"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The present remake has a clean, deep screen recess and a heavy, well proportioned case",
+   "kept": "Lip round the glass is 17 deep and the front keeps its straight heavy look"
+  },
+  {
+   "better": "Its rear jack field and slots are separate parts with corner screws",
+   "kept": "Bay, plate and slot field are built the same way, now the right way round"
+  }
+ ],
+ "shared": {
+  "places": [
+   "infirmary ward, two sets (1032 and 1202)",
+   "Midshift office (1001)",
+   "prison riot rooms",
+   "mission hospital",
+   "33 sets in 9 parts of the game"
+  ]
+ },
+ "photo_sources": {
+  "g6-tv-front": {
+   "object": "ward tv",
+   "source": "https://crtdatabase.com/crts/samsung/samsung-tx-c2716",
+   "license": "unstated, reference use only"
+  },
+  "g6-tv-controls": {
+   "object": "ward tv",
+   "source": "https://crtdatabase.com/crts/samsung/samsung-tx-c2716",
+   "license": "unstated, reference use only"
+  },
+  "g6-tv-back": {
+   "object": "ward tv",
+   "source": "https://crtdatabase.com/crts/samsung/samsung-tx-c2716",
+   "license": "unstated, reference use only"
+  },
+  "g6-tv-back2": {
+   "object": "ward tv",
+   "source": "https://crtdatabase.com/crts/zenith/zenith-c27j28b",
+   "license": "unstated, reference use only"
+  },
+  "g6-tv-side": {
+   "object": "ward tv",
+   "source": "https://crtdatabase.com/crts/samsung/samsung-tx-c2716",
+   "license": "unstated, reference use only"
+  },
+  "g6-tv-grip": {
+   "object": "ward tv",
+   "source": "https://crtdatabase.com/crts/zenith/zenith-c27j28b",
+   "license": "unstated, reference use only"
+  },
+  "g6-tv-quarter": {
+   "object": "ward tv",
+   "source": "https://crtdatabase.com/crts/samsung/samsung-tx-c2716",
+   "license": "unstated, reference use only"
+  },
+  "g6-tv-top": {
+   "object": "ward tv",
+   "source": "https://crtdatabase.com/crts/samsung/samsung-tx-c2716",
+   "license": "unstated, reference use only"
+  },
+  "g6-tv-grip2": {
+   "object": "ward tv",
+   "source": "https://crtdatabase.com/crts/toshiba/toshiba-27a33",
+   "license": "unstated, reference use only"
+  },
+  "g6-tv-label": {
+   "object": "ward tv",
+   "source": "https://crtdatabase.com/crts/samsung/samsung-tx-c2716",
+   "license": "unstated, reference use only"
+  },
+  "g6-tv-jacks": {
+   "object": "ward tv",
+   "source": "https://crtdatabase.com/crts/samsung/samsung-txc2516",
+   "license": "unstated, reference use only"
+  },
+  "g6-tv-plugged": {
+   "object": "ward tv",
+   "source": "https://crtdatabase.com/crts/samsung/samsung-txc2516",
+   "license": "unstated, reference use only"
+  },
+  "ward-cord0": {
+   "object": "NEMA 5-15 power cord plug",
+   "source": "https://a-linecable.en.made-in-china.com/product/DCPJdenOAchr/China-UL-Approved-Us-3-Prong-Plug-AC-Power-Cord.html",
+   "license": "unstated, reference use only"
+  },
+  "crt-m780-17": {
+   "object": "Dell M780 17 inch CRT monitor, 1999",
+   "source": "https://woo.gordogato.com/wp-content/uploads/2026/06/monitor_CRT_Dell_M780_1999_17.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

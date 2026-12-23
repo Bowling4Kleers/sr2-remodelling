@@ -1,0 +1,515 @@
+{
+ "object": "Elevator call plate with up and down arrow (SRPSPentG_EVBut)",
+ "slug": "elevator-button-plate",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   206,
+   33,
+   351
+  ],
+  "features": [
+   "small wall plate: outer frame 206 x 351 x 33 of dull grey-green metal with bevelled rim",
+   "inner plate 105 x 211 that stands 14 further out",
+   "two sunk dark arrow buttons, one pointing up and one down in the upper half",
+   "empty lower half",
+   "weak own light 0.25 of the inner plate",
+   "three copies, one on each floor"
+  ],
+  "places": [
+   "World position x, height, z in metres. 6 in sr2_intsrmispolice02: object 1371 at -624.4, 7.3, 376.1; object 1372 at -624.4, 7.3, 376.1; object 1373 at -624.4, 2.7, 376.1; object 1374 at -624.4, 2.7, 376.1; object 1375 at -624.4, -1.2, 376.1; object 1376 at -624.4, -1.2, 376.1. Beside the elevator doors on three floors: 7.1, 2.5 and -1.4 metres of the map height."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "metal elevator hall station with raised rim and two arrow buttons",
+  "why": "Hall stations with bevelled plate, screws at the corners and two buttons above each other are shown by old American ones; the arrow shaped buttons come from the game.",
+  "sources": [
+   "cast plate with two buttons and screws - https://www.urbanremainschicago.com/c-1930-s-american-antique-industrial-refinished-cast-iron-kieckhefer-freight-elevator-up-and-down-flush-mount-push-button-call-box.html",
+   "buttons stand out of the plate - https://urbanremainschicago.com/collections/vintage-elevator-components",
+   "worn plate - https://urbanremainschicago.com/collections/vintage-elevator-components",
+   "bare plate with openings - https://urbanremainschicago.com/collections/vintage-elevator-components"
+  ],
+  "period": {
+   "introduced": "by 1939",
+   "source": "https://www.urbanremainschicago.com/c-1930-s-american-antique-industrial-refinished-cast-iron-kieckhefer-freight-elevator-up-and-down-flush-mount-push-button-call-box.html",
+   "note": "The opened seller page dates the photographed cast iron call plate to about the 1930s."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "outer plate (206 x 351 x 33)",
+   "mm": [
+    206,
+    351,
+    33
+   ],
+   "from": "mesh B1372"
+  },
+  {
+   "what": "inner plate (105 x 211 x 21)",
+   "mm": [
+    105,
+    211,
+    21
+   ],
+   "from": "mesh B1371"
+  },
+  {
+   "what": "stand-out",
+   "mm": 14,
+   "from": "mesh places of both"
+  },
+  {
+   "what": "arrow buttons (61 x 36)",
+   "mm": [
+    61,
+    36
+   ],
+   "from": "original texture on the inner plate, 4 exact"
+  },
+  {
+   "what": "button gap (24)",
+   "mm": [
+    24
+   ],
+   "from": "original texture, 3 exact"
+  },
+  {
+   "what": "screws",
+   "mm": 8,
+   "from": "photo, estimate"
+  },
+  {
+   "what": "button travel",
+   "mm": 2,
+   "from": "normal value, estimate"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-ev-iron",
+   "g32-ev-worn",
+   "g32-ev-cast"
+  ],
+  "back": {
+   "none": "The rear is let into the wall and was not shown on the opened pages.",
+   "tried": [
+    "elevator call station back box",
+    "hall station rear wiring photo",
+    "elevator button plate back side",
+    "call button plate reverse"
+   ],
+   "instead": "Closed sheet metal box 60 deep with cable hole in the wall; not drawn."
+  },
+  "side": [
+   "g32-ev-side"
+  ],
+  "top": {
+   "none": "No photo from straight above onto such a plate was found.",
+   "tried": [
+    "elevator hall station top edge",
+    "call plate side profile photo",
+    "elevator button plate thickness",
+    "surface mount hall station top"
+   ],
+   "instead": "Bevelled rim like the sides with a dust line on the upper edge."
+  },
+  "underside": {
+   "none": "No photo from straight below onto such a plate was found.",
+   "tried": [
+    "elevator hall station lower edge",
+    "call button box bottom view",
+    "elevator plate bottom screws",
+    "hall station bottom edge photo"
+   ],
+   "instead": "Bevelled rim like the sides, one set screw 5 across in the middle."
+  }
+ },
+ "parts": [
+  {
+   "id": "outer-plate",
+   "shape": "Cast frame with raised rim 9 wide, bevel 45 degrees and rounded edges 1.5.",
+   "size_mm": [
+    206,
+    33,
+    351
+   ],
+   "joins": "four screws in the corners into the wall box",
+   "photos": [
+    "g32-ev-iron",
+    "g32-ev-cast"
+   ],
+   "material": "Dull grey-green metal",
+   "details": [
+    "dark dirt inside the rim"
+   ]
+  },
+  {
+   "id": "inner-plate",
+   "shape": "Smooth plate that stands 14 before the frame, edges rounded 2, two arrow openings.",
+   "size_mm": [
+    105,
+    21,
+    211
+   ],
+   "joins": "two hidden screws from behind",
+   "photos": [
+    "g32-ev-holes"
+   ],
+   "material": "Dull grey-green metal",
+   "details": [
+    "rubbed bright round the buttons"
+   ]
+  },
+  {
+   "id": "arrow-buttons",
+   "shape": "Two dark three-sided buttons with rounded corners 4, face domed 1.5, gap 0.8 all round.",
+   "size_mm": [
+    61,
+    8,
+    36
+   ],
+   "joins": "spring guide behind the plate",
+   "photos": [
+    "g32-ev-side",
+    "g32-ev-worn"
+   ],
+   "material": "Dark lit button",
+   "details": [
+    "down button more worn than up"
+   ]
+  },
+  {
+   "id": "button-lamps",
+   "shape": "Small lamp behind each button that gives the weak warm light round its edge.",
+   "size_mm": [
+    8,
+    8,
+    10
+   ],
+   "joins": "pushed in a holder behind the button",
+   "photos": [
+    "g32-ev-worn"
+   ],
+   "material": "Dark lit button",
+   "details": [
+    "weak steady light as in the original"
+   ]
+  },
+  {
+   "id": "screws",
+   "shape": "Four slotted screws with oval heads 8 across, sunk at the frame corners 9 from both edges.",
+   "size_mm": [
+    8,
+    3,
+    8
+   ],
+   "joins": "thread in the wall box",
+   "photos": [
+    "g32-ev-iron"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "slots at different angles, one scratched"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "S1",
+   "type": "oval head screw",
+   "head": "round 8",
+   "drive": "slotted",
+   "finish": "dull steel",
+   "size_mm": [
+    8,
+    8,
+    3
+   ],
+   "count": 4,
+   "where": "corners of the outer frame",
+   "photos": [
+    "g32-ev-iron"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "arrow buttons",
+   "travel": "press 2",
+   "gap_mm": 0.8
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "arrow edges",
+   "color": "dim warm white",
+   "where": "small lamp behind each button; original own light 0.25"
+  }
+ ],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "up",
+   "text": "",
+   "symbol": "arrow pointing up",
+   "source": "original texture",
+   "size_mm": [
+    61,
+    8,
+    36
+   ],
+   "place": "upper button",
+   "sits": "button form itself"
+  },
+  {
+   "id": "down",
+   "text": "",
+   "symbol": "arrow pointing down",
+   "source": "original texture",
+   "size_mm": [
+    61,
+    8,
+    36
+   ],
+   "place": "lower button",
+   "sits": "button form itself"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Dull grey-green metal",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.105,
+    0.11,
+    0.085
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "hand polish",
+     "where": "round both buttons",
+     "how": "brighter metal"
+    },
+    {
+     "what": "dirt",
+     "where": "inner rim corners",
+     "how": "black-brown"
+    },
+    {
+     "what": "scratches",
+     "where": "lower half",
+     "how": "key and ring marks"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Dark lit button",
+   "scan": [
+    "Plastic012A",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.045,
+    0.043,
+    0.035
+   ],
+   "roughness": [
+    0.3,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "finger wear",
+     "where": "middle of the down arrow",
+     "how": "smoother and paler"
+    },
+    {
+     "what": "dirt ring",
+     "where": "gap",
+     "how": "dark"
+    },
+    {
+     "what": "small burn",
+     "where": "edge of the up arrow",
+     "how": "brown dot"
+    }
+   ],
+   "uv": "Own island at 40 px per cm with weak glow at the edge"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dull grey-green metal",
+   "Dark lit button"
+  ],
+  "labels and print": {
+   "absent": "no words in the original, only arrow forms"
+  },
+  "seams and panel gaps": [
+   "inner-plate",
+   "outer-plate"
+  ],
+  "vents and grilles": {
+   "absent": "no openings"
+  },
+  "hinges and latches": {
+   "absent": "only the buttons move"
+  },
+  "feet and casters": {
+   "absent": "fixed on the wall"
+  },
+  "cables and strain relief": {
+   "absent": "cable is inside the wall"
+  },
+  "welds": {
+   "absent": "cast and screwed"
+  },
+  "screens and lights": [
+   "button-lamps"
+  ],
+  "back": [
+   "outer-plate"
+  ],
+  "underside": [
+   "outer-plate",
+   "screws"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 560,
+   "keeps": "rim bevel, domed arrows with gap, screws"
+  },
+  {
+   "triangles": 200,
+   "keeps": "arrows flat, screws in the normal texture"
+  },
+  {
+   "triangles": 60,
+   "keeps": "two boxes with bevel"
+  },
+  {
+   "triangles": 12,
+   "keeps": "one box with picture"
+  }
+ ],
+ "steps": [
+  "Build frame and inner plate at the original places",
+  "Cut the two arrow openings with rounded corners",
+  "Add domed buttons with gap and light edge",
+  "Add four screws and dirt in the rim",
+  "Bake hand polish, stronger at the down arrow",
+  "Place the three copies beside the elevator doors, flat on the wall",
+  "Compare every view with the original pictures and correct what differs"
+ ],
+ "proof": [
+  "Front, side and angled view beside the original",
+  "Close view of a button and its gap",
+  "Plate in the dark: weak light at the buttons",
+  "All three floors",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Add the words UP and DOWN as on the real plate?",
+   "chosen": "Arrows without words",
+   "why": "The original shows arrows only."
+  },
+  {
+   "question": "Name in the list says evidence buttons",
+   "chosen": "Elevator call plate",
+   "why": "Place beside elevator doors on three floors and the two arrows show what it is."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g32-ev-iron": {
+   "object": "elevator button plate",
+   "source": "https://www.urbanremainschicago.com/c-1930-s-american-antique-industrial-refinished-cast-iron-kieckhefer-freight-elevator-up-and-down-flush-mount-push-button-call-box.html",
+   "license": "unstated, reference use only"
+  },
+  "g32-ev-worn": {
+   "object": "elevator button plate",
+   "source": "https://urbanremainschicago.com/collections/vintage-elevator-components",
+   "license": "unstated, reference use only"
+  },
+  "g32-ev-cast": {
+   "object": "elevator button plate",
+   "source": "https://www.urbanremainschicago.com/original-c-1920-s-american-antique-industrial-unornamented-utilitarian-cast-bronze-up-and-down-factory-elevator-cab-call-push-button-backplate.html",
+   "license": "unstated, reference use only"
+  },
+  "g32-ev-side": {
+   "object": "elevator button plate",
+   "source": "https://urbanremainschicago.com/collections/vintage-elevator-components",
+   "license": "unstated, reference use only"
+  },
+  "g32-ev-holes": {
+   "object": "elevator button plate",
+   "source": "https://urbanremainschicago.com/collections/vintage-elevator-components",
+   "license": "unstated, reference use only"
+  }
+ }
+}

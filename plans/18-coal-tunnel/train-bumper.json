@@ -1,0 +1,733 @@
+{
+ "object": "Yellow end-of-track bumper with black rubber block",
+ "slug": "train-bumper",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1798,
+   2346,
+   1250
+  ],
+  "features": [
+   "two floor beams along the rails with a row of thirteen dark round bolt heads each",
+   "two front posts leaning in toward the middle and two long braces falling to the back",
+   "two short cross beams carrying a black stepped rubber block with a square bolted pad in each corner",
+   "black SRR stencil with a bar above and below on both braces",
+   "scratched orange yellow paint"
+  ],
+  "places": [
+   "151_cr 37 at 1587.4, 5.4, -1170.8, closing the end of the tunnel track behind the coal cart"
+  ],
+  "frame": "origin at floor level in the middle between the floor beams, y along the track, buffer face toward minus y"
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, the game mesh has 340 triangles",
+   "bolts, pads and flange edges are painted on"
+  ],
+  "keep": [
+   "size, A shape, thirteen bolts per side, black stepped block, SRR stencil, yellow"
+  ]
+ },
+ "counterpart": {
+  "variant": "Bolted H-beam track bumper in the style of the Western-Cullen-Hayes frame bumping posts, with rubber cushion head, 1960s stock",
+  "why": "The game frame is built from H-beams on two floor beams clamped along the rails with a cushion head, which is how the catalog pages describe the frame type posts. Photographed yellow posts at Greenport give paint and wear, the station frame gives braces and end plates.",
+  "sources": [
+   "https://patents.google.com/patent/US846260A/en (railway bumping post, US patent number of 1907)",
+   "https://www.harmersteel.com (bumping post catalog pages with H-beam compression member and cushion head)",
+   "https://commons.wikimedia.org/wiki/File:Bumper_Block_at_Greenport_-_July_2024.jpg (yellow post, front)",
+   "https://commons.wikimedia.org/wiki/File:Buffer_stops_(41557426045).jpg (steel frame bumper with braces)",
+   "https://commons.wikimedia.org/wiki/File:URBEX_AND_TRAINS_25.10.13_(10479421473).jpg (buffer stop with bolted beam)"
+  ],
+  "year": "about 1965 (chosen)",
+  "period": {
+   "introduced": "before 1907",
+   "source": "https://patents.google.com/patent/US846260A/en (railway bumping post)",
+   "note": "sure for rail mounted bumping posts; the exact year of the H-beam cushion version was not found, so no maker shape or label of it is copied, only the game frame itself"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "floor beam length, height, width",
+   "mm": [
+    2237,
+    181,
+    243
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "front post length and section",
+   "mm": [
+    1309,
+    200,
+    141
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "rear brace length and section",
+   "mm": [
+    1949,
+    203,
+    135
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "cross beam length and section",
+   "mm": [
+    1156,
+    200,
+    200
+   ],
+   "from": "original mesh, two pieces"
+  },
+  {
+   "what": "rear tie bar",
+   "mm": [
+    1343,
+    111,
+    40
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "rubber block",
+   "mm": [
+    966,
+    523,
+    230
+   ],
+   "from": "original mesh width, height, depth"
+  },
+  {
+   "what": "whole frame",
+   "mm": [
+    1798,
+    2346,
+    1250
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "flange and web thickness",
+   "mm": [
+    12,
+    8
+   ],
+   "from": "estimate: usual for an 8 in H-beam of this size"
+  },
+  {
+   "what": "bolt pitch on the floor beams",
+   "mm": 172,
+   "from": "2237 long with 13 painted heads, first 85 from the end"
+  },
+  {
+   "what": "bolt head across flats",
+   "mm": 46,
+   "from": "estimate for 1-1/8 in bolts, original spot is 55 to 60 across"
+  },
+  {
+   "what": "SRR stencil",
+   "mm": [
+    330,
+    150
+   ],
+   "from": "read from the original picture on the brace, plus or minus 15"
+  }
+ ],
+ "views": {
+  "front": [
+   "g18-tb-greenport",
+   "g18-tb-urbex"
+  ],
+  "back": [
+   "g18-tb-greenback",
+   "g18-tb-krnjeg"
+  ],
+  "side": [
+   "g18-tb-metro",
+   "g18-tb-urbex"
+  ],
+  "top": {
+   "none": "No photo taken from straight above was found; all posts are photographed from eye height.",
+   "tried": [
+    "bumping post steel A-frame dimensions",
+    "Commons category Buffer stops",
+    "Commons category Buffer stops in the United States"
+   ],
+   "instead": "Top faces are plain beam flanges 243, 203 and 200 wide. Their layout is fully fixed by the original top picture, dust film thick on them."
+  },
+  "underside": {
+   "none": "Nobody photographs the clamped sole of a bumper; one bolted yellow bracket from below shows how plates and nuts look there.",
+   "tried": [
+    "buffer stop underside rail clamp",
+    "bumping post steel A-frame dimensions",
+    "Commons category Buffer stops"
+   ],
+   "instead": "Lower flange flat on the ties, eight clamp shoes 140 by 90 by 25 grip the rail foot, two bolts each with nuts below. Bare rust there, paint only at the outer edge, as at the plates of g18-tb-yellowbolts."
+  }
+ },
+ "parts": [
+  {
+   "id": "floor-beam",
+   "shape": "H-beam lying along the track, 243 wide flanges, 181 high, ends sawn square, web visible on both sides and at the ends.",
+   "size_mm": [
+    2237,
+    243,
+    181
+   ],
+   "joins": "clamped to the rail foot, carries posts and braces",
+   "photos": [
+    "g18-tb-metro",
+    "g18-tb-urbex",
+    "g18-sb-ends"
+   ],
+   "material": "Yellow frame paint",
+   "details": [
+    "thirteen bolts in the outer web side",
+    "sawn end faces rusty",
+    "gravel dust on the lower flange"
+   ],
+   "count": 2
+  },
+  {
+   "id": "front-post",
+   "shape": "H-beam 200 by 141 leaning inward so the feet stand wide and the tops meet the cross beams; cut slanted at both ends.",
+   "size_mm": [
+    1309,
+    200,
+    141
+   ],
+   "joins": "welded end plates bolted to floor beam and cross beams",
+   "photos": [
+    "g18-tb-greenport",
+    "g18-tb-metro"
+   ],
+   "material": "Yellow frame paint",
+   "details": [
+    "weld bead 8 round the foot plate",
+    "tops stand 45 above the upper cross beam"
+   ],
+   "count": 2
+  },
+  {
+   "id": "rear-brace",
+   "shape": "H-beam 203 by 135 falling 28 degrees from the post to the back end of the floor beam.",
+   "size_mm": [
+    1949,
+    203,
+    135
+   ],
+   "joins": "end plates bolted to post and floor beam",
+   "photos": [
+    "g18-tb-metro",
+    "g18-tb-greenport"
+   ],
+   "material": "Yellow frame paint",
+   "details": [
+    "stencil on the outer web",
+    "triangle stiffener 90 at the upper end"
+   ],
+   "count": 2
+  },
+  {
+   "id": "cross-beam",
+   "shape": "Short H-beam 200 by 200 lying across, one above the other with 90 between them, open flange channel toward the front.",
+   "size_mm": [
+    1156,
+    200,
+    200
+   ],
+   "joins": "bolted through the post flanges",
+   "photos": [
+    "g18-tb-urbex",
+    "g18-tb-krnjeg"
+   ],
+   "material": "Yellow frame paint",
+   "details": [
+    "end caps 8 thick",
+    "grease and rubber marks on the front flange"
+   ],
+   "count": 2
+  },
+  {
+   "id": "rear-tie",
+   "shape": "Flat bar 111 high and 40 thick joining both floor beams near the brace feet.",
+   "size_mm": [
+    1343,
+    111,
+    40
+   ],
+   "joins": "welded onto the floor beam flanges",
+   "photos": [
+    "g18-tb-metro"
+   ],
+   "material": "Yellow frame paint",
+   "details": [
+    "weld beads at both ends",
+    "scrape in the middle"
+   ]
+  },
+  {
+   "id": "rubber-block",
+   "shape": "Black molded rubber on a steel back plate 16 thick: flat plate 523 high, a stepped nose 215 high standing out 214 with sloped upper and lower faces and one groove.",
+   "size_mm": [
+    966,
+    230,
+    523
+   ],
+   "joins": "back plate bolted to both cross beams",
+   "photos": [
+    "g18-tb-krnjeg",
+    "g18-tb-23rd"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "nose edge rounded 12 and torn in two places",
+    "mold line along the middle",
+    "cracks 1 wide near the corners"
+   ]
+  },
+  {
+   "id": "corner-pad",
+   "shape": "Square steel washer plate 95 by 95 by 12 in each corner of the rubber block with one bolt in the middle.",
+   "size_mm": [
+    95,
+    95,
+    12
+   ],
+   "joins": "pressed 3 into the rubber",
+   "photos": [
+    "g18-tb-yellowbolts",
+    "g18-cp-hexheads"
+   ],
+   "material": "Small rusty iron",
+   "details": [
+    "edges bent slightly in",
+    "rust run below"
+   ],
+   "count": 4
+  },
+  {
+   "id": "end-plate",
+   "shape": "Flat steel plates 10 thick with four cut corners, flame cut, set flush at the end of every beam.",
+   "size_mm": [
+    260,
+    220,
+    10
+   ],
+   "joins": "welded to one beam, bolted to the other",
+   "photos": [
+    "g18-tb-metro",
+    "g18-tb-yellowbolts"
+   ],
+   "material": "Yellow frame paint",
+   "details": [
+    "weld bead all round",
+    "four bolts"
+   ],
+   "count": 12
+  },
+  {
+   "id": "rail-clamp",
+   "shape": "Forged block with a hooked lip on one long side that grips the rail foot and a flat top against the beam flange.",
+   "size_mm": [
+    140,
+    90,
+    25
+   ],
+   "joins": "bolted up through the lower flange",
+   "photos": [
+    "g18-tt-fasten2",
+    "g18-tb-metro"
+   ],
+   "material": "Small rusty iron",
+   "details": [
+    "hook lip 18",
+    "greasy dirt"
+   ],
+   "count": 8
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "web-bolts",
+   "type": "hex bolt 1-1/8 in",
+   "head": "hex, 46 across flats, 18 high, flat washer 58",
+   "drive": "hex",
+   "finish": "dark rust with paint rests",
+   "size_mm": [
+    46,
+    46,
+    18
+   ],
+   "count": 26,
+   "where": "one row of 13 on the outer side of each floor beam",
+   "photos": [
+    "g18-tb-yellowbolts",
+    "g18-cp-boltring"
+   ]
+  },
+  {
+   "id": "plate-bolts",
+   "type": "hex bolt 3/4 in",
+   "head": "hex, 29 across flats, 12 high",
+   "drive": "hex",
+   "finish": "paint and rust",
+   "size_mm": [
+    29,
+    29,
+    12
+   ],
+   "count": 48,
+   "where": "four per end plate",
+   "photos": [
+    "g18-tb-yellowbolts",
+    "g18-tb-urbex"
+   ]
+  },
+  {
+   "id": "pad-bolts",
+   "type": "hex bolt 1 in",
+   "head": "hex, 38 across flats, 16 high",
+   "drive": "hex",
+   "finish": "bare worn steel",
+   "size_mm": [
+    38,
+    38,
+    16
+   ],
+   "count": 4,
+   "where": "middle of each corner pad",
+   "photos": [
+    "g18-tb-yellowbolts"
+   ]
+  },
+  {
+   "id": "clamp-bolts",
+   "type": "hex bolt 7/8 in with square nut",
+   "head": "hex, 33 across flats",
+   "drive": "hex",
+   "finish": "rust and oil",
+   "size_mm": [
+    33,
+    33,
+    14
+   ],
+   "count": 16,
+   "where": "two per rail clamp",
+   "photos": [
+    "g18-tt-fasten2"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "srr",
+   "text": "SRR",
+   "source": "original texture TrainBumper01_me, drawn again as clean outline shapes: three letters between two bars",
+   "size_mm": [
+    330,
+    150
+   ],
+   "place": "outer web of both braces, middle",
+   "sits": "black stencil paint, flat, with the same scratches as the yellow"
+  },
+  {
+   "id": "maker-cast",
+   "text": "ULTOR",
+   "source": "plain brand name in text, chosen because the library lists no better rail maker",
+   "size_mm": [
+    110,
+    24
+   ],
+   "place": "nose face of the rubber block, lower left",
+   "sits": "letters raised 1.5 in the rubber, worn"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Yellow frame paint",
+   "scan": [
+    "PaintedMetal009",
+    "rusty_metal_03",
+    "PaintedMetal001",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.72,
+    0.43,
+    0.07
+   ],
+   "roughness": [
+    0.45,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "long scratches",
+     "where": "flange faces and edges",
+     "how": "dark brown strokes along the beam as in the original"
+    },
+    {
+     "what": "chips to rust",
+     "where": "flange corners and around bolts",
+     "how": "islands 5 to 40 with raised paint edge"
+    },
+    {
+     "what": "sun and dust fade",
+     "where": "top faces",
+     "how": "paler, chalky"
+    },
+    {
+     "what": "black grease",
+     "where": "behind the buffer",
+     "how": "smears 60 to 200"
+    }
+   ],
+   "uv": "beam trim sheet 2048: one flange strip, one web strip, one end face at 2 px per mm",
+   "scan_use": "PaintedMetal009 for color breakup, rusty_metal_03 in the chips"
+  },
+  {
+   "name": "Small rusty iron",
+   "scan": [
+    "Rust003",
+    "Rust005",
+    "Metal017"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.28,
+    0.19,
+    0.13
+   ],
+   "roughness": [
+    0.5,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "rust skin",
+     "where": "all over",
+     "how": "grainy brown coat"
+    },
+    {
+     "what": "polish",
+     "where": "where hands, wheels or tools touch",
+     "how": "dull bright steel"
+    },
+    {
+     "what": "packed dirt",
+     "where": "under heads and in corners",
+     "how": "black crumbs"
+    }
+   ],
+   "uv": "trim sheet 512 for all bolts, spikes, rivets and plates, 4 px per mm",
+   "scan_use": "height at small strength, color mixed from both rust scans"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "Rubber001",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.045,
+    0.047,
+    0.05
+   ],
+   "roughness": [
+    0.55,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey scuffs",
+     "where": "nose front",
+     "how": "flat pale strokes from car ends"
+    },
+    {
+     "what": "cracks",
+     "where": "corners near pads",
+     "how": "fine 1 wide lines in the normal map"
+    },
+    {
+     "what": "dust",
+     "where": "upper step",
+     "how": "light brown film"
+    }
+   ],
+   "uv": "own 1024 sheet at 2 px per mm",
+   "scan_use": "Rubber004 color and small height"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Yellow frame paint",
+   "Small rusty iron",
+   "Black rubber"
+  ],
+  "labels and print": [
+   "front-post",
+   "rear-brace"
+  ],
+  "seams and panel gaps": [
+   "end-plate",
+   "rubber-block"
+  ],
+  "vents and grilles": {
+   "absent": "open beam frame, no vents"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens or turns"
+  },
+  "feet and casters": [
+   "rail-clamp",
+   "floor-beam"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable on a track bumper"
+  },
+  "welds": [
+   "front-post",
+   "rear-tie",
+   "end-plate"
+  ],
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "rear-brace",
+   "rear-tie"
+  ],
+  "underside": [
+   "floor-beam",
+   "rail-clamp"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 9200,
+   "keeps": "H sections with flanges and radius, all bolts as hex heads, clamps, rubber nose with rounded edges"
+  },
+  {
+   "triangles": 3100,
+   "keeps": "H sections with sharp edges, 30 large bolts as six sided heads, plates in the normal map"
+  },
+  {
+   "triangles": 820,
+   "keeps": "H sections as three flats each, block with step, bolts in the texture"
+  },
+  {
+   "triangles": 180,
+   "keeps": "boxes for beams, stepped block, painted webs"
+  }
+ ],
+ "steps": [
+  "Copy the six beam axes from the original mesh and set one H-beam profile for each size on them.",
+  "Cut the ends to the original slants and add end plates with weld beads.",
+  "Place the two cross beams and check the 90 gap from the side picture.",
+  "Model the rubber block with back plate, step and groove, press the corner pads in.",
+  "Set thirteen web bolts per side at 172, then the plate, pad and clamp bolts.",
+  "Fit the clamps to the rails of tunnel-track and check that nothing floats.",
+  "Unwrap all beams to the trim sheet, paint chips by edge mask and hand scratches from the original.",
+  "Lay the SRR stencil flat on both braces, reduce to four levels and compare with q1, px and top."
+ ],
+ "proof": [
+  "Same three quarter view as q1",
+  "Side view over px",
+  "Rubber block with pads at 500",
+  "SRR stencil at 300",
+  "Foot with rail clamp",
+  "From below",
+  "Back with braces and tie"
+ ],
+ "reuse": [
+  "rails and clamps of tunnel-track",
+  "bolt meshes shared with support-beams and coal-pipes"
+ ],
+ "decisions": [
+  {
+   "question": "What does SRR mean on the frame?",
+   "chosen": "Keep the letters exactly, without an explanation",
+   "why": "The original texture shows only these letters; library brand lookups gave no text that explains them."
+  },
+  {
+   "question": "Which brand for the rubber block?",
+   "chosen": "ULTOR as raised plain text",
+   "why": "The library brand lookup lists no rail maker, so the fallback applies."
+  },
+  {
+   "question": "Real clamps although the game shows none?",
+   "chosen": "Eight small clamps under the beams",
+   "why": "The frame needs a visible hold on the rail when seen close, and they stay inside the original outline."
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "open": [],
+ "photo_sources": {
+  "g18-tb-greenport": {
+   "object": "train bumper",
+   "source": "https://commons.wikimedia.org/wiki/File:Bumper_Block_at_Greenport_-_July_2024.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tb-urbex": {
+   "object": "train bumper",
+   "source": "https://commons.wikimedia.org/wiki/File:URBEX_AND_TRAINS_25.10.13_(10479421473).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tb-greenback": {
+   "object": "train bumper",
+   "source": "https://commons.wikimedia.org/wiki/File:At_Greenport,_Long_Island_2018_25.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tb-krnjeg": {
+   "object": "train bumper",
+   "source": "https://commons.wikimedia.org/wiki/File:Kraj_krnjeg_kolosjeka_V%C5%BD.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tb-metro": {
+   "object": "train bumper",
+   "source": "https://commons.wikimedia.org/wiki/File:Buffer_stops_(41557426045).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-ends": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_3.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tb-23rd": {
+   "object": "train bumper",
+   "source": "https://commons.wikimedia.org/wiki/File:23rd_Street_station_3987_02.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g18-tb-yellowbolts": {
+   "object": "train bumper",
+   "source": "https://commons.wikimedia.org/wiki/File:S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-hexheads": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Simple_Unnoticable_Everyday_Details_(60243064).jpeg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tt-fasten2": {
+   "object": "tunnel track",
+   "source": "https://commons.wikimedia.org/wiki/File:Two_Types_of_Rail_Fastening_Systems.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-boltring": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-06-18_Structural_bolts.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

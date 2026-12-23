@@ -1,0 +1,721 @@
+{
+ "object": "Door frames of wood, dark steel, grey steel and dark stone",
+ "slug": "door-frames",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   260,
+   2610,
+   1610
+  ],
+  "features": [
+   "simple portals: two posts and a head, open below",
+   "red-brown wood 260 deep with 74 wide faces, a high wide one 2.2 by 3.2 m",
+   "nearly black steel 146 to 230 deep, some with a second head bar as an empty top field 3.65 to 3.71 m high",
+   "light grey steel 260 deep",
+   "dark blue-grey polished stone 260 deep on the galleries",
+   "all edges square and plain, no moulding",
+   "game colors, 0 to 255 on screen: TT_Metal02D_me: tint.py 48,48,48 | genIntWall01: seen on the faces 101,45,17 (bb-simplediffusedecal_s, tint.py leaves this tint out) | C37_mar_co: seen on the faces 73,73,77 (bb-flatreflect1_s, tint.py leaves this tint out) | TT_Metal02D_me: tint.py 155,156,155 (seen on the faces with its layers 132,132,132)"
+  ],
+  "places": [
+   "wood A560 A636 A640 A645 A651, big wood A545 (x -649.1, z 385.6); dark steel A596 A597 B1246 B1282 B1385; with top field B1270 B1394 B1396 B1397 B1399 B1400; grey steel B1224 B1391; stone A601 A605 A607 A609 A624 in both police areas"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Pressed steel door frame, wood casing and stone portal of a 1950s to 1970s American public building",
+  "why": "the steel frame drawings that were read and seen show the plain pressed box frame with welded corner and wall anchors; the Parker Center sheets show wood and stone openings of the same plain kind",
+  "sources": [
+   "SDI steel frame detail drawings, copied as g37-df (seen)",
+   "https://www.loc.gov/item/ca4333/ - HABS CA-2923 sheets (seen)"
+  ],
+  "period": {
+   "introduced": "1955",
+   "source": "HABS CA-2923 sheets of 1952 to 1955 (seen); SDI frame drawings (seen, sheet date not noted)",
+   "note": "pressed steel frames with welded corners"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Wood frame (260 x 2541 x 1617)",
+   "mm": [
+    260,
+    2541,
+    1617
+   ],
+   "from": "original A560"
+  },
+  {
+   "what": "Dark steel frame (146 x 2582 x 1603)",
+   "mm": [
+    146,
+    2582,
+    1603
+   ],
+   "from": "original A597"
+  },
+  {
+   "what": "Frame with top field (122 x 3649 x 1600)",
+   "mm": [
+    122,
+    3649,
+    1600
+   ],
+   "from": "original B1270"
+  },
+  {
+   "what": "High frame (1990 x 3210 x 122)",
+   "mm": [
+    1990,
+    3210,
+    122
+   ],
+   "from": "original B1396"
+  },
+  {
+   "what": "Big wood frame (2212 x 3196 x 351)",
+   "mm": [
+    2212,
+    3196,
+    351
+   ],
+   "from": "original A545"
+  },
+  {
+   "what": "Grey steel frame (1608 x 2608 x 257)",
+   "mm": [
+    1608,
+    2608,
+    257
+   ],
+   "from": "original B1224"
+  },
+  {
+   "what": "Stone frame (1606 x 2520 x 257)",
+   "mm": [
+    1606,
+    2520,
+    257
+   ],
+   "from": "original A601"
+  },
+  {
+   "what": "Face width",
+   "mm": 114,
+   "from": "original front pictures: 1610 frame less 1380 opening, by two"
+  },
+  {
+   "what": "Steel sheet thickness",
+   "mm": 1.6,
+   "from": "usual 16 gauge, from knowledge"
+  }
+ ],
+ "views": {
+  "front": [
+   "g4-casedopening",
+   "g4-hm-explode"
+  ],
+  "back": [
+   "g37-df-wall",
+   "g37-ro-exit"
+  ],
+  "side": [
+   "g37-df-profile",
+   "g37-df-wall"
+  ],
+  "top": [
+   "g37-df-corner",
+   "g37-df-stud"
+  ],
+  "underside": [
+   "g37-df-anchor",
+   "g4-woodbottom"
+  ]
+ },
+ "parts": [
+  {
+   "id": "steel-post",
+   "shape": "Pressed box profile 1.6 thick: face 114 wide, returns 12, a 16 high stop 41 wide on the jamb side, corners radius 2",
+   "size_mm": [
+    114,
+    2582,
+    146
+   ],
+   "joins": "floor clip with two anchors, wall clips every 600",
+   "photos": [
+    "g37-df-profile",
+    "g37-df-anchor",
+    "g37-df-wall"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "chips at cart height",
+    "rust dots at the foot",
+    "filled screw holes of an old strike"
+   ]
+  },
+  {
+   "id": "steel-head",
+   "shape": "Same profile as head, joined to the posts by a welded mitre, face ground flush",
+   "size_mm": [
+    1610,
+    114,
+    146
+   ],
+   "joins": "welded to the posts",
+   "photos": [
+    "g37-df-corner",
+    "g4-hm-explode"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "hairline of the weld under the paint",
+    "dust on top"
+   ]
+  },
+  {
+   "id": "top-field",
+   "shape": "Second head bar 77 high about 2600 above the floor with a free field above it, bar edges radius 2",
+   "size_mm": [
+    1380,
+    77,
+    122
+   ],
+   "joins": "welded between the posts",
+   "photos": [
+    "g37-df-corner",
+    "g37-pk-partition"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "dust",
+    "paint run",
+    "the field stays open as in the original"
+   ]
+  },
+  {
+   "id": "hinge-and-strike",
+   "shape": "Three shallow hinge recesses 114 high in one post and one curved strike plate 32 by 124 in the other, blank plates where no door hangs",
+   "size_mm": [
+    40,
+    114,
+    3
+   ],
+   "joins": "two or four countersunk screws",
+   "photos": [
+    "g4-hm-explode",
+    "g20-dr-hinge"
+   ],
+   "material": "Dull grey steel",
+   "details": [
+    "strike polished by the bolt, paint broken round it"
+   ]
+  },
+  {
+   "id": "wood-posts",
+   "shape": "Red-brown boards: jamb 230 wide and 20 thick, casings 114 wide and 15 thick on both faces, stop 12 by 40",
+   "size_mm": [
+    114,
+    2541,
+    260
+   ],
+   "joins": "nailed and glued to a rough frame",
+   "photos": [
+    "g4-casedopening",
+    "g36-tb-corner"
+   ],
+   "material": "Red-brown wood trim",
+   "details": [
+    "shoe scuffs to 300",
+    "open casing joint",
+    "hand grease at 1000"
+   ]
+  },
+  {
+   "id": "wood-head",
+   "shape": "Head casing between or over the post casings with plain butt joints, on both faces",
+   "size_mm": [
+    1617,
+    114,
+    260
+   ],
+   "joins": "nailed, holes filled",
+   "photos": [
+    "g4-peelframe",
+    "g4-casedopening"
+   ],
+   "material": "Red-brown wood trim",
+   "details": [
+    "butt joint gap 1",
+    "dust line"
+   ]
+  },
+  {
+   "id": "stone-slabs",
+   "shape": "Dark blue-grey polished stone slabs 30 thick: two jambs 257 deep and a lintel, corner joints straight, outer arris bevel 3",
+   "size_mm": [
+    114,
+    2520,
+    257
+   ],
+   "joins": "pinned to the wall with hidden cramps, joints 2",
+   "photos": [
+    "g36-tb-stone",
+    "g37-gw-hearth"
+   ],
+   "material": "Dark blue-grey polished stone",
+   "details": [
+    "chips on the arris at 600",
+    "joint grime",
+    "plugged pin holes"
+   ]
+  },
+  {
+   "id": "wall-joint",
+   "shape": "Thin sealant or plaster joint 3 to 5 wide between frame and wall",
+   "size_mm": [
+    5,
+    2541,
+    3
+   ],
+   "joins": "filled after setting",
+   "photos": [
+    "g37-df-wall",
+    "g4-peelframe"
+   ],
+   "material": "Black rubber line",
+   "details": [
+    "hairline crack, paint smear over the edge"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "strike-screw",
+   "type": "countersunk machine screw",
+   "head": "flat",
+   "drive": "cross slot",
+   "finish": "worn steel",
+   "size_mm": [
+    9,
+    0
+   ],
+   "count": 2,
+   "where": "strike plate per frame",
+   "photos": [
+    "g4-hm-explode"
+   ]
+  },
+  {
+   "id": "floor-anchor",
+   "type": "countersunk anchor",
+   "head": "flat",
+   "drive": "cross slot",
+   "finish": "paint covered",
+   "size_mm": [
+    10,
+    0
+   ],
+   "count": 4,
+   "where": "foot clips per steel frame",
+   "photos": [
+    "g37-df-anchor"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Black painted steel frame",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    48,
+    48,
+    48
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners from 300 to 1700",
+     "how": "dark grey steel shows as a line 1 to 3 wide"
+    },
+    {
+     "what": "cleaner film",
+     "where": "beside the glass",
+     "how": "pale dried run marks and wipe arcs"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and at door posts",
+     "how": "bare spots 3 to 15, a few with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces of level bars",
+     "how": "grey film, thick where no hand reaches"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m along the bar, each bar offset; edge wear from a curvature mask in the second UV set"
+  },
+  {
+   "name": "Dull grey steel",
+   "scan": [
+    "Metal048C",
+    "Metal049B",
+    "Scratches002",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    132,
+    132,
+    132
+   ],
+   "roughness": [
+    0.34,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "finger polish",
+     "where": "900 to 1400",
+     "how": "smoother, darker with prints"
+    },
+    {
+     "what": "scratches",
+     "where": "lowest 600 and round the locks",
+     "how": "fine bright lines in all directions"
+    },
+    {
+     "what": "brown corners",
+     "where": "welded corners and floor ends",
+     "how": "thin rust film 10 to 40 wide"
+    },
+    {
+     "what": "run marks",
+     "where": "below level bars",
+     "how": "thin pale streaks from cleaning"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m, brushed direction along the bar; second UV set for grime as in genGrdGrime01"
+  },
+  {
+   "name": "Red-brown wood trim",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    101,
+    45,
+    17
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed varnish",
+     "where": "hand height and every outer edge",
+     "how": "paler orange-brown wood, dull, 5 to 30 wide"
+    },
+    {
+     "what": "dents and shoe marks",
+     "where": "lowest 200",
+     "how": "black rubber strokes and small pressed dents with bright rims"
+    },
+    {
+     "what": "dust line",
+     "where": "upper ledges and against the wall",
+     "how": "grey film with finger wipes"
+    },
+    {
+     "what": "open joints",
+     "where": "mitres and butt joints",
+     "how": "dark gap 0.5 to 1.5, varnish chipped beside it"
+    }
+   ],
+   "uv": "grain runs with the length of each strip; trim sheet 1024 px per m, every length starts at another place of the sheet"
+  },
+  {
+   "name": "Dark blue-grey polished stone",
+   "scan": [
+    "Granite001A",
+    "Granite005A",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    73,
+    73,
+    77
+   ],
+   "roughness": [
+    0.16,
+    0.42
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "900 to 1600",
+     "how": "dull greasy clouds on the polish"
+    },
+    {
+     "what": "mop edge",
+     "where": "lowest 120",
+     "how": "grey-brown line with splashes"
+    },
+    {
+     "what": "dark joints",
+     "where": "all joints",
+     "how": "1.5 to 3 wide with a yellowed filler"
+    },
+    {
+     "what": "hairline cracks",
+     "where": "two or three slabs",
+     "how": "fine line from a corner, filled with darker resin"
+    }
+   ],
+   "uv": "slabs 1000 by 1000 as in the original; 1024 px per slab, veins run on over the joint only inside one book matched pair; second UV set for dirt"
+  },
+  {
+   "name": "Black rubber line",
+   "scan": [
+    "Rubber004",
+    "Scratches003",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    18,
+    17,
+    17
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "mop haze",
+     "where": "whole face",
+     "how": "grey dried film with level strokes"
+    },
+    {
+     "what": "scuffs",
+     "where": "outer corners",
+     "how": "pale grey rubbed patches"
+    },
+    {
+     "what": "loose ends",
+     "where": "one or two joints",
+     "how": "end stands off 2 to 5 with old brown glue"
+    }
+   ],
+   "uv": "1024 px per m strip, joints every 1220"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Black painted steel frame",
+   "Dull grey steel",
+   "Red-brown wood trim",
+   "Dark blue-grey polished stone"
+  ],
+  "labels and print": {
+   "absent": "no words on the frames"
+  },
+  "seams and panel gaps": [
+   "steel-head",
+   "wood-head",
+   "stone-slabs",
+   "wall-joint"
+  ],
+  "vents and grilles": {
+   "absent": "the top field is open"
+  },
+  "hinges and latches": [
+   "hinge-and-strike"
+  ],
+  "feet and casters": [
+   "steel-post",
+   "wood-posts"
+  ],
+  "cables and strain relief": {
+   "absent": "no wiring in the original"
+  },
+  "welds": [
+   "steel-head"
+  ],
+  "screens and lights": {
+   "absent": "no lamp on the frames"
+  },
+  "back": [
+   "wood-posts",
+   "steel-post"
+  ],
+  "underside": [
+   "steel-post"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 620,
+   "keeps": "stop, returns, hinge recesses, bevels, for one frame"
+  },
+  {
+   "triangles": 260,
+   "keeps": "stop and one bevel"
+  },
+  {
+   "triangles": 90,
+   "keeps": "plain portal with stop"
+  },
+  {
+   "triangles": 28,
+   "keeps": "three boxes"
+  }
+ ],
+ "steps": [
+  "Measure opening and depth of each of the 24 frames and group them in seven size types.",
+  "Draw one profile each for steel, wood and stone and sweep it round the opening.",
+  "Cut hinge recesses and strike only where a door of the door families hangs, blank plates elsewhere.",
+  "Add the second head bar for the tall types.",
+  "Set frames 3 proud of the wall finish with the joint line.",
+  "Paint cart chips, hand grease and mop dirt by height; give each frame another texture start."
+ ],
+ "proof": [
+  "One frame of every material beside its original.",
+  "Steel corner close with weld line and stop.",
+  "Wood casing joint close.",
+  "Stone jamb with chip and joint.",
+  "Frame with top field in place.",
+  "Door closed in its frame: 3 gap all round."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "One plan for all frames",
+   "chosen": "seven variants",
+   "why": "all are the same portal in four materials; only size and finish change"
+  },
+  {
+   "question": "Inner glass at the empty top field",
+   "chosen": "stays open",
+   "why": "no glass object belongs to these frames in the original; B1396 stands in the partition B1395"
+  }
+ ],
+ "open": [],
+ "repeats": "24 frame objects in seven variants",
+ "max_distance_to_old_surface_mm": 5,
+ "openings": [
+  {
+   "what": "clear opening",
+   "place": "standard frame",
+   "size_mm": [
+    1380,
+    2470
+   ]
+  }
+ ],
+ "photo_sources": {
+  "g4-casedopening": {
+   "object": "door frame",
+   "source": "https://www.pineandprospecthome.com/1930s-cased-opening-tutorial/",
+   "license": "unstated, reference use only"
+  },
+  "g4-hm-explode": {
+   "object": "metal door",
+   "source": "https://dunbarton.com/hollow-metal/",
+   "license": "unstated, reference use only"
+  },
+  "g37-df-wall": {
+   "object": "door frames",
+   "source": "https://steeldoor.org/wp-content/uploads/2020/02/SDI_111.pdf (page 7)",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-exit": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/mt0338",
+   "license": "unstated, reference use only"
+  },
+  "g37-df-profile": {
+   "object": "door frames",
+   "source": "https://steeldoor.org/wp-content/uploads/2020/02/SDI_111.pdf (page 5)",
+   "license": "unstated, reference use only"
+  },
+  "g37-df-corner": {
+   "object": "door frames",
+   "source": "https://steeldoor.org/wp-content/uploads/2020/02/SDI_111.pdf (page 6)",
+   "license": "unstated, reference use only"
+  },
+  "g37-df-stud": {
+   "object": "door frames",
+   "source": "https://www.wbdg.org/FFC/VA/VACAD/vadetails_division08.pdf (page 3)",
+   "license": "unstated, reference use only"
+  },
+  "g37-df-anchor": {
+   "object": "door frames",
+   "source": "https://steeldoor.org/wp-content/uploads/2020/02/SDI_111.pdf (page 8)",
+   "license": "unstated, reference use only"
+  },
+  "g4-woodbottom": {
+   "object": "isolation door",
+   "source": "https://grandentrydoors.com/blog/what-is-an-engineered-core-wood-door/",
+   "license": "unstated, reference use only"
+  },
+  "g37-pk-partition": {
+   "object": "police hq",
+   "source": "https://www.loc.gov/item/ca4333",
+   "license": "unstated, reference use only"
+  },
+  "g20-dr-hinge": {
+   "object": "admin building shell and roof",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/arched-double-door-transom/id-f_2802922",
+   "license": "unstated, reference use only"
+  },
+  "g36-tb-corner": {
+   "object": "ribbed wood",
+   "source": "https://andorwillow.com/products/super-flexible-ribbed-wood-panels",
+   "license": "unstated, reference use only"
+  },
+  "g4-peelframe": {
+   "object": "door frame",
+   "source": "https://www.reddit.com/r/Renovations/comments/z63gc3/main_entry_door_frame_paint_peeling_how_to_fix/",
+   "license": "unstated, reference use only"
+  },
+  "g36-tb-stone": {
+   "object": "ribbed wood",
+   "source": "https://andorwillow.com/products/super-flexible-ribbed-wood-panels",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-hearth": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  }
+ }
+}

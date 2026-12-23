@@ -1,0 +1,478 @@
+{
+ "object": "Plain workbench with dark steel frame and worn wood top",
+ "slug": "steel-leg-workbench",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   744,
+   1095,
+   2281
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: C18_WoWhite_wo [113 98 78] in set bench, table_me [46 46 46] in set bench. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it",
+   "long narrow top in brown worn wood with dark border on the lower side",
+   "black steel frame of square legs",
+   "low rails at the ends and one long rail on the rear side",
+   "open front"
+  ],
+  "places": [
+   "World position x, height, z in metres. 2 in sr2_intfamismeatplant: object 794 at -561.3, 5.3, 567.9; object 800 at -559.8, 5.3, 566.1. Near the press, with the tools on it."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "steel frame workbench with wood top",
+  "why": "The worn workbench photos show chipped edge, legs, braces and dirty top; the wood bench gives plank wear.",
+  "sources": [
+   "worn steel workbench full of parts, lower shelf, angle legs - https://genemco.com/products/steel-workbench-aanf308",
+   "worn workbench, chipped top edge, braces - https://genemco.com/products/steel-workbench-aanf308",
+   "wooden workbench - https://commons.wikimedia.org/wiki/File:Carpenter%27s_workbench.jpg",
+   "line drawing with heights, leg taper, adjusters - https://mustee.com/catalog/19f-20-utilatub-thermoplastic-laundry-tub"
+  ],
+  "period": {
+   "introduced": "by 1960",
+   "source": "https://en.wikipedia.org/wiki/Adjustable_shelving (Wikipedia, Adjustable shelving)",
+   "note": "Page opened and the year read there. The page describes the bolted slotted angle steel system by Demetrius Comino."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (744 x 1095 x 2281)",
+   "mm": [
+    744,
+    1095,
+    2281
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "top (743 x 42 x 2283)",
+   "mm": [
+    743,
+    42,
+    2283
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "leg (51 x 1054 x 51)",
+   "mm": [
+    51,
+    1054,
+    51
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "cross rail (612 x 52 x 51)",
+   "mm": [
+    612,
+    52,
+    51
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "low rail height",
+   "mm": 180,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "screw plate (80 x 80)",
+   "mm": [
+    80,
+    80
+   ],
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "plank width",
+   "mm": 186,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-wb-front",
+   "g37-wb-wood"
+  ],
+  "back": [
+   "g39-wb-angle"
+  ],
+  "side": [
+   "g39-wb-angle",
+   "g39-wb-front"
+  ],
+  "top": [
+   "g39-wb-front",
+   "g37-wb-wood"
+  ],
+  "underside": {
+   "none": "no photo shows the lower side of a bench top",
+   "tried": [
+    "Flickr tag sledgehammer",
+    "Flickr tags wrench rusty",
+    "Flickr tag lugwrench",
+    "Flickr tags workbench old",
+    "Flickr tag palletjack"
+   ],
+   "instead": "build an angle frame with cross bars, screw ends and unpainted wood"
+  }
+ },
+ "parts": [
+  {
+   "id": "top",
+   "shape": "Four glued planks with worn front edge, slightly dished by 4 in the work zone.",
+   "size_mm": [
+    743,
+    42,
+    2283
+   ],
+   "joins": "screws from the frame",
+   "photos": [
+    "g39-wb-front",
+    "g37-wb-wood"
+   ],
+   "material": "Worn bench wood",
+   "details": [
+    "saw cuts",
+    "drill holes",
+    "oil rings"
+   ]
+  },
+  {
+   "id": "frame",
+   "shape": "Angle steel frame below the top with two cross bars. Angle 40 x 40 x 4 with the flat side under the planks.",
+   "size_mm": [
+    700,
+    40,
+    2230
+   ],
+   "joins": "welded corners, holes for the top screws",
+   "photos": [
+    "g39-wb-angle"
+   ],
+   "material": "Black bench steel",
+   "details": [
+    "weld beads",
+    "screw heads"
+   ]
+  },
+  {
+   "id": "legs",
+   "shape": "Four square tube legs with small foot plates and rounded tube corners of 4.",
+   "size_mm": [
+    51,
+    1054,
+    51
+   ],
+   "joins": "welded to the frame",
+   "photos": [
+    "g39-wb-angle",
+    "g39-wb-front"
+   ],
+   "material": "Black bench steel",
+   "details": [
+    "paint chips",
+    "oil hand marks"
+   ]
+  },
+  {
+   "id": "rails",
+   "shape": "Low rails at both ends and along the rear, set 180 over the floor.",
+   "size_mm": [
+    51,
+    52,
+    2193
+   ],
+   "joins": "welded between the legs",
+   "photos": [
+    "g39-wb-angle"
+   ],
+   "material": "Black bench steel",
+   "details": [
+    "foot scrapes",
+    "dust",
+    "the rail ends are cut flat and have a full weld all round"
+   ]
+  },
+  {
+   "id": "foot-plates",
+   "shape": "Square plates 80 wide with one hole, one with a shim of folded sheet.",
+   "size_mm": [
+    80,
+    6,
+    80
+   ],
+   "joins": "welded to the legs",
+   "photos": [
+    "g34-ss-foot"
+   ],
+   "material": "Black bench steel",
+   "details": [
+    "rust edge",
+    "shim",
+    "the plate corners are cut round by 5"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "top-screw",
+   "type": "wood screw",
+   "head": "hex washer",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    13,
+    5,
+    13
+   ],
+   "count": 14,
+   "where": "frame from below",
+   "photos": [
+    "g39-wb-angle"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Worn bench wood",
+   "scan": [
+    "Wood066",
+    "Planks023A",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.443,
+    0.384,
+    0.306
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "oil weeping",
+     "where": "middle and right end",
+     "how": "dark wet looking stain spreading down 20 to 200"
+    },
+    {
+     "what": "scratches",
+     "where": "whole top",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "dents",
+     "where": "front edge",
+     "how": "shallow dished spots 10 to 60 across, seen in the shine"
+    },
+    {
+     "what": "burn marks",
+     "where": "two spots",
+     "how": "small brown to black melted or charred spots 3 to 20 wide"
+    },
+    {
+     "what": "dark dirt line",
+     "where": "plank joints",
+     "how": "1 to 8 wide, thickest in the corner"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Black bench steel",
+   "scan": [
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.18,
+    0.18,
+    0.18
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "chips to bare steel",
+     "where": "leg edges and rails",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    },
+    {
+     "what": "rust",
+     "where": "feet",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "scuffs",
+     "where": "rear rail",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    },
+    {
+     "what": "grey dust",
+     "where": "rail tops",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Worn bench wood",
+   "Black bench steel",
+   "Dull zinc hardware"
+  ],
+  "labels and print": {
+   "absent": "no words on the bench"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "top"
+  ],
+  "vents and grilles": {
+   "absent": "open bench"
+  },
+  "hinges and latches": {
+   "absent": "fixed bench"
+  },
+  "feet and casters": [
+   "foot-plates"
+  ],
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": [
+   "frame",
+   "legs"
+  ],
+  "back": [
+   "rails"
+  ],
+  "underside": [
+   "frame"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 900,
+   "keeps": "worn top edge, tube corners, plates, screws"
+  },
+  {
+   "triangles": 380,
+   "keeps": "straight edges, no screws"
+  },
+  {
+   "triangles": 120,
+   "keeps": "slab and bars"
+  },
+  {
+   "triangles": 48,
+   "keeps": "slab and four legs"
+  }
+ ],
+ "steps": [
+  "Build top from four planks with a worn front edge",
+  "Weld frame, legs and rails on the original lines",
+  "Add plates, shim and screws below",
+  "Bake weld beads, saw cuts and holes",
+  "Paint oil, dents and rust by use",
+  "Set tools on it and check contact"
+ ],
+ "proof": [
+  "Front and rear beside the original",
+  "Top in low light with cuts",
+  "Leg and rail weld close",
+  "Under view",
+  "Foot plate with shim",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Is a vice added?",
+   "chosen": "No vice is added",
+   "why": "The original bench is empty apart from the loose tools."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-wb-front": {
+   "object": "steel leg workbench",
+   "source": "https://genemco.com/products/steel-workbench-aanf308",
+   "license": "unstated, reference use only"
+  },
+  "g37-wb-wood": {
+   "object": "tools",
+   "source": "https://commons.wikimedia.org/wiki/File:Carpenter%27s_workbench.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g39-wb-angle": {
+   "object": "steel leg workbench",
+   "source": "https://genemco.com/products/steel-workbench-aanf308",
+   "license": "unstated, reference use only"
+  },
+  "g34-ss-foot": {
+   "object": "steel shelf rack",
+   "source": "https://www.pencoproducts.com/media/1081/erect.pdf#page=1",
+   "license": "unstated, reference use only"
+  }
+ }
+}

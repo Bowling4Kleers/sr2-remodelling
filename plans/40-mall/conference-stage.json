@@ -1,0 +1,575 @@
+{
+ "object": "Low round ended stage with wood edged steps and granite top",
+ "slug": "conference-stage",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   7300,
+   540,
+   18447
+  ],
+  "features": [
+   "long stage 18447 wide with a flat curved front like a stretched half round",
+   "three steps along the whole front and round both ends, each about 175 high and 400 deep: brown tile risers (tint.py RGB 134,126,118) with red-brown wood nosings and treads (RGB 102,51,20)",
+   "stage top 16660 by 5250 of big granite slabs with thin pale joints, about 3000 between joints in the old picture, dark grey RGB 97,97,97 with joints 195 (tint.py prints 168 here because it skips the shader sr2-twotonediffusedecal",
+   "its two tints 1.0 and .569 were applied by hand)",
+   "top lies 520 above the hall floor"
+  ],
+  "places": [
+   "sr2_ug_chunk159_mall_int A38 (steps, 4) and A131 (top, 4); stages at x 6.3 and -62.7, z -1561 and -1496"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Built-in masonry stage with stone slab top, tile risers and hardwood nosed treads",
+  "why": "all four stages are one mesh turned; real low stages of public halls use the same step size",
+  "sources": [
+   "Library photos g25-po-stage (low stage with rounded edge), g30-ws-scotia (nosing), g27-mw-polish and g27-mw-slabs (granite), g31-tz-strip2 (step strip)",
+   "Original meshes A38 and A131: step sizes and curve"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic masonry stage; no product",
+   "note": "building method far older than 2008 by general knowledge"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Steps over all (6145 x 524 x 18447)",
+   "mm": [
+    6145,
+    524,
+    18447
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Top (5250 x 529 x 16660)",
+   "mm": [
+    5250,
+    529,
+    16660
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Step rise",
+   "mm": 175,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Tread depth",
+   "mm": 400,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Wood nosing height",
+   "mm": 20,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Slab (1500 x 1500)",
+   "mm": [
+    1500,
+    1500
+   ],
+   "from": "half of the joint step in the old picture"
+  },
+  {
+   "what": "Slab joint",
+   "mm": 4,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Nosing radius",
+   "mm": 10,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g25-po-stage"
+  ],
+  "back": [
+   "g27-mw-slabs"
+  ],
+  "side": [
+   "g30-ws-scotia",
+   "g31-tz-strip2"
+  ],
+  "top": [
+   "g27-mw-polish",
+   "g35-gt-tile"
+  ],
+  "underside": [
+   "g27-pf-frame",
+   "g30-ws-oldtread"
+  ]
+ },
+ "parts": [
+  {
+   "id": "top-slabs",
+   "shape": "Granite slabs 1500 by 1500 and 30 thick, honed, cut on the curve, front edge with a bevel 4 and a set back shadow joint 8 to the first step",
+   "size_mm": [
+    5250,
+    30,
+    16660
+   ],
+   "joins": "mortar bed on the stage slab",
+   "photos": [
+    "g27-mw-polish",
+    "g35-gt-tile",
+    "g27-mw-slabs"
+   ],
+   "material": "Grey granite slab",
+   "details": [
+    "two cracked slabs near the podium",
+    "scratch arcs from chairs",
+    "tape rests"
+   ]
+  },
+  {
+   "id": "treads",
+   "shape": "Laminated curved wood treads 400 deep and 32 thick with rounded front edge radius 10 and two black grip grooves near it, joints every 1800 square to the curve",
+   "size_mm": [
+    6140,
+    32,
+    18140
+   ],
+   "joins": "screwed and plugged into sleepers",
+   "photos": [
+    "g30-ws-scotia",
+    "g31-tz-strip2"
+   ],
+   "material": "Red-brown veneer wood",
+   "details": [
+    "varnish gone in the middle",
+    "plugs 12 across",
+    "one open joint"
+   ]
+  },
+  {
+   "id": "risers",
+   "shape": "Brown tiles 150 high and 150 wide on the curve, set back 20 under the nosing, thin joints",
+   "size_mm": [
+    1770,
+    150,
+    9
+   ],
+   "joins": "glued on the masonry",
+   "photos": [
+    "g35-gt-tile",
+    "g15-tub-octagon"
+   ],
+   "material": "Brown riser tile",
+   "details": [
+    "shoe strokes",
+    "one loose tile standing 1 proud"
+   ]
+  },
+  {
+   "id": "end-returns",
+   "shape": "Straight step ends beside the back wall, 860 deep, with a wood end cap",
+   "size_mm": [
+    860,
+    520,
+    1860
+   ],
+   "joins": "against the stage wall, 3 gap",
+   "photos": [
+    "g25-po-stage"
+   ],
+   "material": "Red-brown veneer wood",
+   "details": [
+    "cap corner knocked round"
+   ]
+  },
+  {
+   "id": "stage-side",
+   "shape": "Closed brown side face below the top at the back corners with an access flap 600 by 350 and two finger holes",
+   "size_mm": [
+    2860,
+    520,
+    18
+   ],
+   "joins": "screwed to the masonry edge",
+   "photos": [
+    "g27-pf-frame",
+    "g10-fh-handle"
+   ],
+   "material": "Red-brown veneer wood",
+   "details": [
+    "flap edge worn",
+    "one screw missing"
+   ]
+  },
+  {
+   "id": "floor-box",
+   "shape": "Brass coloured steel lid 200 by 200 flush in the slabs with cable notches, beside the podium place",
+   "size_mm": [
+    200,
+    60,
+    200
+   ],
+   "joins": "frame cast in the slab",
+   "photos": [
+    "g27-cb-tray",
+    "g37-el-entr"
+   ],
+   "material": "Brushed pale steel",
+   "details": [
+    "lid scratched",
+    "dust in the notches"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plug",
+   "type": "wood plug over screw",
+   "head": "flat",
+   "drive": "none",
+   "finish": "stained wood",
+   "size_mm": [
+    12,
+    0
+   ],
+   "count": 96,
+   "where": "treads",
+   "photos": [
+    "g30-ws-oldtread"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "stage-side",
+   "travel": "flap lifts out",
+   "gap_mm": 2
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Grey granite slab",
+   "scan": [
+    "Granite004A",
+    "Granite006B",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.38,
+    0.38,
+    0.38
+   ],
+   "roughness": [
+    0.15,
+    0.45
+   ],
+   "wear": [
+    {
+     "what": "pale joints",
+     "where": "all joints",
+     "how": "3 wide, pale grey filler with dirt in the lower half"
+    },
+    {
+     "what": "hand film",
+     "where": "900 to 1500 high or walked lane",
+     "how": "dull clouds on the polish"
+    },
+    {
+     "what": "chips",
+     "where": "free corners",
+     "how": "small pale shells 4 to 12"
+    },
+    {
+     "what": "drip dirt",
+     "where": "below ledges",
+     "how": "thin brown vertical lines"
+    }
+   ],
+   "uv": "1024 px per slab, eight different slabs turned at random; second UV set for drips"
+  },
+  {
+   "name": "Red-brown veneer wood",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.2,
+    0.078
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed varnish",
+     "where": "hand height and every outer edge",
+     "how": "paler orange-brown wood, dull, 5 to 30 wide"
+    },
+    {
+     "what": "dents and shoe marks",
+     "where": "lowest 200",
+     "how": "black rubber strokes and small pressed dents with bright rims"
+    },
+    {
+     "what": "dust line",
+     "where": "upper ledges and against the wall",
+     "how": "grey film with finger wipes"
+    },
+    {
+     "what": "open joints",
+     "where": "mitres and butt joints",
+     "how": "dark gap 0.5 to 1.5, varnish chipped beside it"
+    }
+   ],
+   "uv": "grain runs with the length of each strip; trim sheet 1024 px per m, every length starts at another place of the sheet"
+  },
+  {
+   "name": "Brown riser tile",
+   "scan": [
+    "Tiles074",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.525,
+    0.494,
+    0.463
+   ],
+   "roughness": [
+    0.3,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "kick marks",
+     "where": "upper half",
+     "how": "black strokes"
+    },
+    {
+     "what": "dark joints",
+     "where": "all",
+     "how": "brown-grey"
+    },
+    {
+     "what": "chips",
+     "where": "lower edge",
+     "how": "pale"
+    }
+   ],
+   "uv": "tile 150 by 150, strip 1024 px per m"
+  },
+  {
+   "name": "Brushed pale steel",
+   "scan": [
+    "Metal009",
+    "Metal049B",
+    "Fingerprints006",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.733,
+    0.737,
+    0.733
+   ],
+   "roughness": [
+    0.28,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "where hands reach, 850 to 1500 above the floor",
+     "how": "darker cloudy prints on the brush lines"
+    },
+    {
+     "what": "fine scratches",
+     "where": "lower half and edges",
+     "how": "short bright lines across the brush direction"
+    },
+    {
+     "what": "dirt in corners",
+     "where": "against frames, screws and joints",
+     "how": "grey-brown line 2 to 6 wide"
+    },
+    {
+     "what": "cleaning runs",
+     "where": "below level edges",
+     "how": "thin pale dried streaks"
+    }
+   ],
+   "uv": "brush lines run with the length of each strip; trim sheet 1024 px per m, every piece starts at another place; second UV set for prints and dirt"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey granite slab",
+   "Red-brown veneer wood",
+   "Brown riser tile"
+  ],
+  "labels and print": {
+   "absent": "no words on the stage"
+  },
+  "seams and panel gaps": [
+   "top-slabs",
+   "treads"
+  ],
+  "vents and grilles": {
+   "absent": "closed masonry body"
+  },
+  "hinges and latches": [
+   "stage-side"
+  ],
+  "feet and casters": {
+   "absent": "masonry stands on the floor slab over its whole area"
+  },
+  "cables and strain relief": [
+   "floor-box"
+  ],
+  "welds": {
+   "absent": "no welded part"
+  },
+  "screens and lights": {
+   "absent": "the original stage has no edge lamps"
+  },
+  "back": [
+   "end-returns",
+   "stage-side"
+  ],
+  "underside": [
+   "treads",
+   "risers"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 7600,
+   "keeps": "curve with 48 steps, nosing round, set back risers"
+  },
+  {
+   "triangles": 3100,
+   "keeps": "24 curve steps, nosing bevel"
+  },
+  {
+   "triangles": 900,
+   "keeps": "12 curve steps"
+  },
+  {
+   "triangles": 180,
+   "keeps": "one curved block with three bands"
+  }
+ ],
+ "steps": [
+  "Read curve and heights from A38 and A131.",
+  "Fit one smooth curve through the front points and offset it for the three steps.",
+  "Lay slabs in a straight grid from the middle line and cut them at the curve.",
+  "Bend treads and nosing along the curve with joints every 1800.",
+  "Add risers, ends, flap and floor box.",
+  "Paint worn paths on the steps where people climb."
+ ],
+ "proof": [
+  "Whole stage from the hall beside the original.",
+  "Step edge close at a low angle.",
+  "Slab cut at the curve from above.",
+  "End return at the back wall.",
+  "Floor box with a plugged cable."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Brightness of the top",
+   "chosen": "RGB 97 with pale joints",
+   "why": "body tint .569 and joint tint 1.0 from the game file; this top is lighter than the lobby granite with 67"
+  },
+  {
+   "question": "Curve of the front",
+   "chosen": "smooth curve in 48 steps",
+   "why": "the ten flat sides of the mesh stand for a curve"
+  }
+ ],
+ "open": [],
+ "repeats": "Repeats are hidden in three ways: eight granite slabs are turned at random and grain starts elsewhere on each tread; neighbouring pieces start at a different offset; the second UV set carries one-off dirt drawn for this place only.",
+ "max_distance_to_old_surface_mm": 20,
+ "openings": [],
+ "photo_sources": {
+  "g25-po-stage": {
+   "object": "dance pole stage",
+   "source": "https://commons.wikimedia.org/wiki/File:Stop_Bar_stage_Montreal.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g27-mw-slabs": {
+   "object": "morning set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Slabs_of_granite_(Berlin_2008).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g30-ws-scotia": {
+   "object": "entrance corridor and wood stair",
+   "source": "https://www.jlconline.com/how-to/interiors/retreading-stairs/",
+   "license": "unstated, reference use only"
+  },
+  "g31-tz-strip2": {
+   "object": "terrazzo floor",
+   "source": "https://www.roserestoration.com/terrazzo/",
+   "license": "unstated, reference use only"
+  },
+  "g27-mw-polish": {
+   "object": "morning set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Granite_slab_in_a_warehouse_in_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g35-gt-tile": {
+   "object": "granite tile",
+   "source": "https://solidshape.com/collections/gray-tile/products/gris-carmel-12x12-speckled-granite-tile",
+   "license": "unstated, reference use only"
+  },
+  "g27-pf-frame": {
+   "object": "news desk platform",
+   "source": "https://www.pioneerdrama.com/Newsletter/Articles/Stage_Platform.asp",
+   "license": "unstated, reference use only"
+  },
+  "g30-ws-oldtread": {
+   "object": "entrance corridor and wood stair",
+   "source": "https://inspectapedia.com/interiors/Stair_Treads.htm",
+   "license": "unstated, reference use only"
+  },
+  "g15-tub-octagon": {
+   "object": "hot tub",
+   "source": "https://atlanticcoastspas.com/custom-spa-installation",
+   "license": "unstated, reference use only"
+  },
+  "g10-fh-handle": {
+   "object": "fire hose box",
+   "source": "https://commons.wikimedia.org/wiki/File:Interieur_studentenvleugel,_zicht_op_nieuw_aangebrachte_brandpreventie,_tijdens_werkzaamheden_i.v.m._herbestemming_-_Apeldoorn_-_20533464_-_RCE.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g27-cb-tray": {
+   "object": "studio floor cables",
+   "source": "https://commons.wikimedia.org/wiki/File:Thomann_The_Sssnake_XLR_cables.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-el-entr": {
+   "object": "elevator doors",
+   "source": "https://cfm.va.gov/cfm/til/sDetail/Div14ConveyEquip/SD142100-08.pdf (page 1)",
+   "license": "unstated, reference use only"
+  }
+ }
+}

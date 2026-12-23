@@ -1,0 +1,827 @@
+{
+ "object": "Brick boiler house annex with sheet lean-to roof, blind arch, round fan opening and high door (HugeC02, MediumC01, MediumC02, MediumC03, MediumC04)",
+ "slug": "boiler-annex",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   5886,
+   13435,
+   8894
+  ],
+  "features": [
+   "Tall narrow brick block with a higher flat roofed part and a lower part under a sloped ribbed sheet roof",
+   "large blind arched window on the west side, closed with stained plaster, in a grey frame",
+   "round opening above it with grey ring frame, twelve level guard bars and a six blade fan",
+   "teal door six metres up in the south face without a floor",
+   "pale concrete strip down one corner",
+   "dark soot at foot and below the top coping"
+  ],
+  "places": [
+   "sr2_chunk140 object 528 from 1624.3, 27.7, -1097.1 with parts 557, 558, 559 and 560 on its west face; far copy in sr2_chunk151 object 276; both chimneys stand on it"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Brick factory boiler house wing with round arched opening and round ventilator window, American works building of the 1870s to 1910s",
+  "why": "The Joliet steel works halls recorded by the American engineering survey show round ventilator windows above round arched openings in thick walls; the wall fan photos give a blade wheel set straight in a round masonry hole.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:MACHINE_SHOP._-_Joliet_Iron_and_Steel_Company,_Joliet_Works,_West_of_Collins_Street,_north_of_State_Street,_Joliet,_Will_County,_IL_HAER_ILL,_99-JOL,_6-7.tif",
+   "https://commons.wikimedia.org/wiki/File:BLACKSMITH_SHOP._-_Joliet_Iron_and_Steel_Company,_Joliet_Works,_West_of_Collins_Street,_north_of_State_Street,_Joliet,_Will_County,_IL_HAER_ILL,_99-JOL,_6-6.tif",
+   "https://commons.wikimedia.org/wiki/File:Exhaust-fan-on-side-wall.jpg",
+   "https://commons.wikimedia.org/wiki/File:Four-blade_ceiling_ventilator.jpg"
+  ],
+  "period": {
+   "introduced": "before 1910",
+   "source": "Joliet Iron and Steel Works, Library of Congress engineering survey HAER ILL,99-JOL,6: view drawn in 1891 shows the works; the shop hall with round windows is described there as 1870s",
+   "note": "sure for the building form; the photographed old four blade fan carries no year, belt and motor wall fans are plain equipment of the first half of the 20th century. The fan in photo g19-fa-round has no known year, so it is used only for the round hole and the gap; blade and hub form come from g19-fa-old"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "building",
+   "mm": [
+    5886,
+    13435,
+    8894
+   ],
+   "from": "measured on object 528"
+  },
+  {
+   "what": "arch frame",
+   "mm": [
+    119,
+    4769,
+    3130
+   ],
+   "from": "measured on object 557"
+  },
+  {
+   "what": "round frame",
+   "mm": [
+    99,
+    1622,
+    1622
+   ],
+   "from": "measured on object 558"
+  },
+  {
+   "what": "guard bars",
+   "mm": [
+    26,
+    1445
+   ],
+   "from": "measured on object 559, twelve bars, longest 1445"
+  },
+  {
+   "what": "fan wheel",
+   "mm": [
+    150,
+    1270,
+    1190
+   ],
+   "from": "measured on object 560, six blades"
+  },
+  {
+   "what": "fan hub",
+   "mm": [
+    59,
+    232,
+    231
+   ],
+   "from": "measured on object 560"
+  },
+  {
+   "what": "blade",
+   "mm": [
+    586,
+    415
+   ],
+   "from": "measured on object 560"
+  },
+  {
+   "what": "door",
+   "mm": [
+    1340,
+    2280
+   ],
+   "from": "measured on object 528"
+  },
+  {
+   "what": "brick course",
+   "mm": 76,
+   "from": "modular American brick with joint, as in brick-wing-walls"
+  }
+ ],
+ "views": {
+  "front": [
+   "g19-br-shop",
+   "g19-ph-arch",
+   "g19-ph-oculus"
+  ],
+  "back": [
+   "g19-br-fire",
+   "g19-fa-rust"
+  ],
+  "side": [
+   "g19-br-smith",
+   "g19-ph-side"
+  ],
+  "top": [
+   "g17-sp-alcroof",
+   "g19-ro-nyc"
+  ],
+  "underside": {
+   "none": "The house stands against the hill wall and has no visible underside.",
+   "tried": [
+    "Commons category Joliet Iron and Steel Works",
+    "factory boiler house smokestack (Library of Congress)"
+   ],
+   "instead": "The wall foot runs 300 below the ground; only the underside of the sheet roof edge is modeled from g19-gt-boggo"
+  }
+ },
+ "parts": [
+  {
+   "id": "brick-body",
+   "shape": "Four thick brick walls with English bond courses, header row at floor height, stepped edge where the low roof meets the high part",
+   "size_mm": "5886 x 13435 x 8894",
+   "joins": "Foot in the slope, tied to brick-wing-walls",
+   "photos": [
+    "g19-br-smith",
+    "g19-br-shop",
+    "g18-tw-brickspall"
+   ],
+   "material": "dark red common brick",
+   "details": [
+    "soot band 900 high at the foot",
+    "two repaired fields in other brick",
+    "settlement crack along the joints"
+   ]
+  },
+  {
+   "id": "coping-and-strips",
+   "shape": "Concrete copings 90 thick on the high part and the pale concrete corner strip with joints every 1500",
+   "size_mm": "5900 x 90 x 300; strip 260 wide, 10200 high",
+   "joins": "Bedded on the wall heads",
+   "photos": [
+    "g19-ph-gable",
+    "g19-co-corner"
+   ],
+   "material": "weathered cast concrete",
+   "details": [
+    "broken corner",
+    "joint opened 12",
+    "bars showing in one place"
+   ]
+  },
+  {
+   "id": "lean-to-roof",
+   "shape": "Ribbed sheets on a slope of 34 degrees with one lap line, standing 200 beyond the wall, open edge with three purlin ends",
+   "size_mm": "5950 x 4100",
+   "joins": "Nailed to purlins, flashed to the upper wall",
+   "photos": [
+    "g17-sp-alcroof",
+    "g19-gt-boggo"
+   ],
+   "material": "ribbed roof sheet",
+   "details": [
+    "one sheet bent up",
+    "flashing torn 700",
+    "rust under each nail"
+   ]
+  },
+  {
+   "id": "blind-arch",
+   "shape": "Moulded grey frame round an arched field that was walled up and plastered; plaster fallen in two places so brick shows",
+   "size_mm": "3130 x 4769 x 119",
+   "joins": "Frame stands 60 out, filling lies 150 back",
+   "photos": [
+    "g19-ph-arch",
+    "g19-br-shop"
+   ],
+   "material": "weathered cast concrete",
+   "details": [
+    "keystone line",
+    "sloped sill",
+    "vertical green black stains as original"
+   ]
+  },
+  {
+   "id": "round-ring",
+   "shape": "Twelve segment ring frame with inner step, outline as in the original but round",
+   "size_mm": "1622 round x 99",
+   "joins": "Set in the brick above the arch",
+   "photos": [
+    "g19-ph-oculus",
+    "g19-br-shop"
+   ],
+   "material": "weathered cast concrete",
+   "details": [
+    "four joints",
+    "run marks below",
+    "one chipped edge"
+   ]
+  },
+  {
+   "id": "guard-bars",
+   "shape": "Twelve level flat bars across the round hole, ends turned and set in the ring",
+   "size_mm": "26 x 8, 801 to 1445 long",
+   "joins": "Set in holes of the ring 40 in front of the fan",
+   "photos": [
+    "g19-fa-bars",
+    "g19-fa-old"
+   ],
+   "material": "rusty bar steel",
+   "details": [
+    "two bars bent apart",
+    "paint left",
+    "feathers"
+   ]
+  },
+  {
+   "id": "fan-wheel",
+   "shape": "Six twisted sheet blades riveted to forked blade irons on a cast hub, one blade tip bent",
+   "size_mm": "1270 round x 150",
+   "joins": "On a shaft in the bearing cross",
+   "photos": [
+    "g19-fa-round",
+    "g19-fa-old",
+    "g10-cf-old"
+   ],
+   "material": "old grey fan paint",
+   "details": [
+    "rolled blade edge",
+    "4 rivets per blade",
+    "hub with set screw and grease nipple"
+   ]
+  },
+  {
+   "id": "fan-drive",
+   "shape": "Three arm bearing cross with sheet ring, belt pulley and motor on a side rail in the dark behind",
+   "size_mm": "1300 round x 420",
+   "joins": "Bolted in the wall tube behind the wheel",
+   "photos": [
+    "g19-fa-rust",
+    "g10-vf-industrial"
+   ],
+   "material": "rusty bar steel",
+   "details": [
+    "slack belt",
+    "wire in steel pipe",
+    "dust fur"
+   ]
+  },
+  {
+   "id": "high-door",
+   "shape": "Teal door in the south face with concrete sill, two cut beam ends and a level paint shadow of the lost stair",
+   "size_mm": "1340 x 2280 x 160",
+   "joins": "In the brick wall, 6 metres above ground",
+   "photos": [
+    "door0_7",
+    "g19-br-fire"
+   ],
+   "material": "old teal door paint",
+   "details": [
+    "beam stubs 120 x 90",
+    "padlocked bar across the leaf"
+   ]
+  },
+  {
+   "id": "flat-roof",
+   "shape": "Tar and gravel field sunk 100 below the coping, falling to one outlet hole at the east side",
+   "size_mm": "5200 x 4900",
+   "joins": "Below the coping",
+   "photos": [
+    "g19-gr-field",
+    "g19-gr-layers"
+   ],
+   "material": "tar and gravel surface",
+   "details": [
+    "felt upturn",
+    "chimney collars of lead"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "blade-rivets",
+   "type": "round head rivet",
+   "head": "dome 12",
+   "drive": "hammered",
+   "finish": "painted, greasy",
+   "size_mm": [
+    7,
+    16
+   ],
+   "count": 24,
+   "where": "blades on blade irons",
+   "photos": [
+    "g19-fa-old"
+   ]
+  },
+  {
+   "id": "cross-bolts",
+   "type": "hex bolt",
+   "head": "hex 19",
+   "drive": "wrench",
+   "finish": "rusted",
+   "size_mm": [
+    12,
+    80
+   ],
+   "count": 6,
+   "where": "bearing cross in the wall",
+   "photos": [
+    "g19-fa-rust",
+    "g10-vf-industrial"
+   ]
+  },
+  {
+   "id": "roof-nails",
+   "type": "lead head nail",
+   "head": "dome 16",
+   "drive": "hammered",
+   "finish": "grey, rust ring",
+   "size_mm": [
+    5,
+    64
+   ],
+   "count": 120,
+   "where": "sheet roof",
+   "photos": [
+    "g17-sp-alcroof"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "fan wheel",
+   "travel": "may turn slowly in the wind, 4 turns a minute, or stand still",
+   "gap_mm": 12
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "dark red common brick",
+   "scan": [
+    "worn_brick_wall",
+    "red_brick_03",
+    "Bricks085",
+    "slumped_mortar_brick"
+   ],
+   "finish": "textured",
+   "rgb": [
+    124,
+    88,
+    78
+   ],
+   "roughness": [
+    0.8,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "worn mortar joints",
+     "where": "weather sides and first 2 metres above any ledge",
+     "how": "joint 10 wide set back 4 to 9, crumbs at the lower edge"
+    },
+    {
+     "what": "soot and black wash",
+     "where": "under copings and round chimneys",
+     "how": "overlay 48,42,39 at 50 percent, soft lower edge"
+    },
+    {
+     "what": "soot band",
+     "where": "foot 900 high and below copings",
+     "how": "48,42,39 at 60 percent"
+    }
+   ],
+   "uv": "Brick tiling and corner trim of brick-wing-walls at 1024 px per metre"
+  },
+  {
+   "name": "weathered cast concrete",
+   "scan": [
+    "concrete_wall_006",
+    "Concrete048",
+    "cracked_concrete_wall",
+    "rough_concrete"
+   ],
+   "finish": "textured",
+   "rgb": [
+    134,
+    126,
+    115
+   ],
+   "roughness": [
+    0.78,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "dark rain wash",
+     "where": "under every ledge, sill end and coping joint",
+     "how": "vertical streaks 40 to 350 wide, 74,69,62 at 45 percent, narrowing downward over 1 to 4 metres"
+    },
+    {
+     "what": "fine shrinkage cracks",
+     "where": "broad faces, starting at corners and openings",
+     "how": "lines 0.3 to 1.5 wide, 0.6 to 2 metres long, with pale lime edges 10 wide"
+    },
+    {
+     "what": "dust and grit",
+     "where": "ledges and inside corners",
+     "how": "soft 118,108,94 at 30 percent, 10 to 40 deep"
+    }
+   ],
+   "uv": "Trim sheet of concrete-wall-kit, blind field with its own 1024 stain mask"
+  },
+  {
+   "name": "ribbed roof sheet",
+   "scan": [
+    "worn_corrugated_iron",
+    "CorrugatedSteel008A",
+    "rusty_corrugated_iron",
+    "Metal063"
+   ],
+   "finish": "textured",
+   "rgb": [
+    142,
+    142,
+    136
+   ],
+   "roughness": [
+    0.45,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "zinc gone dull grey",
+     "where": "whole sheet",
+     "how": "large soft crystal pattern 20 to 40 across at low contrast"
+    },
+    {
+     "what": "brown rust",
+     "where": "sheet ends, laps and round every nail",
+     "how": "bands 30 to 120 deep from the edge, 120,82,54"
+    },
+    {
+     "what": "dust and grit",
+     "where": "ledges and inside corners",
+     "how": "soft 118,108,94 at 30 percent, 10 to 40 deep"
+    }
+   ],
+   "uv": "Sheet tile along the slope at 1024 px per metre"
+  },
+  {
+   "name": "rusty bar steel",
+   "scan": [
+    "rusty_metal_03",
+    "Metal049A"
+   ],
+   "finish": "textured",
+   "rgb": [
+    88,
+    72,
+    60
+   ],
+   "roughness": [
+    0.6,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "brown rust",
+     "where": "bars and cross",
+     "how": "fine pits"
+    },
+    {
+     "what": "black paint",
+     "where": "protected sides",
+     "how": "25 percent"
+    },
+    {
+     "what": "rust run",
+     "where": "ring below the bar ends",
+     "how": "10 wide"
+    }
+   ],
+   "uv": "Shared bar strip of barred-windows at 800 px per metre"
+  },
+  {
+   "name": "old grey fan paint",
+   "scan": [
+    "PaintedMetal010",
+    "Metal063",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    120,
+    122,
+    122
+   ],
+   "roughness": [
+    0.45,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "dust fur",
+     "where": "front edges of the blades",
+     "how": "brown grey, 6 to 14 wide, raised 1.5"
+    },
+    {
+     "what": "bare steel",
+     "where": "blade tips",
+     "how": "bright 8 wide"
+    },
+    {
+     "what": "grease",
+     "where": "hub and near blade roots",
+     "how": "dark amber, roughness .3"
+    }
+   ],
+   "uv": "Blade and hub on one 1024 sheet"
+  },
+  {
+   "name": "old teal door paint",
+   "scan": [
+    "PaintedMetal012",
+    "green_metal_rust",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    92,
+    130,
+    124
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "paint worn to brown primer",
+     "where": "round the lock and push height",
+     "how": "patch 180 by 260, 96,76,60, paint edge .3 high"
+    },
+    {
+     "what": "rust at the lower edge",
+     "where": "last 150 of leaf and frame",
+     "how": "blisters 4 to 18 across, 116,70,40"
+    },
+    {
+     "what": "dark hand dirt",
+     "where": "lock side edge",
+     "how": "overlay 40 percent, 60 wide"
+    }
+   ],
+   "uv": "Leaf front, leaf back and frame in one 2048 sheet at 850 px per metre, made in teal-steel-door"
+  },
+  {
+   "name": "tar and gravel surface",
+   "scan": [
+    "tarred_gravel",
+    "Moss002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    120,
+    114,
+    104
+   ],
+   "roughness": [
+    0.8,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "moss",
+     "where": "north corner",
+     "how": "46,54,38"
+    },
+    {
+     "what": "dust",
+     "where": "middle",
+     "how": "lighter stones"
+    },
+    {
+     "what": "soot",
+     "where": "round the chimney collars",
+     "how": "black fan 600 long"
+    }
+   ],
+   "uv": "Tiling of gravel-flat-roof"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "dark red common brick",
+   "weathered cast concrete",
+   "ribbed roof sheet",
+   "old grey fan paint"
+  ],
+  "labels and print": {
+   "absent": "no writing; the old window picture with a cut-off word is not used here"
+  },
+  "seams and panel gaps": [
+   "lean-to-roof",
+   "coping-and-strips"
+  ],
+  "vents and grilles": [
+   "guard-bars",
+   "fan-wheel"
+  ],
+  "hinges and latches": [
+   "high-door"
+  ],
+  "feet and casters": [
+   "brick-body"
+  ],
+  "cables and strain relief": [
+   "fan-drive"
+  ],
+  "welds": [
+   "fan-drive"
+  ],
+  "screens and lights": {
+   "absent": "the round opening stays dark at night in the original"
+  },
+  "back": [
+   "brick-body"
+  ],
+  "underside": [
+   "lean-to-roof",
+   "blind-arch"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 15500,
+   "keeps": "fan with drive, bars, ring steps, arch frame, broken plaster, bent sheets"
+  },
+  {
+   "triangles": 4600,
+   "keeps": "fan with flat blades, bars, frames, plain walls"
+  },
+  {
+   "triangles": 900,
+   "keeps": "walls, roof, arch and round field as inset faces with pictures"
+  },
+  {
+   "triangles": 74,
+   "keeps": "block with sloped roof and baked picture"
+  }
+ ],
+ "steps": [
+  "Place object 528 with its four loose parts and both chimneys",
+  "Build walls from the brick kit with sloped heads and stepped joint",
+  "Add copings, corner strip and sheet roof with purlin ends",
+  "Build arch frame and broken plaster field",
+  "Turn the ring, bars, fan wheel and drive and set them in a real 700 deep hole",
+  "Place the high door with stubs and paint shadow",
+  "Stain pass: soot foot, arch runs, streaks below ring and copings",
+  "Detail levels and comparison from the west ground and from the roof"
+ ],
+ "proof": [
+  "Arch, ring and fan sit at the original centres within 5",
+  "Fan has depth and turns free of the ring by 12",
+  "Sheet roof edge throws a shadow line on the brick",
+  "High door still reads as cut off from any stair",
+  "Stains start at real edges",
+  "Far level keeps arch and round hole"
+ ],
+ "reuse": [
+  "10-prison-services/ventilation-fan: motor and pulley build",
+  "brick, concrete, sheet, door and gravel parts of this group"
+ ],
+ "decisions": [
+  {
+   "question": "Is the arched field a window?",
+   "chosen": "A walled-up window with plaster",
+   "why": "The original picture is a flat stained wall inside a frame, without glass or bars"
+  },
+  {
+   "question": "Fan with six blades and uneven spacing",
+   "chosen": "Six evenly set blades",
+   "why": "The uneven original comes from its low triangle twist; size and count stay"
+  },
+  {
+   "question": "Door six metres above ground",
+   "chosen": "Keep it with stair stubs",
+   "why": "It is a clear feature of the original and old works often lose their outside stairs"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g19-br-shop": {
+   "object": "industrial building",
+   "source": "https://commons.wikimedia.org/wiki/File:MACHINE_SHOP._-_Joliet_Iron_and_Steel_Company,_Joliet_Works,_West_of_Collins_Street,_north_of_State_Street,_Joliet,_Will_County,_IL_HAER_ILL,_99-JOL,_6-7.tif",
+   "license": "unstated, reference use only"
+  },
+  "g19-ph-arch": {
+   "object": "round window",
+   "source": "https://commons.wikimedia.org/wiki/File:Ablak,_Hor%C3%A1nszky_utca_24,_2018_J%C3%B3zsefv%C3%A1ros.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-ph-oculus": {
+   "object": "round window",
+   "source": "https://commons.wikimedia.org/wiki/File:Andr%C3%A1ssy_Stra%C3%9Fe_12,_Rundes_Fenster,_2021_Ter%C3%A9zv%C3%A1ros.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-br-fire": {
+   "object": "industrial building",
+   "source": "https://commons.wikimedia.org/wiki/File:COMPANY_OFFICE_BUILDING_AT_ENTRANCE_TO_PLANT,_LOOKING_SOUTHEAST._-_Joliet_Iron_and_Steel_Company,_Joliet_Works,_West_of_Collins_Street,_north_of_State_Street,_Joliet,_Will_County_HAER_ILL,_99-JOL,_6-4.tif",
+   "license": "unstated, reference use only"
+  },
+  "g19-fa-rust": {
+   "object": "wall fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Extracteur_-_teinturie_Thizy.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-br-smith": {
+   "object": "industrial building",
+   "source": "https://commons.wikimedia.org/wiki/File:BLACKSMITH_SHOP._-_Joliet_Iron_and_Steel_Company,_Joliet_Works,_West_of_Collins_Street,_north_of_State_Street,_Joliet,_Will_County,_IL_HAER_ILL,_99-JOL,_6-6.tif",
+   "license": "unstated, reference use only"
+  },
+  "g19-ph-side": {
+   "object": "power house and chimney",
+   "source": "https://commons.wikimedia.org/wiki/File:Alcatraz_(14879996942).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-sp-alcroof": {
+   "object": "stone tower",
+   "source": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_ROOF_-_Alcatraz,_Sally_Port,_Alcatraz_Island,_San_Francisco_Bay,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-ALCA,1-K-6_(CT).tif",
+   "license": "unstated, reference use only"
+  },
+  "g19-ro-nyc": {
+   "object": "flat roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Azul_Rooftop_Bar_2.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tw-brickspall": {
+   "object": "tunnel walls and rock",
+   "source": "https://commons.wikimedia.org/wiki/File:Spalling.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-ph-gable": {
+   "object": "power house and chimney",
+   "source": "https://commons.wikimedia.org/wiki/File:EM_DSC_5237_(3208512046).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-co-corner": {
+   "object": "concrete",
+   "source": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g19-fa-bars": {
+   "object": "wall fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_an_exhaust_fan.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-fa-old": {
+   "object": "wall fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Four-blade_ceiling_ventilator.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-fa-round": {
+   "object": "wall fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Exhaust-fan-on-side-wall.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-cf-old": {
+   "object": "exhaust fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Ceiling_fan_in_india_(1962).JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-vf-industrial": {
+   "object": "ventilation fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Industrial_Exhaust_Fan.jpg",
+   "license": "unstated, reference use only"
+  },
+  "door0_7": {
+   "object": "Hollow metal door with kick plate",
+   "source": "https://magnificenthardware.com/products/entrance-door-stainless-kick-plate",
+   "license": "unstated, reference use only"
+  },
+  "g19-gr-field": {
+   "object": "gravel roof",
+   "source": "https://www.iko.com/comm/why-put-gravel-on-flat-roofs/",
+   "license": "unstated, reference use only"
+  },
+  "g19-gr-layers": {
+   "object": "gravel roof",
+   "source": "https://www.hometips.com/repair-fix/built-up-flat-roof.html",
+   "license": "unstated, reference use only"
+  }
+ }
+}

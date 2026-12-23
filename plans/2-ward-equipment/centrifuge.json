@@ -1,0 +1,1127 @@
+{
+ "object": "Centrifuge",
+ "slug": "centrifuge",
+ "file": "PrisonNext/Review/Ward/game/Infirmary_LOD0.glb, node \"Centrifuge\"",
+ "original": {
+  "features": [
+   "Low rectangular metal box in dirty light grey-green",
+   "Square flat lid that sits to one side of the top, with a separate bar handle along its front edge",
+   "Front that comes out like a wedge: upper part slopes out, lower part slopes back in",
+   "Control plate not in the middle, with one small knob, short marks and a line of dark print",
+   "Print plate low on the back with several text lines and a yellow warning triangle"
+  ],
+  "places": [
+   "CentrifugeA05 on a counter at x 1643.68 y 1066.26, bottom at 889 mm",
+   "two more copies, A10 and A02, on other counters"
+  ],
+  "size_mm": [
+   271.6,
+   350.0,
+   178.5
+  ],
+  "game_mesh": "CentrifugeA05",
+  "game_triangles": 85
+ },
+ "current": {
+  "faults": [
+   "Body is strong blue, the game one is grey-green",
+   "Front plate has four screws but no knob, numbers or lamp",
+   "Lid is in the middle and has no handle",
+   "No rear plate, vents, feet or cord"
+  ],
+  "keep": "Box size",
+  "picture": "centrifuge.jpg"
+ },
+ "counterpart": {
+  "variant": "Clay Adams Autocrit Ultra 3 blood centrifuge, cat. 420575",
+  "why": "Square table box with a flat lid that opens to the back, front latch, a timer plate to one side of the front and a printed plate with warnings; size is close to the game box and photos show every side and the inside.",
+  "sources": [
+   "https://www.qoovee.com/en/immediate-buy-now/clay-adams-autocrit-420575-ultra-3-micro-hematocrit-centrifuge-rot (five photos)",
+   "https://www.ebay.com/itm/267763173607 (dial, label, side, rotor, mesh)",
+   "https://www.allsurplus.com/asset/20/24860 (used unit from above)"
+  ],
+  "period": {
+   "introduced": "by 2007",
+   "source": "FDA device report 1119779-2007-00006 of 7 May 2007, Autocrit Ultra-3 Direct-Reading Centrifuge, catalog number 420575: https://api.fda.gov/device/event.json?search=report_number:\"1119779-2007-00006\"",
+   "note": "The report is about a used unit of the same catalog number. The type is older: a repair parts maker lists a service newsletter on the Autocrit Ultra III of winter 1993, but that page was only seen in a search summary."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "overall width, depth, height",
+   "mm": [
+    350,
+    272,
+    179
+   ],
+   "from": "game mesh measured"
+  },
+  {
+   "what": "body height without lid",
+   "mm": 152,
+   "from": "game mesh front view, 156 px of 0.978 mm"
+  },
+  {
+   "what": "lid width, depth, height",
+   "mm": [
+    210,
+    206,
+    16
+   ],
+   "from": "game mesh front and side view"
+  },
+  {
+   "what": "lid position",
+   "mm": [
+    126,
+    14
+   ],
+   "from": "game mesh: 126 mm from the left side, 14 from the right"
+  },
+  {
+   "what": "handle bar",
+   "mm": [
+    210,
+    20,
+    10
+   ],
+   "from": "game mesh side view"
+  },
+  {
+   "what": "wedge peak below top edge and how far it stands out",
+   "mm": [
+    58,
+    24
+   ],
+   "from": "game mesh side view"
+  },
+  {
+   "what": "control plate width and slope lengths",
+   "mm": [
+    220,
+    58,
+    48
+   ],
+   "from": "game mesh front view"
+  },
+  {
+   "what": "timer knob diameter and height",
+   "mm": [
+    40,
+    22
+   ],
+   "from": "photo proportion, plate height 1 to 0.6; the game knob is only 16"
+  },
+  {
+   "what": "rear print plate",
+   "mm": [
+    72,
+    64
+   ],
+   "from": "game mesh back view, same proportion as g2-centrifuge-label"
+  },
+  {
+   "what": "vent mesh diameter",
+   "mm": 58,
+   "from": "photo proportion in g2-centrifuge-used"
+  }
+ ],
+ "views": {
+  "front": [
+   "g2-centrifuge-front",
+   "g2-centrifuge-cream",
+   "g2-centrifuge-dial"
+  ],
+  "back": {
+   "none": "The back is hidden in every photo found; only the cord leaving at the lower left can be seen from the side.",
+   "tried": [
+    "Autocrit Ultra 3 420575 rear",
+    "Clay Adams centrifuge back panel cord",
+    "micro hematocrit centrifuge rear view label",
+    "IEC MB centrifuge back side"
+   ],
+   "instead": "Plain painted wall like g2-centrifuge-side with two hinge barrels as in g2-centrifuge-open, cord grommet low at the left, and the print plate at the place where the game has it."
+  },
+  "side": [
+   "g2-centrifuge-side"
+  ],
+  "top": [
+   "g2-centrifuge-used",
+   "g2-centrifuge-mesh",
+   "g2-centrifuge-open"
+  ],
+  "underside": [
+   "g2-centrifuge-bottom",
+   "g2-centrifuge-label"
+  ]
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "Folded steel box 350 x 248 x 140 mm, 1.2 mm sheet, vertical corners 5 mm radius, top edge 3 mm. Left 110 mm of the top stays flat and fixed as in the game.",
+   "size_mm": [
+    350,
+    248,
+    140
+   ],
+   "joins": "Stands on the base tray, fixed from below by five screws",
+   "photos": [
+    "g2-centrifuge-cream",
+    "g2-centrifuge-side",
+    "g2-centrifuge-used"
+   ],
+   "material": "Grey-green enamel",
+   "details": [
+    "corner seam behind left",
+    "top opening 196 mm",
+    "slight dent on the left side"
+   ]
+  },
+  {
+   "id": "wedge-front",
+   "shape": "Front hood across the whole width, sloping out 24 mm in 58 mm and back in 24 mm in 48 mm, 2 mm rounded peak, thin joint to the body all round.",
+   "size_mm": [
+    350,
+    24,
+    106
+   ],
+   "joins": "Welded to the body front, seam ground with a visible line",
+   "photos": [
+    "g2-centrifuge-cream",
+    "g2-centrifuge-front"
+   ],
+   "material": "Grey-green enamel",
+   "details": [
+    "peak line rubbed",
+    "joint 0.6 mm",
+    "drip mark under the peak"
+   ]
+  },
+  {
+   "id": "lid",
+   "shape": "Flat square lid 210 x 206 x 16 mm with 4 mm radius edge and rubber gasket 5 mm in a groove below, 1.5 mm above the body.",
+   "size_mm": [
+    210,
+    206,
+    16
+   ],
+   "joins": "Two hinges behind, latch in front",
+   "photos": [
+    "g2-centrifuge-open",
+    "g2-centrifuge-used"
+   ],
+   "material": "Grey-green enamel",
+   "details": [
+    "gasket line",
+    "vent mesh 58 mm in the middle",
+    "warning print in front",
+    "edge chips"
+   ]
+  },
+  {
+   "id": "lid-handle",
+   "shape": "Bar 210 x 20 x 10 mm along the front edge of the lid, standing 6 mm higher than the lid, bent from sheet, open below so fingers fit.",
+   "size_mm": [
+    210,
+    20,
+    16
+   ],
+   "joins": "Two spot-welded tabs on the lid",
+   "photos": [
+    "g2-centrifuge-used",
+    "g2-centrifuge-front"
+   ],
+   "material": "Worn steel",
+   "details": [
+    "end folds",
+    "paint gone in the middle 120 mm",
+    "two tab welds"
+   ]
+  },
+  {
+   "id": "vent-mesh",
+   "shape": "Round wire mesh 40 mm in a plastic ring 58 mm, 2 mm high, fuzzy grey dust in the mesh.",
+   "size_mm": [
+    58,
+    58,
+    3
+   ],
+   "joins": "Pressed in the lid hole",
+   "photos": [
+    "g2-centrifuge-mesh",
+    "g2-centrifuge-used"
+   ],
+   "material": "Bare zinc steel",
+   "details": [
+    "wires 0.8 mm crossed",
+    "flat ring",
+    "dust clump at one side"
+   ]
+  },
+  {
+   "id": "latch",
+   "shape": "Dark window block 62 x 26 x 40 mm under the lid edge at the front with a push plate and small pilot window.",
+   "size_mm": [
+    62,
+    26,
+    40
+   ],
+   "joins": "Screwed inside the front wall, lid tongue goes in",
+   "photos": [
+    "g2-centrifuge-cream",
+    "g2-centrifuge-front",
+    "g2-centrifuge-used"
+   ],
+   "material": "Black molded plastic",
+   "details": [
+    "push plate gap 0.8 mm",
+    "tongue slot",
+    "grease"
+   ]
+  },
+  {
+   "id": "control-plate",
+   "shape": "Dark plate 220 x 58 mm on the upper slope, at the game place right of the middle, print in white, second plain plate below on the return slope.",
+   "size_mm": [
+    220,
+    2,
+    106
+   ],
+   "joins": "Four corner screws",
+   "photos": [
+    "g2-centrifuge-dial",
+    "g2-centrifuge-cream",
+    "g2-centrifuge-front"
+   ],
+   "material": "Dark printed plate",
+   "details": [
+    "scale 0 to 15 round the knob",
+    "text Timer-Minutes",
+    "service sticker at the left end",
+    "corner screws"
+   ]
+  },
+  {
+   "id": "timer-knob",
+   "shape": "Round knob 40 mm with ribbed skirt and white push button 14 mm in the middle, pointer line at 3.",
+   "size_mm": [
+    40,
+    40,
+    22
+   ],
+   "joins": "On the timer shaft through the plate",
+   "photos": [
+    "g2-centrifuge-dial"
+   ],
+   "material": "Black molded plastic",
+   "details": [
+    "36 ribs",
+    "white button dirty at the rim",
+    "1 mm gap to the plate"
+   ]
+  },
+  {
+   "id": "lamp",
+   "shape": "Round red lamp lens 9 mm, faceted, in a thin steel ring, off.",
+   "size_mm": [
+    11,
+    11,
+    6
+   ],
+   "joins": "In a hole at the upper right corner of the scale",
+   "photos": [
+    "g2-centrifuge-dial",
+    "g2-centrifuge-front"
+   ],
+   "material": "Red lens",
+   "details": [
+    "facets",
+    "ring",
+    "dust round it"
+   ]
+  },
+  {
+   "id": "base-tray",
+   "shape": "Black tray 344 x 244 x 26 mm with rounded lower edge, recessed 3 mm, with inner step.",
+   "size_mm": [
+    344,
+    244,
+    26
+   ],
+   "joins": "Body sits in it, screws from below",
+   "photos": [
+    "g2-centrifuge-bottom",
+    "g2-centrifuge-side"
+   ],
+   "material": "Black molded plastic",
+   "details": [
+    "rim line",
+    "air slots 4 x 40 in two rows",
+    "chain screw"
+   ]
+  },
+  {
+   "id": "feet",
+   "shape": "Five round rubber feet 22 x 9 mm with a sunk screw, one at every corner and one at the front.",
+   "size_mm": [
+    22,
+    22,
+    9
+   ],
+   "joins": "Screwed on the tray",
+   "photos": [
+    "g2-centrifuge-bottom",
+    "g2-centrifuge-label"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "screw 4 mm deep",
+    "flat worn",
+    "lint ring"
+   ]
+  },
+  {
+   "id": "rear-plate",
+   "shape": "Print plate 72 x 64 mm low on the back near the corner as in the game, white print foil with black text blocks and one triangle.",
+   "size_mm": [
+    72,
+    64,
+    0.4
+   ],
+   "joins": "Glued flat on the back wall",
+   "photos": [
+    "g2-centrifuge-label",
+    "g2-centrifuge-bottom"
+   ],
+   "material": "White print foil",
+   "details": [
+    "eight text lines",
+    "boxed number field",
+    "corner lifted"
+   ]
+  },
+  {
+   "id": "bowl",
+   "shape": "Inner bowl 190 mm wide and 70 mm deep with clear rotor cover seen when the lid is open, rubber rim.",
+   "size_mm": [
+    196,
+    196,
+    72
+   ],
+   "joins": "Hangs in the top opening under the lid",
+   "photos": [
+    "g2-centrifuge-open",
+    "g2-centrifuge-rotor"
+   ],
+   "material": "Worn steel",
+   "details": [
+    "24 tube grooves",
+    "hub 46 mm with three holes",
+    "brown stains"
+   ]
+  },
+  {
+   "id": "hinges",
+   "shape": "Two barrel hinges 34 x 9 mm at the lid back, pin ends visible.",
+   "size_mm": [
+    34,
+    12,
+    12
+   ],
+   "joins": "Screwed below the top edge and in the lid",
+   "photos": [
+    "g2-centrifuge-open"
+   ],
+   "material": "Bare zinc steel",
+   "details": [
+    "pin end",
+    "two screws each",
+    "brown oil ring"
+   ]
+  },
+  {
+   "id": "cord",
+   "shape": "Black round cord 7 mm, with molded relief, running back over the counter to a wall plug.",
+   "size_mm": [
+    7,
+    7,
+    1500
+   ],
+   "joins": "Out through the lower back at the left",
+   "photos": [
+    "g2-centrifuge-side",
+    "g2-centrifuge-cream"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "relief 28 mm with six ribs",
+    "one kink",
+    "plug with maker area blank"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plate-screw",
+   "type": "machine screw M3",
+   "head": "flat",
+   "drive": "Phillips",
+   "finish": "black, bright cross",
+   "size_mm": [
+    6,
+    6,
+    1.5
+   ],
+   "count": 4,
+   "where": "control plate corners",
+   "photos": [
+    "g2-centrifuge-dial"
+   ]
+  },
+  {
+   "id": "foot-screw",
+   "type": "machine screw M4",
+   "head": "pan with washer",
+   "drive": "Phillips",
+   "finish": "zinc",
+   "size_mm": [
+    9,
+    9,
+    3
+   ],
+   "count": 5,
+   "where": "inside the feet",
+   "photos": [
+    "g2-centrifuge-bottom",
+    "g2-centrifuge-label"
+   ]
+  },
+  {
+   "id": "chain-screw",
+   "type": "machine screw M4",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc",
+   "size_mm": [
+    8,
+    8,
+    3
+   ],
+   "count": 1,
+   "where": "edge of the base tray",
+   "photos": [
+    "g2-centrifuge-label"
+   ]
+  },
+  {
+   "id": "hinge-screw",
+   "type": "machine screw M3",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc",
+   "size_mm": [
+    6,
+    6,
+    2
+   ],
+   "count": 8,
+   "where": "hinges",
+   "photos": [
+    "g2-centrifuge-open"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "lid",
+   "travel": "opens 95 degrees to the back",
+   "gap_mm": "1.5 all round"
+  },
+  {
+   "part": "timer-knob",
+   "travel": "turns 300 degrees, middle button 2 mm in",
+   "gap_mm": "1 to the plate"
+  },
+  {
+   "part": "latch",
+   "travel": "push plate 3 mm",
+   "gap_mm": "0.8"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "scale",
+   "text": "0 3 5 7 9 12 15  Timer-Minutes",
+   "source": "timer plate in g2-centrifuge-dial",
+   "size_mm": [
+    52,
+    52
+   ],
+   "place": "round the knob",
+   "sits": "printed white, worn beside the pointer",
+   "only_here": false
+  },
+  {
+   "id": "name",
+   "text": "ULTOR",
+   "source": "place of the name plate in g2-centrifuge-dial; name replaced",
+   "size_mm": [
+    46,
+    8
+   ],
+   "place": "control plate, lower right",
+   "sits": "silver print on dark foil, one corner scratched",
+   "only_here": false
+  },
+  {
+   "id": "label",
+   "text": "FOR THE DETERMINATION OF WHOLE BLOOD MICRO-HEMATOCRITS  120 VOLTS AC  1.8 AMPS  60 Hz  WARNING DO NOT REMOVE BOTTOM COVER WITHOUT FIRST DISCONNECTING POWER CORD",
+   "source": "read from g2-centrifuge-label",
+   "size_mm": [
+    72,
+    64
+   ],
+   "place": "rear plate",
+   "sits": "foil 0.3 mm, slightly shiny, edge brown",
+   "only_here": false
+  },
+  {
+   "id": "triangle",
+   "symbol": "Yellow warning triangle with exclamation mark",
+   "source": "General warning triangle, yellow with black edge, as in the safety sign standard ISO 3864 of 1984; the game plate shows a yellow triangle",
+   "size_mm": [
+    14,
+    12
+   ],
+   "place": "rear plate, lower left",
+   "sits": "printed on the foil",
+   "only_here": false
+  },
+  {
+   "id": "service",
+   "text": "CHECKED   DATE   BY",
+   "source": "red service sticker in g2-centrifuge-dial, without the company name",
+   "size_mm": [
+    26,
+    34
+   ],
+   "place": "left end of the control plate",
+   "sits": "paper-foil sticker with pen writing, corner curled",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Grey-green enamel",
+   "scan": [
+    "PaintedMetal014",
+    "SurfaceImperfections014",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    138,
+    150,
+    138
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "uv": "Box unfolded with the top in the middle, 8 px per mm",
+   "wear": [
+    {
+     "what": "grime",
+     "where": "edges and corners as in the game",
+     "how": "dark grey-brown soft band 6 to 15 mm"
+    },
+    {
+     "what": "chips",
+     "where": "lid edge and wedge peak",
+     "how": "to grey primer and steel"
+    },
+    {
+     "what": "wipe streaks",
+     "where": "top and lid",
+     "how": "dull curved lines"
+    },
+    {
+     "what": "stain drops",
+     "where": "left top",
+     "how": "two brown dots 5 mm"
+    }
+   ]
+  },
+  {
+   "name": "Worn steel",
+   "scan": [
+    "Metal055A",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    139,
+    138,
+    134
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "uv": "Small islands, 8 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "polished",
+     "where": "handle middle",
+     "how": "bright"
+    },
+    {
+     "what": "paint rest",
+     "where": "handle ends",
+     "how": "grey-green edge"
+    },
+    {
+     "what": "brown stains",
+     "where": "hub and bowl",
+     "how": "dried rings"
+    }
+   ]
+  },
+  {
+   "name": "Dark printed plate",
+   "scan": [
+    "Plastic010",
+    "Scratches003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    52,
+    54,
+    56
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "uv": "Flat, 16 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "rub ring",
+     "where": "round the knob",
+     "how": "lighter"
+    },
+    {
+     "what": "scratches",
+     "where": "beside the latch",
+     "how": "thin white"
+    },
+    {
+     "what": "dust",
+     "where": "plate edges",
+     "how": "grey line"
+    }
+   ]
+  },
+  {
+   "name": "Black molded plastic",
+   "scan": [
+    "Plastic012B"
+   ],
+   "finish": "textured",
+   "rgb": [
+    40,
+    40,
+    40
+   ],
+   "roughness": [
+    0.5,
+    0.7
+   ],
+   "uv": "Islands, 8 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "grey scuffs",
+     "where": "base corners",
+     "how": "chalky"
+    },
+    {
+     "what": "shine",
+     "where": "knob ribs",
+     "how": "smooth"
+    },
+    {
+     "what": "dust",
+     "where": "air slots",
+     "how": "light grey"
+    }
+   ]
+  },
+  {
+   "name": "Red lens",
+   "scan": [
+    "Plastic004"
+   ],
+   "finish": "clear",
+   "rgb": [
+    122,
+    24,
+    20
+   ],
+   "roughness": [
+    0.1,
+    0.3
+   ],
+   "uv": "Small island, 16 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "dust",
+     "where": "facets",
+     "how": "dull"
+    },
+    {
+     "what": "scratch",
+     "where": "top",
+     "how": "one line"
+    },
+    {
+     "what": "grime",
+     "where": "ring",
+     "how": "dark"
+    }
+   ]
+  },
+  {
+   "name": "Bare zinc steel",
+   "scan": [
+    "Metal041A",
+    "Rust002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    148,
+    146,
+    140
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "uv": "Small islands, 10 px per mm",
+   "wear": [
+    {
+     "what": "dust felt",
+     "where": "mesh",
+     "how": "grey"
+    },
+    {
+     "what": "oil",
+     "where": "hinge pins",
+     "how": "brown"
+    },
+    {
+     "what": "white bloom",
+     "where": "screw heads",
+     "how": "dots"
+    }
+   ]
+  },
+  {
+   "name": "White print foil",
+   "scan": [
+    "Paper001",
+    "Smear001"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    196,
+    195,
+    186
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "uv": "Flat, 20 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "yellowed",
+     "where": "edges",
+     "how": "light brown"
+    },
+    {
+     "what": "scratch",
+     "where": "through two lines",
+     "how": "thin"
+    },
+    {
+     "what": "lifted corner",
+     "where": "upper right",
+     "how": "1 mm with dirt"
+    }
+   ]
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    38,
+    38,
+    37
+   ],
+   "roughness": [
+    0.65,
+    0.9
+   ],
+   "uv": "Islands and one strip, 6 px per mm",
+   "wear": [
+    {
+     "what": "dust",
+     "where": "feet",
+     "how": "grey"
+    },
+    {
+     "what": "press marks",
+     "where": "cord",
+     "how": "shiny"
+    },
+    {
+     "what": "lint",
+     "where": "relief ribs",
+     "how": "pale"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "body",
+   "lid",
+   "base-tray",
+   "control-plate"
+  ],
+  "labels and print": [
+   "control-plate",
+   "rear-plate"
+  ],
+  "seams and panel gaps": [
+   "body",
+   "wedge-front",
+   "lid"
+  ],
+  "vents and grilles": [
+   "vent-mesh",
+   "base-tray"
+  ],
+  "hinges and latches": [
+   "hinges",
+   "latch"
+  ],
+  "feet and casters": [
+   "feet"
+  ],
+  "cables and strain relief": [
+   "cord"
+  ],
+  "welds": [
+   "wedge-front",
+   "lid-handle"
+  ],
+  "screens and lights": [
+   "lamp"
+  ],
+  "back": [
+   "rear-plate",
+   "hinges"
+  ],
+  "underside": [
+   "base-tray",
+   "feet"
+  ]
+ },
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 16000,
+   "keeps": "all parts and the open bowl"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 6000,
+   "keeps": "mesh and screws as texture"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 1500,
+   "keeps": "box, wedge, lid, handle, knob"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 260,
+   "keeps": "box with wedge and lid step"
+  }
+ ],
+ "steps": [
+  "Set the game mesh as guide and note the off-side lid and plate positions.",
+  "Fold body and wedge hood, cut the round top opening, add the bottom tray with slots.",
+  "Build lid with gasket, mesh ring, handle bar and hinges; test the opening to 95 degrees.",
+  "Model bowl and rotor simply but complete for the open state.",
+  "Add latch, control plate, knob with button, lamp and the four screws.",
+  "Add feet, rear plate, cord with relief and plug led to the wall behind the counter.",
+  "Unwrap on one 2048 sheet with plates at double density.",
+  "Paint grey-green enamel from the scans with dark dirty edges like the game, then chips, streaks and print.",
+  "Make the lower levels and put all three copies in place with different knob angles."
+ ],
+ "proof": [
+  "Front corner beside the game picture",
+  "Control plate straight on beside g2-centrifuge-dial",
+  "Lid open beside g2-centrifuge-open",
+  "Back with print plate beside the game back view",
+  "Underside beside g2-centrifuge-bottom"
+ ],
+ "reuse": [
+  "round rubber foot with sunk screw, also on air-supply",
+  "wall plug from the shared cables"
+ ],
+ "decisions": [
+  {
+   "question": "Cream like the real one or grey-green",
+   "chosen": "Grey-green, dirty at the edges",
+   "why": "Color of the game model; a middle way between cream and grey keeps it less yellow"
+  },
+  {
+   "question": "Knob size on the front",
+   "chosen": "Real 40 mm knob at the game place",
+   "why": "The game knob is only a small cube, a real timer needs numbers round it"
+  },
+  {
+   "question": "Lamp on or off",
+   "chosen": "Off, machine not running",
+   "why": "The game texture shows no lit spot"
+  },
+  {
+   "question": "Lid in the middle or to one side",
+   "chosen": "To one side as in the game",
+   "why": "It is a clear feature of the mesh; the fixed part covers the motor control"
+  }
+ ],
+ "open": [],
+ "class": "device",
+ "limits": [
+  {
+   "feature": "knob",
+   "original": "A small cube with a few marks",
+   "real": "A round ribbed timer knob with a white button in the middle",
+   "photos": [
+    "g2-centrifuge-dial",
+    "g2-centrifuge-front"
+   ],
+   "build": "Round 40 knob with ribbed skirt, 40 sides near, and a printed ring of numbers"
+  },
+  {
+   "feature": "body edges",
+   "original": "Straight box with knife sharp edges",
+   "real": "Folded sheet with soft corners and thin joints",
+   "photos": [
+    "g2-centrifuge-cream",
+    "g2-centrifuge-side",
+    "g2-centrifuge-used"
+   ],
+   "build": "Corners radius 5, top edge 3, a thin real joint round the front hood"
+  },
+  {
+   "feature": "lid plate",
+   "original": "A thin square tile painted on the top",
+   "real": "A lid with gasket, hinges, a vent mesh and a latch",
+   "photos": [
+    "g2-centrifuge-open",
+    "g2-centrifuge-mesh",
+    "g2-centrifuge-used"
+   ],
+   "build": "Separate lid with gasket gap, round vent mesh, two hinges and latch"
+  },
+  {
+   "feature": "bottom and rear",
+   "original": "Dark faces with a blurred plate",
+   "real": "Black tray with rubber feet, printed foil and cord",
+   "photos": [
+    "g2-centrifuge-bottom",
+    "g2-centrifuge-label"
+   ],
+   "build": "Tray, five feet, readable foil label with a warning triangle and a cord"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a clear painted color against a pale lid, so the device stands out on the counter",
+   "kept": "Clean two tone contrast stays: a clear sage body with a paler lid and dark control plate"
+  },
+  {
+   "better": "The rebuilt version passes every check and has good enamel, latch, mesh and rear plate",
+   "kept": "Its geometry is kept as it is; only the paint color follows this plan when it is next painted"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary counters, three copies",
+   "multiplayer copy of the prison"
+  ]
+ },
+ "photo_sources": {
+  "g2-centrifuge-front": {
+   "object": "centrifuge",
+   "source": "https://www.qoovee.com/en/immediate-buy-now/clay-adams-autocrit-420575-ultra-3-micro-hematocrit-centrifuge-rot",
+   "license": "unstated, reference use only"
+  },
+  "g2-centrifuge-cream": {
+   "object": "centrifuge",
+   "source": "https://www.qoovee.com/en/immediate-buy-now/clay-adams-autocrit-420575-ultra-3-micro-hematocrit-centrifuge-rot",
+   "license": "unstated, reference use only"
+  },
+  "g2-centrifuge-dial": {
+   "object": "centrifuge",
+   "source": "https://www.ebay.com/itm/267763173607",
+   "license": "unstated, reference use only"
+  },
+  "g2-centrifuge-side": {
+   "object": "centrifuge",
+   "source": "https://www.ebay.com/itm/267763173607",
+   "license": "unstated, reference use only"
+  },
+  "g2-centrifuge-used": {
+   "object": "centrifuge",
+   "source": "https://www.allsurplus.com/asset/20/24860",
+   "license": "unstated, reference use only"
+  },
+  "g2-centrifuge-mesh": {
+   "object": "centrifuge",
+   "source": "https://www.ebay.com/itm/267763173607",
+   "license": "unstated, reference use only"
+  },
+  "g2-centrifuge-open": {
+   "object": "centrifuge",
+   "source": "https://www.qoovee.com/en/immediate-buy-now/clay-adams-autocrit-420575-ultra-3-micro-hematocrit-centrifuge-rot",
+   "license": "unstated, reference use only"
+  },
+  "g2-centrifuge-bottom": {
+   "object": "centrifuge",
+   "source": "https://www.qoovee.com/en/immediate-buy-now/clay-adams-autocrit-420575-ultra-3-micro-hematocrit-centrifuge-rot",
+   "license": "unstated, reference use only"
+  },
+  "g2-centrifuge-label": {
+   "object": "centrifuge",
+   "source": "https://www.ebay.com/itm/267763173607",
+   "license": "unstated, reference use only"
+  },
+  "g2-centrifuge-rotor": {
+   "object": "centrifuge",
+   "source": "https://www.ebay.com/itm/267763173607",
+   "license": "unstated, reference use only"
+  }
+ }
+}

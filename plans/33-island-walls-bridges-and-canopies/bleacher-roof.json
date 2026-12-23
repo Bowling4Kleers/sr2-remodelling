@@ -1,0 +1,580 @@
+{
+ "object": "Broken concrete roof over the yard bleachers with its piers",
+ "slug": "bleacher-roof",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   25800,
+   8100,
+   23000
+  ],
+  "features": [
+   "two joined roof pieces 25.8 m and 23 m long over the stepped seats",
+   "slab top at y 40.2 and underside at 39.7 with a roof walk on top",
+   "edge beam from 38.6 to 39.7 along the front",
+   "three square piers and closed end walls",
+   "roof line bends with the curve of the yard",
+   "pale yellow green stucco with faint level lines",
+   "broken pier corners, broken beam edge and one hole in the end wall, brown stone concrete inside",
+   "lamps, railing, edge cap and bars are separate objects"
+  ],
+  "places": [
+   "2 objects at 2 places (area/object, twins joined by =; world x, height, z in metres): 140/861 08_OvrHnga center 1679.1, 36.2, -1084.2; 140/1171 08_OvrHng center 1671.9, 36.2, -1095.4"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Reinforced concrete grandstand roof with beam and slab floor and stucco coat, about 1910 to 1935",
+  "why": "Flat slab, deep edge beam and square piers with cement plaster are plain reinforced concrete work of that time. Photos g33-co-lewis, g33-co-soffit and g33-aq-spall show how slab edges and corners break, g33-al-yard shows a prison yard with stepped seats.",
+  "sources": [
+   "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf (National Park Service, Preservation Brief 15, Preservation of Historic Concrete, 2007; opened, pages 4 to 7, 10 and 14 read)",
+   "https://www.nps.gov/orgs/1739/upload/preservation-brief-22-stucco.pdf (National Park Service, Preservation Brief 22, The Preservation and Repair of Historic Stucco; opened, pages 4 to 9 and 14 seen)",
+   "https://www.icri.org/wp-content/uploads/2023/12/Alcatraz-Quartermaster-Building-Restoration-Project.pdf (Concrete Repair Bulletin on the Alcatraz Quartermaster Building; opened, pages 2 to 5 seen; repair years 2014 and 2016 are after the game, the old concrete is not)"
+  ],
+  "period": {
+   "introduced": 1898,
+   "source": "https://www.nps.gov/orgs/1739/upload/preservation-brief-15-concrete.pdf (National Park Service, Preservation Brief 15, Preservation of Historic Concrete, 2007; opened, pages 4 to 7, 10 and 14 read)",
+   "note": "Page 6 of the brief says that Fort Casey was built in 1898 and that the lift lines of its poured concrete are plain to see on the walls; page 6 also says concrete was poured in short lifts before the First World War. The brief itself is of 2007."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "piece one",
+   "mm": 25800,
+   "from": "original mesh, object 140/861"
+  },
+  {
+   "what": "piece two",
+   "mm": 23000,
+   "from": "original mesh, object 140/1171"
+  },
+  {
+   "what": "slab top",
+   "mm": 40200,
+   "from": "original world height in mm"
+  },
+  {
+   "what": "slab underside",
+   "mm": 39700,
+   "from": "original world height in mm"
+  },
+  {
+   "what": "edge beam",
+   "mm": [
+    1100,
+    400
+   ],
+   "from": "height from the original mesh; thickness estimated from the pictures"
+  },
+  {
+   "what": "pier foot",
+   "mm": [
+    32100,
+    33500
+   ],
+   "from": "original world heights in mm"
+  },
+  {
+   "what": "pier width",
+   "mm": [
+    900,
+    900
+   ],
+   "from": "estimate from the pictures"
+  },
+  {
+   "what": "stucco coat",
+   "mm": 20,
+   "from": "estimate from the brief"
+  },
+  {
+   "what": "roof area of each piece",
+   "mm": 105,
+   "from": "square metres, original mesh, rounded"
+  },
+  {
+   "what": "Largest distance of the new surface from the original",
+   "mm": 20,
+   "from": "decision for the neighbors: 0 on the roof walk, 15 on faces, 40 in the breaks"
+  }
+ ],
+ "views": {
+  "front": [
+   "g33-al-yard",
+   "g33-co-lewis"
+  ],
+  "back": [
+   "g33-st-crack",
+   "g33-st-patch"
+  ],
+  "side": [
+   "g33-co-abut",
+   "g33-al-steps"
+  ],
+  "top": [
+   "g33-al-path",
+   "g33-qw-top"
+  ],
+  "underside": [
+   "g33-co-soffit",
+   "g33-co-oxide"
+  ]
+ },
+ "parts": [
+  {
+   "id": "roof-slab",
+   "shape": "Flat slab 500 thick at the edge, in a smooth bend with 0.75 m steps, top stays a flat walk.",
+   "size_mm": [
+    25800,
+    500,
+    5200
+   ],
+   "joins": "rests on edge beam, piers and the back wall",
+   "photos": [
+    "g33-al-path",
+    "g33-co-soffit"
+   ],
+   "material": "pale yellow roof stucco",
+   "details": [
+    "water rings and two long cracks below",
+    "three spalls with thin bars"
+   ]
+  },
+  {
+   "id": "edge-beam",
+   "shape": "Deep beam along the front with drip edge of 20 and worn lower corners.",
+   "size_mm": [
+    25800,
+    1100,
+    400
+   ],
+   "joins": "cast with slab and piers",
+   "photos": [
+    "g33-co-lewis",
+    "g33-aq-spall"
+   ],
+   "material": "pale yellow roof stucco",
+   "details": [
+    "break 2 m long in piece two",
+    "green runs",
+    "carries the slate gray edge cap of another object"
+   ]
+  },
+  {
+   "id": "piers",
+   "shape": "Square piers with 20 worn corners and a plain foot cast on the steps.",
+   "size_mm": [
+    900,
+    7600,
+    900
+   ],
+   "joins": "from the seats to the edge beam",
+   "photos": [
+    "g33-st-kinds",
+    "g33-co-arris"
+   ],
+   "material": "pale yellow roof stucco",
+   "details": [
+    "hand dirt zone",
+    "break at the corner 2.4 m high as in the original at the first pier"
+   ]
+  },
+  {
+   "id": "end-walls",
+   "shape": "Closed walls at the ends with one ragged hole 0.9 m wide and a sloped broken foot.",
+   "size_mm": [
+    400,
+    7600,
+    5200
+   ],
+   "joins": "join slab, seats and yard wall",
+   "photos": [
+    "g33-st-lost",
+    "g33-st-crack"
+   ],
+   "material": "pale yellow roof stucco",
+   "details": [
+    "plaster lost around the hole, stone concrete rim 120 deep"
+   ]
+  },
+  {
+   "id": "breaks",
+   "shape": "Hollow broken places with stones, edges in three depth layers, one for each old break and no new large ones.",
+   "size_mm": [
+    600,
+    2400,
+    300
+   ],
+   "joins": "cut into piers, beam and end wall",
+   "photos": [
+    "g33-co-abut",
+    "g18-gp-rebar",
+    "g33-co-pebble"
+   ],
+   "material": "broken concrete with stones",
+   "details": [
+    "bars from the bent reinforcing bars plan leave these faces",
+    "crumbs on the seat below"
+   ]
+  },
+  {
+   "id": "roof-top",
+   "shape": "Worn cement screed with shallow fall to the front and dirt at the back wall.",
+   "size_mm": [
+    25800,
+    20,
+    5000
+   ],
+   "joins": "on the slab",
+   "photos": [
+    "g33-al-path",
+    "g33-qw-top"
+   ],
+   "material": "dark dirty step and floor concrete",
+   "details": [
+    "footpath from the stair, puddle rings, moss line below the railing posts"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "pale yellow roof stucco",
+   "scan": [
+    "beige_wall_001",
+    "yellow_plaster_02",
+    "worn_plaster_wall"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.49,
+    0.47,
+    0.38
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "soot and hand dirt",
+     "where": "piers from 0.6 to 1.8 m",
+     "how": "gray brown polish at the corners"
+    },
+    {
+     "what": "water rings",
+     "where": "underside of the slab",
+     "how": "yellow brown rims 0.3 to 1.2 m with lime crumbs at cracks"
+    },
+    {
+     "what": "green runs",
+     "where": "edge beam below the drip edge",
+     "how": "thin fingers 0.2 to 0.8 m long"
+    }
+   ],
+   "uv": "2.0 m tile at 1024 px/m, continued around corners, mask per face at 128 px/m"
+  },
+  {
+   "name": "broken concrete with stones",
+   "scan": [
+    "hacked_concrete",
+    "gravel_concrete_03",
+    "rebar_reinforced_concrete",
+    "Concrete042B"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.44,
+    0.42,
+    0.38
+   ],
+   "roughness": [
+    0.85,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "fresh and old faces",
+     "where": "inside each break",
+     "how": "pale grey deep in the hollow, brown and green towards the rim"
+    },
+    {
+     "what": "sheared stones",
+     "where": "whole break",
+     "how": "one in three stones is split flat, others leave a round socket"
+    },
+    {
+     "what": "rust halo",
+     "where": "around each bare bar",
+     "how": "orange brown 20 to 60 wide, thin layers of rust between bar and concrete"
+    }
+   ],
+   "uv": "triplanar at 1024 px/m with one baked height map per break shape"
+  },
+  {
+   "name": "dark dirty step and floor concrete",
+   "scan": [
+    "concrete_pavement_02",
+    "concrete_floor_worn_001",
+    "dirty_concrete"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.29,
+    0.27,
+    0.23
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "worn noses",
+     "where": "middle 1.5 m of each tread",
+     "how": "edge rounded to 12 to 20, paler paste with stones"
+    },
+    {
+     "what": "mud corners",
+     "where": "back edge and wall side",
+     "how": "brown silt, small stones and moss 10 to 40 wide"
+    },
+    {
+     "what": "broken corners",
+     "where": "one tread in five",
+     "how": "chips 40 to 160 long with gravel face"
+    }
+   ],
+   "uv": "1.5 m tile at 1024 px/m, offset per tread; floor mask 64 px/m"
+  },
+  {
+   "name": "algae film",
+   "scan": [
+    "concrete_moss",
+    "Moss001",
+    "Smear004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.19,
+    0.21,
+    0.12
+   ],
+   "roughness": [
+    0.55,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "green black cloths",
+     "where": "below 1 m above high water and in shade",
+     "how": "cloud shapes 0.5 to 3 m as in the old blend mask"
+    },
+    {
+     "what": "dry crust",
+     "where": "upper edge",
+     "how": "pale olive flakes"
+    },
+    {
+     "what": "rubbed places",
+     "where": "behind fenders and ropes",
+     "how": "film gone, concrete shows"
+    }
+   ],
+   "uv": "mask layer, 64 px/m mask with 1024 px/m detail"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "pale yellow roof stucco",
+   "broken concrete with stones",
+   "dark dirty step and floor concrete"
+  ],
+  "labels and print": {
+   "absent": "no word on these two pieces in the original"
+  },
+  "seams and panel gaps": [
+   "roof-slab",
+   "edge-beam"
+  ],
+  "vents and grilles": {
+   "absent": "open front side; no vent in the original"
+  },
+  "hinges and latches": {
+   "absent": "no moving part"
+  },
+  "feet and casters": [
+   "piers"
+  ],
+  "cables and strain relief": {
+   "absent": "lamp cables are not visible in the original"
+  },
+  "welds": {
+   "absent": "cast concrete has no weld"
+  },
+  "screens and lights": {
+   "absent": "the yellow lamps on the piers are separate objects"
+  },
+  "back": [
+   "end-walls"
+  ],
+  "underside": [
+   "roof-slab",
+   "edge-beam"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2600,
+   "keeps": "one piece: bend 0.75 m steps, bevelled piers, breaks with 1100"
+  },
+  {
+   "triangles": 950,
+   "keeps": "bend 1.5 m, breaks halved"
+  },
+  {
+   "triangles": 300,
+   "keeps": "bend 4 m, breaks as one dent"
+  },
+  {
+   "triangles": 80,
+   "keeps": "slab, beam and piers as boxes"
+  }
+ ],
+ "steps": [
+  "Fit a smooth curve through the old bends, fixed at wall, stair and railing points.",
+  "Sweep slab and edge beam with the old heights and add piers and end walls.",
+  "Cut the old breaks and shape their stone faces.",
+  "Lay stucco with level lines around all corners and paint soot, rings and runs.",
+  "Fit bars, lamps, edge cap and railing of the other plans.",
+  "Compare from the seats, from the yard and from the roof walk."
+ ],
+ "proof": [
+  "Roof walk stays flat at 40.2.",
+  "Lamps, edge cap, railing and bars touch their old points.",
+  "Curve shows no corner seen from the yard.",
+  "Breaks are only where the original has them.",
+  "Triangles below 2600, 950, 300 and 80 for each piece."
+ ],
+ "reuse": [
+  "bars: 33-island-walls-bridges-and-canopies/bent-reinforcing-bars",
+  "walk and wall behind: 33-island-walls-bridges-and-canopies/cell-yard-cliff-wall"
+ ],
+ "decisions": [
+  {
+   "question": "Name overhang",
+   "chosen": "roof of the bleachers with a walk on top",
+   "why": "it covers the stepped seats of the yard and has piers"
+  },
+  {
+   "question": "Yellow green look",
+   "chosen": "pale stucco with algae film",
+   "why": "the tint of the old layer gives .72,.70,.68 and the runs give the green; no yellow paint is assumed"
+  },
+  {
+   "question": "Two pieces, one plan",
+   "chosen": "same parts, two outlines",
+   "why": "861 and 1171 meet each other and have the same section"
+  },
+  {
+   "question": "Missing scans",
+   "chosen": "beige_wall_001, yellow_plaster_02 and worn_plaster_wall from Poly Haven",
+   "why": "in the catalog of the shared library but not downloaded yet"
+  }
+ ],
+ "open": [],
+ "brand": {
+  "lookup": [
+   "library.py brand (dock, harbor, wharf, stilwater, ultor)"
+  ],
+  "result": "no mark is needed here",
+  "chosen": "none; the original carries no word or sign on this piece"
+ },
+ "photo_sources": {
+  "g33-co-lewis": {
+   "object": "quay wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Lewis_River_Bridge_-_Spalling_concrete_(42223630094).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g33-st-crack": {
+   "object": "cell yard cliff wall",
+   "source": "https://www.nps.gov/orgs/1739/upload/preservation-brief-22-stucco.pdf (page 8)",
+   "license": "unstated, reference use only"
+  },
+  "g33-st-patch": {
+   "object": "cell yard cliff wall",
+   "source": "https://www.nps.gov/orgs/1739/upload/preservation-brief-22-stucco.pdf (page 9)",
+   "license": "unstated, reference use only"
+  },
+  "g33-co-abut": {
+   "object": "quay wall",
+   "source": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_EASTERN_ABUTMENT,_SHOWING_SPALLING_AND_EXPOSED_REINFORCING_BAR._-_Big_Conestoga_Creek_Bridge_No._12,_Spanning_Conestoga_River_at_Farmersville_Road_(State_Route_1010),_HAER_PA,36-BROTO.V,1-8.tif",
+   "license": "unstated, reference use only"
+  },
+  "g33-al-steps": {
+   "object": "cell yard cliff wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Alcatraz_yard3.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g33-al-path": {
+   "object": "cell yard cliff wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Alcatraz_(34769605190).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g33-qw-top": {
+   "object": "harbour upper wall",
+   "source": "https://www.loc.gov/item/hi0801/",
+   "license": "unstated, reference use only"
+  },
+  "g33-co-soffit": {
+   "object": "quay wall",
+   "source": "https://edc.nyc/sites/default/files/2019-10/NYCEDC-WFMMS-Inspection-Guidelines-Manual.pdf (page 290)",
+   "license": "unstated, reference use only"
+  },
+  "g33-co-oxide": {
+   "object": "quay wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Concrete_spalling_caused_by_oxide_jacking_at_the_Herbst_Pavilion,_Fort_Mason_Center,_San_Francisco.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g33-aq-spall": {
+   "object": "cell yard cliff wall",
+   "source": "https://www.icri.org/wp-content/uploads/2023/12/Alcatraz-Quartermaster-Building-Restoration-Project.pdf (page 3)",
+   "license": "unstated, reference use only"
+  },
+  "g33-st-kinds": {
+   "object": "cell yard cliff wall",
+   "source": "https://www.nps.gov/orgs/1739/upload/preservation-brief-22-stucco.pdf (page 14)",
+   "license": "unstated, reference use only"
+  },
+  "g33-co-arris": {
+   "object": "quay wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Felixstowe_StAndrew_W_spalling2.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g33-st-lost": {
+   "object": "cell yard cliff wall",
+   "source": "https://www.nps.gov/orgs/1739/upload/preservation-brief-22-stucco.pdf (page 5)",
+   "license": "unstated, reference use only"
+  },
+  "g18-gp-rebar": {
+   "object": "ground panel",
+   "source": "https://commons.wikimedia.org/wiki/File:Concrete_spalling_caused_by_oxide_jacking_at_the_Herbst_Pavilion,_Fort_Mason_Center,_San_Francisco.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g33-co-pebble": {
+   "object": "quay wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Steine_20171013_112425.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

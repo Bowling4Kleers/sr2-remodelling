@@ -1,0 +1,939 @@
+{
+ "object": "Cast iron street manhole with STILWATER 1940 cover",
+ "slug": "manhole-cover",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1060,
+   1045,
+   60
+  ],
+  "features": [
+   "Round rusty cover with STILWATER in large letters round the upper half and 1940 at the bottom",
+   "Center of small raised squares inside a sunk ring, lighter than the rest",
+   "Three small dots on each side between both words",
+   "Broad smooth outer ring with scratches",
+   "Broken asphalt with loose grit and four cracks round it"
+  ],
+  "places": [
+   "21 in the harbor roads of sr2_chunk140 (1815 to 1822 and 13 more in the placement list) and 4 in sr2_chunk151 (1176, 1193, 1194, 1209)"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the game still shows its 2008 model with painted-on detail"
+  ],
+  "keep": [
+   "word, year, square field and dots",
+   "size of the cover in the road"
+  ]
+ },
+ "counterpart": {
+  "variant": "Heavy cast iron city manhole ring and solid cover, 1940 pattern, 30 in class cover in a wide flanged street ring",
+  "why": "The drawn ring of 977 with an inner lettered plate of 754 is a flanged ring with a 30 in cover inside; photographed old city covers show the same word ring round a square field.",
+  "sources": [
+   "https://www.neenahfoundry.com (manhole frames and covers)",
+   "https://en.wikipedia.org/wiki/Manhole_cover",
+   "https://commons.wikimedia.org/wiki/Category:Manhole_covers_in_the_United_States"
+  ],
+  "period": {
+   "introduced": "by 1931",
+   "source": "https://patents.google.com/patent/US1833794/en (US patent 1833794, Manhole cover, granted 1931-11-24); https://patents.google.com/patent/US2004335/en (US patent 2004335, Manhole frame and cover, granted 1935-06-11)",
+   "note": "Round cast cover in a wide flanged ring in patents of 1931 and 1935; the plan follows a pattern of about 1940."
+  }
+ },
+ "brand": {
+  "lookup": [
+   "library.py brand manhole"
+  ],
+  "result": "No game brand listed for this item",
+  "chosen": "STILWATER 1940 as cast on the original",
+  "file": null,
+  "texture": "ge_mnholecvr01b_me",
+  "shown": "cast letters, no company mark added"
+ },
+ "dimensions": [
+  {
+   "what": "ground piece",
+   "mm": [
+    1060,
+    1045
+   ],
+   "from": "original mesh, flat square"
+  },
+  {
+   "what": "outer ring across",
+   "mm": 977,
+   "from": "read on the texture: 447 of 700 px at 2.19 mm per px"
+  },
+  {
+   "what": "lettered cover across",
+   "mm": 754,
+   "from": "read on the texture: 345 px"
+  },
+  {
+   "what": "square field across",
+   "mm": 509,
+   "from": "read on the texture: 233 px"
+  },
+  {
+   "what": "square pitch",
+   "mm": 50,
+   "from": "read on the texture"
+  },
+  {
+   "what": "letter height, upper word",
+   "mm": 72,
+   "from": "read on the texture: about 33 px"
+  },
+  {
+   "what": "digit height",
+   "mm": 68,
+   "from": "read on the texture: about 31 px"
+  },
+  {
+   "what": "dots",
+   "mm": 18,
+   "from": "read on the texture, three per side"
+  },
+  {
+   "what": "letter relief",
+   "mm": 5,
+   "from": "estimate from photos with side light"
+  },
+  {
+   "what": "cover thickness at the rim",
+   "mm": 38,
+   "from": "1-1/2 in, common value in the foundry pictures; estimate"
+  },
+  {
+   "what": "ring height",
+   "mm": 229,
+   "from": "9 in frame, only the top 40 is modeled"
+  }
+ ],
+ "views": {
+  "front": {
+   "none": "A cover lies flush with the road, so it has no front view of its own.",
+   "tried": [
+    "Commons category: Manhole covers in the United States",
+    "web search: manhole cover underside ribs cast iron frame and cover photos",
+    "Commons category: Storm drains",
+    "Commons category: Storm drains in the United States"
+   ],
+   "instead": "Use the top view turned upright; the rim edge of 6 above the asphalt is all that shows from the side."
+  },
+  "back": [
+   "g16-mh-scrap",
+   "g16-mh-neenah"
+  ],
+  "side": [
+   "g16-mh-stack",
+   "g16-mh-75",
+   "g16-mh-frame"
+  ],
+  "top": [
+   "g16-mh-71",
+   "g16-mh-68",
+   "g16-mh-storm",
+   "g16-mh-74"
+  ],
+  "underside": [
+   "g16-mh-scrap",
+   "g16-mh-stack"
+  ]
+ },
+ "parts": [
+  {
+   "id": "street-ring",
+   "shape": "Flat cast ring 111 wide with a rounded outer edge, a shallow step inward and a seat 22 deep for the cover; low spots filled with road dirt.",
+   "size_mm": [
+    977,
+    977,
+    40
+   ],
+   "joins": "set in the asphalt, 3 above it on one side and 2 below on the other",
+   "photos": [
+    "g16-mh-frame",
+    "g16-mh-open",
+    "g16-mh-storm"
+   ],
+   "material": "Worn street iron",
+   "details": [
+    "polished band where tires pass",
+    "two old chisel notches",
+    "hairline crack through one side"
+   ]
+  },
+  {
+   "id": "cover-plate",
+   "shape": "Round cast plate, slightly crowned by 4, with a plain rim of 40, a word ring of 82 and a sunk groove round the center field.",
+   "size_mm": [
+    754,
+    754,
+    38
+   ],
+   "joins": "lies loose in the ring with 4 play all round",
+   "photos": [
+    "g16-mh-71",
+    "g16-mh-storm",
+    "g16-mh-stack"
+   ],
+   "material": "Worn street iron",
+   "details": [
+    "play filled with sand and rust",
+    "sits 1.5 lower on one side",
+    "three scratches as in the texture"
+   ]
+  },
+  {
+   "id": "lettering",
+   "shape": "Raised letters with sloping sides: STILWATER over 190 degrees of the upper arc, 1940 over 60 degrees at the bottom, stroke 11 wide, tops worn round.",
+   "size_mm": [
+    680,
+    680,
+    5
+   ],
+   "joins": "cast on the word ring",
+   "photos": [
+    "g16-mh-65",
+    "g16-mh-75",
+    "g16-mh-storm"
+   ],
+   "material": "Worn street iron",
+   "details": [
+    "letters L and W worn 2 lower",
+    "dirt in the corners",
+    "tops darker and smoother"
+   ]
+  },
+  {
+   "id": "square-field",
+   "shape": "Field of about 10 by 10 raised squares 36 wide with 14 wide channels; cut round by the ring so that edge squares become slivers.",
+   "size_mm": [
+    509,
+    509,
+    8
+   ],
+   "joins": "cast in the middle of the cover",
+   "photos": [
+    "g16-mh-71",
+    "g16-mh-68"
+   ],
+   "material": "Rubbed iron squares",
+   "details": [
+    "tops rubbed bright grey",
+    "channels with sand",
+    "two squares broken flat"
+   ]
+  },
+  {
+   "id": "dots",
+   "shape": "Six small half round studs, three on each side, at equal steps between the ends of both words.",
+   "size_mm": [
+    18,
+    18,
+    4
+   ],
+   "joins": "cast on the word ring",
+   "photos": [
+    "g16-mh-65",
+    "g16-mh-74"
+   ],
+   "material": "Worn street iron",
+   "details": [
+    "one nearly worn away"
+   ],
+   "count": 6
+  },
+  {
+   "id": "pick-holes",
+   "shape": "Two oval pick holes at the edge of the square field, left and right, going through the plate.",
+   "size_mm": [
+    36,
+    20,
+    38
+   ],
+   "joins": "cast through the cover, dark below",
+   "photos": [
+    "g16-mh-pick",
+    "g16-mh-68",
+    "g16-mh-71"
+   ],
+   "material": "Worn street iron",
+   "details": [
+    "rim shiny from the hook",
+    "water stain"
+   ],
+   "count": 2
+  },
+  {
+   "id": "asphalt-collar",
+   "shape": "Ring of broken asphalt between the iron and the road, crumbs 4 to 20, with four thin cracks running outward, one 200 long.",
+   "size_mm": [
+    1060,
+    1045,
+    18
+   ],
+   "joins": "blends into the road material at the outer square; no straight outer edge",
+   "photos": [
+    "g16-mh-storm",
+    "g16-mh-69",
+    "g16-mh-frame"
+   ],
+   "material": "Broken road edge",
+   "details": [
+    "grit in the gap",
+    "tar patch on one side",
+    "edge height falls 12 toward the ring"
+   ]
+  },
+  {
+   "id": "under-ribs",
+   "shape": "Lower side with a deep round rib near the seat and eight straight ribs to the middle, rough sand skin.",
+   "size_mm": [
+    700,
+    700,
+    60
+   ],
+   "joins": "carries the plate, seen only when the cover is lifted or knocked away",
+   "photos": [
+    "g16-mh-scrap",
+    "g16-mh-stack"
+   ],
+   "material": "Raw cast underside",
+   "details": [
+    "slag lumps",
+    "rust flakes hanging",
+    "number cast in one field"
+   ],
+   "count": 1
+  }
+ ],
+ "fasteners": [],
+ "moving": [
+  {
+   "part": "cover-plate",
+   "travel": "can be lifted out; fixed in the game",
+   "gap_mm": 4
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "city-word",
+   "text": "STILWATER",
+   "source": "original texture ge_mnholecvr01b_me",
+   "size_mm": [
+    640,
+    72
+   ],
+   "place": "upper arc of the word ring, centered",
+   "sits": "cast, 5 high"
+  },
+  {
+   "id": "year",
+   "text": "1940",
+   "source": "original texture ge_mnholecvr01b_me",
+   "size_mm": [
+    190,
+    68
+   ],
+   "place": "lower arc, centered",
+   "sits": "cast, 5 high"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Worn street iron",
+   "scan": [
+    "Metal035",
+    "Rust004",
+    "rust_coarse_01"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.23,
+    0.17,
+    0.14
+   ],
+   "roughness": [
+    0.45,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "word ring and rim",
+     "how": "brown with blue-grey patches as in the texture"
+    },
+    {
+     "what": "tire polish",
+     "where": "raised letters and rim",
+     "how": "dark smooth metal"
+    },
+    {
+     "what": "scratches",
+     "where": "outer ring",
+     "how": "three bright cuts 60 to 90 long"
+    },
+    {
+     "what": "sand",
+     "where": "gap",
+     "how": "tan fill"
+    }
+   ],
+   "uv": "planar from above, 1 tile of 1060 at 2 px per mm; three rotated wear masks for 25 copies"
+  },
+  {
+   "name": "Rubbed iron squares",
+   "scan": [
+    "Metal034",
+    "Rust004"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.42,
+    0.4,
+    0.36
+   ],
+   "roughness": [
+    0.35,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "rub",
+     "where": "square tops",
+     "how": "grey bright"
+    },
+    {
+     "what": "rust",
+     "where": "channels",
+     "how": "orange-brown"
+    },
+    {
+     "what": "oil",
+     "where": "center",
+     "how": "dark patch 80 across"
+    }
+   ],
+   "uv": "planar from above on the same 1060 square, 2 px per mm"
+  },
+  {
+   "name": "Broken road edge",
+   "scan": [
+    "Asphalt010",
+    "Asphalt015",
+    "Ground037"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.17,
+    0.17,
+    0.17
+   ],
+   "roughness": [
+    0.85,
+    0.98
+   ],
+   "wear": [
+    {
+     "what": "crumbs",
+     "where": "next to the iron",
+     "how": "loose dark stones"
+    },
+    {
+     "what": "cracks",
+     "where": "four directions",
+     "how": "thin black lines"
+    },
+    {
+     "what": "rust water",
+     "where": "low side",
+     "how": "brown film"
+    }
+   ],
+   "uv": "planar at 1 px per mm, edge fades into the road material"
+  },
+  {
+   "name": "Raw cast underside",
+   "scan": [
+    "Rust007",
+    "Metal035"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.2,
+    0.12,
+    0.08
+   ],
+   "roughness": [
+    0.8,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "scale",
+     "where": "all ribs",
+     "how": "flaking"
+    },
+    {
+     "what": "wet line",
+     "where": "low edge",
+     "how": "darker"
+    },
+    {
+     "what": "sand skin",
+     "where": "fields",
+     "how": "coarse grain"
+    }
+   ],
+   "uv": "box projection at 0.5 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Worn street iron",
+   "Rubbed iron squares",
+   "Broken road edge"
+  ],
+  "labels and print": [
+   "lettering"
+  ],
+  "seams and panel gaps": [
+   "street-ring",
+   "cover-plate"
+  ],
+  "vents and grilles": [
+   "pick-holes"
+  ],
+  "hinges and latches": {
+   "absent": "a loose cover without a hinge"
+  },
+  "feet and casters": [
+   "street-ring"
+  ],
+  "cables and strain relief": {
+   "absent": "no wiring"
+  },
+  "welds": {
+   "absent": "one casting each"
+  },
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "under-ribs"
+  ],
+  "underside": [
+   "under-ribs"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 4200,
+   "keeps": "letters, squares, dots and holes as real relief; ring step; crumbs. The lower side costs 420 of these"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "squares and letters in the normal map, ring, gap and holes as geometry"
+  },
+  {
+   "triangles": 260,
+   "keeps": "disc in ring with a sunk gap, collar as a flat plane"
+  },
+  {
+   "triangles": 24,
+   "keeps": "one flat 12 sided disc plus the ground square"
+  }
+ ],
+ "steps": [
+  "Straighten the original texture on a 1060 square and mark ring, words, dots and field.",
+  "Turn ring and cover as two bodies with 4 of play and the seat below.",
+  "Set the words with a plain cut stone style letter on the measured arcs, then wear their tops.",
+  "Cut the square field by the round groove, add dots and pick holes.",
+  "Shape the asphalt collar with crumbs and cracks and let its border fade out.",
+  "Add ribs below and a black pit plane 60 under the holes so no light leaks.",
+  "Make three wear states and use the 25 yaw angles from the list; the word therefore points in many directions as in the original.",
+  "Bake, paint and reduce to four levels; check that the collar does not flicker with the road."
+ ],
+ "proof": [
+  "Top view beside the original texture",
+  "Low side light over letters and squares",
+  "Gap between ring and cover at 200 mm",
+  "Collar on the harbor road at eye height",
+  "Lower side with ribs",
+  "Two copies with different wear in one picture"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "How wide is the cover?",
+   "chosen": "977 ring with a 754 cover",
+   "why": "A single plate of 977 would weigh far too much; the texture shows a step line at 754."
+  },
+  {
+   "question": "Do pick holes appear although the texture has none?",
+   "chosen": "Two small ones at the field edge",
+   "why": "A cover that cannot be lifted is not usable and the photos all show holes or notches."
+  },
+  {
+   "question": "Which letters?",
+   "chosen": "Plain upright capitals after the texture, drawn new",
+   "why": "The texture is only 256 px, too coarse to trace the letters exactly."
+  },
+  {
+   "question": "Real pit below?",
+   "chosen": "No, a black plane",
+   "why": "No picture or place in the game shows an open manhole."
+  }
+ ],
+ "placements": [
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 1815,
+   "at_m": [
+    1509.24,
+    -2.06,
+    -1019.93
+   ],
+   "yaw_deg": 25.5
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 1816,
+   "at_m": [
+    1527.91,
+    -1.32,
+    -1039.25
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 1817,
+   "at_m": [
+    1536.3,
+    1.35,
+    -1064.5
+   ],
+   "yaw_deg": -24.9
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 1818,
+   "at_m": [
+    1580.48,
+    15.96,
+    -1073.08
+   ],
+   "yaw_deg": 171.2
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 1819,
+   "at_m": [
+    1565.55,
+    22.34,
+    -1030.34
+   ],
+   "yaw_deg": 166.9
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 1820,
+   "at_m": [
+    1563.68,
+    23.62,
+    -1012.06
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 1821,
+   "at_m": [
+    1605.61,
+    25.01,
+    -999.8
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 1822,
+   "at_m": [
+    1620.27,
+    25.01,
+    -1007.96
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 2021,
+   "at_m": [
+    1544.77,
+    -1.32,
+    -1022.48
+   ],
+   "yaw_deg": -3.4
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 2024,
+   "at_m": [
+    1541.85,
+    -1.32,
+    -1031.93
+   ],
+   "yaw_deg": 66.8
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 2028,
+   "at_m": [
+    1496.13,
+    -1.44,
+    -1021.69
+   ],
+   "yaw_deg": -36.8
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 2032,
+   "at_m": [
+    1511.12,
+    -1.58,
+    -1009.61
+   ],
+   "yaw_deg": 164.0
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 2051,
+   "at_m": [
+    1448.05,
+    -1.32,
+    -1011.5
+   ],
+   "yaw_deg": -60.4
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 2057,
+   "at_m": [
+    1470.08,
+    -1.37,
+    -986.72
+   ],
+   "yaw_deg": -174.1
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 2066,
+   "at_m": [
+    1466.97,
+    -1.32,
+    -947.92
+   ],
+   "yaw_deg": -143.4
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 2073,
+   "at_m": [
+    1459.27,
+    -1.32,
+    -955.37
+   ],
+   "yaw_deg": 63.9
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 2083,
+   "at_m": [
+    1472.17,
+    -1.45,
+    -979.63
+   ],
+   "yaw_deg": 174.4
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 2114,
+   "at_m": [
+    1532.99,
+    -0.89,
+    -1049.99
+   ],
+   "yaw_deg": -74.3
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 2174,
+   "at_m": [
+    1549.99,
+    7.95,
+    -1086.05
+   ],
+   "yaw_deg": -15.1
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 2175,
+   "at_m": [
+    1563.39,
+    10.43,
+    -1097.56
+   ],
+   "yaw_deg": -74.2
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk140",
+   "object": 2188,
+   "at_m": [
+    1545.22,
+    9.12,
+    -1095.51
+   ],
+   "yaw_deg": 89.9
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk151",
+   "object": 1176,
+   "at_m": [
+    1550.38,
+    11.44,
+    -1112.15
+   ],
+   "yaw_deg": -16.1
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk151",
+   "object": 1193,
+   "at_m": [
+    1579.12,
+    16.28,
+    -1158.18
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk151",
+   "object": 1194,
+   "at_m": [
+    1560.39,
+    15.1,
+    -1135.85
+   ],
+   "yaw_deg": -26.6
+  },
+  {
+   "piece": "PI_dockmanHoleA",
+   "area": "sr2_chunk151",
+   "object": 1209,
+   "at_m": [
+    1562.2,
+    16.28,
+    -1156.08
+   ],
+   "yaw_deg": 81.1
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g16-mh-scrap": {
+   "object": "manhole cover",
+   "source": "https://en.wikipedia.org/wiki/Manhole_cover",
+   "license": "unstated, reference use only"
+  },
+  "g16-mh-neenah": {
+   "object": "manhole cover",
+   "source": "https://neenahfoundry.com/products/infrastructure/manhole-frames-cover/",
+   "license": "unstated, reference use only"
+  },
+  "g16-mh-stack": {
+   "object": "manhole cover",
+   "source": "https://neenahfoundry.com/products/infrastructure/manhole-frames-cover/",
+   "license": "unstated, reference use only"
+  },
+  "g16-mh-75": {
+   "object": "manhole cover",
+   "source": "https://commons.wikimedia.org/wiki/File:Huntsville_manhole_cover_2025.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-mh-frame": {
+   "object": "manhole cover",
+   "source": "https://en.wikipedia.org/wiki/Manhole_cover",
+   "license": "unstated, reference use only"
+  },
+  "g16-mh-71": {
+   "object": "manhole cover",
+   "source": "https://commons.wikimedia.org/wiki/File:Drain_Manhole_Cover.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-mh-68": {
+   "object": "manhole cover",
+   "source": "https://commons.wikimedia.org/wiki/File:City_Elec_manhole_cover_(37265864154).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-mh-storm": {
+   "object": "manhole cover",
+   "source": "https://commons.wikimedia.org/wiki/File:2011-365-243_Down_the_Drain_(6103386672).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-mh-74": {
+   "object": "manhole cover",
+   "source": "https://commons.wikimedia.org/wiki/File:GTE_manhole_cover_-_Hillsboro,_Oregon.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g16-mh-open": {
+   "object": "manhole cover",
+   "source": "https://en.wikipedia.org/wiki/Manhole_cover",
+   "license": "unstated, reference use only"
+  },
+  "g16-mh-65": {
+   "object": "manhole cover",
+   "source": "https://commons.wikimedia.org/wiki/File:Pima_County_Arizona_Manhole_Cover_2013.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-mh-pick": {
+   "object": "manhole cover",
+   "source": "https://en.wikipedia.org/wiki/Manhole_cover",
+   "license": "unstated, reference use only"
+  },
+  "g16-mh-69": {
+   "object": "manhole cover",
+   "source": "https://commons.wikimedia.org/wiki/File:City_of_Arvada(CO)_Sanitary,_manhole_cover.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

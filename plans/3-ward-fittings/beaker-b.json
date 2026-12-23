@@ -1,0 +1,506 @@
+{
+ "object": "Beaker B",
+ "slug": "beaker-b",
+ "file": "InfirmaryKit/game/LOD0/beakerDrugB01.glb",
+ "simple": true,
+ "original": {
+  "size_mm": [
+   154,
+   163,
+   159
+  ],
+  "features": [
+   "Low wide beaker, as wide as high, straight sides.",
+   "Dark clear glass with brown liquid up to 31 mm.",
+   "Pouring lip on one side.",
+   "Thick looking wall at the rim."
+  ],
+  "places": [
+   "On the lab island."
+  ]
+ },
+ "current": {
+  "faults": [
+   "Glass reads as teal plastic.",
+   "Scale has a zero line and even false steps.",
+   "Liquid is a solid brown disc without edge."
+  ],
+  "keep": "Outer size, spout side and liquid height."
+ },
+ "counterpart": {
+  "variant": "Schott Duran low form beaker 2000 ml with spout, white ladder scale",
+  "why": "Its scale, writing field and thin flared rim are photographed straight on. The body is made wider and lower to match the original, so the lines are computed again.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Glass_2000ml_beaker.jpg",
+   "https://commons.wikimedia.org/wiki/File:Becher-pyrex-150mL.jpg",
+   "https://web.archive.org/web/19990828051740/http://www.kimble-kontes.com:80/html/pg-14000.html",
+   "https://web.archive.org/web/20060313120453/http://www.corning.com/lifesciences/pdf/lg_PyrexBeakersErlenmeyerFlasks_%20SS.pdf"
+  ],
+  "period": {
+   "introduced": "by 1999",
+   "source": "Kimble-Kontes page 14000 Griffin low form beaker with capacity scale, stored 28 August 1999: https://web.archive.org/web/19990828051740/http://www.kimble-kontes.com:80/html/pg-14000.html",
+   "note": "Same low form with spout, white scale and marking field up to 4000 ml. The photographed Duran beaker has no date of its own; Corning lists the 2000 ml size in a leaflet of 12/04."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Body diameter",
+   "mm": 152.2,
+   "from": "mesh 715, mean of 154 and 150"
+  },
+  {
+   "what": "Height",
+   "mm": 159,
+   "from": "mesh 715"
+  },
+  {
+   "what": "Rim diameter",
+   "mm": 161,
+   "from": "photo proportion: 1.06 of the body"
+  },
+  {
+   "what": "Wall",
+   "mm": 2.3,
+   "from": "usual for 2000 ml borosilicate; estimate"
+  },
+  {
+   "what": "Floor thickness",
+   "mm": 3.5,
+   "from": "photo proportion"
+  },
+  {
+   "what": "Lower corner radius",
+   "mm": 14,
+   "from": "photo proportion"
+  },
+  {
+   "what": "Spout reach and width",
+   "mm": [
+    13,
+    30
+   ],
+   "from": "photo proportion"
+  },
+  {
+   "what": "100 ml step",
+   "mm": 5.84,
+   "from": "100000 mm3 over 17111 mm2 bore"
+  },
+  {
+   "what": "Lines for 200, 600, 1000, 1400, 1800 ml",
+   "mm": [
+    16.0,
+    39.4,
+    62.7,
+    86.1,
+    109.4
+   ],
+   "from": "floor 3.5 plus the step, 0.8 added for the rounded corner"
+  },
+  {
+   "what": "Liquid level",
+   "mm": 31,
+   "from": "mesh 715, equals 456 ml"
+  }
+ ],
+ "views": {
+  "front": [
+   "g3-beaker-kimble",
+   "g3-beaker-150"
+  ],
+  "side": [
+   "g3-beaker-low"
+  ],
+  "top": [
+   "g3-beaker-150"
+  ],
+  "back": [
+   "g3-beaker-kimble"
+  ],
+  "underside": [
+   "g3-flask-floor"
+  ]
+ },
+ "parts": [
+  {
+   "id": "glass",
+   "shape": "Turned glass body with inner and outer face, 2.3 mm wall, 3.5 mm floor raised 1.5 mm in the middle, 14 mm lower radius.",
+   "size_mm": [
+    152,
+    152,
+    159
+   ],
+   "joins": "Stands on a 128 mm ring",
+   "photos": [
+    "g3-beaker-kimble",
+    "g3-beaker-low"
+   ],
+   "material": "Clear glass",
+   "details": [
+    "Slight wave 0.3 mm in the wall",
+    "Seed bubble near the foot"
+   ]
+  },
+  {
+   "id": "rim",
+   "shape": "Flared rim, 161 mm wide, fire-polished to a 3 mm bead, spout 30 mm wide pulled 13 mm out and 2 mm down.",
+   "size_mm": [
+    174,
+    161,
+    14
+   ],
+   "joins": "One piece with the body",
+   "photos": [
+    "g3-beaker-150",
+    "g3-beaker-low"
+   ],
+   "material": "Clear glass",
+   "details": [
+    "Chip 4 x 2 mm opposite the spout",
+    "Dried run 40 mm long under the spout"
+   ]
+  },
+  {
+   "id": "print",
+   "shape": "Ladder scale: upright line 94 mm high with nine rungs every 200 ml, 14 mm long, numbers at every second rung; writing field 34 x 26 mm.",
+   "size_mm": [
+    88,
+    0.05,
+    100
+   ],
+   "joins": "Printed outside, spout at the left",
+   "photos": [
+    "g3-beaker-kimble"
+   ],
+   "material": "White print",
+   "details": [
+    "Numbers 6 mm high",
+    "Field scribbled with pencil and half wiped"
+   ]
+  },
+  {
+   "id": "liquid",
+   "shape": "Brown watery liquid, surface at 31 mm, climbing 2.5 mm at the glass; loose dark grains 1 to 2 mm at the bottom.",
+   "size_mm": [
+    147,
+    147,
+    31
+   ],
+   "joins": "Shares the inner glass face",
+   "photos": [
+    "g3-flask-liquid"
+   ],
+   "material": "Brown liquid",
+   "details": [
+    "Pale ring of dried liquid at 46 mm",
+    "Two bubbles at the wall"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "scale",
+   "source": "Schott Duran 2000 ml beaker photo",
+   "size_mm": [
+    14,
+    100
+   ],
+   "place": "right of the ladder",
+   "sits": "white print",
+   "text": "200 600 1000 1400 1800",
+   "only_here": false
+  },
+  {
+   "id": "block",
+   "source": "print of the same beaker with the maker replaced",
+   "size_mm": [
+    34,
+    20
+   ],
+   "place": "above the writing field; APPROX. VOL. upright beside the ladder",
+   "sits": "white print",
+   "text": "ULTOR  2000 ml  APPROX. VOL.",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Clear glass",
+   "scan": [
+    "Scratches003",
+    "Fingerprints002",
+    "SurfaceImperfections012"
+   ],
+   "finish": "clear",
+   "rgb": [
+    236,
+    242,
+    240
+   ],
+   "roughness": [
+    0.03,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "water spots",
+     "where": "outside lower half",
+     "how": "2 to 5 mm rings"
+    },
+    {
+     "what": "stirring marks",
+     "where": "inside lower 60 mm",
+     "how": "fine arcs"
+    },
+    {
+     "what": "hand print",
+     "where": "left side",
+     "how": "grease"
+    },
+    {
+     "what": "lime haze",
+     "where": "inside above the liquid",
+     "how": "white film"
+    }
+   ],
+   "uv": "2048 x 1024 px unrolled wall, 4 px per mm; floor and rim as own pieces; IOR 1.47"
+  },
+  {
+   "name": "White print",
+   "scan": [
+    "Paint001"
+   ],
+   "finish": "textured",
+   "rgb": [
+    226,
+    225,
+    216
+   ],
+   "roughness": [
+    0.5,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "gaps",
+     "where": "rungs 1200 to 1600",
+     "how": "worn"
+    },
+    {
+     "what": "pinholes",
+     "where": "field",
+     "how": "dark dots"
+    },
+    {
+     "what": "pencil",
+     "where": "field",
+     "how": "grey smear"
+    }
+   ],
+   "uv": "Mask at 14 px per mm on the wall sheet"
+  },
+  {
+   "name": "Brown liquid",
+   "scan": [
+    "SurfaceImperfections009"
+   ],
+   "finish": "clear",
+   "rgb": [
+    74,
+    43,
+    25
+   ],
+   "roughness": [
+    0.02,
+    0.15
+   ],
+   "wear": [
+    {
+     "what": "dust skin",
+     "where": "surface",
+     "how": "thin patches"
+    },
+    {
+     "what": "dark grains",
+     "where": "floor",
+     "how": "clumps"
+    },
+    {
+     "what": "edge line",
+     "where": "meniscus",
+     "how": "darker 1.5 mm"
+    }
+   ],
+   "uv": "512 sheet for the surface, 3 px per mm; light falls to 15 percent through 30 mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Clear glass",
+   "Brown liquid"
+  ],
+  "labels and print": [
+   "print"
+  ],
+  "seams and panel gaps": [
+   "rim"
+  ],
+  "vents and grilles": {
+   "absent": "open vessel"
+  },
+  "hinges and latches": {
+   "absent": "nothing moves"
+  },
+  "feet and casters": [
+   "glass"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "blown glass, no weld"
+  },
+  "screens and lights": {
+   "absent": "no light"
+  },
+  "back": [
+   "glass",
+   "print"
+  ],
+  "underside": [
+   "glass"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2500,
+   "keeps": "round double wall, rim bead, spout, liquid with raised edge"
+  },
+  {
+   "triangles": 800,
+   "keeps": "double wall of 24 sides, spout, liquid"
+  },
+  {
+   "triangles": 250,
+   "keeps": "single wall of 12 sides, liquid"
+  },
+  {
+   "triangles": 80,
+   "keeps": "one closed cup of 8 sides"
+  }
+ ],
+ "steps": [
+  "Turn the double-walled profile at the measured diameters.",
+  "Pull the spout, flare the rim and cut the chip.",
+  "Fill with a separate liquid body that touches the inner face and add the 2.5 mm edge.",
+  "Draw the ladder from the listed line heights and wrap it 90 degrees right of the spout.",
+  "Paint spots, hand print, lime haze and dried ring; wear the print.",
+  "Check against a dark and a light wall, then bake simpler versions."
+ ],
+ "proof": [
+  "Same view as Kit_20.png",
+  "Straight view of the scale with a ruler",
+  "Rim, spout and chip close-up",
+  "Liquid edge at eye height",
+  "From above with grains",
+  "Row with flask, cylinder and beaker C"
+ ],
+ "reuse": [
+  "Clear glass and White print are shared with graduated-cylinder and flask"
+ ],
+ "decisions": [
+  {
+   "question": "Dark or clear glass?",
+   "chosen": "Clear glass with thin green edges",
+   "why": "The dark look of the original comes from its simple shader; real beakers are clear."
+  },
+  {
+   "question": "What is the liquid?",
+   "chosen": "Weak iodine-brown wash water",
+   "why": "It keeps the brown of the original and fits an infirmary."
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "open": [],
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "outline",
+   "original": "Eight straight sides",
+   "real": "Blown and turned glass is round",
+   "photos": [
+    "g3-beaker-low",
+    "g3-beaker-kimble"
+   ],
+   "build": "Truly round glass of 40 sides near"
+  },
+  {
+   "feature": "rim and spout",
+   "original": "A cut edge with a white patch",
+   "real": "A flared rounded rim drawn out to a spout",
+   "photos": [
+    "g3-beaker-150",
+    "g3-beaker-low"
+   ],
+   "build": "Rounded 3 bead flowing smoothly into the spout"
+  },
+  {
+   "feature": "glass",
+   "original": "Dark blue grey see through walls",
+   "real": "Clear glass with green edges and thickness",
+   "photos": [
+    "g3-beaker-kimble",
+    "g3-beaker-low"
+   ],
+   "build": "Clear glass with inner and outer face and green edges"
+  },
+  {
+   "feature": "liquid",
+   "original": "A dark block with straight sides",
+   "real": "Liquid that climbs a little at the wall",
+   "photos": [
+    "g3-beaker-kimble",
+    "g3-flask-liquid"
+   ],
+   "build": "Round body of liquid with a raised edge at the glass"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake is really round with a scale that can be read",
+   "kept": "Round form and white scale stay, with thinner rim and correct steps"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary lab islands",
+   "bamboo mission hospital and warehouse where the drug kitchen set stands"
+  ]
+ },
+ "photo_sources": {
+  "g3-beaker-150": {
+   "object": "beaker b",
+   "source": "https://commons.wikimedia.org/wiki/File:Becher-pyrex-150mL.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-beaker-low": {
+   "object": "beaker b",
+   "source": "https://commons.wikimedia.org/wiki/File:Schott_Duran_Beaker_low_form_250ml.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-flask-floor": {
+   "object": "flask",
+   "source": "https://commons.wikimedia.org/wiki/File:Artistic_Crystallization,_Bottom_View.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-flask-liquid": {
+   "object": "flask",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_Liquor.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

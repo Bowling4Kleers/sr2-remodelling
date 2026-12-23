@@ -1,0 +1,624 @@
+{
+ "object": "Brown wood restroom door with blue MALE or FEMALE sign and steel pull plate",
+ "slug": "restroom-door",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1498,
+   2476,
+   118
+  ],
+  "features": [
+   "flat brown wood leaf without panels, grain upright",
+   "blue square sign with white raised figure and white word below, MALE on one door and FEMALE on the other",
+   "sign sits in the middle, height 1613 to 2049",
+   "small steel pull plate near the left edge at 1023",
+   "texture times tint: wood 84,46,16, metal 174,178,176, sign 113,154,201",
+   "with layers: wood 84,47,16, metal 181,187,185, sign 106,149,198"
+  ],
+  "places": [
+   "sr2_intsrmisyacht01 Y380 (MALE) and Y386 (FEMALE), 2 doors side by side in a wall of the lower deck, floor height -4.51"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Veneered solid core flush door with flush pull and screwed moulded restroom sign",
+  "why": "flat leaf and plain steel plate read as a flush wood door with a recessed pull; blue sign with raised white figure is the usual moulded plastic restroom sign",
+  "sources": [
+   "library photos g32-let-rest (restroom sign with pictograms, raised letters, screws) and g1-desk-pull (recessed pull)",
+   "library photos g4-woodknock, g4-woodtear, g4-woodbottom: veneered door damage and solid core end"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic veneered door with moulded restroom sign; no product page was matched",
+   "note": "sign page of the library photo carries no year; blue figure signs are older than 2008 by general knowledge"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Leaf (1498 x 2476 x 97)",
+   "mm": [
+    1498,
+    2476,
+    97
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Sign (494 x 436 x 52)",
+   "mm": [
+    494,
+    436,
+    52
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Pull plate (67 x 183 x 118)",
+   "mm": [
+    67,
+    183,
+    118
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Sign lower edge",
+   "mm": 1613,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Pull lower edge",
+   "mm": 1023,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Sign thickness in the remake",
+   "mm": 8,
+   "from": "decided for the remake, original block goes 52 deep into the leaf"
+  },
+  {
+   "what": "Raised figure",
+   "mm": 0.8,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Edge lipping",
+   "mm": 10,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Floor gap",
+   "mm": 10,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g43-yc-vent",
+   "g4-woodknock"
+  ],
+  "back": [
+   "g4-woodtear"
+  ],
+  "side": [
+   "g4-woodbottom"
+  ],
+  "top": [
+   "g4-woodbottom"
+  ],
+  "underside": [
+   "g4-woodbottom"
+  ]
+ },
+ "parts": [
+  {
+   "id": "leaf",
+   "shape": "Solid core leaf 45 thick at the seen edges inside the 97 deep original box, two upright veneer sheets per face with a fine joint, solid lipping 10 round the edge",
+   "size_mm": [
+    1498,
+    2476,
+    45
+   ],
+   "joins": "stands in the wall opening on hinges at the side away from the pull",
+   "photos": [
+    "g4-woodknock",
+    "g4-woodbottom"
+   ],
+   "material": "Brown door veneer",
+   "details": [
+    "hand grease above and below the pull",
+    "shoe scuffs at 80 to 250",
+    "corner chip"
+   ]
+  },
+  {
+   "id": "leaf-cover-strips",
+   "shape": "Wood stop strips fill the depth of the original box on the rear side, 26 deep, mitred",
+   "size_mm": [
+    1498,
+    2476,
+    26
+   ],
+   "joins": "pinned to the wall frame",
+   "photos": [
+    "g4-woodtear"
+   ],
+   "material": "Brown door veneer",
+   "details": [
+    "pin holes filled a little too light"
+   ]
+  },
+  {
+   "id": "sign-plate",
+   "shape": "Moulded blue square plate with rounded corners radius 9 and soft pebble grain, 8 thick",
+   "size_mm": [
+    494,
+    436,
+    8
+   ],
+   "joins": "four small screws, 1 gap at a warped corner",
+   "photos": [
+    "g32-let-rest"
+   ],
+   "material": "Blue sign plastic",
+   "details": [
+    "cleaner haze",
+    "scratched figure edge",
+    "faded upper half"
+   ]
+  },
+  {
+   "id": "sign-figure",
+   "shape": "White standing figure, man or woman in a dress as in the original texture, raised 0.8 with sharp edge",
+   "size_mm": [
+    150,
+    245,
+    0.8
+   ],
+   "joins": "moulded on the plate, sits in the upper part",
+   "photos": [
+    "g32-let-rest"
+   ],
+   "material": "White raised print",
+   "details": [
+    "white worn through to blue at the shoulders"
+   ]
+  },
+  {
+   "id": "sign-word",
+   "shape": "White word MALE or FEMALE in rounded bold capitals, 62 high, raised 0.8, letter edges sharp",
+   "size_mm": [
+    300,
+    62,
+    0.8
+   ],
+   "joins": "moulded on the plate below the figure",
+   "photos": [
+    "g32-let-rest"
+   ],
+   "material": "White raised print",
+   "details": [
+    "dirt in the inner corners of the letters"
+   ]
+  },
+  {
+   "id": "pull-plate",
+   "shape": "Stamped steel recessed pull: rim 67 by 183, cup 14 deep with a folded lip inside, rounded inner corners",
+   "size_mm": [
+    67,
+    183,
+    16
+   ],
+   "joins": "let in the leaf, two countersunk screws",
+   "photos": [
+    "g1-desk-pull"
+   ],
+   "material": "Brushed pull steel",
+   "details": [
+    "fine rings from finger nails",
+    "dark grease in the cup corner"
+   ]
+  },
+  {
+   "id": "rear-pull",
+   "shape": "Same pull on the rear face, thumb turn below it for the lock with a small red and white window outside",
+   "size_mm": [
+    67,
+    183,
+    16
+   ],
+   "joins": "through screws join both plates",
+   "photos": [
+    "g1-desk-pull"
+   ],
+   "material": "Brushed pull steel",
+   "details": [
+    "loose thumb turn"
+   ]
+  },
+  {
+   "id": "hinges",
+   "shape": "Three steel butt hinges 100 high with five knuckles at the side opposite to the pull",
+   "size_mm": [
+    22,
+    100,
+    80
+   ],
+   "joins": "four screws per leaf plate",
+   "photos": [
+    "g20-dr-hinge"
+   ],
+   "material": "Brushed pull steel",
+   "details": [
+    "polished knuckles, dust below"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "sign-screws",
+   "type": "oval head screw",
+   "head": "round 7",
+   "drive": "slotted",
+   "finish": "dull steel",
+   "size_mm": [
+    3.5,
+    20
+   ],
+   "count": 4,
+   "where": "corners of the sign plate, 18 in",
+   "photos": [
+    "g32-let-rest"
+   ]
+  },
+  {
+   "id": "pull-screws",
+   "type": "countersunk machine screw",
+   "head": "round 7",
+   "drive": "cross recess",
+   "finish": "steel",
+   "size_mm": [
+    4,
+    40
+   ],
+   "count": 2,
+   "where": "upper and lower rim of the pull",
+   "photos": [
+    "g1-desk-pull"
+   ]
+  },
+  {
+   "id": "hinge-screws",
+   "type": "flat head wood screw",
+   "head": "round 8",
+   "drive": "cross recess",
+   "finish": "steel",
+   "size_mm": [
+    4.5,
+    35
+   ],
+   "count": 24,
+   "where": "four per hinge plate",
+   "photos": [
+    "g20-dr-hinge"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "leaf",
+   "travel": "swings 90 degrees if the game opens it",
+   "gap_mm": "3 at the sides, 10 at the floor"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "male",
+   "text": "MALE",
+   "symbol": "standing man",
+   "source": "original texture J07_genders_me",
+   "size_mm": [
+    494,
+    436
+   ],
+   "place": "middle of door Y380",
+   "sits": "raised white, wears at high edges",
+   "brand": "unbranded",
+   "brand_file": "",
+   "brand_texture": ""
+  },
+  {
+   "id": "female",
+   "text": "FEMALE",
+   "symbol": "standing woman in a dress",
+   "source": "original texture J07_genders_me",
+   "size_mm": [
+    494,
+    436
+   ],
+   "place": "middle of door Y386",
+   "sits": "raised white, wears at high edges",
+   "brand": "unbranded",
+   "brand_file": "",
+   "brand_texture": ""
+  }
+ ],
+ "materials": [
+  {
+   "name": "Brown door veneer",
+   "scan": [
+    "european_walnut_veneer_05",
+    "Wood066",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.329,
+    0.184,
+    0.063
+   ],
+   "roughness": [
+    0.24,
+    0.58
+   ],
+   "wear": [
+    {
+     "what": "hand grease",
+     "where": "round the pull and at the pushing height 1200",
+     "how": "dark smooth cloud"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 300",
+     "how": "black and pale strokes"
+    },
+    {
+     "what": "chips",
+     "where": "lower corner and lipping",
+     "how": "raw light wood"
+    }
+   ],
+   "uv": "grain along each board, 1024 px per m, every board starts at another place of the sheet"
+  },
+  {
+   "name": "Blue sign plastic",
+   "scan": [
+    "Plastic010",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.416,
+    0.584,
+    0.776
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "cleaner haze",
+     "where": "upper corners",
+     "how": "milky arcs"
+    },
+    {
+     "what": "fine scratches",
+     "where": "middle",
+     "how": "short pale lines"
+    },
+    {
+     "what": "fading",
+     "where": "upper half",
+     "how": "slightly paler blue"
+    }
+   ],
+   "uv": "planar 1024 px for the whole sign, normal map for grain"
+  },
+  {
+   "name": "White raised print",
+   "scan": [
+    "Plastic010",
+    "SurfaceImperfections013"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.886,
+    0.886,
+    0.863
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "dirt",
+     "where": "edges against the blue",
+     "how": "grey thin line"
+    },
+    {
+     "what": "wear",
+     "where": "highest edges",
+     "how": "blue shows through"
+    },
+    {
+     "what": "yellowing",
+     "where": "whole print",
+     "how": "slightly warm"
+    }
+   ],
+   "uv": "on the same 1024 px sign sheet"
+  },
+  {
+   "name": "Brushed pull steel",
+   "scan": [
+    "Metal009",
+    "Metal049B",
+    "Fingerprints006",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.71,
+    0.733,
+    0.725
+   ],
+   "roughness": [
+    0.28,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "where hands reach, 850 to 1500 above the floor",
+     "how": "darker cloudy prints on the brush lines"
+    },
+    {
+     "what": "fine scratches",
+     "where": "lower half and edges",
+     "how": "short bright lines across the brush direction"
+    },
+    {
+     "what": "dirt in corners",
+     "where": "against frames, screws and joints",
+     "how": "grey-brown line 2 to 6 wide"
+    },
+    {
+     "what": "cleaning runs",
+     "where": "below level edges",
+     "how": "thin pale dried streaks"
+    }
+   ],
+   "uv": "brush lines run with the length of each strip; trim sheet 1024 px per m, every piece starts at another place; second UV set for prints and dirt"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Brown door veneer",
+   "Blue sign plastic"
+  ],
+  "labels and print": [
+   "sign-figure",
+   "sign-word"
+  ],
+  "seams and panel gaps": [
+   "leaf",
+   "leaf-cover-strips"
+  ],
+  "vents and grilles": {
+   "absent": "closed restroom door without a grille in the original"
+  },
+  "hinges and latches": [
+   "hinges"
+  ],
+  "feet and casters": {
+   "absent": "door hangs on hinges"
+  },
+  "cables and strain relief": {
+   "absent": "it has no electric part"
+  },
+  "welds": {
+   "absent": "stamped and moulded parts"
+  },
+  "screens and lights": {
+   "absent": "it has no lamp and no screen"
+  },
+  "back": [
+   "rear-pull",
+   "leaf"
+  ],
+  "underside": [
+   "leaf"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1500,
+   "keeps": "raised figure and word as geometry, cup of the pull, hinges, lipping"
+  },
+  {
+   "triangles": 560,
+   "keeps": "plate and pull cup, print in normal map"
+  },
+  {
+   "triangles": 130,
+   "keeps": "leaf, sign and pull plates"
+  },
+  {
+   "triangles": 26,
+   "keeps": "leaf box with picture"
+  }
+ ],
+ "steps": [
+  "Build leaf, lipping and joints; keep the seen front plane of the original.",
+  "Set the sign plate on the face with gap and screws instead of the deep block.",
+  "Cut man and woman figures and both words from the original texture outline.",
+  "Model pull cup, rear pull and hinges.",
+  "Paint wear by height: grease, scuffs, chips.",
+  "Place MALE and FEMALE at their own places as the original has them."
+ ],
+ "proof": [
+  "Both doors from the front, words readable and not mirrored.",
+  "Sign close-up at low light: raised figure.",
+  "Pull cup with depth and grease.",
+  "Hinge side with knuckles.",
+  "Lower corner with chip and floor gap."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Sign block goes 52 deep into the leaf, keep?",
+   "chosen": "thin 8 plate on the same front plane",
+   "why": "a real sign is a thin plate; its seen face does not move"
+  },
+  {
+   "question": "Leaf 97 thick?",
+   "chosen": "real 45 leaf plus stop strips behind",
+   "why": "outside size stays, edges read as a real door"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g4-woodknock": {
+   "object": "isolation door",
+   "source": "https://www.plastic-surgeon.co.uk/door-repairs/wooden/",
+   "license": "unstated, reference use only"
+  },
+  "g4-woodtear": {
+   "object": "isolation door",
+   "source": "https://www.refinishingtouch.co.uk/repairs/door-repairs/",
+   "license": "unstated, reference use only"
+  },
+  "g4-woodbottom": {
+   "object": "isolation door",
+   "source": "https://grandentrydoors.com/blog/what-is-an-engineered-core-wood-door/",
+   "license": "unstated, reference use only"
+  },
+  "g32-let-rest": {
+   "object": "raised letters",
+   "source": "https://officesigncompany.com/dimensional-signs-stud-mount-install.aspx",
+   "license": "unstated, reference use only"
+  },
+  "g1-desk-pull": {
+   "object": "cubicle desks",
+   "source": "https://comforsyco.com/products/zinc-alloy-flip-out-recessed-cabinet-pulls-for-drawers",
+   "license": "unstated, reference use only"
+  },
+  "g20-dr-hinge": {
+   "object": "admin building shell and roof",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/arched-double-door-transom/id-f_2802922",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,852 @@
+{
+ "object": "Asphalt overlaid wharf floor of the harbor",
+ "slug": "harbour-apron",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   125390,
+   157960,
+   785
+  ],
+  "features": [
+   "one flat floor at y -1.33 with low lots that sink to y -2.11",
+   "warm grey brown asphalt covered by a net of block cracks",
+   "damp green and brown fields in the lots",
+   "two pairs of rusted crane rails along the west pier",
+   "broken edges at the lost piece of sea wall"
+  ],
+  "places": [
+   "12 objects, number, list name and place x, height, z in metres; sr2_chunk140 (12): 785 PI_groundpieceT35 at 1480.6, -1.6, -1000.7; 786 PI_groundpieceT34 at 1532.6, -1.6, -1032.5; 788 PI_groundpieceT32 at 1506.8, -1.7, -1018.7; 808 PI_groundpieceT12 at 1440.3, -1.3, -1012.8; 809 PI_groundpieceT13 at 1486.3, -1.3, -1057.9; 810 PI_groundpieceT11 at 1474.2, -1.5, -955.6; 1458 PI_groundpieceT04 at 1444.8, -1.3, -995.0; 1459 PI_groundpieceT05 at 1438.1, -1.3, -999.5; 1473 PI_groundpieceT06 at 1459.1, 6.0, -1049.8; 1519 PI_groundpieceT36 at 1489.3, -0.0, -954.3; 1570 PI_groundpieceT38 at 1460.3, -8.6, -1049.0; 1571 PI_groundpieceT37 at 1485.8, -0.1, -948.6; the grass and curb at 1367 (T03) is built with the curb islands of asphalt-road"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Mid 20th century concrete wharf deck with a later asphalt overlay, cracked in blocks and above the slab joints",
+  "why": "The original floor shows asphalt grain with a net of cracks 0.3 to 0.9 m apart from quay to quay, and old concrete at each broken edge. An asphalt layer over concrete slabs does this: the guide of 2005 calls the straight ones reflection cracks at joints.",
+  "sources": [
+   "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (Federal Highway Administration, Distress Identification Guide, FHWA-RC-05-001, August 2005; opened, pages 7 to 40 read)",
+   "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C30/C30_60/99147a.pdf (Federal Highway Administration, crack sealing and filling manual FHWA-RD-99-147, 1999; opened, page 45 read)",
+   "https://en.wikipedia.org/wiki/Asphalt_concrete (general page named for the reader; not used for a fact)"
+  ],
+  "period": {
+   "introduced": "before 2005",
+   "source": "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (Federal Highway Administration, Distress Identification Guide, FHWA-RC-05-001, August 2005; opened, pages 7 to 40 read)",
+   "note": "Asphalt surface, crack kinds, patches and potholes as shown here are all in this guide of August 2005, with photographs."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole floor in plan",
+   "mm": [
+    125390,
+    157960
+   ],
+   "from": "original mesh of sheets T11, T12, T13, T32, T34, T35"
+  },
+  {
+   "what": "paved area, m2",
+   "mm": 7213,
+   "from": "sum of the six sheets above, original mesh"
+  },
+  {
+   "what": "floor height, world y",
+   "mm": -1330,
+   "from": "original mesh; zero is the game sea plane height 0"
+  },
+  {
+   "what": "lowest point of the lots, world y",
+   "mm": -2110,
+   "from": "original mesh T32, vertex at 1509.1, -1018.6"
+  },
+  {
+   "what": "largest allowed difference between new and old surface",
+   "mm": 10,
+   "from": "decision; props, drains and covers of other plans stand on the old height"
+  },
+  {
+   "what": "texture tile of the original",
+   "mm": 4000,
+   "from": "original uv: 4.0 m per tile"
+  },
+  {
+   "what": "asphalt overlay thickness shown at breaks",
+   "mm": 50,
+   "from": "estimate from photo g29-cr-under, one layer about a hand thick"
+  },
+  {
+   "what": "deck slab bay",
+   "mm": 6100,
+   "from": "estimate: 20 ft bay; no drawing of this wharf exists"
+  },
+  {
+   "what": "reflection crack width",
+   "mm": [
+    6,
+    19
+   ],
+   "from": "FHWA 2005 guide, middle severity band"
+  },
+  {
+   "what": "block crack piece",
+   "mm": [
+    300,
+    900
+   ],
+   "from": "measured on the original top view t_h3"
+  },
+  {
+   "what": "crane rail, each of four",
+   "mm": [
+    163,
+    43920,
+    107
+   ],
+   "from": "original mesh T04 and T05; height above the floor"
+  },
+  {
+   "what": "middle to middle inside a pair",
+   "mm": 455,
+   "from": "original mesh"
+  },
+  {
+   "what": "pair to pair across the pier",
+   "mm": 8050,
+   "from": "original mesh"
+  },
+  {
+   "what": "ruts in truck lane, depth",
+   "mm": 6,
+   "from": "estimate, inside the 10 allowed"
+  }
+ ],
+ "views": {
+  "front": [
+   "g29-as-gatorwheel",
+   "g29-as-water",
+   "g29-ro-lane"
+  ],
+  "back": [
+   "g29-ro-strips",
+   "g29-as-patchlong"
+  ],
+  "side": [
+   "g29-as-edgecrack",
+   "g29-as-drop",
+   "g29-co-seacap"
+  ],
+  "top": [
+   "g29-as-block",
+   "g29-as-gator",
+   "g29-cr-lift"
+  ],
+  "underside": {
+   "none": "The ground is never seen from below: soil, rock or the sea wall is under it everywhere on the island.",
+   "tried": [
+    "Commons category Asphalt concrete",
+    "Commons category Damaged roads",
+    "Commons category Pavement distress",
+    "Commons category Potholes in the United States"
+   ],
+   "instead": "No underside mesh. Where an edge is broken open, the side shows the layer thickness as in photos g29-cr-under and g29-cr-ring."
+  }
+ },
+ "parts": [
+  {
+   "id": "floor-sheet",
+   "shape": "Six welded sheets that follow the old outline and the old low lots. Flat fields are single large polygons; extra vertices only along the lot rims, at drains and along the truck lane where the surface dips up to 6.",
+   "size_mm": [
+    125390,
+    157960,
+    785
+   ],
+   "joins": "edge vertices equal those of the neighbors T10, T31, T33 and the sea wall top; no gap, no overlap",
+   "photos": [
+    "g29-as-block",
+    "g29-ro-lane"
+   ],
+   "material": "block cracked asphalt",
+   "details": [
+    "every edge vertex snapped to the old position",
+    "slope of each lot kept so water runs to its drain",
+    "vertex color holds lane, damp and moss weights"
+   ]
+  },
+  {
+   "id": "reflection-cracks",
+   "shape": "Long straight cracks over the joints of the hidden concrete deck, a grid of about 6.1 m bays turned with the quay edge. Drawn as mask strips with height, some doubled, with small pieces lost at crossings.",
+   "size_mm": [
+    6100,
+    19,
+    20
+   ],
+   "joins": "printed into the sheet height with parallax; ends run out below curbs and rails",
+   "photos": [
+    "g29-as-long",
+    "g29-as-longwide",
+    "g29-cr-lift"
+   ],
+   "material": "block cracked asphalt",
+   "details": [
+    "two parallel lips 40 to 120 apart at busy places",
+    "edge lifted 3 to 5",
+    "crumbs of asphalt in the gap",
+    "no crack crosses a drain frame, it stops at the frame"
+   ]
+  },
+  {
+   "id": "block-cracks",
+   "shape": "Net of cracks between the long ones that cuts the skin in pieces of 300 to 900, finer pieces of 60 to 200 only in truck wheel paths and round drains.",
+   "size_mm": [
+    900,
+    900,
+    12
+   ],
+   "joins": "same height map; blends to plain asphalt under stacked containers where no sun came",
+   "photos": [
+    "g29-as-block",
+    "g29-as-gator",
+    "g29-as-gatorwheel"
+   ],
+   "material": "block cracked asphalt",
+   "details": [
+    "pieces have rounded worn corners",
+    "dirt or moss fills one crack in three",
+    "fine pieces are rocked, 1 to 2 high at one side"
+   ]
+  },
+  {
+   "id": "lost-overlay",
+   "shape": "Places where the top layer came off and the old concrete deck shows, mostly beside the sea wall cap and at the two broken corners. The rim is a ragged step.",
+   "size_mm": [
+    1800,
+    1200,
+    30
+   ],
+   "joins": "step modeled as a low bevel strip on LOD0 only, height map elsewhere",
+   "photos": [
+    "g29-cr-under",
+    "g29-cr-lostlayer",
+    "g29-co-agg"
+   ],
+   "material": "old deck concrete below the overlay",
+   "details": [
+    "step 25 to 30 with crumbling lip",
+    "loose stones at the foot",
+    "stains of rusting bars in the concrete"
+   ]
+  },
+  {
+   "id": "truck-lane",
+   "shape": "Two polished wheel paths that follow the road through the harbor from the gate booth to the loading bays, shallow ruts with paler stones.",
+   "size_mm": [
+    2400,
+    150000,
+    6
+   ],
+   "joins": "weight in the vertex color of the floor sheet",
+   "photos": [
+    "g29-as-water",
+    "g29-ro-lane",
+    "g29-as-ravel"
+   ],
+   "material": "old asphalt",
+   "details": [
+    "paths 600 wide with 1800 between centers",
+    "darker oil line between them",
+    "dust gathers at the inner side of bends"
+   ]
+  },
+  {
+   "id": "silt-and-moss",
+   "shape": "Films over the floor: brown silt fans in the low lots and green algae where the original has its green fields. They follow the original blend mask, traced from the top view.",
+   "size_mm": [
+    14000,
+    9000,
+    2
+   ],
+   "joins": "mask layers on the sheet, no geometry",
+   "photos": [
+    "g29-st-puddle2",
+    "g29-st-wetedge"
+   ],
+   "material": "green algae and moss film",
+   "details": [
+    "film ends in a thin pale line",
+    "algae is missing where people walk",
+    "silt is thickest on the uphill side of curbs"
+   ]
+  },
+  {
+   "id": "silt-fans",
+   "shape": "Thin brown silt tongues at every drain and wall foot and between crack lips, laid down by rain water.",
+   "size_mm": [
+    3000,
+    1500,
+    3
+   ],
+   "joins": "mask layer over asphalt and old concrete",
+   "photos": [
+    "g29-st-puddle",
+    "g29-cu-edge"
+   ],
+   "material": "silt and dust film",
+   "details": [
+    "fine ripples across the flow",
+    "sharp edge on the drain side",
+    "tire tracks cut through"
+   ]
+  },
+  {
+   "id": "crane-rails",
+   "shape": "Two pairs of heavy crane rails along the west pier. Each rail has a wide foot and a rounded head, held by clips and bolts on a sole plate, inside the old box of 163 wide and 107 above the floor.",
+   "size_mm": [
+    163,
+    43920,
+    107
+   ],
+   "joins": "sole plate on the deck; asphalt cut straight along both sides with 15 of bitumen filler; legs of 17-cranes-towers-and-roofs/large-dock-crane stand over them",
+   "photos": [
+    "g29-wg-rows",
+    "g29-ro-inlet"
+   ],
+   "material": "rusted crane rail steel",
+   "details": [
+    "head edge rounded 10",
+    "rail pieces of 11 m with splice bars and 6 gap",
+    "clip pair each 750",
+    "end stop block at both ends",
+    "grass and grit between the pair"
+   ]
+  },
+  {
+   "id": "broken-edge",
+   "shape": "Broken deck edge at the lost piece of sea wall near 1454, -1054: overlay, slab and bent bars seen from the side, stepping down to the rubble.",
+   "size_mm": [
+    7580,
+    11060,
+    1400
+   ],
+   "joins": "meets rubble of 28-cliffs-rocks-and-plants/dock-rubble-pile and the sea wall top",
+   "photos": [
+    "g29-cr-under",
+    "g29-cr-edge",
+    "g29-cr-ring"
+   ],
+   "material": "old deck concrete below the overlay",
+   "details": [
+    "asphalt layer 50 over slab 250",
+    "bars 16 across stick out 80 to 300",
+    "fresh pale faces only on two pieces"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "clip-bolts",
+   "type": "rail clip bolt with nut",
+   "head": "hexagon",
+   "drive": "wrench",
+   "finish": "rusted steel",
+   "size_mm": [
+    22,
+    22,
+    60
+   ],
+   "count": 236,
+   "where": "one on each side of a rail each 750, four rails",
+   "photos": [
+    "g29-wg-rows"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "block cracked asphalt",
+   "scan": [
+    "asphalt_02",
+    "Asphalt021",
+    "Asphalt026C"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.34,
+    0.31,
+    0.28
+   ],
+   "roughness": [
+    0.8,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "block cracks",
+     "where": "whole field",
+     "how": "pieces 300 to 900 across, cracks 4 to 19 wide, open 5 to 20 deep"
+    },
+    {
+     "what": "dirt fill",
+     "where": "inside the cracks",
+     "how": "brown silt level with the surface in low places, black hollow on high places"
+    },
+    {
+     "what": "moss",
+     "where": "cracks in shade beside walls",
+     "how": "dark green, only within 1 m of a wall or in a damp hollow"
+    }
+   ],
+   "uv": "4 x 4 m tile at 4096 px with height for parallax; Repeats are hidden in four ways: tiles are drawn with random offset and turn per cell (stochastic tiling), two scans are mixed by a slow noise mask, one painted mask per sheet at 64 px/m carries paths, damp and moss, and the loose decals of the sibling plans break the rest."
+  },
+  {
+   "name": "old asphalt",
+   "scan": [
+    "Asphalt031",
+    "asphalt_02",
+    "Road012A",
+    "Asphalt033"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.36,
+    0.33,
+    0.31
+   ],
+   "roughness": [
+    0.78,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "polished stones",
+     "where": "wheel paths",
+     "how": "stones 2 to 10 across ground flat and paler, binder gone between them"
+    },
+    {
+     "what": "ravelling",
+     "where": "edges and crack lips",
+     "how": "single stones lost, pits 5 to 12 wide"
+    },
+    {
+     "what": "bleached binder",
+     "where": "between the wheel paths",
+     "how": "black binder faded to a warm grey by sun"
+    }
+   ],
+   "uv": "4 x 4 m tile at 4096 px (1024 px/m); Repeats are hidden in four ways: tiles are drawn with random offset and turn per cell (stochastic tiling), two scans are mixed by a slow noise mask, one painted mask per sheet at 64 px/m carries paths, damp and moss, and the loose decals of the sibling plans break the rest."
+  },
+  {
+   "name": "old deck concrete below the overlay",
+   "scan": [
+    "Concrete049",
+    "gravel_concrete_03",
+    "Concrete036"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.47,
+    0.46,
+    0.43
+   ],
+   "roughness": [
+    0.8,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "exposed stone",
+     "where": "broken edges",
+     "how": "river stones 5 to 25 across stand proud 2 to 6"
+    },
+    {
+     "what": "salt bloom",
+     "where": "within 1 m of the sea wall",
+     "how": "white powdery lines at the wet limit"
+    },
+    {
+     "what": "rust bleed",
+     "where": "over reinforcing bars",
+     "how": "brown spots 30 to 80 long in a row each 200 to 300"
+    }
+   ],
+   "uv": "2 m tile at 1024 px/m, only on edges, holes and lost overlay areas"
+  },
+  {
+   "name": "green algae and moss film",
+   "scan": [
+    "Moss002",
+    "Ground037",
+    "Smear004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.27,
+    0.28,
+    0.19
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "growth",
+     "where": "damp hollows and the foot of walls",
+     "how": "thickest in pits and cracks, never on wheel paths"
+    },
+    {
+     "what": "worn holes",
+     "where": "where people walk",
+     "how": "film scraped off the high stones"
+    },
+    {
+     "what": "dry crust",
+     "where": "edge of the film",
+     "how": "pale yellow green flakes 10 to 30 wide"
+    }
+   ],
+   "uv": "mask layer in the 64 px/m sheet mask, detail from the scan at 1024 px/m"
+  },
+  {
+   "name": "silt and dust film",
+   "scan": [
+    "brown_mud_dry",
+    "Ground108",
+    "SurfaceImperfections007"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.38,
+    0.31,
+    0.24
+   ],
+   "roughness": [
+    0.9,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "washed fans",
+     "where": "below edges and at drains",
+     "how": "thin tongues of silt that follow the fall"
+    },
+    {
+     "what": "wheel lines",
+     "where": "through the film",
+     "how": "clean lines 200 wide where tires pick it up"
+    },
+    {
+     "what": "drying rims",
+     "where": "around old puddles",
+     "how": "pale narrow line on the high water mark"
+    }
+   ],
+   "uv": "mask layer over the ground material, 512 px/m, not a tile of its own"
+  },
+  {
+   "name": "rusted crane rail steel",
+   "scan": [
+    "rusty_metal_02",
+    "Rust004",
+    "Rust006"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.3,
+    0.2,
+    0.13
+   ],
+   "roughness": [
+    0.55,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "rust skin",
+     "where": "foot, web and clips",
+     "how": "orange and dark brown layers with flat scale"
+    },
+    {
+     "what": "polished path",
+     "where": "rail head",
+     "how": "dull grey line 60 wide with a brown film, crane not moved for long"
+    },
+    {
+     "what": "silt",
+     "where": "along both sides",
+     "how": "brown silt packed against the edge, 20 to 40 wide"
+    }
+   ],
+   "uv": "trim strip 0.5 x 8 m, 1024 px/m, random start on each rail piece"
+  },
+  {
+   "name": "crack filler and tar edge",
+   "scan": [
+    "bitumen",
+    "Asphalt025C"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.09,
+    0.085,
+    0.08
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "whole band",
+     "how": "grey dust film in the pores, clean black only in wheel paths"
+    },
+    {
+     "what": "shrink cracks",
+     "where": "across the band",
+     "how": "hair cracks each 40 to 120"
+    },
+    {
+     "what": "lifted edge",
+     "where": "ends of a band",
+     "how": "thin feathered edge 1 to 2 high, torn away in places"
+    }
+   ],
+   "uv": "1024 px/m trim strip, 4 m long before it repeats, placed with random start"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "block cracked asphalt",
+   "old asphalt",
+   "old deck concrete below the overlay",
+   "green algae and moss film",
+   "rusted crane rail steel"
+  ],
+  "labels and print": {
+   "absent": "no words belong to this floor; stripes and words on it are in painted-ground-markings and painted-stencil-signs"
+  },
+  "seams and panel gaps": [
+   "reflection-cracks",
+   "crane-rails"
+  ],
+  "vents and grilles": {
+   "absent": "drain grates are the plan road-drain of group 16"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens in the floor"
+  },
+  "feet and casters": [
+   "floor-sheet"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable lies in this floor"
+  },
+  "welds": {
+   "absent": "the rails are clipped and bolted, not welded"
+  },
+  "screens and lights": {
+   "absent": "no lamp or screen in the floor"
+  },
+  "back": [
+   "broken-edge"
+  ],
+  "underside": [
+   "broken-edge"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "all sheets, lot rims, drain dips, steps of the lost overlay, rails with clips and broken edge"
+  },
+  {
+   "triangles": 2100,
+   "keeps": "steps and bolts become height map, rails are plain boxes"
+  },
+  {
+   "triangles": 780,
+   "keeps": "sheets with lot slopes only, one crack map"
+  },
+  {
+   "triangles": 300,
+   "keeps": "the original outline and heights, one flat color map with moss"
+  }
+ ],
+ "steps": [
+  "Import sheets T11, T12, T13, T32, T34 and T35 as a height guide, snap a new edge loop to every old edge vertex and lock those vertices.",
+  "Build the floor as large flat polygons, cut in lot rims, drain dips and the truck lane, and check with a ray grid of 0.5 m that no point is more than 10 from the old floor.",
+  "Lay a 6.1 m bay grid turned with the quay edge and draw the reflection cracks on a mask at 512 px/m, leaving out one line in five.",
+  "Mix the three asphalt scans with stochastic tiling and drive block cracks, fine cracks and wheel paths from the vertex color and a slow noise mask.",
+  "Trace the green and brown fields of the original top view into the damp mask at 64 px/m and add silt fans at each road-drain position.",
+  "Model the lost overlay steps, the crane rails with splice bars, clips and bolts, and the broken edge with slab, bars and loose stones.",
+  "Place the decals of cracks-potholes-and-patches, ground-stains and litter-patches 1 to 2 above the floor and check that none floats at a lot rim.",
+  "Make the three lower levels, keep the locked edges in all of them, and compare all four from the cranes and from eye height."
+ ],
+ "proof": [
+  "Ray grid of 0.5 m over all six sheets: largest height difference to the old floor is 10 or less.",
+  "Edge vertices of all neighbors match to 1 or less in all four levels.",
+  "Picture from above at the same camera as t_h1: green and brown fields lie in the same places.",
+  "Eye height pictures at the three places of e_h2, e_h3 and e_l1 show no repeated crack shape within 20 m.",
+  "Drains, manholes, parking blocks and containers stand without gap or cut.",
+  "Side picture of the broken edge shows asphalt, slab and bars."
+ ],
+ "reuse": [
+  "road drains: 16-fences-gates-and-street/road-drain",
+  "manhole covers: 16-fences-gates-and-street/manhole-cover",
+  "rubble at the inlet: 28-cliffs-rocks-and-plants/dock-rubble-pile"
+ ],
+ "decisions": [
+  {
+   "question": "Is the floor concrete or asphalt?",
+   "chosen": "asphalt overlay on an old concrete deck",
+   "why": "the original texture is asphalt grain with a warm tint and cracks; broken edges show concrete"
+  },
+  {
+   "question": "How are the cracks made?",
+   "chosen": "height map with parallax, geometry only at steps of 25 or more",
+   "why": "a crack of 5 to 20 deep reads well from eye height without triangles"
+  },
+  {
+   "question": "What are the four rust bars on the west pier?",
+   "chosen": "crane rails in two pairs",
+   "why": "they are 8.05 m apart, run along both pier edges and the legs of the big dock crane stand over them"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g29-as-gatorwheel": {
+   "object": "asphalt road",
+   "source": "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (page 10)",
+   "license": "unstated, reference use only"
+  },
+  "g29-as-water": {
+   "object": "asphalt road",
+   "source": "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (page 31)",
+   "license": "unstated, reference use only"
+  },
+  "g29-ro-lane": {
+   "object": "asphalt road",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-05-14_07_39_00_View_north_along_Pennsylvania_State_Route_281_(Oden_Street)_at_Pennsylvania_State_Route_523_(Oden_Street)_in_Confluence,_Somerset_County,_Pennsylvania.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-ro-strips": {
+   "object": "asphalt road",
+   "source": "https://commons.wikimedia.org/wiki/File:169th_St_81st_Av_td_(2019-07-11)_05.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-as-patchlong": {
+   "object": "asphalt road",
+   "source": "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (page 25)",
+   "license": "unstated, reference use only"
+  },
+  "g29-as-edgecrack": {
+   "object": "asphalt road",
+   "source": "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (page 15)",
+   "license": "unstated, reference use only"
+  },
+  "g29-as-drop": {
+   "object": "asphalt road",
+   "source": "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (page 40)",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-seacap": {
+   "object": "harbour apron",
+   "source": "https://commons.wikimedia.org/wiki/File:FL_St_Augustine_seawall01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-as-block": {
+   "object": "asphalt road",
+   "source": "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (page 13)",
+   "license": "unstated, reference use only"
+  },
+  "g29-as-gator": {
+   "object": "asphalt road",
+   "source": "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (page 9)",
+   "license": "unstated, reference use only"
+  },
+  "g29-cr-lift": {
+   "object": "cracks potholes and patches",
+   "source": "https://commons.wikimedia.org/wiki/File:2023-07-21_15_47_29_Buckled_pavement_due_to_water_damage_from_flash_flooding_at_the_southwest_end_of_Duffield_Drive_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-as-long": {
+   "object": "asphalt road",
+   "source": "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (page 17)",
+   "license": "unstated, reference use only"
+  },
+  "g29-as-longwide": {
+   "object": "asphalt road",
+   "source": "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (page 17)",
+   "license": "unstated, reference use only"
+  },
+  "g29-cr-under": {
+   "object": "cracks potholes and patches",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-07-09_17_19_05_Erosion_damage_at_a_storm_drain_along_Hemlock_Lane_at_Montague_Avenue_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-cr-lostlayer": {
+   "object": "cracks potholes and patches",
+   "source": "https://commons.wikimedia.org/wiki/File:2014-08-29_15_29_36_Patch_of_concrete_showing_through_the_asphalt_overlay_on_Lower_Ferry_Road_(Mercer_County_Route_643)_at_Stuyvesant_Avenue_in_Ewing,_New_Jersey.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-agg": {
+   "object": "harbour apron",
+   "source": "https://commons.wikimedia.org/wiki/File:Concrete_agrigate_path_detail,_Wanstead_%26_Snaresbrook_CC,_London_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-as-ravel": {
+   "object": "asphalt road",
+   "source": "https://infopave.fhwa.dot.gov/InfoPave_Repository/Reports/C20/C20_30/05001.pdf (page 39)",
+   "license": "unstated, reference use only"
+  },
+  "g29-st-puddle2": {
+   "object": "ground stains",
+   "source": "https://commons.wikimedia.org/wiki/File:20260723_a_puddle.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-st-wetedge": {
+   "object": "ground stains",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B4%D0%B0_%D0%BD%D0%B0%D0%B1%D0%B5%D0%B3%D0%B0%D0%B5%D1%82_%D0%BD%D0%B0_%D1%81%D1%83%D1%85%D1%83%D1%8E_%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%B0%D1%81%D1%84%D0%B0%D0%BB%D1%8C%D1%82%D0%B0.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g29-st-puddle": {
+   "object": "ground stains",
+   "source": "https://commons.wikimedia.org/wiki/File:2005-06-06_Puddles_in_Chapel_Hill_parking_lot.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-cu-edge": {
+   "object": "asphalt road",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-08-14_19_05_03_A_freshly-edged_concrete_curb_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-wg-rows": {
+   "object": "warden garden ground",
+   "source": "https://commons.wikimedia.org/wiki/File:Koleje_do_vinohradsk%C3%A9_vozovny.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-ro-inlet": {
+   "object": "asphalt road",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-07-09_17_18_40_Erosion_damage_at_a_storm_drain_along_Hemlock_Lane_at_Montague_Avenue_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-cr-edge": {
+   "object": "cracks potholes and patches",
+   "source": "https://commons.wikimedia.org/wiki/File:Damage_from_Hurricane_Irene_flooding_to_Butternut_Drive,_New_Windsor,_NY.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-cr-ring": {
+   "object": "cracks potholes and patches",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-06-10_11_05_56_A_sink_hole_developing_along_Lochatong_Road_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

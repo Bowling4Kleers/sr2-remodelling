@@ -1,0 +1,498 @@
+{
+ "object": "Switch",
+ "slug": "switch",
+ "file": "PrisonNext/Review/Ward/game/Infirmary_LOD0.glb, node \"Switch\"",
+ "simple": true,
+ "original": {
+  "size_mm": [
+   123,
+   32,
+   218
+  ],
+  "features": [
+   "Upright plate with a wide sloped bevel all round, grey taupe (RGB about 150 135 128).",
+   "One up-pointing toggle in a narrow slot in the exact middle.",
+   "Two small screws above and below the toggle."
+  ],
+  "places": [
+   "Two on the ward walls, 1.14 to 1.36 m above the floor."
+  ]
+ },
+ "current": {
+  "faults": [
+   "Slot cut larger than the toggle with a brown gap.",
+   "Toggle crooked and without neck.",
+   "No screw slots, no finger dirt."
+  ],
+  "keep": "Both positions."
+ },
+ "counterpart": {
+  "variant": "Leviton 1221-2 commercial toggle switch, 20 A, with Leviton 86101 oversized one-gang plate 5.25 x 3.5 in",
+  "why": "Plain US toggle with two screws and beveled plate as in the original. The oversized plate is the largest standard one, the nearest to the big original.",
+  "sources": [
+   "https://www.leviton.com/en/products/88101 (oversized plate 5.25 in x 3.5 in)",
+   "https://gtsanders.com/Product/86101 (toggle cutout 0.942 x 0.406 in)",
+   "https://commons.wikimedia.org/wiki/Category:Light_switches_in_the_United_States",
+   "https://web.archive.org/web/19980526110722/http://www.leviton.com:80/images/prodinfo/switches/12212.gif"
+  ],
+  "period": {
+   "introduced": "by 1998",
+   "source": "Leviton drawing of Cat. No. 1221-2 stored 26 May 1998: https://web.archive.org/web/19980526110722/http://www.leviton.com:80/images/prodinfo/switches/12212.gif",
+   "note": "On sale in 1998 at the latest. The oversized plate 86101 has no dated page of its own; it is a plain one-gang toggle plate, a form far older than the switch."
+  },
+  "plate_period": {
+   "introduced": "generic",
+   "source": "plain form, see the note",
+   "note": "Flat one-gang toggle plate with two screws and a beveled edge; no feature that belongs to a certain year."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Plate width and height",
+   "mm": [
+    88.9,
+    133.4
+   ],
+   "from": "Leviton 86101/88101 data"
+  },
+  {
+   "what": "Plate thickness at rim",
+   "mm": 5.6,
+   "from": "standard thermoset plate rise 0.22 in"
+  },
+  {
+   "what": "Bevel width",
+   "mm": 8,
+   "from": "g3-switch-aged and g3-switch-back; estimate"
+  },
+  {
+   "what": "Toggle slot",
+   "mm": [
+    10.3,
+    23.9
+   ],
+   "from": "0.406 x 0.942 in, gtsanders listing"
+  },
+  {
+   "what": "Screw spacing",
+   "mm": 60.3,
+   "from": "NEMA WD 6 toggle plate 2.375 in"
+  },
+  {
+   "what": "Toggle stands out from the plate",
+   "mm": 15,
+   "from": "g3-switch-plate against the finger; estimate"
+  },
+  {
+   "what": "Original plate",
+   "mm": [
+    123,
+    218
+   ],
+   "from": "mesh 1213 measured"
+  },
+  {
+   "what": "Center height above floor",
+   "mm": 1250,
+   "from": "middle of the original placement"
+  }
+ ],
+ "views": {
+  "front": [
+   "g3-switch-aged",
+   "g3-switch-hospital"
+  ],
+  "side": [
+   "g3-switch-plate"
+  ],
+  "back": [
+   "g3-switch-body"
+  ],
+  "top": [
+   "g3-switch-back"
+  ],
+  "underside": [
+   "g3-switch-plate"
+  ]
+ },
+ "parts": [
+  {
+   "id": "plate",
+   "shape": "Thermoset plate 88.9 x 133.4 mm: flat field, 8 mm bevel falling 4 mm to a 1.6 mm rim, corner radius 3 mm. Hollow behind with a 2.2 mm wall, open at the back.",
+   "size_mm": [
+    88.9,
+    5.6,
+    133.4
+   ],
+   "joins": "Two screws pull it to the switch yoke; 0.3 to 1 mm uneven gap to the wall",
+   "photos": [
+    "g3-switch-aged",
+    "g3-switch-back"
+   ],
+   "material": "Aged plastic",
+   "details": [
+    "Slot edge rounded 0.4 mm",
+    "Tilted 0.7 degrees on one of the two copies",
+    "Hairline crack 14 mm from the lower screw to the rim"
+   ]
+  },
+  {
+   "id": "toggle",
+   "shape": "Tapered lever 9.2 mm wide and 20 mm long, 8 mm deep at the root and 6 at the tip, ends rounded 1.5 mm. Neck widens into a collar inside the slot. Points up, 25 degrees from the wall normal.",
+   "size_mm": [
+    9.2,
+    20,
+    8
+   ],
+   "joins": "Turns on the switch body; 0.5 mm gap to the slot sides",
+   "photos": [
+    "g3-switch-aged",
+    "g3-switch-plate"
+   ],
+   "material": "Aged plastic",
+   "details": [
+    "ON molded 2.6 mm high under the lever, OFF above",
+    "Worn shiny tip"
+   ]
+  },
+  {
+   "id": "collar",
+   "shape": "Rectangular collar of the switch body 9.4 x 23 mm that fills the slot 1.2 mm behind the plate face, with a dark slit around it.",
+   "size_mm": [
+    9.4,
+    3,
+    23
+   ],
+   "joins": "Molded on the switch body behind the plate",
+   "photos": [
+    "g3-switch-aged"
+   ],
+   "material": "Aged plastic",
+   "details": [
+    "Black slit 0.45 mm all round",
+    "Brown dirt packed in the lower end"
+   ]
+  },
+  {
+   "id": "body-and-yoke",
+   "shape": "Switch body 32 x 65 x 28 mm with steel yoke strap 107 mm long and two side terminal screws, inside a steel wall box. Only the first 6 mm behind the slot can be seen, the rest is built plain.",
+   "size_mm": [
+    42,
+    34,
+    107
+   ],
+   "joins": "Yoke screwed to the wall box with two 6-32 screws",
+   "photos": [
+    "g3-switch-body"
+   ],
+   "material": "Yoke steel",
+   "details": [
+    "Plaster ears at each end",
+    "Two cables enter the box from above"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plate-screw",
+   "type": "6-32 x 1/2 oval head",
+   "head": "oval 7 mm",
+   "drive": "slotted",
+   "finish": "painted to match, paint broken in the slot",
+   "size_mm": [
+    7,
+    2,
+    12.7
+   ],
+   "count": 2,
+   "where": "30.15 mm above and below the center",
+   "photos": [
+    "g3-switch-aged",
+    "g3-switch-plate"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "toggle",
+   "travel": "50 degrees from up to down with a snap",
+   "gap_mm": "0.5 to the slot sides, 1.1 at the ends"
+  }
+ ],
+ "marks": [
+  {
+   "id": "on",
+   "source": "molded word on the toggle neck, g3-switch-aged",
+   "size_mm": [
+    5,
+    2.6
+   ],
+   "place": "neck face visible when up",
+   "sits": "molded, raised 0.15 mm",
+   "text": "ON",
+   "only_here": false
+  },
+  {
+   "id": "off",
+   "source": "molded word on the toggle neck, g3-switch-aged",
+   "size_mm": [
+    7,
+    2.6
+   ],
+   "place": "opposite neck face",
+   "sits": "molded, raised 0.15 mm",
+   "text": "OFF",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Aged plastic",
+   "scan": [
+    "Plastic010",
+    "Plastic018B",
+    "Fingerprints004"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    206,
+    199,
+    184
+   ],
+   "roughness": [
+    0.32,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "finger dirt",
+     "where": "30 mm round the slot, mostly below",
+     "how": "brown grey cloud 25 percent with print edges"
+    },
+    {
+     "what": "dirt line",
+     "where": "slot edge and collar",
+     "how": "dark brown 0.4 mm"
+    },
+    {
+     "what": "yellowing",
+     "where": "upper bevel",
+     "how": "6 percent warmer"
+    },
+    {
+     "what": "scratches",
+     "where": "near both screws",
+     "how": "slipped screwdriver marks 6 to 10 mm"
+    }
+   ],
+   "uv": "1024 sheet, 6 px per mm, plate flat, toggle unwrapped beside it"
+  },
+  {
+   "name": "Yoke steel",
+   "scan": [
+    "Metal049B",
+    "Rust004"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    150,
+    150,
+    144
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "plaster dust",
+     "where": "ears",
+     "how": "white film"
+    },
+    {
+     "what": "rust",
+     "where": "strap edges",
+     "how": "fine brown line"
+    },
+    {
+     "what": "paint drops",
+     "where": "yoke top",
+     "how": "wall paint spots 2 mm"
+    }
+   ],
+   "uv": "256 sheet, 3 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Aged plastic"
+  ],
+  "labels and print": [
+   "toggle",
+   "collar"
+  ],
+  "seams and panel gaps": [
+   "plate",
+   "collar"
+  ],
+  "vents and grilles": {
+   "absent": "sealed switch without vents"
+  },
+  "hinges and latches": [
+   "toggle"
+  ],
+  "feet and casters": {
+   "absent": "mounted on the wall"
+  },
+  "cables and strain relief": {
+   "absent": "cables run hidden in the wall"
+  },
+  "welds": {
+   "absent": "nothing welded"
+  },
+  "screens and lights": {
+   "absent": "plain switch without pilot lamp"
+  },
+  "back": [
+   "body-and-yoke",
+   "plate"
+  ],
+  "underside": [
+   "plate"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 900,
+   "keeps": "bevelled plate, slot with collar, tapered toggle, two slotted screws"
+  },
+  {
+   "triangles": 340,
+   "keeps": "plate, slot, toggle, flat screws"
+  },
+  {
+   "triangles": 120,
+   "keeps": "plate and toggle"
+  },
+  {
+   "triangles": 44,
+   "keeps": "plate box and toggle block"
+  }
+ ],
+ "steps": [
+  "Build the plate from the listed sizes with an 8 mm bevel and shell it 2.2 mm from behind.",
+  "Cut the 10.3 x 23.9 mm slot and two countersunk holes 60.3 mm apart.",
+  "Model collar, neck and lever as one switch part; rotate the lever 25 degrees up and check the 0.5 mm side gap.",
+  "Add oval screws with 1 mm slots turned to 20 and 75 degrees.",
+  "Mount at 1250 mm center height, one copy tilted 0.7 degrees, with an uneven wall gap.",
+  "Paint base color, dirt cloud, slot line, yellowing and screwdriver marks; use a different dirt mask on each copy.",
+  "Bake the simpler versions and check at 2 m."
+ ],
+ "proof": [
+  "Same view as Switch.png",
+  "Slot and toggle at 60 mm width: even gap, dirt line, ON readable",
+  "Low side view: bevel, wall gap and lever angle",
+  "Both copies on their walls",
+  "Open back of the plate with body and yoke"
+ ],
+ "decisions": [
+  {
+   "question": "Original plate is 218 mm high, no real one is",
+   "chosen": "Use the largest real one, 133 mm, centered at the same point",
+   "why": "At 218 mm a hand would look like a child hand next to it."
+  },
+  {
+   "question": "Which plate color?",
+   "chosen": "Light aged almond",
+   "why": "The user asked for a lighter switch that can be used for most other light switches; almond is the photographed color of such plates and fits every room."
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "reuse": [],
+ "open": [],
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "size",
+   "original": "Plate 218 high, bigger than a hand",
+   "real": "The largest sold plate is 133 high",
+   "photos": [
+    "g3-switch-aged",
+    "g3-switch-plate"
+   ],
+   "build": "Real oversized plate of 89 by 133 at the same middle point"
+  },
+  {
+   "feature": "toggle",
+   "original": "A crooked square peg",
+   "real": "A tapered lever with rounded ends in a collar",
+   "photos": [
+    "g3-switch-aged",
+    "g3-switch-plate"
+   ],
+   "build": "Tapered lever with rounded ends sitting in its collar, clear of the slot by 0.5"
+  },
+  {
+   "feature": "screws",
+   "original": "Two dark dots",
+   "real": "Oval slotted screws in dished holes",
+   "photos": [
+    "g3-switch-aged",
+    "g3-switch-back"
+   ],
+   "build": "Two oval head screws with a real slot"
+  },
+  {
+   "feature": "plate edge",
+   "original": "A straight slope with sharp lines",
+   "real": "Moulded plate with a soft bevel and rounded corners",
+   "photos": [
+    "g3-switch-aged",
+    "g3-switch-back"
+   ],
+   "build": "Soft bevel with 3 radius corners"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a light, plain plate without any sticker, so it can hang in every room",
+   "kept": "No sticker or tape at all; a light aged almond plate with a faint darker hand mark round the toggle only"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary walls",
+   "prison cell block and halls, 70 switches of the prison mesh",
+   "220 plates of the same kind in 32 parts of the game"
+  ]
+ },
+ "photo_sources": {
+  "g3-switch-aged": {
+   "object": "switch",
+   "source": "https://commons.wikimedia.org/wiki/File:Kombination_Lichtschalter_Steckdose_USA.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-switch-hospital": {
+   "object": "switch",
+   "source": "https://commons.wikimedia.org/wiki/File:University_Medical_Center_New_Orleans_interior_Feb_2020_12.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-switch-plate": {
+   "object": "switch",
+   "source": "https://commons.wikimedia.org/wiki/File:2017-10-05_07_39_50_Light_switch_in_the_%22on%22_position_within_the_upper_air_shelter_at_the_National_Weather_Service%27s_Baltimore-Washington_Weather_Forecast_Office_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-switch-body": {
+   "object": "switch",
+   "source": "https://commons.wikimedia.org/wiki/File:US_electrical_switches_and_breaker_panel.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-switch-back": {
+   "object": "switch",
+   "source": "https://www.kyleswitchplates.com/oversized-toggle-decora-toggle-wall-switch-plates/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

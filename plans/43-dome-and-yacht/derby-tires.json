@@ -1,0 +1,455 @@
+{
+ "object": "Loose worn car tire of the arena, lying, leaning and stacked",
+ "slug": "derby-tires",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   835,
+   246,
+   823
+  ],
+  "features": [
+   "one tire without a rim, 835 across and 246 thick with an open middle",
+   "tilted copies are the same tire",
+   "two brand names run round the side wall in worn pale letters: Smokin' Wheels and Kenny Thompson's",
+   "tread almost gone and side wall dusty",
+   "texture times tint 31,30,32 and with layers 34,34,35"
+  ],
+  "places": [
+   "sr2_intarmisdome01 D133 and its copies, 110 in both arena areas: stacks and walls of tires round the track and loose ones on the dirt"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Used belted radial light truck tire with raised side wall letters and worn five rib tread, no rim",
+  "why": "width to diameter ratio, round shoulders, raised letters and rib tread are those of a used light truck tire; the original size is a little over the common 31 inch",
+  "sources": [
+   "https://patents.google.com/patent/US4687037A/en - pneumatic vehicle tire, 1987 (cross section and tread figure seen)",
+   "https://patents.google.com/patent/US3548910A/en - tire with plies, 1970 (cut away figure seen)",
+   "https://calrecycle.ca.gov/tires/enforcement/wasteorused - photos of used and waste tires"
+  ],
+  "period": {
+   "introduced": "before 1988",
+   "source": "https://patents.google.com/patent/US4687037A/en - pneumatic vehicle tire, 1987 (cross section and tread figure seen)",
+   "note": "belted radial with this build is shown in the 1987 patent figure"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Outer size (835 x 246 x 823)",
+   "mm": [
+    835,
+    246,
+    823
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Bead opening",
+   "mm": 420,
+   "from": "read from the top view of the original"
+  },
+  {
+   "what": "Tread width",
+   "mm": 200,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Side wall bulge over tread",
+   "mm": 12,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Tread left",
+   "mm": 2.5,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Rubber at the bead",
+   "mm": 18,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Rubber at the side wall",
+   "mm": 9,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Letter height",
+   "mm": 38,
+   "from": "read from the original texture"
+  },
+  {
+   "what": "Letter relief",
+   "mm": 1.2,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g43-ty-usedstack",
+   "g43-ty-stacks"
+  ],
+  "back": [
+   "g43-ty-pile"
+  ],
+  "side": [
+   "g43-ty-barrel",
+   "g43-ty-stacks"
+  ],
+  "top": [
+   "g43-ty-pile",
+   "g43-ty-usedstack"
+  ],
+  "underside": [
+   "g43-ty-pile",
+   "g43-ty-cut70"
+  ]
+ },
+ "parts": [
+  {
+   "id": "tread",
+   "shape": "Truly round belt, crown nearly flat, five ribs with four grooves 9 wide and only 2.5 deep, narrow sipes, worn flat bars across the grooves",
+   "size_mm": [
+    835,
+    200,
+    823
+   ],
+   "joins": "one casting with the side walls over the shoulders",
+   "photos": [
+    "g43-ty-worn",
+    "g43-ty-tread77",
+    "g43-ty-barrel"
+   ],
+   "material": "Worn tread rubber",
+   "details": [
+    "one shoulder worn smooth to the cord on some copies",
+    "stones in the grooves",
+    "flat spot 150 long from locked wheels"
+   ]
+  },
+  {
+   "id": "side-walls",
+   "shape": "Two bulging side walls with a raised scuff rib, fine moulded rings near the bead and the lettered field in the middle",
+   "size_mm": [
+    835,
+    246,
+    835
+   ],
+   "joins": "run from shoulder to bead, equal inside and out",
+   "photos": [
+    "g43-ty-usedstack",
+    "g43-ty-sect"
+   ],
+   "material": "Side wall rubber",
+   "details": [
+    "raised letters worn on the scuff side",
+    "short vent stubs",
+    "age cracks along the ring lines"
+   ]
+  },
+  {
+   "id": "beads",
+   "shape": "Thick rounded inner edges with a flat seat 20 wide, steel wires inside; torn at one place on every fifth copy with bright wire ends",
+   "size_mm": [
+    460,
+    20,
+    460
+   ],
+   "joins": "end of each side wall, set 175 apart",
+   "photos": [
+    "g43-ty-cut70",
+    "g43-ty-sect",
+    "g43-ty-pile"
+   ],
+   "material": "Side wall rubber",
+   "details": [
+    "lever cuts",
+    "rust from the rim on the seat"
+   ]
+  },
+  {
+   "id": "inner-liner",
+   "shape": "Smooth dark hollow inside from bead to bead with faint cross ribs of the curing bag; real depth, never a black disc",
+   "size_mm": [
+    800,
+    170,
+    800
+   ],
+   "joins": "inside skin of the same casting",
+   "photos": [
+    "g43-ty-pile",
+    "g43-ty-cut70"
+   ],
+   "material": "Inner rubber",
+   "details": [
+    "water line and dry clay in the lower half",
+    "a patch 60 wide on some"
+   ]
+  },
+  {
+   "id": "squashed-version",
+   "shape": "Second shape for the lowest tires of a stack: side walls pressed 25 together, bead opening slightly oval",
+   "size_mm": [
+    848,
+    221,
+    826
+   ],
+   "joins": "carries the tires above without gap",
+   "photos": [
+    "g43-ty-stacks",
+    "g43-ty-usedstack"
+   ],
+   "material": "Side wall rubber",
+   "details": [
+    "clean pressed ring where the tire above sat"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "name-a",
+   "text": "Smokin' Wheels",
+   "symbol": "none",
+   "source": "original decal texture tireTrsh_dc",
+   "size_mm": [
+    330,
+    38
+   ],
+   "place": "upper arc of the outer side wall",
+   "sits": "moulded letters 1.2 high, pale only on worn tops",
+   "brand": "Smokin' Wheels",
+   "brand_file": "",
+   "brand_texture": "tireTrsh_dc"
+  },
+  {
+   "id": "name-b",
+   "text": "Kenny Thompson's",
+   "symbol": "none",
+   "source": "original decal texture tireTrsh_dc",
+   "size_mm": [
+    330,
+    38
+   ],
+   "place": "lower arc of the outer side wall",
+   "sits": "moulded letters 1.2 high, pale only on worn tops",
+   "brand": "Kenny Thompson's",
+   "brand_file": "",
+   "brand_texture": "tireTrsh_dc"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Worn tread rubber",
+   "scan": [
+    "Rubber004",
+    "Smear005",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.149,
+    0.145,
+    0.145
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "scrub marks",
+     "where": "ribs",
+     "how": "fine cross grain torn by sliding"
+    },
+    {
+     "what": "clay",
+     "where": "grooves",
+     "how": "brown dry fill 92,74,54"
+    },
+    {
+     "what": "cords",
+     "where": "one shoulder",
+     "how": "pale thread ends and steel glints"
+    }
+   ],
+   "uv": "tread strip unrolled 2048 by 256, four turns so ribs never line up between copies"
+  },
+  {
+   "name": "Side wall rubber",
+   "scan": [
+    "Rubber004",
+    "Fingerprints008",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.129,
+    0.129,
+    0.133
+   ],
+   "roughness": [
+    0.5,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey bloom",
+     "where": "whole face",
+     "how": "dusty grey-brown film"
+    },
+    {
+     "what": "age cracks",
+     "where": "ring lines and letters",
+     "how": "fine open net"
+    },
+    {
+     "what": "curb scuffs",
+     "where": "scuff rib",
+     "how": "rough pale arcs"
+    },
+    {
+     "what": "worn letters",
+     "where": "lettered field",
+     "how": "pale rubber only on the tops of the letters"
+    }
+   ],
+   "uv": "side wall as a ring sheet 2048, letters in height and colour"
+  },
+  {
+   "name": "Inner rubber",
+   "scan": [
+    "Rubber004",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.098,
+    0.094,
+    0.094
+   ],
+   "roughness": [
+    0.55,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "mud line",
+     "where": "lower half",
+     "how": "flat dry brown edge"
+    },
+    {
+     "what": "dust",
+     "where": "upper",
+     "how": "grey"
+    },
+    {
+     "what": "rust stain",
+     "where": "near the bead",
+     "how": "orange brown"
+    }
+   ],
+   "uv": "laid flat on a strip 1024 by 256 pixels"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Worn tread rubber",
+   "Side wall rubber",
+   "Inner rubber"
+  ],
+  "labels and print": [
+   "side-walls"
+  ],
+  "seams and panel gaps": [
+   "tread",
+   "side-walls"
+  ],
+  "vents and grilles": {
+   "absent": "small moulding stubs only, no opening"
+  },
+  "hinges and latches": {
+   "absent": "one solid casting"
+  },
+  "feet and casters": {
+   "absent": "lies directly on the ground or on the next tire"
+  },
+  "cables and strain relief": {
+   "absent": "no electricity"
+  },
+  "welds": {
+   "absent": "vulcanised, not welded"
+  },
+  "screens and lights": {
+   "absent": "it carries no lamp"
+  },
+  "back": [
+   "side-walls"
+  ],
+  "underside": [
+   "side-walls",
+   "inner-liner"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2200,
+   "keeps": "36 sided, grooves cut, bead lips, hollow inside, letters in normal map"
+  },
+  {
+   "triangles": 850,
+   "keeps": "24 sided, grooves in the normal map"
+  },
+  {
+   "triangles": 260,
+   "keeps": "14 sided ring with inside"
+  },
+  {
+   "triangles": 64,
+   "keeps": "eight sided ring, inside dark"
+  }
+ ],
+ "steps": [
+  "Draw the cross section after the 1987 figure at 246 width and turn it round 36 sides.",
+  "Cut four shallow grooves and flatten one spot.",
+  "Model beads and inside skin so the middle is really open.",
+  "Lay both names on arcs in the lettered field, upright letters with foot toward the bead, and raise them 1.2.",
+  "Make the squashed version for the lower tires of stacks.",
+  "Paint bloom, cracks, clay and scuffs; three dirt versions.",
+  "Set every copy from the original places and settle it on the tire below."
+ ],
+ "proof": [
+  "Beside D133 from top and side.",
+  "Letters read correctly from left to right on the arc and are the same words as the original.",
+  "Look into the opening: inside skin, no flat disc.",
+  "Stack of four: touching without sinking through.",
+  "Average colour near 34,34,35."
+ ],
+ "reuse": [
+  "37-chop-shop tire-stacks: same rubber sheets and crack masks, different shape because those tires carry rims"
+ ],
+ "decisions": [
+  {
+   "question": "Names on the tire",
+   "chosen": "kept as in the original",
+   "why": "they are words of the game itself, not a real tire maker; the brand search for tires gives only ULTOR"
+  },
+  {
+   "question": "Date code on the tire",
+   "chosen": "a worn four digit code 1903 (week 19 of 2003)",
+   "why": "a used tire in 2008 is some years old; four digit codes are general knowledge, no page was opened"
+  }
+ ],
+ "open": [],
+ "photo_sources": {}
+}

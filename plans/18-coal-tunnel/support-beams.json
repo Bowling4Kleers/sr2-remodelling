@@ -1,0 +1,687 @@
+{
+ "object": "Steel support beams and braced columns of the coal building",
+ "slug": "support-beams",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   4802,
+   392,
+   15896
+  ],
+  "features": [
+   "wide I-beams 501 by 561 with pale grey flanges and rusty red webs",
+   "box blocks at each beam crossing",
+   "stub columns of the same section standing on the beams",
+   "tall pair of brown square columns with four X-braces and round middle hubs",
+   "paired slanted struts at top and bottom of the columns",
+   "two grey round hoppers with square tops standing in one beam corner"
+  ],
+  "places": [
+   "beam groups 151_cr 13, 32 and 61 in the coal room ceiling",
+   "braced column pairs 151 894 and 895",
+   "ceiling beam mesh 151 925 is a tunnel section and is planned in tunnel-walls-and-rock"
+  ],
+  "frame": "each group keeps the origin of its original mesh, z up"
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, beams are eight flat sides",
+   "rivets and plates are painted"
+  ],
+  "keep": [
+   "lengths, section size, white flanges with red webs, brown columns, X-braces"
+  ]
+ },
+ "counterpart": {
+  "variant": "Riveted built-up H columns and rolled I-beams of a 1920s American industrial building",
+  "why": "The photographed old beams and truss joints show rivet rows, corner plates and flaking paint; the game columns show the same brown riveted look. Thickness of the game flanges is far above real ones, so the outside size is kept and the lips are drawn as built-up plates.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Hubbr%C3%BCcke_(Magdeburg).Ostteil.Tragwerk.Detail.1.ajb.jpg (riveted joint plate and beam)",
+   "https://commons.wikimedia.org/wiki/File:Rostiger_Stahltraeger.jpg (old riveted beam web)",
+   "https://commons.wikimedia.org/wiki/File:Dersum_-_Mittelweg_-_H%C3%B6chstspannungsleitung_D%C3%B6rpen-West%E2%80%93Wesel_(construction)_15_ies.jpg (middle plate of an X-brace)",
+   "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_3.jpg (beam ends)",
+   "https://commons.wikimedia.org/wiki/File:Muengstener-Bruecke-Stahl-08158.jpg (crossing lattice bars)"
+  ],
+  "year": "about 1925 (chosen)",
+  "period": {
+   "introduced": "generic",
+   "source": "https://commons.wikimedia.org/wiki/File:Rostiger_Stahltraeger.jpg (old riveted beam in use)",
+   "note": "rolled beams, plates and rivets have kept their form since the late 1800s; bolted repair joints use plain hex bolts"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "I-beam outside",
+   "mm": [
+    501,
+    561
+   ],
+   "from": "original mesh cross section"
+  },
+  {
+   "what": "flange lip height",
+   "mm": 93,
+   "from": "original mesh; built as plate 25 plus angle legs 68 high at the edge"
+  },
+  {
+   "what": "web width in the game",
+   "mm": 167,
+   "from": "original mesh; remake uses two angles and a 16 plate inside it"
+  },
+  {
+   "what": "stub column length",
+   "mm": 3433,
+   "from": "original mesh"
+  },
+  {
+   "what": "box block",
+   "mm": [
+    589,
+    707,
+    564
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "longest beam group",
+   "mm": [
+    693,
+    14693,
+    3995
+   ],
+   "from": "original mesh cr 13"
+  },
+  {
+   "what": "corner group",
+   "mm": [
+    7405,
+    7536,
+    4018
+   ],
+   "from": "original mesh cr 61"
+  },
+  {
+   "what": "braced column",
+   "mm": [
+    392,
+    392,
+    14320
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "X-brace bar",
+   "mm": [
+    2742,
+    154,
+    117
+   ],
+   "from": "original mesh along the bar"
+  },
+  {
+   "what": "X hub",
+   "mm": [
+    471,
+    317,
+    209
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "slanted strut",
+   "mm": [
+    4589,
+    363,
+    282
+   ],
+   "from": "original mesh along the strut"
+  },
+  {
+   "what": "hopper",
+   "mm": [
+    1072,
+    1072,
+    2242
+   ],
+   "from": "original mesh cr 61, two pieces"
+  },
+  {
+   "what": "rivet head",
+   "mm": [
+    35,
+    14
+   ],
+   "from": "estimate for 3/4 in rivets, 1.75 times the shank"
+  }
+ ],
+ "views": {
+  "front": [
+   "g18-sb-gusset",
+   "g18-sb-rivetweb"
+  ],
+  "back": [
+   "g18-sb-lattice",
+   "g18-sb-xplate"
+  ],
+  "side": [
+   "g18-sb-webs",
+   "g18-sb-ends"
+  ],
+  "top": [
+   "g18-sb-ends",
+   "ward-beam0"
+  ],
+  "underside": [
+   "g18-sb-cut",
+   "g18-sb-lattice"
+  ]
+ },
+ "parts": [
+  {
+   "id": "beam",
+   "shape": "Built-up I-beam 561 high and 501 wide: web plate 16, four angles 150 by 100 by 16 and cover plates 25 on both flanges, ends cut square.",
+   "size_mm": [
+    501,
+    561,
+    3000
+   ],
+   "joins": "rests in box blocks, sections up to 6 m joined by splice plates",
+   "photos": [
+    "g18-sb-rivetweb",
+    "g18-sb-ends",
+    "g18-sb-webs"
+   ],
+   "material": "White beam paint over rust",
+   "details": [
+    "rivet rows on flanges and web edges",
+    "flange lip wavy by 3",
+    "rust flakes on the lower lip"
+   ]
+  },
+  {
+   "id": "box-block",
+   "shape": "Box of plates 20 thick around each crossing with cut corners and a cap plate.",
+   "size_mm": [
+    589,
+    707,
+    564
+   ],
+   "joins": "riveted to beam flanges and stub column foot",
+   "photos": [
+    "g18-sb-gusset",
+    "g18-sb-base"
+   ],
+   "material": "White beam paint over rust",
+   "details": [
+    "12 rivets per face",
+    "drain hole 30 across",
+    "dust on the cap"
+   ],
+   "count": 9
+  },
+  {
+   "id": "stub-column",
+   "shape": "Same section as the beam, standing 3433 high with a base plate and four triangle ribs.",
+   "size_mm": [
+    501,
+    561,
+    3433
+   ],
+   "joins": "base plate bolted to the box block, head bolted to the ceiling plate",
+   "photos": [
+    "g18-sb-foot",
+    "g18-sb-base"
+   ],
+   "material": "White beam paint over rust",
+   "details": [
+    "ribs with cut inner corner",
+    "chipped edge at cart height"
+   ],
+   "count": 6
+  },
+  {
+   "id": "braced-column",
+   "shape": "Square column 392 from two channels with lacing plates, brown, 14.3 m high.",
+   "size_mm": [
+    392,
+    392,
+    14320
+   ],
+   "joins": "base plate 700 on a concrete foot",
+   "photos": [
+    "g18-sb-lattice",
+    "g18-sb-gusset"
+   ],
+   "material": "Brown column paint",
+   "details": [
+    "rivets at 120 along each edge",
+    "splice plate every 4.8 m",
+    "scrapes at 1 m height"
+   ],
+   "count": 2
+  },
+  {
+   "id": "x-brace",
+   "shape": "Two crossing pairs of angles 154 by 117 with a middle hub plate of 471 by 317 and packing pieces.",
+   "size_mm": [
+    2742,
+    154,
+    117
+   ],
+   "joins": "ends riveted to corner plates on both columns",
+   "photos": [
+    "g18-sb-xplate",
+    "g18-sb-lattice"
+   ],
+   "material": "Brown column paint",
+   "details": [
+    "hub plate with cut corners",
+    "two angles bent slightly",
+    "bird dirt on the hub"
+   ],
+   "count": 4
+  },
+  {
+   "id": "strut",
+   "shape": "Slanted twin struts 363 by 282 of two channels joined by small plates each 700.",
+   "size_mm": [
+    4589,
+    363,
+    282
+   ],
+   "joins": "foot plates bolted to wall and column",
+   "photos": [
+    "g18-sb-gusset",
+    "g18-tb-metro"
+   ],
+   "material": "Brown column paint",
+   "details": [
+    "bolted repair plate on one strut",
+    "rust run at the lower end"
+   ],
+   "count": 4
+  },
+  {
+   "id": "hopper",
+   "shape": "Round steel hopper 1000 across with a square open top 1072, three ring bands and a pipe 320 to the side.",
+   "size_mm": [
+    1072,
+    1072,
+    2242
+   ],
+   "joins": "stands on a ring foot between the beams, pipe from coal-pipes kit",
+   "photos": [
+    "g18-cp-tank",
+    "g18-cp-tankend"
+   ],
+   "material": "White beam paint over rust",
+   "details": [
+    "coal dust inside",
+    "dent in the square top",
+    "ring bands with rivets"
+   ],
+   "count": 2
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "beam-rivets",
+   "type": "round head rivet 3/4 in",
+   "head": "round, 35 across, 14 high",
+   "drive": "none",
+   "finish": "painted, rust ring",
+   "size_mm": [
+    35,
+    35,
+    14
+   ],
+   "count": 1900,
+   "where": "rows at 110 pitch along flanges, webs, blocks and columns; count estimated from edge lengths of all pieces",
+   "photos": [
+    "g18-sb-rivetweb",
+    "g18-sb-gusset",
+    "g18-rv-loose"
+   ]
+  },
+  {
+   "id": "base-bolts",
+   "type": "hex nut on 1 in anchor",
+   "head": "hex, 41 across flats, thread 25 out",
+   "drive": "hex",
+   "finish": "rust",
+   "size_mm": [
+    41,
+    41,
+    50
+   ],
+   "count": 40,
+   "where": "four at each column and stub base",
+   "photos": [
+    "g18-sb-foot"
+   ]
+  },
+  {
+   "id": "repair-bolts",
+   "type": "hex bolt 3/4 in",
+   "head": "hex, 29 across flats",
+   "drive": "hex",
+   "finish": "grey with rust",
+   "size_mm": [
+    29,
+    29,
+    12
+   ],
+   "count": 32,
+   "where": "16 each on two repair plates",
+   "photos": [
+    "ward-beam0",
+    "g18-cp-hexheads"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "mill-name",
+   "text": "ULTOR STEEL",
+   "source": "plain brand name in text; library lookups gave ULTOR as the fallback for steel",
+   "size_mm": [
+    320,
+    45
+   ],
+   "place": "web of each long beam, once",
+   "sits": "rolled letters raised 2 under paint"
+  },
+  {
+   "id": "beam-number",
+   "text": "B-14, B-15, B-16",
+   "source": "own choice, plain painted numbers",
+   "size_mm": [
+    180,
+    70
+   ],
+   "place": "beam ends near the blocks",
+   "sits": "white brush letters on the red web, faded"
+  }
+ ],
+ "materials": [
+  {
+   "name": "White beam paint over rust",
+   "scan": [
+    "PaintedMetal012",
+    "rusty_metal_04",
+    "Rust004",
+    "Rust002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.66,
+    0.64,
+    0.61
+   ],
+   "roughness": [
+    0.45,
+    0.88
+   ],
+   "wear": [
+    {
+     "what": "red rusty web",
+     "where": "whole web between the flanges",
+     "how": "dark red-brown coat as in the original"
+    },
+    {
+     "what": "peel",
+     "where": "flange edges and lower side",
+     "how": "flakes 10 to 120 with lifted rim"
+    },
+    {
+     "what": "coal dust",
+     "where": "upper flange faces",
+     "how": "black layer 1 to 3 thick"
+    },
+    {
+     "what": "drip marks",
+     "where": "below rivets and blocks",
+     "how": "brown lines"
+    }
+   ],
+   "uv": "1.2 px per mm along the beam from three strips: flange, web, edge; detail layer 4 px per mm",
+   "scan_use": "PaintedMetal012 on flanges, Rust004 on webs, blend by a mask per face"
+  },
+  {
+   "name": "Brown column paint",
+   "scan": [
+    "rusty_metal_sheet",
+    "Rust002",
+    "Rust003",
+    "PaintedMetal001"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.33,
+    0.18,
+    0.12
+   ],
+   "roughness": [
+    0.5,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "worn edges",
+     "where": "corners up to 2 m",
+     "how": "bare dull steel"
+    },
+    {
+     "what": "rust blisters",
+     "where": "around rivets",
+     "how": "raised rings"
+    },
+    {
+     "what": "soot",
+     "where": "upper third",
+     "how": "darker brown black"
+    },
+    {
+     "what": "chalking",
+     "where": "sun side",
+     "how": "paler dry film"
+    }
+   ],
+   "uv": "own strip of 2048 by 512 at 1.2 px per mm, turned per side",
+   "scan_use": "Rust002 for color, PaintedMetal001 for the paint breaks"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "White beam paint over rust",
+   "Brown column paint"
+  ],
+  "labels and print": [
+   "beam"
+  ],
+  "seams and panel gaps": [
+   "box-block",
+   "braced-column"
+  ],
+  "vents and grilles": {
+   "absent": "open steel frame"
+  },
+  "hinges and latches": {
+   "absent": "nothing moves"
+  },
+  "feet and casters": [
+   "stub-column",
+   "braced-column"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable; pipes belong to coal-pipes"
+  },
+  "welds": [
+   "x-brace",
+   "box-block"
+  ],
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "x-brace",
+   "strut"
+  ],
+  "underside": [
+   "beam",
+   "hopper"
+  ]
+ },
+ "kit_table": {
+  "pieces": {
+   "BM": "beam per metre",
+   "BL": "box block",
+   "SC": "stub column",
+   "CO": "braced column",
+   "XB": "X-brace",
+   "ST": "strut",
+   "HO": "hopper"
+  },
+  "originals": {
+   "151_cr 13": "two level BM lines, 2 SC, BL at the crossings",
+   "151_cr 32": "half of that layout",
+   "151_cr 61": "BM corner, 3 SC, 3 BL, 2 HO with pipe 320",
+   "151 894 895": "2 CO, 4 XB, 4 ST each"
+  }
+ },
+ "lods": [
+  {
+   "triangles": 5400,
+   "keeps": "per 3 m beam with angles, lips and rivets as low domes of 14 triangles; column pair 24000"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "section with lips, rivets in the map; column pair 6200"
+  },
+  {
+   "triangles": 260,
+   "keeps": "plain I section with 12 faces; column pair 1100"
+  },
+  {
+   "triangles": 60,
+   "keeps": "I section as three flats; column pair 220"
+  }
+ ],
+ "steps": [
+  "Copy axis and length of each beam and column from the original.",
+  "Build the beam section once with web, angles and cover plates, sweep it and cap the ends.",
+  "Build block, stub column, base plate and ribs.",
+  "Build the brown column with lacing, X-brace with hub, and strut; copy to the second placement.",
+  "Place rivets by rows with one linked mesh and drop them to the map below 25 px.",
+  "Add the two hoppers and join their pipe to the coal-pipes kit.",
+  "Texture flanges white and webs red by face groups, then edge wear, dust on top and drips.",
+  "Check that all beams meet blocks without a gap and build four levels."
+ ],
+ "proof": [
+  "Long beam group over q1",
+  "Block with stub column at 700",
+  "Web and flange edge at 300",
+  "X-brace hub at 400",
+  "Column foot",
+  "Hopper corner",
+  "From below"
+ ],
+ "reuse": [
+  "rivets and bolts of coal-pipes",
+  "concrete foot from tunnel-walls-and-rock"
+ ],
+ "decisions": [
+  {
+   "question": "Game flanges are 93 thick, real ones are not",
+   "chosen": "Outside size stays, lips made from cover plate and angle legs",
+   "why": "The outline and shadows stay the same and the edge looks like a real built-up beam."
+  },
+  {
+   "question": "Bolts or rivets?",
+   "chosen": "Rivets, with two bolted repair plates",
+   "why": "Brown painted rivet rows are visible in the original column picture."
+  },
+  {
+   "question": "Where does 151 925 go?",
+   "chosen": "To the tunnel kit",
+   "why": "Its mesh is a tunnel section although the name says ceiling beam."
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "open": [],
+ "photo_sources": {
+  "g18-sb-rivetweb": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:Rostiger_Stahltraeger.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-lattice": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:Muengstener-Bruecke-Stahl-08158.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-xplate": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:Dersum_-_Mittelweg_-_H%C3%B6chstspannungsleitung_D%C3%B6rpen-West%E2%80%93Wesel_(construction)_15_ies.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-webs": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-ends": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_3.jpg",
+   "license": "unstated, reference use only"
+  },
+  "ward-beam0": {
+   "object": "Bolted steel beam splice",
+   "source": "https://wilkinson-usa.com/products-and-services/fabrication",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-cut": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:Stahltr%C3%A4ger_(steel_profile).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-base": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:SteelBracedFrame.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-foot": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:I-Tr%C3%A4ger_feuerverzinkt_mit_H%C3%A4ngeloch.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tb-metro": {
+   "object": "train bumper",
+   "source": "https://commons.wikimedia.org/wiki/File:Buffer_stops_(41557426045).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-tank": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Dortmund_-_Zeche_Zollern24_-_Schrottplatz_28_ies.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-tankend": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Dortmund_-_Zeche_Zollern24_-_Schrottplatz_47_ies.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-rv-loose": {
+   "object": "coal cart",
+   "source": "https://commons.wikimedia.org/wiki/File:Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-hexheads": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Simple_Unnoticable_Everyday_Details_(60243064).jpeg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

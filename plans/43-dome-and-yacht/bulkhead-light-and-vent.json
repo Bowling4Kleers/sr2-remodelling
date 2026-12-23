@@ -1,0 +1,651 @@
+{
+ "object": "Box shaped wall light with bent lens and the slotted steel vent beside it",
+ "slug": "bulkhead-light-and-vent",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   620,
+   417,
+   30
+  ],
+  "features": [
+   "light D157: 483 long, 187 high, 184 deep",
+   "dark brown steel back box, grey steel rim, deep lens with sloped ends and front, lit cream-white with brown dirt patches",
+   "vent D158: 620 wide, 417 high, 30 deep",
+   "grey steel frame with corner screws and six deep level louvre blades that shine in the middle",
+   "texture times tint of light: box 37,27,23, lens 180,174,143, rim 87,87,81",
+   "vent: frame 95,96,92, blades 121,120,113",
+   "with layers: box 38,28,23, lens 182,176,144, rim 97,97,89, frame 101,101,97, blades 124,123,115"
+  ],
+  "places": [
+   "sr2_intarmisdome01 D157 with vents D158 and D159 in a side room, D153 with D154 and D155 at the player start, and the same six in sr2_intarmisdome_cars, 12 objects: one light between two vents"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Surface mounted industrial wall light with cast metal body and one piece prismatic glass, and a pressed steel louvre ventilation grille",
+  "why": "box body with a deep one piece lens held by a rim is a bulkhead light; frame, corner screws and wide sloped blades match a pressed steel louvre grille",
+  "sources": [
+   "plan photos g32-sc-bulk and g32-sc-bulkside: cast bulkhead lamp from front and side",
+   "library photos g4-ventfront, g4-ventdust, g4-ventopen: steel return grille"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic bulkhead light and steel louvre grille; no product page was matched",
+   "note": "cast bulkhead lights and pressed grilles are far older than 2008 (general knowledge, no page opened)"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Light (483 x 187 x 184)",
+   "mm": [
+    483,
+    187,
+    184
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Vent (620 x 417 x 30)",
+   "mm": [
+    620,
+    417,
+    30
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Lens depth",
+   "mm": 118,
+   "from": "read from the original side view"
+  },
+  {
+   "what": "Rim height",
+   "mm": 46,
+   "from": "read from the original side view"
+  },
+  {
+   "what": "Lens wall",
+   "mm": 4,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Blades",
+   "mm": 6,
+   "from": "counted in the original"
+  },
+  {
+   "what": "Blade depth",
+   "mm": 26,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Vent frame width",
+   "mm": 34,
+   "from": "read from the original front view"
+  },
+  {
+   "what": "Conduit",
+   "mm": 21,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Lens gasket",
+   "mm": 3,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-sc-bulk",
+   "g4-ventfront"
+  ],
+  "back": [
+   "g4-ventopen",
+   "g32-sc-bulkside"
+  ],
+  "side": [
+   "g32-sc-bulkside"
+  ],
+  "top": [
+   "g32-sc-bulkside",
+   "g4-ventopen"
+  ],
+  "underside": [
+   "g32-sc-bulk",
+   "g4-ventdust"
+  ]
+ },
+ "parts": [
+  {
+   "id": "lamp-body",
+   "shape": "Cast box with flat wall flange, four lugs and a round conduit boss on top; dark brown paint, rounded edges radius 5",
+   "size_mm": [
+    483,
+    70,
+    184
+   ],
+   "joins": "flange screwed to the wall through four lugs",
+   "photos": [
+    "g32-sc-bulkside",
+    "g32-sc-bulk"
+   ],
+   "material": "Dark brown metal paint",
+   "details": [
+    "casting line",
+    "drain nick at the bottom",
+    "paint layers over the screws"
+   ]
+  },
+  {
+   "id": "lens-rim",
+   "shape": "Grey steel frame round the lens, 46 high with rounded corners, hinged at one long side and held by two captive screws",
+   "size_mm": [
+    483,
+    46,
+    184
+   ],
+   "joins": "clamps the lens and gasket to the body",
+   "photos": [
+    "g32-sc-bulk",
+    "g32-sc-screw"
+   ],
+   "material": "Grey steel",
+   "details": [
+    "black gasket line 3",
+    "bent corner"
+   ]
+  },
+  {
+   "id": "lamp-lens",
+   "shape": "Deep one piece glass with sloped front and ends like in the original, small level ribs inside, 4 thick, corners round",
+   "size_mm": [
+    455,
+    118,
+    160
+   ],
+   "joins": "seated in a rubber gasket under the rim",
+   "photos": [
+    "g32-sc-bulk",
+    "g32-sc-bulkside"
+   ],
+   "material": "Ribbed lamp glass",
+   "details": [
+    "dust shadow and insects along the lower edge",
+    "one chipped rib"
+   ]
+  },
+  {
+   "id": "lamp-inside",
+   "shape": "Two white lamp holders with 60 W pear bulbs lying lengthwise in front of a white tray; one bulb darker",
+   "size_mm": [
+    380,
+    70,
+    90
+   ],
+   "joins": "holders riveted to the tray, tray on two studs",
+   "photos": [
+    "g32-sc-bulk"
+   ],
+   "material": "White lamp tray",
+   "details": [
+    "brown heat mark above each bulb",
+    "cloth covered wires to the terminal"
+   ]
+  },
+  {
+   "id": "conduit-feed",
+   "shape": "Steel pipe 21 thick from the ceiling edge down into the boss with lock nut, one two hole strap",
+   "size_mm": [
+    21,
+    600,
+    21
+   ],
+   "joins": "threaded into the boss of the body, upper end goes into the wall or ceiling",
+   "photos": [
+    "g32-sc-bulkside"
+   ],
+   "material": "Grey steel",
+   "details": [
+    "paint drips",
+    "strap screw turned askew"
+   ]
+  },
+  {
+   "id": "vent-frame",
+   "shape": "Pressed frame 34 wide with raised inner edge, mitred corners with a fine gap and corner screws",
+   "size_mm": [
+    620,
+    417,
+    30
+   ],
+   "joins": "lies on the wall over the duct opening, 1 gap at one side",
+   "photos": [
+    "g4-ventfront",
+    "g4-ventopen"
+   ],
+   "material": "Grey vent paint",
+   "details": [
+    "caulk scraps on the upper edge",
+    "dent on the lower rail"
+   ]
+  },
+  {
+   "id": "vent-blades",
+   "shape": "Six wide blades sloped 40 degrees with a rolled front lip, real gaps between them",
+   "size_mm": [
+    552,
+    58,
+    26
+   ],
+   "joins": "tabs through slots of the side rails, bent over",
+   "photos": [
+    "g4-ventdust",
+    "g4-ventopen",
+    "g4-ventfront"
+   ],
+   "material": "Grey vent paint",
+   "details": [
+    "one blade bent 5 down",
+    "lint on the lips"
+   ]
+  },
+  {
+   "id": "duct-throat",
+   "shape": "Dark sheet metal box 180 deep behind the blades so that the view ends in real depth",
+   "size_mm": [
+    560,
+    360,
+    180
+   ],
+   "joins": "flanged into the wall behind the frame",
+   "photos": [
+    "g4-ventopen"
+   ],
+   "material": "Grey steel",
+   "details": [
+    "dust line on the bottom",
+    "folded corner seams"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "lug-screws",
+   "type": "round head wood screw",
+   "head": "round 10",
+   "drive": "slotted",
+   "finish": "painted over",
+   "size_mm": [
+    5,
+    45
+   ],
+   "count": 4,
+   "where": "lamp flange lugs",
+   "photos": [
+    "g32-sc-screw"
+   ]
+  },
+  {
+   "id": "rim-screws",
+   "type": "captive screw",
+   "head": "cheese 9",
+   "drive": "slotted",
+   "finish": "dull steel",
+   "size_mm": [
+    5,
+    20
+   ],
+   "count": 2,
+   "where": "lens rim",
+   "photos": [
+    "g32-sc-bulk"
+   ]
+  },
+  {
+   "id": "vent-screws",
+   "type": "oval head sheet screw",
+   "head": "oval 8",
+   "drive": "slotted",
+   "finish": "rusty steel",
+   "size_mm": [
+    4,
+    25
+   ],
+   "count": 4,
+   "where": "frame corners",
+   "photos": [
+    "g4-ventdust"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "lens-rim",
+   "travel": "opens 100 degrees on two pins for a bulb change",
+   "gap_mm": 2
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "lamp-lens",
+   "color": "warm white, about 2700 K, steady",
+   "where": "lens front and ends, brighter in front of the two bulbs"
+  }
+ ],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dark brown metal paint",
+   "scan": [
+    "PaintedMetal012",
+    "Rust003",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.149,
+    0.11,
+    0.09
+   ],
+   "roughness": [
+    0.5,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "rust specks",
+     "where": "flange",
+     "how": "orange points as in the original sheet"
+    },
+    {
+     "what": "dust",
+     "where": "top",
+     "how": "grey-brown"
+    },
+    {
+     "what": "chips",
+     "where": "lugs",
+     "how": "bare grey"
+    }
+   ],
+   "uv": "512 px per m, own 1024 sheet with lens rim"
+  },
+  {
+   "name": "Grey steel",
+   "scan": [
+    "Metal049A",
+    "Rust003",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.38,
+    0.38,
+    0.349
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "water streaks",
+     "where": "front",
+     "how": "darker level and drip lines"
+    },
+    {
+     "what": "rust",
+     "where": "corners",
+     "how": "brown"
+    },
+    {
+     "what": "finger marks",
+     "where": "screws",
+     "how": "dark"
+    }
+   ],
+   "uv": "trim strip 1024 by 256, planar per face"
+  },
+  {
+   "name": "Ribbed lamp glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "Smear005"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.714,
+    0.69,
+    0.565
+   ],
+   "roughness": [
+    0.12,
+    0.45
+   ],
+   "wear": [
+    {
+     "what": "brown dirt",
+     "where": "corners and lower edge",
+     "how": "soft clouds as in the original"
+    },
+    {
+     "what": "dust",
+     "where": "top",
+     "how": "grey film"
+    },
+    {
+     "what": "dead insects",
+     "where": "lowest corner",
+     "how": "dark specks"
+    }
+   ],
+   "uv": "lens on 1024 with rib height"
+  },
+  {
+   "name": "White lamp tray",
+   "scan": [
+    "PaintedMetal014",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.769,
+    0.729,
+    0.627
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "heat marks",
+     "where": "above bulbs",
+     "how": "yellow-brown"
+    },
+    {
+     "what": "chips",
+     "where": "rivets",
+     "how": "bare"
+    },
+    {
+     "what": "dust",
+     "where": "bottom",
+     "how": "grey"
+    }
+   ],
+   "uv": "one 256 by 256 sheet, planar per face"
+  },
+  {
+   "name": "Grey vent paint",
+   "scan": [
+    "PaintedMetal010",
+    "Smear005",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.431,
+    0.431,
+    0.408
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "lint and dust",
+     "where": "blade lips",
+     "how": "grey fur up to 3"
+    },
+    {
+     "what": "polished middle",
+     "where": "blades",
+     "how": "lighter level shine as in the original"
+    },
+    {
+     "what": "rust",
+     "where": "screws and lower rail",
+     "how": "brown runs"
+    },
+    {
+     "what": "scratches",
+     "where": "frame",
+     "how": "thin pale lines"
+    }
+   ],
+   "uv": "blades on a strip 1024 by 512, each blade offset"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark brown metal paint",
+   "Ribbed lamp glass",
+   "Grey vent paint"
+  ],
+  "labels and print": {
+   "absent": "no words on either in the original"
+  },
+  "seams and panel gaps": [
+   "lens-rim",
+   "vent-frame"
+  ],
+  "vents and grilles": [
+   "vent-blades"
+  ],
+  "hinges and latches": [
+   "lens-rim"
+  ],
+  "feet and casters": {
+   "absent": "both are fixed to the wall"
+  },
+  "cables and strain relief": [
+   "conduit-feed",
+   "lamp-inside"
+  ],
+  "welds": [
+   "duct-throat"
+  ],
+  "screens and lights": [
+   "lamp-lens",
+   "lamp-inside"
+  ],
+  "back": [
+   "lamp-body",
+   "duct-throat"
+  ],
+  "underside": [
+   "lamp-lens",
+   "vent-frame"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "light with holders, ribs, lugs and vent with real blades and tabs"
+  },
+  {
+   "triangles": 1900,
+   "keeps": "bulbs simple, blades without lips"
+  },
+  {
+   "triangles": 480,
+   "keeps": "lens and body, six flat blades"
+  },
+  {
+   "triangles": 70,
+   "keeps": "two boxes with pictures"
+  }
+ ],
+ "steps": [
+  "Build lamp body, rim and hollow lens at the measured size, sloped ends like D157.",
+  "Fit tray, holders and two bulbs, connect the wires and bring in the conduit from above.",
+  "Make frame and six sloped blades with real openings and the dark duct box behind.",
+  "Set lens and bulbs to a steady warm light with one weaker bulb.",
+  "Paint lens clouds, lint, rust and streaks.",
+  "Place each light between its two vents as in the original rooms.",
+  "Give D153 to D155 and their copies the same materials as D157 to D159."
+ ],
+ "proof": [
+  "Light beside D157 from front, end and below.",
+  "Lens close-up shows ribs, gasket and bulbs.",
+  "Vent beside D158 from front and at a low angle through the blades.",
+  "Player start room: no billboard picture on light or vents.",
+  "Conduit enters boss and wall at both ends."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Player start copies D153 to D155 show advert slices",
+   "chosen": "they get the light and vent materials",
+   "why": "mesh, size and arrangement equal the side room set"
+  },
+  {
+   "question": "Should the light flicker?",
+   "chosen": "no, steady light",
+   "why": "the original light does not move and no cause is shown"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g32-sc-bulk": {
+   "object": "wall sconce",
+   "source": "https://www.1stdibs.com/furniture/lighting/sconces-wall-lights/1950s-industrial-steel-bulkhead-lamps-pair/id-f_37114422/",
+   "license": "unstated, reference use only"
+  },
+  "g4-ventfront": {
+   "object": "return vent",
+   "source": "https://www.grainger.com/product/Filtered-Return-Air-Grille-4MJT8",
+   "license": "unstated, reference use only"
+  },
+  "g4-ventopen": {
+   "object": "return vent",
+   "source": "https://voomisupply.com/products/airmate-03102424cw-tb-170ff-24-x-24-return-air-filter-grille",
+   "license": "unstated, reference use only"
+  },
+  "g32-sc-bulkside": {
+   "object": "wall sconce",
+   "source": "https://www.1stdibs.com/furniture/lighting/sconces-wall-lights/1950s-industrial-steel-bulkhead-lamps-pair/id-f_37114422/",
+   "license": "unstated, reference use only"
+  },
+  "g4-ventdust": {
+   "object": "return vent",
+   "source": "https://www.shutterstock.com/search/return-air-grille",
+   "license": "unstated, reference use only"
+  },
+  "g32-sc-screw": {
+   "object": "wall sconce",
+   "source": "https://www.1stdibs.com/furniture/lighting/sconces-wall-lights/1950s-industrial-steel-bulkhead-lamps-pair/id-f_37114422/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

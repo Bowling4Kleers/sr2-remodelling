@@ -1,0 +1,664 @@
+{
+ "object": "Suspension canopy",
+ "slug": "suspension-canopy",
+ "file": "PrisonNext/Review/Ward/game/Infirmary_LOD0.glb, node \"Suspension canopy\"",
+ "original": {
+  "features": [
+   "Eight-sided flange of two thin plates with a groove between them",
+   "Smaller eight-sided drum below, 132 mm high, with a narrow slope at its lower edge",
+   "Long recessed slot in the top, off the middle",
+   "Straight strips running from the slot to the corners like weld or cover joints",
+   "Very dark brown-grey steel, worn lighter on every edge"
+  ],
+  "places": [
+   "Hos_OptLightBseB01 at x 1630.55 y 1066.15, top at 3527 mm, under the ward ceiling",
+   "The lamp column Hos_Ops_LightB01 comes out of its underside"
+  ],
+  "size_mm": [
+   650.3,
+   650.3,
+   166.1
+  ],
+  "game_mesh": "Hos_OptLightBseB01",
+  "game_triangles": 72
+ },
+ "current": {
+  "faults": [
+   "Flange and drum are plain round, the game part has eight sides",
+   "No bolts, slot, joints or cable entry",
+   "One flat dark color without a scan"
+  ],
+  "keep": "The two-step outline",
+  "picture": "suspension-canopy.jpg"
+ },
+ "counterpart": {
+  "variant": "Ceiling anchor flange and drum of a ceiling operating lamp, a round rolled steel housing",
+  "why": "The lamp under it is a ceiling operating lamp whose real mount is a plate on threaded rods with a drum cover; the eight-sided folded steel form with corner tabs is taken from real octagon steel housings.",
+  "sources": [
+   "https://www.alibaba.com/product-detail/x_1600960564251.html (used room, drum with rods)",
+   "https://strutinstallation.com/systems/surgical-examination-lights/ (plate and rods above the ceiling)",
+   "https://www.supplyhouse.com/Arlington-FBS415-1-1-2-Steel-Octagon-Ceiling-Box (eight-sided steel housing)",
+   "https://www.dreamstime.com/welded-gusset-plate-bolted-flange (flange bolts)",
+   "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4651257 (ceiling operating lamp, 1985)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "US 4,651,257, multiple source lighting fixture, filed 1985, and Hanaulux ceiling operating lamps of 1993 (FDA K932451)",
+   "note": "A plate on threaded rods with a folded steel drum over it is a plain fixing without a model of its own. Ceiling operating lamps with such mounts are documented for 1985 and 1993, long before 2008."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "overall across flats and height",
+   "mm": [
+    650,
+    650,
+    166
+   ],
+   "from": "game mesh measured"
+  },
+  {
+   "what": "flange thickness, two plates and groove",
+   "mm": [
+    12,
+    10,
+    12
+   ],
+   "from": "game mesh side view: 34 mm in three lines"
+  },
+  {
+   "what": "drum across flats",
+   "mm": 568,
+   "from": "game mesh side view"
+  },
+  {
+   "what": "drum height with slope",
+   "mm": 132,
+   "from": "game mesh side view"
+  },
+  {
+   "what": "lower slope width, height",
+   "mm": [
+    14,
+    14
+   ],
+   "from": "game mesh side view"
+  },
+  {
+   "what": "slot in the top length, width, depth",
+   "mm": [
+    250,
+    70,
+    20
+   ],
+   "from": "game mesh from above"
+  },
+  {
+   "what": "column hole in the bottom",
+   "mm": 214,
+   "from": "fits the 206 mm column of the lamp mesh with 4 mm air"
+  },
+  {
+   "what": "drum wall thickness",
+   "mm": 3,
+   "from": "folded steel sheet by proportion in g2-suspension-canopy-octagon-raw"
+  }
+ ],
+ "views": {
+  "front": [
+   "g2-suspension-canopy-drum",
+   "g2-suspension-canopy-small-plate"
+  ],
+  "back": [
+   "g2-suspension-canopy-drum",
+   "g2-suspension-canopy-flange"
+  ],
+  "side": [
+   "g2-suspension-canopy-small-plate",
+   "g2-suspension-canopy-flange"
+  ],
+  "top": [
+   "g2-suspension-canopy-frame",
+   "g2-suspension-canopy-octagon-in"
+  ],
+  "underside": [
+   "g2-suspension-canopy-octagon-dark",
+   "g2-suspension-canopy-drum"
+  ]
+ },
+ "parts": [
+  {
+   "id": "upper-plate",
+   "shape": "Round flat steel plate 12 mm thick, 650 mm across, turned edge with fine lines and 1 mm broken corners, eight bolt holes on a ring near the edge.",
+   "size_mm": [
+    650,
+    650,
+    12
+   ],
+   "joins": "Lies flat against the ceiling, held by eight threaded rods",
+   "photos": [
+    "g2-suspension-canopy-flange",
+    "g2-suspension-canopy-frame"
+   ],
+   "material": "Dark painted steel",
+   "details": [
+    "saw lines on the edge",
+    "cable slot 250 x 70",
+    "paint crack line at the ceiling"
+   ]
+  },
+  {
+   "id": "lower-plate",
+   "shape": "Second round plate of the same 650 mm size, 12 mm thick, held 10 mm away by steel spacers, so a dark groove runs all the way round.",
+   "size_mm": [
+    650,
+    650,
+    12
+   ],
+   "joins": "Bolted to the upper plate through round spacers 40 mm wide",
+   "photos": [
+    "g2-suspension-canopy-flange"
+   ],
+   "material": "Dark painted steel",
+   "details": [
+    "bolt heads below",
+    "rust runs from two holes",
+    "edges rubbed bright"
+   ]
+  },
+  {
+   "id": "drum",
+   "shape": "Rolled 3 mm sheet ring 568 mm across, one lapped joint with four spot welds, lower edge turned in with a soft 10 mm slope.",
+   "size_mm": [
+    568,
+    568,
+    132
+   ],
+   "joins": "Four angle tabs inside, screwed to the lower plate",
+   "photos": [
+    "g2-suspension-canopy-octagon-in",
+    "g2-suspension-canopy-octagon-raw",
+    "g2-suspension-canopy-drum"
+   ],
+   "material": "Dark painted steel",
+   "details": [
+    "lap joint 20 mm wide",
+    "spot weld dimples 6 mm",
+    "small oil-can wave 0.8 mm in two walls"
+   ]
+  },
+  {
+   "id": "bottom-cover",
+   "shape": "Flat bottom of 2 mm sheet in two halves with a 1 mm gap, hole of 214 mm for the column, sits 3 mm inside the slope.",
+   "size_mm": [
+    538,
+    538,
+    2
+   ],
+   "joins": "Six screws into tabs of the drum",
+   "photos": [
+    "g2-suspension-canopy-octagon-dark",
+    "g2-suspension-canopy-drum"
+   ],
+   "material": "Dark painted steel",
+   "details": [
+    "half joint line",
+    "screw slots",
+    "grease ring round the hole"
+   ]
+  },
+  {
+   "id": "spacers",
+   "shape": "Eight tube spacers 40 mm wide and 10 mm high between the plates.",
+   "size_mm": [
+    40,
+    40,
+    10
+   ],
+   "joins": "Pressed between both plates by the bolts",
+   "photos": [
+    "g2-suspension-canopy-flange"
+   ],
+   "material": "Bare zinc steel",
+   "details": [
+    "dust wedge on top",
+    "rust ring"
+   ]
+  },
+  {
+   "id": "bolt-heads",
+   "shape": "Hex bolt head 30 mm across flats, washer 37 mm, on the lower plate outside the drum, one per corner, each turned to a different angle.",
+   "size_mm": [
+    37,
+    37,
+    16
+   ],
+   "joins": "Threaded rods of the ceiling go through both plates",
+   "photos": [
+    "g2-suspension-canopy-flange"
+   ],
+   "material": "Bare zinc steel",
+   "details": [
+    "grade marks raised 0.3 mm",
+    "one head brown with rust",
+    "paint splash on two"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plate-bolt",
+   "type": "hex bolt M20",
+   "head": "hex",
+   "drive": "30 mm wrench",
+   "finish": "zinc, dull, one rusty",
+   "size_mm": [
+    30,
+    30,
+    13
+   ],
+   "count": 8,
+   "where": "corners of the lower plate",
+   "photos": [
+    "g2-suspension-canopy-flange"
+   ]
+  },
+  {
+   "id": "cover-screw",
+   "type": "machine screw M6",
+   "head": "pan",
+   "drive": "slot",
+   "finish": "black, slot edges bright",
+   "size_mm": [
+    12,
+    12,
+    4
+   ],
+   "count": 6,
+   "where": "rim of the bottom cover",
+   "photos": [
+    "g2-suspension-canopy-octagon-in"
+   ]
+  },
+  {
+   "id": "drum-tab-screw",
+   "type": "hex screw M8",
+   "head": "hex washer",
+   "drive": "13 mm wrench",
+   "finish": "zinc",
+   "size_mm": [
+    17,
+    17,
+    6
+   ],
+   "count": 4,
+   "where": "inside the drum",
+   "photos": [
+    "g2-suspension-canopy-octagon-in"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "bottom-cover",
+   "travel": "fixed; the lamp column turns in its hole",
+   "gap_mm": "4 round the column"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "plate-text",
+   "text": "ULTOR  MAX 180 KG",
+   "source": "rating plate position on ceiling lamp mounts; own wording with the project name, no maker text visible in the photos",
+   "size_mm": [
+    60,
+    24
+   ],
+   "place": "one drum wall, 20 mm above the slope",
+   "sits": "thin aluminum plate 0.6 mm, two rivets, bent corner",
+   "only_here": false
+  },
+  {
+   "id": "bolt-grade",
+   "text": "8.8",
+   "source": "standard strength mark on hex bolts M20",
+   "size_mm": [
+    8,
+    4
+   ],
+   "place": "bolt heads",
+   "sits": "raised 0.3 mm",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Dark painted steel",
+   "scan": [
+    "PaintedMetal014",
+    "Metal055A",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    66,
+    61,
+    57
+   ],
+   "roughness": [
+    0.45,
+    0.7
+   ],
+   "uv": "Drum walls as one strip, plates flat, 4 px per mm",
+   "wear": [
+    {
+     "what": "edge wear",
+     "where": "all outer corners and bolt surroundings",
+     "how": "paint gone, grey steel in 1 to 6 mm bands"
+    },
+    {
+     "what": "rust runs",
+     "where": "below two bolts",
+     "how": "brown lines to 60 mm"
+    },
+    {
+     "what": "dust film",
+     "where": "top sides and groove",
+     "how": "grey felt layer"
+    },
+    {
+     "what": "grease marks",
+     "where": "bottom cover at the column",
+     "how": "dark finger smears"
+    }
+   ]
+  },
+  {
+   "name": "Bare zinc steel",
+   "scan": [
+    "Metal041A",
+    "Rust002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    139,
+    137,
+    132
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "uv": "Small islands, 8 px per mm for bolts",
+   "wear": [
+    {
+     "what": "white bloom",
+     "where": "tray, spacers",
+     "how": "chalky spots"
+    },
+    {
+     "what": "rust",
+     "where": "one bolt and weld runs",
+     "how": "brown grains"
+    },
+    {
+     "what": "wrench marks",
+     "where": "bolt corners",
+     "how": "bright flat spots"
+    }
+   ]
+  },
+  {
+   "name": "Grey cable rubber",
+   "scan": [
+    "Plastic018B"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    118,
+    118,
+    115
+   ],
+   "roughness": [
+    0.5,
+    0.7
+   ],
+   "uv": "Strip, 6 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "light grey"
+    },
+    {
+     "what": "paint splash",
+     "where": "near the ceiling",
+     "how": "three white drops"
+    },
+    {
+     "what": "press mark",
+     "where": "at the clamp",
+     "how": "shiny"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "upper-plate"
+  ],
+  "labels and print": [
+   "drum"
+  ],
+  "seams and panel gaps": [
+   "drum",
+   "bottom-cover"
+  ],
+  "vents and grilles": {
+   "absent": "Closed housing; the groove between the plates gives the air"
+  },
+  "hinges and latches": {
+   "absent": "Fixed on the ceiling, no hinge"
+  },
+  "feet and casters": [
+   "bolt-heads"
+  ],
+  "cables and strain relief": {
+   "absent": "The feed cable runs above the ceiling and inside the column, so no cable of the canopy itself can be seen"
+  },
+  "welds": [
+   "drum",
+   "upper-plate"
+  ],
+  "screens and lights": {
+   "absent": "The lamp below is its own object"
+  },
+  "back": [
+   "drum"
+  ],
+  "underside": [
+   "bottom-cover",
+   "lower-plate"
+  ]
+ },
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 2500,
+   "keeps": "round flange pair with gap, spacers, drum, cover hole, bolts and plate"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 800,
+   "keeps": "flange, drum, cover, bolt heads of six sides"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 250,
+   "keeps": "flange and drum of 24 sides"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 80,
+   "keeps": "one stepped disc of 12 sides"
+  }
+ ],
+ "steps": [
+  "Set the game mesh as guide for size and place and draw round outlines, 650 across for the flange and 568 for the drum.",
+  "Build both plates with spacers and the 10 mm groove, then bolts turned at different angles.",
+  "Fold the drum ring with lap joint, spot welds and slope; add the light wave in two walls.",
+  "Add the split bottom cover, its screws and the 214 mm hole; test the lamp column in it with 4 mm air.",
+  "Add tray, strips with weld runs, cable, clamp and rod ends on the top.",
+  "Unwrap on one 2048 sheet and paint dark paint over steel, then edge wear, rust runs, dust and grease.",
+  "Put it with the examination lamp at the game place and check that the column goes through without touching.",
+  "Make the lower levels and check the outline."
+ ],
+ "proof": [
+  "From below at 30 degrees beside the game picture",
+  "Side view with plate groove beside the game side view",
+  "Top view with slot, strips and cable",
+  "Close view of one bolt with rust run beside g2-suspension-canopy-flange",
+  "Together with the lamp at its place under the ceiling"
+ ],
+ "reuse": [
+  "hex bolt and washer from the shared bolts",
+  "dark painted steel also used by the lamp column"
+ ],
+ "decisions": [
+  {
+   "question": "White like today operating lamps or dark",
+   "chosen": "Dark worn steel",
+   "why": "The game part and the column under it are dark; only the lamp head is light"
+  },
+  {
+   "question": "Round real drum or eight sides",
+   "chosen": "Round, rolled steel",
+   "why": "The real drum in photo g2-suspension-canopy-drum is round; the eight sides of the game are a console limit"
+  },
+  {
+   "question": "Left out when built: slot-box",
+   "chosen": "Not modelled",
+   "why": "Lies above the ceiling line or on the closed top; the player can never see it"
+  },
+  {
+   "question": "Left out when built: cover-strips",
+   "chosen": "Not modelled",
+   "why": "Lies above the ceiling line or on the closed top; the player can never see it"
+  },
+  {
+   "question": "Left out when built: feed-cable",
+   "chosen": "Not modelled",
+   "why": "Lies above the ceiling line or on the closed top; the player can never see it"
+  },
+  {
+   "question": "Left out when built: nut-row",
+   "chosen": "Not modelled",
+   "why": "Lies above the ceiling line or on the closed top; the player can never see it"
+  },
+  {
+   "question": "Left out when built: clamp-screw",
+   "chosen": "Not modelled",
+   "why": "Lies above the ceiling line or on the closed top; the player can never see it"
+  },
+  {
+   "question": "Eight sides as in the game or round?",
+   "chosen": "Round, as in the photographs",
+   "why": "The user decided on 2026-12-22 that the eight sided operating lamp is a console limit. Its canopy is the same case: the photographed ceiling drum is round, and the round column comes out of its middle. This replaces the older answer in this plan."
+  }
+ ],
+ "open": [],
+ "left_out": {
+  "slot-box": "Lies above the ceiling line or on the closed top; the player can never see it",
+  "cover-strips": "Lies above the ceiling line or on the closed top; the player can never see it",
+  "feed-cable": "Lies above the ceiling line or on the closed top; the player can never see it",
+  "nut-row": "Lies above the ceiling line or on the closed top; the player can never see it",
+  "clamp-screw": "Lies above the ceiling line or on the closed top; the player can never see it"
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "outline",
+   "original": "Eight straight sides on flange and drum because of few triangles",
+   "real": "The real ceiling drum and flange of such a lamp are round",
+   "photos": [
+    "g2-suspension-canopy-drum",
+    "g2-suspension-canopy-frame"
+   ],
+   "build": "Round flange 650 across and round drum 568 across, 56 sides near"
+  },
+  {
+   "feature": "bolts",
+   "original": "Missing, the plates hold on nothing",
+   "real": "Hex bolts with washers through two plates",
+   "photos": [
+    "g2-suspension-canopy-flange"
+   ],
+   "build": "Eight real hex bolts with washers, each turned a little differently"
+  },
+  {
+   "feature": "plate joint",
+   "original": "A single line round the edge",
+   "real": "Two plates with spacers and a dark gap between them",
+   "photos": [
+    "g2-suspension-canopy-flange"
+   ],
+   "build": "Two plates 10 apart with spacers, so that a real dark gap runs round"
+  },
+  {
+   "feature": "underside",
+   "original": "A flat closed face",
+   "real": "Two cover halves with a hole for the column",
+   "photos": [
+    "g2-suspension-canopy-drum"
+   ],
+   "build": "Cover in two halves with a joint and a round hole of 214"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a clean round form with a soft steel shine that fits the round lamp",
+   "kept": "The round form is taken over for both the flange and the drum"
+  },
+  {
+   "better": "The rebuilt version is round with bolts and a plate",
+   "kept": "Form, bolts and plate are kept, with fewer brown stains on the drum"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison riot and infirmary room (sr2_intsrmisprison02)",
+   "downtown mission hospital",
+   "6 canopies in 2 parts of the game"
+  ]
+ },
+ "photo_sources": {
+  "g2-suspension-canopy-flange": {
+   "object": "suspension canopy",
+   "source": "https://www.dreamstime.com/welded-gusset-plate-bolted-flange",
+   "license": "unstated, reference use only"
+  },
+  "g2-suspension-canopy-frame": {
+   "object": "suspension canopy",
+   "source": "https://strutinstallation.com/systems/surgical-examination-lights/",
+   "license": "unstated, reference use only"
+  },
+  "g2-suspension-canopy-octagon-in": {
+   "object": "suspension canopy",
+   "source": "https://www.supplyhouse.com/Arlington-FBS415-1-1-2-Steel-Octagon-Ceiling-Box",
+   "license": "unstated, reference use only"
+  },
+  "g2-suspension-canopy-octagon-dark": {
+   "object": "suspension canopy",
+   "source": "https://topcabinet.com/junction-enclosures/octagon-junction-box/",
+   "license": "unstated, reference use only"
+  },
+  "g2-suspension-canopy-octagon-raw": {
+   "object": "suspension canopy",
+   "source": "https://www.hein.com/ceiling-fixture-boxes--1",
+   "license": "unstated, reference use only"
+  }
+ }
+}

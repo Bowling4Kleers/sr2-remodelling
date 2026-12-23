@@ -1,0 +1,603 @@
+{
+ "object": "Grey steel drum tank with blood spots on a rusty pale blue steel base",
+ "slug": "spotted-tank-on-cradle",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1784,
+   1838,
+   4238
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: G09_metal_me [145 151 141] in set tank, G09_metal_me [108 96 72] in set tank, B27_Metal1_me [41 63 52] in set tank. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: G09_metal_me [145 151 141] looks like [115 113 107] through genBldGrime01*0.60; B27_Metal1_me [41 63 52] looks like [81 87 85] through generatorustrdec2*0.66, genreatorrust3dec*0.80. Compare the finished model with these second numbers",
+   "long round grey tank with low curved ends and thin rings each 600",
+   "big blood splat with drops on one side and on one end",
+   "one long flat steel base with lips above and below and two upright U shaped seats",
+   "pale blue grey paint full of rust on the base",
+   "one version stands upright at the hall wall"
+  ],
+  "places": [
+   "World position x, height, z in metres. 6 in sr2_intfamismeatplant: object 500 at -555.1, 11.5, 582.4; object 501 at -555.1, 10.6, 582.4; object 502 at -555.7, 6.1, 584.8; object 503 at -555.7, 5.1, 584.8; object 504 at -567.4, 11.5, 566.4; object 505 at -567.4, 10.6, 566.4. Tanks lie on the hall floor in two sizes; the big set is placed higher on brackets."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "horizontal steel storage tank on welded saddle stand",
+  "why": "The blue Genemco tank shows round shell, end discs, weld rings, nozzles and stand; tank and saddles follow the original proportions.",
+  "sources": [
+   "blue air tank with man hole, gauge, valve and worn paint - https://genemco.com/products/mciver-and-smith-air-storage-tank-700-gallons-pmi421aa",
+   "blue tank whole - https://genemco.com/products/mciver-and-smith-air-storage-tank-700-gallons-pmi421aa",
+   "dished end with gauge glass column and pipe frame - https://genemco.com/products/frick-horizontal-ammonia-receiver-vessel-1200-gallons-obsf010",
+   "end with pump, drum and vertical pipe - https://genemco.com/products/el-nickell-horizontal-ammonia-receiver-885-gallons-ssff01092",
+   "long pale horizontal tank; flat end; plate seams; supports - https://www.phxequip.com/equipment/4809/30000-gal-carbon-steel-tank"
+  ],
+  "period": {
+   "introduced": "by 1950",
+   "source": "https://en.wikipedia.org/wiki/Pressure_vessel (Wikipedia, Pressure vessel)",
+   "note": "Page opened and the year read there. The page describes welded pressure vessels and notes hemp was the valve sealant until around 1950."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (1784 x 1838 x 4238)",
+   "mm": [
+    1784,
+    1838,
+    4238
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "tank (1376 x 1346 x 3983)",
+   "mm": [
+    1376,
+    1346,
+    3983
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "end stub (386 x 380 x 318)",
+   "mm": [
+    386,
+    380,
+    318
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "base frame (1784 x 432 x 3608)",
+   "mm": [
+    1784,
+    432,
+    3608
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "upright seats (264 x 1066 x 1385)",
+   "mm": [
+    264,
+    1066,
+    1385
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "ring spacing",
+   "mm": 600,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "seam ring width",
+   "mm": 14,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "seat plate",
+   "mm": 12,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-tk-blue",
+   "g39-tk-bluef"
+  ],
+  "back": [
+   "g39-rt-greenback"
+  ],
+  "side": [
+   "g39-rt-greenend",
+   "g39-tk-bluef"
+  ],
+  "top": [
+   "g39-rt-blackpipes"
+  ],
+  "underside": {
+   "none": "no picture from below of a tank on a stand was found, all sale photos are taken standing",
+   "tried": [
+    "used ammonia refrigeration reciprocating compressor package Vilter Frick photos skid motor suction discharge pipes for sale",
+    "genemco.com product galleries for compressors, receivers, evaporators and tanks",
+    "Flickr tags compressor engine",
+    "Flickr tags abandoned machine factory",
+    "Commons search refrigerating compressor"
+   ],
+   "instead": "build shell bottom with drain plug, rust tide line and the inner side of the cradle with cross braces"
+  }
+ },
+ "parts": [
+  {
+   "id": "shell",
+   "shape": "Round rolled steel shell with thin ring seams and one long seam, slight flat dents.",
+   "size_mm": [
+    1376,
+    1346,
+    3700
+   ],
+   "joins": "laid in both upright seats",
+   "photos": [
+    "g39-tk-blue",
+    "g39-rt-greenq"
+   ],
+   "material": "Grey dirty tank steel",
+   "details": [
+    "weld bead",
+    "two dents",
+    "grinder marks"
+   ]
+  },
+  {
+   "id": "ends",
+   "shape": "Low curved round end caps with a 30 straight flange, welded to the shell.",
+   "size_mm": [
+    1376,
+    1346,
+    150
+   ],
+   "joins": "full weld ring",
+   "photos": [
+    "g39-tk-bluef",
+    "g39-rt-greenend"
+   ],
+   "material": "Grey dirty tank steel",
+   "details": [
+    "weld ring",
+    "blood patch on one end",
+    "stamped plate"
+   ]
+  },
+  {
+   "id": "end-stub",
+   "shape": "Short thick round pipe stub in the middle of one end with a flat cap plate.",
+   "size_mm": [
+    386,
+    380,
+    318
+   ],
+   "joins": "welded with a reinforcing ring",
+   "photos": [
+    "g39-rt-blackpipes",
+    "g39-rt-greenend"
+   ],
+   "material": "Brown stained tank steel",
+   "details": [
+    "cap bolts",
+    "rust round the ring"
+   ]
+  },
+  {
+   "id": "base",
+   "shape": "Long flat base of two side beams with upper and lower lips, closed cover plate and square ends.",
+   "size_mm": [
+    1784,
+    432,
+    3608
+   ],
+   "joins": "anchor bolts, 8",
+   "photos": [
+    "g39-tk-blue",
+    "g39-fm-gd"
+   ],
+   "material": "Rusty pale blue paint",
+   "details": [
+    "rust along the lips",
+    "blood drops below the splat",
+    "weld seams"
+   ]
+  },
+  {
+   "id": "seats",
+   "shape": "Two upright U shaped plate seats with folded edges and a round cut that fits the shell exactly.",
+   "size_mm": [
+    1385,
+    1066,
+    264
+   ],
+   "joins": "welded on the base",
+   "photos": [
+    "g39-tk-blue",
+    "g39-tk-bluef"
+   ],
+   "material": "Rusty pale blue paint",
+   "details": [
+    "chipped corners",
+    "rubber strip in the round cut",
+    "rust edge"
+   ]
+  },
+  {
+   "id": "name-plate",
+   "shape": "Small steel plate with four rivets on one end cap. Corners rounded by 6, frame line all round.",
+   "size_mm": [
+    120,
+    80,
+    1
+   ],
+   "joins": "riveted to a welded bracket",
+   "photos": [
+    "g39-gr-plat",
+    "g39-rt-greenend"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "stamped lines worn flat",
+    "oil"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cap-bolt",
+   "type": "hex bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    24,
+    14,
+    24
+   ],
+   "count": 8,
+   "where": "cap plate of the end stub",
+   "photos": [
+    "g39-rt-greenend"
+   ]
+  },
+  {
+   "id": "anchor",
+   "type": "anchor bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    24,
+    25,
+    24
+   ],
+   "count": 8,
+   "where": "lower lips of the base",
+   "photos": [
+    "g39-rt-greenend"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "plate",
+   "text": "ULTOR",
+   "symbol": "",
+   "source": "plain ULTOR letters drawn as outline text, the allowed filler company of the game",
+   "size_mm": [
+    100,
+    20
+   ],
+   "place": "name plate",
+   "sits": "stamped 0.4 deep",
+   "brand": "ULTOR",
+   "brand_file": "",
+   "brand_texture": ""
+  }
+ ],
+ "materials": [
+  {
+   "name": "Grey dirty tank steel",
+   "scan": [
+    "Metal027",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.569,
+    0.592,
+    0.553
+   ],
+   "roughness": [
+    0.35,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "dried blood",
+     "where": "one long side as one big splat with drops",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    },
+    {
+     "what": "brown stains",
+     "where": "grey brown clouds over the lower half",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    },
+    {
+     "what": "rust",
+     "where": "weld rings",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "grey dust",
+     "where": "top",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "dents",
+     "where": "middle of the side",
+     "how": "shallow dished spots 10 to 60 across, seen in the shine"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Brown stained tank steel",
+   "scan": [
+    "Metal027",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.424,
+    0.376,
+    0.282
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "brown stains",
+     "where": "whole stub",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    },
+    {
+     "what": "rust",
+     "where": "weld ring",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "dried blood",
+     "where": "edge toward the floor",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Rusty pale blue paint",
+   "scan": [
+    "PaintedMetal014",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.337,
+    0.376,
+    0.369
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "lips, seams and thin cracks",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "seat edges",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper faces",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "scuffs",
+     "where": "front beam",
+     "how": "grey and black lines 10 to 120 long, mostly along the floor direction"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey dirty tank steel",
+   "Brown stained tank steel",
+   "Rusty pale blue paint",
+   "Dull zinc hardware"
+  ],
+  "labels and print": [
+   "name-plate"
+  ],
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "shell",
+   "ends"
+  ],
+  "vents and grilles": {
+   "absent": "closed tank without air slots"
+  },
+  "hinges and latches": {
+   "absent": "no lid or door on the tank"
+  },
+  "feet and casters": [
+   "base"
+  ],
+  "cables and strain relief": {
+   "absent": "no electric part on the tank"
+  },
+  "welds": [
+   "shell",
+   "ends",
+   "seats"
+  ],
+  "back": [
+   "shell"
+  ],
+  "underside": [
+   "base",
+   "shell"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3600,
+   "keeps": "40 sides, curved ends, stub with bolts, seats with folded edges"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "24 sides, ring seams in the normal map"
+  },
+  {
+   "triangles": 480,
+   "keeps": "14 sides and block base"
+  },
+  {
+   "triangles": 120,
+   "keeps": "8 sides and two boxes"
+  }
+ ],
+ "steps": [
+  "Turn shell, curved ends and stub from the original end radius",
+  "Build the base with lips and both seats, round cut exactly on the shell radius",
+  "Add stub cap, name plate and anchors",
+  "Bake weld bead and ring seams from a small high detail strip",
+  "Paint grey zones after the original, then the blood splat from the game artwork at the same place",
+  "Give the standing copy another dirt offset and no floor scuffs"
+ ],
+ "proof": [
+  "Side with blood splat beside the original",
+  "End view with seat and floor contact",
+  "Close view of weld ring and stub",
+  "Low view between the seats",
+  "Rear side without splat",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Is the base blue or green?",
+   "chosen": "Pale blue grey with much rust, median RGB 86 96 94",
+   "why": "The tint alone is a dark green, 41 63 52, but the game lays two rust and paint pictures over it at 66 and 80 percent, and with them the base looks pale blue grey."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-tk-blue": {
+   "object": "spotted tank on cradle",
+   "source": "https://genemco.com/products/mciver-and-smith-air-storage-tank-700-gallons-pmi421aa",
+   "license": "unstated, reference use only"
+  },
+  "g39-tk-bluef": {
+   "object": "spotted tank on cradle",
+   "source": "https://genemco.com/products/mciver-and-smith-air-storage-tank-700-gallons-pmi421aa",
+   "license": "unstated, reference use only"
+  },
+  "g39-rt-greenback": {
+   "object": "dark receiver tank",
+   "source": "https://genemco.com/products/frick-horizontal-ammonia-receiver-vessel-1200-gallons-obsf010",
+   "license": "unstated, reference use only"
+  },
+  "g39-rt-greenend": {
+   "object": "dark receiver tank",
+   "source": "https://genemco.com/products/frick-horizontal-ammonia-receiver-vessel-1200-gallons-obsf010",
+   "license": "unstated, reference use only"
+  },
+  "g39-rt-blackpipes": {
+   "object": "dark receiver tank",
+   "source": "https://genemco.com/products/el-nickell-horizontal-ammonia-receiver-885-gallons-ssff01092",
+   "license": "unstated, reference use only"
+  },
+  "g39-rt-greenq": {
+   "object": "dark receiver tank",
+   "source": "https://genemco.com/products/frick-horizontal-ammonia-receiver-vessel-1200-gallons-obsf010",
+   "license": "unstated, reference use only"
+  },
+  "g39-fm-gd": {
+   "object": "flywheel motor sets",
+   "source": "https://genemco.com/products/gardner-denver-air-compressor-ccfp396",
+   "license": "unstated, reference use only"
+  },
+  "g39-gr-plat": {
+   "object": "gallery hand rails",
+   "source": "https://genemco.com/products/stainless-steel-platform-with-guard-rails-eeld669ee",
+   "license": "unstated, reference use only"
+  }
+ }
+}

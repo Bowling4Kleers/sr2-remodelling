@@ -1,0 +1,481 @@
+{
+ "object": "Wide black steel stair of the upper galleries",
+ "slug": "black-steel-stair",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   7715,
+   10214,
+   4269
+  ],
+  "features": [
+   "two equal straight flights above each other, 4.27 m wide",
+   "25 dark flat treads per flight, 340 deep and 30 thick, open between them",
+   "saw-tooth side bars 96 wide with flat sloped underside line, one on each side",
+   "thin cross strip 30 by 40 under every tread",
+   "all in nearly black painted metal, no riser plates",
+   "game colors, 0 to 255 on screen: TT_Metal02D_me: tint.py 48,48,48 | TT_Metal02D_me: tint.py 155,156,155 (seen on the faces with its layers 133,133,133)"
+  ],
+  "places": [
+   "sr2_intsrmispolice01 A619 (treads), A620 and A621 (side bars), A618 is its railing; x -621.1 to -613.4, z 399.2 to 403.5, y 5.96 to 16.2"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Steel stair with saw-tooth cut stringers and plate treads, shop welded, 1950s to 1990s",
+  "why": "the stair sheets of Parker Center show steel stairs with plate treads on cut side strings; the original is exactly this form without risers",
+  "sources": [
+   "HABS CA-2923 stair sheet, https://www.loc.gov/item/ca4333/ (seen)",
+   "CRL post railing manual: clamps for 12 and 14 mm glass, post spacing (read)",
+   "VA stair guard detail SD055100-01, dated 03/01/23 (drawing seen, used only for guard shape)"
+  ],
+  "period": {
+   "introduced": "before 1980",
+   "source": "https://en.wikipedia.org/wiki/Curtain_wall_(architecture) (read there) for steel glazing with 1/4 in glass; HABS IL-1105 photos of 1951 stairs and steel members (seen)",
+   "note": "plain welded steel plate work has no product year; the bolt-through glass clamps follow the CRL manual that was read, whose own print year was not noted"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Flight (7670 x 5060 x 4270)",
+   "mm": [
+    7670,
+    5060,
+    4270
+   ],
+   "from": "original A620"
+  },
+  {
+   "what": "Tread (340 x 30 x 4270)",
+   "mm": [
+    340,
+    30,
+    4270
+   ],
+   "from": "original A619"
+  },
+  {
+   "what": "Rise",
+   "mm": 200,
+   "from": "original tread heights 8.42, 8.62, 8.82"
+  },
+  {
+   "what": "Going",
+   "mm": 300,
+   "from": "original tread positions"
+  },
+  {
+   "what": "Side bar width",
+   "mm": 96,
+   "from": "original A620"
+  },
+  {
+   "what": "Cross strip (30 x 40 x 4150)",
+   "mm": [
+    30,
+    40,
+    4150
+   ],
+   "from": "original A620"
+  },
+  {
+   "what": "Tread overlap",
+   "mm": 40,
+   "from": "tread 340 less going 300"
+  },
+  {
+   "what": "Side bar depth below the notch",
+   "mm": 150,
+   "from": "estimate from the original side picture"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-st-open",
+   "g10-st-prison"
+  ],
+  "back": [
+   "g10-st-side"
+  ],
+  "side": [
+   "g37-pk-stairs",
+   "g37-pk-stairdet",
+   "g37-st-copper"
+  ],
+  "top": [
+   "g10-st-down",
+   "g19-st-tread"
+  ],
+  "underside": [
+   "g10-st-under",
+   "g37-st-kings",
+   "g37-st-tower"
+  ]
+ },
+ "parts": [
+  {
+   "id": "side-bars",
+   "shape": "Two saw-tooth bars burnt out of thick plate and boxed to 96 wide: level and upright notches, straight sloped lower edge, corners radius 2",
+   "size_mm": [
+    7670,
+    5060,
+    96
+   ],
+   "joins": "bolted to the gallery edge above and to a foot angle below",
+   "photos": [
+    "g37-pk-stairdet",
+    "g10-st-side"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "ground burn marks on the notch edges",
+    "paint thin on arrises",
+    "dust in each notch"
+   ]
+  },
+  {
+   "id": "treads",
+   "shape": "Plate treads 30 thick made of 6 plate with a folded front lip and ends closed by 6 strips, front edge radius 4",
+   "size_mm": [
+    340,
+    30,
+    4270
+   ],
+   "joins": "four plugs weld to the notches, two to the cross strip",
+   "photos": [
+    "g19-st-tread",
+    "g10-st-down"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "grey walking lanes 700 wide in the middle",
+    "bright front lip",
+    "heel scratches",
+    "flattened gum"
+   ]
+  },
+  {
+   "id": "grip-strips",
+   "shape": "Three rows of raised lozenge dots pressed near the front edge, only 1 high, in the texture",
+   "size_mm": [
+    60,
+    1,
+    3900
+   ],
+   "joins": "part of the tread plate",
+   "photos": [
+    "g4-diakick",
+    "g4-treadkick"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "dots worn off in the walking lane, full of dirt at the sides"
+   ]
+  },
+  {
+   "id": "cross-strips",
+   "shape": "Flat bars 30 deep and 40 high welded level under the rear edge of each tread, 4150 long",
+   "size_mm": [
+    4150,
+    40,
+    30
+   ],
+   "joins": "fillet welded between the side bars",
+   "photos": [
+    "g37-st-tower",
+    "g10-st-under"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "weld spatter",
+    "dust strings",
+    "paint drips"
+   ]
+  },
+  {
+   "id": "head-cleats",
+   "shape": "Angles 100 by 100 by 10 with two bolts at both side bars at the gallery edge, not visible in the original",
+   "size_mm": [
+    100,
+    100,
+    10
+   ],
+   "joins": "bolt the bars to the gallery channel",
+   "photos": [
+    "g37-gr-fascia",
+    "g17-fe-m4"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "bolt heads with chipped paint"
+   ]
+  },
+  {
+   "id": "foot-angles",
+   "shape": "Steel angles 90 by 90 by 8 and 150 long at the foot of each side bar, one anchor bolt each",
+   "size_mm": [
+    150,
+    90,
+    90
+   ],
+   "joins": "bolted through the terrazzo",
+   "photos": [
+    "g37-gr-base"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "mop dirt ring",
+    "rust dot under the washer"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "head-bolt",
+   "type": "hex bolt with washer",
+   "head": "hex",
+   "drive": "none",
+   "finish": "black paint, chipped",
+   "size_mm": [
+    24,
+    15
+   ],
+   "count": 8,
+   "where": "head cleats",
+   "photos": [
+    "g17-fe-m4"
+   ]
+  },
+  {
+   "id": "foot-anchor",
+   "type": "hex anchor bolt",
+   "head": "hex",
+   "drive": "none",
+   "finish": "dull zinc",
+   "size_mm": [
+    19,
+    12
+   ],
+   "count": 4,
+   "where": "foot angles",
+   "photos": [
+    "g37-gr-base"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Black painted steel frame",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    48,
+    48,
+    48
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners from 300 to 1700",
+     "how": "dark grey steel shows as a line 1 to 3 wide"
+    },
+    {
+     "what": "cleaner film",
+     "where": "beside the glass",
+     "how": "pale dried run marks and wipe arcs"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and at door posts",
+     "how": "bare spots 3 to 15, a few with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces of level bars",
+     "how": "grey film, thick where no hand reaches"
+    },
+    {
+     "what": "walking lane",
+     "where": "middle 700 of every tread",
+     "how": "paint worn to dark grey steel, soft edge, bright front lip"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m along the bar, each bar offset; edge wear from a curvature mask in the second UV set"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Black painted steel frame"
+  ],
+  "labels and print": {
+   "absent": "no words on the stair"
+  },
+  "seams and panel gaps": [
+   "treads",
+   "side-bars"
+  ],
+  "vents and grilles": {
+   "absent": "open between the treads"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": [
+   "foot-angles"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable on the stair"
+  },
+  "welds": [
+   "cross-strips",
+   "side-bars"
+  ],
+  "screens and lights": {
+   "absent": "no lamp on the stair"
+  },
+  "back": [
+   "cross-strips",
+   "treads"
+  ],
+  "underside": [
+   "cross-strips",
+   "side-bars"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3300,
+   "keeps": "tread lips with radius, boxed bars, cleats, bolts"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "treads as boxes with one bevel, bars cut out"
+  },
+  {
+   "triangles": 700,
+   "keeps": "treads as boxes, bars as saw-tooth planes"
+  },
+  {
+   "triangles": 160,
+   "keeps": "one stepped plane with alpha gaps and two bars"
+  }
+ ],
+ "steps": [
+  "Take the notch line of A620 and make one boxed side bar, mirror it to the other side.",
+  "Build one tread with folded lip and strips and place it 25 times.",
+  "Add cross strips, head cleats and foot angles.",
+  "Copy the flight 5120 higher for the second one.",
+  "Lay out all treads on one strip texture with four different wear pictures and use them in mixed order.",
+  "Check that the rail family black-bar-railing stands on the tread ends at its original points."
+ ],
+ "proof": [
+  "Both flights from the hall beside the original.",
+  "From below with strips and open gaps.",
+  "Tread front lip with lane and dots from 1 m.",
+  "Head cleat at the gallery edge.",
+  "Side bar notch with weld and dust."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Object names glass and supports",
+   "chosen": "both are dark steel",
+   "why": "the list calls A619 glass, but its material is metal tinted 0.23"
+  }
+ ],
+ "open": [],
+ "repeats": "two flights",
+ "max_distance_to_old_surface_mm": 8,
+ "openings": [],
+ "photo_sources": {
+  "g10-st-open": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(07).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-prison": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Prison_(4692413655).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-side": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_71.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-pk-stairs": {
+   "object": "police hq",
+   "source": "https://www.loc.gov/item/ca4333",
+   "license": "unstated, reference use only"
+  },
+  "g37-st-copper": {
+   "object": "steel stair",
+   "source": "https://commons.wikimedia.org/wiki/File:Copper_Row_access_stairs,_Bermondsey,_London,_England.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-down": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(08).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-under": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_72.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-st-kings": {
+   "object": "steel stair",
+   "source": "https://commons.wikimedia.org/wiki/File:King%27s_Cross_Central_development_Coal_Drops_Yard_steps,_London,_England.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-st-tower": {
+   "object": "steel stair",
+   "source": "https://commons.wikimedia.org/wiki/File:2007-04-12Lembergturm08.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-diakick": {
+   "object": "metal door",
+   "source": "https://www.chequered-plate.com/chequered-plate/door-kick-plates.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-treadkick": {
+   "object": "isolation door",
+   "source": "https://www.tread-ware.com/collections/metal-door-trim",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-fascia": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 10)",
+   "license": "unstated, reference use only"
+  },
+  "g17-fe-m4": {
+   "object": "fire escape",
+   "source": "https://commons.wikimedia.org/wiki/File:Feuerleiter_in_Manhattan_004.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-base": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 9)",
+   "license": "unstated, reference use only"
+  }
+ }
+}

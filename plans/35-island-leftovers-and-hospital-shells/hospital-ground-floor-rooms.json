@@ -1,0 +1,901 @@
+{
+ "object": "Hospital ground floor: entry hall, atrium hall, waiting room, corridors, open ward and round columns",
+ "slug": "hospital-ground-floor-rooms",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   64000,
+   61250,
+   4500
+  ],
+  "features": [
+   "grey trowelled plaster walls without tile",
+   "cream floor tiles with black diamonds",
+   "pinkish ceiling with 2 m fields",
+   "wide openings without door frames",
+   "round grey columns with a pale foot ring and a pale band at knee height",
+   "one square opening in the ceiling below the atrium",
+   "no words"
+  ],
+  "places": [
+   "sr2_intbamishospital object 430 (whole ground floor), floor at 2.00, ceiling at 6.50",
+   "columns: objects 145, 146, 475, 476, 477, 479",
+   "rooms by x and z: entry -5..5, 9..20; atrium hall -13..13, -9..9; waiting -23..-13, -7..7; east corridor 13..41, -2..3; lift lobby 36..41, -8..-2; west corridor -13..-8, -41..-9; ward -8..10, -33..-15; lift lobby 11..16, -36..-30; back corridor z -41..-36",
+   "reception desk, benches, beds, curtains, lamps, lift doors and signs are props of group 34 and older groups"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "American general hospital ground floor of about 1950, plaster on masonry with terrazzo tile floor and a later lay-in ceiling",
+  "why": "Hospital lobbies with round columns on dark bases, plain plaster and shiny pale floors are shown by the Portsmouth survey; the diamond floor follows precast terrazzo tile of Cook County Hospital; the ceiling is the lay-in type of the Roanoke corridor.",
+  "sources": [
+   "https://www.loc.gov/item/va1823/ (survey photos of Portsmouth Naval Hospital looked at)",
+   "https://ntma.com/elegant-centenarian-avoids-the-wrecking-ball/ (page read: Cook County Hospital of 1916 had floors of precast cement terrazzo tile, a colour set per storey, no divider strips; closed 2002, floor and base damage extensive)",
+   "https://www.loc.gov/item/va1521/ (survey photos of Roanoke Veterans hospital, building 6, looked at)"
+  ],
+  "period": {
+   "introduced": "by 1916",
+   "source": "https://ntma.com/elegant-centenarian-avoids-the-wrecking-ball/ (page read: Cook County Hospital of 1916 had floors of precast cement terrazzo tile, a colour set per storey, no divider strips; closed 2002, floor and base damage extensive)",
+   "note": "Terrazzo tile floor proven for 1916 on that page. Glazed facing tile: early 20th century by its maker. The corridor ceiling type stands in the undated survey photo of the Roanoke veterans hospital, building 6."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole storey, length, width, height",
+   "mm": [
+    64000,
+    61250,
+    4500
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "atrium hall, length, width",
+   "mm": [
+    26000,
+    18000
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "entry hall, width, length",
+   "mm": [
+    10000,
+    11000
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "waiting room",
+   "mm": [
+    10000,
+    14000
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "open ward",
+   "mm": [
+    18000,
+    18000
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "east corridor, length, width",
+   "mm": [
+    28000,
+    5000
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "opening height",
+   "mm": 2440,
+   "from": "original mesh: head at 4.44 above floor 2.00"
+  },
+  {
+   "what": "hole in the hall ceiling",
+   "mm": [
+    12000,
+    12000
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "column, diameter, height",
+   "mm": [
+    1077,
+    4500
+   ],
+   "from": "original mesh, measured in world space"
+  },
+  {
+   "what": "column shaft below the band",
+   "mm": 600,
+   "from": "original mesh: band at 2.60"
+  },
+  {
+   "what": "floor tile module",
+   "mm": 1000,
+   "from": "texture repeat 2.0 m with two tiles"
+  },
+  {
+   "what": "ceiling field",
+   "mm": 2000,
+   "from": "texture repeat 2.0 m"
+  },
+  {
+   "what": "plaster thickness at corners",
+   "mm": 20,
+   "from": "estimate"
+  }
+ ],
+ "views": {
+  "front": [
+   "g35-pn-lobby",
+   "g35-pn-lobby2",
+   "g35-pn-corr"
+  ],
+  "side": [
+   "g35-pn-gallery",
+   "g35-pn-lift"
+  ],
+  "back": {
+   "none": "Only the room side is ever seen and no photo of the rear of this wall build-up was found.",
+   "tried": [
+    "Library words plaster wall rear, lath",
+    "survey photos of ruined hospital corridors g35-is-corr show the brick core only"
+   ],
+   "instead": "Leave the rear open. Close only the reveals of openings to the depth given in the sizes."
+  },
+  "top": [
+   "g35-ch-hole",
+   "g35-ch-foot"
+  ],
+  "underside": [
+   "g35-ro-room",
+   "g4-ceilstain"
+  ]
+ },
+ "parts": [
+  {
+   "id": "terrazzo-floor",
+   "shape": "Precast terrazzo tiles 1000 square with clipped corners and a black diamond inset 200 across at every crossing, joints 4 wide and 1 deep, laid on the exact grid of the original picture. Flat areas carry no triangles; chips and joints come from the height picture.",
+   "size_mm": [
+    64000,
+    61250,
+    0
+   ],
+   "joins": "level with the wall foot under the wall base",
+   "photos": [
+    "g35-ch-foot",
+    "g35-ch-hole",
+    "g4-terrazzostrip",
+    "g4-terrworn"
+   ],
+   "material": "Cream terrazzo floor tile",
+   "details": [
+    "dull lane",
+    "cracked tiles",
+    "patched tile of plain grey cement",
+    "wheel arcs at turns",
+    "three filled bolt holes where a counter stood"
+   ]
+  },
+  {
+   "id": "black-insets",
+   "shape": "Black terrazzo diamonds, 200 from corner to corner, set at each floor crossing with a 3 joint on four sides; picture only, one inset per room is missing and filled with grey cement.",
+   "size_mm": [
+    141,
+    141,
+    0
+   ],
+   "joins": "in the clipped corners of the floor tiles",
+   "photos": [
+    "g35-ch-foot",
+    "g35-ch-pier"
+   ],
+   "material": "Black terrazzo inset",
+   "details": [
+    "chipped corners",
+    "haze",
+    "cement filled spot"
+   ]
+  },
+  {
+   "id": "plaster-walls",
+   "shape": "Smooth grey trowelled plaster walls, 4500 high, straight, with steel corner beads of radius 4 at all outer corners. Openings keep their original places; each gets a plaster reveal of the full wall depth and a pale steel guard strip 90 wide to 1200 high.",
+   "size_mm": [
+    64000,
+    200,
+    4500
+   ],
+   "joins": "meets ceiling angle and rubber base",
+   "photos": [
+    "g35-pn-lift",
+    "g35-pn-lobby",
+    "g35-se-corr2",
+    "g35-ro-corr"
+   ],
+   "material": "Grey hospital wall plaster",
+   "details": [
+    "trowel sweep",
+    "hairlines from opening corners",
+    "filled holes",
+    "bed scuffs",
+    "bare bead at two corners"
+   ]
+  },
+  {
+   "id": "corner-guards",
+   "shape": "Pale metal strips folded 45 by 45, 1.5 thick, 1200 high, on opening corners and corridor corners, lower end 5 above the base. An addition, thinner than 2.",
+   "size_mm": [
+    45,
+    45,
+    1200
+   ],
+   "joins": "on the plaster with four flat screws",
+   "photos": [
+    "g35-ro-corr",
+    "g35-pn-lift"
+   ],
+   "material": "Worn pale metal trim",
+   "details": [
+    "dents",
+    "bright rub",
+    "top edge dirt",
+    "one guard bent open"
+   ]
+  },
+  {
+   "id": "wall-base",
+   "shape": "Black rubber base 100 high, 3 thick, with a coved toe of radius 12, folded round corners, joints each 1220. The original has none; it stays inside the wall line by 3 and hides the floor joint.",
+   "size_mm": [
+    1220,
+    3,
+    100
+   ],
+   "joins": "glued on the wall foot",
+   "photos": [
+    "g35-ro-corr",
+    "g35-pn-corr",
+    "g35-ro-room"
+   ],
+   "material": "Dark rubber wall base",
+   "details": [
+    "lifted ends",
+    "heel marks",
+    "mop haze",
+    "one short piece missing beside a door"
+   ]
+  },
+  {
+   "id": "grid-ceiling",
+   "shape": "Lay-in board ceiling 4500 above the floor. Main tees on the original 2000 by 2000 lines, 24 wide and dark at the board edge; finer tees between them divide each field into eight boards of 500 by 1000 that lie 6 above the flange. Only the main tee flange is geometry in the finest level.",
+   "size_mm": [
+    64000,
+    61250,
+    0
+   ],
+   "joins": "wall angle 22 wide all round; lamps of group 34 hang from the tee lines",
+   "photos": [
+    "g35-ro-corr",
+    "g35-ro-room",
+    "g4-tbargrid",
+    "g4-fissured",
+    "g4-ceilstain"
+   ],
+   "material": "Pinkish grey ceiling board",
+   "details": [
+    "water rings",
+    "board shifted by 6",
+    "two replaced whiter boards",
+    "sprinkler hole filled"
+   ]
+  },
+  {
+   "id": "ceiling-tees",
+   "shape": "Steel tees and wall angle of the ceiling, flange 24 wide, wall angle 22, joint lines each 2000 and slots at the crossings. Strip with 2 triangles per run in the first two levels, picture later.",
+   "size_mm": [
+    2000,
+    24,
+    2
+   ],
+   "joins": "boards rest on the flanges",
+   "photos": [
+    "g4-tbargrid",
+    "g2-suspension-canopy-frame",
+    "g35-ro-corr"
+   ],
+   "material": "Dull ceiling grid steel",
+   "details": [
+    "rust bloom near stains",
+    "bent flange",
+    "paint worn at the crossing"
+   ]
+  },
+  {
+   "id": "hall-ceiling-edge",
+   "shape": "Edge of the square hole over the hall: ceiling ends in a pale metal trim 60 high, plaster face 500 up to the next floor with one level joint; the glass and rails above belong to hospital-atrium.",
+   "size_mm": [
+    12000,
+    12000,
+    500
+   ],
+   "joins": "joins the shaft of hospital-atrium at height 7.00",
+   "photos": [
+    "g35-pn-gallery"
+   ],
+   "material": "Worn pale metal trim",
+   "details": [
+    "joint cover plates each 3000",
+    "dust on the ledge",
+    "two finger marks"
+   ]
+  },
+  {
+   "id": "round-columns",
+   "shape": "Round columns with 48 sides in the finest level instead of 12, diameter 1040 at the shaft, keeping the 1077 outline over the rings; smooth plaster on concrete.",
+   "size_mm": [
+    1077,
+    1077,
+    4500
+   ],
+   "joins": "foot ring on the floor, top runs into the ceiling with a trim ring 30 wide",
+   "photos": [
+    "g35-pn-lobby",
+    "g35-pn-gallery",
+    "g30-alc-cols"
+   ],
+   "material": "Grey hospital wall plaster",
+   "details": [
+    "vertical hairline",
+    "bump marks at 300 to 900",
+    "patched chip near the ring"
+   ]
+  },
+  {
+   "id": "column-rings",
+   "shape": "Pale metal foot ring 110 high with sloped top and a band 45 high at 600, both standing 18 proud, each made of two half rings with a visible butt joint and two flat screws.",
+   "size_mm": [
+    1077,
+    1077,
+    110
+   ],
+   "joins": "screwed round the column",
+   "photos": [
+    "g35-pn-lobby2",
+    "g35-pn-gallery"
+   ],
+   "material": "Worn pale metal trim",
+   "details": [
+    "joint gap 1",
+    "dents from beds",
+    "dirt line above",
+    "mop haze below"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "guard-screw",
+   "type": "flat head screw",
+   "head": "8 across",
+   "drive": "cross",
+   "finish": "worn pale metal",
+   "size_mm": [
+    8,
+    8,
+    2
+   ],
+   "count": 4,
+   "where": "on each corner guard at 60, 430, 800 and 1140 of its height",
+   "photos": [
+    "g3-switch-plate"
+   ]
+  },
+  {
+   "id": "ring-screw",
+   "type": "flat head screw",
+   "head": "10 across",
+   "drive": "slot",
+   "finish": "worn pale metal",
+   "size_mm": [
+    10,
+    10,
+    2
+   ],
+   "count": 4,
+   "where": "two beside each ring joint",
+   "photos": [
+    "g3-switch-plate"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Cream terrazzo floor tile",
+   "scan": [
+    "Concrete046",
+    "Concrete031",
+    "SurfaceImperfections008",
+    "Scratches002",
+    "Scratches005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.785,
+    0.78,
+    0.69
+   ],
+   "roughness": [
+    0.24,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "dull walking lane",
+     "where": "middle 1500 of corridors and in front of doors",
+     "how": "polish lost, roughness up to 0.6, colour 6 percent darker; edges by the walls stay shinier"
+    },
+    {
+     "what": "dirt in joints",
+     "where": "all joints and around the dark insets",
+     "how": "grey-brown line 2 to 4 wide, darker at doors"
+    },
+    {
+     "what": "hairline cracks and chips",
+     "where": "about 1 tile in 40, corners by lifts and doors",
+     "how": "crack under 0.5 filled with dirt; chip 5 to 20 with grey fill"
+    },
+    {
+     "what": "wheel marks",
+     "where": "lift lobbies and turns into rooms",
+     "how": "thin black rubber arcs 300 to 1500 long"
+    }
+   ],
+   "uv": "marble chips of 2 to 9 drawn in a 4 x 4 m sheet at 1024 px per m; four tile tints; second UV for lane, spills and dirt"
+  },
+  {
+   "name": "Black terrazzo inset",
+   "scan": [
+    "Concrete049",
+    "Concrete031",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.17,
+    0.17,
+    0.155
+   ],
+   "roughness": [
+    0.25,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "grey haze",
+     "where": "whole face",
+     "how": "cleaning film, lighter in the walking lane"
+    },
+    {
+     "what": "chips",
+     "where": "corners",
+     "how": "pale 2 to 6 nicks"
+    },
+    {
+     "what": "dirt edge",
+     "where": "joint",
+     "how": "brown line 2 wide"
+    }
+   ],
+   "uv": "on the floor sheet, 1024 px per m, four different insets"
+  },
+  {
+   "name": "Grey hospital wall plaster",
+   "scan": [
+    "painted_plaster_wall",
+    "PaintedPlaster016",
+    "Concrete034",
+    "SurfaceImperfections010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.45,
+    0.44,
+    0.42
+   ],
+   "roughness": [
+    0.65,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "bed scuffs",
+     "where": "band 250 to 1000 above floor",
+     "how": "black and pale lines 50 to 900 long"
+    },
+    {
+     "what": "filled holes",
+     "where": "behind former fixtures",
+     "how": "smooth lighter patches 40 to 200"
+    },
+    {
+     "what": "hand dirt",
+     "where": "door sides at 900 to 1500",
+     "how": "darker, greasier, roughness 0.5"
+    },
+    {
+     "what": "chipped corners",
+     "where": "outer corners",
+     "how": "plaster lost to the steel bead, bead rust in 2 places"
+    }
+   ],
+   "uv": "6 by 4.5 m sheet at 512 px per m with trowel relief under 1; second UV for scuffs and patches"
+  },
+  {
+   "name": "Pinkish grey ceiling board",
+   "scan": [
+    "Chipboard005",
+    "PaintedPlaster016",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.775,
+    0.75,
+    0.735
+   ],
+   "roughness": [
+    0.8,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "water rings",
+     "where": "under roof and pipes, 1 field in 30",
+     "how": "brown ring lines 200 to 700, pale inside"
+    },
+    {
+     "what": "dust fans",
+     "where": "round air outlets and lamps",
+     "how": "grey streaks to 400"
+    },
+    {
+     "what": "handling marks",
+     "where": "boards by corridors doors",
+     "how": "grey thumb marks and broken corners"
+    },
+    {
+     "what": "sag",
+     "where": "large rooms, 1 in 25",
+     "how": "board hangs 3 to 8 in the middle"
+    }
+   ],
+   "uv": "four boards of different fissures, 1024 px per m; second UV for rings and dust"
+  },
+  {
+   "name": "Dull ceiling grid steel",
+   "scan": [
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.6,
+    0.585,
+    0.57
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rust bloom",
+     "where": "near water rings",
+     "how": "orange points in the paint"
+    },
+    {
+     "what": "dirt line",
+     "where": "board side of the flange",
+     "how": "dark line 1 wide"
+    },
+    {
+     "what": "bent flange",
+     "where": "2 places per room",
+     "how": "wave of 3 over 200"
+    }
+   ],
+   "uv": "strip along the length on the ceiling sheet, 1024 px per m"
+  },
+  {
+   "name": "Dark rubber wall base",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.115,
+    0.115,
+    0.11
+   ],
+   "roughness": [
+    0.4,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "mop film",
+     "where": "lower 40",
+     "how": "grey streaks"
+    },
+    {
+     "what": "heel marks",
+     "where": "whole length",
+     "how": "pale lines"
+    },
+    {
+     "what": "lifted end",
+     "where": "2 joints per room",
+     "how": "end stands 3 off the wall, dirt behind"
+    }
+   ],
+   "uv": "trim strip along the length, 1024 px per m, three different wear stretches"
+  },
+  {
+   "name": "Worn pale metal trim",
+   "scan": [
+    "Metal049A",
+    "PaintedMetal003",
+    "Scratches003",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.66,
+    0.66,
+    0.655
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "rub",
+     "where": "trolley height 250 to 1000",
+     "how": "bare brighter lines"
+    },
+    {
+     "what": "dents",
+     "where": "lower half",
+     "how": "shallow 10 to 60"
+    },
+    {
+     "what": "dirt",
+     "where": "top edge and joints",
+     "how": "grey line"
+    }
+   ],
+   "uv": "trim strip along the length, 1024 px per m, three different wear stretches"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Cream terrazzo floor tile",
+   "Black terrazzo inset",
+   "Grey hospital wall plaster",
+   "Pinkish grey ceiling board",
+   "Dull ceiling grid steel",
+   "Dark rubber wall base",
+   "Worn pale metal trim"
+  ],
+  "labels and print": {
+   "absent": "the shell carries no words in the original; signs in these rooms are props of group 34"
+  },
+  "seams and panel gaps": [
+   "terrazzo-floor",
+   "grid-ceiling",
+   "wall-base",
+   "column-rings"
+  ],
+  "vents and grilles": {
+   "absent": "the original shell shows no vent; none is drawn on its walls or ceiling"
+  },
+  "hinges and latches": {
+   "absent": "all openings in this shell are free passages without a door leaf"
+  },
+  "feet and casters": [
+   "column-rings",
+   "wall-base"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable is visible on the shell, lamps and wall boxes with cables are props of group 34"
+  },
+  "welds": {
+   "absent": "plaster, tile, boards and screwed trims have no welded joint"
+  },
+  "screens and lights": {
+   "absent": "lamps hang below this ceiling as separate props; the shell itself does not glow"
+  },
+  "back": [
+   "plaster-walls",
+   "wall-base"
+  ],
+  "underside": [
+   "grid-ceiling",
+   "ceiling-tees",
+   "hall-ceiling-edge"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 26000,
+   "keeps": "reveals, beads, guards, base with cove, tee flanges near the path, columns 48 sides with ring joints"
+  },
+  {
+   "triangles": 11000,
+   "keeps": "reveals, base as flat strip, columns 24 sides, rings without joint"
+  },
+  {
+   "triangles": 3800,
+   "keeps": "walls with openings, columns 16 sides, rings as single band"
+  },
+  {
+   "triangles": 900,
+   "keeps": "original outline, columns 12 sides, no trims"
+  }
+ ],
+ "steps": [
+  "Take floor plan, openings and column places from mesh 430 and the column meshes at world scale.",
+  "Rebuild walls as clean planes, cut openings, add reveals and beads.",
+  "Lay floor and ceiling as single planes per room with the grid origin of the original pictures.",
+  "Build one column with rings and use it six times, each turned by another 60 degrees.",
+  "Add base, corner guards, tee strips and hall edge.",
+  "Draw the second UV: walking lanes from entry to lifts and ward, scuff bands, water rings away from the hall hole.",
+  "Lightmap sized UVs, four detail levels, collision from the original."
+ ],
+ "proof": [
+  "entry hall from the door side beside the original picture",
+  "ward with columns at eye height",
+  "column foot close with ring joint and scuffs",
+  "floor from above with chipped tile, inset and lane",
+  "ceiling corner with tee, angle and water ring",
+  "atrium hall looking up to the hole edge",
+  "overlay of plan with all openings in mm"
+ ],
+ "reuse": [
+  "materials and floor, ceiling and base parts are shared by all hospital room plans of this folder",
+  "3-ward-fittings/wall-guard for the rails that hang in the corridors upstairs",
+  "group 34: round-reception-desk, waiting-bench, waiting-chair, ward-signs, water-puddles"
+ ],
+ "decisions": [
+  {
+   "question": "Is a 1000 square floor tile real?",
+   "chosen": "Size kept, built as large precast terrazzo tile",
+   "why": "Hospital floors of precast cement terrazzo tile are proven for 1916; no source for a tile as large as 1000 was found. The size is the look of these rooms, so it stays and is marked as larger than usual."
+  },
+  {
+   "question": "How is the ceiling divided?",
+   "chosen": "Main lines at 2000 kept, fine tees between them",
+   "why": "A field of 2 by 2 m is no real board size. The strong lines stay where the original has them; thin tees split each field into eight boards of 500 by 1000, close to the usual 2 by 4 feet."
+  },
+  {
+   "question": "May a dark wall base be added?",
+   "chosen": "Yes, 100 high and 3 thick",
+   "why": "The original wall meets the floor without any trim. Every hospital corridor photo saved here shows a dark base. It is thin enough to leave size and silhouette alone."
+  },
+  {
+   "question": "Were round columns meant smooth or faceted?",
+   "chosen": "Round, 48 sides",
+   "why": "The original has 12 sides only to save triangles; brief asks for round things to be round. The outer size stays 1077."
+  }
+ ],
+ "open": [],
+ "max_distance_to_old_surface_mm": 18,
+ "room_uv_note": "Room pieces share trim sheets and tiling sheets. A second UV set holds one large dirt mask per wall, floor or ceiling, so the tiling sheet can repeat while dirt and paint loss never do.",
+ "repeat_note": "Repeats are hidden in three ways: the tiling sheet holds at least 3 by 3 m of different boards, tiles or plaster; neighbouring pieces start at a different offset; the second UV set carries one-off dirt drawn for this room only.",
+ "photo_sources": {
+  "g35-pn-corr": {
+   "object": "hospital shell",
+   "source": "https://www.loc.gov/item/va1823/",
+   "license": "unstated, reference use only"
+  },
+  "g35-pn-gallery": {
+   "object": "hospital shell",
+   "source": "https://www.loc.gov/item/va1823/",
+   "license": "unstated, reference use only"
+  },
+  "g35-pn-lift": {
+   "object": "hospital shell",
+   "source": "https://www.loc.gov/item/va1823/",
+   "license": "unstated, reference use only"
+  },
+  "g35-ch-hole": {
+   "object": "hospital shell",
+   "source": "https://ntma.com/elegant-centenarian-avoids-the-wrecking-ball/",
+   "license": "unstated, reference use only"
+  },
+  "g35-ch-foot": {
+   "object": "hospital shell",
+   "source": "https://ntma.com/elegant-centenarian-avoids-the-wrecking-ball/",
+   "license": "unstated, reference use only"
+  },
+  "g35-ro-room": {
+   "object": "hospital shell",
+   "source": "https://www.loc.gov/item/va1521/",
+   "license": "unstated, reference use only"
+  },
+  "g4-ceilstain": {
+   "object": "ward walls and floor",
+   "source": "https://www.uksuspendedceilings.co.uk/ceiling-tiles/replacement-ceiling-tiles-grid/",
+   "license": "unstated, reference use only"
+  },
+  "g4-terrazzostrip": {
+   "object": "ward walls and floor",
+   "source": "https://terrazzco.com/divider-strips-in-terrazzo-flooring/",
+   "license": "unstated, reference use only"
+  },
+  "g4-terrworn": {
+   "object": "ward walls and floor",
+   "source": "https://360floorcare.ca/em_portfolios/terrazzo-stripping-and-polishing-hospital/",
+   "license": "unstated, reference use only"
+  },
+  "g35-ch-pier": {
+   "object": "hospital shell",
+   "source": "https://ntma.com/elegant-centenarian-avoids-the-wrecking-ball/",
+   "license": "unstated, reference use only"
+  },
+  "g35-se-corr2": {
+   "object": "hospital shell",
+   "source": "https://www.loc.gov/item/dc0362/",
+   "license": "unstated, reference use only"
+  },
+  "g35-ro-corr": {
+   "object": "hospital shell",
+   "source": "https://www.loc.gov/item/va1521/",
+   "license": "unstated, reference use only"
+  },
+  "g4-tbargrid": {
+   "object": "ward walls and floor",
+   "source": "https://engineeringdiscoveries.com/how-to-install-a-suspended-ceiling/",
+   "license": "unstated, reference use only"
+  },
+  "g4-fissured": {
+   "object": "ward walls and floor",
+   "source": "https://www.grainger.com/product/ARMSTRONG-Ceiling-Tile-Fissured-5NGK3",
+   "license": "unstated, reference use only"
+  },
+  "g2-suspension-canopy-frame": {
+   "object": "suspension canopy",
+   "source": "https://strutinstallation.com/systems/surgical-examination-lights/",
+   "license": "unstated, reference use only"
+  },
+  "g30-alc-cols": {
+   "object": "visitor and phone hall shell",
+   "source": "https://commons.wikimedia.org/wiki/File:2015-06-27_Alcatraz.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-switch-plate": {
+   "object": "switch",
+   "source": "https://commons.wikimedia.org/wiki/File:2017-10-05_07_39_50_Light_switch_in_the_%22on%22_position_within_the_upper_air_shelter_at_the_National_Weather_Service%27s_Baltimore-Washington_Weather_Forecast_Office_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

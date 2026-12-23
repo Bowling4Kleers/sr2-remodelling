@@ -1,0 +1,562 @@
+{
+ "object": "Wooden crates with DRY GOODS stencil and yellow CAUTION bands",
+ "slug": "dry-goods-shipping-crates",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   2129,
+   1629,
+   1797
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: GreyTileB01_wo [179 155 122] in set big. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: GreyTileB01_wo [179 155 122] looks like [149 130 100] through CrateDecalA03*0.80, CrateGrimeA01*1.00. Compare the finished model with these second numbers",
+   "large closed crate of light brown boards",
+   "slanted boards in framed fields on all sides and on top",
+   "thick base and top frame",
+   "blue stencil DRY GOODS",
+   "yellow black CAUTION sticker on two faces and yellow tape pieces over corners and top frame",
+   "low version 1978 x 1200 x 1323"
+  ],
+  "places": [
+   "World position x, height, z in metres. 11 in sr2_intfamismeatplant: object 331 at -561.1, 5.7, 619.0; object 746 at -555.4, 5.9, 609.4; object 758 at -553.9, 5.7, 617.3; object 759 at -553.3, 7.4, 619.7; object 760 at -553.3, 5.7, 619.7; object 808 at -545.1, 6.7, 564.9; object 809 at -540.1, 5.7, 562.2; object 810 at -558.1, 16.6, 620.0; object 811 at -545.3, 5.5, 563.5; object 812 at -545.2, 5.5, 565.8; object 813 at -543.9, 5.5, 565.1. Crates stand in the loading corridor, hall and process side."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "framed wooden shipping crate with diagonal sheathing",
+  "why": "The crate photos show frame boards over sheathing, nail rows, corner joints, skids and splintered edges.",
+  "sources": [
+   "framed shipping crate - https://commons.wikimedia.org/wiki/File:240_MM_gun_shipping_crate_-_DPLA_-_c69e2dc78c4a527343cda41a17bc496a.jpg",
+   "plywood sheathed crate open - https://commons.wikimedia.org/wiki/File:Plywood_sheathed_crate_2014-03-25.jpg",
+   "engine cradle of timber - https://commons.wikimedia.org/wiki/File:Airplane-engine-cradle-crate-vol-case.jpg",
+   "wood cable reels - https://commons.wikimedia.org/wiki/File:Cable_reels_in_Finland.jpg",
+   "reel with steel wire; hub bolts - https://commons.wikimedia.org/wiki/File:Steel_wire_reel_in_Finland.jpg"
+  ],
+  "period": {
+   "introduced": "by 1930",
+   "source": "https://en.wikipedia.org/wiki/Plastic_crate (Wikipedia, Plastic crate)",
+   "note": "Page opened and the year read there. The page names a 1930 handbook on the design of nailed wooden shipping crates."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "big crate (2129 x 1629 x 1797)",
+   "mm": [
+    2129,
+    1629,
+    1797
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "low crate (1978 x 1200 x 1323)",
+   "mm": [
+    1978,
+    1200,
+    1323
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "frame board width",
+   "mm": 150,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "frame board thickness",
+   "mm": 32,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "diagonal board width",
+   "mm": 110,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "board gap",
+   "mm": 3,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "skid height",
+   "mm": 95,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "sticker (760 x 520)",
+   "mm": [
+    760,
+    520
+   ],
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-cr-sheath",
+   "g37-cr-row"
+  ],
+  "back": [
+   "g37-cr-sheath",
+   "g37-cr-frame"
+  ],
+  "side": [
+   "g37-cr-row",
+   "g37-cr-frame"
+  ],
+  "top": {
+   "none": "crate rows are only shown from standing height",
+   "tried": [
+    "Flickr tag fishcrate",
+    "Flickr tags shrimp market",
+    "Flickr tags clams market",
+    "Flickr tag cardboardbox",
+    "Flickr tag woodencrate",
+    "Flickr tag palletjack"
+   ],
+   "instead": "build framed top with slanted boards, dust and a shoe print"
+  },
+  "underside": [
+   "g37-cr-cradle"
+  ]
+ },
+ "parts": [
+  {
+   "id": "sheathing",
+   "shape": "Slanted boards 110 wide at 25 degrees, each with its own small height offset of 1 to 3 and open gaps.",
+   "size_mm": [
+    1830,
+    1330,
+    20
+   ],
+   "joins": "nailed to the inner frame",
+   "photos": [
+    "g37-cr-sheath",
+    "g37-cr-frame"
+   ],
+   "material": "Old crate boards",
+   "details": [
+    "knots",
+    "gaps 3",
+    "two split boards"
+   ]
+  },
+  {
+   "id": "frame-boards",
+   "shape": "Upright and level frame boards 150 wide round each face with butt joints.",
+   "size_mm": [
+    2129,
+    150,
+    32
+   ],
+   "joins": "two nails at every crossing",
+   "photos": [
+    "g37-cr-frame",
+    "g37-cr-sheath"
+   ],
+   "material": "Old crate boards",
+   "details": [
+    "end grain",
+    "splinters",
+    "bent nail"
+   ]
+  },
+  {
+   "id": "base",
+   "shape": "Thick base frame with ledge and three skids, fork openings between.",
+   "size_mm": [
+    2129,
+    190,
+    1797
+   ],
+   "joins": "skids bolted from below",
+   "photos": [
+    "g37-cr-cradle",
+    "g37-cr-row"
+   ],
+   "material": "Old crate boards",
+   "details": [
+    "fork damage",
+    "dark wet lower rim"
+   ]
+  },
+  {
+   "id": "top",
+   "shape": "Framed lid with slanted boards, frame rim overlaps the walls by 40.",
+   "size_mm": [
+    2129,
+    60,
+    1797
+   ],
+   "joins": "nails each 200",
+   "photos": [
+    "g37-cr-frame"
+   ],
+   "material": "Old crate boards",
+   "details": [
+    "raised nail",
+    "dust",
+    "lifted board"
+   ]
+  },
+  {
+   "id": "straps",
+   "shape": "Two thin steel straps round the low crate with crimp seals. Flat steel band that bends sharply over the frame edges and lies tight on the boards.",
+   "size_mm": [
+    19,
+    1200,
+    1
+   ],
+   "joins": "crimped seal on top",
+   "photos": [
+    "g37-cr-wire"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "strap pressed into the edge",
+    "rust bleed"
+   ]
+  },
+  {
+   "id": "caution-print",
+   "shape": "Yellow sticker with black frame on two faces, tape pieces over the frame corners.",
+   "size_mm": [
+    760,
+    520,
+    0
+   ],
+   "joins": "glued flat, follows board gaps as cracks",
+   "photos": [
+    "g18-ws-enamel",
+    "g24-fb-used"
+   ],
+   "material": "Yellow caution film",
+   "details": [
+    "torn corner",
+    "wrinkles over gaps"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "nail",
+   "type": "common nail",
+   "head": "flat round",
+   "drive": "none",
+   "finish": "rusty",
+   "size_mm": [
+    10,
+    1.5,
+    10
+   ],
+   "count": 148,
+   "where": "frame crossings and boards",
+   "photos": [
+    "g37-cr-sheath"
+   ]
+  },
+  {
+   "id": "skid-bolt",
+   "type": "carriage bolt",
+   "head": "domed",
+   "drive": "none",
+   "finish": "rusty",
+   "size_mm": [
+    24,
+    6,
+    24
+   ],
+   "count": 12,
+   "where": "base frame",
+   "photos": [
+    "g37-cr-cradle"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "goods",
+   "text": "DRY GOODS",
+   "symbol": "",
+   "source": "game texture, original stencil wording in blue",
+   "size_mm": [
+    900,
+    170
+   ],
+   "place": "two long faces, low",
+   "sits": "flat stencil paint in the grain",
+   "brand": "none",
+   "brand_file": "",
+   "brand_texture": ""
+  },
+  {
+   "id": "caution",
+   "text": "CAUTION with four lines DO NOT DROP, KEEP DRY, THIS SIDE UP, USE HAND TRUCK",
+   "symbol": "",
+   "source": "game texture CrateDecalA03, heading kept, small lines cannot be read",
+   "size_mm": [
+    700,
+    460
+   ],
+   "place": "two faces",
+   "sits": "flat sticker",
+   "brand": "none",
+   "brand_file": "",
+   "brand_texture": ""
+  }
+ ],
+ "materials": [
+  {
+   "name": "Old crate boards",
+   "scan": [
+    "Planks023A",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.702,
+    0.608,
+    0.478
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "dents",
+     "where": "frame edges",
+     "how": "shallow dished spots 10 to 60 across, seen in the shine"
+    },
+    {
+     "what": "water marks",
+     "where": "lowest 200 darker",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    },
+    {
+     "what": "grey dust",
+     "where": "top",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "split ends",
+     "where": "board ends",
+     "how": "thin cracks 20 to 120 long"
+    },
+    {
+     "what": "rust",
+     "where": "nail heads bleed 5 to 20 down",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Yellow caution film",
+   "scan": [
+    "Plastic012B",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.745,
+    0.667,
+    0.118
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "tears and frays",
+     "where": "corners",
+     "how": "ragged edge with loose threads 5 to 40 long"
+    },
+    {
+     "what": "faded colour",
+     "where": "one face",
+     "how": "paler, chalky tone with soft border"
+    },
+    {
+     "what": "scratches",
+     "where": "over the text",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "creases",
+     "where": "over the gaps",
+     "how": "sharp fold lines with pale broken colour"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Old crate boards",
+   "Yellow caution film",
+   "Dull zinc hardware"
+  ],
+  "labels and print": [
+   "sheathing",
+   "caution-print"
+  ],
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "sheathing",
+   "frame-boards"
+  ],
+  "vents and grilles": {
+   "absent": "closed crate, gaps between boards only"
+  },
+  "hinges and latches": {
+   "absent": "nailed lid"
+  },
+  "feet and casters": [
+   "base"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "nailed wood"
+  },
+  "back": [
+   "sheathing"
+  ],
+  "underside": [
+   "base"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2400,
+   "keeps": "single frame boards with real thickness, skids, gaps, straps"
+  },
+  {
+   "triangles": 950,
+   "keeps": "frame boards, sheathing in the normal map"
+  },
+  {
+   "triangles": 260,
+   "keeps": "box with picture with frame rim and base"
+  },
+  {
+   "triangles": 60,
+   "keeps": "box with picture"
+  }
+ ],
+ "steps": [
+  "Build frame and base from single boards in the original size",
+  "Fill the fields with slanted boards as one normal mapped sheet, near level with five real offset boards",
+  "Add lid, skids, nails and straps",
+  "Redraw stencil and sticker from the game picture, set them on the original faces",
+  "Paint damage where forks and floors touch, vary offset for each copy",
+  "Build the low crate from the same boards"
+ ],
+ "proof": [
+  "Both crates from all sides beside the originals",
+  "Corner with frame joint and nails",
+  "CAUTION sticker readable",
+  "Base with skids and fork damage",
+  "Top with dust and lifted board",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "What do the small sticker lines say?",
+   "chosen": "Plain shipping advice in four lines",
+   "why": "The lines of the game texture are a blur; only the CAUTION heading can be read."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g37-cr-sheath": {
+   "object": "crates",
+   "source": "https://commons.wikimedia.org/wiki/File:Plywood_sheathed_crate_2014-03-25.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-cr-row": {
+   "object": "workshop",
+   "source": "https://commons.wikimedia.org/wiki/File:Cable_reels_in_Finland.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-cr-frame": {
+   "object": "crates",
+   "source": "https://commons.wikimedia.org/wiki/File:240_MM_gun_shipping_crate_-_DPLA_-_c69e2dc78c4a527343cda41a17bc496a.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-cr-cradle": {
+   "object": "crates",
+   "source": "https://commons.wikimedia.org/wiki/File:Airplane-engine-cradle-crate-vol-case.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-cr-wire": {
+   "object": "workshop",
+   "source": "https://commons.wikimedia.org/wiki/File:Steel_wire_reel_in_Finland.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-ws-enamel": {
+   "object": "warning sign",
+   "source": "https://commons.wikimedia.org/wiki/File:Swedish_warning_label_on_power_line_20050423_001.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g24-fb-used": {
+   "object": "fragile moving box",
+   "source": "https://commons.wikimedia.org/wiki/File:2015-07-18_11.06.13_%EB%B0%95%EC%8A%A4_%EC%84%9C%EB%9E%8D_%EB%93%B1.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

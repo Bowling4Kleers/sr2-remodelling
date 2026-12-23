@@ -1,0 +1,709 @@
+{
+ "object": "Alarm",
+ "slug": "alarm",
+ "file": "PrisonNext/Review/Ward/game/Infirmary_LOD0.glb, node \"Alarm\"",
+ "original": {
+  "size_mm": [
+   401,
+   751,
+   289
+  ],
+  "features": [
+   "Two square flared horns that point left and right at 90 degrees to each other, joined to a stepped box between them.",
+   "Mouths 294 wide x 289 high with a flat 14 mm lip, narrowing in two steps to a throat 58 mm high.",
+   "A small square plug 65 x 58 mm sits deep in the middle of each mouth.",
+   "Dark brick red, faded to brown at the lips."
+  ],
+  "places": [
+   "High on the ward wall, 2.96 to 3.24 m above the floor, projecting 0.37 m."
+  ]
+ },
+ "current": {
+  "faults": [
+   "Bright clean toy red, no fading.",
+   "Box has no cover, screws, volume hole or wiring.",
+   "No bracket or box to the wall.",
+   "Lip and flare are sharp cardboard edges."
+  ],
+  "keep": "Position, two mouths at 90 degrees and overall size."
+ },
+ "counterpart": {
+  "variant": "Edwards 872DPO-N5 AdaptaHorn double projector vibrating horn, 120 V 60 Hz",
+  "why": "It is the only common US signal with two square flares left and right of a stepped die-cast box, exactly the layout of the original. The plug inside the mouths follows the re-entrant Atlas APT-34AT.",
+  "sources": [
+   "https://firealarm.com/wp-content/uploads/2026/01/Edwards-872-872dpo-And-873-873dpo-Catalog-Page-1.pdf",
+   "https://firealarm.com/?p=308920",
+   "https://www.proacousticsusa.com/atlas-sound-apt-34at-dual-direction-twin-horn-loudspeaker.html",
+   "https://web.archive.org/web/20030527005528/http://www.edwards-signals.com:80/documents/Catalog/c-872DPO_873DPO.pdf"
+  ],
+  "period": {
+   "introduced": "by 2002",
+   "source": "Edwards catalog page 872DPO & 873DPO, copyright 2002, PDF of 19 July 2002: https://web.archive.org/web/20030527005528/http://www.edwards-signals.com:80/documents/Catalog/c-872DPO_873DPO.pdf",
+   "note": "On sale in 2002 at the latest; no earlier page was found, the real first year is probably much older."
+  },
+  "plug_period": {
+   "introduced": "by 2006",
+   "source": "Atlas Sound product page stored 20 March 2006: https://web.archive.org/web/20060320223207/http://www.atlassound.com/products/partNumber.cfm?pn=APT-34AT",
+   "note": "Twin horn APT-34AT that gives the plug inside the mouths."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Overall depth, width, height",
+   "mm": [
+    401,
+    751,
+    289
+   ],
+   "from": "mesh 1375 measured"
+  },
+  {
+   "what": "Horn mouth outside",
+   "mm": [
+    294,
+    289
+   ],
+   "from": "mesh 1375 corner points"
+  },
+  {
+   "what": "Lip width",
+   "mm": 14,
+   "from": "mesh 1375: 294 outside, 248 high inside edge row"
+  },
+  {
+   "what": "Mid flare section",
+   "mm": [
+    212,
+    200
+   ],
+   "from": "mesh 1375, second ring"
+  },
+  {
+   "what": "Throat height",
+   "mm": [
+    110,
+    58
+   ],
+   "from": "mesh 1375, neck rings"
+  },
+  {
+   "what": "Plug in the mouth",
+   "mm": [
+    65,
+    58
+   ],
+   "from": "mesh 1375"
+  },
+  {
+   "what": "Driver box height",
+   "mm": 146,
+   "from": "mesh 1375 rows at plus and minus 73"
+  },
+  {
+   "what": "Real 872DPO for shape reference",
+   "mm": [
+    297,
+    156,
+    102
+   ],
+   "from": "catalog page 4-58"
+  },
+  {
+   "what": "Wall plate of the real unit",
+   "mm": [
+    114,
+    114,
+    13
+   ],
+   "from": "catalog page 4-58, scaled up to 180 mm here"
+  },
+  {
+   "what": "Casting wall",
+   "mm": 4,
+   "from": "g3-horn-single lip against 127 mm mouth; estimate"
+  }
+ ],
+ "views": {
+  "front": [
+   "g3-horn-double",
+   "g3-horn-sheet"
+  ],
+  "side": [
+   "g3-horn-drawing",
+   "g3-horn-atlas"
+  ],
+  "back": [
+   "g3-horn-atlas-rear"
+  ],
+  "top": [
+   "g3-horn-drawing"
+  ],
+  "underside": {
+   "none": "Catalogs and dealers show this horn from the front and above only, never from below.",
+   "tried": [
+    "Wheelock OR Federal Signal bi-directional projector horn double horn \"Vibratone\" 350 red two projectors industrial alarm photo",
+    "Edwards Adaptahorn double projector 872 OR 874 red horn fire alarm two way projector collector photos",
+    "Atlas Sound bi-directional paging horn HR-2 OR \"double re-entrant\" OR \"BX\" two way rectangular horn loudspeaker corridor industrial photo spec",
+    "double projector fire alarm horn conduit box mounting bottom view underside photo"
+   ],
+   "instead": "Mirror of the top: flares with the same draft, parting seam along the middle of each horn, drain hole 6 mm at the lowest point of each mouth, driver box floor with a 1/2 in knockout 22 mm wide where the conduit enters."
+  }
+ },
+ "parts": [
+  {
+   "id": "horns",
+   "shape": "Two die-cast flares 4 mm thick. Square section grows from a 110 x 58 mm throat through 212 x 200 mm to 294 x 289 mm, sides slightly bowed. Mouth ends in a flat 14 mm lip with a 3 mm outer radius.",
+   "size_mm": [
+    294,
+    289,
+    230
+   ],
+   "joins": "Throat flange fits over the box ports, two hidden screws each",
+   "photos": [
+    "g3-horn-double",
+    "g3-horn-single",
+    "g3-horn-drawing"
+   ],
+   "material": "Red enamel",
+   "details": [
+    "Mold seam along top and bottom center",
+    "Inside face shows faint curved flow marks",
+    "Drain hole 6 mm at the bottom"
+   ]
+  },
+  {
+   "id": "plugs",
+   "shape": "Square hollow plugs 65 x 58 x 90 mm with 5 mm rounded edges on a four-arm spider. They sit 130 mm behind the mouth and leave a 21 mm sound gap all round.",
+   "size_mm": [
+    65,
+    58,
+    90
+   ],
+   "joins": "Four 3 mm spider arms cast to the horn throat",
+   "photos": [
+    "g3-horn-atlas"
+   ],
+   "material": "Red enamel",
+   "details": [
+    "Hex nut recess in the face",
+    "Black inside the gap"
+   ]
+  },
+  {
+   "id": "grille",
+   "shape": "Pressed steel grille behind each plug, concentric square slots 5 mm wide with 5 mm bars, as in the single horn.",
+   "size_mm": [
+    100,
+    54,
+    1.5
+   ],
+   "joins": "Clamped between throat flange and box port",
+   "photos": [
+    "g3-horn-single"
+   ],
+   "material": "Blackened steel",
+   "details": [
+    "Five slot rings",
+    "Slots are real openings to a black interior"
+   ]
+  },
+  {
+   "id": "driver-box",
+   "shape": "Stepped die-cast housing: rear block 260 x 150 x 146 mm, front step 190 x 60 x 120 mm between the horns, all edges rounded 8 mm, 3 degree draft. Side ports face each horn.",
+   "size_mm": [
+    260,
+    210,
+    146
+   ],
+   "joins": "Hangs with a keyhole slot on the wall plate and is held by a top screw",
+   "photos": [
+    "g3-horn-double",
+    "g3-horn-drawing",
+    "g3-horn-single"
+   ],
+   "material": "Red enamel",
+   "details": [
+    "Cover plate 110 x 46 mm on the front step with two screws",
+    "Volume hole 3 mm below the cover",
+    "Screw notch in the middle of the top edge"
+   ]
+  },
+  {
+   "id": "wall-plate",
+   "shape": "Zinc-plated steel plate 180 x 180 x 3 mm with keyhole tabs, over a 4 in square surface box 38 mm deep.",
+   "size_mm": [
+    180,
+    180,
+    41
+   ],
+   "joins": "Four screws into the wall; box sits behind the plate",
+   "photos": [
+    "g3-horn-drawing",
+    "g3-horn-atlas"
+   ],
+   "material": "Zinc steel",
+   "details": [
+    "13 mm shadow gap between plate and housing",
+    "One corner bent out 2 mm"
+   ]
+  },
+  {
+   "id": "conduit",
+   "shape": "1/2 in EMT tube, 17.9 mm outside, that comes down from the ceiling and enters the surface box from above through a set-screw connector.",
+   "size_mm": [
+    18,
+    18,
+    420
+   ],
+   "joins": "Connector threads into the box knockout with a locknut; one strap 200 mm above",
+   "photos": [
+    "g3-horn-atlas-rear",
+    "g3-horn-drawing"
+   ],
+   "material": "Zinc steel",
+   "details": [
+    "Connector 28 mm wide with one set screw",
+    "Strap with one hole",
+    "Wall paint brushed over its lower half"
+   ]
+  },
+  {
+   "id": "label",
+   "shape": "Rectangular foil rating label with 2 mm rounded corners, printed black on silver, pressed flat on the left side of the driver box.",
+   "size_mm": [
+    62,
+    30,
+    0.1
+   ],
+   "joins": "Stuck flat on the housing side",
+   "photos": [
+    "g3-horn-sheet",
+    "g3-horn-single"
+   ],
+   "material": "Foil label",
+   "details": [
+    "Corner worn round",
+    "Red overspray on one edge"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cover-screw",
+   "type": "machine screw #8-32",
+   "head": "fillister 7 mm",
+   "drive": "slotted",
+   "finish": "nickel, tarnished",
+   "size_mm": [
+    7,
+    3,
+    10
+   ],
+   "count": 2,
+   "where": "front cover plate, left and right",
+   "photos": [
+    "g3-horn-double"
+   ]
+  },
+  {
+   "id": "top-screw",
+   "type": "machine screw #8-32",
+   "head": "pan 8 mm",
+   "drive": "slotted",
+   "finish": "zinc",
+   "size_mm": [
+    8,
+    2.6,
+    16
+   ],
+   "count": 1,
+   "where": "notch in the top edge of the housing",
+   "photos": [
+    "g3-horn-single"
+   ]
+  },
+  {
+   "id": "plate-screw",
+   "type": "wood screw no. 10 in plastic anchor",
+   "head": "round 9 mm",
+   "drive": "slotted",
+   "finish": "zinc, rust spots",
+   "size_mm": [
+    9,
+    3.5,
+    38
+   ],
+   "count": 4,
+   "where": "corners of the wall plate",
+   "photos": [
+    "g3-horn-drawing"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "raised",
+   "source": "raised line on g3-horn-single, maker name replaced",
+   "size_mm": [
+    90,
+    5
+   ],
+   "place": "upper sloped face of the driver box",
+   "sits": "cast, raised 0.4 mm",
+   "text": "ULTOR  GENERAL SIGNALING",
+   "only_here": false
+  },
+  {
+   "id": "rating",
+   "source": "ratings on catalog page 4-57",
+   "size_mm": [
+    62,
+    30
+   ],
+   "place": "rating label",
+   "sits": "printed foil, flat",
+   "text": "ULTOR  VIBRATING HORN  CAT. NO. 872DPO-N5  120 V AC  60 Hz  0.13 A",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Red enamel",
+   "scan": [
+    "PaintedMetal004",
+    "PaintedMetal013",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    124,
+    34,
+    28
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "sun and age fading",
+     "where": "upper faces and lips",
+     "how": "brown pink shift, 20 percent lighter"
+    },
+    {
+     "what": "chips",
+     "where": "lips and box edges",
+     "how": "grey zinc spots 1 to 5 mm with dark rim"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces, thick in the bowls",
+     "how": "SurfaceImperfections016 upward mask, 0.85 roughness"
+    },
+    {
+     "what": "drip streaks",
+     "where": "below both drain holes",
+     "how": "brown runs 60 mm long"
+    }
+   ],
+   "uv": "4096 sheet for horns and box, 4 px per mm; mirrored horns get separate map space"
+  },
+  {
+   "name": "Blackened steel",
+   "scan": [
+    "Metal055A",
+    "Rust004"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    38,
+    34,
+    32
+   ],
+   "roughness": [
+    0.6,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "slot edges",
+     "how": "orange brown specks"
+    },
+    {
+     "what": "dust fluff",
+     "where": "between the bars",
+     "how": "grey threads"
+    },
+    {
+     "what": "paint mist",
+     "where": "outer frame",
+     "how": "red overspray"
+    }
+   ],
+   "uv": "512 sheet for both grilles, 4 px per mm"
+  },
+  {
+   "name": "Zinc steel",
+   "scan": [
+    "Metal049B",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    158,
+    160,
+    156
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "white rust",
+     "where": "screw surroundings",
+     "how": "chalky spots 3 to 8 mm"
+    },
+    {
+     "what": "wall paint",
+     "where": "lower half of the tube",
+     "how": "brush strokes RGB 176 180 168"
+    },
+    {
+     "what": "scratches",
+     "where": "connector and strap",
+     "how": "bright lines from the wrench"
+    }
+   ],
+   "uv": "1024 sheet, 4 px per mm, tube as a straight strip"
+  },
+  {
+   "name": "Foil label",
+   "scan": [
+    "Foil003",
+    "Fingerprints006"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    176,
+    174,
+    166
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "worn corner",
+     "where": "upper left",
+     "how": "print gone, bare foil"
+    },
+    {
+     "what": "grime film",
+     "where": "whole label",
+     "how": "brown grey 15 percent"
+    },
+    {
+     "what": "overspray",
+     "where": "right edge",
+     "how": "red mist 3 mm"
+    }
+   ],
+   "uv": "512 x 256 px, 8 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Red enamel",
+   "Zinc steel"
+  ],
+  "labels and print": [
+   "label",
+   "driver-box"
+  ],
+  "seams and panel gaps": [
+   "driver-box",
+   "horns"
+  ],
+  "vents and grilles": [
+   "grille",
+   "horns"
+  ],
+  "hinges and latches": {
+   "absent": "cover held by screws, no hinge"
+  },
+  "feet and casters": {
+   "absent": "mounted on the wall"
+  },
+  "cables and strain relief": [
+   "conduit"
+  ],
+  "welds": {
+   "absent": "cast and screwed, no weld outside"
+  },
+  "screens and lights": {
+   "absent": "the horn has no lamp in the original"
+  },
+  "back": [
+   "wall-plate",
+   "driver-box"
+  ],
+  "underside": [
+   "horns",
+   "driver-box"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 9800,
+   "keeps": "cast flares with thickness, plugs, slotted grilles, plate, tube"
+  },
+  {
+   "triangles": 3400,
+   "keeps": "grille slots in the normal map, spider arms removed"
+  },
+  {
+   "triangles": 900,
+   "keeps": "flares, plugs, box, tube 6-sided"
+  },
+  {
+   "triangles": 200,
+   "keeps": "two pyramids and one box"
+  }
+ ],
+ "steps": [
+  "Set out both axes at 45 degrees to the wall, crossing 40 mm in front of the driver box, using the listed mouth, middle and throat sections.",
+  "Loft each horn through three sections with bowed sides, shell it 4 mm and add the lip and seam.",
+  "Add plugs, spider arms and grilles 130 mm behind the mouth; close the throat with a black interior box.",
+  "Model the stepped driver box with ports, cover plate, volume hole and top notch.",
+  "Add wall plate, surface box, connector, tube and strap; leave the 13 mm shadow gap.",
+  "Lay out horns with the inside of the bowls at full density, since they face the viewer below.",
+  "Paint base red, fade, chips, drip streaks and dust in this order; dust only on faces that point upward.",
+  "Place at the original height and check from standing eye height 1.7 m."
+ ],
+ "proof": [
+  "Same camera as Horn.png: mouths, plugs and stepped box agree",
+  "View from the floor at 1.7 m eye height, 3 m away",
+  "Straight into one mouth: plug, sound gap, grille",
+  "Close-up of the cover plate, volume hole and raised line",
+  "From above: dust and wall plate gap",
+  "From below: drain holes, conduit entry"
+ ],
+ "decisions": [
+  {
+   "question": "The real horn is only 297 mm wide, the original 751 mm",
+   "chosen": "Keep the original size",
+   "why": "Two large mouths are its look from below; the parts, screws and tube stay at real size."
+  },
+  {
+   "question": "Grey like the catalog or red?",
+   "chosen": "Dark brick red, faded",
+   "why": "The original color leads and the 872 family is also sold in red."
+  },
+  {
+   "question": "Add a strobe light?",
+   "chosen": "No light on this horn",
+   "why": "Nothing on the original alarm glows."
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "reuse": [],
+ "open": [],
+ "class": "device",
+ "limits": [
+  {
+   "feature": "horns",
+   "original": "Square funnel in two straight steps with sharp edges",
+   "real": "Cast flare whose sides bow in one smooth curve to the mouth",
+   "photos": [
+    "g3-horn-double",
+    "g3-horn-single",
+    "g3-horn-drawing"
+   ],
+   "build": "Square mouth kept because the real horn is square, flare as one smooth curve in five steps with rounded corners"
+  },
+  {
+   "feature": "mouth inside",
+   "original": "A dark square painted deep in the mouth",
+   "real": "A plug on arms in front of a slotted grille",
+   "photos": [
+    "g3-horn-single",
+    "g3-horn-atlas"
+   ],
+   "build": "Hollow plug on a four arm spider with the slotted grille behind it"
+  },
+  {
+   "feature": "driver box",
+   "original": "A plain stepped block with sharp steps",
+   "real": "Cast housing with rounded edges, a cover joint and screws",
+   "photos": [
+    "g3-horn-double",
+    "g3-horn-drawing"
+   ],
+   "build": "Rounded stepped housing with a cover joint, screws and volume hole"
+  },
+  {
+   "feature": "wall fixing",
+   "original": "The horn simply touches the wall",
+   "real": "Zinc plate on a box with a tube coming in",
+   "photos": [
+    "g3-horn-drawing",
+    "g3-horn-atlas-rear"
+   ],
+   "build": "Plate, surface box and conduit with connector"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a clean strong red that reads as an alarm at once",
+   "kept": "A clear dark red with dust on the top faces and bare metal only at lips and screws, not chalky pink"
+  },
+  {
+   "better": "The rebuilt version has deep mouths with plugs, screws and a rating label",
+   "kept": "All of them are kept as built"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary wall",
+   "multiplayer copy of the prison"
+  ]
+ },
+ "photo_sources": {
+  "g3-horn-double": {
+   "object": "alarm",
+   "source": "https://firealarm.com/?p=308920",
+   "license": "unstated, reference use only"
+  },
+  "g3-horn-sheet": {
+   "object": "alarm",
+   "source": "https://firealarm.com/wp-content/uploads/2026/01/Edwards-872-872dpo-And-873-873dpo-Catalog-Page-1.pdf#page=1",
+   "license": "unstated, reference use only"
+  },
+  "g3-horn-drawing": {
+   "object": "alarm",
+   "source": "https://firealarm.com/wp-content/uploads/2026/01/Edwards-872-872dpo-And-873-873dpo-Catalog-Page-1.pdf#page=2",
+   "license": "unstated, reference use only"
+  },
+  "g3-horn-atlas": {
+   "object": "alarm",
+   "source": "https://www.proacousticsusa.com/atlas-sound-apt-34at-dual-direction-twin-horn-loudspeaker.html",
+   "license": "unstated, reference use only"
+  },
+  "g3-horn-atlas-rear": {
+   "object": "alarm",
+   "source": "https://www.markertek.com/product/apt-34at/atlas-apt-34at-dual-directional-twin-horn-omni-purpose-loudspeaker-30w",
+   "license": "unstated, reference use only"
+  },
+  "g3-horn-single": {
+   "object": "alarm",
+   "source": "https://firealarm.com/product/edwards-signaling-872-n5-horn-120v-60hz-projector/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

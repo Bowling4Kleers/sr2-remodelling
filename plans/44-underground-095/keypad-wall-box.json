@@ -1,0 +1,631 @@
+{
+ "object": "Grey keypad box on the wall beside doors",
+ "slug": "keypad-wall-box",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   403,
+   324,
+   82
+  ],
+  "features": [
+   "wide flat box with a dark red-brown display strip above, twelve keys right and two red and one green bar lamp below them",
+   "grey dirty face 115,113,112 (layers 113,110,106)",
+   "lines of worn text left",
+   "lamps red 137,12,11 and green 39,127,0 stand off 4"
+  ],
+  "places": [
+   "8 objects: sr2_ug_chunk095_ub02 objects 83, 84, 85, 86, 120, 124, 126, 127. At the doors and gates of the labs and corridors"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Access control keypad in a cast metal wall housing with segment display, twelve keys and three status bars",
+  "why": "display, twelve keys and red-green status bars are a door access panel; library photos of alarm keypads show key shape, display hood and rear shell",
+  "sources": [
+   "library photos g1-disp-alarm, g1-disp-alarm2 and g1-disp-alarmback of group 1",
+   "library photos g9-d1255-photo and g6-sv-keys: security keypads"
+  ],
+  "period": {
+   "introduced": "before 2008",
+   "source": "library photos of group 1 and group 9 (alarm keypads); no year opened by this group",
+   "note": "LED segment keypads were common in the 1990s, general knowledge"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole (403 x 324 x 82)",
+   "mm": [
+    403,
+    324,
+    82
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Box without lamps (403 x 324 x 78)",
+   "mm": [
+    403,
+    324,
+    78
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Lamp bar (29 x 7 x 4)",
+   "mm": [
+    29,
+    7,
+    4
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Display (210 x 45)",
+   "mm": [
+    210,
+    45
+   ],
+   "from": "original mesh and picture"
+  },
+  {
+   "what": "Key (34 x 22)",
+   "mm": [
+    34,
+    22
+   ],
+   "from": "original mesh and picture"
+  },
+  {
+   "what": "Key gap",
+   "mm": 2,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Case corner radius",
+   "mm": 6,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g1-disp-alarm",
+   "g6-sv-keys"
+  ],
+  "back": [
+   "g1-disp-alarmback"
+  ],
+  "side": [
+   "g1-disp-alarm2"
+  ],
+  "top": [
+   "g1-disp-alarm2"
+  ],
+  "underside": {
+   "none": "No photo of the lower side of such a wall box was found in the library",
+   "tried": [
+    "keypad (library search)"
+   ],
+   "instead": "flat lower face with one conduit hole, a rubber ring and two drain slots; seen only from very low"
+  }
+ },
+ "parts": [
+  {
+   "id": "case",
+   "shape": "Cast grey box with rounded corners, slightly sloped sides and a back rim that lies on the wall",
+   "size_mm": [
+    403,
+    324,
+    70
+   ],
+   "joins": "four wall screws below the front plate",
+   "photos": [
+    "g1-disp-alarm2",
+    "g1-disp-alarmback"
+   ],
+   "material": "Grey alarm box paint",
+   "details": [
+    "brown stains",
+    "chips at the corners"
+   ]
+  },
+  {
+   "id": "front-plate",
+   "shape": "Separate plate set in the case with a 1 wide joint line and four screws in the corners",
+   "size_mm": [
+    388,
+    309,
+    8
+   ],
+   "joins": "screwed on the case",
+   "photos": [
+    "g1-disp-plate"
+   ],
+   "material": "Grey alarm box paint",
+   "details": [
+    "rubbed field round the keys"
+   ]
+  },
+  {
+   "id": "display",
+   "shape": "Sunk red-brown window under a small raised hood, dim segment digits 0000 behind it",
+   "size_mm": [
+    210,
+    45,
+    10
+   ],
+   "joins": "set 5 below the plate",
+   "photos": [
+    "g1-disp-alarm",
+    "g1-disp-keys"
+   ],
+   "material": "Dark red window",
+   "details": [
+    "scratches",
+    "dust along the lower edge"
+   ]
+  },
+  {
+   "id": "keys",
+   "shape": "Twelve separate keys in three columns with rounded tops, figures 0 to 9, star and hash",
+   "size_mm": [
+    34,
+    22,
+    7
+   ],
+   "joins": "stand 5 off the plate, 2 gap in a dark frame",
+   "photos": [
+    "g6-sv-keys",
+    "g1-disp-keys"
+   ],
+   "material": "Grey-red key rubber",
+   "details": [
+    "four keys worn smooth",
+    "figures half gone"
+   ]
+  },
+  {
+   "id": "status-bars",
+   "shape": "Three small raised lit bars: red, longer red, green, behind clear caps",
+   "size_mm": [
+    29,
+    7,
+    4
+   ],
+   "joins": "pushed through the plate from behind",
+   "photos": [
+    "g12-mc-lamps"
+   ],
+   "material": "Lit bar plastic",
+   "details": [
+    "dust ring round each cap"
+   ]
+  },
+  {
+   "id": "text-field",
+   "shape": "Five lines of pale engraved user text beside the keys, too worn to read",
+   "size_mm": [
+    190,
+    110,
+    0.2
+   ],
+   "joins": "engraved in the plate",
+   "photos": [
+    "g12-mc-lamps"
+   ],
+   "material": "Grey alarm box paint",
+   "details": [
+    "filled with dirt"
+   ]
+  },
+  {
+   "id": "conduit",
+   "shape": "Thin steel pipe from the case top to the ceiling line with one clip",
+   "size_mm": [
+    20,
+    400,
+    20
+   ],
+   "joins": "nut at the case, clip on the wall",
+   "photos": [
+    "g12-mc-gland"
+   ],
+   "material": "Dull zinc",
+   "details": [
+    "rust dots"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plate-screws",
+   "type": "oval head screw",
+   "head": "oval 7",
+   "drive": "pin hex",
+   "finish": "dull steel",
+   "size_mm": [
+    3.5,
+    16
+   ],
+   "count": 4,
+   "where": "corners of the front plate",
+   "photos": [
+    "g1-disp-plate"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "keys",
+   "travel": "press 2 down, fixed in the game",
+   "gap_mm": 2
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "part",
+   "color": "color",
+   "where": "where"
+  },
+  {
+   "part": "part",
+   "color": "color",
+   "where": "where"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "conduit",
+   "standard": "fixed wiring in conduit",
+   "depth_mm": 15,
+   "place": "case top",
+   "each_place": "one pipe for each of the eight boxes"
+  }
+ ],
+ "marks": [
+  {
+   "id": "key-figures",
+   "text": "0 1 2 3 4 5 6 7 8 9 * #",
+   "symbol": "none",
+   "source": "usual telephone key order; the original shows only blurred keys",
+   "size_mm": "8 high",
+   "place": "on the keys",
+   "sits": "printed on the raised key tops",
+   "brand": "none",
+   "brand_file": "none",
+   "brand_texture": "KeypadAlarm_pl"
+  },
+  {
+   "id": "lamps",
+   "text": "no letters",
+   "symbol": "red, red and green bar lamps",
+   "source": "original texture KeypadAlarm_pl",
+   "size_mm": "29 x 7 each",
+   "place": "below the keys",
+   "sits": "raised 4 from the plate, lit parts",
+   "brand": "none",
+   "brand_file": "none",
+   "brand_texture": "KeypadAlarm_pl"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Grey alarm box paint",
+   "scan": [
+    "PaintedMetal012",
+    "Rust003",
+    "Scratches003",
+    "Smear003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.443,
+    0.431,
+    0.416
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    },
+    {
+     "what": "brown damp stains",
+     "where": "edges and lower half",
+     "how": "soft brown film as in the original"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Dark red window",
+   "scan": [
+    "SurfaceImperfections003",
+    "Fingerprints002",
+    "Fingerprints008"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.29,
+    0.118,
+    0.11
+   ],
+   "roughness": [
+    0.03,
+    0.2
+   ],
+   "wear": [
+    {
+     "what": "hand prints",
+     "where": "near edges and handles",
+     "how": "grease prints with wiped arcs"
+    },
+    {
+     "what": "dust edge",
+     "where": "lower 30 and corners",
+     "how": "grey film with a scalloped edge from the cloth"
+    },
+    {
+     "what": "scratches",
+     "where": "lower half",
+     "how": "fine curved lines seen only against the light"
+    }
+   ],
+   "uv": "512 px per m, every pane takes its own part of a 4096 dirt sheet; free edges green-black"
+  },
+  {
+   "name": "Grey-red key rubber",
+   "scan": [
+    "Rubber003",
+    "Fingerprints006",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.384,
+    0.29,
+    0.275
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "worn figures",
+     "where": "top of the keys",
+     "how": "pale rubbed ink"
+    },
+    {
+     "what": "grease",
+     "where": "key tops",
+     "how": "smooth shine"
+    },
+    {
+     "what": "dirt",
+     "where": "frame",
+     "how": "dark line"
+    }
+   ],
+   "uv": "keys on one sheet 512, figures as separate print layer"
+  },
+  {
+   "name": "Lit bar plastic",
+   "scan": [
+    "Plastic013A",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.537,
+    0.051,
+    0.047
+   ],
+   "roughness": [
+    0.2,
+    0.4
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "edges",
+     "how": "grey line"
+    },
+    {
+     "what": "scratches",
+     "where": "top",
+     "how": "fine lines"
+    },
+    {
+     "what": "heat fade",
+     "where": "middle",
+     "how": "paler"
+    }
+   ],
+   "uv": "one small sheet with red and green fields"
+  },
+  {
+   "name": "Dull zinc",
+   "scan": [
+    "Metal009",
+    "Metal064",
+    "Scratches002",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.549,
+    0.549,
+    0.533
+   ],
+   "roughness": [
+    0.3,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "handling shine",
+     "where": "edges and hand places",
+     "how": "smoother and brighter, 1 to 5 wide"
+    },
+    {
+     "what": "dirt in corners",
+     "where": "joints, screw heads, folds",
+     "how": "grey-brown line 1 to 4 wide"
+    },
+    {
+     "what": "dull oxide",
+     "where": "sheltered faces",
+     "how": "cloudy darker grey film"
+    }
+   ],
+   "uv": "1024 px per m; brush or roll direction along the long side; second UV set for grime"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey alarm box paint"
+  ],
+  "labels and print": [
+   "keys",
+   "text-field"
+  ],
+  "seams and panel gaps": [
+   "front-plate"
+  ],
+  "vents and grilles": {
+   "absent": "closed case against damp"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens or turns"
+  },
+  "feet and casters": {
+   "absent": "fixed on the wall"
+  },
+  "cables and strain relief": [
+   "conduit"
+  ],
+  "welds": {
+   "absent": "no welded joint"
+  },
+  "screens and lights": [
+   "status-bars",
+   "display"
+  ],
+  "back": [
+   "case"
+  ],
+  "underside": [
+   "case"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1500,
+   "keeps": "keys with rounded tops, display hood, bars, screws"
+  },
+  {
+   "triangles": 560,
+   "keeps": "keys as low blocks, bars, plate"
+  },
+  {
+   "triangles": 130,
+   "keeps": "box with picture and raised bars"
+  },
+  {
+   "triangles": 48,
+   "keeps": "original box"
+  }
+ ],
+ "steps": [
+  "Build case and plate from the measured box.",
+  "Raise twelve keys exactly on their printed places.",
+  "Set the display window below the plate with a hood.",
+  "Set the three bars at their measured places and light them.",
+  "Add screws, joint line and conduit.",
+  "Paint stains, worn keys and dust; no key figure mirrored."
+ ],
+ "proof": [
+  "Beside B83 from the front.",
+  "Oblique view: keys and bars stand off.",
+  "Bars glow, order red, red, green.",
+  "Box touches the wall with its rim.",
+  "Face near 113,110,106."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "What do the text lines say?",
+   "chosen": "left as unreadable worn lines",
+   "why": "the old texture has only blurred lines, no words to copy"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g1-disp-alarm": {
+   "object": "dispatch console",
+   "source": "https://www.alarmgrid.com/products/honeywell-6160",
+   "license": "unstated, reference use only"
+  },
+  "g6-sv-keys": {
+   "object": "snack machine",
+   "source": "https://commons.wikimedia.org/wiki/File:Vending_machine,_PatchWerk_Recording_Studios,_2007.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g1-disp-alarmback": {
+   "object": "dispatch console",
+   "source": "https://d60pucbzpebje.cloudfront.net/docs/manuals/honeywell-6160-installation-manual.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g1-disp-alarm2": {
+   "object": "dispatch console",
+   "source": "https://www.alarmgrid.com/products/honeywell-6160",
+   "license": "unstated, reference use only"
+  },
+  "g1-disp-plate": {
+   "object": "dispatch console",
+   "source": "https://linear-solutions.com/product/212i-indoor-flush-mount-keypad/",
+   "license": "unstated, reference use only"
+  },
+  "g1-disp-keys": {
+   "object": "dispatch console",
+   "source": "https://www.levata.com/hid-5355agk00-reader",
+   "license": "unstated, reference use only"
+  },
+  "g12-mc-lamps": {
+   "object": "copier",
+   "source": "https://www.alamy.com/stock-photo/analog-panel-meter.html",
+   "license": "unstated, reference use only"
+  },
+  "g12-mc-gland": {
+   "object": "copier",
+   "source": "https://termnex.com/blogs/cable-gland/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

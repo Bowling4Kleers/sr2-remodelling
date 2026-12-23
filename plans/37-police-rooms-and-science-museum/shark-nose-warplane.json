@@ -1,0 +1,882 @@
+{
+ "object": "Single engine warplane with shark mouth, and the same plane in dark blue",
+ "slug": "shark-nose-warplane",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   11487,
+   3997,
+   9846
+  ],
+  "features": [
+   "long nose with pointed spinner and three black propeller blades",
+   "red shark mouth with cream teeth and a white eye on the olive plane only",
+   "long framed canopy with rounded bow, no glass drawn in the frame",
+   "big belly scoop between the wheels",
+   "two grey bombs under the wings and gear doors open",
+   "small upright plates at wing tips and tail plane ends",
+   "white-grey bands round the rear body and under the wings",
+   "game colors, 0 to 255 on screen: plane2_fighter01: tint.py 49,49,48 (seen on the faces with its layers 43,43,42) | TT_Metal01D_me: tint.py 106,106,99 (seen on the faces with its layers 75,74,70) | TT_Metal01D_me: tint.py 75,83,106 (seen on the faces with its layers 59,62,73) | TT_Metal01D_me: tint.py 165,165,165 (seen on the faces with its layers 94,94,95) | TT_Metal01D_me: tint.py 82,85,99 (seen on the faces with its layers 73,75,87) | TT_Metal01D_me: tint.py 106,106,99 (seen on the faces with its layers 66,64,60) | TT_Metal01D_me: tint.py 75,83,106 (seen on the faces with its layers 37,41,53) | TT_Metal01D_me: tint.py 75,83,106 (seen on the faces with its layers 56,61,76) | TT_Metal01D_me: tint.py 106,106,99 (seen on the faces with its layers 78,77,74)"
+  ],
+  "places": [
+   "sr2_intmumisscimus object 317 (olive, middle x -699.2, z -1506.1, wheels at y 30.94) and object 318 (dark blue), hung nose up in the main hall"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "North American P-51 Mustang build, 1942, with the paint, wing tip plates and long canopy of the original game plane",
+  "why": "span 11.49 m and length 9.85 m of the original are within 2 percent of the read P-51 sizes 11.28 and 9.83 m, and belly scoop, wide gear and nose exhausts agree; plates at tips and tail and the three blade propeller belong to the game and stay",
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_American_P-51_Mustang - length 32 ft 3 in, span 37 ft 0 in, introduced January 1942 (read in the page text)",
+   "https://en.wikipedia.org/wiki/Curtiss_P-40_Warhawk - photos with shark mouth, gear and propeller tips (seen)",
+   "original textures plane2_fighter01 and Dcl_Plane_fighter01_military (seen)"
+  ],
+  "period": {
+   "introduced": 1942,
+   "source": "https://en.wikipedia.org/wiki/North_American_P-51_Mustang (read: introduction 5 January 1942)",
+   "note": "a warplane of the 1940s hung in a museum"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole plane, span x height x length (11487 x 3997 x 9846)",
+   "mm": [
+    11487,
+    3997,
+    9846
+   ],
+   "from": "original object 317, own axes"
+  },
+  {
+   "what": "Real plane, span x length (11280 x 9830)",
+   "mm": [
+    11280,
+    9830
+   ],
+   "from": "P-51 page, converted from 37 ft and 32 ft 3 in"
+  },
+  {
+   "what": "Real propeller diameter",
+   "mm": 3400,
+   "from": "P-51 page: 11 ft 2 in"
+  },
+  {
+   "what": "Main wheel (660 x 210)",
+   "mm": [
+    660,
+    210
+   ],
+   "from": "original side picture, estimated"
+  },
+  {
+   "what": "Tail wheel",
+   "mm": 310,
+   "from": "original side picture, estimated"
+  },
+  {
+   "what": "Canopy frame (2100 x 620)",
+   "mm": [
+    2100,
+    620
+   ],
+   "from": "original side picture, estimated"
+  },
+  {
+   "what": "Bomb (1490 x 400)",
+   "mm": [
+    1490,
+    400
+   ],
+   "from": "original piece list, estimated from the slanted box"
+  },
+  {
+   "what": "Wing tip plate (560 x 700)",
+   "mm": [
+    560,
+    700
+   ],
+   "from": "original front picture, estimated"
+  },
+  {
+   "what": "Exhaust stubs, each side",
+   "mm": 6,
+   "from": "original side picture: row of six in the dark slot, estimated"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-mg-shark",
+   "g37-wp-nose"
+  ],
+  "back": [
+   "g37-wp-tail"
+  ],
+  "side": [
+   "g37-mg-side",
+   "g37-mg-hall",
+   "g37-wp-left"
+  ],
+  "top": [
+   "g37-mg-draw",
+   "g37-wp-above"
+  ],
+  "underside": [
+   "g37-wp-fly"
+  ]
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "Monocoque body of oval section with a sharp nose line, 14 smooth rings long and 20 sided near; panel gaps 1.5 wide and flush rivet rows only in the normal map",
+   "size_mm": [
+    1000,
+    1700,
+    9000
+   ],
+   "joins": "wing passes under it with a fillet; tail carries fin and plane",
+   "photos": [
+    "g37-mg-hall",
+    "g37-mg-bay",
+    "g37-wp-tail"
+   ],
+   "material": "Worn olive skin paint",
+   "details": [
+    "access doors with quarter turn studs",
+    "open seam beside the cowl",
+    "exhaust soot fan behind each stub"
+   ]
+  },
+  {
+   "id": "nose-and-propeller",
+   "shape": "Pointed spinner 720 long, three twisted blades with rounded tips on a hub behind the spinner cut-outs, backing plate 12 thick",
+   "size_mm": [
+    3400,
+    3400,
+    900
+   ],
+   "joins": "hub on a shaft end inside the cowl ring, 8 gap to the cowl",
+   "photos": [
+    "g37-wp-nose",
+    "g37-wp-fly"
+   ],
+   "material": "Flat black metal",
+   "details": [
+    "blade edges filed bright",
+    "small maker stencil mark area left blank",
+    "yellow tips not added because the original has black tips"
+   ]
+  },
+  {
+   "id": "wing",
+   "shape": "Tapered wing with 5 degrees dihedral, flaps and ailerons as own pieces with 6 gap, square fillet to the body, small upright plate at each tip",
+   "size_mm": [
+    11487,
+    700,
+    2600
+   ],
+   "joins": "bolted under the body; ailerons on three hinges",
+   "photos": [
+    "g37-wp-above",
+    "g37-wp-fly"
+   ],
+   "material": "Worn olive skin paint",
+   "details": [
+    "gun ports as three short tubes per side",
+    "landing lamp window",
+    "foot marks beside the walkway"
+   ]
+  },
+  {
+   "id": "tail",
+   "shape": "Fin with rudder, level tail plane with elevators and an upright plate on each end, all control faces with 5 gaps",
+   "size_mm": [
+    3900,
+    1500,
+    1500
+   ],
+   "joins": "tail plane passes through the body, plates riveted on tip ribs",
+   "photos": [
+    "g37-wp-tail",
+    "g37-wp-left"
+   ],
+   "material": "Worn olive skin paint",
+   "details": [
+    "trim tabs with small rod",
+    "tail lamp glass",
+    "rudder hinges"
+   ]
+  },
+  {
+   "id": "canopy-and-seat",
+   "shape": "Steel tube canopy frame of nine bars with thin clear panes added in the frames; inside a bucket seat, stick, sight block and panel",
+   "size_mm": [
+    640,
+    620,
+    2100
+   ],
+   "joins": "front screen screwed on the body, middle part slides on two rails",
+   "photos": [
+    "g37-wp-left",
+    "g37-wp-nose"
+   ],
+   "material": "Yellowed clear panes",
+   "details": [
+    "eight round dials with bezels",
+    "shoulder belts",
+    "rubber seal line at the frame foot"
+   ]
+  },
+  {
+   "id": "landing-gear",
+   "shape": "Two single leg main wheels with scissor link, brake line and door plate, small steerable tail wheel with fork",
+   "size_mm": [
+    660,
+    1500,
+    210
+   ],
+   "joins": "legs swing outwards from wing bays with real depth 220",
+   "photos": [
+    "g37-mg-nose",
+    "g37-mg-side"
+   ],
+   "material": "Dark tyre rubber",
+   "details": [
+    "oleo leg bright part 90 long",
+    "hose with clips",
+    "wheel with eight holes and brake drum"
+   ]
+  },
+  {
+   "id": "bombs-and-scoop",
+   "shape": "Two round nosed grey dummy bombs with ring and four fins on a rack, and the belly scoop with open mouth 300 deep and a radiator grid",
+   "size_mm": [
+    400,
+    400,
+    1490
+   ],
+   "joins": "two sway braces and hooks per bomb; scoop riveted to the belly",
+   "photos": [
+    "g37-mg-side",
+    "g37-wp-fly"
+   ],
+   "material": "Grey dummy paint",
+   "details": [
+    "two lug eyes",
+    "end plug instead of a fuse",
+    "grid as alpha free normal map in the scoop"
+   ]
+  },
+  {
+   "id": "hang-points",
+   "shape": "Three forged eye bolts through load plates on the main frames, 25 thick eye, 90 by 90 plate, each with a shackle and the end of a 6 thick steel cable; cable runs up to the roof frame",
+   "size_mm": [
+    90,
+    60,
+    90
+   ],
+   "joins": "plate bolted through the skin into the frame inside",
+   "photos": [
+    "g37-bp-hang",
+    "g37-cs-hang"
+   ],
+   "material": "Dull steel fittings",
+   "details": [
+    "eye bolt with nut and plate",
+    "shackle with pin and split ring",
+    "cable thimble with two clamps"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "quarter-stud",
+   "type": "quarter turn cowl stud",
+   "head": "flat round",
+   "drive": "slotted",
+   "finish": "bare steel in paint",
+   "size_mm": [
+    12,
+    1
+   ],
+   "count": 60,
+   "where": "cowl and access doors, in the normal map",
+   "photos": [
+    "g37-wp-plant",
+    "g37-wp-nose"
+   ]
+  },
+  {
+   "id": "eye-bolt",
+   "type": "forged eye bolt",
+   "head": "eye",
+   "drive": "none",
+   "finish": "dull zinc",
+   "size_mm": [
+    25,
+    90
+   ],
+   "count": 3,
+   "where": "hang plates",
+   "photos": [
+    "g37-bp-hang"
+   ]
+  },
+  {
+   "id": "gear-pin",
+   "type": "steel pin with split pin",
+   "head": "round",
+   "drive": "none",
+   "finish": "oily steel",
+   "size_mm": [
+    18,
+    60
+   ],
+   "count": 6,
+   "where": "scissor links",
+   "photos": [
+    "g37-bp-wheel"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "shark-mouth",
+   "text": "no text",
+   "symbol": "open red mouth with cream teeth and a white eye with red veins",
+   "source": "Dcl_Plane_fighter01_military.tga",
+   "size_mm": [
+    1500,
+    520
+   ],
+   "place": "both sides of the nose, olive plane only",
+   "sits": "painted flat in the skin, no raised edge",
+   "brand": "none",
+   "brand_file": "none",
+   "brand_texture": "Dcl_Plane_fighter01_military.tga"
+  },
+  {
+   "id": "code-letters",
+   "text": "FT-577",
+   "symbol": "none",
+   "source": "Dcl_Plane_fighter01_military.tga",
+   "size_mm": [
+    900,
+    170
+   ],
+   "place": "both body sides and tail",
+   "sits": "painted flat",
+   "brand": "none",
+   "brand_file": "none",
+   "brand_texture": "Dcl_Plane_fighter01_military.tga"
+  },
+  {
+   "id": "star-bar",
+   "text": "no text",
+   "symbol": "white star on dark disc with white bars",
+   "source": "Dcl_Plane_fighter01_military.tga",
+   "size_mm": [
+    1100,
+    420
+   ],
+   "place": "body sides and wings",
+   "sits": "painted flat",
+   "brand": "none",
+   "brand_file": "none",
+   "brand_texture": "Dcl_Plane_fighter01_military.tga"
+  },
+  {
+   "id": "skull-row",
+   "text": "no text",
+   "symbol": "seven small white skulls with crossed bones",
+   "source": "Dcl_Plane_fighter01_military.tga",
+   "size_mm": [
+    320,
+    620
+   ],
+   "place": "below the canopy and on the wings",
+   "sits": "painted flat",
+   "brand": "none",
+   "brand_file": "none",
+   "brand_texture": "Dcl_Plane_fighter01_military.tga"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Worn olive skin paint",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    75,
+    74,
+    70
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "exhaust soot",
+     "where": "behind the six stubs along the body",
+     "how": "black-brown fan 900 long"
+    },
+    {
+     "what": "bare metal",
+     "where": "wing root walkway and gun covers",
+     "how": "silver patches with feathered edge"
+    },
+    {
+     "what": "dust film",
+     "where": "all upward faces, thickest where no cloth reaches",
+     "how": "soft grey layer with a few wipe lanes"
+    },
+    {
+     "what": "chips",
+     "where": "edges of panels, screw heads, steps and handles",
+     "how": "bare metal spots 1 to 6 with a darker rim"
+    },
+    {
+     "what": "oily fingers",
+     "where": "hatches, handles and edges within reach",
+     "how": "darker smooth prints"
+    },
+    {
+     "what": "faded side",
+     "where": "the side that faces the big windows",
+     "how": "slightly paler and duller color"
+    }
+   ],
+   "uv": "one trim sheet with panels, rivet rows and seams at 512 px per m on large skins and 1024 px per m on parts at eye level; second UV set for dust and streaks"
+  },
+  {
+   "name": "Dark blue skin paint",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    59,
+    62,
+    73
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "sun fading",
+     "where": "upper faces",
+     "how": "chalky lighter blue"
+    },
+    {
+     "what": "dust film",
+     "where": "all upward faces, thickest where no cloth reaches",
+     "how": "soft grey layer with a few wipe lanes"
+    },
+    {
+     "what": "chips",
+     "where": "edges of panels, screw heads, steps and handles",
+     "how": "bare metal spots 1 to 6 with a darker rim"
+    },
+    {
+     "what": "oily fingers",
+     "where": "hatches, handles and edges within reach",
+     "how": "darker smooth prints"
+    },
+    {
+     "what": "faded side",
+     "where": "the side that faces the big windows",
+     "how": "slightly paler and duller color"
+    }
+   ],
+   "uv": "one trim sheet with panels, rivet rows and seams at 512 px per m on large skins and 1024 px per m on parts at eye level; second UV set for dust and streaks"
+  },
+  {
+   "name": "Grey dummy paint",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    78,
+    78,
+    78
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "dust film",
+     "where": "all upward faces, thickest where no cloth reaches",
+     "how": "soft grey layer with a few wipe lanes"
+    },
+    {
+     "what": "chips",
+     "where": "edges of panels, screw heads, steps and handles",
+     "how": "bare metal spots 1 to 6 with a darker rim"
+    },
+    {
+     "what": "oily fingers",
+     "where": "hatches, handles and edges within reach",
+     "how": "darker smooth prints"
+    },
+    {
+     "what": "faded side",
+     "where": "the side that faces the big windows",
+     "how": "slightly paler and duller color"
+    }
+   ],
+   "uv": "one trim sheet with panels, rivet rows and seams at 512 px per m on large skins and 1024 px per m on parts at eye level; second UV set for dust and streaks"
+  },
+  {
+   "name": "Yellowed clear panes",
+   "scan": [
+    "Fingerprints002",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    234,
+    235,
+    226
+   ],
+   "roughness": [
+    0.04,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "900 to 1600 above the floor, handles",
+     "how": "greasy clouds and prints"
+    },
+    {
+     "what": "dried run marks",
+     "where": "below the upper frame",
+     "how": "thin pale lines from cleaning"
+    },
+    {
+     "what": "edge dust",
+     "where": "lower corners",
+     "how": "grey wedge 5 to 20 wide"
+    }
+   ],
+   "uv": "one sheet per pane, 1024 px per m, dust thicker at the lower edge"
+  },
+  {
+   "name": "Flat black metal",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    63,
+    63,
+    64
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and touch places",
+     "how": "dark grey steel line 1 to 3 wide"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and joints",
+     "how": "bare spots 2 to 10, some with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "grey film with finger wipes"
+    }
+   ],
+   "uv": "trim sheet 1024 px per m along the bar, each bar offset; edge wear from a curvature mask"
+  },
+  {
+   "name": "Dark tyre rubber",
+   "scan": [
+    "Rubber001",
+    "Rubber004",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    27,
+    27,
+    27
+   ],
+   "roughness": [
+    0.7,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "flat spot",
+     "where": "where the wheel stood for years",
+     "how": "slightly pressed face with fine cracks"
+    },
+    {
+     "what": "grey bloom",
+     "where": "side wall",
+     "how": "pale powdery film"
+    },
+    {
+     "what": "side cracks",
+     "where": "near the rim",
+     "how": "hair lines 5 to 20 long"
+    }
+   ],
+   "uv": "tread as a strip round the tyre, side wall as a ring, 1024 px per m"
+  },
+  {
+   "name": "Dull steel fittings",
+   "scan": [
+    "Metal049B",
+    "Metal048C",
+    "Scratches002",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    173,
+    175,
+    177
+   ],
+   "roughness": [
+    0.22,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull film",
+     "where": "whole surface, less on ridges",
+     "how": "fine grey oxide with soft clouds"
+    },
+    {
+     "what": "fine scratches",
+     "where": "length direction and round fasteners",
+     "how": "hair lines 10 to 80 long"
+    },
+    {
+     "what": "finger marks",
+     "where": "within reach of visitors",
+     "how": "dark prints with dull edges"
+    },
+    {
+     "what": "dust",
+     "where": "upward faces",
+     "how": "grey film with a clean line at each joint"
+    }
+   ],
+   "uv": "brush direction runs with the length of the part, 1024 px per m; second UV set for dust and heat stains"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Worn olive skin paint",
+   "Dark blue skin paint",
+   "Yellowed clear panes",
+   "Flat black metal",
+   "Dark tyre rubber"
+  ],
+  "labels and print": [
+   "body",
+   "wing"
+  ],
+  "seams and panel gaps": [
+   "body",
+   "wing",
+   "tail"
+  ],
+  "vents and grilles": [
+   "bombs-and-scoop"
+  ],
+  "hinges and latches": [
+   "tail",
+   "canopy-and-seat"
+  ],
+  "feet and casters": [
+   "landing-gear"
+  ],
+  "cables and strain relief": [
+   "hang-points",
+   "landing-gear"
+  ],
+  "welds": {
+   "absent": "skin is riveted, not welded; rivets are in the normal map"
+  },
+  "screens and lights": {
+   "absent": "the old landing lamp is dead in the museum; no light in the original"
+  },
+  "back": [
+   "tail"
+  ],
+  "underside": [
+   "bombs-and-scoop",
+   "landing-gear"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 15000,
+   "keeps": "blades, canopy bars, dials, gear links, stubs, bombs with fins, open bays"
+  },
+  {
+   "triangles": 5500,
+   "keeps": "panel gaps, stubs and links in the normal map, bars 4 sided"
+  },
+  {
+   "triangles": 1600,
+   "keeps": "body 10 sided, gear and bombs as simple solids"
+  },
+  {
+   "triangles": 380,
+   "keeps": "silhouette with wings, tail, propeller disc and painted canopy"
+  }
+ ],
+ "steps": [
+  "Trace the original in front, side, top and below view and keep every outline point within 40 mm.",
+  "Build body and wing with even quads, cut out bays, cockpit and scoop with real depth.",
+  "Add blades, spinner, stubs, canopy bars and thin panes.",
+  "Model gear, bombs, tail wheel and hang points; join cables to the hall roof points.",
+  "Bake rivets, panel gaps and doors to one 4096 set shared by both planes.",
+  "Paint decals flat in the skin: mouth and eye only on olive, star, FT-577, skull row and bands on both as in the original.",
+  "Add soot, dust on upper faces and bare metal by cause; make the blue skin as a second color map."
+ ],
+ "proof": [
+  "Both planes from the lower hall beside the original views.",
+  "Eye level from the upper gallery with canopy and dials.",
+  "Close view of nose, stubs and spinner gap.",
+  "From below with bays, scoop, bombs and cables.",
+  "Letters FT-577 readable and not mirrored on both sides.",
+  "Detail levels compared at 10, 25, 60 and 120 m."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Real plane or game plane",
+   "chosen": "game outline on real construction",
+   "why": "the tip plates, long canopy and three blades are the original shape, which comes first"
+  },
+  {
+   "question": "Empty canopy frame",
+   "chosen": "thin yellowed panes added",
+   "why": "a museum plane has its panes; the original draws none"
+  },
+  {
+   "question": "Second color",
+   "chosen": "one mesh, two color maps",
+   "why": "objects 317 and 318 have the same mesh"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g37-mg-shark": {
+   "object": "shark nose warplane",
+   "source": "https://commons.wikimedia.org/wiki/File:Mustangsatriamandala.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-wp-nose": {
+   "object": "shark nose warplane",
+   "source": "https://commons.wikimedia.org/wiki/File:Curtiss_P-40N-5-CU_Warhawk.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-wp-tail": {
+   "object": "shark nose warplane",
+   "source": "https://commons.wikimedia.org/wiki/File:Curtiss_P-40N_on_ground.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-mg-side": {
+   "object": "shark nose warplane",
+   "source": "https://commons.wikimedia.org/wiki/File:Hatzerim_Mustang_29012010_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-mg-hall": {
+   "object": "shark nose warplane",
+   "source": "https://commons.wikimedia.org/wiki/File:North_American_P-51_Mustang_(7177600325).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-wp-left": {
+   "object": "shark nose warplane",
+   "source": "https://commons.wikimedia.org/wiki/File:Aleutian_P-40E.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-mg-draw": {
+   "object": "shark nose warplane",
+   "source": "https://commons.wikimedia.org/wiki/File:North_American_Mustang_IA_3-view_line_drawing.png",
+   "license": "unstated, reference use only"
+  },
+  "g37-wp-above": {
+   "object": "shark nose warplane",
+   "source": "https://commons.wikimedia.org/wiki/File:Curtiss_P-40Fs_near_Moore_AAF_1943.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-wp-fly": {
+   "object": "shark nose warplane",
+   "source": "https://commons.wikimedia.org/wiki/File:Curtiss_P-40M_Warhawk_%272104590_-_44%27_(G-KITT)_(26830598751).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-mg-bay": {
+   "object": "shark nose warplane",
+   "source": "https://commons.wikimedia.org/wiki/File:P-51B_100FS_332FG_Italy_1944.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-mg-nose": {
+   "object": "shark nose warplane",
+   "source": "https://commons.wikimedia.org/wiki/File:P-51D_Mustang%26SM.82_Marsupiale.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-bp-hang": {
+   "object": "yellow biplane",
+   "source": "https://commons.wikimedia.org/wiki/File:16_19_061_PT17.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-cs-hang": {
+   "object": "yellow high wing plane",
+   "source": "https://commons.wikimedia.org/wiki/File:Timm-Cook_Cessna_172_LV_NV.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-wp-plant": {
+   "object": "shark nose warplane",
+   "source": "https://commons.wikimedia.org/wiki/File:Assembly_plant_in_Iran_for_American_fighter_warplanes_destined_for_Russia,_1943_(27167675840).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-bp-wheel": {
+   "object": "yellow biplane",
+   "source": "https://commons.wikimedia.org/wiki/File:North_Pole_Stearman.JPG",
+   "license": "unstated, reference use only"
+  }
+ }
+}

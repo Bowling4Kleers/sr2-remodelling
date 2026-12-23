@@ -1,0 +1,849 @@
+{
+ "object": "Baggage X-ray scanner with roller tables (SRPSMetalDetector02)",
+ "slug": "baggage-x-ray",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   4616,
+   1171,
+   1723
+  ],
+  "features": [
+   "pale grey steel cabin 2061 x 1171 x 1723 on a dark base",
+   "tunnel opening at both ends with six black curtain strips on one side and pale stained strips on the other",
+   "tables at both ends 659 to 834 high with dark side rails",
+   "one table with dark rollers and white woven belt, the other with a pale mesh belt",
+   "one leg pair with two cross bars at the long table and one middle leg with a foot bar at the short one",
+   "two small dark arrows above the opening",
+   "plain sides"
+  ],
+  "places": [
+   "World position x, height, z in metres. 1 in sr2_intsrmispolice01: object 667 at -673.9, -1.8, 376.8. Listed as MetalDetector02. Beside the walk-through gate in the lobby."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "floor standing conveyor X-ray scanner for bags with roller tables",
+  "why": "Small conveyor scanners with a closed steel cabin, lead curtains and roller tables were standard at court houses and stations. The Dynavision 910 photos show the same plain cabin, curtain and belt.",
+  "sources": [
+   "whole small scanner - https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "tunnel end with strips and lamp - https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "control console - https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "side covers - https://surplus.infineon.com/items/218857/"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "note": "The seller page of the used Dynavision 910 gives no year that I saw. Conveyor scanners were in use at US airports since the 1970s, a fact known to me, not read on an opened page."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (4616 x 1171 x 1723)",
+   "mm": [
+    4616,
+    1171,
+    1723
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "cabin (2061 x 1171 x 1723)",
+   "mm": [
+    2061,
+    1171,
+    1723
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "tables height",
+   "mm": 834,
+   "from": "mesh, 659 plus 175"
+  },
+  {
+   "what": "table width",
+   "mm": 924,
+   "from": "mesh"
+  },
+  {
+   "what": "long table",
+   "mm": 1740,
+   "from": "4616 minus 815 minus 2061"
+  },
+  {
+   "what": "short table",
+   "mm": 815,
+   "from": "mesh"
+  },
+  {
+   "what": "curtain strip (106 x 671)",
+   "mm": [
+    106,
+    671
+   ],
+   "from": "mesh, six pieces"
+  },
+  {
+   "what": "opening (760 x 760)",
+   "mm": [
+    760,
+    760
+   ],
+   "from": "mesh picture, 15 exact"
+  },
+  {
+   "what": "roller field (1013 x 766)",
+   "mm": [
+    1013,
+    766
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "leg (50 x 49 x 796)",
+   "mm": [
+    50,
+    49,
+    796
+   ],
+   "from": "mesh"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-xr-end",
+   "g32-xr-whole"
+  ],
+  "back": [
+   "g32-xr-end2"
+  ],
+  "side": [
+   "g32-xr-whole",
+   "g32-xr-rapiscan",
+   "g32-xr-table"
+  ],
+  "top": [
+   "g32-xr-belt",
+   "g32-xr-console"
+  ],
+  "underside": {
+   "none": "No photo of the underside of a bag scanner was found.",
+   "tried": [
+    "baggage x-ray machine underside casters",
+    "dynavision 910 bottom",
+    "x-ray scanner leveling feet",
+    "rapiscan base frame photo"
+   ],
+   "instead": "Dark base frame with four leveling feet and two hidden casters, floor gap 15, cable entry on the staff side."
+  }
+ },
+ "parts": [
+  {
+   "id": "cabin",
+   "shape": "Steel cabin of folded panels with rounded upright edges radius 12, one service door on each long side and top cover with overlap.",
+   "size_mm": [
+    2061,
+    1171,
+    1500
+   ],
+   "joins": "screwed on the base frame",
+   "photos": [
+    "g32-xr-whole",
+    "g32-xr-end2",
+    "g32-xr-rapiscan"
+   ],
+   "material": "Pale grey scanner paint",
+   "details": [
+    "panel gaps 2",
+    "dents at the lower corners"
+   ]
+  },
+  {
+   "id": "base-frame",
+   "shape": "Dark welded frame 170 high, set back 50 on all sides, with four leveling feet and a folded lower edge.",
+   "size_mm": [
+    1960,
+    1000,
+    170
+   ],
+   "joins": "bolted to the cabin",
+   "photos": [
+    "g32-xr-whole"
+   ],
+   "material": "Black steel",
+   "details": [
+    "feet hex 24 with round pads"
+   ]
+  },
+  {
+   "id": "tunnel",
+   "shape": "Square opening with folded inner lip 25 and dark lined inside, open through the cabin.",
+   "size_mm": [
+    2061,
+    760,
+    760
+   ],
+   "joins": "part of the cabin",
+   "photos": [
+    "g32-xr-end",
+    "g32-xr-edge"
+   ],
+   "material": "Pale grey scanner paint",
+   "details": [
+    "rubbed lip where bags hit"
+   ]
+  },
+  {
+   "id": "curtain",
+   "shape": "Six heavy strips at each end, 5 thick, 106 wide, hung in two layers with small overlaps, slightly bent by use.",
+   "size_mm": [
+    106,
+    5,
+    671
+   ],
+   "joins": "bar with six screws above the opening",
+   "photos": [
+    "g32-xr-end"
+   ],
+   "material": "Lead rubber curtain",
+   "details": [
+    "lower ends frayed",
+    "the strips at the short end pale from dust as in the original"
+   ]
+  },
+  {
+   "id": "belt",
+   "shape": "Endless dark rubber belt over a flat bed through the tunnel, running round end rollers, with a zigzag joint.",
+   "size_mm": [
+    2600,
+    700,
+    4
+   ],
+   "joins": "over two drive rollers",
+   "photos": [
+    "g32-xr-belt",
+    "g32-xr-table"
+   ],
+   "material": "Black conveyor belt",
+   "details": [
+    "pale scuffs in the middle",
+    "the woven pale belt of the original is kept as fabric pattern below the wear"
+   ]
+  },
+  {
+   "id": "long-table",
+   "shape": "Roller table with nineteen dark rollers 48 across between two dark side rails 175 high.",
+   "size_mm": [
+    1740,
+    924,
+    175
+   ],
+   "joins": "two brackets at the cabin",
+   "photos": [
+    "g32-xr-table",
+    "g32-xr-official"
+   ],
+   "material": "Dark roller plastic",
+   "details": [
+    "rollers turn free",
+    "one hangs 2 lower"
+   ]
+  },
+  {
+   "id": "short-table",
+   "shape": "Short table with the belt end and a plain end plate, dark rails.",
+   "size_mm": [
+    815,
+    924,
+    175
+   ],
+   "joins": "two brackets at the cabin",
+   "photos": [
+    "g32-xr-whole"
+   ],
+   "material": "Black steel",
+   "details": [
+    "end plate scratched by trays"
+   ]
+  },
+  {
+   "id": "legs",
+   "shape": "Square tube legs 50 wide: a pair with two cross bars at the long table, one middle leg with a foot bar at the short one.",
+   "size_mm": [
+    50,
+    49,
+    796
+   ],
+   "joins": "welded and screwed below the tables",
+   "photos": [
+    "g32-xr-official"
+   ],
+   "material": "Black steel",
+   "details": [
+    "plastic caps at the floor"
+   ]
+  },
+  {
+   "id": "lamps",
+   "shape": "Two round lamps above each opening, amber X-RAY ON and green READY, at the places of the two marks in the original.",
+   "size_mm": [
+    40,
+    25,
+    40
+   ],
+   "joins": "screwed in the panel",
+   "photos": [
+    "g32-xr-end"
+   ],
+   "material": "Lamp lenses",
+   "details": [
+    "only green lit"
+   ]
+  },
+  {
+   "id": "console",
+   "shape": "Flat sloped operator box with colored square keys, key switch and red round stop button on top of the cabin at the staff side.",
+   "size_mm": [
+    420,
+    200,
+    70
+   ],
+   "joins": "rests on rubber feet, one cable",
+   "photos": [
+    "g32-xr-console"
+   ],
+   "material": "Control panel print",
+   "details": [
+    "added",
+    "low, set back from the edge so that the outline changes little"
+   ]
+  },
+  {
+   "id": "stop-buttons",
+   "shape": "Red mushroom buttons in a yellow ring at both ends beside the opening.",
+   "size_mm": [
+    40,
+    40,
+    35
+   ],
+   "joins": "screwed in the panel",
+   "photos": [
+    "g32-xr-end"
+   ],
+   "material": "Lamp lenses",
+   "details": [
+    "scraped top"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "P1",
+   "type": "button head screw",
+   "head": "round 9",
+   "drive": "hex socket",
+   "finish": "zinc",
+   "size_mm": [
+    9,
+    9,
+    3
+   ],
+   "count": 44,
+   "where": "panels, curtain bar, tables",
+   "photos": [
+    "g32-xr-end2"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "curtain strips",
+   "travel": "swing 60 degrees at the lower end",
+   "gap_mm": 2
+  },
+  {
+   "part": "belt",
+   "travel": "runs along the tunnel",
+   "gap_mm": 3
+  },
+  {
+   "part": "rollers",
+   "travel": "turn free",
+   "gap_mm": 2
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "lamps",
+   "color": "one green READY lamp at each end",
+   "where": "above the openings; amber stays dark"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "base-frame",
+   "standard": "IEC C20 mains inlet, staff side",
+   "depth_mm": 22
+  }
+ ],
+ "marks": [
+  {
+   "id": "warn",
+   "text": "CAUTION X-RAY",
+   "symbol": "three-blade radiation sign",
+   "source": "normal warning sign on scanners; not in the original",
+   "size_mm": [
+    120,
+    0.2,
+    90
+   ],
+   "place": "beside both openings",
+   "sits": "sticker"
+  },
+  {
+   "id": "lamps",
+   "text": "X-RAY ON / READY",
+   "symbol": "",
+   "source": "own words for the two lamps",
+   "size_mm": [
+    40,
+    0.1,
+    8
+   ],
+   "place": "below the lamps",
+   "sits": "printed"
+  },
+  {
+   "id": "brand",
+   "text": "HEN08 SECURITY",
+   "symbol": "",
+   "source": "brand list of the project library",
+   "size_mm": [
+    260,
+    0.2,
+    50
+   ],
+   "place": "both long sides, small",
+   "sits": "sticker",
+   "brand": "HEN08 Security"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Pale grey scanner paint",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.41,
+    0.41,
+    0.4
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "bag scrapes",
+     "where": "round the openings and table edges",
+     "how": "dark lines 50 to 300 long"
+    },
+    {
+     "what": "cloudy dirt",
+     "where": "side panels, lower half",
+     "how": "soft grey patches as in the original dirt layer"
+    },
+    {
+     "what": "chips",
+     "where": "lower corners",
+     "how": "bare metal and brown rust 2 to 8 wide"
+    },
+    {
+     "what": "tape rest",
+     "where": "one side",
+     "how": "pale glue strip"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Black steel",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "kick marks",
+     "where": "legs and base",
+     "how": "pale scuffs"
+    },
+    {
+     "what": "chips",
+     "where": "table edges",
+     "how": "grey metal"
+    },
+    {
+     "what": "dust",
+     "where": "base ledge",
+     "how": "grey"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Lead rubber curtain",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.035,
+    0.035,
+    0.037
+   ],
+   "roughness": [
+    0.6,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "dust bloom",
+     "where": "one end",
+     "how": "pale grey cloud"
+    },
+    {
+     "what": "frayed ends",
+     "where": "lower 60",
+     "how": "small tears"
+    },
+    {
+     "what": "rub lines",
+     "where": "middle",
+     "how": "vertical shine"
+    }
+   ],
+   "uv": "Strips on one island, 10.24 px per cm"
+  },
+  {
+   "name": "Black conveyor belt",
+   "scan": [
+    "Rubber004",
+    "Fabric032",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "roughness": [
+    0.6,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "pale scuffs",
+     "where": "middle 400",
+     "how": "long grey lines"
+    },
+    {
+     "what": "shine",
+     "where": "edges",
+     "how": "smoother"
+    },
+    {
+     "what": "joint",
+     "where": "once in the length",
+     "how": "zigzag line 2 wide"
+    }
+   ],
+   "uv": "Along the belt, tile 1000"
+  },
+  {
+   "name": "Dark roller plastic",
+   "scan": [
+    "Plastic010",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.1,
+    0.125,
+    0.125
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "ring scratches",
+     "where": "middle of each roller",
+     "how": "fine rings"
+    },
+    {
+     "what": "dust",
+     "where": "between rollers",
+     "how": "grey"
+    },
+    {
+     "what": "dull ends",
+     "where": "near the rails",
+     "how": "darker"
+    }
+   ],
+   "uv": "One roller island used nineteen times with offsets"
+  },
+  {
+   "name": "Lamp lenses",
+   "scan": [
+    "Plastic018B"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.3,
+    0.2,
+    0.05
+   ],
+   "roughness": [
+    0.2,
+    0.4
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper edge",
+     "how": "film"
+    },
+    {
+     "what": "scratches",
+     "where": "front",
+     "how": "fine"
+    },
+    {
+     "what": "faded red",
+     "where": "stop buttons",
+     "how": "paler top"
+    }
+   ],
+   "uv": "Small islands at 40 px per cm"
+  },
+  {
+   "name": "Control panel print",
+   "scan": [
+    "Plastic004",
+    "Fingerprints008"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.1,
+    0.11,
+    0.12
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "worn keys",
+     "where": "belt keys",
+     "how": "print half gone"
+    },
+    {
+     "what": "finger grease",
+     "where": "keys",
+     "how": "ovals"
+    },
+    {
+     "what": "coffee ring",
+     "where": "one corner",
+     "how": "brown"
+    }
+   ],
+   "uv": "One island at 40 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Pale grey scanner paint",
+   "Lead rubber curtain",
+   "Black conveyor belt"
+  ],
+  "labels and print": [
+   "console",
+   "lamps"
+  ],
+  "seams and panel gaps": [
+   "cabin",
+   "belt"
+  ],
+  "vents and grilles": [
+   "cabin"
+  ],
+  "hinges and latches": [
+   "cabin"
+  ],
+  "feet and casters": [
+   "base-frame",
+   "legs"
+  ],
+  "cables and strain relief": [
+   "console"
+  ],
+  "welds": [
+   "legs"
+  ],
+  "screens and lights": [
+   "lamps"
+  ],
+  "back": [
+   "cabin"
+  ],
+  "underside": [
+   "base-frame",
+   "legs"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 7800,
+   "keeps": "rollers round with 16 sides, curtain two layers, console, lamps, feet"
+  },
+  {
+   "triangles": 3000,
+   "keeps": "rollers with 8 sides, curtain one layer"
+  },
+  {
+   "triangles": 760,
+   "keeps": "roller field as one plate with normal texture"
+  },
+  {
+   "triangles": 110,
+   "keeps": "cabin, tables and legs as boxes"
+  }
+ ],
+ "steps": [
+  "Build cabin, base and tunnel on the original sizes and places",
+  "Build both tables, legs and belts at the original heights",
+  "Hang the curtain strips with small random bends",
+  "Add rollers, lamps, stop buttons, console, vents and service doors",
+  "Add labels and wear round openings and tables",
+  "Set the glow of the two green lamps in the glow map",
+  "Compare every view with the original pictures and correct what differs"
+ ],
+ "proof": [
+  "Both ends beside the original",
+  "Side view beside the original",
+  "Close view of curtain and belt",
+  "Close view of the rollers from the side",
+  "Top view with console",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [
+  "brand sticker and dark paint shared with walk-through-metal-detector"
+ ],
+ "decisions": [
+  {
+   "question": "Belt with woven pale pattern in the original?",
+   "chosen": "Dark belt with fine weave, pale dusty wear",
+   "why": "The pale mesh of the original is a generic texture; a scanner belt is dark, and the pale wear keeps the middle lighter."
+  },
+  {
+   "question": "Pale marbled curtain strips at one end",
+   "chosen": "Dark strips with pale dust",
+   "why": "The original uses a wood chip or stone texture by mistake there; the user may want them pale, which only needs a color change."
+  },
+  {
+   "question": "Console on top?",
+   "chosen": "Added at the staff side",
+   "why": "The original has no control place at all; the photographed machine carries it on top."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g32-xr-end": {
+   "object": "baggage x ray",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "license": "unstated, reference use only"
+  },
+  "g32-xr-whole": {
+   "object": "baggage x ray",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "license": "unstated, reference use only"
+  },
+  "g32-xr-end2": {
+   "object": "baggage x ray",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "license": "unstated, reference use only"
+  },
+  "g32-xr-rapiscan": {
+   "object": "baggage x ray",
+   "source": "https://surplus.infineon.com/items/218857/",
+   "license": "unstated, reference use only"
+  },
+  "g32-xr-table": {
+   "object": "baggage x ray",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "license": "unstated, reference use only"
+  },
+  "g32-xr-belt": {
+   "object": "baggage x ray",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "license": "unstated, reference use only"
+  },
+  "g32-xr-console": {
+   "object": "baggage x ray",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "license": "unstated, reference use only"
+  },
+  "g32-xr-edge": {
+   "object": "baggage x ray",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "license": "unstated, reference use only"
+  },
+  "g32-xr-official": {
+   "object": "baggage x ray",
+   "source": "https://commons.wikimedia.org/wiki/File:Advanced_Technology_Slideshow_Image_1.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

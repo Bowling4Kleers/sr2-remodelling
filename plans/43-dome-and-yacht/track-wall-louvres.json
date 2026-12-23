@@ -1,0 +1,466 @@
+{
+ "object": "Pairs of large dark blue louvre panels in the wall round the derby track",
+ "slug": "track-wall-louvres",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   4895,
+   2649,
+   185
+  ],
+  "features": [
+   "two equal panels side by side, each 2154 wide and 2649 high, 94 deep, 590 apart, second panel turned by one degree to follow the curved wall",
+   "front with frame about 110 wide and about 16 sloped blades",
+   "back flat sheet",
+   "very dark blue steel, texture times tint frame 32,35,47, blades 32,33,41",
+   "with layers frame 32,35,47, blades 32,34,41"
+  ],
+  "places": [
+   "sr2_intarmisdome01 D174 to D189 and 16 in sr2_intarmisdome_cars, 32 objects, on the ring wall about 1.7 m above the track floor; the list name says shutter, the place is the wall, not the roof"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Fixed drainable steel wall louvre with deep channel frame, sloped blades, bird screen and blank-off sheet behind",
+  "why": "fixed wide blades in a deep frame on an outer hall wall are ventilation louvres; blank sheet on the back fits a closed-off plenum",
+  "sources": [
+   "library photos g12-lk-louver and g12-lk-louver2: pressed steel louvres",
+   "library photos g17-ev-co, g14-ac-pat89-louv, g22-sh-louvre, g4-ventdust: louvre fronts, blades and dust"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic fixed steel wall louvre; no product page was matched",
+   "note": "fixed blade louvres are far older than 2008 (general knowledge, no page opened)"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "One panel (94 x 2649 x 2142)",
+   "mm": [
+    94,
+    2649,
+    2142
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Pair with gap (4895 wide)",
+   "mm": [
+    4895
+   ],
+   "from": "two panels 2154 and offset 2741"
+  },
+  {
+   "what": "Blades per panel",
+   "mm": 16,
+   "from": "counted in the original picture"
+  },
+  {
+   "what": "Blade pitch (about 150)",
+   "mm": [
+    150
+   ],
+   "from": "2430 field height by 16"
+  },
+  {
+   "what": "Frame width (about 110)",
+   "mm": [
+    110
+   ],
+   "from": "read from the original front view"
+  },
+  {
+   "what": "Blade sheet",
+   "mm": 2,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Blade depth",
+   "mm": 86,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Screen mesh",
+   "mm": 12,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Hook of the blade edge",
+   "mm": 12,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g17-ev-co",
+   "g22-sh-louvre"
+  ],
+  "back": [
+   "g14-ac-pat89-louv"
+  ],
+  "side": [
+   "g22-sh-louvre",
+   "g12-lk-louver2"
+  ],
+  "top": [
+   "g14-ac-pat89-louv"
+  ],
+  "underside": [
+   "g4-ventdust",
+   "g12-lk-louver2"
+  ]
+ },
+ "parts": [
+  {
+   "id": "frame",
+   "shape": "Deep U channel frame with welded corners and front flange, two weep slots in the lower rail",
+   "size_mm": [
+    2142,
+    2649,
+    94
+   ],
+   "joins": "eight anchors to the concrete wall, sealant line uneven",
+   "photos": [
+    "g17-ev-co",
+    "g12-lk-louver"
+   ],
+   "material": "Dark blue louvre paint",
+   "details": [
+    "sill bent by a car at one corner",
+    "runs from the weep slots"
+   ]
+  },
+  {
+   "id": "blades",
+   "shape": "Sixteen level blades sloped 40 degrees with front hook and rear upturn, real gaps",
+   "size_mm": [
+    1922,
+    120,
+    86
+   ],
+   "joins": "ends riveted to the side rails, middle held by an upright bar",
+   "photos": [
+    "g17-ev-co",
+    "g4-ventdust",
+    "g22-sh-louvre"
+   ],
+   "material": "Dark blue louvre paint",
+   "details": [
+    "two blades dented",
+    "clay thrown on the lower six"
+   ]
+  },
+  {
+   "id": "middle-bar",
+   "shape": "Upright flat bar 40 by 6 behind the blades with a bent tab at each of the sixteen blades",
+   "size_mm": [
+    40,
+    2430,
+    6
+   ],
+   "joins": "tabs riveted to the blades",
+   "photos": [
+    "g22-sh-louvre",
+    "g14-ac-pat89-louv"
+   ],
+   "material": "Dark blue louvre paint",
+   "details": [
+    "rust at the tabs"
+   ]
+  },
+  {
+   "id": "bird-screen",
+   "shape": "Woven wire mesh in a thin frame behind the blades, torn in one corner",
+   "size_mm": [
+    1922,
+    2430,
+    8
+   ],
+   "joins": "clipped with screws on the back of the frame",
+   "photos": [
+    "g4-ventdust"
+   ],
+   "material": "Galvanized screen",
+   "details": [
+    "lint felt and paper scraps"
+   ]
+  },
+  {
+   "id": "back-sheet",
+   "shape": "Flat sheet with two level stiffening folds, screwed to the frame, as the flat rear of the original",
+   "size_mm": [
+    2142,
+    2649,
+    2
+   ],
+   "joins": "screws every 250 round the edge",
+   "photos": [
+    "g14-ac-pat89-louv"
+   ],
+   "material": "Dark blue louvre paint",
+   "details": [
+    "hand marks",
+    "insulation glue spots"
+   ]
+  },
+  {
+   "id": "wall-joint",
+   "shape": "Uneven sealant bead 12 wide and a rust shadow on the wall round the whole panel edge",
+   "size_mm": [
+    2200,
+    2700,
+    12
+   ],
+   "joins": "between flange and concrete",
+   "photos": [
+    "g17-ev-co"
+   ],
+   "material": "Galvanized screen",
+   "details": [
+    "cracked bead",
+    "dirt streak below"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "wall-anchors",
+   "type": "hex head sleeve anchor",
+   "head": "hex 13",
+   "drive": "hex",
+   "finish": "painted, rusty",
+   "size_mm": [
+    10,
+    70
+   ],
+   "count": 8,
+   "where": "flange of each panel",
+   "photos": [
+    "g17-ev-co"
+   ]
+  },
+  {
+   "id": "blade-rivets",
+   "type": "pop rivet",
+   "head": "domed 9",
+   "drive": "none",
+   "finish": "aluminium, painted",
+   "size_mm": [
+    5,
+    10
+   ],
+   "count": 64,
+   "where": "blade ends and bar tabs",
+   "photos": [
+    "g12-lk-louver2"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dark blue louvre paint",
+   "scan": [
+    "PaintedMetal004",
+    "Rust003",
+    "Smear005",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.125,
+    0.137,
+    0.184
+   ],
+   "roughness": [
+    0.42,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "clay",
+     "where": "lower third",
+     "how": "thrown drops and crust"
+    },
+    {
+     "what": "dust",
+     "where": "blade tops",
+     "how": "grey"
+    },
+    {
+     "what": "rust",
+     "where": "rivets and lower rail",
+     "how": "brown runs"
+    },
+    {
+     "what": "scrapes",
+     "where": "car height",
+     "how": "bare grey lines with foreign paint"
+    }
+   ],
+   "uv": "one blade strip 2048 by 128 with six variants, frame strip 2048 by 128"
+  },
+  {
+   "name": "Galvanized screen",
+   "scan": [
+    "Metal064",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.361,
+    0.361,
+    0.345
+   ],
+   "roughness": [
+    0.5,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "lint",
+     "where": "mesh",
+     "how": "grey felt"
+    },
+    {
+     "what": "white rust",
+     "where": "edge",
+     "how": "pale"
+    },
+    {
+     "what": "rust",
+     "where": "torn wires",
+     "how": "brown"
+    }
+   ],
+   "uv": "mesh with cut-out picture 512, repeats every 200"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark blue louvre paint",
+   "Galvanized screen"
+  ],
+  "labels and print": {
+   "absent": "no words on the original"
+  },
+  "seams and panel gaps": [
+   "frame",
+   "wall-joint"
+  ],
+  "vents and grilles": [
+   "blades",
+   "bird-screen"
+  ],
+  "hinges and latches": {
+   "absent": "fixed blades"
+  },
+  "feet and casters": {
+   "absent": "fixed in the wall"
+  },
+  "cables and strain relief": {
+   "absent": "no motor on fixed louvres"
+  },
+  "welds": [
+   "frame"
+  ],
+  "screens and lights": {
+   "absent": "no lamp on it"
+  },
+  "back": [
+   "back-sheet"
+  ],
+  "underside": [
+   "blades",
+   "frame"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3600,
+   "keeps": "blades with hooks, bar, dents, anchors"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "blades as bent strips"
+  },
+  {
+   "triangles": 280,
+   "keeps": "blades as eight slanted strips, frame box"
+  },
+  {
+   "triangles": 24,
+   "keeps": "two boxes with louvre picture"
+  }
+ ],
+ "steps": [
+  "Build one panel at the mesh size with frame flange and corner welds.",
+  "Make the blade profile once and place it 16 times, two dented.",
+  "Add bar, screen, back sheet and anchors.",
+  "Set the second panel with its measured offset and small turn.",
+  "Put clay, dust and rust on by height above the floor.",
+  "Place all 32 pairs on the curved wall, three wear versions."
+ ],
+ "proof": [
+  "Front beside D174 with equal blade count.",
+  "From below through the blades: depth and screen.",
+  "Lower corner with bent sill and weep slot.",
+  "Back sheet from inside.",
+  "Pair on the curved wall without a gap at the flange."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Do the shutters move?",
+   "chosen": "they are fixed louvres",
+   "why": "no motor, rod or open pose is in the original"
+  },
+  {
+   "question": "Pictures at a slight turn",
+   "chosen": "pairs keep the one degree offset",
+   "why": "the wall is a many sided ring and each pair follows it"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g17-ev-co": {
+   "object": "roof hatch",
+   "source": "https://commons.wikimedia.org/wiki/File:Evaporative_cooler,_CO,_IMG_5681.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g22-sh-louvre": {
+   "object": "guard building shell and roof",
+   "source": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Richard_Koch,_Photographer_August,_1936_DETAIL_OF_ENTRANCE_DOOR_-_Chretien_Point_Plantation,_Sunset,_St._Landry_Parish,_LA_HABS_LA,49-SUN.V,1-9.tif",
+   "license": "unstated, reference use only"
+  },
+  "g14-ac-pat89-louv": {
+   "object": "booth windows and shell",
+   "source": "https://patentimages.storage.googleapis.com/pdfs/US4840041.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-louver2": {
+   "object": "tall locker",
+   "source": "https://www.pfsonline.jp/shopdetail/000000000610/",
+   "license": "unstated, reference use only"
+  },
+  "g4-ventdust": {
+   "object": "return vent",
+   "source": "https://www.shutterstock.com/search/return-air-grille",
+   "license": "unstated, reference use only"
+  },
+  "g12-lk-louver": {
+   "object": "tall locker",
+   "source": "https://www.callahead.com/portable-sheds/a25-locker-room/a25-locker-room.html",
+   "license": "unstated, reference use only"
+  }
+ }
+}

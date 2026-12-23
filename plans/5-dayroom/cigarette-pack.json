@@ -1,0 +1,540 @@
+{
+ "object": "Cigarette pack",
+ "slug": "cigarette-pack",
+ "file": "PrisonNext/Review/game/LOD0/1048.glb",
+ "simple": true,
+ "original": {
+  "size_mm": [
+   74,
+   33,
+   129
+  ],
+  "features": [
+   "same print on front and back: green band on top, white below, thin dark grey line near the bottom",
+   "Menthols in a heavy black serif, Smokey Dave's in brush script, Cigarettes in a narrow serif",
+   "dark blue-black drawing of a man with a wide-brimmed hat at the right",
+   "the same man alone on both narrow sides",
+   "white top with the name in two lines",
+   "bottom with a framed small-print box and the name"
+  ],
+  "places": [
+   "prison interior, sr2_intsrmisprison"
+  ]
+ },
+ "current": {
+  "faults": [
+   "the man is missing on the front and both sides",
+   "20 CLASS A and MENTHOL FILTER were invented",
+   "Smokey Dave's and Cigarettes are far too small and the word Menthols has the wrong place and size",
+   "green triangles were added on the top, which is plain white in the original",
+   "sides are blank"
+  ],
+  "keep": [
+   "flip-top shape with sloping lid line",
+   "overall size",
+   "green band height"
+  ]
+ },
+ "counterpart": {
+  "variant": "American 100s size flip-top hard pack of 20, as sold in the 2000s",
+  "why": "The original proportions 74 by 129 are 0.57, the same as a 55 by 98 mm 100s pack, so the game pack is a 100s hard pack about 1.33 times larger. Print stays the game brand Smokey Dave's.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Marlboro_Gold_back.JPG",
+   "https://commons.wikimedia.org/wiki/File:Marlboro_Blend_No._27.JPG",
+   "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4850482"
+  ],
+  "period": {
+   "introduced": "by 1989",
+   "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4850482",
+   "note": "US patent 4,850,482 of 25 July 1989, held by Philip Morris, draws the flip-top box with its inner frame and names box patents back to 1910. The 100s pack in g5-cig-threequarter, Marlboro Blend No. 27, was photographed by 2 December 2005, the first upload date of the picture. The pack in g5-cig-back has a later name and only shows proportions and the plain back."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "pack outside",
+   "mm": [
+    74,
+    33,
+    129
+   ],
+   "from": "original mesh 1048"
+  },
+  {
+   "what": "lid height at the front",
+   "mm": 40,
+   "from": "read from the original 128 px texture cigcarton4_pl and measured on a straight render, 0.57 mm per pixel; the lid ends at the lower edge of the green band"
+  },
+  {
+   "what": "lid height at the back (hinge)",
+   "mm": 18,
+   "from": "estimate from the slope of the lid side in g5-cig-open-top"
+  },
+  {
+   "what": "lid seam gap",
+   "mm": 0.6,
+   "from": "estimate from g5-cig-worn, where the seam is about as wide as the board edge"
+  },
+  {
+   "what": "board thickness",
+   "mm": 0.4,
+   "from": "estimate: no source gave a figure; board edges in g5-cig-foil look like 0.3 mm card, times 1.33"
+  },
+  {
+   "what": "edge fold radius",
+   "mm": 0.5,
+   "from": "estimate from g5-cig-threequarter, edges are nearly sharp"
+  },
+  {
+   "what": "white label strip in the green band",
+   "mm": [
+    21,
+    9
+   ],
+   "from": "read from the original 128 px texture cigcarton4_pl and measured on a straight render, 0.57 mm per pixel; 3 mm below the top edge, centered"
+  },
+  {
+   "what": "width of the words Smokey Dave's",
+   "mm": 52,
+   "from": "read from the original 128 px texture cigcarton4_pl and measured on a straight render, 0.57 mm per pixel; starts 3 mm from the left edge"
+  },
+  {
+   "what": "man on the front",
+   "mm": [
+    16,
+    25
+   ],
+   "from": "read from the original 128 px texture cigcarton4_pl and measured on a straight render, 0.57 mm per pixel; the original stretches him upward, true proportion from the texture is used"
+  }
+ ],
+ "views": {
+  "front": [
+   "g5-cig-patent-1989",
+   "g5-cig-worn"
+  ],
+  "back": [
+   "g5-cig-patent-1989"
+  ],
+  "side": [
+   "g5-cig-threequarter",
+   "g5-cig-litter"
+  ],
+  "top": [
+   "g5-cig-open-top",
+   "g5-cig-threequarter"
+  ],
+  "underside": {
+   "none": "No photo of the bottom of a flip-top hard pack was found that shows how its flaps meet. The original texture does show the bottom print.",
+   "tried": [
+    "WebSearch: cigarette pack bottom underside tax stamp hinged lid box bottom flaps glued photo collector empty pack",
+    "WebSearch: hard pack cigarettes photographed from below, bottom panel of flip-top box glued side flaps, state tax stamp on bottom of pack photo",
+    "Wikimedia Commons, Category:Marlboro cigarette packs, 45 pictures looked through",
+    "Wikimedia Commons, Category:Cigarette packs on white background, 24 pictures looked through"
+   ],
+   "instead": "Model the bottom as one flat outer panel with folded edges on the long sides and a 0.4 mm step line at both short ends, and print it as the original bottom shows."
+  }
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "Tall paperboard box. Front and back bow outward 0.5 mm in the middle. The side walls end in a slope that rises from the front seam to the higher rear hinge.",
+   "size_mm": [
+    74,
+    33,
+    111
+   ],
+   "joins": "Rear wall continues into the lid through one crease; the collar is glued inside",
+   "photos": [
+    "g5-cig-threequarter",
+    "g5-cig-open-top"
+   ],
+   "material": "PrintedBoard",
+   "details": [
+    "one lengthwise overlap line 0.4 mm high on each side wall near the back",
+    "front bottom edge pushed in 2 mm on the left",
+    "bottom panel step lines"
+   ]
+  },
+  {
+   "id": "lid",
+   "shape": "Closed flip lid with a front wall 40 mm high, a flat top and two sloping sides. It sits 0.4 degrees crooked, so the seam is wider at the right end.",
+   "size_mm": [
+    74,
+    33.6,
+    40
+   ],
+   "joins": "Hinged on the rear crease 18 mm below the top; rests on the body along the seam",
+   "photos": [
+    "g5-cig-worn",
+    "g5-cig-foil"
+   ],
+   "material": "PrintedBoard",
+   "details": [
+    "seam gap 0.6 to 1.1 mm",
+    "small split at both front ends of the seam",
+    "front lower edge folded double"
+   ]
+  },
+  {
+   "id": "collar",
+   "shape": "White inner frame visible only as a strip inside the seam, with its curved cut-out hidden behind the lid.",
+   "size_mm": [
+    72.8,
+    31.8,
+    30
+   ],
+   "joins": "Glued to the inside of the body front and sides, stands up inside the lid",
+   "photos": [
+    "g5-cig-open-top",
+    "g5-cig-foil"
+   ],
+   "material": "PlainBoard",
+   "details": [
+    "seen through the seam gap",
+    "top edge stops 3 mm below the lid top"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [
+  {
+   "part": "lid",
+   "travel": "can open backward about 100 degrees on the rear crease; closed in the game",
+   "gap_mm": 0.6
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "name-front",
+   "text": "Smokey Dave's / Cigarettes",
+   "source": "original texture cigcarton4_pl, letter shapes checked on cutscenes/cigarettes_pl.png",
+   "size_mm": [
+    52,
+    27
+   ],
+   "place": "front and back, lower white part; brush script line above, narrow serif Cigarettes 30 mm wide centered below it",
+   "sits": "flat offset print, black",
+   "only_here": false
+  },
+  {
+   "id": "menthols",
+   "text": "Menthols",
+   "source": "original texture cigcarton4_pl",
+   "size_mm": [
+    25,
+    6
+   ],
+   "place": "front and back, centered 4 mm below the green band, heavy black serif",
+   "sits": "flat offset print",
+   "only_here": false
+  },
+  {
+   "id": "man",
+   "symbol": "Head and shoulders of a man looking down to the left: flat round hat with a wide brim, long dark coat, one hand raised to his face, face in white with a few dark strokes",
+   "source": "original texture cigcarton4_pl, front panel right side and the two side panels",
+   "size_mm": [
+    16,
+    25
+   ],
+   "place": "front and back at the right edge, 6 mm above the grey line; also 20 mm wide by 32 mm high, centered on both narrow sides",
+   "sits": "flat print, two inks: blue-black 20,20,40 and grey-blue 110,110,150",
+   "only_here": false
+  },
+  {
+   "id": "top-name",
+   "text": "Smokey Dave's / Cigarettes",
+   "source": "original texture cigcarton4_pl, top panel",
+   "size_mm": [
+    34,
+    13
+   ],
+   "place": "top of the lid, readable from the front",
+   "sits": "flat print",
+   "only_here": false
+  },
+  {
+   "id": "bottom-print",
+   "text": "Smokey Dave's / Cigarettes / Menthols",
+   "source": "original texture cigcarton4_pl, bottom panel",
+   "size_mm": [
+    34,
+    18
+   ],
+   "place": "bottom, right half",
+   "sits": "flat print",
+   "only_here": false
+  },
+  {
+   "id": "small-print",
+   "symbol": "Thin grey frame with three rows of tiny unreadable text, as in the original",
+   "source": "original texture cigcarton4_pl, bottom panel",
+   "size_mm": [
+    26,
+    8
+   ],
+   "place": "bottom, left half",
+   "sits": "flat print, rows drawn as letter-like strokes 0.8 mm high with no readable words",
+   "only_here": false
+  },
+  {
+   "id": "barcode",
+   "symbol": "White rounded strip with short dark bars",
+   "source": "original texture cigcarton4_pl, green band",
+   "size_mm": [
+    21,
+    9
+   ],
+   "place": "front and back in the green band, 3 mm below the top",
+   "sits": "flat print, bars without a real product number",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "PrintedBoard",
+   "scan": [
+    "PaintedPlaster016",
+    "Scratches005",
+    "Fingerprints009"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    232,
+    231,
+    226
+   ],
+   "roughness": [
+    0.32,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "white broken creases",
+     "where": "lid front, from the left seam end up to the middle",
+     "how": "ink lost along branching lines with a slight raised fold, as in g5-cig-worn"
+    },
+    {
+     "what": "rubbed edges",
+     "where": "all long edges and the four top corners",
+     "how": "green gives way to white paper, 0.5 to 1.5 mm wide, uneven"
+    },
+    {
+     "what": "finger grime",
+     "where": "lower half of the front and both sides",
+     "how": "faint warm grey, strongest near the edges"
+    },
+    {
+     "what": "softened corner",
+     "where": "front bottom left",
+     "how": "real dent plus grey dirt in the fold"
+    }
+   ],
+   "uv": "One flat island per panel, laid out like the unfolded box, 13 px per mm on a 2048 map; green 34,126,12 and grey line 90,92,95 from the original"
+  },
+  {
+   "name": "PlainBoard",
+   "scan": [
+    "PaintedPlaster016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    226,
+    224,
+    216
+   ],
+   "roughness": [
+    0.7,
+    0.88
+   ],
+   "wear": [
+    {
+     "what": "tobacco dust",
+     "where": "upper edge of the collar",
+     "how": "small brown specks"
+    },
+    {
+     "what": "frayed fibers",
+     "where": "torn seam ends of the lid",
+     "how": "light grey layered edge"
+    },
+    {
+     "what": "slight browning",
+     "where": "strip exposed by the crooked seam",
+     "how": "two percent darker toward the open end"
+    }
+   ],
+   "uv": "Collar and board edges share one strip at 6 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "body",
+   "lid"
+  ],
+  "labels and print": [
+   "body",
+   "lid"
+  ],
+  "seams and panel gaps": [
+   "lid",
+   "collar"
+  ],
+  "vents and grilles": {
+   "absent": "closed paper box"
+  },
+  "hinges and latches": [
+   "lid"
+  ],
+  "feet and casters": {
+   "absent": "stands on its folded bottom panel"
+  },
+  "cables and strain relief": {
+   "absent": "nothing electrical"
+  },
+  "welds": {
+   "absent": "glued paperboard"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "body",
+   "lid"
+  ],
+  "underside": [
+   "body"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1200,
+   "keeps": "bowed body, lid with slope and seam, inner frame, rounded edges"
+  },
+  {
+   "triangles": 400,
+   "keeps": "body and lid with one bevel"
+  },
+  {
+   "triangles": 120,
+   "keeps": "plain body with the lid line"
+  },
+  {
+   "triangles": 24,
+   "keeps": "plain box with the print"
+  }
+ ],
+ "steps": [
+  "Make the body and lid from one unfolded sheet 0.4 mm thick, with the 40 mm front and 18 mm rear lid heights.",
+  "Place the collar inside and leave the 0.6 to 1.1 mm seam open so it can be seen.",
+  "Bow the front and back walls by 0.5 mm, press in the lower left corner and split both seam ends.",
+  "Redraw every print from the listed game textures as clean shapes at 13 px per mm; do not use the invented lines of the current model.",
+  "Check front, back, both sides, top and bottom against the original texture sheet panel by panel.",
+  "Add wear in this order: grime, rubbed edges, white creases over the print, dust in the seam.",
+  "Make the four distance levels, import them again and render the proof pictures."
+ ],
+ "proof": [
+  "front beside the enlarged original texture: Menthols, name, man and grey line in the same places",
+  "narrow side: the man alone, centered",
+  "top and bottom views: names readable, small-print frame present",
+  "close-up of the lid seam with the collar inside and a split end",
+  "wear close-up beside g5-cig-worn"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Two versions of the brand exist in the game files. Which print?",
+   "chosen": "The one on the original model, cigcarton4_pl",
+   "why": "It is what this object shows in the game. The larger cutscene texture has a green fade and no man; it is only used to see the script letters clearly."
+  },
+  {
+   "question": "What drawing is the man based on?",
+   "chosen": "Redraw from the 128 px texture",
+   "why": "No larger version of the figure was found among the decoded game textures. Hat, coat, white face and raised hand are readable; finer face lines are not and stay as a few strokes."
+  },
+  {
+   "question": "Real size or game size?",
+   "chosen": "Game size, 74 by 33 by 129 mm",
+   "why": "The original leads on size, the pack sits beside other enlarged tabletop props."
+  },
+  {
+   "question": "Is the pack form older than 2008?",
+   "chosen": "Yes, flip-top box of the 1989 patent drawing",
+   "why": "The box, lid, slope and inner frame have not changed. The print comes from the game, so no later health notice or pack design goes on the model."
+  }
+ ],
+ "open": [],
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "edges",
+   "original": "A box with razor edges",
+   "real": "Folded paperboard with soft crushed edges",
+   "photos": [
+    "g5-cig-threequarter",
+    "g5-cig-worn"
+   ],
+   "build": "Edges rounded 0.6 and dented corners, faces bowed a little"
+  },
+  {
+   "feature": "flip lid",
+   "original": "A line in the picture",
+   "real": "Flip lid with a sloped seam and inner frame",
+   "photos": [
+    "g5-cig-open-top",
+    "g5-cig-foil"
+   ],
+   "build": "Separate lid with a hair gap and white frame inside"
+  },
+  {
+   "feature": "print",
+   "original": "Blurred picture of 128 dots",
+   "real": "Sharp offset print with fine lettering",
+   "photos": [
+    "g5-cig-threequarter",
+    "g5-cig-worn"
+   ],
+   "build": "All words and the man drawn again sharply, same places"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a sharp clean green and white print",
+   "kept": "Sharp green and white stay, now with the right words, sizes and the man"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison office building",
+   "massage room, shops and homes, 8 in 5 parts of the game"
+  ]
+ },
+ "photo_sources": {
+  "g5-cig-worn": {
+   "object": "cigarette pack",
+   "source": "https://commons.wikimedia.org/wiki/File:Marlboro_Reds.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g5-cig-threequarter": {
+   "object": "cigarette pack",
+   "source": "https://commons.wikimedia.org/wiki/File:Marlboro_Blend_No._27.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g5-cig-litter": {
+   "object": "cigarette pack",
+   "source": "https://commons.wikimedia.org/wiki/File:Aglais_urticae_qtl4.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-cig-open-top": {
+   "object": "cigarette pack",
+   "source": "https://commons.wikimedia.org/wiki/File:Marlboro_red_pack_top_NZ.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-cig-foil": {
+   "object": "cigarette pack",
+   "source": "https://commons.wikimedia.org/wiki/File:Cigarette_packet_foil.JPG",
+   "license": "unstated, reference use only"
+  }
+ }
+}

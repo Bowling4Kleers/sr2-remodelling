@@ -1,0 +1,21 @@
+"""python tools/test_update.py"""
+import datetime as dt
+from update import settle,targets,count
+T=dt.date(2027,1,30);plans={'8-a/lamp':dict(plan='draft',models=[1,2]),'8-a/bed':dict(plan='draft',models=[3]),'1-o/chair':dict(plan='ready',models=[4],ours=1)};ids=set(range(1,10))
+def I(n,t,u='amy',up='2027-01-29',b=''):return dict(number=n,title=t,body=b,user=dict(login=u),updated_at=up+'T00:00:00Z',created_at=up+'T00:00:00Z',labels=[])
+def run(L,P={}):
+    C,A=settle(L,plans,ids,P,T);return C,{i['number']:w for i,w,_ in A}
+C,A=run([I(1,'Claim: 8-a/lamp'),I(2,'Claim: 8-a/lamp','bob')]);assert A=={1:'claimed',2:'taken'} and C['8-a/lamp']['by']=='amy'
+C,A=run([I(2,'Claim: 8-a/lamp','bob'),I(1,'Claim: 8-a/lamp')]);assert C['8-a/lamp']['by']=='amy','oldest wins whatever the order'
+C,A=run([I(1,'Claim: SR2-2'),I(2,'Claim: 8-a/lamp','bob')]);assert A[2]=='taken','a plan whose model is taken'
+C,A=run([I(1,'Claim: 8-a/lamp'),I(2,'claim SR2-00001','bob')]);assert A[2]=='taken','a model whose plan is taken'
+C,A=run([I(1,'Claim: 1-o/chair')]);assert A[1]=='taken','ours'
+C,A=run([I(1,'Claim: SR2-00004')]);assert A[1]=='taken','model of ours'
+C,A=run([I(1,'Claim: a nice lamp'),I(2,'Claim: SR2-99999')]);assert set(A.values())=={'unclear'}
+C,A=run([I(1,'Claim','amy',b=' '.join(f'SR2-{i}' for i in range(5,10))+' 8-a/bed')]);assert A[1]=='unclear','more than five'
+C,A=run([I(1,'Claim: 8-a/lamp',up='2027-01-01'),I(2,'Claim: 8-a/lamp','bob')]);assert A=={1:'stale',2:'claimed'}
+C,A=run([I(1,'Claim: 8-a/bed')],{'8-a/bed':dict(status='finished')});assert A[1]=='taken','finished'
+assert targets('x; $(rm) `8-a/lamp` SR2-7',plans,ids)==(['8-a/lamp','SR2-00007'],[])
+rows=[[i,'n',0] for i in range(1,9)]+[[9,'far',1]];s=count(rows,{1},plans,{'8-a/lamp':dict(status='finished'),'SR2-00009':dict(status='finished')},{'8-a/bed':{}})
+assert s==dict(models=8,finished=2,built=2,planned=4,claimed=1,percent=25.0),s
+print('all claim tests pass')

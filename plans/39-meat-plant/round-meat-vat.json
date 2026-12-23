@@ -1,0 +1,553 @@
+{
+ "object": "Grey vats with blue inside, full of ground meat, blood on the rim",
+ "slug": "round-meat-vat",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   2572,
+   915,
+   2561
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: gibs_fl [195 109 108] in set round, I15_wall3_co [80 179 215] in set round, I08_metal2bla_me [147 143 140] in set round. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: I08_metal2bla_me [147 143 140] looks like [124 121 117] through I08_roofdirt2_co*1.00. Compare the finished model with these second numbers",
+   "round vat 2572 across with a thick rounded rim",
+   "light blue inside wall",
+   "heap of ground red meat",
+   "blood runs outside",
+   "square version with rounded corners 1646 wide and 483 high"
+  ],
+  "places": [
+   "World position x, height, z in metres. 1 in sr2_intfamismeatplant: object 833 at -547.8, 16.0, 613.5. 1 in sr2_intfamismeatplant02: object 50 at -592.1, 5.1, 622.5. One round vat stands in the process hall and one square tub in the main building."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "round food holding tank and plastic meat tub",
+  "why": "The Genemco kettle and the insulated tote tub show the rolled rim, double wall and smooth inside of real meat vats.",
+  "sources": [
+   "white insulated plastic tub with ribs and thick rim - https://genemco.com/products/insulated-tub-and-more-swvf104",
+   "old rectangular steel tub with rolled rim and rounded corners - https://genemco.com/products/tub-stainless-steel-4agm4401a",
+   "steel tank with wide flat rim and wire baskets - https://genemco.com/products/groen-capkold-bottom-jacketed-cook-tank-sppp983b20a",
+   "raw red meat pieces with fat on a block - https://www.flickr.com/photos/kalantziscope/4154423310/",
+   "sheet housing, bolted round flange and stand - https://genemco.com/products/rietz-angle-disintegrator-30-hp-ssfa1015"
+  ],
+  "period": {
+   "introduced": "by 1966",
+   "source": "https://en.wikipedia.org/wiki/Meat (Wikipedia, Meat)",
+   "note": "Page opened and the year read there. The page dates industrial beef and poultry production to 1966."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "round vat (2572 x 915 x 2561)",
+   "mm": [
+    2572,
+    915,
+    2561
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "square tub (1646 x 483 x 1607)",
+   "mm": [
+    1646,
+    483,
+    1607
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "rim width",
+   "mm": 70,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "wall thickness",
+   "mm": 45,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "meat level below rim",
+   "mm": 110,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "meat heap crown",
+   "mm": 160,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "corner radius of the tub",
+   "mm": 220,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "foot ring height",
+   "mm": 60,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-vt-tank",
+   "g39-vt-tub"
+  ],
+  "back": [
+   "g39-vt-tank",
+   "g39-vt-tub"
+  ],
+  "side": [
+   "g39-vt-tub",
+   "g39-vt-ins"
+  ],
+  "top": [
+   "g39-vt-ins",
+   "g39-mt-pieces"
+  ],
+  "underside": {
+   "none": "vats are shown standing, the lower side is hidden",
+   "tried": [
+    "genemco used belt conveyor stainless painted steel frame photos motor side frame rollers",
+    "genemco.com collection belt-conveyors",
+    "Commons search roller conveyor",
+    "Flickr tag conveyorbelt",
+    "used food processing equipment meat buggy, vacuum tumbler, screw conveyor, inclined belt conveyor photos rusty industrial auction"
+   ],
+   "instead": "build a flat foot ring 60 high with drain valve and a dark wet gap to the floor"
+  }
+ },
+ "parts": [
+  {
+   "id": "outer-wall",
+   "shape": "Spun steel wall, slightly conical, with rolled hollow rim and one vertical weld.",
+   "size_mm": [
+    2572,
+    855,
+    2561
+   ],
+   "joins": "welded on the foot ring",
+   "photos": [
+    "g39-vt-tank",
+    "g39-bn-rietf"
+   ],
+   "material": "Grey vat steel",
+   "details": [
+    "weld line",
+    "dent by a cart",
+    "blood runs"
+   ]
+  },
+  {
+   "id": "inner-wall",
+   "shape": "Smooth light blue food paint inside, curved floor radius of 120.",
+   "size_mm": [
+    2430,
+    820,
+    2430
+   ],
+   "joins": "one piece with the outer wall below the rim",
+   "photos": [
+    "g39-vt-ins",
+    "g39-vt-tub"
+   ],
+   "material": "Blue food lining",
+   "details": [
+    "scratches from shovels",
+    "chipped rim to steel"
+   ]
+  },
+  {
+   "id": "foot-ring",
+   "shape": "Low ring of flat steel with four feet and a drain valve with lever.",
+   "size_mm": [
+    2300,
+    60,
+    2300
+   ],
+   "joins": "welded below, stands on the floor",
+   "photos": [
+    "g39-vt-tank"
+   ],
+   "material": "Grey vat steel",
+   "details": [
+    "wet dirt line",
+    "valve drip"
+   ]
+  },
+  {
+   "id": "meat",
+   "shape": "Heap of ground meat with strands 6 to 9 thick, uneven surface with hollows, fat pieces and a few larger lumps.",
+   "size_mm": [
+    2430,
+    270,
+    2430
+   ],
+   "joins": "fills the vat, touches the wall with a smear edge",
+   "photos": [
+    "g39-mt-pieces",
+    "g39-mt-steak",
+    "g39-bf-cuts"
+   ],
+   "material": "Ground red meat",
+   "details": [
+    "strand detail",
+    "pale fat",
+    "dark dry patches",
+    "wet shine"
+   ]
+  },
+  {
+   "id": "square-tub",
+   "shape": "Second vat type as square tub with rounded corners and moulded hand grips.",
+   "size_mm": [
+    1646,
+    483,
+    1607
+   ],
+   "joins": "stands on two runners",
+   "photos": [
+    "g39-vt-tub",
+    "g39-vt-ins"
+   ],
+   "material": "Blue food lining",
+   "details": [
+    "worn runners",
+    "cracked corner",
+    "blood edge"
+   ]
+  },
+  {
+   "id": "shovel-marks",
+   "shape": "Two flat cuts in the meat where a shovel was pushed in. Each cut has one steep smooth face and a crumbled lower edge.",
+   "size_mm": [
+    260,
+    90,
+    320
+   ],
+   "joins": "part of the meat surface, same material as the heap",
+   "photos": [
+    "g39-mt-pieces"
+   ],
+   "material": "Ground red meat",
+   "details": [
+    "smooth cut face with fine lines"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "valve-bolt",
+   "type": "hex bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull steel",
+   "size_mm": [
+    13,
+    8,
+    13
+   ],
+   "count": 4,
+   "where": "drain valve flange",
+   "photos": [
+    "g10-pp-bolts"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "drain lever",
+   "travel": "90 degrees, closed",
+   "gap_mm": "1"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Grey vat steel",
+   "scan": [
+    "Metal027",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.576,
+    0.561,
+    0.549
+   ],
+   "roughness": [
+    0.3,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "dried blood",
+     "where": "runs from the rim, six to nine",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    },
+    {
+     "what": "water marks",
+     "where": "lower 150",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    },
+    {
+     "what": "dents",
+     "where": "one side",
+     "how": "shallow dished spots 10 to 60 across, seen in the shine"
+    },
+    {
+     "what": "scratches",
+     "where": "rim",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Blue food lining",
+   "scan": [
+    "PaintedMetal014",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.314,
+    0.702,
+    0.843
+   ],
+   "roughness": [
+    0.3,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "dried blood",
+     "where": "band above the meat",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    },
+    {
+     "what": "scratches",
+     "where": "rim and corners",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "rim to steel",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Ground red meat",
+   "scan": [
+    "Rock030",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.765,
+    0.427,
+    0.424
+   ],
+   "roughness": [
+    0.25,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "fat",
+     "where": "random over the heap",
+     "how": "pale pink strands 5 to 30 long"
+    },
+    {
+     "what": "dry spots",
+     "where": "raised parts",
+     "how": "darker brown red and less shiny"
+    },
+    {
+     "what": "juice",
+     "where": "hollows and wall edge",
+     "how": "thin dark red wet film"
+    },
+    {
+     "what": "brown stains",
+     "where": "near the rim",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm, the strand detail is painted from the game texture and only the height feel comes from the scan"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey vat steel",
+   "Blue food lining",
+   "Ground red meat",
+   "Dull zinc hardware"
+  ],
+  "labels and print": {
+   "absent": "plain part without any text in the original"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "outer-wall"
+  ],
+  "vents and grilles": {
+   "absent": "open vat, no slots"
+  },
+  "hinges and latches": {
+   "absent": "open vat without lid"
+  },
+  "feet and casters": [
+   "foot-ring"
+  ],
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": [
+   "outer-wall",
+   "foot-ring"
+  ],
+  "back": [
+   "outer-wall"
+  ],
+  "underside": [
+   "foot-ring"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "rim 56 sides, meat surface 2200 triangles, valve"
+  },
+  {
+   "triangles": 2300,
+   "keeps": "32 sides, meat 800"
+  },
+  {
+   "triangles": 700,
+   "keeps": "18 sides, meat 160"
+  },
+  {
+   "triangles": 140,
+   "keeps": "10 sides with flat meat disc"
+  }
+ ],
+ "steps": [
+  "Turn the round vat from the original profile with a hollow rolled rim",
+  "Build the square tub with the original corner radius and grips",
+  "Sculpt the meat heap from the original height, bake strands to the normal map",
+  "Join meat to the wall with a smear edge, no straight cut line",
+  "Paint blood runs that follow the wall slope",
+  "Set the two types on their places with foot contact"
+ ],
+ "proof": [
+  "Top view into both vats beside the original",
+  "Close view of strands, fat and wet edge",
+  "Rim with blood runs",
+  "Foot ring and drain valve",
+  "Low side view of floor contact",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Is the vat material steel or plastic?",
+   "chosen": "Steel outside for the round one, moulded plastic look inside in blue",
+   "why": "Outside colour in the game is a neutral metal, the inside is a bright blue paint."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-vt-tank": {
+   "object": "round meat vat",
+   "source": "https://genemco.com/products/groen-capkold-bottom-jacketed-cook-tank-sppp983b20a",
+   "license": "unstated, reference use only"
+  },
+  "g39-vt-tub": {
+   "object": "round meat vat",
+   "source": "https://genemco.com/products/tub-stainless-steel-4agm4401a",
+   "license": "unstated, reference use only"
+  },
+  "g39-vt-ins": {
+   "object": "round meat vat",
+   "source": "https://genemco.com/products/insulated-tub-and-more-swvf104",
+   "license": "unstated, reference use only"
+  },
+  "g39-mt-pieces": {
+   "object": "meat scraps",
+   "source": "https://www.flickr.com/photos/kalantziscope/4154423310/",
+   "license": "unstated, reference use only"
+  },
+  "g39-bn-rietf": {
+   "object": "rolling steel bins",
+   "source": "https://genemco.com/products/rietz-angle-disintegrator-30-hp-ssfa1015",
+   "license": "unstated, reference use only"
+  },
+  "g39-mt-steak": {
+   "object": "meat scraps",
+   "source": "https://www.flickr.com/photos/eamathe/55677113739/",
+   "license": "unstated, reference use only"
+  },
+  "g39-bf-cuts": {
+   "object": "beef sides",
+   "source": "https://www.flickr.com/photos/feliperodriguez/54380356926/",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-bolts": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Rohre_--_2025_--_8555.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

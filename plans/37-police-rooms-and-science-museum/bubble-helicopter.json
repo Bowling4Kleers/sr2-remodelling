@@ -1,0 +1,807 @@
+{
+ "object": "Red helicopter with big glass nose and open lattice tail",
+ "slug": "bubble-helicopter",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   3400,
+   2345,
+   7935
+  ],
+  "features": [
+   "red egg shaped front shell with large glass openings and thin grey bars",
+   "white square rear body and tank with pressed ribs",
+   "grey turbine engine lying on top behind the mast",
+   "three long grey blades with a light tip",
+   "open lattice tail boom of thin black tubes with a small red level plane",
+   "round tube guard below the white and grey striped tail rotor",
+   "two skids with small bear-paw plates",
+   "game colors, 0 to 255 on screen: heli_standard_02_dif2: tint.py 96,96,96 (seen on the faces with its layers 98,98,98) | TT_Metal01D_me: tint.py 118,37,37 | TT_Metal01D_me: tint.py 114,114,114 (seen on the faces with its layers 113,113,113) | TT_Metal01D_me: tint.py 50,50,50 (seen on the faces with its layers 49,49,49) | TT_Metal01D_me: tint.py 74,74,74 | TT_Metal01D_me: tint.py 148,148,148 (seen on the faces with its layers 149,149,149)"
+  ],
+  "places": [
+   "sr2_intmumisscimus, 2 object(s), world x, height, z in metres: object 322 -719.5, 48.0, -1474.7; object 323 -719.4, 48.9, -1475.0. The body and its rotor are two objects, 90 degrees turned; the rotor is 0.2 m above the mast end"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Aerospatiale Alouette II type light helicopter, turbine model of 1957, wide front shell as in the original",
+  "why": "three blades, turbine lying behind the mast, truss tail, round tail guard and skids match the Alouette II and not the two blade Bell 47; the bigger closed red shell belongs to the game and stays",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aérospatiale_Alouette_II - introduced 2 May 1957, length 9.66 m, height 2.75 m, rotor 10.20 m, Artouste turbine (read)",
+   "https://en.wikipedia.org/wiki/Bell_47 - bubble canopy, exposed welded tube tail boom, saddle tanks and skids of the 47G of 1953 (read)",
+   "photos g37-hc-side, g37-hc-pylon, g37-hc-cabin of a Bell 47 for tube joints, mast and cabin (seen)"
+  ],
+  "period": {
+   "introduced": 1957,
+   "source": "https://en.wikipedia.org/wiki/Aérospatiale_Alouette_II (read: introduction 2 May 1957)",
+   "note": "light turbine helicopter of the 1950s"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Body, width x height x length (2406 x 2345 x 7935)",
+   "mm": [
+    2406,
+    2345,
+    7935
+   ],
+   "from": "original object 322, own axes"
+  },
+  {
+   "what": "Rotor blade length",
+   "mm": 3400,
+   "from": "original object 323, estimated from its box"
+  },
+  {
+   "what": "Real rotor across",
+   "mm": 10200,
+   "from": "Alouette II page"
+  },
+  {
+   "what": "Real length and height (9660 x 2750)",
+   "mm": [
+    9660,
+    2750
+   ],
+   "from": "Alouette II page"
+  },
+  {
+   "what": "Boom main tubes, diameter",
+   "mm": 38,
+   "from": "estimated from picture g37-hc-pylon; the original has 30 wide strips"
+  },
+  {
+   "what": "Skid length",
+   "mm": 2500,
+   "from": "original side picture, estimated"
+  },
+  {
+   "what": "Tail rotor across",
+   "mm": 1100,
+   "from": "original side picture, estimated"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-al-front",
+   "g37-hc-front"
+  ],
+  "back": [
+   "g37-al-boom"
+  ],
+  "side": [
+   "g37-al-side",
+   "g37-al-park"
+  ],
+  "top": [
+   "g37-al-draw"
+  ],
+  "underside": [
+   "g37-hc-hang"
+  ]
+ },
+ "parts": [
+  {
+   "id": "front-shell",
+   "shape": "Smooth red egg shell 1500 wide with a glass nose, two round door openings and two roof windows, frame bars 35 wide with rubber edge 8",
+   "size_mm": [
+    1500,
+    1500,
+    2500
+   ],
+   "joins": "bolted to the cabin floor and to the square rear body",
+   "photos": [
+    "g37-al-front",
+    "g37-hc-cabin"
+   ],
+   "material": "Faded red shell paint",
+   "details": [
+    "rivet line along the bars",
+    "door hinge blisters",
+    "handle",
+    "drain slot below"
+   ]
+  },
+  {
+   "id": "cabin",
+   "shape": "Bench with two dished seats, middle pedestal with eight dials, two sticks, foot pedals and side levers",
+   "size_mm": [
+    1300,
+    1000,
+    1100
+   ],
+   "joins": "on a corrugated floor plate, screwed",
+   "photos": [
+    "g37-hc-cabin"
+   ],
+   "material": "Grey cracked vinyl",
+   "details": [
+    "four belts with buckles",
+    "fire bottle in a clip",
+    "rubber floor mat",
+    "dial bezels with needles"
+   ]
+  },
+  {
+   "id": "rear-body-and-tank",
+   "shape": "White square body with pressed X ribs and a grey barrel shaped tank across its middle, corners rounded 30",
+   "size_mm": [
+    1100,
+    900,
+    1300
+   ],
+   "joins": "carried in a tube cradle, tank held by two straps",
+   "photos": [
+    "g37-hc-pylon",
+    "g37-hc-side"
+   ],
+   "material": "Chalky white metal paint",
+   "details": [
+    "filler cap with chain",
+    "strap bolts",
+    "ribs 12 high",
+    "access plate with six studs"
+   ]
+  },
+  {
+   "id": "engine-and-mast",
+   "shape": "Lying turbine with round air mouth, ribbed middle and open exhaust pipe, mast with gearbox, swash plate and three push rods",
+   "size_mm": [
+    600,
+    800,
+    1500
+   ],
+   "joins": "on three feet above the rear body",
+   "photos": [
+    "g37-al-engine",
+    "g37-al-park",
+    "g37-hc-pylon"
+   ],
+   "material": "Oily engine metal",
+   "details": [
+    "fuel lines with clips",
+    "heat colors on the exhaust",
+    "mast nut",
+    "bearing cap"
+   ]
+  },
+  {
+   "id": "rotor",
+   "shape": "Three blades 270 wide and 35 thick with a rounded front edge and light tip band, joined to a hub with drag links",
+   "size_mm": [
+    6200,
+    180,
+    6200
+   ],
+   "joins": "blade roots held by two pins on the hub",
+   "photos": [
+    "g37-hc-views",
+    "g37-hc-pylon"
+   ],
+   "material": "Flat black metal",
+   "details": [
+    "blades droop 180 at the tips",
+    "root cuffs",
+    "three spacing cables",
+    "tip weights"
+   ]
+  },
+  {
+   "id": "tail-boom",
+   "shape": "Lattice of four long tubes with zigzag tubes, each joint coped and welded with a small bead, small red plane in the middle",
+   "size_mm": [
+    520,
+    650,
+    4600
+   ],
+   "joins": "bolted to the cradle at four forged lugs",
+   "photos": [
+    "g37-al-boom",
+    "g37-hc-pylon"
+   ],
+   "material": "Flat black metal",
+   "details": [
+    "weld beads",
+    "drive shaft with bearings on top",
+    "control cables with fairleads",
+    "red plane with end ribs"
+   ]
+  },
+  {
+   "id": "tail-rotor-and-guard",
+   "shape": "Gear head with a striped tail rotor of three small blades and a thin bent tube guard with middle post",
+   "size_mm": [
+    300,
+    1700,
+    1700
+   ],
+   "joins": "bolted on the boom end",
+   "photos": [
+    "g37-al-boom",
+    "g37-al-draw"
+   ],
+   "material": "Chalky white metal paint",
+   "details": [
+    "grey stripes",
+    "pitch links",
+    "tube guard scuffed below"
+   ]
+  },
+  {
+   "id": "skids",
+   "shape": "Two tubes bent up in front on two curved cross tubes, with small oval plates near the rear ends",
+   "size_mm": [
+    2300,
+    700,
+    2600
+   ],
+   "joins": "cross tubes clamped under the cradle",
+   "photos": [
+    "g37-hc-side",
+    "g37-hc-hang"
+   ],
+   "material": "Flat black metal",
+   "details": [
+    "clamp shells with four bolts",
+    "worn lower side",
+    "step plate with grip tape",
+    "ground wheels lugs"
+   ]
+  },
+  {
+   "id": "hang-points",
+   "shape": "Three forged eye bolts through load plates on the main frames, 25 thick eye, 90 by 90 plate, each with a shackle and the end of a 6 thick steel cable; cable runs up to the roof frame",
+   "size_mm": [
+    90,
+    60,
+    90
+   ],
+   "joins": "plate bolted through the skin into the frame inside",
+   "photos": [
+    "g37-bp-hang",
+    "g37-cs-hang"
+   ],
+   "material": "Dull steel fittings",
+   "details": [
+    "eye bolt with nut and plate",
+    "shackle with pin and split ring",
+    "cable thimble with two clamps"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "lug-bolt",
+   "type": "hex bolt with washer",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    12,
+    30
+   ],
+   "count": 4,
+   "where": "boom to cradle",
+   "photos": [
+    "g37-hc-pylon"
+   ]
+  },
+  {
+   "id": "skid-clamp",
+   "type": "clamp bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    10,
+    40
+   ],
+   "count": 8,
+   "where": "skid cross tubes",
+   "photos": [
+    "g37-hc-side"
+   ]
+  },
+  {
+   "id": "shell-rivet",
+   "type": "round head rivet",
+   "head": "round",
+   "drive": "none",
+   "finish": "red paint",
+   "size_mm": [
+    4,
+    2
+   ],
+   "count": 90,
+   "where": "shell bars, normal map only",
+   "photos": [
+    "g37-hc-front"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Faded red shell paint",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    118,
+    37,
+    37
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "sun fading",
+     "where": "upper half of the shell",
+     "how": "paler chalky red"
+    },
+    {
+     "what": "cracks",
+     "where": "around the door cut-outs",
+     "how": "thin dark lines from the corners"
+    },
+    {
+     "what": "dust film",
+     "where": "all upward faces, thickest where no cloth reaches",
+     "how": "soft grey layer with a few wipe lanes"
+    },
+    {
+     "what": "chips",
+     "where": "edges of panels, screw heads, steps and handles",
+     "how": "bare metal spots 1 to 6 with a darker rim"
+    },
+    {
+     "what": "oily fingers",
+     "where": "hatches, handles and edges within reach",
+     "how": "darker smooth prints"
+    },
+    {
+     "what": "faded side",
+     "where": "the side that faces the big windows",
+     "how": "slightly paler and duller color"
+    }
+   ],
+   "uv": "one trim sheet with panels, rivet rows and seams at 512 px per m on large skins and 1024 px per m on parts at eye level; second UV set for dust and streaks"
+  },
+  {
+   "name": "Chalky white metal paint",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    149,
+    149,
+    149
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "dust film",
+     "where": "all upward faces, thickest where no cloth reaches",
+     "how": "soft grey layer with a few wipe lanes"
+    },
+    {
+     "what": "chips",
+     "where": "edges of panels, screw heads, steps and handles",
+     "how": "bare metal spots 1 to 6 with a darker rim"
+    },
+    {
+     "what": "oily fingers",
+     "where": "hatches, handles and edges within reach",
+     "how": "darker smooth prints"
+    },
+    {
+     "what": "faded side",
+     "where": "the side that faces the big windows",
+     "how": "slightly paler and duller color"
+    }
+   ],
+   "uv": "one trim sheet with panels, rivet rows and seams at 512 px per m on large skins and 1024 px per m on parts at eye level; second UV set for dust and streaks"
+  },
+  {
+   "name": "Oily engine metal",
+   "scan": [
+    "Metal048C",
+    "PaintedMetal014",
+    "SurfaceImperfections008",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    74,
+    74,
+    74
+   ],
+   "roughness": [
+    0.42,
+    0.72
+   ],
+   "wear": [
+    {
+     "what": "old oil",
+     "where": "below joints and bolt heads",
+     "how": "brown-black runs 10 to 60 long with stuck dust"
+    },
+    {
+     "what": "rubbed edges",
+     "where": "corners and bolt heads",
+     "how": "brighter metal 0.5 to 2 wide"
+    },
+    {
+     "what": "dust",
+     "where": "between ribs and on top faces",
+     "how": "grey felt-like layer"
+    },
+    {
+     "what": "dull spots",
+     "where": "low places",
+     "how": "brown oxide dots"
+    }
+   ],
+   "uv": "box mapping at 1024 px per m, casting seams drawn by hand in the normal map; second UV set for oil and dust"
+  },
+  {
+   "name": "Grey cracked vinyl",
+   "scan": [
+    "Leather026",
+    "Leather032",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    113,
+    113,
+    113
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "polished seat",
+     "where": "middle of the seat and front edge",
+     "how": "smooth darker shine"
+    },
+    {
+     "what": "cracks",
+     "where": "front edge and folds",
+     "how": "hair lines with paler ground"
+    },
+    {
+     "what": "dust",
+     "where": "seams",
+     "how": "grey lines"
+    }
+   ],
+   "uv": "one sheet per panel with seams on the panel edges, 1024 px per m"
+  },
+  {
+   "name": "Flat black metal",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    63,
+    63,
+    64
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and touch places",
+     "how": "dark grey steel line 1 to 3 wide"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and joints",
+     "how": "bare spots 2 to 10, some with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "grey film with finger wipes"
+    }
+   ],
+   "uv": "trim sheet 1024 px per m along the bar, each bar offset; edge wear from a curvature mask"
+  },
+  {
+   "name": "Yellowed clear panes",
+   "scan": [
+    "Fingerprints002",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    234,
+    235,
+    226
+   ],
+   "roughness": [
+    0.04,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "900 to 1600 above the floor, handles",
+     "how": "greasy clouds and prints"
+    },
+    {
+     "what": "dried run marks",
+     "where": "below the upper frame",
+     "how": "thin pale lines from cleaning"
+    },
+    {
+     "what": "edge dust",
+     "where": "lower corners",
+     "how": "grey wedge 5 to 20 wide"
+    }
+   ],
+   "uv": "one sheet per pane, 1024 px per m, dust thicker at the lower edge"
+  },
+  {
+   "name": "Dull steel fittings",
+   "scan": [
+    "Metal049B",
+    "Metal048C",
+    "Scratches002",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    173,
+    175,
+    177
+   ],
+   "roughness": [
+    0.22,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull film",
+     "where": "whole surface, less on ridges",
+     "how": "fine grey oxide with soft clouds"
+    },
+    {
+     "what": "fine scratches",
+     "where": "length direction and round fasteners",
+     "how": "hair lines 10 to 80 long"
+    },
+    {
+     "what": "finger marks",
+     "where": "within reach of visitors",
+     "how": "dark prints with dull edges"
+    },
+    {
+     "what": "dust",
+     "where": "upward faces",
+     "how": "grey film with a clean line at each joint"
+    }
+   ],
+   "uv": "brush direction runs with the length of the part, 1024 px per m; second UV set for dust and heat stains"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Faded red shell paint",
+   "Chalky white metal paint",
+   "Oily engine metal",
+   "Flat black metal",
+   "Yellowed clear panes"
+  ],
+  "labels and print": {
+   "absent": "no words on this helicopter in the original"
+  },
+  "seams and panel gaps": [
+   "front-shell",
+   "rear-body-and-tank"
+  ],
+  "vents and grilles": [
+   "engine-and-mast"
+  ],
+  "hinges and latches": [
+   "front-shell"
+  ],
+  "feet and casters": [
+   "skids"
+  ],
+  "cables and strain relief": [
+   "tail-boom",
+   "engine-and-mast",
+   "hang-points"
+  ],
+  "welds": [
+   "tail-boom"
+  ],
+  "screens and lights": {
+   "absent": "nothing is lit on it in the original"
+  },
+  "back": [
+   "tail-rotor-and-guard",
+   "tail-boom"
+  ],
+  "underside": [
+   "skids",
+   "rear-body-and-tank"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 11000,
+   "keeps": "round boom tubes with 6 sides, bars, seats, dials, engine ribs, links"
+  },
+  {
+   "triangles": 4600,
+   "keeps": "boom tubes 4 sided, ribs and rivets in the normal map"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "zigzag tubes as flat strips, cabin as dark shapes"
+  },
+  {
+   "triangles": 400,
+   "keeps": "shell, body, boom as alpha card, three blades"
+  }
+ ],
+ "steps": [
+  "Put body and rotor of the original together in their real places and trace all views.",
+  "Build the shell, cut window openings and add bars, seals and panes.",
+  "Build square body, tank, straps, turbine and mast.",
+  "Build the tube boom with coped joints and weld beads in the normal map near the joints.",
+  "Add rotor with droop, tail rotor, guard and skids.",
+  "Add cabin parts and hang points.",
+  "Paint red and white, then add fading, oil, heat colors and dust by cause."
+ ],
+ "proof": [
+  "Same outline as both original objects together.",
+  "From the lower hall with skids and cradle.",
+  "Boom joints from 2 m.",
+  "Cabin through the glass from the gallery.",
+  "Three blades droop evenly and meet the hub.",
+  "Boom reads as lattice without flicker at 40 m."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Which real helicopter",
+   "chosen": "Alouette II construction for engine, mast and tail; Bell 47 photos for tube joints",
+   "why": "the original mixes both types; the outline is kept"
+  },
+  {
+   "question": "Empty window openings",
+   "chosen": "clear panes added",
+   "why": "a hung museum machine keeps its panes"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g37-al-front": {
+   "object": "bubble helicopter",
+   "source": "https://commons.wikimedia.org/wiki/File:A%C3%A9rospatiale_SA_318_Alouette_II_-_240710.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-hc-front": {
+   "object": "bubble helicopter",
+   "source": "https://commons.wikimedia.org/wiki/File:Bell_47_of_Carabinieri.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g37-al-boom": {
+   "object": "bubble helicopter",
+   "source": "https://commons.wikimedia.org/wiki/File:BGS-Hubschrauber_Alouette_II_(cropped).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-al-side": {
+   "object": "bubble helicopter",
+   "source": "https://commons.wikimedia.org/wiki/File:Alouette_II_ZU-RAM_(6863060477).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-al-park": {
+   "object": "bubble helicopter",
+   "source": "https://commons.wikimedia.org/wiki/File:Alouette_v-54_arp.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-al-draw": {
+   "object": "bubble helicopter",
+   "source": "https://commons.wikimedia.org/wiki/File:A%C3%A9rospatiale_Alouette_II_schema.png",
+   "license": "unstated, reference use only"
+  },
+  "g37-hc-hang": {
+   "object": "bubble helicopter",
+   "source": "https://commons.wikimedia.org/wiki/File:EAA_BELL_47.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-hc-cabin": {
+   "object": "bubble helicopter",
+   "source": "https://commons.wikimedia.org/wiki/File:Bell_47_(52253543908).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-hc-pylon": {
+   "object": "bubble helicopter",
+   "source": "https://commons.wikimedia.org/wiki/File:401_Bell_47_Peruvian_Naval_(7506439380).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-hc-side": {
+   "object": "bubble helicopter",
+   "source": "https://commons.wikimedia.org/wiki/File:Bell47G.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-al-engine": {
+   "object": "bubble helicopter",
+   "source": "https://commons.wikimedia.org/wiki/File:Turbomeca_Artouste_IIIB_turboshaft-001.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-hc-views": {
+   "object": "bubble helicopter",
+   "source": "https://commons.wikimedia.org/wiki/File:Bell_47_3-view_drawing.png",
+   "license": "unstated, reference use only"
+  },
+  "g37-bp-hang": {
+   "object": "yellow biplane",
+   "source": "https://commons.wikimedia.org/wiki/File:16_19_061_PT17.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-cs-hang": {
+   "object": "yellow high wing plane",
+   "source": "https://commons.wikimedia.org/wiki/File:Timm-Cook_Cessna_172_LV_NV.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

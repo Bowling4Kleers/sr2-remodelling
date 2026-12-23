@@ -1,0 +1,699 @@
+{
+ "object": "Shoulder rocket launcher and loose rocket (RPGA01, RPGrocketA01)",
+ "slug": "rocket-launcher",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1164,
+   137,
+   272
+  ],
+  "features": [
+   "long tube: front part dark brown-green metal 49 across, thicker middle, rear half wrapped in yellow-brown wood that swells and narrows, then a wide dark cone at the end 137 across",
+   "four pale metal bands",
+   "two dark grips below, the front one with trigger and guard",
+   "short block with two round marks on top at the front as sight",
+   "second object: rocket 842 long with pointed grey-brown head 76 across, long tube, slotted thin tail with four rows and a small end ring",
+   "no words"
+  ],
+  "places": [
+   "World position x, height, z in metres. 2 in sr2_intsrmispolice02: object 1262 at -622.7, -0.3, 389.0; object 1263 at -623.3, -0.2, 389.0. Launcher and rocket lie together in the first field of the cop-of-the-month-case."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "reloadable shoulder launcher in the form of the RPG-7 with a dummy rocket",
+  "why": "The original is an RPG-7 made simpler; photos show the wood cover, bands, sight block, trigger part and rear cone, and a cut open dummy rocket shows its real surface.",
+  "sources": [
+   "prc68 page on the RPG-7 - https://prc68.com/I/RPG7.shtml",
+   "launcher with rocket, right side - https://prc68.com/I/RPG7.shtml",
+   "front end close - https://prc68.com/I/RPG7.shtml",
+   "rocket body close - https://www.ima-usa.com/products/original-soviet-gwot-era-inert-rpg-7-cutaway-round-with-cutaway-propelling-charge-container-2"
+  ],
+  "period": {
+   "introduced": "1961",
+   "source": "https://prc68.com/I/RPG7.shtml",
+   "note": "The opened page says that the RPG-7V was introduced in 1961."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "launcher (1164 x 137 x 272)",
+   "mm": [
+    1164,
+    137,
+    272
+   ],
+   "from": "mesh B1262"
+  },
+  {
+   "what": "front tube (300 x 57 x 49)",
+   "mm": [
+    300,
+    57,
+    49
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "rear cone",
+   "mm": 137,
+   "from": "mesh"
+  },
+  {
+   "what": "grips (42 x 23 x 84 and 56 x 23 x 132)",
+   "mm": [
+    42,
+    23,
+    84,
+    56,
+    23,
+    132
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "sight (80 x 16 x 29)",
+   "mm": [
+    80,
+    16,
+    29
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "rocket (842 x 76 x 88)",
+   "mm": [
+    842,
+    76,
+    88
+   ],
+   "from": "mesh B1263; becomes round 82"
+  },
+  {
+   "what": "rocket head part (627 x 76)",
+   "mm": [
+    627,
+    76
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "tail (182 x 25 x 28)",
+   "mm": [
+    182,
+    25,
+    28
+   ],
+   "from": "mesh"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-rl-sight"
+  ],
+  "back": [
+   "g32-rl-left"
+  ],
+  "side": [
+   "g32-rl-right",
+   "g32-rl-left"
+  ],
+  "top": {
+   "none": "No photo straight from above was found on the opened pages.",
+   "tried": [
+    "rpg-7 top view",
+    "rpg7 launcher from above sights",
+    "type 69 launcher top photo",
+    "rpg-7 heat shield top seam"
+   ],
+   "instead": "Follow the top view of the original; sights in the middle line, band screws on top."
+  },
+  "underside": {
+   "none": "No photo straight from below was found on the opened pages.",
+   "tried": [
+    "rpg-7 underside grip",
+    "rpg7 bottom view trigger group",
+    "rpg-7 wood heat shield bottom screws",
+    "type 69 launcher below"
+   ],
+   "instead": "Grips in the middle line, wood cover with a lengthwise joint and two screws, flat steel lower side of the trigger part."
+  }
+ },
+ "parts": [
+  {
+   "id": "front-tube",
+   "shape": "Steel tube with thickened front ring, real opening 40 across and 80 deep.",
+   "size_mm": [
+    300,
+    57,
+    49
+   ],
+   "joins": "threaded in the middle part",
+   "photos": [
+    "g32-rl-sight",
+    "g32-rl-right"
+   ],
+   "material": "Brown-green launcher metal",
+   "details": [
+    "thin ring lines",
+    "worn front edge"
+   ]
+  },
+  {
+   "id": "middle-part",
+   "shape": "Thicker round tube 85 across with two turned steps toward the front tube, edges bevelled 2.",
+   "size_mm": [
+    260,
+    85,
+    85
+   ],
+   "joins": "one piece with the rear tube",
+   "photos": [
+    "g32-rl-right",
+    "g32-rl-left"
+   ],
+   "material": "Brown-green launcher metal",
+   "details": [
+    "fields with worn paint"
+   ]
+  },
+  {
+   "id": "wood-cover",
+   "shape": "Two half shells of yellow-brown wood with one soft swelling and a joint line below.",
+   "size_mm": [
+    430,
+    100,
+    100
+   ],
+   "joins": "held by two metal bands with screws",
+   "photos": [
+    "g32-rl-right",
+    "g32-rl-left"
+   ],
+   "material": "Yellow-brown launcher wood",
+   "details": [
+    "dents and dark hand dirt"
+   ]
+  },
+  {
+   "id": "rear-cone",
+   "shape": "Spun steel cone with rolled edge 5 and real hollow inside 120 deep.",
+   "size_mm": [
+    90,
+    137,
+    137
+   ],
+   "joins": "screwed on the rear tube",
+   "photos": [
+    "g32-rl-left",
+    "g32-rl-right"
+   ],
+   "material": "Brown-green launcher metal",
+   "details": [
+    "soot film inside"
+   ]
+  },
+  {
+   "id": "bands",
+   "shape": "Four pale steel bands 12 wide and 2 thick, each with a folded clamp ear and one slotted screw.",
+   "size_mm": [
+    12,
+    94,
+    94
+   ],
+   "joins": "clamped round the tube",
+   "photos": [
+    "g32-rl-right",
+    "g32-rl-sight"
+   ],
+   "material": "Worn band metal",
+   "details": [
+    "scratched bright"
+   ]
+  },
+  {
+   "id": "trigger-grip",
+   "shape": "Pistol grip with flat dark plates, trigger and bent guard, hammer behind.",
+   "size_mm": [
+    56,
+    23,
+    132
+   ],
+   "joins": "screwed under the tube",
+   "photos": [
+    "g32-rl-sight",
+    "g32-rl-right"
+   ],
+   "material": "Dark grip plates",
+   "details": [
+    "two screws per plate"
+   ]
+  },
+  {
+   "id": "front-grip",
+   "shape": "Second plain straight grip 84 high with flat dark side plates and rounded front and rear edges.",
+   "size_mm": [
+    42,
+    23,
+    84
+   ],
+   "joins": "screwed under the tube",
+   "photos": [
+    "g32-rl-right"
+   ],
+   "material": "Dark grip plates",
+   "details": [
+    "rounded edges 5"
+   ]
+  },
+  {
+   "id": "sight",
+   "shape": "Low block with two round openings on top at the front and one folded leaf sight behind.",
+   "size_mm": [
+    80,
+    16,
+    29
+   ],
+   "joins": "dovetail rail and screw",
+   "photos": [
+    "g32-rl-sight"
+   ],
+   "material": "Brown-green launcher metal",
+   "details": [
+    "form of the original kept"
+   ]
+  },
+  {
+   "id": "rocket-head",
+   "shape": "Pointed round body with one swelling, seam rings and a flat nose cap.",
+   "size_mm": [
+    420,
+    82,
+    82
+   ],
+   "joins": "threaded on the tube",
+   "photos": [
+    "g32-rl-nose",
+    "g32-rl-parts"
+   ],
+   "material": "Rocket paint",
+   "details": [
+    "worn coloured ring from the photo kept grey-brown as in the original"
+   ]
+  },
+  {
+   "id": "rocket-tail",
+   "shape": "Tube, four folded fins in slots and small end ring; dummy without any inside.",
+   "size_mm": [
+    422,
+    28,
+    28
+   ],
+   "joins": "threaded, ring pressed on",
+   "photos": [
+    "g32-rl-fins",
+    "g32-rl-parts",
+    "g32-rl-charge"
+   ],
+   "material": "Rocket paint",
+   "details": [
+    "slots dark, fins 1.5 thick"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "S1",
+   "type": "slotted screw",
+   "head": "round 7",
+   "drive": "slotted",
+   "finish": "dull steel",
+   "size_mm": [
+    7,
+    7,
+    2
+   ],
+   "count": 10,
+   "where": "bands and grip plates",
+   "photos": [
+    "g32-rl-sight"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "trigger",
+   "travel": "moves 6",
+   "gap_mm": 0.5
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Brown-green launcher metal",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.085,
+    0.08,
+    0.05
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "worn edges",
+     "where": "front ring, cone rim",
+     "how": "dull metal"
+    },
+    {
+     "what": "scratches",
+     "where": "tube sides",
+     "how": "pale lines"
+    },
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "grey"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Yellow-brown launcher wood",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.24,
+    0.08
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "rubbed corners",
+     "where": "outer corners and top edges",
+     "how": "paler bare wood 2 to 8 wide with a soft border"
+    },
+    {
+     "what": "hand film",
+     "where": "where people lean or grip",
+     "how": "darker, slightly shiny patches 40 to 120 wide"
+    },
+    {
+     "what": "short scratches",
+     "where": "lower third and edges",
+     "how": "pale lines 10 to 80 long, along and across the grain"
+    },
+    {
+     "what": "dust in joints",
+     "where": "inner corners and grooves",
+     "how": "grey line 1 to 3 wide"
+    },
+    {
+     "what": "hand dirt",
+     "where": "middle",
+     "how": "darker and smoother"
+    },
+    {
+     "what": "dents",
+     "where": "rear half",
+     "how": "short dark marks"
+    },
+    {
+     "what": "varnish wear",
+     "where": "swelling",
+     "how": "paler wood"
+    }
+   ],
+   "uv": "Grain follows the long side of every board; own offset per board; 10.24 px per cm, edges on the trim sheet"
+  },
+  {
+   "name": "Worn band metal",
+   "scan": [
+    "Metal041A",
+    "Scratches003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.38,
+    0.38,
+    0.36
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "whole",
+     "how": "fine lines"
+    },
+    {
+     "what": "dirt",
+     "where": "band edge",
+     "how": "black line"
+    },
+    {
+     "what": "rust",
+     "where": "clamp screw",
+     "how": "brown dots"
+    }
+   ],
+   "uv": "Trim strip at 20 px per cm"
+  },
+  {
+   "name": "Dark grip plates",
+   "scan": [
+    "Plastic013B",
+    "Plastic004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.03,
+    0.028,
+    0.026
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "near the lamp",
+     "how": "warm tone"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "pale film"
+    },
+    {
+     "what": "hairline crack",
+     "where": "one corner",
+     "how": "thin dark line"
+    }
+   ],
+   "uv": "World-size mapping, 20 px per cm"
+  },
+  {
+   "name": "Rocket paint",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.14,
+    0.12,
+    0.085
+   ],
+   "roughness": [
+    0.45,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "worn rings",
+     "where": "threads",
+     "how": "bare metal"
+    },
+    {
+     "what": "scratches",
+     "where": "head",
+     "how": "pale lines"
+    },
+    {
+     "what": "chips",
+     "where": "nose",
+     "how": "grey metal"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Brown-green launcher metal",
+   "Yellow-brown launcher wood"
+  ],
+  "labels and print": {
+   "absent": "no words in the original"
+  },
+  "seams and panel gaps": [
+   "wood-cover",
+   "bands"
+  ],
+  "vents and grilles": [
+   "rear-cone"
+  ],
+  "hinges and latches": [
+   "trigger-grip",
+   "sight"
+  ],
+  "feet and casters": {
+   "absent": "lies on pegs of the case"
+  },
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": [
+   "middle-part"
+  ],
+  "screens and lights": {
+   "absent": "not lit, it has no lamp"
+  },
+  "back": [
+   "rear-cone"
+  ],
+  "underside": [
+   "wood-cover",
+   "trigger-grip"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "launcher 3700 and rocket 1500: round parts with 24 sides, bands, fins"
+  },
+  {
+   "triangles": 2100,
+   "keeps": "round parts with 14 sides, screws in the normal texture"
+  },
+  {
+   "triangles": 560,
+   "keeps": "8 sides, bands as print"
+  },
+  {
+   "triangles": 100,
+   "keeps": "two tubes with cone ends"
+  }
+ ],
+ "steps": [
+  "Turn the tube, wood and cone from one profile traced from the original",
+  "Add bands, grips, trigger and sight",
+  "Turn the rocket body and add tail, fins and ring",
+  "Texture wood along the tube, paint and wear",
+  "Close both ends with a dark inside",
+  "Lay both on the pegs at their original places",
+  "Compare every view with the original pictures and correct what differs"
+ ],
+ "proof": [
+  "Both sides, top, front and rear view of launcher and rocket beside the original",
+  "Close view of trigger grip",
+  "Close view of wood and band",
+  "View into the rear cone",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Rocket in the tube or beside it?",
+   "chosen": "It lies beside the launcher",
+   "why": "It is an own object at an own place in the original."
+  },
+  {
+   "question": "Exact military type?",
+   "chosen": "The shape of the game",
+   "why": "Two grips and the low sight block differ from the real one and stay."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g32-rl-sight": {
+   "object": "rocket launcher",
+   "source": "https://prc68.com/I/RPG7.shtml",
+   "license": "unstated, reference use only"
+  },
+  "g32-rl-left": {
+   "object": "rocket launcher",
+   "source": "https://prc68.com/I/RPG7.shtml",
+   "license": "unstated, reference use only"
+  },
+  "g32-rl-right": {
+   "object": "rocket launcher",
+   "source": "https://prc68.com/I/RPG7.shtml",
+   "license": "unstated, reference use only"
+  },
+  "g32-rl-nose": {
+   "object": "rocket launcher",
+   "source": "https://www.ima-usa.com/products/original-soviet-gwot-era-inert-rpg-7-cutaway-round-with-cutaway-propelling-charge-container-2",
+   "license": "unstated, reference use only"
+  },
+  "g32-rl-parts": {
+   "object": "rocket launcher",
+   "source": "https://www.ima-usa.com/products/original-soviet-gwot-era-inert-rpg-7-cutaway-round-with-cutaway-propelling-charge-container-2",
+   "license": "unstated, reference use only"
+  },
+  "g32-rl-fins": {
+   "object": "rocket launcher",
+   "source": "https://prc68.com/I/RPG7.shtml",
+   "license": "unstated, reference use only"
+  },
+  "g32-rl-charge": {
+   "object": "rocket launcher",
+   "source": "https://www.ima-usa.com/products/original-soviet-gwot-era-inert-rpg-7-cutaway-round-with-cutaway-propelling-charge-container-2",
+   "license": "unstated, reference use only"
+  }
+ }
+}

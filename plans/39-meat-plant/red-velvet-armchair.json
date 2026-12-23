@@ -1,0 +1,642 @@
+{
+ "object": "Carved wood armchair with high arched back and worn red velvet",
+ "slug": "red-velvet-armchair",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   651,
+   1076,
+   628
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: chairframes_wo [133 60 51] in set chair, chair2wood_wo [58 32 21] in set chair, chair2wood2_wo [65 34 22] in set chair. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it. With the dirt, rust and decal layers of the game laid over the real faces (own sampling, no light, blood and labels left out) the average changes: chair2wood2_wo [65 34 22] looks like [98 69 32] through Brassdec_me*0.51. Compare the finished model with these second numbers",
+   "high back with arched top in dark red brown wood",
+   "lighter yellow brown rear board and legs",
+   "worn red velvet on back and seat with pale rubbed streaks",
+   "curved open arms",
+   "short turned front feet with brass band"
+  ],
+  "places": [
+   "World position x, height, z in metres. 1 in sr2_intfamismeatplant: object 883 at -560.1, 15.0, 554.8. Stands beside the altar as seat of honour."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "upholstered open armchair in Victorian revival style",
+  "why": "No free photo of the exact chair was found; velvet pile and its rubbed light places are from the velvet rope photos, wood arm wear and seat edge from old armchairs and the waiting chair.",
+  "sources": [
+   "row of worn brass posts with ball tops and hanging dark red velvet ropes; brass rope ends on forged  - https://3433612.fs1.hubspotusercontent-na1.net/hubfs/3433612/Lawrence%20Post%20&%20Rope%20Product%20Brochure.pdf#page=2",
+   "post top from below with four loop collar and hooked ropes - https://3433612.fs1.hubspotusercontent-na1.net/hubfs/3433612/Lawrence%20Post%20&%20Rope%20Product%20Brochure.pdf#page=6",
+   "worn black leather seat edge - https://www.1stdibs.com/furniture/seating/chairs/lounge-chair-made-oak-black-leather-seat-findahl-from-1990s/id-f_30027562",
+   "leather stapled round the seat edge, corner joint - https://www.1stdibs.com/furniture/seating/chairs/lounge-chair-made-oak-black-leather-seat-findahl-from-1990s/id-f_30027562",
+   "worn rosewood panel edge: pale scratches and rubbed corner - https://www.1stdibs.com/furniture/seating/lounge-chairs/modernist-rosewood-leather-lounge-chair/id-f_15285581",
+   "orange leather cushions in a dark rosewood chair, seat crown and soft front edge - https://www.1stdibs.com/furniture/seating/lounge-chairs/italian-mid-century-rosewood-leather-lounge-chair/id-f_43951782"
+  ],
+  "period": {
+   "introduced": "by 1800",
+   "source": "https://en.wikipedia.org/wiki/Couch (Wikipedia, Couch)",
+   "note": "Page opened and the year read there. The page cites a dictionary of 1730 for the word sofa."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (651 x 1076 x 628)",
+   "mm": [
+    651,
+    1076,
+    628
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "seat height front",
+   "mm": 430,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "seat pad (474 x 102 x 569)",
+   "mm": [
+    474,
+    102,
+    569
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "back pad (400 x 520)",
+   "mm": [
+    400,
+    520
+   ],
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "frame board thickness",
+   "mm": 42,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "seat crown",
+   "mm": 22,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "back crown",
+   "mm": 14,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "arm height",
+   "mm": 660,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "foot band height",
+   "mm": 45,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  }
+ ],
+ "views": {
+  "front": [
+   "g27-ac-orange",
+   "g34-rp-lobby"
+  ],
+  "back": [
+   "g27-ac-back"
+  ],
+  "side": [
+   "g27-ac-side",
+   "g32-wait-q"
+  ],
+  "top": [
+   "g27-ac-orangeseat",
+   "g32-wait-top"
+  ],
+  "underside": [
+   "g32-wait-under",
+   "g32-wait-underclose"
+  ]
+ },
+ "parts": [
+  {
+   "id": "back-frame",
+   "shape": "Two rear posts and an arched top rail with rounded profile and a carved line, one solid look.",
+   "size_mm": [
+    600,
+    760,
+    42
+   ],
+   "joins": "dowel joints to the posts",
+   "photos": [
+    "g27-ac-worn",
+    "g32-wait-rail"
+   ],
+   "material": "Dark red brown frame wood",
+   "details": [
+    "joint lines",
+    "rubbed top",
+    "carved groove"
+   ]
+  },
+  {
+   "id": "back-board",
+   "shape": "Plain yellow brown rear board behind the padding with straight grain.",
+   "size_mm": [
+    480,
+    560,
+    8
+   ],
+   "joins": "nailed in a groove",
+   "photos": [
+    "g27-ac-back"
+   ],
+   "material": "Yellow brown chair wood",
+   "details": [
+    "nail heads",
+    "scratches",
+    "the board bows out by 3 in the middle"
+   ]
+  },
+  {
+   "id": "arms",
+   "shape": "Two curved open arms with rolled hand ends on curved supports.",
+   "size_mm": [
+    60,
+    240,
+    480
+   ],
+   "joins": "dowel joints to post and seat rail",
+   "photos": [
+    "g32-wait-rail",
+    "g27-ac-legs"
+   ],
+   "material": "Dark red brown frame wood",
+   "details": [
+    "polished hand ends",
+    "joint line"
+   ]
+  },
+  {
+   "id": "seat-rails",
+   "shape": "Four rails with a shaped lower edge round the seat, corner blocks inside.",
+   "size_mm": [
+    600,
+    90,
+    560
+   ],
+   "joins": "mortise joints at the legs",
+   "photos": [
+    "g32-wait-under"
+   ],
+   "material": "Yellow brown chair wood",
+   "details": [
+    "corner blocks",
+    "old glue drops at the joint lines"
+   ]
+  },
+  {
+   "id": "legs",
+   "shape": "Two turned front legs with a low brass band and foot, two straight rear legs that lean back.",
+   "size_mm": [
+    60,
+    380,
+    60
+   ],
+   "joins": "part of posts and rails",
+   "photos": [
+    "g27-ac-legs",
+    "g32-wait-under"
+   ],
+   "material": "Yellow brown chair wood",
+   "details": [
+    "scuffed feet",
+    "brass band",
+    "hair crack"
+   ]
+  },
+  {
+   "id": "seat-pad",
+   "shape": "Stuffed seat with crowned top, soft front edge, sagging middle and fabric tucks at the corners.",
+   "size_mm": [
+    474,
+    102,
+    569
+   ],
+   "joins": "tacked under the rail, braid covers the edge",
+   "photos": [
+    "g27-ac-orangeseat",
+    "g32-wait-leather"
+   ],
+   "material": "Worn red velvet",
+   "details": [
+    "sag",
+    "rubbed front",
+    "corner folds"
+   ]
+  },
+  {
+   "id": "back-pad",
+   "shape": "Flat stuffed field in the back frame with braid all round and four faint dents of buttons.",
+   "size_mm": [
+    400,
+    520,
+    45
+   ],
+   "joins": "tacked in the frame",
+   "photos": [
+    "g27-ac-orangeback",
+    "g34-rp-loop"
+   ],
+   "material": "Worn red velvet",
+   "details": [
+    "shine at head height",
+    "braid gap"
+   ]
+  },
+  {
+   "id": "braid",
+   "shape": "Narrow woven braid with small nails along both pads. Slightly domed in section, follows the rounded corners.",
+   "size_mm": [
+    12,
+    3,
+    3200
+   ],
+   "joins": "glued and nailed over the velvet edge",
+   "photos": [
+    "g34-rp-loop",
+    "g32-wait-underclose"
+   ],
+   "material": "Worn red velvet",
+   "details": [
+    "loose end",
+    "nail heads each 40",
+    "two short pieces are missing"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "nail",
+   "type": "small brass head nail",
+   "head": "domed",
+   "drive": "none",
+   "finish": "dull brass",
+   "size_mm": [
+    7,
+    3,
+    7
+   ],
+   "count": 78,
+   "where": "braid round both pads",
+   "photos": [
+    "g32-wait-underclose"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [
+  {
+   "part": "seat-pad",
+   "crown_mm": 22,
+   "sag_mm": 9,
+   "creases": "7",
+   "seams": "front edge seam under the braid, corner tucks at four corners"
+  },
+  {
+   "part": "back-pad",
+   "crown_mm": 14,
+   "sag_mm": 3,
+   "creases": "4",
+   "seams": "braid on all sides, four faint button dents"
+  }
+ ],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Worn red velvet",
+   "scan": [
+    "Fabric030",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.522,
+    0.235,
+    0.2
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "rubbed bright",
+     "where": "seat front, back at head height, pale pink streaks",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    },
+    {
+     "what": "grey dust",
+     "where": "tucks and braid",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "brown stains",
+     "where": "seat middle",
+     "how": "soft clouds 50 to 400 wide with a darker edge"
+    },
+    {
+     "what": "dried blood",
+     "where": "right side of the seat, few drops",
+     "how": "brown-red spatter dots 2 to 15 and runs, darkest at the lower end"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dark red brown frame wood",
+   "scan": [
+    "Wood066",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.227,
+    0.125,
+    0.082
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "rubbed bright",
+     "where": "arm ends and top rail",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    },
+    {
+     "what": "scratches",
+     "where": "post sides",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "grey dust",
+     "where": "carved lines",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "chips to bare steel",
+     "where": "lower rail edge",
+     "how": "0.5 to 5 wide, dark steel in the middle, thin orange rust rim"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Yellow brown chair wood",
+   "scan": [
+    "Wood066",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.431,
+    0.282,
+    0.133
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "rear board",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "grey dust",
+     "where": "lower rail",
+     "how": "soft film, wiped clean where hands or product pass"
+    },
+    {
+     "what": "rubbed bright",
+     "where": "foot fronts",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    },
+    {
+     "what": "fine cracks",
+     "where": "one rear leg",
+     "how": "dark hair lines 10 to 200 long, branching"
+    }
+   ],
+   "uv": "Measured average of the second wood is 65 34 22 with its brass decal and strong dark parts; the light parts follow the original picture"
+  },
+  {
+   "name": "Dull brass band",
+   "scan": [
+    "Metal035",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.471,
+    0.361,
+    0.18
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "round the band",
+     "how": "pale thin lines 10 to 200 long in the direction of use"
+    },
+    {
+     "what": "dark dirt line",
+     "where": "upper edge",
+     "how": "1 to 8 wide, thickest in the corner"
+    },
+    {
+     "what": "rubbed bright",
+     "where": "front",
+     "how": "smoother, lighter patch with soft border, 20 to 150 wide"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Worn red velvet",
+   "Dark red brown frame wood",
+   "Yellow brown chair wood",
+   "Dull brass band"
+  ],
+  "labels and print": {
+   "absent": "no words on the chair"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "seat-pad",
+   "back-pad"
+  ],
+  "vents and grilles": {
+   "absent": "closed upholstery"
+  },
+  "hinges and latches": {
+   "absent": "fixed chair"
+  },
+  "feet and casters": [
+   "legs"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "wood joints only"
+  },
+  "back": [
+   "back-board"
+  ],
+  "underside": [
+   "seat-rails"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3800,
+   "keeps": "rounded frame, turned feet, tucks, nails as bumps"
+  },
+  {
+   "triangles": 1600,
+   "keeps": "frame with fewer steps, tucks baked"
+  },
+  {
+   "triangles": 460,
+   "keeps": "frame boards, pads with crown"
+  },
+  {
+   "triangles": 100,
+   "keeps": "five blocks"
+  }
+ ],
+ "steps": [
+  "Trace the frame from front and side of the original and round all edges",
+  "Build arms, rails, legs and rear board as separate wood parts with own grain direction",
+  "Shape seat and back pads as stuffed bodies with sag and tucks",
+  "Lay braid and nails along the pad edges",
+  "Paint pale rubbed velvet by contact, dust in tucks, few drops of blood",
+  "Bake and check that the seat sits slightly lower in the middle"
+ ],
+ "proof": [
+  "Front, side and back beside the original",
+  "Seat in low light with crown and sag",
+  "Arm end and joint close",
+  "Under view with corner blocks and webbing",
+  "Velvet front edge close",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Why two wood tones?",
+   "chosen": "The original has a dark front and a lighter rear and legs",
+   "why": "Both materials are measured separately and stay separate."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g27-ac-orange": {
+   "object": "wood shell armchair",
+   "source": "https://www.1stdibs.com/furniture/seating/lounge-chairs/italian-mid-century-rosewood-leather-lounge-chair/id-f_43951782",
+   "license": "unstated, reference use only"
+  },
+  "g34-rp-lobby": {
+   "object": "rope barrier",
+   "source": "https://3433612.fs1.hubspotusercontent-na1.net/hubfs/3433612/Lawrence%20Post%20&%20Rope%20Product%20Brochure.pdf#page=2",
+   "license": "unstated, reference use only"
+  },
+  "g27-ac-back": {
+   "object": "wood shell armchair",
+   "source": "https://www.1stdibs.com/furniture/seating/living-room-sets/rosewood-case-lounge-chair-milo-baughman/id-f_34441672/",
+   "license": "unstated, reference use only"
+  },
+  "g27-ac-side": {
+   "object": "wood shell armchair",
+   "source": "https://www.1stdibs.com/furniture/seating/living-room-sets/rosewood-case-lounge-chair-milo-baughman/id-f_34441672/",
+   "license": "unstated, reference use only"
+  },
+  "g32-wait-q": {
+   "object": "waiting room chair",
+   "source": "https://www.1stdibs.com/furniture/seating/lounge-chairs/mid-century-bentwood-lounge-chair-style-gotte-mobler/id-f_31051952/",
+   "license": "unstated, reference use only"
+  },
+  "g27-ac-orangeseat": {
+   "object": "wood shell armchair",
+   "source": "https://www.1stdibs.com/furniture/seating/lounge-chairs/italian-mid-century-rosewood-leather-lounge-chair/id-f_43951782",
+   "license": "unstated, reference use only"
+  },
+  "g32-wait-top": {
+   "object": "waiting room chair",
+   "source": "https://www.1stdibs.com/furniture/seating/lounge-chairs/mid-century-bentwood-lounge-chair-style-gotte-mobler/id-f_31051952/",
+   "license": "unstated, reference use only"
+  },
+  "g32-wait-under": {
+   "object": "waiting room chair",
+   "source": "https://www.1stdibs.com/furniture/seating/chairs/lounge-chair-made-oak-black-leather-seat-findahl-from-1990s/id-f_30027562",
+   "license": "unstated, reference use only"
+  },
+  "g32-wait-underclose": {
+   "object": "waiting room chair",
+   "source": "https://www.1stdibs.com/furniture/seating/chairs/lounge-chair-made-oak-black-leather-seat-findahl-from-1990s/id-f_30027562",
+   "license": "unstated, reference use only"
+  },
+  "g27-ac-worn": {
+   "object": "wood shell armchair",
+   "source": "https://www.1stdibs.com/furniture/seating/lounge-chairs/modernist-rosewood-leather-lounge-chair/id-f_15285581",
+   "license": "unstated, reference use only"
+  },
+  "g32-wait-rail": {
+   "object": "waiting room chair",
+   "source": "https://www.1stdibs.com/furniture/seating/lounge-chairs/mid-century-bentwood-lounge-chair-style-gotte-mobler/id-f_31051952/",
+   "license": "unstated, reference use only"
+  },
+  "g27-ac-legs": {
+   "object": "wood shell armchair",
+   "source": "https://www.1stdibs.com/furniture/seating/lounge-chairs/modernist-rosewood-leather-lounge-chair/id-f_15285581",
+   "license": "unstated, reference use only"
+  },
+  "g32-wait-leather": {
+   "object": "waiting room chair",
+   "source": "https://www.1stdibs.com/furniture/seating/chairs/lounge-chair-made-oak-black-leather-seat-findahl-from-1990s/id-f_30027562",
+   "license": "unstated, reference use only"
+  },
+  "g27-ac-orangeback": {
+   "object": "wood shell armchair",
+   "source": "https://www.1stdibs.com/furniture/seating/lounge-chairs/italian-mid-century-rosewood-leather-lounge-chair/id-f_43951782",
+   "license": "unstated, reference use only"
+  },
+  "g34-rp-loop": {
+   "object": "rope barrier",
+   "source": "https://3433612.fs1.hubspotusercontent-na1.net/hubfs/3433612/Lawrence%20Post%20&%20Rope%20Product%20Brochure.pdf#page=6",
+   "license": "unstated, reference use only"
+  }
+ }
+}

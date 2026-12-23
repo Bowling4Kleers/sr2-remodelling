@@ -1,0 +1,515 @@
+{
+ "object": "Broken wood pallet (3paletteB)",
+ "slug": "pallet-b",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1883,
+   2156,
+   231
+  ],
+  "features": [
+   "Same pallet as A but broken: no top board at the front end",
+   "Middle stringer torn loose and turned by about 24 degrees, its front end sticks out free",
+   "Third top board lies slanting across, one corner snapped off",
+   "Front bottom board is short, it broke off before the right stringer",
+   "Same brown grey weathered wood"
+  ],
+  "places": [
+   "11 copies in sr2_chunk140_props, world position x, height, z in metres: object 148 at 1528.2, -0.6, -983.5; object 149 at 1493.1, -1.1, -1060.5; object 150 at 1473.9, -0.8, -1069.3; object 151 at 1476.6, -1.2, -1081.2; object 152 at 1450.9, -1.2, -1039.6; object 153 at 1458.3, -1.2, -1029.9; object 154 at 1476.9, -1.1, -1008.0; object 155 at 1466.4, -1.2, -932.8; object 156 at 1451.7, -1.2, -949.5; object 157 at 1450.3, -0.8, -954.7; object 292 at 1488.3, -5.4, -1038.8",
+   "Usually on or beside a whole pallet A of the same stack"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "United States 48 x 40 in three-stringer wood pallet, two-way entry, broken in use",
+  "why": "It is the pallet of plan wood-pallet after damage. Photos of broken and rotting pallets show each failure: nails left in the stringer, boards hanging on one nail, splintered ends. Real pallet about 1219 x 1016 x 127; the SR2 pallet is 1.8 times as large",
+  "sources": [
+   "https://www.phsinc.com/pallet/wood-pallets/s-4840bht/",
+   "https://commons.wikimedia.org/wiki/File:Mini_Pallet_2_vie.jpg",
+   "https://commons.wikimedia.org/wiki/File:A_pallet_returns_to_the_earth_(7752918162).jpg",
+   "https://racklify.com/encyclopedia/the-anatomy-of-the-gma-style-wooden-pallet/",
+   "https://commons.wikimedia.org/wiki/File:BrokenPallet.jpeg"
+  ],
+  "period": {
+   "introduced": "by 1953",
+   "source": "https://patents.google.com/patent/US2651486/en (US patent 2651486, Pallet, granted 1953-09-08); https://patents.google.com/patent/US2922606/en (US patent 2922606, Pallets, granted 1960-01-26)",
+   "note": "Pallet of nailed boards on three runners for fork trucks."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole pallet",
+   "mm": [
+    1883,
+    2156,
+    231
+   ],
+   "from": "measured on the original mesh, object 148"
+  },
+  {
+   "what": "outer stringers",
+   "mm": [
+    76,
+    2145,
+    141
+   ],
+   "from": "measured on the original mesh, object 148"
+  },
+  {
+   "what": "loose middle stringer over its corners",
+   "mm": [
+    909,
+    2004,
+    141
+   ],
+   "from": "measured on the original mesh, object 148"
+  },
+  {
+   "what": "turn of the middle stringer",
+   "mm": 24,
+   "from": "degrees, computed from 909 against 2004 with 76 thickness"
+  },
+  {
+   "what": "three remaining top boards over corners",
+   "mm": [
+    [
+     1815,
+     697,
+     50
+    ],
+    [
+     1838,
+     352,
+     52
+    ],
+    [
+     1875,
+     284,
+     51
+    ]
+   ],
+   "from": "measured on the original mesh, object 148"
+  },
+  {
+   "what": "slant of the front-most top board",
+   "mm": 11,
+   "from": "degrees, read from the top picture against the outer stringers"
+  },
+  {
+   "what": "short front bottom board",
+   "mm": [
+    1447,
+    325,
+    42
+   ],
+   "from": "measured on the original mesh, object 148"
+  },
+  {
+   "what": "three whole bottom boards, width over corners",
+   "mm": [
+    378,
+    339,
+    321
+   ],
+   "from": "measured on the original mesh, object 148"
+  },
+  {
+   "what": "front edge of the top boards from the front end",
+   "mm": [
+    578,
+    1325,
+    1854
+   ],
+   "from": "measured on the original mesh, object 148"
+  }
+ ],
+ "views": {
+  "front": [
+   "g14-pal-heap",
+   "g14-pal-stringer"
+  ],
+  "back": [
+   "g14-pal-rotten"
+  ],
+  "side": [
+   "g14-pal-twoway",
+   "g14-pal-rotten"
+  ],
+  "top": [
+   "g14-pal-broken"
+  ],
+  "underside": [
+   "g14-pal-lift",
+   "g14-pal-heap"
+  ]
+ },
+ "parts": [
+  {
+   "id": "stringer-left",
+   "shape": "Straight bar as in wood-pallet; at its front end the upper face is bare because the top board is gone: three nails 30 to 70 long stand up there, two bent, around them a pale rectangle of protected wood 330 long",
+   "size_mm": [
+    76,
+    2145,
+    141
+   ],
+   "joins": "x 46 to 122, carries the ends of three top and four bottom boards",
+   "photos": [
+    "g14-pal-rotten",
+    "g14-pal-twoway"
+   ],
+   "material": "Weathered pallet wood",
+   "details": [
+    "standing bent nails",
+    "pale print of the lost board",
+    "torn fibres round the nails"
+   ]
+  },
+  {
+   "id": "stringer-loose",
+   "shape": "The middle bar, turned 24 degrees about a point near its rear third, front end free and split into two tongues 300 and 220 long with a 12 wide gap, upper face with six old nail holes and two bent nails",
+   "size_mm": [
+    76,
+    2145,
+    141
+   ],
+   "joins": "Held only by the rear top board and by the bottom boards pressing on it; touches both decks",
+   "photos": [
+    "g14-pal-rotten",
+    "g14-pal-heap"
+   ],
+   "material": "Weathered pallet wood",
+   "details": [
+    "split free end",
+    "empty nail holes 7 across",
+    "scrape where it slid on the bottom boards"
+   ]
+  },
+  {
+   "id": "stringer-right",
+   "shape": "Straight bar; front end overhangs free because the short bottom board does not reach it, lower front corner crushed over 90",
+   "size_mm": [
+    76,
+    2145,
+    141
+   ],
+   "joins": "x 1760 to 1836",
+   "photos": [
+    "g14-pal-twoway",
+    "g14-pal-broken"
+   ],
+   "material": "Weathered pallet wood",
+   "details": [
+    "crushed corner",
+    "three standing nails at the front",
+    "fork bruise"
+   ]
+  },
+  {
+   "id": "top-boards",
+   "shape": "Three boards at the original corner points. Rear board whole. Second board whole with a long crack. Front-most board turned 11 degrees, still nailed at the left end, its right corner snapped off in a slanting torn break 180 long with needles of wood 10 to 45 long",
+   "size_mm": [
+    1875,
+    327,
+    50
+   ],
+   "joins": "Nailed on the left stringer; the slanting one lifts 6 off the right stringer",
+   "photos": [
+    "g14-pal-broken",
+    "g14-pal-heap"
+   ],
+   "material": "Weathered pallet wood",
+   "details": [
+    "needle splinters at the break",
+    "crack along 900",
+    "one nail pulled out and left in the board",
+    "torn grain"
+   ]
+  },
+  {
+   "id": "bottom-boards",
+   "shape": "Three whole boards and one short one. The short one ends in a stepped break: 1447 long, last 160 narrowing in two tongues, light raw wood inside the break",
+   "size_mm": [
+    1882,
+    335,
+    42
+   ],
+   "joins": "Nailed below; the short one only to the left stringer and the loose middle bar",
+   "photos": [
+    "g14-pal-lift",
+    "g14-pal-heap"
+   ],
+   "material": "Weathered pallet wood",
+   "details": [
+    "stepped break",
+    "raw pale fibre",
+    "gravel pressed into the lower face"
+   ]
+  },
+  {
+   "id": "nails",
+   "shape": "Pulled and bent nails as thin six-sided pins with flat heads, 9 standing free 30 to 70 high in the first level, all others as heads in the map",
+   "size_mm": [
+    12,
+    12,
+    70
+   ],
+   "joins": "Stand in the bare stringer faces at the places of the lost board",
+   "photos": [
+    "g14-pal-rotten"
+   ],
+   "material": "Rusted nail steel",
+   "details": [
+    "bent 10 to 60 degrees",
+    "twisted shank in the normal map",
+    "rust ring in the wood"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "nails",
+   "type": "bulk pallet nail with twisted shank",
+   "head": "flat round head 12 across, 2 thick (real 6.7 x 1.8)",
+   "drive": "hammer driven",
+   "finish": "rusted bright steel",
+   "size_mm": [
+    12,
+    100
+   ],
+   "count": 60,
+   "where": "three per remaining crossing, nine of them standing free",
+   "photos": [
+    "g14-pal-rotten",
+    "g14-pal-twoway",
+    "g14-pal-broken"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Weathered pallet wood",
+   "scan": [
+    "weathered_brown_planks",
+    "rough_wood",
+    "Planks011",
+    "TreeEnd003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    118,
+    102,
+    84
+   ],
+   "roughness": [
+    0.72,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "silver grey bleaching",
+     "where": "upper faces of the top boards, strongest in the middle third",
+     "how": "blend 60 percent toward a grey 142,136,126 through a normal-up mask with grain kept"
+    },
+    {
+     "what": "dark rust rings and short runs round nail heads",
+     "where": "every nail place",
+     "how": "disc 10 to 18 across, 40 percent black-brown, tail 20 to 60 along the grain on upright faces"
+    },
+    {
+     "what": "pallet jack rubs and gouges",
+     "where": "lower edges of outer stringers and inner faces of the bottom boards",
+     "how": "bright scraped wood in long strokes 100 to 300, 3 to 6 wide, 1.5 deep"
+    },
+    {
+     "what": "damp dark band and mud",
+     "where": "lowest 40 of the pallet and all undersides",
+     "how": "gradient to 60,50,42, roughness .9, sand specks"
+    },
+    {
+     "what": "splinters and open grain cracks",
+     "where": "board ends for the last 80 to 200",
+     "how": "cracks 1 to 4 wide drawn along the grain, end grain picture on the saw ends"
+    }
+   ],
+   "uv": "Each board is one strip along its grain at 1.1 px per mm; four board strips in the sheet, boards take them turned or shifted so neighbours differ; end faces use a separate end grain patch; board edges take the side of the same strip"
+  },
+  {
+   "name": "Rusted nail steel",
+   "scan": [
+    "Rust003",
+    "Metal009"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    92,
+    58,
+    40
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "brown rust",
+     "where": "head and shank",
+     "how": "full cover, orange at the rim"
+    },
+    {
+     "what": "bright strike marks",
+     "where": "head middle",
+     "how": "two or three flats, roughness .35"
+    },
+    {
+     "what": "worn flat by loads",
+     "where": "heads on the top boards",
+     "how": "polished spot 5 across on every fourth head"
+    }
+   ],
+   "uv": "All nail heads share one 24 px disc in the corner of the wood sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Weathered pallet wood",
+   "Rusted nail steel"
+  ],
+  "seams and panel gaps": [
+   "top-boards",
+   "bottom-boards"
+  ],
+  "vents and grilles": {
+   "absent": "only open gaps between boards"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens or turns"
+  },
+  "feet and casters": [
+   "bottom-boards"
+  ],
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": {
+   "absent": "wood joined by nails"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "stringer-left",
+   "stringer-right"
+  ],
+  "underside": [
+   "bottom-boards"
+  ],
+  "labels and print": {
+   "absent": "its stamped stringer face is turned away and rubbed off"
+  }
+ },
+ "lods": [
+  {
+   "triangles": 1150,
+   "keeps": "breaks with 10 to 14 fibre points each, nine standing nails, warped boards"
+  },
+  {
+   "triangles": 380,
+   "keeps": "ten bars with coarse breaks and no nails"
+  },
+  {
+   "triangles": 120,
+   "keeps": "ten plain boxes as in the original"
+  },
+  {
+   "triangles": 40,
+   "keeps": "two stringers, loose bar and boards without side faces"
+  }
+ ],
+ "steps": [
+  "Take the finished wood-pallet file and its sheet; load the original of object 148 as guide",
+  "Remove the front top board, move and turn the middle stringer to the original corner points",
+  "Turn the front-most top board, cut its snapped corner with modeled wood needles, lift its free end 6",
+  "Shorten the front bottom board to 1447 and model the stepped break",
+  "Add the nine standing nails with bends, the empty holes and the pale prints of the lost board",
+  "Unwrap the new break faces to the raw fibre patch, repaint grey, rust and damp as on pallet A but with other shifts",
+  "Build the simpler versions, keep the outline of the broken front end down to the third",
+  "Place all 11 copies on their stacks and check that no nail pokes through a pallet above"
+ ],
+ "proof": [
+  "From above beside the original top picture",
+  "Broken front end beside g14-pal-rotten",
+  "Snapped corner close up beside g14-pal-broken",
+  "Underside with the short board",
+  "Stack with a whole pallet at 1528.2, -0.6, -983.5",
+  "Four levels in clay"
+ ],
+ "reuse": [
+  "wood-pallet: boards, sheet, nails and end grain"
+ ],
+ "decisions": [
+  {
+   "question": "Real or game size?",
+   "chosen": "Keep the SR2 size of 1886 x 2157 x 231 and scale the nails 1.8 times with it",
+   "why": "The shape and size of the original lead; 47 pallets touch crates, barrels and stairs placed for this size"
+  },
+  {
+   "question": "Solid or notched stringers?",
+   "chosen": "Solid (two-way pallet)",
+   "why": "The original stringers are plain bars; the two-way pallet in photo g14-pal-twoway is built that way"
+  },
+  {
+   "question": "Model the nail heads?",
+   "chosen": "Only as 1 mm raised six-sided discs in the first level, otherwise in the normal map",
+   "why": "47 copies stand on the docks; nails never touch the outline"
+  },
+  {
+   "question": "Give the break raw pale wood?",
+   "chosen": "Yes, but greyed by 40 percent",
+   "why": "The pallet lies outdoors, a fresh yellow break would look new"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g14-pal-heap": {
+   "object": "wood pallet",
+   "source": "https://commons.wikimedia.org/wiki/File:Broken_wooden_chip_pallets.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g14-pal-stringer": {
+   "object": "wood pallet",
+   "source": "https://www.phsinc.com/pallet/wood-pallets/s-4840bht/",
+   "license": "unstated, reference use only"
+  },
+  "g14-pal-rotten": {
+   "object": "wood pallet",
+   "source": "https://commons.wikimedia.org/wiki/File:A_pallet_returns_to_the_earth_(7752918162).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g14-pal-twoway": {
+   "object": "wood pallet",
+   "source": "https://commons.wikimedia.org/wiki/File:Mini_Pallet_2_vie.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g14-pal-broken": {
+   "object": "wood pallet",
+   "source": "https://commons.wikimedia.org/wiki/File:BrokenPallet.jpeg",
+   "license": "unstated, reference use only"
+  },
+  "g14-pal-lift": {
+   "object": "wood pallet",
+   "source": "https://commons.wikimedia.org/wiki/File:170712-N-RZ514-062_(35783256901).jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

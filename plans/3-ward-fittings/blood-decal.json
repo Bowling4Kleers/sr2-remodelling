@@ -1,0 +1,495 @@
+{
+ "object": "Blood decal",
+ "slug": "blood-decal",
+ "file": "InfirmaryKit/game/LOD0/bloodpuddleA02.glb",
+ "simple": true,
+ "original": {
+  "size_mm": [
+   1445,
+   1330,
+   0
+  ],
+  "features": [
+   "Two triangles, 1445 x 1330 mm, with a 256 px color and opacity map. The visible stain fills only the middle: outer pale wash 954 x 914 mm, dark part 716 x 602 mm.",
+   "Color is a very dark brown red, average RGB 58 11 4 where it is dense, over a thin grey-pink wash (RGB 150 125 120 on a pale top).",
+   "One irregular dark core left of the middle, one big round clot right of it, eight to ten small round clots near the rim, swirl marks between them and a scalloped pale outline with wiped streaks at the top and bottom."
+  ],
+  "places": [
+   "On the grey top of the lab island with the drug-making gear, 0.88 m above the floor.",
+   "A second copy lies on the ward floor (placement 92)."
+  ]
+ },
+ "current": {
+  "faults": [
+   "Watery pink instead of brown black, so it reads as spilled juice.",
+   "Random even dots spread like noise; no clot, rim or serum edge.",
+   "Blocky opacity edge at close range.",
+   "No relief: the light does not catch any rim, crack or lifted flake."
+  ],
+  "keep": "Only the placement, the 1445 x 1330 mm quad size and its orientation."
+ },
+ "counterpart": {
+  "variant": "Dried human blood pool of about 90 g with later wiping, final desiccation stage (stage V of Laan et al. 2016)",
+  "why": "The original has dark round clots inside a pale separated wash. That is exactly how a real pool looks after the red cells clot and the serum runs out and dries around them.",
+  "sources": [
+   "https://www.nature.com/articles/s41598-020-65465-4 (A new forensic tool to date human blood pools: drying series, rim, cracks)",
+   "https://www.nature.com/articles/s41598-021-90954-5 (Phase separation during blood spreading: serum halo)",
+   "Laan, Smith, Nicloux, Brutin 2016, Morphology of drying blood pools: five stages"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "plain form, see the note",
+   "note": "Dried blood is a natural stain and no product; the cited studies only describe how it dries."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Decal sheet, kept from the original",
+   "mm": [
+    1445,
+    1330
+   ],
+   "from": "mesh 132 measured"
+  },
+  {
+   "what": "Pale serum wash, outer outline",
+   "mm": [
+    954,
+    914
+   ],
+   "from": "opacity above 20 of 255 in the original map"
+  },
+  {
+   "what": "Dark clotted region",
+   "mm": [
+    716,
+    602
+   ],
+   "from": "opacity above 160 of 255 in the original map"
+  },
+  {
+   "what": "Main core clot",
+   "mm": [
+    300,
+    240
+   ],
+   "from": "original map, core left of the middle"
+  },
+  {
+   "what": "Largest round clot",
+   "mm": [
+    155,
+    130
+   ],
+   "from": "original map, right of the core"
+  },
+  {
+   "what": "Small round clots, diameters",
+   "mm": [
+    25,
+    35,
+    40,
+    45,
+    60,
+    85,
+    95
+   ],
+   "from": "original map"
+  },
+  {
+   "what": "Thickness of dried clot",
+   "mm": [
+    0.25,
+    0.6
+   ],
+   "from": "mass over area of the 31 g pool in the paper, then thicker at the rim; estimate"
+  },
+  {
+   "what": "Raised rim width",
+   "mm": [
+    2,
+    5
+   ],
+   "from": "read against the scale bar in g3-blood-sizes; estimate"
+  },
+  {
+   "what": "Crack polygon size",
+   "mm": [
+    4,
+    14
+   ],
+   "from": "g3-blood-closeup; estimate against pool size"
+  },
+  {
+   "what": "Satellite drops",
+   "mm": [
+    1,
+    9
+   ],
+   "from": "g3-blood-drops"
+  }
+ ],
+ "views": {
+  "front": [
+   "g3-blood-closeup"
+  ],
+  "back": [
+   "g3-blood-series1"
+  ],
+  "side": [
+   "g3-blood-drops"
+  ],
+  "top": [
+   "g3-blood-series2",
+   "g3-blood-lobes",
+   "g3-blood-sizes"
+  ],
+  "underside": {
+   "none": "The film is stuck to the counter; searches gave collection guides and papers with top views only, no picture of the lower side of a flake.",
+   "tried": [
+    "morphology of drying blood pools figure photos rim crack gelation linoleum varnished wood Laan Smith open access",
+    "dried blood pool flake underside photo forensic",
+    "dried bloodstain lifted from vinyl floor back side of flake image",
+    "Wikimedia Commons category Bloodstains"
+   ],
+   "instead": "Model no lower face. The lifted flakes at the core rim get a 0.3 mm thick edge and a single matte back face, RGB 70 26 16, visible only from very low angles."
+  }
+ },
+ "parts": [
+  {
+   "id": "serum-wash",
+   "shape": "Thin flat sheet cut to the pale outline of the original: nine wide scallops of 60 to 170 mm radius, two wiped streak groups at the top (300 mm long, 12 to 25 mm wide) and one short streak group at the bottom. It sits 0.4 mm above the counter and carries opacity only, never a square edge.",
+   "size_mm": [
+    954,
+    914,
+    0
+   ],
+   "joins": "Projected on the counter 0.4 mm above it; the clots overlap it fully",
+   "photos": [
+    "g3-blood-lobes",
+    "g3-blood-series2"
+   ],
+   "material": "Dried serum",
+   "details": [
+    "Outer line 1 to 2 mm wide and 25 percent darker, like a coffee stain ring",
+    "Two older drying lines 20 to 45 mm inside the outer one",
+    "Wiped streaks fade to nothing along their length"
+   ]
+  },
+  {
+   "id": "core-clot",
+   "shape": "Irregular slab with a displaced top: rim ridge 0.6 mm high, 2 to 5 mm wide, inner field 0.25 mm, broken by cracks 0.2 to 0.8 mm wide into polygons of 4 to 14 mm. Modeled as a real 0.6 mm thick mesh so its rim catches light at grazing angles.",
+   "size_mm": [
+    300,
+    240,
+    0.6
+   ],
+   "joins": "Its open edge is sunk 0.1 mm into the wash so there is no floating line",
+   "photos": [
+    "g3-blood-closeup",
+    "g3-blood-stages"
+   ],
+   "material": "Clotted blood",
+   "details": [
+    "Five flakes at the lower left rim are lifted 0.5 to 1.5 mm and curled",
+    "Cracks run radially in the outer 15 mm and form polygons in the middle",
+    "A smear 260 mm long leaves it toward the lower right"
+   ]
+  },
+  {
+   "id": "round-clots",
+   "shape": "Ten round to oval clots, each with its own hand-placed outline, dark raised ring and slightly sunk middle. Centers from the lower left corner of the quad in mm: (867,808) 155 x 130; (479,543) 95; (788,538) 85; (990,488) 60; (375,845) 45; (355,893) 35; (340,642) 40; (392,630) 25; (530,350) 45; (912,340) 30.",
+   "size_mm": [
+    155,
+    130,
+    0.5
+   ],
+   "joins": "Each lies on the serum wash with its rim blended into it over 2 mm",
+   "photos": [
+    "g3-blood-series1",
+    "g3-blood-sizes"
+   ],
+   "material": "Clotted blood",
+   "details": [
+    "Ring 1.5 to 3 mm wide and almost black",
+    "Middle 0.2 mm lower and browner",
+    "No two outlines repeat"
+   ]
+  },
+  {
+   "id": "satellites",
+   "shape": "About sixty small drops outside the clots, thrown mostly toward the upper right within 180 mm of the wash. Round to 1:1.6 oval; the long axis points away from the core. Drawn in the map, with the nine largest given height in the normal map.",
+   "size_mm": [
+    9,
+    6,
+    0.2
+   ],
+   "joins": "Painted into the same sheet as the wash, no separate mesh",
+   "photos": [
+    "g3-blood-drops"
+   ],
+   "material": "Clotted blood",
+   "details": [
+    "Dark outer ring on every drop over 3 mm",
+    "Three drops have a 1 mm tail",
+    "None closer than 4 mm to a neighbor of the same size"
+   ]
+  }
+ ],
+ "cushions": [],
+ "fasteners": [],
+ "moving": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Clotted blood",
+   "scan": [
+    "Paint001",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    52,
+    14,
+    8
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "cracks",
+     "where": "inner field of the core and the two largest clots",
+     "how": "cut from the crack channel of Paint001 at 9 mm average cell, 0.3 mm deep in height, base color of the counter in the gap"
+    },
+    {
+     "what": "lifted flakes",
+     "where": "lower left rim of the core",
+     "how": "five separate meshes, edges paler brown RGB 96 44 30"
+    },
+    {
+     "what": "dust",
+     "where": "flat middles of the big clots",
+     "how": "SurfaceImperfections003 multiplied at 12 percent, raises roughness by 0.15"
+    },
+    {
+     "what": "wipe smear",
+     "where": "from the core toward the lower right",
+     "how": "directional streaks 1 to 4 mm wide, opacity 60 to 10 percent"
+    }
+   ],
+   "uv": "One 2048 px sheet for all clots, 5 px per mm on the core, planar from above, 8 px padding"
+  },
+  {
+   "name": "Dried serum",
+   "scan": [
+    "SurfaceImperfections012",
+    "Smear001"
+   ],
+   "finish": "clear",
+   "rgb": [
+    150,
+    104,
+    72
+   ],
+   "roughness": [
+    0.25,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "drying rings",
+     "where": "outer line and two inner lines",
+     "how": "taken from SurfaceImperfections012 and warped to the scallops, 25 percent darker"
+    },
+    {
+     "what": "wiped streaks",
+     "where": "top and bottom edges",
+     "how": "Smear001 stretched 4:1 along the wipe direction"
+    },
+    {
+     "what": "grime caught in the film",
+     "where": "outer 30 mm",
+     "how": "brown grey tint at 15 percent, strongest where the film is thickest"
+    }
+   ],
+   "uv": "Same quad as the original, 2048 px over 1445 mm (1.4 px per mm), opacity stored as 8 bit alpha with 2 px soft edge"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Clotted blood",
+   "Dried serum"
+  ],
+  "labels and print": {
+   "absent": "no print on a stain"
+  },
+  "seams and panel gaps": [
+   "core-clot"
+  ],
+  "vents and grilles": {
+   "absent": "a stain has no openings"
+  },
+  "hinges and latches": {
+   "absent": "nothing moves"
+  },
+  "feet and casters": {
+   "absent": "lies flat on the counter"
+  },
+  "cables and strain relief": {
+   "absent": "no cables"
+  },
+  "welds": {
+   "absent": "no metal"
+  },
+  "screens and lights": {
+   "absent": "not lit at all"
+  },
+  "back": [
+   "serum-wash"
+  ],
+  "underside": [
+   "core-clot"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 460,
+   "keeps": "outline cut close to the stain so little empty picture is drawn; raised core; all relief in the maps"
+  },
+  {
+   "triangles": 150,
+   "keeps": "outline and flat core"
+  },
+  {
+   "triangles": 40,
+   "keeps": "simple outline"
+  },
+  {
+   "triangles": 2,
+   "keeps": "two triangles as in the original"
+  }
+ ],
+ "steps": [
+  "Load the original map, scale it to 1445 x 1330 mm and trace three outlines from it: wash, core, and the ten clots listed under round-clots.",
+  "Paint the height map at 4096 px: rim ridges, sunk middles, cracks from Paint001 warped so that they run radially near rims, then the smear.",
+  "Displace a 3 mm grid with that map for the core and the clots, remove everything lower than 0.08 mm and sink the open edge 0.1 mm.",
+  "Cut five flakes from the lower left rim, thicken them 0.3 mm, curl them 0.5 to 1.5 mm and leave a pale bed under each.",
+  "Paint color in this order: serum wash with its three drying lines, clots from almost black rim (34 9 6) to brown middle (70 24 15), smear, satellites, dust.",
+  "Write roughness per area: rims 0.32, middles 0.5, dusted middles 0.62, serum 0.25 to 0.55, so the pool is uneven when a lamp moves across it.",
+  "Place it on the island with 0.4 mm offset, turned as in the original, and test it on the floor copy as well.",
+  "Bake the simpler versions from the full one and compare all four at 2 m."
+ ],
+ "proof": [
+  "Straight down on the counter next to the original map: same outline and clot positions",
+  "Low angle toward a lamp: rims and flakes catch light, no square sheet edge visible",
+  "Close-up of 120 mm of the core: cracks, rim and flake thickness",
+  "The floor copy at eye height",
+  "All four levels side by side"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Wet or dried blood?",
+   "chosen": "Dried, with a dull sheen on the rims",
+   "why": "The original is matte dark brown red with separated pale wash; wet blood would be bright and glossy."
+  },
+  {
+   "question": "Flat picture or real thickness?",
+   "chosen": "Real 0.25 to 0.6 mm relief on the clots only",
+   "why": "A completely flat stain disappears at low angles; the pale wash really is flat."
+  },
+  {
+   "question": "Keep the odd round clots of the original?",
+   "chosen": "Yes, same positions and sizes",
+   "why": "They are the recognisable pattern of the original stain."
+  }
+ ],
+ "open": [],
+ "class": "sheet",
+ "limits": [
+  {
+   "feature": "surface",
+   "original": "A soft smear with no height",
+   "real": "Clots with a raised rim and cracks on a thin dried film",
+   "photos": [
+    "g3-blood-closeup",
+    "g3-blood-stages"
+   ],
+   "build": "Rims, cracks and sheen in the relief map; only the dark core has a slightly raised sheet"
+  },
+  {
+   "feature": "edge",
+   "original": "Soft fade on all sides",
+   "real": "Sharp dark drying line round each stain",
+   "photos": [
+    "g3-blood-lobes",
+    "g3-blood-series2"
+   ],
+   "build": "Sharp darker drying line at every outline"
+  },
+  {
+   "feature": "drops",
+   "original": "A few blurred dots in a repeated pattern",
+   "real": "Round and long drops that show a direction",
+   "photos": [
+    "g3-blood-drops",
+    "g3-blood-sizes"
+   ],
+   "build": "About sixty drops of many sizes thrown toward one side"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a readable splash form with drops around it",
+   "kept": "A clear outline and drops stay, in the real dark color"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary lab island",
+   "ward floor",
+   "multiplayer copy of the prison"
+  ]
+ },
+ "photo_sources": {
+  "g3-blood-drops": {
+   "object": "blood decal",
+   "source": "https://www.flickr.com/photos/31355686@N00/4819971937",
+   "license": "unstated, reference use only"
+  },
+  "g3-blood-closeup": {
+   "object": "blood decal",
+   "source": "https://www.nature.com/articles/s41598-021-90954-5",
+   "license": "unstated, reference use only"
+  },
+  "g3-blood-series1": {
+   "object": "blood decal",
+   "source": "https://www.nature.com/articles/s41598-021-90954-5",
+   "license": "unstated, reference use only"
+  },
+  "g3-blood-series2": {
+   "object": "blood decal",
+   "source": "https://www.nature.com/articles/s41598-021-90954-5",
+   "license": "unstated, reference use only"
+  },
+  "g3-blood-lobes": {
+   "object": "blood decal",
+   "source": "https://www.nature.com/articles/s41598-021-90954-5",
+   "license": "unstated, reference use only"
+  },
+  "g3-blood-sizes": {
+   "object": "blood decal",
+   "source": "https://www.nature.com/articles/s41598-020-65465-4",
+   "license": "unstated, reference use only"
+  },
+  "g3-blood-stages": {
+   "object": "blood decal",
+   "source": "https://www.nature.com/articles/s41598-020-65465-4",
+   "license": "unstated, reference use only"
+  }
+ }
+}

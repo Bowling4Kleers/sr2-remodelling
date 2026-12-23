@@ -1,0 +1,835 @@
+{
+ "object": "Curtain track",
+ "slug": "curtain-track",
+ "file": "Ward02/game/LOD0/Track.glb",
+ "original": {
+  "features": [
+   "One long shallow channel overhead, 3492 mm long, 148 mm wide, about 45 mm deep, open side down with small inner lips",
+   "At one end a full height upright channel, 148 mm wide and about 125 mm deep, 2430 mm tall, open toward the bed side",
+   "Thin drop rod 1090 mm long from the channel to the ceiling, 28 percent along from the free end",
+   "Small cap plates at the rod top and foot",
+   "Pale grey-white with a slight green cast, same as the partition"
+  ],
+  "places": [
+   "accordion_tracks_A03, A04, A05 between the ward beds, carrying the three accordion partitions",
+   "floor to ceiling: upright stands on the floor, rod cap touches the ceiling at 3565 mm"
+  ],
+  "size_mm": [
+   3492.0,
+   148.4,
+   3564.7
+  ],
+  "game_mesh": "accordion_tracks_A04",
+  "game_triangles": 78
+ },
+ "current": {
+  "faults": [
+   "Channel is a solid bar, no lips, no opening, no inner track",
+   "Drop rod just stops at the ceiling without a plate or bolts",
+   "Upright has no strike, no screws and no foot",
+   "Flat color, no scan, no dust on the top face"
+  ],
+  "keep": "Overall length, height and the place of the rod",
+  "picture": "curtain-track.jpg"
+ },
+ "counterpart": {
+  "variant": "Modernfold No. 5 aluminium C track with ceiling guard housing, plus Cube Care classic suspended drop",
+  "why": "The game channel is far wider than the track itself; the maker drawing shows exactly this: a 32 mm C track inside a wide painted guard. The rod with square foot matches the suspended drop set.",
+  "sources": [
+   "https://sweets.construction.com/swts_content_files/1485/471147.pdf (head sections page 14, jamb strike page 7)",
+   "https://www.cubecare.com/products/cubicle-curtain-tracks/suspended-tracks/",
+   "https://www.cubiclecurtainfactory.com/suspended-mounted-cubicle-track",
+   "https://web.archive.org/web/19970125051134/http://www.modernfold.com:80/accordion/accindex.html (accordion partitions, 1997)",
+   "https://web.archive.org/web/20051202014343/http://www.modernfold.com:80/modernfold/products/range/Space-Division-Products/details-sdp/index-d-99-144,,RTSAP800/800_Series_226,226.html (800 Series, 2005)"
+  ],
+  "period": {
+   "introduced": "by 1997",
+   "source": "Modernfold accordion page on the maker web site, archived 25 January 1997: https://web.archive.org/web/19970125051134/http://www.modernfold.com:80/accordion/accindex.html",
+   "note": "The model 800 is named there and again on the 800 Series page archived 2 December 2005. The data sheet with the drawings is a later print of 3 November 2008; it is used for the sections of the same model only."
+  },
+  "drop_period": {
+   "introduced": "generic",
+   "source": "Square aluminium tube with plate and sleeve, plain fixing for hung curtain tracks",
+   "note": "A square tube between two plain plates has no maker form or year; the Cube Care photo is only used to see how tube, plate and sleeve meet."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "overall length, width, height",
+   "mm": [
+    3492,
+    148,
+    3565
+   ],
+   "from": "game mesh accordion_tracks_A04 measured"
+  },
+  {
+   "what": "housing depth",
+   "mm": 45,
+   "from": "game mesh side view proportion, 3492 mm = 343 px"
+  },
+  {
+   "what": "inner C track",
+   "mm": [
+    32,
+    32
+   ],
+   "from": "Modernfold data page 14, 1.25 x 1.25 in"
+  },
+  {
+   "what": "hanger clip spacing",
+   "mm": 914,
+   "from": "Modernfold data page 14, 36 in"
+  },
+  {
+   "what": "jamb channel width, depth, height",
+   "mm": [
+    148,
+    125,
+    2430
+   ],
+   "from": "game mesh"
+  },
+  {
+   "what": "drop tube section and length",
+   "mm": [
+    25,
+    1055
+   ],
+   "from": "photo proportion against the 35 mm wide classic track; length from game mesh minus fittings"
+  },
+  {
+   "what": "ceiling bracket plate",
+   "mm": [
+    64,
+    64
+   ],
+   "from": "photo proportion: 2.5 times the tube width"
+  },
+  {
+   "what": "drop position from the free end",
+   "mm": 980,
+   "from": "game mesh: 0.28 of length"
+  },
+  {
+   "what": "track slot between lips",
+   "mm": 11,
+   "from": "photo proportion on the section picture: one third of 32 mm"
+  }
+ ],
+ "views": {
+  "front": [
+   "g2-curtain-track-ward-drops",
+   "g2-bed-curtain-ward"
+  ],
+  "back": [
+   "g2-bed-curtain-curve",
+   "g2-bed-curtain-school-pair"
+  ],
+  "side": [
+   "g2-curtain-track-head-details",
+   "g2-curtain-track-suspended-parts"
+  ],
+  "top": [
+   "g2-curtain-track-section-top",
+   "g2-curtain-track-suspended-parts"
+  ],
+  "underside": [
+   "g2-curtain-track-section-white",
+   "g2-curtain-track-section-mill",
+   "g2-curtain-track-head-details"
+  ]
+ },
+ "parts": [
+  {
+   "id": "housing",
+   "shape": "Folded steel guard 1.2 mm thick, 3492 mm long: flat top 148 mm, two sides 45 mm, bottom edges turned in 14 mm and hemmed back so no raw edge shows. Bend radius 1.5 mm. Open below between the turned edges.",
+   "size_mm": [
+    3492,
+    148,
+    45
+   ],
+   "joins": "Rests on the jamb channel at one end, hangs from the drop fitting, carries the C track inside",
+   "photos": [
+    "g2-curtain-track-head-details",
+    "g2-curtain-track-suspended-parts"
+   ],
+   "material": "White painted steel",
+   "details": [
+    "one splice at 2440 mm with a 0.4 mm step",
+    "hem on both lower edges",
+    "dents where a pole hit the lip",
+    "plug weld marks under the paint every 914 mm"
+   ]
+  },
+  {
+   "id": "c-track",
+   "shape": "Extruded aluminium C, 32 x 32 mm outside, 2 mm wall, two inner lips 9 mm wide leaving an 11 mm slot, small outer bead along each lower corner. Runs the full length in the middle of the housing.",
+   "size_mm": [
+    3492,
+    32,
+    32
+   ],
+   "joins": "Screwed up through its web into the housing at each clip",
+   "photos": [
+    "g2-curtain-track-section-white",
+    "g2-curtain-track-section-mill",
+    "g2-curtain-track-head-details"
+   ],
+   "material": "Mill aluminium",
+   "details": [
+    "saw marks on the cut end",
+    "lips polished by the wheels",
+    "screw head every 914 mm inside the web",
+    "joint pin at the splice"
+   ]
+  },
+  {
+   "id": "hanger-clips",
+   "shape": "Four pressed steel clips, 60 x 28 x 2 mm, bridging the C track and the housing sides from inside, each with one screw.",
+   "size_mm": [
+    60,
+    28,
+    2
+   ],
+   "joins": "Sit in the gap between housing and track every 914 mm",
+   "photos": [
+    "g2-curtain-track-head-details"
+   ],
+   "material": "White painted steel",
+   "details": [
+    "bent ears",
+    "screw in the middle",
+    "overspray on one side only"
+   ]
+  },
+  {
+   "id": "end-cap",
+   "shape": "Pressed cap over the free end of the housing: flat face 148 x 45 mm, flange 12 mm lapped over the sides, corners 2 mm, one drain slot 6 x 20 mm at the bottom.",
+   "size_mm": [
+    148,
+    14,
+    45
+   ],
+   "joins": "Laps over the housing end with two side screws",
+   "photos": [
+    "g2-curtain-track-suspended-parts"
+   ],
+   "material": "White painted steel",
+   "details": [
+    "flange step 1.2 mm",
+    "scratched corner",
+    "screw each side"
+   ]
+  },
+  {
+   "id": "end-stop",
+   "shape": "Rubber bumper 24 mm long on a small steel plate that keeps the lead trolley from running out of the track.",
+   "size_mm": [
+    28,
+    24,
+    30
+   ],
+   "joins": "Clamped in the C track 60 mm from the free end by one set screw",
+   "photos": [
+    "g2-curtain-track-section-top",
+    "g2-curtain-track-section-mill"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "flattened by hits",
+    "set screw rust ring"
+   ]
+  },
+  {
+   "id": "jamb-channel",
+   "shape": "Upright folded U, 1.5 mm steel, web 148 mm, legs 125 mm, 2430 mm tall, open toward the partition, leg edges hemmed 12 mm inward. Receives the partition stack or lead post.",
+   "size_mm": [
+    148,
+    125,
+    2430
+   ],
+   "joins": "Fixed to the floor by a foot angle, closed on top by the housing which laps 45 mm over it",
+   "photos": [
+    "g2-curtain-track-head-details",
+    "g2-bed-curtain-ward"
+   ],
+   "material": "White painted steel",
+   "details": [
+    "two horizontal scrape zones at bed rail height",
+    "hemmed inner edges",
+    "small gap 1 mm where the housing laps over"
+   ]
+  },
+  {
+   "id": "strike-bar",
+   "shape": "Aluminium strike strip 38 mm wide, 6 mm deep, with a long groove for the post nose and one zinc strike with two slotted screw holes and a hook opening 12 x 30 mm.",
+   "size_mm": [
+    38,
+    6,
+    2300
+   ],
+   "joins": "Screwed to the web inside the jamb channel, every 380 mm",
+   "photos": [
+    "g2-bed-curtain-cutaway",
+    "g2-bed-curtain-cutaway-ribbed"
+   ],
+   "material": "Mill aluminium",
+   "details": [
+    "strike plate 90 x 24 mm at 1130 mm height",
+    "countersunk screws",
+    "rub line from the post nose"
+   ]
+  },
+  {
+   "id": "foot-angle",
+   "shape": "Two small steel angles 50 x 40 x 3 mm at the foot of the jamb, inside the channel legs, flat on the floor.",
+   "size_mm": [
+    50,
+    40,
+    40
+   ],
+   "joins": "One screw to the leg, one anchor into the floor",
+   "photos": [
+    "g2-curtain-track-suspended-parts"
+   ],
+   "material": "White painted steel",
+   "details": [
+    "anchor nut and washer",
+    "wax build-up around it"
+   ]
+  },
+  {
+   "id": "drop-tube",
+   "shape": "Square aluminium tube 25 x 25 mm, 1.6 mm wall, 1055 mm long, corners 1.5 mm, white paint. Hangs plumb from the ceiling plate to the housing.",
+   "size_mm": [
+    25,
+    25,
+    1055
+   ],
+   "joins": "Slides 32 mm into the ceiling bracket above and the socket below, bolts through both",
+   "photos": [
+    "g2-curtain-track-suspended-parts",
+    "g2-curtain-track-ward-drops"
+   ],
+   "material": "White painted steel",
+   "details": [
+    "cut end visible in the bracket",
+    "paint rubbed at 1.9 to 2.1 m by a pole",
+    "thin drip line of ceiling paint at the top"
+   ]
+  },
+  {
+   "id": "ceiling-bracket",
+   "shape": "Pressed plate 64 x 64 x 3 mm with a square sleeve 31 mm outside, 45 mm long, welded under it. Four screw holes near the corners.",
+   "size_mm": [
+    64,
+    64,
+    48
+   ],
+   "joins": "Four screws into the ceiling, cross bolt through the sleeve and tube",
+   "photos": [
+    "g2-curtain-track-suspended-parts"
+   ],
+   "material": "White painted steel",
+   "details": [
+    "weld fillet round the sleeve",
+    "plate edge caulked with a cracked bead",
+    "cross bolt with hex head"
+   ]
+  },
+  {
+   "id": "track-socket",
+   "shape": "Square sleeve 31 mm outside, 45 mm long, on a foot plate 60 x 60 x 3 mm that lies on top of the housing, bolted through.",
+   "size_mm": [
+    60,
+    60,
+    48
+   ],
+   "joins": "Two bolts through the housing top, cross bolt through the drop tube",
+   "photos": [
+    "g2-curtain-track-suspended-parts"
+   ],
+   "material": "White painted steel",
+   "details": [
+    "weld fillet",
+    "cross bolt",
+    "dust piled on the plate"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cross-bolt",
+   "type": "hex bolt M6 x 40 with nut",
+   "head": "hex",
+   "drive": "10 mm wrench",
+   "finish": "zinc, yellowed",
+   "size_mm": [
+    10,
+    10,
+    4
+   ],
+   "count": 2,
+   "where": "ceiling bracket and track socket, through the tube",
+   "photos": [
+    "g2-curtain-track-suspended-parts"
+   ]
+  },
+  {
+   "id": "ceiling-screw",
+   "type": "wood screw 5 x 50",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc, painted over",
+   "size_mm": [
+    9.5,
+    9.5,
+    3
+   ],
+   "count": 4,
+   "where": "corners of the ceiling plate",
+   "photos": [
+    "g2-curtain-track-suspended-parts",
+    "g2-curtain-track-ward-drops"
+   ]
+  },
+  {
+   "id": "clip-screw",
+   "type": "self-tapping screw 4 x 12",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc, dull",
+   "size_mm": [
+    7.5,
+    7.5,
+    2.4
+   ],
+   "count": 5,
+   "where": "web of the C track at each clip",
+   "photos": [
+    "g2-curtain-track-head-details"
+   ]
+  },
+  {
+   "id": "strike-screw",
+   "type": "countersunk screw M4 x 12",
+   "head": "countersunk",
+   "drive": "Phillips",
+   "finish": "zinc, dull",
+   "size_mm": [
+    8,
+    8,
+    2
+   ],
+   "count": 7,
+   "where": "strike bar in the jamb",
+   "photos": [
+    "g2-bed-curtain-cutaway"
+   ]
+  },
+  {
+   "id": "cap-screw",
+   "type": "self-tapping screw 4 x 10",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc, painted over",
+   "size_mm": [
+    7.5,
+    7.5,
+    2.4
+   ],
+   "count": 2,
+   "where": "end cap sides",
+   "photos": [
+    "g2-curtain-track-suspended-parts"
+   ]
+  },
+  {
+   "id": "floor-anchor",
+   "type": "M8 anchor with nut and washer",
+   "head": "hex",
+   "drive": "13 mm wrench",
+   "finish": "zinc with rust",
+   "size_mm": [
+    16,
+    16,
+    9
+   ],
+   "count": 2,
+   "where": "foot angles",
+   "photos": [
+    "g2-curtain-track-suspended-parts"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "c-track",
+   "travel": "does not move; trolley wheels of 20 mm run on its lips",
+   "gap_mm": "3 above the wheels, 2.5 each side"
+  },
+  {
+   "part": "strike-bar",
+   "travel": "does not move; post nose enters the groove by 5 mm",
+   "gap_mm": "1.5 each side"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "maker",
+   "text": "ULTOR",
+   "source": "print on the web of the track and end cap in photo g2-curtain-track-suspended-parts, where the maker web address and name stand; replaced by ULTOR",
+   "size_mm": [
+    52,
+    9
+   ],
+   "place": "side of the housing near the free end and pressed into the end cap",
+   "sits": "printed flat in light grey, half covered by a later paint coat",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "White painted steel",
+   "scan": [
+    "PaintedMetal014",
+    "SurfaceImperfections014"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    186,
+    187,
+    178
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "uv": "Housing and jamb as long strips, 3 px per mm, lengths cut into two rows on one 2048 x 2048 sheet; no stretch at the bends",
+   "wear": [
+    {
+     "what": "dust",
+     "where": "top face of the housing and socket plate",
+     "how": "thick grey layer, 60 percent, fluffy edge"
+    },
+    {
+     "what": "chips",
+     "where": "lower hems and jamb edges between 500 and 900 mm",
+     "how": "small sharp chips to grey primer, few to rust"
+    },
+    {
+     "what": "scrapes",
+     "where": "jamb legs at bed rail height, 610 and 780 mm",
+     "how": "horizontal dark rubber marks 60 to 140 mm long"
+    },
+    {
+     "what": "rust",
+     "where": "foot of the jamb, lowest 40 mm",
+     "how": "orange-brown bleeding from under the paint"
+    },
+    {
+     "what": "brush repaint",
+     "where": "around the ceiling plate",
+     "how": "slightly whiter paint with brush lines"
+    }
+   ]
+  },
+  {
+   "name": "Mill aluminium",
+   "scan": [
+    "Metal050B",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    158,
+    158,
+    154
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "uv": "Strip along the length, 4 px per mm, lips given 8 px per mm",
+   "wear": [
+    {
+     "what": "polished run",
+     "where": "lips",
+     "how": "two bright lines 3 mm wide"
+    },
+    {
+     "what": "black oxide dust",
+     "where": "slot edges",
+     "how": "dark smear along the lips"
+    },
+    {
+     "what": "saw burr",
+     "where": "cut end",
+     "how": "bright fine cross lines"
+    }
+   ]
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    36,
+    36,
+    35
+   ],
+   "roughness": [
+    0.65,
+    0.9
+   ],
+   "uv": "Small island, 5 px per mm",
+   "wear": [
+    {
+     "what": "flattened face",
+     "where": "side hit by the trolley",
+     "how": "smoother and lighter"
+    },
+    {
+     "what": "cracks",
+     "where": "corners",
+     "how": "three fine cracks 3 mm long"
+    },
+    {
+     "what": "dust",
+     "where": "top",
+     "how": "grey film"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "housing",
+   "jamb-channel",
+   "c-track"
+  ],
+  "labels and print": [
+   "housing",
+   "end-cap"
+  ],
+  "seams and panel gaps": [
+   "housing",
+   "end-cap",
+   "jamb-channel"
+  ],
+  "vents and grilles": {
+   "absent": "A track has no air openings"
+  },
+  "hinges and latches": {
+   "absent": "No hinge; the strike for the partition latch is on the strike bar"
+  },
+  "feet and casters": [
+   "foot-angle"
+  ],
+  "cables and strain relief": {
+   "absent": "No electric part in or on the track"
+  },
+  "welds": [
+   "ceiling-bracket",
+   "track-socket"
+  ],
+  "screens and lights": {
+   "absent": "No lamp on the track"
+  },
+  "back": [
+   "housing",
+   "jamb-channel"
+  ],
+  "underside": [
+   "housing",
+   "c-track",
+   "hanger-clips"
+  ]
+ },
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 9000,
+   "keeps": "folded housing with hems, C track, clips, all bolts and brackets"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 3400,
+   "keeps": "housing, C track, jamb, tube with plates; bolts as low cylinders"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 1000,
+   "keeps": "housing as open channel, jamb, tube, plates"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 180,
+   "keeps": "open channel, jamb and rod"
+  }
+ ],
+ "steps": [
+  "Fold the housing from a 1.2 mm sheet outline with hems, 3492 mm long, and split it at 2440 mm with a real 0.4 mm step.",
+  "Extrude the C track section 32 x 32 mm with 2 mm wall and 11 mm slot from g2-curtain-track-head-details; place it centred in the housing.",
+  "Add four clips at 914 mm spacing with screws, end stop, and end cap lapped over the free end.",
+  "Fold the jamb channel, lap the housing 45 mm over its top, set the strike bar, strike at 1130 mm and two foot angles with anchors.",
+  "Place the drop 980 mm from the free end: socket plate on the housing, tube, ceiling bracket; check it reaches exactly 3565 mm and touches the ceiling.",
+  "Hang the partition trolleys on the lips and check 3 mm free space above the wheels and the latch height against the strike.",
+  "Unwrap long strips without stretch on one 2048 sheet; keep the visible underside of the housing at the highest density.",
+  "Paint enamel from the scan, then chips, scrapes at bed rail height, rust at the foot, dust on top, repaint at the ceiling.",
+  "Use three paint variants for the three bays by moving the wear masks along the strip.",
+  "Reduce step by step, keep the open channel visible from below down to the last level."
+ ],
+ "proof": [
+  "Whole set with partition in place seen from the bed",
+  "View from below into the housing with lips, clips and trolley wheels",
+  "Drop with ceiling plate beside g2-curtain-track-suspended-parts",
+  "Jamb with strike, latch hooked in",
+  "Top face from above: dust and socket plate",
+  "Foot of the jamb with anchor and rust",
+  "Outline over the original game mesh from the front and side"
+ ],
+ "reuse": [
+  "trolleys of the bed-curtain set must fit this track",
+  "M6 hex bolt with nut",
+  "Phillips pan head 4 mm"
+ ],
+ "decisions": [
+  {
+   "question": "Game channel 148 mm wide, real track 32 mm",
+   "chosen": "Wide painted housing with the real 32 mm track inside",
+   "why": "Maker drawing shows a guard 191 to 235 mm wide around the track; 148 mm keeps the game outline"
+  },
+  {
+   "question": "Drop fitting is from a second maker",
+   "chosen": "Cube Care drop set used for the rod",
+   "why": "The partition maker leaves the header to the builder; this set is photographed in full and matches the thin rod with square caps"
+  }
+ ],
+ "open": [],
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "channel",
+   "original": "A closed looking bar with a thin painted line",
+   "real": "Folded housing open below with a real C track inside",
+   "photos": [
+    "g2-curtain-track-head-details",
+    "g2-curtain-track-section-white",
+    "g2-curtain-track-section-mill"
+   ],
+   "build": "Open housing with turned edges and a full length C track in it"
+  },
+  {
+   "feature": "drop rod",
+   "original": "A thin four sided stick with square caps",
+   "real": "A square tube is right here, held in sleeves with bolted plates",
+   "photos": [
+    "g2-curtain-track-suspended-parts",
+    "g2-curtain-track-ward-drops"
+   ],
+   "build": "Square tube kept because the real one is square, with sleeves, plates and bolts at both ends"
+  },
+  {
+   "feature": "joints",
+   "original": "Bars simply touch each other",
+   "real": "Caps, clips and angles with screws hold the pieces",
+   "photos": [
+    "g2-curtain-track-suspended-parts",
+    "g2-curtain-track-head-details"
+   ],
+   "build": "End cap, hanger clips, foot angles and screws are separate parts"
+  },
+  {
+   "feature": "upright",
+   "original": "A plain square post",
+   "real": "A folded channel with a strike for the latch",
+   "photos": [
+    "g2-curtain-track-head-details",
+    "g2-bed-curtain-cutaway"
+   ],
+   "build": "Open folded channel with hemmed edges and a strike strip"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake is slim and pale and does not draw the eye from the beds",
+   "kept": "Same calm pale paint, with dirt only at the foot, at the strike and as dust on top"
+  },
+  {
+   "better": "The rebuilt version has a real open track with clips inside",
+   "kept": "The track, clips and angles are kept"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary, three tracks between the beds",
+   "mission hospital",
+   "hospital in chunk 171",
+   "24 tracks in 4 parts of the game"
+  ]
+ },
+ "photo_sources": {
+  "g2-curtain-track-ward-drops": {
+   "object": "curtain track",
+   "source": "https://www.cubiclecurtainfactory.com/suspended-mounted-cubicle-track",
+   "license": "unstated, reference use only"
+  },
+  "g2-bed-curtain-ward": {
+   "object": "bed curtain",
+   "source": "https://www.clearfold.com/portfolio/accordion-doors-operable-walls/",
+   "license": "unstated, reference use only"
+  },
+  "g2-bed-curtain-curve": {
+   "object": "bed curtain",
+   "source": "https://sweets.construction.com/swts_content_files/1485/471147.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g2-bed-curtain-school-pair": {
+   "object": "bed curtain",
+   "source": "https://colico.ca/fr/murs-accordeon-et-murs-mobiles/",
+   "license": "unstated, reference use only"
+  },
+  "g2-curtain-track-head-details": {
+   "object": "curtain track",
+   "source": "https://sweets.construction.com/swts_content_files/1485/471147.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g2-curtain-track-suspended-parts": {
+   "object": "curtain track",
+   "source": "https://www.cubecare.com/products/cubicle-curtain-tracks/suspended-tracks/",
+   "license": "unstated, reference use only"
+  },
+  "g2-curtain-track-section-top": {
+   "object": "curtain track",
+   "source": "https://www.cubecare.com/products/cubicle-curtain-tracks/suspended-tracks/",
+   "license": "unstated, reference use only"
+  },
+  "g2-curtain-track-section-white": {
+   "object": "curtain track",
+   "source": "https://www.cubiclecurtainfactory.com/suspended-mounted-cubicle-track",
+   "license": "unstated, reference use only"
+  },
+  "g2-curtain-track-section-mill": {
+   "object": "curtain track",
+   "source": "https://www.cubiclecurtainfactory.com/suspended-mounted-cubicle-track",
+   "license": "unstated, reference use only"
+  },
+  "g2-bed-curtain-cutaway": {
+   "object": "bed curtain",
+   "source": "https://sweets.construction.com/swts_content_files/1485/471147.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g2-bed-curtain-cutaway-ribbed": {
+   "object": "bed curtain",
+   "source": "https://sweets.construction.com/swts_content_files/1485/471147.pdf",
+   "license": "unstated, reference use only"
+  }
+ }
+}

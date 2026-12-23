@@ -1,0 +1,519 @@
+{
+ "object": "Breaker boxes with four rows of breakers",
+ "slug": "armory-breaker-box",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   508,
+   456,
+   183
+  ],
+  "features": [
+   "pale wall box with a glass or open front showing four rows of breakers, rust stain below",
+   "case 168,167,165",
+   "second version 113,116,122"
+  ],
+  "places": [
+   "15 objects: sr2_ug_chunk095_ub02 objects 79, 80, 81, 82, 121, 122, 123, 125, 2660, 2661, 2662, 2695, 2715, 2716, 2720. On walls of the armory, the labs and the corridors"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Surface breaker panel with four DIN rows behind a frame and a clear door",
+  "why": "four rows of small breakers behind a frame are a DIN rail distribution box; photos of open boxes and breaker rows were looked at",
+  "sources": [
+   "Wikimedia Commons photos of breaker rows opened (g44-ab-din, g44-ab-wires)",
+   "Wikimedia Commons photo of a grey breaker panel with paper list opened (g44-ab-door)"
+  ],
+  "period": {
+   "introduced": "before 2008",
+   "source": "general knowledge about DIN breakers; no year read on the picture pages",
+   "note": "not proven by a dated page"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole (508 x 456 x 183)",
+   "mm": [
+    508,
+    456,
+    183
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Breaker (18 wide, 85 high)",
+   "mm": [
+    18,
+    85
+   ],
+   "from": "standard DIN breaker module width, general knowledge"
+  },
+  {
+   "what": "Rows",
+   "mm": 4,
+   "from": "original mesh and picture"
+  },
+  {
+   "what": "Row distance",
+   "mm": 105,
+   "from": "original mesh and picture"
+  },
+  {
+   "what": "Door gap",
+   "mm": 2,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Clear door",
+   "mm": 3,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Conduit (34 round)",
+   "mm": [
+    34
+   ],
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g44-ab-din",
+   "g44-ab-door"
+  ],
+  "back": {
+   "none": "Back lies on the wall; no photo was looked for",
+   "tried": [
+    "no photo looked for for it"
+   ],
+   "instead": "flat back with four holes, not visible"
+  },
+  "side": [
+   "g44-ab-door"
+  ],
+  "top": [
+   "g44-eb-service"
+  ],
+  "underside": [
+   "g44-ab-wires"
+  ]
+ },
+ "parts": [
+  {
+   "id": "case",
+   "shape": "Folded box with rounded front edge and knock-out rings on top and below",
+   "size_mm": [
+    508,
+    456,
+    150
+   ],
+   "joins": "four wall screws",
+   "photos": [
+    "g44-ab-door",
+    "g44-eb-service"
+   ],
+   "material": "Pale breaker box paint",
+   "details": [
+    "rust stain running from the lower edge as in the old picture"
+   ]
+  },
+  {
+   "id": "front-frame",
+   "shape": "Cover plate with four long cutouts and four plastic screws, folded rim of 20, cutout edges rounded by 1",
+   "size_mm": [
+    480,
+    430,
+    20
+   ],
+   "joins": "screwed on the case",
+   "photos": [
+    "g44-ab-din"
+   ],
+   "material": "Pale breaker box paint",
+   "details": [
+    "fingerprints at the switches"
+   ]
+  },
+  {
+   "id": "breakers",
+   "shape": "Four rows of breakers with small raised levers; two down, one blank cover",
+   "size_mm": [
+    18,
+    85,
+    40
+   ],
+   "joins": "stand 12 out of the cutouts",
+   "photos": [
+    "g44-ab-din",
+    "g10-bb-row"
+   ],
+   "material": "Black-grey breaker plastic",
+   "details": [
+    "yellowed levers"
+   ]
+  },
+  {
+   "id": "clear-door",
+   "shape": "Smoked clear door with rounded corners and finger notch, 3 thick, slightly curved in the middle, moulded hinge eyes",
+   "size_mm": [
+    500,
+    448,
+    13
+   ],
+   "joins": "two pin hinges at the left",
+   "photos": [
+    "g44-ab-din"
+   ],
+   "material": "Clear smoked plastic",
+   "details": [
+    "scratches, one crack"
+   ]
+  },
+  {
+   "id": "label-strip",
+   "shape": "Handwritten short paper strips below each row, slid into clear holders that are riveted at the frame",
+   "size_mm": [
+    430,
+    12,
+    0.2
+   ],
+   "joins": "behind clear strips on the frame",
+   "photos": [
+    "g44-ab-door"
+   ],
+   "material": "Old paper",
+   "details": [
+    "faded ink"
+   ]
+  },
+  {
+   "id": "conduits",
+   "shape": "Conduits on top to the ceiling, round 34 pipe with threaded socket and one two hole clip on the wall",
+   "size_mm": [
+    34,
+    400,
+    34
+   ],
+   "joins": "lock nuts inside and outside the case",
+   "photos": [
+    "g44-eb-service"
+   ],
+   "material": "Dull zinc",
+   "details": [
+    "dust"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [
+  {
+   "part": "breakers",
+   "travel": "levers up or down",
+   "gap_mm": 1
+  },
+  {
+   "part": "clear-door",
+   "travel": "opens 160 degrees, closed",
+   "gap_mm": 2
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [
+  {
+   "part": "conduits",
+   "standard": "fixed wiring in conduit",
+   "depth_mm": 18,
+   "place": "case top",
+   "each_place": "each of the 15"
+  }
+ ],
+ "marks": [
+  {
+   "id": "row-labels",
+   "text": "LIGHT 1, LIGHT 2, FAN, DOOR, SPARE",
+   "symbol": "none",
+   "source": "own short words, the old picture has unreadable lines",
+   "size_mm": "6 high",
+   "place": "strips below the rows",
+   "sits": "handwritten on paper behind a clear strip",
+   "brand": "none",
+   "brand_file": "none",
+   "brand_texture": "own print"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Pale breaker box paint",
+   "scan": [
+    "PaintedMetal012",
+    "Rust003",
+    "Smear003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.659,
+    0.655,
+    0.647
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Black-grey breaker plastic",
+   "scan": [
+    "Plastic013A",
+    "Plastic010",
+    "Scratches002",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.243,
+    0.243,
+    0.251
+   ],
+   "roughness": [
+    0.35,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "finger shine",
+     "where": "hand places",
+     "how": "smooth, slightly darker"
+    },
+    {
+     "what": "fine scratches",
+     "where": "flat faces",
+     "how": "thin grey lines"
+    },
+    {
+     "what": "dirt",
+     "where": "joints and corners",
+     "how": "brown-grey line 1 wide"
+    }
+   ],
+   "uv": "fine grain 2048 px per m; parts packed on one sheet, second UV set for dirt"
+  },
+  {
+   "name": "Clear smoked plastic",
+   "scan": [
+    "SurfaceImperfections003",
+    "Fingerprints002",
+    "Fingerprints008"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.471,
+    0.478,
+    0.486
+   ],
+   "roughness": [
+    0.03,
+    0.2
+   ],
+   "wear": [
+    {
+     "what": "hand prints",
+     "where": "near edges and handles",
+     "how": "grease prints with wiped arcs"
+    },
+    {
+     "what": "dust edge",
+     "where": "lower 30 and corners",
+     "how": "grey film with a scalloped edge from the cloth"
+    },
+    {
+     "what": "scratches",
+     "where": "lower half",
+     "how": "fine curved lines seen only against the light"
+    }
+   ],
+   "uv": "512 px per m, every pane takes its own part of a 4096 dirt sheet; free edges green-black"
+  },
+  {
+   "name": "Old paper",
+   "scan": [
+    "Paper001",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.808,
+    0.776,
+    0.69
+   ],
+   "roughness": [
+    0.8,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "edges",
+     "how": "brown rim"
+    },
+    {
+     "what": "ink fade",
+     "where": "middle",
+     "how": "pale lines"
+    },
+    {
+     "what": "dirt",
+     "where": "corners",
+     "how": "grey"
+    }
+   ],
+   "uv": "strip sheet 512 x 128"
+  },
+  {
+   "name": "Dull zinc",
+   "scan": [
+    "Metal009",
+    "Metal064",
+    "Scratches002",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.549,
+    0.549,
+    0.533
+   ],
+   "roughness": [
+    0.3,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "handling shine",
+     "where": "edges and hand places",
+     "how": "smoother and brighter, 1 to 5 wide"
+    },
+    {
+     "what": "dirt in corners",
+     "where": "joints, screw heads, folds",
+     "how": "grey-brown line 1 to 4 wide"
+    },
+    {
+     "what": "dull oxide",
+     "where": "sheltered faces",
+     "how": "cloudy darker grey film"
+    }
+   ],
+   "uv": "1024 px per m; brush or roll direction along the long side; second UV set for grime"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Pale breaker box paint"
+  ],
+  "labels and print": [
+   "label-strip"
+  ],
+  "seams and panel gaps": [
+   "front-frame",
+   "clear-door"
+  ],
+  "vents and grilles": {
+   "absent": "no air openings on this object"
+  },
+  "hinges and latches": [
+   "clear-door"
+  ],
+  "feet and casters": {
+   "absent": "hangs on the wall"
+  },
+  "cables and strain relief": [
+   "conduits"
+  ],
+  "welds": {
+   "absent": "no welded joint"
+  },
+  "screens and lights": {
+   "absent": "no lamp on it"
+  },
+  "back": [
+   "breakers"
+  ],
+  "underside": [
+   "case",
+   "conduits"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1500,
+   "keeps": "each breaker with lever, door, knock-outs"
+  },
+  {
+   "triangles": 560,
+   "keeps": "levers as steps"
+  },
+  {
+   "triangles": 120,
+   "keeps": "box with picture"
+  },
+  {
+   "triangles": 24,
+   "keeps": "original shape"
+  }
+ ],
+ "steps": [
+  "Fold the case and frame with four cutouts.",
+  "Set real breakers in each row, vary three positions.",
+  "Add the clear door with hinge pins.",
+  "Write strips with short words only.",
+  "Lead conduits upward at each place.",
+  "Paint the rust stain at the old place."
+ ],
+ "proof": [
+  "Beside B79 and B2695.",
+  "Oblique: levers stand out of the frame.",
+  "Door is a separate clear layer.",
+  "Stain at the same side as the original.",
+  "Case near 168,167,165 or 113,116,122."
+ ],
+ "reuse": [],
+ "decisions": [],
+ "open": [],
+ "photo_sources": {
+  "g10-bb-row": {
+   "object": "breaker box",
+   "source": "https://commons.wikimedia.org/wiki/File:Distribution_board_in_Slovakia_07.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

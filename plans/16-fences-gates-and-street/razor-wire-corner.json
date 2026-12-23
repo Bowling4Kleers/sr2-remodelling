@@ -1,0 +1,1159 @@
+{
+ "object": "Corner sections of the high prison fence with mitred razor coil",
+ "slug": "razor-wire-corner",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   8876,
+   772,
+   3995
+  ],
+  "features": [
+   "Fence section 8.24 m long that ends at a corner post: bands on that post point along both fence lines",
+   "The arm on the corner post is turned halfway between both lines, 45 degrees in plan as well as upward",
+   "The coil runs past the post and is cut at a 45 degree mitre so that two coils meet in one line",
+   "Three grey pipes with a dark net, 3533 post plus cap",
+   "L shaped versions carry both short sides in one object and have separate coils"
+  ],
+  "places": [
+   "All outside corners of the prison fences on the roofs and walls of sr2_chunk140 and sr2_chunk151: straight pieces with mitre 468, 505, 523 and L shaped pieces 484, 492, 503, 506 and their twins with separate coils"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the game still shows its 2008 model with painted-on detail"
+  ],
+  "keep": [
+   "net height, pipe heights and post size of 4-building/fence so that corner and straight sections join",
+   "mitre line of the coil at the corner"
+  ]
+ },
+ "counterpart": {
+  "variant": "Ten foot security chain link fence, corner (terminal) post arrangement, single 45 degree arm turned to the bisector, 28 in BTO-22 razor coil",
+  "why": "Photographed coils go round corners in exactly this way: they lean on a terminal post and bend round it on slanted arms. Pipes, net and coil are those of the straight prison fence.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Concertina_wire_on_the_FAA_airplane_station.jpg",
+   "https://commons.wikimedia.org/wiki/File:Razor_Wire_at_Reading_Prison_-_geograph.org.uk_-_5320145.jpg",
+   "https://www.hooverfence.com/chain-link-fence-drawings",
+   "City of Pompano Beach engineering standard 303-2, used by 4-building/fence",
+   "https://patents.google.com/patent/US4040603/en"
+  ],
+  "period": {
+   "introduced": "by 1977",
+   "source": "https://patents.google.com/patent/US4040603/en (US patent 4040603, Barbed metal tape, granted 1977-08-09); https://patents.google.com/patent/US4028925/en (US patent 4028925, Apparatus and method for forming barbed tape, granted 1977-06-14)",
+   "note": "Coiled barbed steel tape in patents of 1977. The fence with slanted arms is older than that."
+  }
+ },
+ "brand": {
+  "lookup": [
+   "library.py brand fence",
+   "library.py brand razor wire"
+  ],
+  "result": "No game brand listed for this item",
+  "chosen": "ULTOR",
+  "file": null,
+  "texture": null,
+  "shown": "no mark; the search for razor wire only lists a phone brand that does not fit"
+ },
+ "dimensions": [
+  {
+   "what": "straight corner piece",
+   "mm": [
+    8876,
+    772,
+    3995
+   ],
+   "from": "original mesh 468"
+  },
+  {
+   "what": "post pipe",
+   "mm": 101.6,
+   "from": "original mesh 103; same post as 4-building/fence"
+  },
+  {
+   "what": "post height without cap",
+   "mm": 3533,
+   "from": "original mesh 468"
+  },
+  {
+   "what": "rails",
+   "mm": 60.3,
+   "from": "original mesh"
+  },
+  {
+   "what": "rail centers",
+   "mm": [
+    248,
+    1904,
+    3263
+   ],
+   "from": "original mesh 468, up 218..278, 1874..1934, 3233..3293"
+  },
+  {
+   "what": "corner arm reach in plan",
+   "mm": [
+    591,
+    591
+   ],
+   "from": "original mesh 468, x and z extent"
+  },
+  {
+   "what": "corner arm rise",
+   "mm": 580,
+   "from": "original mesh 468"
+  },
+  {
+   "what": "coil across",
+   "mm": 717,
+   "from": "original mesh"
+  },
+  {
+   "what": "coil turn at the mitre",
+   "mm": 45,
+   "from": "degrees, read from the top view of 468 and 485"
+  },
+  {
+   "what": "L version 484",
+   "mm": [
+    3597,
+    5229,
+    4077
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "stub",
+   "mm": [
+    208,
+    376
+   ],
+   "from": "original mesh 484"
+  },
+  {
+   "what": "blade tape",
+   "mm": [
+    22,
+    15
+   ],
+   "from": "BTO-22 drawing already used by 4-building/fence"
+  }
+ ],
+ "views": {
+  "front": [
+   "g16-rz-prison",
+   "g16-rz-endpost"
+  ],
+  "back": [
+   "g16-rz-joint",
+   "g16-rz-armcoil"
+  ],
+  "side": [
+   "g16-rz-corner",
+   "g16-rz-endpost",
+   "g16-rz-turn"
+  ],
+  "top": [
+   "g16-rz-line"
+  ],
+  "underside": [
+   "g16-rz-corner",
+   "g4-bottomwire"
+  ]
+ },
+ "parts": [
+  {
+   "id": "corner-post",
+   "shape": "Heaviest post of the line: 4 in pipe that carries pull from two sides. It leans 0.5 degrees into the inside of the corner.",
+   "size_mm": [
+    101.6,
+    101.6,
+    3533
+   ],
+   "joins": "stands in the round stub; both fence lines end at it",
+   "photos": [
+    "g16-rz-endpost",
+    "g16-rz-joint",
+    "g9-fence-braceband"
+   ],
+   "material": "Prison corner zinc",
+   "details": [
+    "clean stripe where an old band sat",
+    "rust collar at the foot",
+    "scratches from two coils at the top"
+   ]
+  },
+  {
+   "id": "two-way-bands",
+   "shape": "Pairs of flat bands with rail cups, one pair for each fence line, stacked directly above each other because two rails meet at the same height.",
+   "size_mm": [
+    198,
+    118,
+    29
+   ],
+   "joins": "upper band serves line A, lower band serves line B, each closed by one carriage bolt",
+   "photos": [
+    "g9-fence-braceband",
+    "g4-braceband",
+    "g4-bandstack"
+   ],
+   "material": "Cast corner fittings",
+   "details": [
+    "stack offset 31",
+    "ears point 90 degrees apart",
+    "one ear bent under load",
+    "rust thread between the bands"
+   ],
+   "count": 6
+  },
+  {
+   "id": "corner-arm",
+   "shape": "Pressed channel 46 wide and 24 deep, 1015 long, going up at about 35 degrees over the corner so that its tip stands 580 out on both lines and 580 up.",
+   "size_mm": [
+    591,
+    591,
+    580
+   ],
+   "joins": "welded to a collar on the post top; carries the coil at its mitre",
+   "photos": [
+    "g16-rz-armcoil",
+    "g4-barbarm2",
+    "g16-rz-threestrand"
+   ],
+   "material": "Prison corner zinc",
+   "details": [
+    "three wire notches",
+    "collar weld",
+    "tip crushed flat",
+    "slight twist of 3 degrees"
+   ]
+  },
+  {
+   "id": "line-arm",
+   "shape": "The normal 45 degree arm of the straight fence at the far end of the section.",
+   "size_mm": [
+    46,
+    616,
+    580
+   ],
+   "joins": "bolted to the last line upright",
+   "photos": [
+    "g16-rz-armcoil",
+    "g4-barbarm"
+   ],
+   "material": "Prison corner zinc",
+   "details": [
+    "as 4-building/fence, turned to the outer side"
+   ]
+  },
+  {
+   "id": "corner-rails",
+   "shape": "Three rails with two swaged sleeves each; the rails of both lines stop 60 before the post center inside the cups.",
+   "size_mm": [
+    8038,
+    60.3,
+    60.3
+   ],
+   "joins": "pushed into rail cups on both sides of the corner post",
+   "photos": [
+    "g16-rz-joint",
+    "g4-railend",
+    "g9-fence-railend"
+   ],
+   "material": "Prison corner zinc",
+   "details": [
+    "top rail bent down 12 where the coil was dragged across",
+    "sleeve edges with rust line"
+   ],
+   "count": 3
+  },
+  {
+   "id": "corner-net",
+   "shape": "Net panel of the straight fence, ending on a tension bar 87 before the post on each line. At the corner nothing closes the hand wide gap except the post itself.",
+   "size_mm": [
+    7951,
+    14,
+    3092
+   ],
+   "joins": "bars banded to the corner post every 340",
+   "photos": [
+    "g16-cf-weave",
+    "g9-fence-rust",
+    "g16-rz-prison"
+   ],
+   "material": "Net wire",
+   "details": [
+    "net pulled into a slight cone at the lower bar corner",
+    "rust on crossings"
+   ]
+  },
+  {
+   "id": "mitred-coil",
+   "shape": "Razor tape coil 717 across. Turns stay 900 apart on the straight part; the last three lean over step by step (15, 30 and 45 degrees) so that the final turn lies in the mitre plane and touches the coil of the other line.",
+   "size_mm": [
+    8765,
+    717,
+    717
+   ],
+   "joins": "lies on both arms and the top strand; clipped to the neighbor coil at five points round the mitre turn",
+   "photos": [
+    "g16-rz-corner",
+    "g16-rz-barbs",
+    "g16-rz-core",
+    "g16-rz-turn",
+    "g16-rz-pat77"
+   ],
+   "material": "Corner razor steel",
+   "details": [
+    "blade spacing 34",
+    "turns bunched on the inside of the bend",
+    "two blades bent flat by the clips",
+    "rust drips on lower turns"
+   ]
+  },
+  {
+   "id": "corner-strands",
+   "shape": "Three twisted barbed strands that pass round the corner arm in its notches in one piece, without being cut.",
+   "size_mm": [
+    8080,
+    18,
+    18
+   ],
+   "joins": "staples at each notch, tied at the far arms",
+   "photos": [
+    "g16-rz-turn",
+    "g16-rz-threestrand",
+    "g16-cf-rustbarb"
+   ],
+   "material": "Barb wire",
+   "details": [
+    "sharper bend at the notch",
+    "outer strand looser by 30",
+    "barbs pushed together at the bend"
+   ],
+   "count": 3
+  },
+  {
+   "id": "coil-clips",
+   "shape": "Small steel clips cut from 0.8 sheet, folded into a U 20 long and pressed shut round two tape layers.",
+   "size_mm": [
+    20,
+    9,
+    8
+   ],
+   "joins": "three per turn on the straight part, five round the mitre turn",
+   "photos": [
+    "g16-rz-core",
+    "g16-rz-barbs"
+   ],
+   "material": "Corner razor steel",
+   "details": [
+    "open slit on the back",
+    "rust dot"
+   ],
+   "count": 32
+  },
+  {
+   "id": "dome-cap",
+   "shape": "Dome cap of the straight fence, here set beside the arm collar and dented by it.",
+   "size_mm": [
+    118,
+    111,
+    93
+   ],
+   "joins": "pushed over the post end above the collar",
+   "photos": [
+    "g16-rz-endpost",
+    "g4-railend"
+   ],
+   "material": "Cast corner fittings",
+   "details": [
+    "dent toward the arm",
+    "skirt slit 40 long for the arm weld"
+   ]
+  },
+  {
+   "id": "corner-stub",
+   "shape": "Round concrete foot 204 across with rounded rim, larger crack pattern than at line posts because of the double pull.",
+   "size_mm": [
+    204,
+    204,
+    376
+   ],
+   "joins": "two thirds in the ground or roof curb, post in the middle",
+   "photos": [
+    "g4-footing",
+    "g11-pf-basecr",
+    "g11-pf-base"
+   ],
+   "material": "Roof edge concrete",
+   "details": [
+    "crack toward the inside of the corner",
+    "rust tongue",
+    "sealant smear on roof copies"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "band-bolts",
+   "type": "carriage bolt 5/16 by 1-1/4 with nut",
+   "head": "low dome 18 across, 4 high",
+   "drive": "nut 12.7 across flats",
+   "finish": "zinc with rust ring",
+   "size_mm": [
+    18,
+    18,
+    38
+   ],
+   "count": 24,
+   "where": "six rail bands and the tension bands of both lines",
+   "photos": [
+    "g4-braceband",
+    "g9-fence-band",
+    "g16-cl-carriage"
+   ]
+  },
+  {
+   "id": "arm-bolt",
+   "type": "hex bolt 3/8 by 1-1/4",
+   "head": "14.3 across flats",
+   "drive": "hex",
+   "finish": "zinc, brown edge",
+   "size_mm": [
+    14.3,
+    14.3,
+    32
+   ],
+   "count": 2,
+   "where": "collar of the corner arm and of the line arm",
+   "photos": [
+    "g4-barbarm2"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Prison corner zinc",
+   "scan": [
+    "Metal040",
+    "Metal053C",
+    "Rust005",
+    "SurfaceImperfections010"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.36,
+    0.33,
+    0.29
+   ],
+   "roughness": [
+    0.5,
+    0.82
+   ],
+   "wear": [
+    {
+     "what": "foot rust",
+     "where": "post foot up to 260",
+     "how": "scale with orange rim"
+    },
+    {
+     "what": "strain marks",
+     "where": "below the bands on both lines",
+     "how": "scraped bright arcs"
+    },
+    {
+     "what": "drips",
+     "where": "under collar and bands",
+     "how": "tan streaks"
+    },
+    {
+     "what": "white bloom",
+     "where": "upper sides",
+     "how": "chalky spots"
+    }
+   ],
+   "uv": "uses the pipe strips of 4-building/fence at 0.5 px per mm; the corner post gets its own strip at 1 px per mm"
+  },
+  {
+   "name": "Cast corner fittings",
+   "scan": [
+    "Metal049B",
+    "Metal055A"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.5,
+    0.5,
+    0.48
+   ],
+   "roughness": [
+    0.42,
+    0.68
+   ],
+   "wear": [
+    {
+     "what": "oxide",
+     "where": "cups",
+     "how": "white dots"
+    },
+    {
+     "what": "dents",
+     "where": "cap",
+     "how": "light edges"
+    },
+    {
+     "what": "dirt",
+     "where": "stack gaps",
+     "how": "brown-black line"
+    }
+   ],
+   "uv": "box projection at 2 px per mm"
+  },
+  {
+   "name": "Net wire",
+   "scan": [
+    "Metal039",
+    "Metal022"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.38,
+    0.35,
+    0.31
+   ],
+   "roughness": [
+    0.5,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "crossings",
+     "how": "orange specks"
+    },
+    {
+     "what": "dust",
+     "where": "lower loops",
+     "how": "tan film"
+    },
+    {
+     "what": "stretch marks",
+     "where": "bar corner",
+     "how": "brighter wires"
+    }
+   ],
+   "uv": "shared 508 mm net tile at 2 px per mm with a separate panel mask"
+  },
+  {
+   "name": "Barb wire",
+   "scan": [
+    "Metal053C",
+    "Rust006"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.3,
+    0.24,
+    0.19
+   ],
+   "roughness": [
+    0.6,
+    0.88
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "outer strand",
+     "how": "brown all round"
+    },
+    {
+     "what": "dust",
+     "where": "twist grooves",
+     "how": "dark line"
+    },
+    {
+     "what": "bare tips",
+     "where": "some barbs",
+     "how": "grey"
+    }
+   ],
+   "uv": "one meter strip along the wire at 2 px per mm"
+  },
+  {
+   "name": "Corner razor steel",
+   "scan": [
+    "Metal009",
+    "Metal039",
+    "Rust006"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.45,
+    0.45,
+    0.43
+   ],
+   "roughness": [
+    0.32,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "edge rust",
+     "where": "cut blade edges",
+     "how": "thin orange line"
+    },
+    {
+     "what": "water stains",
+     "where": "lower turns",
+     "how": "tan runs"
+    },
+    {
+     "what": "rub marks",
+     "where": "mitre turn",
+     "how": "brighter where both coils touch"
+    }
+   ],
+   "uv": "340 long tape piece at 2 px per mm, shared with 4-building/fence"
+  },
+  {
+   "name": "Roof edge concrete",
+   "scan": [
+    "Concrete034",
+    "Concrete047A",
+    "SurfaceImperfections010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.44,
+    0.42,
+    0.38
+   ],
+   "roughness": [
+    0.85,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "rust tongue",
+     "where": "inside of the corner",
+     "how": "orange-brown"
+    },
+    {
+     "what": "crack dirt",
+     "where": "cracks",
+     "how": "black line"
+    },
+    {
+     "what": "weather crust",
+     "where": "top",
+     "how": "darker grey patches"
+    }
+   ],
+   "uv": "box projection at 1 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Prison corner zinc",
+   "Corner razor steel",
+   "Net wire"
+  ],
+  "labels and print": {
+   "absent": "fence corners carry no plate; none on the original"
+  },
+  "seams and panel gaps": [
+   "two-way-bands",
+   "corner-rails",
+   "mitred-coil"
+  ],
+  "vents and grilles": {
+   "absent": "open net only"
+  },
+  "hinges and latches": {
+   "absent": "no gate at the corner"
+  },
+  "feet and casters": [
+   "corner-stub"
+  ],
+  "cables and strain relief": {
+   "absent": "no wiring on this fence"
+  },
+  "welds": [
+   "corner-arm",
+   "corner-post"
+  ],
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "two-way-bands",
+   "corner-arm"
+  ],
+  "underside": [
+   "corner-rails",
+   "corner-stub",
+   "mitred-coil"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 46000,
+   "keeps": "only the last 2500 of net and coil at the corner get real wires and blades (31000), the rest alpha like the straight fence level 1"
+  },
+  {
+   "triangles": 15000,
+   "keeps": "alpha net with height, coil as bent tape strips with blade shapes in alpha, 8-sided pipes"
+  },
+  {
+   "triangles": 3900,
+   "keeps": "coil as an alpha ribbon with the mitre kept, bands as flat rings"
+  },
+  {
+   "triangles": 650,
+   "keeps": "alpha planes for net and coil, square pipes"
+  }
+ ],
+ "steps": [
+  "Load 4-building/fence as the base and the originals 468, 484 and 485 as guides; check post, rail and net heights against it.",
+  "Place the corner post with its double bands and cups, one line at 0 and one at 90 degrees.",
+  "Bend the corner arm on the bisector and weld it to the collar; keep the tip at 580, 580, 580.",
+  "Run the three strands round the notch without a cut and add the barbs by hand near the bend.",
+  "Wind the coil, lean the last three turns to 45 degrees, mirror it for the other line and close the mitre with five clips.",
+  "Make the L shaped versions by cutting rails, net and coil to the lengths of the placement list; build steps in height for the slope versions 492 and 503.",
+  "Add the stub and the empty hole version for the knocked over state.",
+  "Paint strain marks on both sides of the post, then rust and drips in world direction.",
+  "Check that a straight 4-building/fence section plugs into both ends without a doubled post.",
+  "Export four levels and compare the mitre outline from below with the original."
+ ],
+ "proof": [
+  "Corner seen from the street, beside the original 468",
+  "Mitre of both coils from below at 1 m",
+  "Post head with arm, collar, cap and four bands",
+  "L version 484 with coil 485 from above",
+  "Joint with a straight fence section",
+  "Far level against the sky without gaps at the mitre"
+ ],
+ "reuse": [
+  "posts, rails, net tile, strands, blade tape and clips from 4-building/fence"
+ ],
+ "decisions": [
+  {
+   "question": "Own plan or reuse of the straight fence?",
+   "chosen": "Own plan for the corner parts, shared pieces for the rest",
+   "why": "The double bands, the bisector arm and the mitred coil exist nowhere else, while all other parts are the same product."
+  },
+  {
+   "question": "How do coils meet?",
+   "chosen": "Three turns lean over and the last one is shared",
+   "why": "A straight cut through a coil, as in the original, would leave open tape ends in the air; photographs show coils bending round corners."
+  },
+  {
+   "question": "How are the L versions covered?",
+   "chosen": "By lengths from the original meshes in the placement list",
+   "why": "They use the same corner post and only differ in side length and in height steps on slopes."
+  },
+  {
+   "question": "Real wires over the whole net?",
+   "chosen": "Only within 2500 of the corner",
+   "why": "These corners stand on roofs and walls and are seen from below at a distance."
+  }
+ ],
+ "placements": [
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk140",
+   "object": 468,
+   "at_m": [
+    1630.73,
+    44.63,
+    -1081.91
+   ],
+   "yaw_deg": 180.0
+  },
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk140",
+   "object": 484,
+   "at_m": [
+    1629.66,
+    44.14,
+    -1098.29
+   ],
+   "yaw_deg": 180.0
+  },
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk140",
+   "object": 492,
+   "at_m": [
+    1619.27,
+    48.06,
+    -1041.83
+   ],
+   "yaw_deg": 90.0
+  },
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk140",
+   "object": 496,
+   "at_m": [
+    1656.75,
+    48.06,
+    -1100.27
+   ],
+   "yaw_deg": 90.0
+  },
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk140",
+   "object": 503,
+   "at_m": [
+    1678.15,
+    48.07,
+    -1083.93
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk140",
+   "object": 505,
+   "at_m": [
+    1656.76,
+    48.06,
+    -1095.76
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk140",
+   "object": 506,
+   "at_m": [
+    1651.04,
+    48.06,
+    -1103.88
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk140",
+   "object": 523,
+   "at_m": [
+    1630.56,
+    44.63,
+    -1090.13
+   ],
+   "yaw_deg": 90.0
+  },
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk151",
+   "object": 181,
+   "at_m": [
+    1623.28,
+    41.73,
+    -1111.94
+   ],
+   "yaw_deg": 179.0
+  },
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk151",
+   "object": 197,
+   "at_m": [
+    1596.11,
+    41.23,
+    -1149.44
+   ],
+   "yaw_deg": 180.0
+  },
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk151",
+   "object": 200,
+   "at_m": [
+    1595.43,
+    35.95,
+    -1171.24
+   ],
+   "yaw_deg": -117.0
+  },
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk151",
+   "object": 201,
+   "at_m": [
+    1567.32,
+    36.01,
+    -1184.68
+   ],
+   "yaw_deg": 63.0
+  },
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk151",
+   "object": 205,
+   "at_m": [
+    1578.72,
+    36.03,
+    -1188.76
+   ],
+   "yaw_deg": -27.0
+  },
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk151",
+   "object": 212,
+   "at_m": [
+    1595.47,
+    41.76,
+    -1118.74
+   ],
+   "yaw_deg": 89.0
+  },
+  {
+   "piece": "fence corner",
+   "area": "sr2_chunk151",
+   "object": 213,
+   "at_m": [
+    1632.19,
+    41.75,
+    -1153.29
+   ],
+   "yaw_deg": -91.0
+  },
+  {
+   "piece": "separate corner coil with arms",
+   "area": "sr2_chunk140",
+   "object": 485,
+   "at_m": [
+    1629.66,
+    44.14,
+    -1098.29
+   ],
+   "yaw_deg": 180.0
+  },
+  {
+   "piece": "separate corner coil with arms",
+   "area": "sr2_chunk140",
+   "object": 493,
+   "at_m": [
+    1619.27,
+    48.06,
+    -1041.83
+   ],
+   "yaw_deg": 90.0
+  },
+  {
+   "piece": "separate corner coil with arms",
+   "area": "sr2_chunk140",
+   "object": 495,
+   "at_m": [
+    1656.75,
+    48.06,
+    -1100.27
+   ],
+   "yaw_deg": 90.0
+  },
+  {
+   "piece": "separate corner coil with arms",
+   "area": "sr2_chunk140",
+   "object": 504,
+   "at_m": [
+    1678.15,
+    48.07,
+    -1083.93
+   ],
+   "yaw_deg": -90.0
+  },
+  {
+   "piece": "separate corner coil with arms",
+   "area": "sr2_chunk140",
+   "object": 507,
+   "at_m": [
+    1651.04,
+    48.06,
+    -1103.88
+   ],
+   "yaw_deg": -0.0
+  },
+  {
+   "piece": "separate corner coil with arms",
+   "area": "sr2_chunk151",
+   "object": 182,
+   "at_m": [
+    1623.28,
+    41.73,
+    -1111.94
+   ],
+   "yaw_deg": 179.0
+  },
+  {
+   "piece": "separate corner coil with arms",
+   "area": "sr2_chunk151",
+   "object": 196,
+   "at_m": [
+    1596.11,
+    41.23,
+    -1149.44
+   ],
+   "yaw_deg": 180.0
+  },
+  {
+   "piece": "separate corner coil with arms",
+   "area": "sr2_chunk151",
+   "object": 204,
+   "at_m": [
+    1578.72,
+    36.03,
+    -1188.76
+   ],
+   "yaw_deg": -27.0
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g16-rz-prison": {
+   "object": "razor wire corner",
+   "source": "https://commons.wikimedia.org/wiki/File:Rolls_of_razor_barbed_wire_fence_at_a_prison_correctional_facility.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-rz-endpost": {
+   "object": "razor wire corner",
+   "source": "https://commons.wikimedia.org/wiki/File:Concertina_wire_on_the_FAA_airplane_station.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-rz-joint": {
+   "object": "razor wire corner",
+   "source": "https://commons.wikimedia.org/wiki/File:Razor_Wire_Bunch.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g16-rz-armcoil": {
+   "object": "razor wire corner",
+   "source": "https://commons.wikimedia.org/wiki/File:Mulsi-dam-fence.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-rz-corner": {
+   "object": "razor wire corner",
+   "source": "https://commons.wikimedia.org/wiki/File:Razor_Wire_at_Reading_Prison_-_geograph.org.uk_-_5320145.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-rz-turn": {
+   "object": "razor wire corner",
+   "source": "https://commons.wikimedia.org/wiki/File:Barbed_wire_on_the_wall_of_the_Old_City_of_Jerusalem_(12394210823)_(2).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-rz-line": {
+   "object": "razor wire corner",
+   "source": "https://commons.wikimedia.org/wiki/File:Chain-link_and_barbed_wire.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-bottomwire": {
+   "object": "fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/brace-band.html",
+   "license": "unstated, reference use only"
+  },
+  "g9-fence-braceband": {
+   "object": "indoor chain fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/brace-band.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-braceband": {
+   "object": "fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/brace-band.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-bandstack": {
+   "object": "fence",
+   "source": "https://www.hooverfence.com/chain-link-fence-installation-manual",
+   "license": "unstated, reference use only"
+  },
+  "g4-barbarm2": {
+   "object": "fence",
+   "source": "https://chainlinkfittings.com/store/chain-link-4-1-2-corner-post-3-strand-45-barb-wire-arm-terminal-post-barb-arm-galvanized-steel.html",
+   "license": "unstated, reference use only"
+  },
+  "g16-rz-threestrand": {
+   "object": "razor wire corner",
+   "source": "https://commons.wikimedia.org/wiki/File:Chainlink_fence_no_background.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-barbarm": {
+   "object": "fence",
+   "source": "https://storage.googleapis.com/dcwqkizadjgsie/t-post-barbed-wire-arm.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-railend": {
+   "object": "fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/rail-end.html",
+   "license": "unstated, reference use only"
+  },
+  "g9-fence-railend": {
+   "object": "indoor chain fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/rail-end.html",
+   "license": "unstated, reference use only"
+  },
+  "g16-cf-weave": {
+   "object": "chain fence",
+   "source": "https://commons.wikimedia.org/wiki/File:Chainlink_fence_Fence_Barrier.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g9-fence-rust": {
+   "object": "indoor chain fence",
+   "source": "https://www.alamy.com/close-up-on-a-rusty-metal-pole-rusty-steel-mesh-chain-linkan-old-fence-image396698463.html",
+   "license": "unstated, reference use only"
+  },
+  "g16-rz-barbs": {
+   "object": "razor wire corner",
+   "source": "https://commons.wikimedia.org/wiki/File:Beyrouth_-_barbel%C3%A9s.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-rz-core": {
+   "object": "razor wire corner",
+   "source": "https://commons.wikimedia.org/wiki/File:Razor_wire,_detail.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-rz-pat77": {
+   "object": "razor wire corner",
+   "source": "https://patents.google.com/patent/US4040603/en",
+   "license": "unstated, reference use only"
+  },
+  "g16-cf-rustbarb": {
+   "object": "chain fence",
+   "source": "https://commons.wikimedia.org/wiki/File:Rusted_barbed_wire.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-footing": {
+   "object": "fence",
+   "source": "https://storage.googleapis.com/dkxnsouwpwldqe/chain-link-fence-footing-detail.html",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-basecr": {
+   "object": "yard park fence",
+   "source": "https://www.simplifiedbuilding.com/projects/attaching-railing-to-a-concrete-base-or-wall",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-base": {
+   "object": "yard park fence",
+   "source": "https://info.isescorp.com/blog/building-designs-and-maintainability-working-together-in-harmony",
+   "license": "unstated, reference use only"
+  },
+  "g9-fence-band": {
+   "object": "indoor chain fence",
+   "source": "https://www.chain-fence.com/accessories/fenceaccessories/brace-band.html",
+   "license": "unstated, reference use only"
+  },
+  "g16-cl-carriage": {
+   "object": "chain gate d",
+   "source": "https://www.hooverfence.com/chain-link-male-strap-hinge",
+   "license": "unstated, reference use only"
+  }
+ }
+}

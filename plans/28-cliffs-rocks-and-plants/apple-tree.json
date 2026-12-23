@@ -1,0 +1,726 @@
+{
+ "original": {
+  "size_mm": [
+   7880,
+   8470,
+   9240
+  ],
+  "features": [
+   "open crown made of three separate leaf clouds",
+   "one big limb to the right, low and long",
+   "short grey trunk that forks at about 2 m",
+   "dull green leaves (.31,.36,.20)"
+  ],
+  "places": [
+   "PI140_Tree01 at x 1543.57, z -975.47 and PI140_Tree03 at x 1526.29, z -936.04 in sr2_chunk140, both 9.2 m high",
+   "not in inventory.json"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; SR2 shows an old SpeedTree with few triangles and leaf cards that always turn to the camera",
+   "leaf cards are clumps of leaves in one flat picture, seen from inside they are empty",
+   "the trunk has a visible repeat and no roots; it stands on the ground like a post"
+  ],
+  "keep": [
+   "height, crown outline, lean and trunk place of every copy",
+   "mean leaf and bark colour"
+  ]
+ },
+ "counterpart": {
+  "variant": "Common apple, Malus domestica, old unpruned tree grown from seed",
+  "why": "The SR2 file is named apple tree; a short scaly trunk, crooked long limbs and an open crown are how an old tree without pruning looks, and trees up to 15 m are given for wild ones.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Apple (read: 2 to 4.5 m when grown for fruit, up to 15 m wild, leaf stalks 1 to 3.5 cm, leaf undersides densely hairy, flowers 3 to 4 cm, fruit 2.5 to 12 cm, dark grey or grey brown bark, in North America since the 17th century)",
+   "https://www.inaturalist.org/observations/112904711 (photo of a whole old tree)",
+   "https://commons.wikimedia.org/wiki/File:2024-10-05_14_22_50_Apple_tree_bark_along_Westwood_Drive_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg (photo of old bark)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://en.wikipedia.org/wiki/Apple (read: 2 to 4.5 m when grown for fruit, up to 15 m wild, leaf stalks 1 to 3.5 cm, leaf undersides densely hairy, flowers 3 to 4 cm, fruit 2.5 to 12 cm, dark grey or grey brown bark, in North America since the 17th century)",
+   "note": "Living tree, grown in North American gardens for centuries; no product and no year."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "width x depth x height",
+   "mm": [
+    7880,
+    8470,
+    9240
+   ],
+   "from": "measured on the SR2 tree at scale 10, zero is the trunk foot"
+  },
+  {
+   "what": "trunk width at 1.1 m",
+   "mm": 260,
+   "from": "measured on the SR2 tree"
+  },
+  {
+   "what": "trunk foot width at the ground",
+   "mm": 340,
+   "from": "measured on the SR2 tree"
+  },
+  {
+   "what": "lowest leaves above the ground",
+   "mm": 1700,
+   "from": "measured on the SR2 tree"
+  },
+  {
+   "what": "leaf stalk",
+   "mm": [
+    10,
+    35
+   ],
+   "from": "read on the Wikipedia page Apple"
+  },
+  {
+   "what": "leaf length",
+   "mm": [
+    50,
+    100
+   ],
+   "from": "estimate from g28-app-hand"
+  },
+  {
+   "what": "fruit",
+   "mm": [
+    25,
+    60
+   ],
+   "from": "lower value read on the Wikipedia page Apple, upper value chosen for wild trees"
+  },
+  {
+   "what": "bark plates",
+   "mm": [
+    20,
+    90
+   ],
+   "from": "estimate from g28-app-plates"
+  },
+  {
+   "what": "new shoot card",
+   "mm": [
+    380,
+    280
+   ],
+   "from": "chosen so leaves keep real size"
+  }
+ ],
+ "views": {
+  "front": [
+   "g28-app-whole",
+   "g28-app-trunk"
+  ],
+  "back": [
+   "g28-app-stem",
+   "g28-app-fork"
+  ],
+  "side": [
+   "g28-app-wild",
+   "g28-app-crotch",
+   "g28-app-bush"
+  ],
+  "top": [
+   "g28-app-hand",
+   "g28-app-face",
+   "g28-app-fall"
+  ],
+  "underside": [
+   "g28-app-backs",
+   "g28-app-crown"
+  ]
+ },
+ "parts": [
+  {
+   "id": "trunk",
+   "shape": "Short slightly twisted trunk with knots, forking at about 2 m into three main limbs, covered with long flaking plates.",
+   "size_mm": [
+    260,
+    260,
+    2100
+   ],
+   "joins": "rises from the root foot, splits in three",
+   "photos": [
+    "g28-app-trunk",
+    "g28-app-plates",
+    "g28-app-furrow",
+    "g28-app-crotch",
+    "g28-app-bark"
+   ],
+   "material": "Bark",
+   "details": [
+    "plates lift at the lower edge",
+    "one old cut wound with a rim",
+    "fluted below the fork"
+   ]
+  },
+  {
+   "id": "root-foot",
+   "shape": "Trunk foot where the wood spreads into roots: folds between the roots, soil and dead leaves in the hollows, no straight cut line at the ground.",
+   "size_mm": [
+    340,
+    340,
+    200
+   ],
+   "joins": "runs 200 mm under the ground sheet, rim hidden by soil and leaves",
+   "photos": [
+    "g28-app-trunk",
+    "g28-app-stems"
+   ],
+   "material": "Bark",
+   "details": [
+    "three roots over the soil",
+    "moss in the folds",
+    "leaves caught between"
+   ]
+  },
+  {
+   "id": "limbs",
+   "shape": "Three crooked main limbs, the right one low and long as in SR2, with elbows, crossing side branches and upright water shoots.",
+   "size_mm": [
+    5200,
+    170,
+    4200
+   ],
+   "joins": "leave the trunk at the fork",
+   "photos": [
+    "g28-app-fork",
+    "g28-app-whole",
+    "g28-app-crotch",
+    "g28-app-bare"
+   ],
+   "material": "Bark",
+   "details": [
+    "sharp elbows",
+    "smoother grey bark above",
+    "six straight water shoots"
+   ]
+  },
+  {
+   "id": "leaf-shoots",
+   "shape": "Cards with bunches of 5 to 9 oval toothed leaves on short spurs, dense in three clouds with open sky between.",
+   "size_mm": [
+    380,
+    280,
+    110
+   ],
+   "joins": "sit on spurs along the outer branches",
+   "photos": [
+    "g28-app-hand",
+    "g28-app-face",
+    "g28-app-backs",
+    "g28-app-green"
+   ],
+   "material": "AppleLeaf",
+   "details": [
+    "fine teeth",
+    "grey hairy back",
+    "blades folded along the middle"
+   ]
+  },
+  {
+   "id": "spurs",
+   "shape": "Short thick ringed side twigs that carry leaves and fruit, with dead forked twig ends between.",
+   "size_mm": [
+    90,
+    10,
+    10
+   ],
+   "joins": "on two to six year old branches",
+   "photos": [
+    "g28-app-spur",
+    "g28-app-twig",
+    "g28-app-lichen"
+   ],
+   "material": "AppleTwig",
+   "details": [
+    "ring wrinkles",
+    "grey lichen",
+    "pale pores"
+   ]
+  },
+  {
+   "id": "fruit",
+   "shape": "Few small yellow green apples with a red cheek, 30 on the tree near level only, some wrinkled.",
+   "size_mm": [
+    45,
+    45,
+    42
+   ],
+   "joins": "hang from spurs by a thin stalk",
+   "photos": [
+    "g28-app-fruit",
+    "g28-app-lichen",
+    "g28-app-twig",
+    "g28-app-young"
+   ],
+   "material": "AppleFruit",
+   "details": [
+    "dry flower rest below",
+    "scab spots",
+    "leaf shadow marks"
+   ]
+  },
+  {
+   "id": "fallen-fruit",
+   "shape": "Eight fallen apples and dead leaves in the grass below the crown.",
+   "size_mm": [
+    3500,
+    3500,
+    45
+   ],
+   "joins": "lie on the ground sheet of group 29",
+   "photos": [
+    "g28-app-fall",
+    "g28-app-trunk"
+   ],
+   "material": "DeadAppleLeaf",
+   "details": [
+    "brown rotten sides",
+    "bird holes",
+    "leaves curled"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "trunk",
+   "travel": "bends 10 to 60 mm at the top in normal wind, 200 mm in storm, slow 0.25 per second",
+   "gap_mm": "none"
+  },
+  {
+   "part": "limbs",
+   "travel": "30 to 150 mm at the ends, each limb with its own time shift",
+   "gap_mm": "none"
+  },
+  {
+   "part": "leaf-shoots",
+   "travel": "8 to 35 mm sway with 3 to 8 mm flutter",
+   "gap_mm": "none"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Bark",
+   "scan": [
+    "sakura_bark",
+    "Bark003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.403,
+    0.391,
+    0.365
+   ],
+   "roughness": [
+    0.8,
+    0.98
+   ],
+   "uv": "Trunk and limbs as strips that follow the wood, 1.4 px per mm at eye height; a second scan at another length is mixed by noise so no ring repeats, joints at forks are blended over 200 mm.",
+   "wear": [
+    {
+     "what": "fresh tan wood",
+     "where": "where plates fell",
+     "how": "orange tan strips 20 to 90 mm"
+    },
+    {
+     "what": "grey green lichen",
+     "where": "upper side of limbs",
+     "how": "ruffled spots 10 to 60 mm"
+    },
+    {
+     "what": "moss",
+     "where": "fork and shaded foot",
+     "how": "green cushions"
+    },
+    {
+     "what": "wound",
+     "where": "one cut limb",
+     "how": "dark hollow with a round rim"
+    }
+   ],
+   "scan_use": "sakura_bark for younger limbs, Bark003 for the plates; the lifted plates come from g28-app-plates"
+  },
+  {
+   "name": "AppleLeaf",
+   "scan": [
+    "Leaf001",
+    "Leaf002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.311,
+    0.361,
+    0.203
+   ],
+   "roughness": [
+    0.35,
+    0.7
+   ],
+   "uv": "One 2048 px atlas with 12 shoots and 10 single leaves, front and back painted apart, about 3 px per mm on leaves; copies differ in color by 8 percent.",
+   "wear": [
+    {
+     "what": "scab",
+     "where": "one leaf in five",
+     "how": "olive black spots 2 to 6 mm"
+    },
+    {
+     "what": "yellow leaves",
+     "where": "inner crown",
+     "how": "single yellow ones"
+    },
+    {
+     "what": "curled edges",
+     "where": "outer shoots",
+     "how": "rolled by dryness"
+    },
+    {
+     "what": "bites",
+     "where": "a few",
+     "how": "round holes"
+    }
+   ],
+   "scan_use": "library leaf scan gives only fine relief and vein depth; the picture is cut from the g28 photos",
+   "scan_to_add": "Best atlas to add: ambientCG LeafSet014 or LeafSet024 (toothed oval leaves). The ambientCG leaf atlases are not in the library catalog yet; their previews were looked at on ambientcg.com.",
+   "light_through": 0.3
+  },
+  {
+   "name": "AppleTwig",
+   "scan": [
+    "Bark012",
+    "lichen_rock"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.36,
+    0.32,
+    0.29
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "uv": "Strips at 3 px per mm on the bark sheet.",
+   "wear": [
+    {
+     "what": "lichen",
+     "where": "old spurs",
+     "how": "pale grey crust"
+    },
+    {
+     "what": "rings",
+     "where": "spurs",
+     "how": "dark folds"
+    },
+    {
+     "what": "red young skin",
+     "where": "new shoots",
+     "how": "smooth red brown"
+    }
+   ]
+  },
+  {
+   "name": "AppleFruit",
+   "scan": [
+    "Leaf003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.62,
+    0.56,
+    0.25
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "uv": "One fruit sheet 512 px at 4 px per mm, two color versions.",
+   "wear": [
+    {
+     "what": "red cheek",
+     "where": "sun side",
+     "how": "soft red (.62,.25,.16)"
+    },
+    {
+     "what": "scab",
+     "where": "lower side",
+     "how": "dark rough spots"
+    },
+    {
+     "what": "wrinkles",
+     "where": "old fruit",
+     "how": "small folds"
+    },
+    {
+     "what": "dust",
+     "where": "stalk hollow",
+     "how": "brown net"
+    }
+   ]
+  },
+  {
+   "name": "DeadAppleLeaf",
+   "scan": [
+    "ScatteredLeaves001",
+    "brown_mud_leaves_01"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.42,
+    0.32,
+    0.2
+   ],
+   "roughness": [
+    0.8,
+    0.97
+   ],
+   "uv": "Ground layer in world size with mask and 40 single leaf cards.",
+   "wear": [
+    {
+     "what": "curl",
+     "where": "edges",
+     "how": "up to 20 mm"
+    },
+    {
+     "what": "rot",
+     "where": "fruit",
+     "how": "brown soft spots"
+    },
+    {
+     "what": "mold",
+     "where": "wet spots",
+     "how": "grey dots"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Bark",
+   "AppleLeaf",
+   "AppleTwig"
+  ],
+  "labels and print": {
+   "absent": "living tree without a label or tag in the original"
+  },
+  "seams and panel gaps": [
+   "trunk",
+   "limbs"
+  ],
+  "vents and grilles": {
+   "absent": "living tree without grilles"
+  },
+  "hinges and latches": {
+   "absent": "living wood bends, nothing on hinges"
+  },
+  "feet and casters": [
+   "root-foot"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable or guy wire in the original"
+  },
+  "welds": {
+   "absent": "living tree, no metal"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "trunk",
+   "limbs"
+  ],
+  "underside": [
+   "leaf-shoots",
+   "fallen-fruit"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 14000,
+   "keeps": "closer than 16 m: 820 shoot cards, spurs, fruit, bark plates"
+  },
+  {
+   "triangles": 5400,
+   "keeps": "16 to 42 m: 340 cards, limbs, no fruit"
+  },
+  {
+   "triangles": 1800,
+   "keeps": "42 to 100 m: 120 cards in three clouds"
+  },
+  {
+   "triangles": 12,
+   "keeps": "farther than 100 m: picture level of crossed views"
+  }
+ ],
+ "steps": [
+  "Read place, turn, scale and mirror of each SR2 copy from the chunk (the matrices are mirrored, so the tree must be mirrored too) and set zero at the trunk foot.",
+  "Rebuild trunk, fork and three limbs along the SR2 branch lines and add elbows only inside 100 mm.",
+  "Model lifted bark plates on the trunk near level and bake them for the others.",
+  "Cut 12 shoots from the g28 apple photos with green faces and grey hairy backs.",
+  "Build the three leaf clouds apart, with the open sky between them as in SR2.",
+  "Add spurs, water shoots and few small fruits at the outside of the clouds.",
+  "Store wind weights: trunk 0 at the foot to 1 at the top in red, limb weight 0 at the fork to 1 at the end in green, leaf flutter in blue and one random time shift for each limb in alpha.",
+  "Render the far picture level: 8 side views and 1 top view with color, normal and depth on one 1024 px sheet, crossed by angle, and check the outline against the SR2 tree.",
+  "Place fallen apples and leaves, then the two copies with other fruit and tint."
+ ],
+ "proof": [
+  "tree from four sides next to the SR2 tree with the same camera",
+  "trunk foot at eye height",
+  "view up into the crown against the sun with light through the leaves",
+  "shoot close at 0.5 m, front and back",
+  "all four detail levels at their switch distance",
+  "ten seconds of wind, normal and storm",
+  "the tree at its place in the yard garden"
+ ],
+ "reuse": [
+  "wind setup and far picture maker shared by all five trees",
+  "ground leaves and moss cushions shared with the other trees"
+ ],
+ "cost": "2 copies: 28,000 triangles if both stood near.",
+ "decisions": [
+  {
+   "question": "Garden apple of 4 m or a 9 m tree?",
+   "chosen": "Old seedling tree of 9.2 m",
+   "why": "SR2 height; the page gives up to 15 m for wild trees"
+  },
+  {
+   "question": "Fruit, which SR2 does not show?",
+   "chosen": "30 small dull apples near only",
+   "why": "they tell the species and are too small to change the look"
+  },
+  {
+   "question": "Pruning cuts?",
+   "chosen": "One old wound only",
+   "why": "nobody cares for the tree in the prison garden"
+  }
+ ],
+ "season": "Late summer with small fruit. The white flowers (g28-app-flower) come in spring and are not built.",
+ "leaf_picture_rights": "Photo licenses are in photos.json; many iNaturalist photos are for non commercial use only. Cut the leaf atlas from the CC0, CC BY and public domain ones or from own photos if the model is ever published.",
+ "object": "Old apple tree (SR2 tree apple_tree_3, 2 copies)",
+ "slug": "apple-tree",
+ "file": "none yet",
+ "fasteners": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g28-app-whole": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/112904711",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-trunk": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/185420882",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-stem": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/240572456",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-fork": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/338238538",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-wild": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/240572456",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-crotch": {
+   "object": "apple tree",
+   "source": "https://commons.wikimedia.org/wiki/File:Apple_tree_trunk_with_lichen_in_Nuthurst%2C_West_Sussex%2C_England.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-bush": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/400320485",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-hand": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/185420882",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-face": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/260352911",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-fall": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/313541049",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-backs": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/35253084",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-crown": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/33653404",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-plates": {
+   "object": "apple tree",
+   "source": "https://commons.wikimedia.org/wiki/File:2024-10-05_14_22_50_Apple_tree_bark_along_Westwood_Drive_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-furrow": {
+   "object": "apple tree",
+   "source": "https://commons.wikimedia.org/wiki/File:Siemianowice_Malus_domestica_bark.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-bark": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/8372116",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-stems": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/5276948",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-bare": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/75010308",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-green": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/90186712",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-spur": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/34670349",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-twig": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/240572456",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-lichen": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/225140570",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-fruit": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/231245292",
+   "license": "unstated, reference use only"
+  },
+  "g28-app-young": {
+   "object": "apple tree",
+   "source": "https://www.inaturalist.org/observations/61607121",
+   "license": "unstated, reference use only"
+  }
+ }
+}

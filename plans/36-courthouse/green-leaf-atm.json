@@ -1,0 +1,812 @@
+{
+ "object": "Free standing bank machine Green Leaf Bank ATM",
+ "slug": "green-leaf-atm",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   832,
+   2183,
+   914
+  ],
+  "features": [
+   "broad cream cabinet that stands forward at mid height",
+   "dark brown lower doors on front and rear to 614",
+   "sloped control front with dark screen and green text, four side keys, key pad with one red, one yellow and one green key, receipt slip and dark card slot on the right",
+   "small shelf edge below",
+   "dark cash slot in a frame",
+   "upright picture topper 871 wide on two short posts"
+  ],
+  "places": [
+   "World position x, height, z in metres. 2 in sr2_intdtmiscourt: object 13 at -640.9, 19.7, -921.4; object 20 at -629.1, 19.7, -905.9. One machine at the cafeteria end wall beside a panel door, position -641, 19, -921."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "free standing retail bank machine with topper sign",
+  "why": "Manuals of 2004 and 2005 show such cabinets with sloped front, vault below, topper and floor bolts.",
+  "sources": [
+   "two retail machines - https://attrition.org/misc/ee/atm_manuals/Triton%209100%20-%20manual(5.0).pdf (page 19)",
+   "control panel - https://attrition.org/misc/ee/atm_manuals/Triton%209100%20-%20manual(5.0).pdf (page 26)",
+   "keys with raised dots - https://attrition.org/misc/ee/atm_manuals/Triton%209100%20-%20manual(5.0).pdf (page 28)",
+   "opened cabinet - https://attrition.org/misc/ee/atm_manuals/Triton%209100%20-%20manual(5.0).pdf (page 131)",
+   "floor bolt - https://attrition.org/misc/ee/atm_manuals/Triton%209100%20-%20manual(5.0).pdf (page 134)"
+  ],
+  "period": {
+   "introduced": 2005,
+   "source": "Tranax Mini-Bank 1500 manual 2005 and Triton 9100 manual, January 2004, both opened as PDF files (pictures g36-at-front, g36-at-anchor)",
+   "note": "Both show sloped control front, vault, topper and floor anchors."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (832 x 2183 x 914)",
+   "mm": [
+    832,
+    2183,
+    914
+   ],
+   "from": "mesh C13"
+  },
+  {
+   "what": "body height",
+   "mm": 1644,
+   "from": "mesh C13"
+  },
+  {
+   "what": "dark lower doors",
+   "mm": 614,
+   "from": "mesh C13"
+  },
+  {
+   "what": "topper (871 x 491 x 77)",
+   "mm": [
+    871,
+    491,
+    77
+   ],
+   "from": "mesh C13"
+  },
+  {
+   "what": "topper post (40 x 48)",
+   "mm": [
+    40,
+    48
+   ],
+   "from": "mesh C13"
+  },
+  {
+   "what": "screen (310 x 215)",
+   "mm": [
+    310,
+    215
+   ],
+   "from": "reckoned from the 128 pixel panel texture, estimate"
+  },
+  {
+   "what": "key pad (230 x 160)",
+   "mm": [
+    230,
+    160
+   ],
+   "from": "reckoned from the texture, estimate"
+  },
+  {
+   "what": "key",
+   "mm": 19,
+   "from": "estimate from g36-at-keys"
+  },
+  {
+   "what": "door gap",
+   "mm": 3,
+   "from": "estimate from g36-at-front"
+  }
+ ],
+ "views": {
+  "front": [
+   "g36-at-front",
+   "g36-at-panel"
+  ],
+  "back": [
+   "g36-at-vault"
+  ],
+  "side": [
+   "g36-at-front"
+  ],
+  "top": [
+   "g36-at-vault"
+  ],
+  "underside": [
+   "g36-at-anchor"
+  ]
+ },
+ "parts": [
+  {
+   "id": "cabinet",
+   "shape": "Cream sheet steel shell with the sloped sides of the mesh and folded edges radius 4.",
+   "size_mm": [
+    832,
+    1030,
+    914
+   ],
+   "joins": "bolted on the vault box",
+   "photos": [
+    "g36-at-front"
+   ],
+   "material": "Cream enclosure plastic",
+   "details": [
+    "seams at the corners",
+    "scuffs at 300 to 700",
+    "yellowed top"
+   ]
+  },
+  {
+   "id": "vault-doors",
+   "shape": "Dark brown lower steel doors front and rear, 3 gap, round lock dial and turn handle at the rear.",
+   "size_mm": [
+    780,
+    600,
+    30
+   ],
+   "joins": "two inner hinges each",
+   "photos": [
+    "g36-at-vault",
+    "g36-at-front"
+   ],
+   "material": "Dark brown vault enamel",
+   "details": [
+    "kick marks",
+    "rubbed edge"
+   ]
+  },
+  {
+   "id": "control-front",
+   "shape": "Sloped inset plate with a raised rim and a slim upright groove between screen side and slip side.",
+   "size_mm": [
+    740,
+    480,
+    20
+   ],
+   "joins": "hinged at the lower edge, lock at the side",
+   "photos": [
+    "g36-at-panel"
+   ],
+   "material": "Cream enclosure plastic",
+   "details": [
+    "grey hand dirt round keys",
+    "groove with dust"
+   ]
+  },
+  {
+   "id": "screen",
+   "shape": "Dark glass behind a sloped rim, green text lines, small wear in the middle.",
+   "size_mm": [
+    310,
+    215,
+    4
+   ],
+   "joins": "pressed from inside with seal",
+   "photos": [
+    "g36-at-panel"
+   ],
+   "material": "Dark display window",
+   "details": [
+    "finger ovals",
+    "weak burn-in of the word WELCOME"
+   ]
+  },
+  {
+   "id": "side-keys",
+   "shape": "Four rectangular metal keys right of the screen, each on the height of its text row.",
+   "size_mm": [
+    42,
+    18,
+    9
+   ],
+   "joins": "through the plate",
+   "photos": [
+    "g36-at-panel",
+    "g36-at-keys"
+   ],
+   "material": "Worn steel keys",
+   "details": [
+    "worn middle",
+    "dark rim"
+   ]
+  },
+  {
+   "id": "key-pad",
+   "shape": "Raised dark frame with twelve steel number keys and three coloured keys with raised dots on top.",
+   "size_mm": [
+    230,
+    160,
+    14
+   ],
+   "joins": "four hidden studs",
+   "photos": [
+    "g36-at-keys"
+   ],
+   "material": "Worn steel keys",
+   "details": [
+    "shiny 1, 2, 5 and 0",
+    "dirt between keys"
+   ]
+  },
+  {
+   "id": "slots",
+   "shape": "Slip slot with a paper tongue that hangs 60 out and card slot with a dark throat 40 deep and pale guide lines.",
+   "size_mm": [
+    190,
+    110,
+    40
+   ],
+   "joins": "own frames from inside",
+   "photos": [
+    "g36-at-panel"
+   ],
+   "material": "Black textured plastic",
+   "details": [
+    "scratches round the card slot",
+    "curled paper"
+   ]
+  },
+  {
+   "id": "cash-slot",
+   "shape": "Dark framed mouth with an inner flap below a small overhanging edge.",
+   "size_mm": [
+    260,
+    110,
+    60
+   ],
+   "joins": "screwed from inside",
+   "photos": [
+    "g36-at-front"
+   ],
+   "material": "Black textured plastic",
+   "details": [
+    "bright scratches at the flap"
+   ]
+  },
+  {
+   "id": "topper",
+   "shape": "Flat lit box with picture front, closed cream rear and thin green rim.",
+   "size_mm": [
+    871,
+    491,
+    77
+   ],
+   "joins": "two square posts through the roof",
+   "photos": [
+    "g36-at-front"
+   ],
+   "material": "Green Leaf picture sheet",
+   "details": [
+    "brighter middle",
+    "dust on top",
+    "screws at the sides"
+   ]
+  },
+  {
+   "id": "floor-fixing",
+   "shape": "Steel base with four anchor bolts inside, cable and data line through the floor hole.",
+   "size_mm": [
+    760,
+    12,
+    840
+   ],
+   "joins": "bolts in the stone floor",
+   "photos": [
+    "g36-at-anchor",
+    "g36-at-boltorder"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "dirt line where mop water stops",
+    "both cables joined"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "anchor",
+   "type": "anchor bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    24,
+    12,
+    90
+   ],
+   "count": 4,
+   "where": "inside of the base",
+   "photos": [
+    "g36-at-anchor"
+   ]
+  },
+  {
+   "id": "topper-screw",
+   "type": "machine screw",
+   "head": "oval",
+   "drive": "cross",
+   "finish": "dull zinc",
+   "size_mm": [
+    8,
+    3,
+    12
+   ],
+   "count": 6,
+   "where": "sides of the topper",
+   "photos": [
+    "g36-at-front"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "keys",
+   "travel": "2 in",
+   "gap_mm": "0.6"
+  },
+  {
+   "part": "cash flap",
+   "travel": "turns 60 degrees, closed in the game",
+   "gap_mm": "2"
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "screen",
+   "color": "green text",
+   "where": "WELCOME and three rows"
+  },
+  {
+   "part": "topper",
+   "color": "even white behind the print",
+   "where": "picture front"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "card slot",
+   "standard": "bank card slot 54 wide and 1.5 high in a 40 deep throat",
+   "depth_mm": 40
+  }
+ ],
+ "marks": [
+  {
+   "id": "topper",
+   "text": "GREEN LEAF BANK ATM",
+   "symbol": "green leaf",
+   "source": "logo green-leaf-bank-atm and game texture ATMlogo01_me",
+   "size_mm": [
+    840,
+    460,
+    0
+   ],
+   "place": "topper front",
+   "sits": "printed sheet",
+   "brand": "Green Leaf Bank ATM"
+  },
+  {
+   "id": "screen",
+   "text": "WELCOME; withdrawal; deposit; third row not readable, written balance",
+   "symbol": "small arrows at the right",
+   "source": "game texture ATMcontrols01_me; the first two rows are my reading of blurred pixels",
+   "size_mm": [
+    280,
+    190,
+    0
+   ],
+   "place": "screen",
+   "sits": "lit text",
+   "brand": "Green Leaf Bank ATM"
+  },
+  {
+   "id": "keys",
+   "text": "1 to 9, 0, red cancel, yellow clear, green enter",
+   "symbol": "raised dots on 5, cancel, clear and enter",
+   "source": "g36-at-keys",
+   "size_mm": [
+    12,
+    12,
+    0.6
+   ],
+   "place": "key tops",
+   "sits": "raised 0.6, never sunk",
+   "brand": "none"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Cream enclosure plastic",
+   "scan": [
+    "Plastic012B",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.51,
+    0.5,
+    0.44
+   ],
+   "roughness": [
+    0.42,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "yellowed upper faces",
+     "where": "top and front slope",
+     "how": "warmer and darker tone with soft border"
+    },
+    {
+     "what": "grey hand dirt",
+     "where": "round keys, edges and drawer",
+     "how": "brown-grey film 5 to 20 wide"
+    },
+    {
+     "what": "shiny rubbed places",
+     "where": "front edge and corners",
+     "how": "smoother patch"
+    },
+    {
+     "what": "fine scratches",
+     "where": "top and sides",
+     "how": "short pale lines"
+    }
+   ],
+   "uv": "Shared cream plastic at 10.24 px per cm, seams on the trim sheet"
+  },
+  {
+   "name": "Dark brown vault enamel",
+   "scan": [
+    "PaintedMetal010",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.1,
+    0.075,
+    0.06
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "kick marks",
+     "where": "lowest 250",
+     "how": "grey rubber lines"
+    },
+    {
+     "what": "mop line",
+     "where": "lowest 40",
+     "how": "pale dirty edge"
+    },
+    {
+     "what": "chips",
+     "where": "door edge",
+     "how": "bare steel"
+    }
+   ],
+   "uv": "Shared sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Dark display window",
+   "scan": [
+    "Plastic012B",
+    "Fingerprints002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "roughness": [
+    0.08,
+    0.3
+   ],
+   "wear": [
+    {
+     "what": "finger ovals",
+     "where": "right side",
+     "how": "greasy marks"
+    },
+    {
+     "what": "fine scratches",
+     "where": "middle",
+     "how": "thin lines"
+    },
+    {
+     "what": "dust",
+     "where": "lower rim",
+     "how": "grey line"
+    }
+   ],
+   "uv": "20 px per cm, sharp text sheet"
+  },
+  {
+   "name": "Worn steel keys",
+   "scan": [
+    "Metal009",
+    "Scratches003",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.55
+   ],
+   "roughness": [
+    0.25,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "polish",
+     "where": "often used keys",
+     "how": "bright soft oval"
+    },
+    {
+     "what": "dirt",
+     "where": "between keys",
+     "how": "brown-black line"
+    },
+    {
+     "what": "worn print",
+     "where": "number keys",
+     "how": "thin broken figures"
+    }
+   ],
+   "uv": "Keys on one sheet at 20 px per cm"
+  },
+  {
+   "name": "Green Leaf picture sheet",
+   "scan": [
+    "Paper001",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.08,
+    0.16,
+    0.08
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "fine scratches",
+     "where": "edges",
+     "how": "thin pale lines 5 to 40 long"
+    },
+    {
+     "what": "grey dirt",
+     "where": "round edges and buttons",
+     "how": "soft dark border 2 to 5 wide"
+    },
+    {
+     "what": "faded colour",
+     "where": "upper part near the lamp",
+     "how": "slightly paler"
+    }
+   ],
+   "uv": "Printed areas on one sheet redrawn from the game texture at 20 px per cm"
+  },
+  {
+   "name": "Black textured plastic",
+   "scan": [
+    "Plastic012B",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.06,
+    0.06,
+    0.062
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "shiny touch spots",
+     "where": "where fingers press or hold",
+     "how": "smoother patch with soft border"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper faces and grooves",
+     "how": "thin film, wiped clean where used"
+    },
+    {
+     "what": "pale scuffs",
+     "where": "outer edges",
+     "how": "matte grey lines 5 to 30 long"
+    }
+   ],
+   "uv": "Shared small parts sheet at 10.24 px per cm, islands with own offset"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Cream enclosure plastic",
+   "Dark brown vault enamel",
+   "Worn steel keys",
+   "Green Leaf picture sheet"
+  ],
+  "labels and print": [
+   "topper",
+   "key-pad",
+   "screen"
+  ],
+  "seams and panel gaps": [
+   "cabinet",
+   "vault-doors",
+   "control-front"
+  ],
+  "vents and grilles": [
+   "cabinet"
+  ],
+  "hinges and latches": [
+   "vault-doors",
+   "control-front"
+  ],
+  "feet and casters": [
+   "floor-fixing"
+  ],
+  "cables and strain relief": [
+   "floor-fixing"
+  ],
+  "welds": [
+   "vault-doors"
+  ],
+  "screens and lights": [
+   "screen",
+   "topper"
+  ],
+  "back": [
+   "vault-doors",
+   "topper"
+  ],
+  "underside": [
+   "floor-fixing"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5600,
+   "keeps": "single keys, slots with depth, vents, lock dial"
+  },
+  {
+   "triangles": 2200,
+   "keeps": "keys as one block per row, slots inset"
+  },
+  {
+   "triangles": 520,
+   "keeps": "cabinet, topper, posts, screen"
+  },
+  {
+   "triangles": 110,
+   "keeps": "cabinet with topper"
+  }
+ ],
+ "steps": [
+  "Set side outline, slope and topper from the mesh",
+  "Lay out the panel from the straight view of the texture",
+  "Build keys with raised dots, slip, card throat and cash flap",
+  "Build rear doors with lock dial, handle and air slots",
+  "Redraw topper and screen text with the same words",
+  "Fix it on the floor and bring cables up inside",
+  "Paint hand dirt, kick marks and mop line"
+ ],
+ "proof": [
+  "Front and corner beside the original",
+  "Panel straight beside the texture",
+  "Close view of keys at a flat angle",
+  "Close view of slots",
+  "Rear side",
+  "Topper and screen in a dark picture",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Third screen row?",
+   "chosen": "Written balance",
+   "why": "The pixels are not readable; balance is the usual third choice. It is marked as my own reading."
+  },
+  {
+   "question": "Rear side?",
+   "chosen": "Real door with lock dial and handle",
+   "why": "The original has only a dark plate there; the machine stands with a free side, so a real rear door is needed."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g36-at-front": {
+   "object": "green leaf atm",
+   "source": "https://attrition.org/misc/ee/atm_manuals/Triton%209100%20-%20manual(5.0).pdf (page 19)",
+   "license": "unstated, reference use only"
+  },
+  "g36-at-panel": {
+   "object": "green leaf atm",
+   "source": "https://attrition.org/misc/ee/atm_manuals/Triton%209100%20-%20manual(5.0).pdf (page 26)",
+   "license": "unstated, reference use only"
+  },
+  "g36-at-vault": {
+   "object": "green leaf atm",
+   "source": "https://attrition.org/misc/ee/atm_manuals/Triton%209100%20-%20manual(5.0).pdf (page 131)",
+   "license": "unstated, reference use only"
+  },
+  "g36-at-anchor": {
+   "object": "green leaf atm",
+   "source": "https://attrition.org/misc/ee/atm_manuals/Triton%209100%20-%20manual(5.0).pdf (page 134)",
+   "license": "unstated, reference use only"
+  },
+  "g36-at-keys": {
+   "object": "green leaf atm",
+   "source": "https://attrition.org/misc/ee/atm_manuals/Triton%209100%20-%20manual(5.0).pdf (page 28)",
+   "license": "unstated, reference use only"
+  },
+  "g36-at-boltorder": {
+   "object": "green leaf atm",
+   "source": "https://attrition.org/misc/ee/atm_manuals/Triton%209100%20-%20manual(5.0).pdf (page 135)",
+   "license": "unstated, reference use only"
+  }
+ }
+}

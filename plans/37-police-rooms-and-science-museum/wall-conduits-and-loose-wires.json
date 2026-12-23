@@ -1,0 +1,515 @@
+{
+ "object": "Pairs of thin steel conduit with a junction box, conduit runs on the floor and loose cable ends of an unfinished room",
+ "slug": "wall-conduits-and-loose-wires",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   202,
+   4585,
+   202
+  ],
+  "features": [
+   "two parallel thin grey pipes going up from the floor with a small bend at the bottom",
+   "one small steel box where both pipes pass, near the top",
+   "dark cap on each upper end",
+   "long level runs of the same pipe on the floor",
+   "loose bundles of blue, orange, green and black cable hanging from ceiling places",
+   "black cable heaps on the floor",
+   "game colors, 0 to 255 on screen: 737Jet_3: tint.py 100,96,92 (seen on the faces with its layers 62,61,59) | D40_Highcon_co: tint.py 34,35,38 (seen on the faces with its layers 33,33,36) | metalpanel02_me: seen on the faces 36,86,110 (bb-flatreflect1_s, tint.py leaves this tint out) | metalpanel02_me: seen on the faces 125,82,0 (bb-flatreflect1_s, tint.py leaves this tint out) | E09_marquise_ca: tint.py 96,118,92 (seen on the faces with its layers 92,113,87)"
+  ],
+  "places": [
+   "sr2_intmumisscimus, 16 object(s), world x, height, z in metres: object 80 -804.6, 62.0, -1608.5; object 84 -795.3, 61.6, -1620.3; object 85 -795.0, 61.6, -1621.3; object 86 -793.5, 61.6, -1628.3; object 87 -790.0, 61.6, -1623.3; object 88 -790.9, 61.6, -1619.3; object 89 -799.4, 61.6, -1621.3; object 90 -798.4, 61.6, -1625.2; object 91 -789.8, 61.6, -1624.3; object 92 -798.2, 61.6, -1626.2; object 93 -797.4, 61.6, -1630.2; object 94 -789.0, 61.6, -1628.2; object 95 -793.2, 61.6, -1629.3; object 47 -807.8, 59.3, -1622.1; the rest in list.md. All in the unfinished upper exhibit room; objects are called SM_wire in the list"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "thin wall steel conduit (EMT) with set screw fittings and stamped steel boxes, plus NM and THHN cable ends",
+  "why": "Wikipedia describes thin wall steel tubing with clamped fittings as usual in commercial buildings; pairs of pipes with a box and open cable ends are how a room under construction looks",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Electrical_conduit - thin wall tubing, coated steel, clamped fittings (read)",
+   "https://en.wikipedia.org/wiki/Junction_box (read)",
+   "plan power-boxes-and-conduit of this group; photos g16-pb-emt, g16-pb-run, g10-pb-conduits (seen)",
+   "original textures 737Jet_3, D40_Highcon_co, metalpanel02_me, E09_marquise_ca (seen)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://en.wikipedia.org/wiki/Electrical_conduit (read)",
+   "note": "thin wall conduit is far older than 2008"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Pair with box (202 x 4585 x 202)",
+   "mm": [
+    202,
+    4585,
+    202
+   ],
+   "from": "original object 80"
+  },
+  {
+   "what": "Short pair (182 x 3801 x 175)",
+   "mm": [
+    182,
+    3801,
+    175
+   ],
+   "from": "original object 84"
+  },
+  {
+   "what": "Box (150 x 230 x 170)",
+   "mm": [
+    150,
+    230,
+    170
+   ],
+   "from": "original piece list of object 80"
+  },
+  {
+   "what": "Pipe across",
+   "mm": 30,
+   "from": "original picture, estimated; 1 inch thin wall pipe"
+  },
+  {
+   "what": "Cable bundle length (1000 to 2700)",
+   "mm": [
+    1000,
+    2700
+   ],
+   "from": "original piece list of object 53"
+  },
+  {
+   "what": "Floor cables, area (3055 x 8926)",
+   "mm": [
+    3055,
+    8926
+   ],
+   "from": "original object 161"
+  }
+ ],
+ "views": {
+  "front": [
+   "g16-pb-emt",
+   "g10-pb-conduits"
+  ],
+  "back": [
+   "g16-pb-run"
+  ],
+  "side": [
+   "g16-pb-emt"
+  ],
+  "top": [
+   "g10-ca-bends"
+  ],
+  "underside": [
+   "g10-pb-bends"
+  ]
+ },
+ "parts": [
+  {
+   "id": "pipe-pairs",
+   "shape": "Two round pipes 30 across, 60 apart, offset bend at the foot into the floor and a plastic bushing on top",
+   "size_mm": [
+    30,
+    4585,
+    30
+   ],
+   "joins": "strap every 1500 to a stud or a strut piece",
+   "photos": [
+    "g16-pb-emt",
+    "g10-pb-conduits"
+   ],
+   "material": "Dull conduit steel",
+   "details": [
+    "bender marks",
+    "set screw couplings",
+    "straps",
+    "paint drips",
+    "bushing"
+   ]
+  },
+  {
+   "id": "junction-box",
+   "shape": "Stamped steel box with a cover on two screws, round knock-outs, lock nuts at the pipes",
+   "size_mm": [
+    150,
+    230,
+    170
+   ],
+   "joins": "connectors with lock nuts",
+   "photos": [
+    "g16-pb-box",
+    "g10-pb-inside"
+   ],
+   "material": "Dull conduit steel",
+   "details": [
+    "cover gap",
+    "open knock-out",
+    "marker writing",
+    "rust at screws"
+   ]
+  },
+  {
+   "id": "floor-runs",
+   "shape": "Long pipe runs on the floor with sweeping bends and couplings every 3000, following the original lines",
+   "size_mm": [
+    30,
+    30,
+    89940
+   ],
+   "joins": "straps nailed to the floor",
+   "photos": [
+    "g10-pb-bends",
+    "g16-pb-run"
+   ],
+   "material": "Dull conduit steel",
+   "details": [
+    "couplings",
+    "bends with even radius",
+    "footprints and dust"
+   ]
+  },
+  {
+   "id": "ceiling-wires",
+   "shape": "Loose bundles of three to five cables 8 to 14 across in blue, orange, green and black, each end cut and stripped by 12 with copper seen",
+   "size_mm": [
+    2700,
+    540,
+    1410
+   ],
+   "joins": "come out of an open box or pipe end",
+   "photos": [
+    "g10-pb-inside",
+    "g9-wall-boxes"
+   ],
+   "material": "Colored cable jackets",
+   "details": [
+    "stripped ends",
+    "tape flags with numbers",
+    "natural bends",
+    "cable tie"
+   ]
+  },
+  {
+   "id": "floor-heaps",
+   "shape": "Black cables in loose heaps on the floor, some with a yellow wire nut",
+   "size_mm": [
+    3055,
+    751,
+    8926
+   ],
+   "joins": "both ends go into pipe stubs or end stripped",
+   "photos": [
+    "g16-pb-run",
+    "g37-ps-strip"
+   ],
+   "material": "Black cable rubber",
+   "details": [
+    "loops lie on each other",
+    "dust",
+    "wire nuts",
+    "shoe print"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "strap-screw",
+   "type": "pan head screw",
+   "head": "pan",
+   "drive": "cross",
+   "finish": "zinc",
+   "size_mm": [
+    4,
+    20
+   ],
+   "count": 6,
+   "where": "pipe straps",
+   "photos": [
+    "g16-pb-emt"
+   ]
+  },
+  {
+   "id": "set-screw",
+   "type": "set screw of the coupling",
+   "head": "hex",
+   "drive": "hex and slot",
+   "finish": "zinc",
+   "size_mm": [
+    6,
+    8
+   ],
+   "count": 8,
+   "where": "couplings and connectors",
+   "photos": [
+    "g16-pb-emt"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dull conduit steel",
+   "scan": [
+    "Metal049B",
+    "Metal048C",
+    "Scratches002",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    100,
+    96,
+    92
+   ],
+   "roughness": [
+    0.22,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "rust haze",
+     "where": "ends and bends",
+     "how": "brown film"
+    },
+    {
+     "what": "dull film",
+     "where": "whole surface, less on ridges",
+     "how": "fine grey oxide with soft clouds"
+    },
+    {
+     "what": "fine scratches",
+     "where": "length direction and round fasteners",
+     "how": "hair lines 10 to 80 long"
+    },
+    {
+     "what": "finger marks",
+     "where": "within reach of visitors",
+     "how": "dark prints with dull edges"
+    },
+    {
+     "what": "dust",
+     "where": "upward faces",
+     "how": "grey film with a clean line at each joint"
+    }
+   ],
+   "uv": "brush direction runs with the length of the part, 1024 px per m; second UV set for dust and heat stains"
+  },
+  {
+   "name": "Colored cable jackets",
+   "scan": [
+    "Plastic012A",
+    "Plastic004",
+    "Fingerprints002",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    36,
+    86,
+    110
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "other colors",
+     "where": "bundles",
+     "how": "orange 125,82,0, green 92,113,87 and black 33,33,36 as in the game"
+    },
+    {
+     "what": "finger film",
+     "where": "buttons, edges and handles",
+     "how": "smooth dark film"
+    },
+    {
+     "what": "scratches",
+     "where": "corners",
+     "how": "white hair lines"
+    },
+    {
+     "what": "dust",
+     "where": "joints and slots",
+     "how": "grey line"
+    }
+   ],
+   "uv": "box mapping at 1024 px per m; second UV set for finger film"
+  },
+  {
+   "name": "Black cable rubber",
+   "scan": [
+    "Rubber001",
+    "Rubber004",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    33,
+    33,
+    36
+   ],
+   "roughness": [
+    0.7,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "flat spot",
+     "where": "where the wheel stood for years",
+     "how": "slightly pressed face with fine cracks"
+    },
+    {
+     "what": "grey bloom",
+     "where": "side wall",
+     "how": "pale powdery film"
+    },
+    {
+     "what": "side cracks",
+     "where": "near the rim",
+     "how": "hair lines 5 to 20 long"
+    }
+   ],
+   "uv": "tread as a strip round the tyre, side wall as a ring, 1024 px per m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dull conduit steel",
+   "Colored cable jackets",
+   "Black cable rubber"
+  ],
+  "labels and print": [
+   "junction-box"
+  ],
+  "seams and panel gaps": [
+   "pipe-pairs"
+  ],
+  "vents and grilles": {
+   "absent": "no openings for air on it"
+  },
+  "hinges and latches": {
+   "absent": "cover is held by screws only"
+  },
+  "feet and casters": {
+   "absent": "it has no feet of its own"
+  },
+  "cables and strain relief": [
+   "ceiling-wires",
+   "floor-heaps"
+  ],
+  "welds": {
+   "absent": "no weld is visible on it"
+  },
+  "screens and lights": {
+   "absent": "no lamp belongs to it"
+  },
+  "back": [
+   "junction-box"
+  ],
+  "underside": [
+   "pipe-pairs"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1100,
+   "keeps": "one pair: pipes 10 sided, couplings, box, straps; each wire bundle 500"
+  },
+  {
+   "triangles": 420,
+   "keeps": "pipes 6 sided, box plain; bundle 200"
+  },
+  {
+   "triangles": 120,
+   "keeps": "pipes 3 sided and box; bundle 60"
+  },
+  {
+   "triangles": 24,
+   "keeps": "two cards and a box"
+  }
+ ],
+ "steps": [
+  "Take pipe lines, bends and box places from the original meshes.",
+  "Build a modular set: pipe, bend, coupling, strap, connector, box.",
+  "Lay the floor runs along the original lines with round bends.",
+  "Draw cable bundles as curves with real sag and stripped ends.",
+  "Paint dull steel, plaster drips and dust.",
+  "Check that every end is in a box, a pipe or a visible stripped end."
+ ],
+ "proof": [
+  "Pairs stand at the original thirteen places.",
+  "Boxes show depth in the open knock-out.",
+  "Cables have no hard corners at 1 m.",
+  "Floor pipes lie on the floor without floating.",
+  "Colors of the loose cables equal the game."
+ ],
+ "reuse": [
+  "power-boxes-and-conduit of this group for box and fittings"
+ ],
+ "decisions": [
+  {
+   "question": "Name in the list",
+   "chosen": "SM_wire means conduit here",
+   "why": "size, straight run, box and bushings show pipes, not wires"
+  },
+  {
+   "question": "Live or dead",
+   "chosen": "dead cables",
+   "why": "an unfinished room has its circuits off, so no sparks"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g16-pb-emt": {
+   "object": "outdoor power box",
+   "source": "https://www.finehomebuilding.com/project-guides/wiring/crash-course-conduit",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-conduits": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Conduit_busduct.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-pb-run": {
+   "object": "outdoor power box",
+   "source": "https://finehomebuilding.com/?p=39066",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-bends": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:1114131404a_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-pb-box": {
+   "object": "outdoor power box",
+   "source": "https://finehomebuilding.com/?p=39066",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-inside": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Antarctica_electrical_panel,_wired.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g9-wall-boxes": {
+   "object": "main power door",
+   "source": "https://www.pakutaso.com/en/20230547130post-46120.html",
+   "license": "unstated, reference use only"
+  },
+  "g37-ps-strip": {
+   "object": "office",
+   "source": "https://commons.wikimedia.org/wiki/File:Surge_suppressor.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

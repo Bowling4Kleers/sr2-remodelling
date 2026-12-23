@@ -1,0 +1,517 @@
+{
+ "object": "Yellow curve chevron sign on a post (queue name: traffic signal)",
+ "slug": "traffic-signal",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   773,
+   1913,
+   66
+  ],
+  "features": [
+   "Upright yellow plate with rounded corners and one black chevron, no border line",
+   "Plate edge chipped down to grey metal",
+   "Plain cloudy grey back",
+   "Single hat shaped steel post full of round holes that runs up the middle of the back and ends just below the plate top",
+   "Post pale grey green and dirty"
+  ],
+  "places": [
+   "6 copies in sr2_chunk140_props, world position x, height, z in metres: object 60 at 1558.3, 24.7, -1015.5; object 61 at 1559.0, 24.7, -1010.5; object 62 at 1561.4, 24.7, -1005.7; object 63 at 1565.4, 24.7, -1002.6; object 110 at 1556.6, 18.3, -871.2; object 111 at 1549.2, 16.8, -866.0"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Chevron alignment sign W1-8 of the US traffic manual, 24 by 30 inch class, on a hot rolled U channel post",
+  "why": "Same single black chevron on plain yellow without border, same rounded corners. The hat shaped post with one row of holes is the U channel post in the original texture; the photos show post, bolts and splice.",
+  "sources": [
+   "https://mutcd.fhwa.dot.gov/HTM/2003/part2/fig2c-01_longdesc.htm (traffic manual of 2003, sign W1-8)",
+   "https://patents.google.com/patent/US4126403/en (US patent 4126403, Post construction, granted 1978-11-21)",
+   "https://patents.google.com/patent/US5957425/en (US patent 5957425, Safety sign post with breakaway connection, granted 1999-09-28)",
+   "https://www.safetysign.com/products/8411/chevron-alignment-sign",
+   "https://ia.iowadot.gov/erl/current/RS/content_eng/si175.pdf",
+   "Iowa DOT special provision SP-231055, posts and bolts for chevron signs"
+  ],
+  "period": {
+   "introduced": "by 2003",
+   "source": "https://mutcd.fhwa.dot.gov/HTM/2003/part2/fig2c-01_longdesc.htm (Manual on Uniform Traffic Control Devices, 2003 edition, figure 2C-1)",
+   "note": "The 2003 edition shows W1-8 as one big chevron on an upright plate. The sign is older, but its first edition was not found."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "sign plate",
+   "mm": [
+    773,
+    925,
+    18
+   ],
+   "from": "measured on the original mesh, object 60, lower edge at 988"
+  },
+  {
+   "what": "post",
+   "mm": [
+    95,
+    1774,
+    48
+   ],
+   "from": "measured on the original mesh, object 60"
+  },
+  {
+   "what": "whole sign",
+   "mm": [
+    773,
+    1913,
+    66
+   ],
+   "from": "measured on the original mesh, object 60"
+  },
+  {
+   "what": "real plate",
+   "mm": [
+    610,
+    762,
+    3
+   ],
+   "from": "24 by 30 inch size of the W1-8 sign class; the SR2 plate is 1.27 times as wide"
+  },
+  {
+   "what": "plate edge",
+   "mm": 4,
+   "from": "real aluminium sheet is thin; the 18 of the original is kept as the gap to the post plus sheet"
+  },
+  {
+   "what": "corner radius",
+   "mm": 58,
+   "from": "read from the original front view, 5 of 84 px, against photo g14-sign-face"
+  },
+  {
+   "what": "hole pitch in the post",
+   "mm": 25,
+   "from": "one inch pitch of the photographed channel post"
+  },
+  {
+   "what": "bolt",
+   "mm": [
+    8,
+    64
+   ],
+   "from": "5/16 by 2 1/2 inch zinc plated bolts in the Iowa provision"
+  }
+ ],
+ "views": {
+  "front": [
+   "g14-sign-face"
+  ],
+  "back": [
+   "g14-sign-pat99"
+  ],
+  "side": [
+   "g14-sign-post",
+   "g14-sign-kit",
+   "g14-sign-pat78"
+  ],
+  "top": [
+   "g14-sign-post"
+  ],
+  "underside": [
+   "g14-sign-pat78"
+  ]
+ },
+ "parts": [
+  {
+   "id": "plate",
+   "shape": "Aluminium sheet 4 thick with 58 corner radius, one corner bent back by 25, a shallow dent with ring crease left of the middle, burr on the edge",
+   "size_mm": [
+    773,
+    925,
+    29
+   ],
+   "joins": "Held on the post by two bolts, stands 14 in front of the post face through two spacers",
+   "photos": [
+    "g14-sign-face"
+   ],
+   "material": "faded yellow sheeting",
+   "details": [
+    "bent corner",
+    "dent",
+    "chipped rim showing grey metal"
+   ]
+  },
+  {
+   "id": "chevron-print",
+   "shape": "Black chevron band 0.1 thick over the yellow film, arms 230 wide, cracks follow the dent",
+   "size_mm": [
+    470,
+    810,
+    1
+   ],
+   "joins": "Printed film on the plate front",
+   "photos": [
+    "g14-sign-face"
+   ],
+   "material": "faded yellow sheeting",
+   "details": [
+    "arm width 230",
+    "small gravel chips",
+    "crackle"
+   ]
+  },
+  {
+   "id": "plate-back",
+   "shape": "Bare sheet rear with cloudy oxidation, a paper inspection sticker and dull roller lines",
+   "size_mm": [
+    773,
+    925,
+    1
+   ],
+   "joins": "Rear face of the plate",
+   "photos": [
+    "g14-sign-post",
+    "g14-sign-pat99"
+   ],
+   "material": "dull zinc metal",
+   "details": [
+    "cloud stains",
+    "scraped line where the post rubs"
+   ]
+  },
+  {
+   "id": "post",
+   "shape": "Hot rolled hat channel, 95 wide over both flanges and 48 deep, wall 4, flanges folded outward, one row of 10 holes on a 25 pitch through the middle web, real open holes in the first level; leans 1.5 degrees and is twisted 2 degrees",
+   "size_mm": [
+    95,
+    1774,
+    48
+   ],
+   "joins": "Drives into the ground, carries the plate",
+   "photos": [
+    "g14-sign-post",
+    "g14-sign-kit",
+    "g14-sign-pat99"
+   ],
+   "material": "dull zinc metal",
+   "details": [
+    "open holes",
+    "flared flanges",
+    "hammered top edge"
+   ],
+   "period": {
+    "introduced": "by 1978",
+    "source": "https://patents.google.com/patent/US4126403/en (US patent 4126403, Post construction, granted 1978-11-21); https://patents.google.com/patent/US5957425/en (US patent 5957425, Safety sign post with breakaway connection, granted 1999-09-28)",
+    "note": "Hat shaped channel post with a row of holes, bolted splice and ground piece."
+   }
+  },
+  {
+   "id": "bolts",
+   "shape": "Two hex bolts with fender washers on the front and spacer, washer and nut behind the post",
+   "size_mm": [
+    32,
+    75,
+    32
+   ],
+   "joins": "Through plate and post web at 1180 and 1740",
+   "photos": [
+    "g14-sign-kit",
+    "g14-sign-post",
+    "g14-sign-pat99"
+   ],
+   "material": "dull zinc metal",
+   "details": [
+    "spacer 14 long",
+    "nut with bolt end 9 free",
+    "rust drip under the washer"
+   ],
+   "period": {
+    "introduced": "by 1978",
+    "source": "https://patents.google.com/patent/US4126403/en (US patent 4126403, Post construction, granted 1978-11-21); https://patents.google.com/patent/US5957425/en (US patent 5957425, Safety sign post with breakaway connection, granted 1999-09-28)",
+    "note": "Hat shaped channel post with a row of holes, bolted splice and ground piece."
+   }
+  },
+  {
+   "id": "ground-end",
+   "shape": "Pointed post end with a collar of pushed up dirt and rust, plus a splice stub with two bolts on one of the copies",
+   "size_mm": [
+    120,
+    220,
+    90
+   ],
+   "joins": "Below the visible foot",
+   "photos": [
+    "g14-sign-kit",
+    "g14-sign-post",
+    "g14-sign-pat78"
+   ],
+   "material": "dull zinc metal",
+   "details": [
+    "cut point",
+    "splice stub",
+    "dirt collar"
+   ],
+   "period": {
+    "introduced": "by 1978",
+    "source": "https://patents.google.com/patent/US4126403/en (US patent 4126403, Post construction, granted 1978-11-21); https://patents.google.com/patent/US5957425/en (US patent 5957425, Safety sign post with breakaway connection, granted 1999-09-28)",
+    "note": "Hat shaped channel post with a row of holes, bolted splice and ground piece."
+   }
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "sign-bolts",
+   "type": "hex bolt with washer, spacer and nut",
+   "head": "hex 13, washer 32",
+   "drive": "wrench",
+   "finish": "zinc plated, stained by rust",
+   "size_mm": [
+    8,
+    64
+   ],
+   "count": 2,
+   "where": "through plate and post at 1180 and 1740",
+   "photos": [
+    "g14-sign-kit",
+    "g14-sign-post"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "chevron",
+   "text": "one black chevron, no words",
+   "symbol": "W1-8 chevron of the US traffic manual",
+   "source": "original texture and photo g14-sign-face",
+   "size_mm": "470 x 810",
+   "place": "plate front",
+   "sits": "printed flat, 0.1",
+   "brand": "public road sign",
+   "brand_file": "none",
+   "brand_texture": "sign sheet texture of the original, tile with the black arrow"
+  },
+  {
+   "id": "back-stamp",
+   "text": "ULTOR 04",
+   "symbol": "plain stencil letters",
+   "source": "library.py brand road gives no game mark for a sign maker, so the rule leads to ULTOR",
+   "size_mm": "letter height 14",
+   "place": "lower left of the plate back",
+   "sits": "printed flat, half worn",
+   "brand": "ULTOR",
+   "brand_file": "none, plain text",
+   "brand_texture": "none"
+  }
+ ],
+ "materials": [
+  {
+   "name": "faded yellow sheeting",
+   "scan": [
+    "PaintedMetal009",
+    "SurfaceImperfections006",
+    "Scratches001"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    214,
+    166,
+    58
+   ],
+   "roughness": [
+    0.4,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "sun fade",
+     "where": "upper half and left side",
+     "how": "toward 226,192,110, 25 percent"
+    },
+    {
+     "what": "chips to grey metal",
+     "where": "rim and bent corner",
+     "how": "10 to 40 long, 112,114,116, with dark edge"
+    },
+    {
+     "what": "rust water and dirt runs",
+     "where": "under both bolts",
+     "how": "brown lines 3 to 8 wide, 200 long"
+    },
+    {
+     "what": "gravel hits",
+     "where": "lower half",
+     "how": "round chips 2 to 5"
+    }
+   ],
+   "uv": "Front face alone at .7 px per mm; black band belongs to the same picture"
+  },
+  {
+   "name": "dull zinc metal",
+   "scan": [
+    "Metal047A",
+    "Metal049A",
+    "Rust005",
+    "Smear001"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    140,
+    142,
+    134
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "white zinc bloom",
+     "where": "plate back and post web",
+     "how": "clouds 60 to 250, 168,170,166"
+    },
+    {
+     "what": "green grey algae",
+     "where": "shaded side of the post",
+     "how": "92,104,80 at 35 percent, as the pale green post of the original"
+    },
+    {
+     "what": "rust",
+     "where": "hole edges, nuts and ground line",
+     "how": "104,62,38, 4 to 20 wide"
+    }
+   ],
+   "uv": "Post as an unrolled strip along v; back face at .4 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "faded yellow sheeting",
+   "dull zinc metal"
+  ],
+  "labels and print": [
+   "chevron-print",
+   "plate-back"
+  ],
+  "seams and panel gaps": [
+   "plate"
+  ],
+  "vents and grilles": [
+   "post"
+  ],
+  "hinges and latches": {
+   "absent": "rigid sign"
+  },
+  "feet and casters": [
+   "ground-end"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "bolted parts only"
+  },
+  "screens and lights": {
+   "absent": "not lit, only the sheeting shines back when a lamp hits it"
+  },
+  "back": [
+   "plate-back",
+   "post",
+   "bolts"
+  ],
+  "underside": [
+   "ground-end"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 980,
+   "keeps": "open post holes, bolts, spacers, bent corner and dent"
+  },
+  {
+   "triangles": 320,
+   "keeps": "post as hat section with hole picture, bolt heads"
+  },
+  {
+   "triangles": 110,
+   "keeps": "post as three faces, plate with rounded corners"
+  },
+  {
+   "triangles": 20,
+   "keeps": "plate and post strip"
+  }
+ ],
+ "steps": [
+  "Load objects 60 to 63, 110 and 111 and keep the arrow pointing left seen from the front",
+  "Cut the plate with round corners, add dent and bent corner",
+  "Extrude the hat section, punch the 25 pitch holes, lean and twist it",
+  "Set bolts, spacers, washers and nuts; check the 14 gap behind the plate",
+  "Add the pointed ground end and dirt collar",
+  "Unwrap, then paint the yellow and black film with chips and runs",
+  "Paint the back with zinc bloom and the small stamp",
+  "Make the simpler versions with the holes as a cut-out picture"
+ ],
+ "proof": [
+  "Front beside g14-sign-face and original py",
+  "Back beside original ny",
+  "Post and bolts beside g14-sign-post",
+  "Side view that shows the gap",
+  "Night test: sheeting shines back softly",
+  "Four levels in clay"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Is this a traffic signal?",
+   "chosen": "No, it is a chevron curve sign",
+   "why": "The queue name says traffic signal, but all six objects are the yellow chevron plate on a post"
+  },
+  {
+   "question": "Thickness 18 of the original?",
+   "chosen": "Thin sheet with a real gap to the post",
+   "why": "An 18 thick plate would look like a board; the outer depth stays the same through spacers"
+  },
+  {
+   "question": "Which side do the arrows point to?",
+   "chosen": "To the left seen from the front, on all six",
+   "why": "The texture coordinates of the six objects are the same; only their turn in the world differs, so one model serves all"
+  },
+  {
+   "question": "Which year on the back stamp?",
+   "chosen": "04 instead of 08",
+   "why": "Everything must be older than 2008; the chevron sign stands in the traffic manual of 2003, so a plate made in 2004 fits."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g14-sign-face": {
+   "object": "traffic signal",
+   "source": "https://www.safetysign.com/products/8411/chevron-alignment-sign",
+   "license": "unstated, reference use only"
+  },
+  "g14-sign-pat99": {
+   "object": "traffic signal",
+   "source": "https://patentimages.storage.googleapis.com/pdfs/US5957425.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g14-sign-post": {
+   "object": "traffic signal",
+   "source": "https://www.safetysign.com/products/8411/chevron-alignment-sign",
+   "license": "unstated, reference use only"
+  },
+  "g14-sign-kit": {
+   "object": "traffic signal",
+   "source": "https://www.safetysign.com/products/8411/chevron-alignment-sign",
+   "license": "unstated, reference use only"
+  },
+  "g14-sign-pat78": {
+   "object": "traffic signal",
+   "source": "https://patentimages.storage.googleapis.com/pdfs/US4126403.pdf",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,707 @@
+{
+ "object": "Coffee table",
+ "slug": "coffee-table",
+ "file": "PrisonNext/Review/game/LOD0/10046.glb",
+ "original": {
+  "size_mm": [
+   1321,
+   1309,
+   498
+  ],
+  "features": [
+   "large square top of red-brown wood with dark figure",
+   "thick gold band all around, with a broad bead at the top and bottom, two narrow beads between them and two dark grooves",
+   "wood apron set 20 mm in below the band",
+   "four short square legs tapering on all sides",
+   "flat wood underside"
+  ],
+  "places": [
+   "prison interior, sr2_intsrmisprison02, at 1653.1, 36.8, -1092.2, in front of the sofa"
+  ]
+ },
+ "current": {
+  "faults": [
+   "wood is orange and too light",
+   "the band is three equal beige beads with no metal look and no grooves of different width",
+   "joints, screws, corner mitres and wear are missing",
+   "underside is an empty box"
+  ],
+  "keep": [
+   "overall size",
+   "square tapered legs flush in the corners",
+   "band wider than the apron"
+  ]
+ },
+ "counterpart": {
+  "variant": "Mid-century square mahogany-finish coffee table with reeded brass edge band, 52 in class",
+  "why": "No maker sells exactly this table. The brass edge with mitres and slotted screws comes from a mid-century square table; the square veneered top and the plain tapered legs come from two other square tables of the same time. The size follows the game.",
+  "sources": [
+   "https://chairish.com/product/2286812/square-mid-century-modern-coffee-table",
+   "https://chairish.com/product/20739851/square-mid-century-modern-coffee-table",
+   "https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/mid-century-modern-sherry-coffee-table-by-widdcomb/id-f_44413852/"
+  ],
+  "period": {
+   "introduced": "before 1970",
+   "source": "https://chairish.com/product/2286812/square-mid-century-modern-coffee-table",
+   "note": "All three dealers date their tables only as mid 20th century: the square table with brass edge, the square walnut table and the Widdicomb table. No maker papers and no exact year were found."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "overall width and depth of the band",
+   "mm": [
+    1322,
+    1308
+   ],
+   "from": "original mesh 10046"
+  },
+  {
+   "what": "overall height",
+   "mm": 498,
+   "from": "original mesh 10046"
+  },
+  {
+   "what": "apron box width and depth",
+   "mm": [
+    1279,
+    1268
+   ],
+   "from": "original mesh 10046"
+  },
+  {
+   "what": "band height",
+   "mm": 106,
+   "from": "original mesh 10046, z 191 to 297"
+  },
+  {
+   "what": "apron height below the band",
+   "mm": 100,
+   "from": "original mesh 10046, z 91 to 191"
+  },
+  {
+   "what": "leg at the apron",
+   "mm": 72,
+   "from": "original mesh 10046"
+  },
+  {
+   "what": "leg at the floor",
+   "mm": 50,
+   "from": "original mesh 10046"
+  },
+  {
+   "what": "leg length below the apron",
+   "mm": 292,
+   "from": "original mesh 10046"
+  },
+  {
+   "what": "band overhang past the apron",
+   "mm": 20,
+   "from": "original mesh 10046"
+  },
+  {
+   "what": "top bead, bottom bead",
+   "mm": [
+    24,
+    24
+   ],
+   "from": "original texture GoldTrim_me, the band is 106 mm high and covers 17.8 rows of the 32 row texture, so 5.9 mm per row"
+  },
+  {
+   "what": "upper groove, lower groove",
+   "mm": [
+    17,
+    15
+   ],
+   "from": "original texture GoldTrim_me, the band is 106 mm high and covers 17.8 rows of the 32 row texture, so 5.9 mm per row"
+  },
+  {
+   "what": "two middle beads with a thin line between",
+   "mm": [
+    11,
+    14
+   ],
+   "from": "original texture GoldTrim_me, the band is 106 mm high and covers 17.8 rows of the 32 row texture, so 5.9 mm per row"
+  },
+  {
+   "what": "screw head",
+   "mm": 8,
+   "from": "measured on g5-coffee-trim-screw against the trim, estimate"
+  }
+ ],
+ "views": {
+  "front": [
+   "g5-coffee-sq-front",
+   "g5-coffee-sq-whole"
+  ],
+  "back": [
+   "g5-coffee-widdicomb",
+   "g5-coffee-sq-foot"
+  ],
+  "side": [
+   "g5-coffee-sq-whole",
+   "g5-coffee-trim-side"
+  ],
+  "top": [
+   "g5-coffee-sq-top",
+   "g5-coffee-sq-wear",
+   "g5-coffee-trim-corner"
+  ],
+  "underside": {
+   "none": "No photo shows the bottom of a square table like this one. The listings looked through show only the outside.",
+   "tried": [
+    "WebSearch: large square coffee table mahogany veneer reeded brass gold edge band tapered legs vintage 52 inch square underside corner blocks",
+    "WebSearch on chairish.com: vintage square coffee table mahogany brass banded edge tapered legs underside photo",
+    "WebSearch: underside of coffee table wooden corner block hanger bolt wing nut leg apron photo how table legs attach",
+    "WebSearch on chairish.com and 1stdibs.com: mid century square coffee table turned upside down underside unfinished wood corner blocks screws listing photo label",
+    "looked through every picture of five square coffee table listings on chairish.com"
+   ],
+   "instead": "Build the usual shop construction: raw plywood panel, four glued corner blocks 90 x 90 x 40 mm set at 45 degrees with two wood screws each, one center rail 60 x 20 mm, 3 mm plastic glides under the legs. The original shows a flat wood bottom, so the panel sits only 30 mm up inside the apron."
+  }
+ },
+ "parts": [
+  {
+   "id": "top-panel",
+   "shape": "Flat veneered board. Its face lies 1 mm below the top of the brass bead, its four edges are hidden behind the band. The veneer is two book-matched sheets with one straight joint through the middle.",
+   "size_mm": [
+    1306,
+    1292,
+    22
+   ],
+   "joins": "Rests on the apron box and is held all around by the band",
+   "photos": [
+    "g5-coffee-sq-top",
+    "g5-coffee-sq-wear",
+    "g5-coffee-trim-corner"
+   ],
+   "material": "Mahogany",
+   "details": [
+    "center veneer joint 0.2 mm wide",
+    "face warped 0.8 mm across the middle",
+    "two ring dents 0.1 mm deep"
+   ]
+  },
+  {
+   "id": "band-sides",
+   "shape": "Four brass strips 1.5 mm thick, rolled into one profile from the top: broad round bead 24 mm, square groove 17 mm wide and 5 mm deep, narrow bead 11 mm, thin line, narrow bead 14 mm, groove 15 mm wide and 5 mm deep, broad bead 24 mm. The top bead turns 9 mm over the wood.",
+   "size_mm": [
+    1322,
+    8,
+    106
+   ],
+   "joins": "Mitred at 45 degrees at each corner and screwed to the board edge through the grooves",
+   "photos": [
+    "g5-coffee-trim-screw",
+    "g5-coffee-trim-side",
+    "g5-coffee-trim-corner"
+   ],
+   "material": "Brass",
+   "details": [
+    "mitre gap 0.3 to 0.8 mm, widest at the front right corner",
+    "lower lip dented 1.2 mm at two places",
+    "corner tip filed round 1 mm"
+   ]
+  },
+  {
+   "id": "apron",
+   "shape": "Four boards forming a square frame directly under the band, set back 20 mm. The grain runs along each board, lower edge rounded 1.5 mm.",
+   "size_mm": [
+    1279,
+    20,
+    100
+   ],
+   "joins": "Butts against the leg faces with a fine 0.2 mm joint line; top edge is glued to the board",
+   "photos": [
+    "g5-coffee-widdicomb",
+    "g5-coffee-sq-foot",
+    "g5-coffee-sq-front",
+    "g5-coffee-sq-whole"
+   ],
+   "material": "Mahogany",
+   "details": [
+    "joint line at both ends of each board",
+    "lower edge rounded and nicked"
+   ]
+  },
+  {
+   "id": "legs",
+   "shape": "Four solid square legs. Each is 72 mm square at the apron and tapers evenly on all four sides to 50 mm at the floor. The upper 100 mm stays square and fills the apron corner. Long edges rounded 2 mm.",
+   "size_mm": [
+    72,
+    72,
+    392
+   ],
+   "joins": "Glued into the apron corners and held by the inner corner blocks",
+   "photos": [
+    "g5-coffee-widdicomb",
+    "g5-coffee-sq-foot"
+   ],
+   "material": "Mahogany",
+   "details": [
+    "outer faces flush with the apron",
+    "lower 60 mm scuffed",
+    "one foot corner chipped 9 mm to raw wood"
+   ]
+  },
+  {
+   "id": "bottom-panel",
+   "shape": "Thin plywood sheet that closes the box from below, set 30 mm up inside the apron, with rough unvarnished face and sawn edges.",
+   "size_mm": [
+    1239,
+    1228,
+    6
+   ],
+   "joins": "Stapled to a 15 mm ledge strip on the inside of the apron",
+   "photos": [
+    "g5-coffee-widdicomb",
+    "g5-coffee-sq-foot"
+   ],
+   "material": "RawPly",
+   "details": [
+    "staples every 120 mm",
+    "stencil-free grey raw face",
+    "one knot patch 40 mm long"
+   ]
+  },
+  {
+   "id": "corner-blocks",
+   "shape": "Four triangular softwood blocks, sawn faces, 40 mm thick, set across each inside corner below the bottom panel.",
+   "size_mm": [
+    90,
+    90,
+    40
+   ],
+   "joins": "Glued against apron and leg, two screws each",
+   "photos": [
+    "g5-coffee-widdicomb",
+    "g5-coffee-sq-foot"
+   ],
+   "material": "RawPly",
+   "details": [
+    "dried glue bead 3 mm wide along both sides",
+    "saw marks"
+   ]
+  },
+  {
+   "id": "center-rail",
+   "shape": "Straight softwood rail from one apron to the opposite one, below the bottom panel, to stop the large top from sagging.",
+   "size_mm": [
+    1239,
+    20,
+    60
+   ],
+   "joins": "Screwed to the apron through a cleat at both ends",
+   "photos": [
+    "g5-coffee-widdicomb",
+    "g5-coffee-sq-foot"
+   ],
+   "material": "RawPly",
+   "details": [
+    "sawn edges with 1 mm splinters",
+    "pencil line at the middle"
+   ]
+  },
+  {
+   "id": "glides",
+   "shape": "Round brown plastic buttons with a center nail, one below each leg, 1 mm taller than the scraped leg end.",
+   "size_mm": [
+    20,
+    20,
+    4
+   ],
+   "joins": "Nailed to the end grain of each leg",
+   "photos": [
+    "g5-coffee-widdicomb",
+    "g5-coffee-sq-foot"
+   ],
+   "material": "GlidePlastic",
+   "details": [
+    "rounded lower rim",
+    "one worn flat on its outer half"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "band-screws",
+   "type": "wood screw",
+   "head": "oval countersunk",
+   "drive": "single slot",
+   "finish": "brass, tarnished in the slot",
+   "size_mm": [
+    8,
+    8,
+    4
+   ],
+   "count": 32,
+   "where": "eight per side in the two dark grooves, alternating, first one 45 mm from each corner; slots at different angles, one screw missing at the back",
+   "photos": [
+    "g5-coffee-trim-screw",
+    "g5-coffee-trim-side"
+   ]
+  },
+  {
+   "id": "block-screws",
+   "type": "wood screw",
+   "head": "flat countersunk",
+   "drive": "single slot",
+   "finish": "dull steel",
+   "size_mm": [
+    8,
+    8,
+    4
+   ],
+   "count": 8,
+   "where": "two in each corner block",
+   "photos": [
+    "g5-coffee-trim-screw"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "maker-label",
+   "text": "ULTOR FURNITURE / 10046",
+   "source": "the product carries ULTOR as the brief asks; layout drawn as a plain two-line shop label, the number is the game object number",
+   "size_mm": [
+    70,
+    32
+   ],
+   "place": "on the bottom panel, 150 mm from the back edge, turned 3 degrees",
+   "sits": "flat yellowed paper label 0.1 mm thick, one corner lifted"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Mahogany",
+   "scan": [
+    "Planks021",
+    "wood_table_worn",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    142,
+    72,
+    40
+   ],
+   "roughness": [
+    0.28,
+    0.62
+   ],
+   "uv": "Top: one island at 5 px per mm. Apron and legs: strips with the grain lengthwise, same density. Grain figure follows the dark waves of the original texture.",
+   "wear": [
+    {
+     "what": "worn lacquer",
+     "where": "front half of the top and the front apron edge",
+     "how": "roughness up to 0.62 in patches 80 to 200 mm wide"
+    },
+    {
+     "what": "pale water rings",
+     "where": "two on the top, 80 mm across, near the sofa side",
+     "how": "thin light broken circles, partly overlapping"
+    },
+    {
+     "what": "chips to raw wood",
+     "where": "one foot corner and three spots along the apron edge",
+     "how": "geometry nicks up to 9 mm with light reddish wood"
+    },
+    {
+     "what": "scratches along the grain",
+     "where": "top, near the center",
+     "how": "fine light lines 20 to 120 mm long"
+    },
+    {
+     "what": "dirt",
+     "where": "joint lines and under the band",
+     "how": "brown darkening 2 to 4 mm wide"
+    }
+   ]
+  },
+  {
+   "name": "Brass",
+   "scan": [
+    "Metal048C",
+    "Scratches003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    196,
+    164,
+    88
+   ],
+   "roughness": [
+    0.24,
+    0.6
+   ],
+   "uv": "Each side one long strip at 8 px per mm, brushing lengthwise, mitred ends separate.",
+   "wear": [
+    {
+     "what": "brown tarnish",
+     "where": "both grooves and around screw heads",
+     "how": "dark warm brown, full strength in the groove floor"
+    },
+    {
+     "what": "rubbed bright metal",
+     "where": "crown of the top bead, strongest in the middle of each side",
+     "how": "roughness down to 0.24 and lighter color"
+    },
+    {
+     "what": "speckled spots",
+     "where": "top bead near the corners",
+     "how": "dark dots 0.3 to 1.5 mm, as in g5-coffee-trim-worn"
+    },
+    {
+     "what": "dents and long scratches",
+     "where": "lower bead at shoe height",
+     "how": "two dents 1.2 mm deep, scratches along the strip"
+    }
+   ]
+  },
+  {
+   "name": "RawPly",
+   "scan": [
+    "wood_floor_worn",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    165,
+    137,
+    101
+   ],
+   "roughness": [
+    0.75,
+    0.92
+   ],
+   "uv": "Planar layout at 2 px per mm, seen only from below.",
+   "wear": [
+    {
+     "what": "dust",
+     "where": "all upward ledges and block tops",
+     "how": "grey soft layer"
+    },
+    {
+     "what": "glue stains",
+     "where": "along the corner blocks",
+     "how": "amber glossy streaks 3 mm wide"
+    },
+    {
+     "what": "dark water stain",
+     "where": "near one leg",
+     "how": "brown edged patch 160 mm wide"
+    }
+   ]
+  },
+  {
+   "name": "GlidePlastic",
+   "scan": [
+    "Plastic004",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    70,
+    52,
+    40
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "uv": "One small shared island at 8 px per mm for all four.",
+   "wear": [
+    {
+     "what": "worn flat",
+     "where": "outer half of each glide",
+     "how": "smoother grey area"
+    },
+    {
+     "what": "floor dirt",
+     "where": "rim",
+     "how": "dark grey ring"
+    },
+    {
+     "what": "scratches",
+     "where": "underside",
+     "how": "lines in the sliding direction"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Mahogany",
+   "Brass"
+  ],
+  "labels and print": [
+   "bottom-panel"
+  ],
+  "seams and panel gaps": [
+   "band-sides",
+   "apron",
+   "top-panel"
+  ],
+  "vents and grilles": {
+   "absent": "solid wood table without openings"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": [
+   "glides",
+   "legs"
+  ],
+  "cables and strain relief": {
+   "absent": "nothing electrical"
+  },
+  "welds": {
+   "absent": "glued and screwed wood, brass strips only mitred"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "apron",
+   "band-sides"
+  ],
+  "underside": [
+   "bottom-panel",
+   "corner-blocks",
+   "center-rail"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 9000,
+   "keeps": "full band profile, screws, blocks, chips"
+  },
+  {
+   "triangles": 3200,
+   "keeps": "band profile with fewer rounds, screws in the normal map, blocks kept"
+  },
+  {
+   "triangles": 900,
+   "keeps": "band as four steps, plain legs, no inner parts"
+  },
+  {
+   "triangles": 188,
+   "keeps": "box top with band step and four tapered legs"
+  }
+ ],
+ "steps": [
+  "Set the measured boxes: band 1322 x 1308 x 106 at the top, apron 1279 x 1268 x 100 below it, four legs from 72 to 50 mm.",
+  "Draw the band profile from the listed bead and groove heights, sweep it along the four sides and mitre the corners with the uneven gaps.",
+  "Add the two-sheet veneer top 1 mm below the bead and the apron boards with visible joint lines at the legs.",
+  "Place 32 slotted band screws at uneven angles in the grooves, leave one empty hole at the back.",
+  "Build the underside: ply panel with staples, center rail, four corner blocks, glides, label.",
+  "Cut the chips, dents and rounded edges, then lay out the grain so it runs along every board.",
+  "Bake wood, brass and raw wood with the listed wear, make four distance levels, import again and render the proof pictures."
+ ],
+ "proof": [
+  "front three-quarter view beside the original: same proportions and dark red-brown wood",
+  "straight side view: broad, narrow, narrow, broad beads with two dark grooves at the original heights",
+  "band corner close-up beside g5-coffee-trim-worn: mitre, tarnish, slotted screw",
+  "top at a low angle: rings, worn lacquer, slight warp",
+  "underside: ply, blocks, rail, label and glides",
+  "leg and apron joint close-up beside g5-coffee-leg-corner"
+ ],
+ "reuse": [
+  "band-screws: plain slotted oval brass wood screw, also good for other wood furniture"
+ ],
+ "decisions": [
+  {
+   "question": "Is the gold band metal or painted wood?",
+   "chosen": "Real brass strip with a reeded profile",
+   "why": "The original colors it like metal and gives it a highlight map, and a real table with a brass edge was found with matching corner joints."
+  },
+  {
+   "question": "Where did a photo of this exact reeded profile come from?",
+   "chosen": "Profile taken from the original texture, metal and joints from the photos",
+   "why": "No photo shows this bead order. The texture gives all heights, so only the look of the brass had to come from a real piece."
+  },
+  {
+   "question": "Color between the bright current model and the dark walnut photo?",
+   "chosen": "Red-brown 128, 64, 37",
+   "why": "It is the original texture average made slightly less red, between the original and the real photos."
+  },
+  {
+   "question": "Which tables show the wood and legs?",
+   "chosen": "Two mid-century square tables, walnut and Widdicomb",
+   "why": "The first plan used a newly made table and a Bernhardt table of the 2020s. Both are newer than 2008, so they are replaced. Leg size, top size and color come from the game and stay as they were."
+  }
+ ],
+ "open": [],
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "gold band",
+   "original": "Stripes painted on a flat edge",
+   "real": "Rolled metal strip with beads and mitred corners",
+   "photos": [
+    "g5-coffee-trim-corner",
+    "g5-coffee-trim-side"
+   ],
+   "build": "Real bead profile in brass with mitres, nails and rubbed bright spots"
+  },
+  {
+   "feature": "table edges",
+   "original": "Razor edges",
+   "real": "Rounded wood edges worn by use",
+   "photos": [
+    "g5-coffee-sq-top",
+    "g5-coffee-sq-wear"
+   ],
+   "build": "Edges eased 1.5 with rubbed finish"
+  },
+  {
+   "feature": "underside",
+   "original": "One flat plate",
+   "real": "Frame, blocks, rail and board",
+   "photos": [
+    "g5-coffee-widdicomb",
+    "g5-coffee-sq-foot"
+   ],
+   "build": "Board, corner blocks, rail and glides"
+  },
+  {
+   "feature": "wood",
+   "original": "A small stretched picture",
+   "real": "Veneer with matched figure and gloss",
+   "photos": [
+    "g5-coffee-sq-wear",
+    "g5-coffee-sq-top"
+   ],
+   "build": "Scanned veneer at true scale with glass rings and scratches"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a warm bright red brown wood with a clear shine and a visible band",
+   "kept": "Warm color and clear shine stay, only a little darker, with a band that is really metal"
+  }
+ ],
+ "shared": {
+  "single": "One table in front of the sofa in the prison dayroom and its copy in the riot version of the same rooms."
+ },
+ "photo_sources": {
+  "g5-coffee-trim-side": {
+   "object": "coffee table",
+   "source": "https://chairish.com/product/2286812/square-mid-century-modern-coffee-table",
+   "license": "unstated, reference use only"
+  },
+  "g5-coffee-trim-corner": {
+   "object": "coffee table",
+   "source": "https://chairish.com/product/2286812/square-mid-century-modern-coffee-table",
+   "license": "unstated, reference use only"
+  },
+  "g5-coffee-trim-screw": {
+   "object": "coffee table",
+   "source": "https://chairish.com/product/2286812/square-mid-century-modern-coffee-table",
+   "license": "unstated, reference use only"
+  }
+ }
+}

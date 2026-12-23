@@ -1,0 +1,755 @@
+{
+ "object": "Curved tunnel rail line with wall pipes and loose stones, two sections",
+ "slug": "tunnel-track",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1190,
+   18200,
+   1400
+  ],
+  "features": [
+   "two rusty rails, 830 from middle to middle, 167 high, running in one long curve and downhill",
+   "colors: orange rust over teal-grey",
+   "five thin pipes follow the same curve on wall and ceiling, green-grey and spotted",
+   "single stones of 100 to 240 lying between the rails"
+  ],
+  "places": [
+   "151_cr 5 PIcoal_TnlTrk01 at 1603.6, 3.9, -1160.9",
+   "sr2_chunk151 937 TnlTrk01a at 1623.1, -1.1, -1164.4, joined to the first"
+  ],
+  "frame": "follow the original center line; origin and turn of each section stay as in the game"
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet",
+   "rails are plain boxes without foot, joints or spikes"
+  ],
+  "keep": [
+   "curve, slope, rail spacing, rail height, pipe lines, stone places"
+  ]
+ },
+ "counterpart": {
+  "variant": "115 lb RE tee rail on wood ties, 30 in gauge, cut spikes, single shoulder tie plates and four-bolt joint bars",
+  "why": "The original rail is 167 high and 132 wide; 115RE rail is 168.3 high with a 139.7 foot, and the photos show the same rail with plates, spikes and bolted joints in every state of rust.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:20050518_trasliper_heyback_skarv.JPG (bolted joint on old ties)",
+   "https://commons.wikimedia.org/wiki/File:Tie_plate_20-10-17_058.jpg (plate, spike and rail anchor)",
+   "https://lpg.steeldynamics.com/pdf/Roanoke/Literature/Rail-Products.pdf (115RE: 6.625 high, 5.5 foot, 2.7188 head, 0.625 web)",
+   "https://www.harmersteel.com/v2/wp-content/themes/kayjayone/catalog/21.pdf (same rail sizes)",
+   "https://media.vossloh.com/media/usa/product_and_services/rail_and_components/Rail_and_Components.pdf (115 lb joint bars 24 and 36 in long)"
+  ],
+  "year": "rail rolled about 1965 (chosen)",
+  "period": {
+   "introduced": "before 1996",
+   "source": "https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/18153/Tech_Bull_T-96-01.pdf (1996 bulletin on 112RE and 115RE joint bars)",
+   "note": "sure for 1996; a search result also lists a 1962 rail association bulletin on 115RE, but that page did not open. The exact first year was searched for and not found. Cut spikes, plates and joint bars are older still"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "rail height",
+   "mm": 168.3,
+   "from": "115RE table; original 167"
+  },
+  {
+   "what": "rail foot width",
+   "mm": 139.7,
+   "from": "115RE table; original box 132"
+  },
+  {
+   "what": "rail head width",
+   "mm": 69,
+   "from": "115RE table"
+  },
+  {
+   "what": "web",
+   "mm": 15.9,
+   "from": "115RE table"
+  },
+  {
+   "what": "rail middles apart",
+   "mm": 830,
+   "from": "original mesh"
+  },
+  {
+   "what": "clear between rail heads",
+   "mm": 761,
+   "from": "worked out: 830 less one head"
+  },
+  {
+   "what": "ties apart",
+   "mm": 990,
+   "from": "original mesh of wood-planks, middle to middle"
+  },
+  {
+   "what": "joint bar length",
+   "mm": 610,
+   "from": "Vossloh list, 24 in for 115 lb"
+  },
+  {
+   "what": "rail length between joints",
+   "mm": 9906,
+   "from": "estimate: 32.5 ft half rail, one joint per section and rail"
+  },
+  {
+   "what": "tie plate",
+   "mm": [
+    356,
+    197,
+    19
+   ],
+   "from": "estimate from g18-tt-tieplate scaled on the 139.7 rail foot"
+  },
+  {
+   "what": "spike",
+   "mm": [
+    16,
+    152
+   ],
+   "from": "5/8 by 6 in, scaled on the ruler in g18-tt-spikerule"
+  },
+  {
+   "what": "thin wall pipes",
+   "mm": [
+    48,
+    48,
+    33,
+    33
+   ],
+   "from": "original mesh 33 to 48; standard 1-1/2 and 1 in pipe"
+  },
+  {
+   "what": "thick wall pipe",
+   "mm": 73,
+   "from": "original mesh about 75; standard 2-1/2 in pipe"
+  },
+  {
+   "what": "loose stones",
+   "mm": [
+    100,
+    240
+   ],
+   "from": "original mesh"
+  }
+ ],
+ "views": {
+  "front": [
+   "g18-tt-joint4",
+   "g18-tw-bisbee"
+  ],
+  "back": [
+   "g18-tw-lulu"
+  ],
+  "side": [
+   "g18-tt-jointside",
+   "g18-tt-railside"
+  ],
+  "top": [
+   "g18-tt-railtop",
+   "g18-tt-fasten2",
+   "g18-tt-spikehead"
+  ],
+  "underside": {
+   "none": "The underside of a laid rail is on the plates and never visible in the tunnel, and no photo of a turned rail foot was found.",
+   "tried": [
+    "underside of railroad rail base and tie plate removed photo spike holes bottom rust",
+    "Commons category Rail spikes",
+    "Commons category Tie plates",
+    "Commons category Rail joints"
+   ],
+   "instead": "Flat rail foot with two dark stripes where the plates sit and thick flaking rust at both edges; g18-tt-loose shows a loose plate and spikes from all sides for the rest."
+  }
+ },
+ "parts": [
+  {
+   "id": "rail",
+   "shape": "Tee rail swept along the original curve: head 69 with crowned top radius 250 and corner radius 9.5, web 15.9 with fillets, foot 139.7 sloped 1 in 4 on top.",
+   "size_mm": [
+    139.7,
+    9906,
+    168.3
+   ],
+   "joins": "sits in the plate seat, tilted 1 in 40 inward",
+   "photos": [
+    "g18-tt-railside",
+    "g18-tt-railtop",
+    "g18-tt-jointside"
+   ],
+   "material": "Rail steel, rusted",
+   "details": [
+    "raised rolling marks on the web every 3000",
+    "head wear 2 on the inner side of the curve",
+    "flaked foot edges"
+   ],
+   "count": 2
+  },
+  {
+   "id": "joint-bar-pair",
+   "shape": "Two shaped bars 610 long and 105 high that fill the space between head and foot, four bolts; rail ends 6 apart.",
+   "size_mm": [
+    610,
+    130,
+    105
+   ],
+   "joins": "bolted through the rail web",
+   "photos": [
+    "g18-tt-gapjoint",
+    "g18-tt-spikes",
+    "g18-tt-joint4"
+   ],
+   "material": "Rail steel, rusted",
+   "details": [
+    "battered rail ends with a lip of 1",
+    "one nut inside, next outside",
+    "dirt in the gap"
+   ],
+   "count": 4
+  },
+  {
+   "id": "tie-plate",
+   "shape": "Rolled plate 356 by 197 by 19 with one shoulder ridge 8 high and eight square holes 19 wide.",
+   "size_mm": [
+    356,
+    197,
+    27
+   ],
+   "joins": "lies on the tie under the rail foot",
+   "photos": [
+    "g18-tt-tieplate",
+    "g18-tt-loose",
+    "g18-tt-spikehead"
+   ],
+   "material": "Small rusty iron",
+   "details": [
+    "empty holes full of dirt",
+    "corner lifted 4 on every fifth",
+    "edge pressed into the wood"
+   ],
+   "count": 72
+  },
+  {
+   "id": "spike",
+   "shape": "Square bar 16 by 16 with a chisel foot and an offset oval head 37 by 33 leaning over the rail foot.",
+   "size_mm": [
+    37,
+    33,
+    24
+   ],
+   "joins": "driven through the plate hole into the tie",
+   "photos": [
+    "g18-tt-spike3",
+    "g18-tt-spikerule",
+    "g18-tt-spikehead"
+   ],
+   "material": "Small rusty iron",
+   "details": [
+    "hammer marks on the head",
+    "every tenth stands 15 proud",
+    "one missing per ten ties"
+   ],
+   "count": 144
+  },
+  {
+   "id": "rail-anchor",
+   "shape": "Spring clip bent from 19 bar hooked round the rail foot beside a tie.",
+   "size_mm": [
+    180,
+    45,
+    50
+   ],
+   "joins": "grips the foot, touches the tie side",
+   "photos": [
+    "g18-tt-tieplate",
+    "g18-tt-spikes"
+   ],
+   "material": "Small rusty iron",
+   "details": [
+    "one end open upward",
+    "scratch marks on the foot"
+   ],
+   "count": 16
+  },
+  {
+   "id": "wall-pipes",
+   "shape": "Four pipes 33 to 48 across and one of 73 swept along the original lines on wall and ceiling, joined by couplings every 3000.",
+   "size_mm": [
+    73,
+    18200,
+    73
+   ],
+   "joins": "held by split clamps on the tunnel ribs",
+   "photos": [
+    "g10-pp-run",
+    "g10-pp-long",
+    "g10-pb-pipes"
+   ],
+   "material": "Green-grey pipe paint",
+   "details": [
+    "couplings 20 wider than the pipe",
+    "sag 6 between clamps",
+    "white drip stains below joints"
+   ],
+   "count": 5
+  },
+  {
+   "id": "pipe-clamp",
+   "shape": "Two-part strap 32 wide and 4 thick with a stand-off bolt, one per rib and pipe.",
+   "size_mm": [
+    90,
+    32,
+    70
+   ],
+   "joins": "anchor bolt in the concrete rib",
+   "photos": [
+    "g10-pb-pipes",
+    "g10-ph-bracket"
+   ],
+   "material": "Small rusty iron",
+   "details": [
+    "rust ring on the wall",
+    "paint bridged over bolt"
+   ],
+   "count": 30
+  },
+  {
+   "id": "loose-stones",
+   "shape": "Broken stones, five shapes from 40 to 240 across, sitting at the original places.",
+   "size_mm": [
+    240,
+    180,
+    130
+   ],
+   "joins": "pushed 10 into the floor",
+   "photos": [
+    "g18-tw-lulu",
+    "g18-tw-rocktrack"
+   ],
+   "material": "Tunnel stone",
+   "details": [
+    "flat broken faces",
+    "dark damp foot"
+   ],
+   "count": 24
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "joint-bolts",
+   "type": "track bolt 1 in with square nut",
+   "head": "oval neck button head 45 across",
+   "drive": "square",
+   "finish": "rust, thread bright by one turn",
+   "size_mm": [
+    45,
+    41,
+    30
+   ],
+   "count": 16,
+   "where": "four per joint, 130 apart",
+   "photos": [
+    "g18-tt-gapjoint",
+    "g18-tt-spikes"
+   ]
+  },
+  {
+   "id": "clamp-bolts",
+   "type": "hex bolt 3/8 in",
+   "head": "14 across flats",
+   "drive": "hex",
+   "finish": "rust",
+   "size_mm": [
+    16,
+    16,
+    9
+   ],
+   "count": 60,
+   "where": "pipe clamps",
+   "photos": [
+    "g10-pb-pipes"
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "Rail steel, rusted",
+   "scan": [
+    "rusty_metal_sheet",
+    "Rust003",
+    "Metal017",
+    "Scratches003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.33,
+    0.25,
+    0.19
+   ],
+   "roughness": [
+    0.25,
+    0.88
+   ],
+   "wear": [
+    {
+     "what": "running band",
+     "where": "middle 40 of the rail head",
+     "how": "smooth grey steel, thin brown film because the line is hardly used"
+    },
+    {
+     "what": "orange rust",
+     "where": "web and foot",
+     "how": "matte layer with teal-grey old paint rests as in the original picture"
+    },
+    {
+     "what": "oil and dust",
+     "where": "foot edges and tie plates",
+     "how": "dark greasy line"
+    },
+    {
+     "what": "pitting",
+     "where": "web above the foot",
+     "how": "holes 2 to 6 across, 0.5 deep"
+    }
+   ],
+   "uv": "rail profile unrolled as a strip, 2 px per mm along the length, repeats every 2000 with an offset per rail",
+   "scan_use": "rusty_metal_sheet for web and foot colors, Metal017 for the head band"
+  },
+  {
+   "name": "Small rusty iron",
+   "scan": [
+    "Rust003",
+    "Rust005",
+    "Metal017"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.28,
+    0.19,
+    0.13
+   ],
+   "roughness": [
+    0.5,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "rust skin",
+     "where": "all over",
+     "how": "grainy brown coat"
+    },
+    {
+     "what": "polish",
+     "where": "where hands, wheels or tools touch",
+     "how": "dull bright steel"
+    },
+    {
+     "what": "packed dirt",
+     "where": "under heads and in corners",
+     "how": "black crumbs"
+    }
+   ],
+   "uv": "trim sheet 512 for all bolts, spikes, rivets and plates, 4 px per mm",
+   "scan_use": "height at small strength, color mixed from both rust scans"
+  },
+  {
+   "name": "Green-grey pipe paint",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "Rust005"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.32,
+    0.36,
+    0.31
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "spotted fading",
+     "where": "whole pipe",
+     "how": "cloudy lighter patches 20 to 100 as in the original picture"
+    },
+    {
+     "what": "rust",
+     "where": "couplings and lower side",
+     "how": "brown drops"
+    },
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "grey line"
+    }
+   ],
+   "uv": "pipe strip 1.5 px per mm, repeats each 3000",
+   "scan_use": "PaintedMetal012 paint loss outlines, color from the original texture"
+  },
+  {
+   "name": "Tunnel stone",
+   "scan": [
+    "Rock035",
+    "Gravel023",
+    "concrete_debris"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.33,
+    0.31,
+    0.28
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "damp foot",
+     "where": "lower 20",
+     "how": "darker and smoother"
+    },
+    {
+     "what": "rust dust",
+     "where": "top",
+     "how": "thin brown film"
+    },
+    {
+     "what": "pale chip",
+     "where": "edges",
+     "how": "fresh lighter faces"
+    }
+   ],
+   "uv": "each stone 4 px per mm in one 1024 sheet",
+   "scan_use": "one scan for color, shape from the mesh"
+  }
+ ],
+ "marks": [
+  {
+   "id": "rolling-mark",
+   "text": "115 RE ULTOR 1965 IIIII",
+   "source": "order of marks after the photographed rolled letters in g18-tt-railside, with the game company in place of the mill",
+   "size_mm": [
+    700,
+    28
+   ],
+   "place": "outer web side every 3000",
+   "sits": "raised 1.5, under rust"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Rail steel, rusted",
+   "Small rusty iron",
+   "Green-grey pipe paint",
+   "Tunnel stone"
+  ],
+  "labels and print": [
+   "rail"
+  ],
+  "seams and panel gaps": [
+   "joint-bar-pair"
+  ],
+  "vents and grilles": {
+   "absent": "solid rails and pipes without openings"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens on the line"
+  },
+  "feet and casters": [
+   "tie-plate",
+   "spike"
+  ],
+  "cables and strain relief": {
+   "absent": "the wall pipes are water and air pipes, no cable"
+  },
+  "welds": {
+   "absent": "rails and pipes are bolted and screwed, no weld"
+  },
+  "screens and lights": {
+   "absent": "nothing here lights up"
+  },
+  "back": [
+   "rail",
+   "pipe-clamp"
+  ],
+  "underside": [
+   "rail",
+   "tie-plate"
+  ]
+ },
+ "kit_table": {
+  "pieces": {
+   "T1": "rail with joints",
+   "T2": "plate, spike and anchor set per tie end",
+   "T3": "wall pipe with clamps",
+   "T4": "stones"
+  },
+  "originals": {
+   "151_cr-5": "2 T1, 5 T3 and 7 stones; ties are the 71 pieces of wood-planks",
+   "151-937": "2 T1, 5 T3 and 17 stones, joins 151_cr-5"
+  }
+ },
+ "lods": [
+  {
+   "triangles": 21500,
+   "keeps": "per section near: rail profile of 22 points swept in 0.7 m steps 4600, 36 plates and 72 spikes linked at 150 per tie end 10800, joints 2400, pipes 12 sides 2900, stones 800"
+  },
+  {
+   "triangles": 6900,
+   "keeps": "rail profile of 12 points, plate and spike heads only, pipes 8 sides"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "rail of 6 points, plates in the texture of the tie, pipes 5 sides"
+  },
+  {
+   "triangles": 260,
+   "keeps": "rails as 3 sided strips in 2 m steps, pipes as 3 sided strips"
+  }
+ ],
+ "steps": [
+  "Take the center lines of both rails and five pipes from the original mesh and smooth them to one curve without moving the ends.",
+  "Draw the 115RE profile from the listed sizes and sweep it on both curves, tilt 1 in 40.",
+  "Set tie end kits at each tie of wood-planks, so plate, spikes and tie always line up.",
+  "Cut rail joints at the section ends and once in the middle, add bars and bolts with mixed nut sides.",
+  "Sweep pipes, add couplings and clamps at each tunnel rib of tunnel-walls-and-rock.",
+  "Place the stones at the original points, press them into the floor.",
+  "Lay out strips, bake dirt from tie and floor contact, paint the running band.",
+  "Make four detail levels with steps chosen so both sections stay closed at the join."
+ ],
+ "proof": [
+  "Along the curve from eye height with ties and cart",
+  "Tie end with plate and spikes at 250",
+  "Joint from the side at 300",
+  "Top view over the original outline",
+  "Pipe clamp and coupling at 300",
+  "Join between the two sections"
+ ],
+ "reuse": [
+  "wood-planks are the ties of this line and must be placed together",
+  "pipe clamps share the steel of 10-prison-services/pipe-hangers",
+  "coal-cart wheels run on this rail"
+ ],
+ "decisions": [
+  {
+   "question": "Keep the box width of 132?",
+   "chosen": "Use the real 139.7 foot",
+   "why": "The rail is 8 wider at the foot and 63 narrower at the head, but its height and place stay the same."
+  },
+  {
+   "question": "Do the pipes belong to the track plan?",
+   "chosen": "Yes, all five per section",
+   "why": "They are part of the same two meshes and follow the same curve."
+  },
+  {
+   "question": "Fewer spikes than real?",
+   "chosen": "Two per plate",
+   "why": "Photos of old side tracks show two to four; two keeps the budget low."
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "open": [],
+ "photo_sources": {
+  "g18-tt-joint4": {
+   "object": "tunnel track",
+   "source": "https://commons.wikimedia.org/wiki/File:20050518_trasliper_heyback_skarv.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g18-tw-bisbee": {
+   "object": "tunnel track",
+   "source": "https://commons.wikimedia.org/wiki/File:Bisbee_1989_14.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tw-lulu": {
+   "object": "tunnel walls and rock",
+   "source": "https://commons.wikimedia.org/wiki/File:Lulu_portal_(interior).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tt-jointside": {
+   "object": "tunnel track",
+   "source": "https://commons.wikimedia.org/wiki/File:Welded_rails_near_Kendal_Green_station_June_2025.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tt-railside": {
+   "object": "tunnel track",
+   "source": "https://commons.wikimedia.org/wiki/File:DK-1912-NJ-8G_060515-5746_pkl.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tt-railtop": {
+   "object": "tunnel track",
+   "source": "https://commons.wikimedia.org/wiki/File:Kro%C5%9Bniewice_~24xtwnqk.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tt-fasten2": {
+   "object": "tunnel track",
+   "source": "https://commons.wikimedia.org/wiki/File:Two_Types_of_Rail_Fastening_Systems.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tt-spikehead": {
+   "object": "tunnel track",
+   "source": "https://commons.wikimedia.org/wiki/File:CNR_tie_plate_1938.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tt-gapjoint": {
+   "object": "tunnel track",
+   "source": "https://commons.wikimedia.org/wiki/File:Abnormally_wide_gap_in_a_railway_joint_013.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tt-spikes": {
+   "object": "tunnel track",
+   "source": "https://commons.wikimedia.org/wiki/File:Spikes_002.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tt-tieplate": {
+   "object": "tunnel track",
+   "source": "https://commons.wikimedia.org/wiki/File:Tie_plate_20-10-17_058.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tt-loose": {
+   "object": "tunnel track",
+   "source": "https://commons.wikimedia.org/wiki/File:Melturi_-_Amata_25.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tt-spike3": {
+   "object": "tunnel track",
+   "source": "https://commons.wikimedia.org/wiki/File:Rail_spike_(Annie_Reynold_Adit,_Summitville,_Colorado,_USA).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tt-spikerule": {
+   "object": "tunnel track",
+   "source": "https://commons.wikimedia.org/wiki/File:Railroad_spikes.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-run": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto,_Pozo_Rotilio_5.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-long": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Assortment_of_rusty_pipes_4.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-pipes": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Conduit_and_damper_penetrations.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bracket": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Switzerland-03650_-_Big_Wheel_keep_on_turning.._(23482589104),_pipe_clamps.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-tw-rocktrack": {
+   "object": "tunnel walls and rock",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%85%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%B5%D0%B4%D0%BD%D1%8B%D0%B9_%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA_%D1%84%D0%BE%D1%82%D0%BE_%E2%84%961.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

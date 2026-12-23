@@ -1,0 +1,542 @@
+{
+ "object": "Rust flecked louver in the yard wall",
+ "slug": "yard-wall-louvre",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1840,
+   1440,
+   150
+  ],
+  "features": [
+   "one wall louver 1.84 m wide and 1.44 m high",
+   "plain raised frame 0.13 wide",
+   "about sixteen slanted blades one above another",
+   "buff gray paint with many brown rust flecks",
+   "rectangular dark stain card 2.16 by 1.89 m around and below it on the wall"
+  ],
+  "places": [
+   "2 objects at 2 places (area/object, twins joined by =; world x, height, z in metres): 140/926 08_Vnt01Dcl center 1675.0, 35.1, -1069.4; 140/927 08_Vnt01 center 1675.0, 35.0, -1069.4"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Fixed sheet steel wall louver in a channel frame, about 1930 to 1960",
+  "why": "Blades in a raised steel frame set in a masonry wall are the usual air inlet of plant rooms. Photo g33-lv-iron shows a metal louver with frame and streaks in an old wall, g33-lv-wood the dirt on blades and g33-lv-turret frame joints.",
+  "sources": [
+   "https://patents.google.com/patent/US1762223 (US patent 1,762,223, Louver, W. J. Gross, 10 June 1930; opened, text read)",
+   "https://commons.wikimedia.org/wiki/Category:Louvers (Wikimedia Commons, photographs of wall louvers in Norfolk and old blades in San Sebastian; opened)",
+   "https://commons.wikimedia.org/wiki/Category:Rusty_pipes (Wikimedia Commons, photographs of pipes, flanges and valves at the Landschaftspark Duisburg-Nord ironworks and others; opened)"
+  ],
+  "period": {
+   "introduced": 1930,
+   "source": "https://patents.google.com/patent/US1762223 (US patent 1,762,223, Louver, W. J. Gross, 10 June 1930; opened, text read)",
+   "note": "The patent shows a louver with a rectangular frame of channel bars and pressed sheet blades; granted 10 June 1930."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "outside",
+   "mm": [
+    1840,
+    1440
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "depth",
+   "mm": 150,
+   "from": "original mesh"
+  },
+  {
+   "what": "frame width",
+   "mm": 130,
+   "from": "original texture, about"
+  },
+  {
+   "what": "number of blades",
+   "mm": 16,
+   "from": "original texture, counted roughly"
+  },
+  {
+   "what": "blade spacing",
+   "mm": 74,
+   "from": "free height of 1180 divided by 16"
+  },
+  {
+   "what": "blade slope",
+   "mm": 45,
+   "from": "degrees, estimate for rain cover"
+  },
+  {
+   "what": "blade sheet",
+   "mm": 1.5,
+   "from": "estimate"
+  },
+  {
+   "what": "stain field",
+   "mm": [
+    2160,
+    1890
+   ],
+   "from": "original mesh of object 926"
+  },
+  {
+   "what": "Largest distance of the new surface from the original",
+   "mm": 20,
+   "from": "decision for the neighbors: 5; frame face and outside size stay"
+  }
+ ],
+ "views": {
+  "front": [
+   "g33-lv-iron",
+   "g33-lv-turret"
+  ],
+  "back": {
+   "none": "The rear side is hidden inside the wall opening behind the blades.",
+   "tried": [
+    "Commons categories Louvers and Ventilation grilles",
+    "one web search for old louver patents"
+   ],
+   "instead": "Dark duct box 400 deep with a coarse wire mesh behind the blades, no detail beyond it."
+  },
+  "side": [
+   "g33-lv-flint",
+   "g33-lv-iron"
+  ],
+  "top": [
+   "g33-lv-wood"
+  ],
+  "underside": [
+   "g33-lv-turret"
+  ]
+ },
+ "parts": [
+  {
+   "id": "outer-frame",
+   "shape": "Channel frame 130 wide with small rounded edges of 4, mitred corners and a drip lip below.",
+   "size_mm": [
+    1840,
+    1440,
+    60
+   ],
+   "joins": "flange lies on the stucco, screwed to the wall",
+   "photos": [
+    "g33-lv-iron",
+    "g33-lv-turret"
+   ],
+   "material": "buff painted louver steel",
+   "details": [
+    "lower rail rusted through at one corner",
+    "dried sealant line"
+   ]
+  },
+  {
+   "id": "blades",
+   "shape": "Sixteen sheet blades with a front lip of 12 bent down, slope 45, one bent up by 15 and one slipped at the left end.",
+   "size_mm": [
+    1580,
+    55,
+    60
+   ],
+   "joins": "riveted into the side frames",
+   "photos": [
+    "g33-lv-wood",
+    "g33-lv-iron"
+   ],
+   "material": "buff painted louver steel",
+   "details": [
+    "three edges per blade in the first level",
+    "dust on top"
+   ]
+  },
+  {
+   "id": "middle-stay",
+   "shape": "Upright flat bar behind the blades in the middle that keeps them apart.",
+   "size_mm": [
+    30,
+    1180,
+    6
+   ],
+   "joins": "riveted to each blade",
+   "photos": [
+    "g33-lv-turret"
+   ],
+   "material": "buff painted louver steel",
+   "details": [
+    "seen only through the gaps"
+   ]
+  },
+  {
+   "id": "wire-mesh",
+   "shape": "Coarse wire screen 80 behind the blades with a torn corner and leaves.",
+   "size_mm": [
+    1580,
+    1180,
+    3
+   ],
+   "joins": "in a clamp strip inside the frame",
+   "photos": [
+    "g17-gw-steig",
+    "g10-gr-woven"
+   ],
+   "material": "rusty reinforcing steel",
+   "details": [
+    "one card with cut-out"
+   ]
+  },
+  {
+   "id": "wall-stain",
+   "shape": "Dark rust and soot field around the frame and streaks below the lower corners.",
+   "size_mm": [
+    2160,
+    1890,
+    1
+   ],
+   "joins": "mask on the wall stucco, replaces card 926",
+   "photos": [
+    "g33-wh-drip",
+    "g33-lv-iron"
+   ],
+   "material": "algae film",
+   "details": [
+    "longest streaks at screws, no straight card edge"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "frame-screw",
+   "type": "dome head screw",
+   "head": "round",
+   "drive": "slot",
+   "finish": "rust and paint",
+   "size_mm": [
+    14,
+    14,
+    5
+   ],
+   "count": 10,
+   "where": "around the flange, one missing",
+   "photos": [
+    "g33-ca-loose",
+    "g33-lv-turret"
+   ]
+  },
+  {
+   "id": "blade-rivet",
+   "type": "side rivet",
+   "head": "round",
+   "drive": "none",
+   "finish": "paint",
+   "size_mm": [
+    8,
+    8,
+    3
+   ],
+   "count": 32,
+   "where": "blade ends, in the texture",
+   "photos": [
+    "g33-lv-turret"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "buff painted louver steel",
+   "scan": [
+    "rusty_painted_metal",
+    "PaintedMetal009",
+    "rusty_metal_03"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.42,
+    0.4,
+    0.34
+   ],
+   "roughness": [
+    0.5,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "rust flecks",
+     "where": "whole frame, dense at the lower rail",
+     "how": "brown dots 2 to 12 with small runs, as in the old picture"
+    },
+    {
+     "what": "dust layer",
+     "where": "top of each blade",
+     "how": "gray brown film, thicker to the rear"
+    },
+    {
+     "what": "lifted paint",
+     "where": "frame corners and lap joints",
+     "how": "curled flakes 5 to 20 with bare brown steel"
+    }
+   ],
+   "uv": "unwrap at 1024 px/m, blades use four different strips"
+  },
+  {
+   "name": "rusty reinforcing steel",
+   "scan": [
+    "Rust003",
+    "rusty_metal_02",
+    "Metal027"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.33,
+    0.18,
+    0.11
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "scale",
+     "where": "whole bar",
+     "how": "flakes 2 to 8 long, 0.3 to 1 thick, ribs of the bar still felt"
+    },
+    {
+     "what": "thin places",
+     "where": "where the bar leaves the concrete",
+     "how": "bar loses 10 to 30 percent of its width"
+    },
+    {
+     "what": "dark damp side",
+     "where": "lower side",
+     "how": "black brown streak"
+    }
+   ],
+   "uv": "strip unwrap along the bar, 2048 px/m"
+  },
+  {
+   "name": "algae film",
+   "scan": [
+    "concrete_moss",
+    "Moss001",
+    "Smear004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.19,
+    0.21,
+    0.12
+   ],
+   "roughness": [
+    0.55,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "green black cloths",
+     "where": "below 1 m above high water and in shade",
+     "how": "cloud shapes 0.5 to 3 m as in the old blend mask"
+    },
+    {
+     "what": "dry crust",
+     "where": "upper edge",
+     "how": "pale olive flakes"
+    },
+    {
+     "what": "rubbed places",
+     "where": "behind fenders and ropes",
+     "how": "film gone, concrete shows"
+    }
+   ],
+   "uv": "mask layer, 64 px/m mask with 1024 px/m detail"
+  },
+  {
+   "name": "dark cast iron coupling",
+   "scan": [
+    "Rust007",
+    "Metal027",
+    "rusty_metal_02"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.25,
+    0.25,
+    0.26
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "rusted bolts",
+     "where": "both sides of each coupling",
+     "how": "nuts rounded by scale, orange threads"
+    },
+    {
+     "what": "old paint edge",
+     "where": "where coupling meets pipe",
+     "how": "broken paint bead 1 to 2 thick"
+    },
+    {
+     "what": "dirt seat",
+     "where": "upper side",
+     "how": "grey dust and a few pine needles"
+    }
+   ],
+   "uv": "one coupling at 2048 px/m, four variants"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "buff painted louver steel",
+   "rusty reinforcing steel",
+   "algae film"
+  ],
+  "labels and print": {
+   "absent": "no plate or word on it in the original"
+  },
+  "seams and panel gaps": [
+   "outer-frame"
+  ],
+  "vents and grilles": [
+   "blades"
+  ],
+  "hinges and latches": {
+   "absent": "fixed blades"
+  },
+  "feet and casters": [
+   "outer-frame"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable here in the original"
+  },
+  "welds": [
+   "middle-stay",
+   "outer-frame"
+  ],
+  "screens and lights": {
+   "absent": "no light behind it in the original"
+  },
+  "back": [
+   "wire-mesh"
+  ],
+  "underside": [
+   "outer-frame",
+   "wall-stain"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 620,
+   "keeps": "frame, 16 blades with lip, stay, mesh card, ten screws"
+  },
+  {
+   "triangles": 260,
+   "keeps": "blades as single slanted faces"
+  },
+  {
+   "triangles": 60,
+   "keeps": "frame and one face with blade picture"
+  },
+  {
+   "triangles": 12,
+   "keeps": "flat box as in the original"
+  }
+ ],
+ "steps": [
+  "Set the frame at the old place and cut the wall opening behind it.",
+  "Add blades with two damaged ones, stay and screen.",
+  "Fasten the frame with ten screws and leave one empty hole.",
+  "Paint flecks, dust and lifted paint; no two blades alike.",
+  "Turn the stain card into a soft mask on the wall.",
+  "Compare from the yard floor straight on and from the side."
+ ],
+ "proof": [
+  "Blades give real shadow gaps, not a painted grid.",
+  "Outside size unchanged.",
+  "Stain has no rectangular border.",
+  "Dark box behind shows no sky or yard.",
+  "Triangles below 620, 260, 60 and 12."
+ ],
+ "reuse": [
+  "wall: 33-island-walls-bridges-and-canopies/cell-yard-cliff-wall"
+ ],
+ "decisions": [
+  {
+   "question": "Stain object 926",
+   "chosen": "mask on the wall",
+   "why": "it is a plain stain card"
+  },
+  {
+   "question": "Turning blades?",
+   "chosen": "fixed blades",
+   "why": "no handle or rod in the original"
+  },
+  {
+   "question": "Missing scans",
+   "chosen": "rusty_painted_metal and rusty_metal_03 from Poly Haven",
+   "why": "in the catalog of the shared library but not downloaded yet"
+  }
+ ],
+ "open": [],
+ "brand": {
+  "lookup": [
+   "library.py brand (dock, harbor, wharf, stilwater, ultor)"
+  ],
+  "result": "no mark is needed here",
+  "chosen": "none; the original carries no word or sign on this piece"
+ },
+ "photo_sources": {
+  "g33-lv-iron": {
+   "object": "yard wall louvre",
+   "source": "https://commons.wikimedia.org/wiki/File:-2022-04-12_Cromer_Beach_Station_-_Ventilation_louver,_Holt_Road,_Cromer.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g33-lv-turret": {
+   "object": "yard wall louvre",
+   "source": "https://commons.wikimedia.org/wiki/File:-2022-02-11_Louver_ventilation_housing,_Swafield_village_hall,_The_Street,_Swafield,_Norfolk.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g33-lv-flint": {
+   "object": "yard wall louvre",
+   "source": "https://commons.wikimedia.org/wiki/File:-2023-01-24_Flint_wall_with_doorway_and_louver,_High_Street,_Mundesley.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g33-lv-wood": {
+   "object": "yard wall louvre",
+   "source": "https://commons.wikimedia.org/wiki/File:029_Palau_de_Miramar_(Donostia).JPG",
+   "license": "unstated, reference use only"
+  },
+  "g17-gw-steig": {
+   "object": "metal bridge",
+   "source": "https://commons.wikimedia.org/wiki/File:Br%C3%BCcke_Steiger.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-woven": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Peveril_Castle_2015_24.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g33-wh-drip": {
+   "object": "cell yard cliff wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Concrete_wall_drainage.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g33-ca-loose": {
+   "object": "yard wall canopies",
+   "source": "https://commons.wikimedia.org/wiki/File:Carpenter_01.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

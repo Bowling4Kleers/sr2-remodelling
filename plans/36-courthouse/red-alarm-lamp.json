@@ -1,0 +1,640 @@
+{
+ "object": "Red signal lamp with wire guard on top of the baggage scanners",
+ "slug": "red-alarm-lamp",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   164,
+   192,
+   164
+  ],
+  "features": [
+   "red domed lens 104 across, glowing",
+   "stepped round grey foot in two heights",
+   "wire cage with eight upright wires that bend inward at the top, two hoops and one top ring",
+   "the wires stand on the lower step"
+  ],
+  "places": [
+   "World position x, height, z in metres. 4 in sr2_intdtmiscourt_lbby: object 68 at -613.2, 20.7, -907.9; object 69 at -607.9, 20.7, -906.4; object 262 at -605.1, 20.7, -936.3; object 263 at -599.9, 20.7, -934.8. One lamp stands on each black scanner hood."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "industrial signal light with coloured globe and wire guard",
+  "why": "A coloured globe on a stepped cast foot with a wire guard is a common warning light; maker drawing shows base, dome and set screw, guard photos show welded wires.",
+  "sources": [
+   "coloured warning lights with base and sizes - https://fedsig.com/sites/default/files/resource_library_document/Model%20121SLED%20Manual%20%7C%2025500629.pdf (page 1)",
+   "base plate and wiring - https://fedsig.com/sites/default/files/resource_library_document/Model%20121SLED%20Manual%20%7C%2025500629.pdf (page 2)",
+   "wire guard from below - https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/cage-light-from-usa/id-f_577830",
+   "guards with ribs and rings - https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/cage-light-from-usa/id-f_577830"
+  ],
+  "period": {
+   "introduced": "by 1911",
+   "source": "https://patents.google.com/patent/US989013/en",
+   "note": "Record of the finished plan 8-cell-block/caged-light: US patent 989013 of 1911 shows the wire lamp guard with ribs and rings. The maker sheet 121SLED used for the foot has no date and gives form only."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (164 x 192 x 164)",
+   "mm": [
+    164,
+    192,
+    164
+   ],
+   "from": "mesh L68"
+  },
+  {
+   "what": "lens (104 x 148 x 104)",
+   "mm": [
+    104,
+    148,
+    104
+   ],
+   "from": "mesh L68"
+  },
+  {
+   "what": "foot plate (164 x 34)",
+   "mm": [
+    164,
+    34
+   ],
+   "from": "mesh L68"
+  },
+  {
+   "what": "upper step across",
+   "mm": 122,
+   "from": "mesh L68, own reading"
+  },
+  {
+   "what": "cage (136 x 176 x 136)",
+   "mm": [
+    136,
+    176,
+    136
+   ],
+   "from": "mesh L68"
+  },
+  {
+   "what": "hoop heights over the foot (66 and 134)",
+   "mm": [
+    66,
+    134
+   ],
+   "from": "mesh L68"
+  },
+  {
+   "what": "wire across",
+   "mm": 4,
+   "from": "mesh L68, own reading, rounded"
+  },
+  {
+   "what": "lens to wire gap",
+   "mm": 14,
+   "from": "reckoned from lens and cage"
+  }
+ ],
+ "views": {
+  "front": [
+   "g36-al-dims",
+   "g8-lamp-us-guards"
+  ],
+  "back": [
+   "g36-al-wire"
+  ],
+  "side": [
+   "g36-al-dims",
+   "g8-lamp-guard-129"
+  ],
+  "top": [
+   "g8-lamp-us-guards"
+  ],
+  "underside": [
+   "g36-al-wire",
+   "g8-lamp-guard-129"
+  ]
+ },
+ "parts": [
+  {
+   "id": "foot",
+   "shape": "Cast round foot in two steps, soft edge radius 3, flat gasket seat on top, true circle.",
+   "size_mm": [
+    164,
+    34,
+    164
+   ],
+   "joins": "four screws through the scanner hood",
+   "photos": [
+    "g36-al-dims",
+    "g36-al-wire"
+   ],
+   "material": "Grey cast lamp foot",
+   "details": [
+    "cast skin",
+    "paint chips at the step",
+    "dust ring at the hood"
+   ]
+  },
+  {
+   "id": "foot-gasket",
+   "shape": "Thin dark ring between foot and hood that closes the small gap.",
+   "size_mm": [
+    158,
+    2,
+    158
+   ],
+   "joins": "clamped by the foot",
+   "photos": [
+    "g36-al-wire"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "uneven edge",
+    "grey dust"
+   ]
+  },
+  {
+   "id": "lens",
+   "shape": "Red round dome with straight lower wall and hemispherical top, wall thickness 3, moulded inner ribs.",
+   "size_mm": [
+    104,
+    148,
+    104
+   ],
+   "joins": "threaded into the foot",
+   "photos": [
+    "g36-al-dims"
+   ],
+   "material": "Red signal lens",
+   "details": [
+    "fine upright ribs inside",
+    "lower rim darker",
+    "scuffs where the cage touched"
+   ]
+  },
+  {
+   "id": "lamp-core",
+   "shape": "Bright lamp seen as soft hot spot in the lens, socket below.",
+   "size_mm": [
+    45,
+    90,
+    45
+   ],
+   "joins": "bayonet socket in the foot",
+   "photos": [
+    "g36-al-wire"
+   ],
+   "material": "Lit red lamp core",
+   "details": [
+    "small bright column",
+    "dark socket shadow"
+   ]
+  },
+  {
+   "id": "cage-wires",
+   "shape": "Eight round steel wires, upright below and bent in a smooth arc toward the top ring.",
+   "size_mm": [
+    136,
+    176,
+    136
+   ],
+   "joins": "welded to hoops and ring",
+   "photos": [
+    "g8-lamp-guard-129",
+    "g8-lamp-us-guards"
+   ],
+   "material": "Dull cage wire",
+   "details": [
+    "grey paint worn on the outer curve",
+    "one wire bent by 3"
+   ]
+  },
+  {
+   "id": "cage-hoops",
+   "shape": "Two full hoops outside the wires and one small top ring, all round wire.",
+   "size_mm": [
+    136,
+    4,
+    136
+   ],
+   "joins": "resistance welded at every crossing",
+   "photos": [
+    "g8-lamp-us-guards",
+    "g8-lamp-guard-129"
+   ],
+   "material": "Dull cage wire",
+   "details": [
+    "flattened weld points",
+    "dust on the upper side"
+   ]
+  },
+  {
+   "id": "cage-clips",
+   "shape": "Four short tabs with screw holes that hold the cage on the lower step.",
+   "size_mm": [
+    14,
+    3,
+    12
+   ],
+   "joins": "welded to wires, screwed to the foot",
+   "photos": [
+    "g8-lamp-guard-129"
+   ],
+   "material": "Dull cage wire",
+   "details": [
+    "rubbed paint at screws"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "foot-screw",
+   "type": "machine screw",
+   "head": "pan",
+   "drive": "cross",
+   "finish": "dull zinc",
+   "size_mm": [
+    8,
+    3,
+    20
+   ],
+   "count": 4,
+   "where": "lower step of the foot",
+   "photos": [
+    "g36-al-wire"
+   ]
+  },
+  {
+   "id": "clip-screw",
+   "type": "machine screw",
+   "head": "round",
+   "drive": "slot",
+   "finish": "dull zinc",
+   "size_mm": [
+    6,
+    2,
+    8
+   ],
+   "count": 4,
+   "where": "cage tabs",
+   "photos": [
+    "g8-lamp-guard-129"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "lens",
+   "color": "red",
+   "where": "whole dome, brighter in the middle"
+  },
+  {
+   "part": "lamp-core",
+   "color": "orange red",
+   "where": "lamp in the lower middle"
+  }
+ ],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Grey cast lamp foot",
+   "scan": [
+    "PaintedMetal014",
+    "Metal017",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.34,
+    0.34,
+    0.33
+   ],
+   "roughness": [
+    0.45,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "chips",
+     "where": "step edges",
+     "how": "2 to 5 wide, darker metal"
+    },
+    {
+     "what": "dust ring",
+     "where": "inner corner of the step",
+     "how": "grey line"
+    },
+    {
+     "what": "cast pores",
+     "where": "all faces",
+     "how": "tiny pits"
+    }
+   ],
+   "uv": "Small shared sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Red signal lens",
+   "scan": [
+    "Plastic012B",
+    "Scratches003",
+    "SurfaceImperfections003"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.62,
+    0.1,
+    0.07
+   ],
+   "roughness": [
+    0.12,
+    0.35
+   ],
+   "wear": [
+    {
+     "what": "scuffs",
+     "where": "side toward the passage",
+     "how": "pale short lines"
+    },
+    {
+     "what": "dust",
+     "where": "upper dome",
+     "how": "thin grey film"
+    },
+    {
+     "what": "faded top",
+     "where": "crown",
+     "how": "slightly more orange red"
+    }
+   ],
+   "uv": "Unrolled dome, ribs as shape map only"
+  },
+  {
+   "name": "Lit red lamp core",
+   "scan": [
+    "Plastic012B",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    1.0,
+    0.35,
+    0.22
+   ],
+   "roughness": [
+    0.3,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "uneven glow",
+     "where": "lower half",
+     "how": "softer toward the socket"
+    },
+    {
+     "what": "dust shade",
+     "where": "crown",
+     "how": "slightly dim"
+    },
+    {
+     "what": "dark base",
+     "where": "socket end",
+     "how": "brown ring"
+    }
+   ],
+   "uv": "Small round island at 10.24 px per cm"
+  },
+  {
+   "name": "Dull cage wire",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.33,
+    0.33,
+    0.33
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "worn paint",
+     "where": "outer curves",
+     "how": "bright metal line"
+    },
+    {
+     "what": "weld marks",
+     "where": "crossings",
+     "how": "small dark flattened dots"
+    },
+    {
+     "what": "dust",
+     "where": "hoop tops",
+     "how": "grey film"
+    }
+   ],
+   "uv": "One strip along all wires"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.055,
+    0.055,
+    0.057
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey floor dust",
+     "where": "lower half",
+     "how": "fine grey film with rubbed tracks"
+    },
+    {
+     "what": "flattened edge",
+     "where": "floor contact ring",
+     "how": "smoother, 1 to 3 wide"
+    },
+    {
+     "what": "dry pale bloom",
+     "where": "sides",
+     "how": "slightly paler clouds"
+    }
+   ],
+   "uv": "Along the length on a shared strip at 10.24 px per cm"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey cast lamp foot",
+   "Red signal lens",
+   "Dull cage wire"
+  ],
+  "labels and print": {
+   "absent": "plain part without any text in the original"
+  },
+  "seams and panel gaps": [
+   "foot",
+   "foot-gasket"
+  ],
+  "vents and grilles": {
+   "absent": "closed signal lamp"
+  },
+  "hinges and latches": {
+   "absent": "lens is threaded, no hinge"
+  },
+  "feet and casters": [
+   "foot",
+   "foot-gasket"
+  ],
+  "cables and strain relief": [
+   "lamp-core"
+  ],
+  "welds": [
+   "cage-wires",
+   "cage-hoops",
+   "cage-clips"
+  ],
+  "screens and lights": [
+   "lens",
+   "lamp-core"
+  ],
+  "back": [
+   "foot",
+   "lens"
+  ],
+  "underside": [
+   "foot",
+   "foot-gasket"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2300,
+   "keeps": "round wires, clips, lens, foot steps"
+  },
+  {
+   "triangles": 980,
+   "keeps": "six sided wires, no clips"
+  },
+  {
+   "triangles": 320,
+   "keeps": "crossed cage strips and lens"
+  },
+  {
+   "triangles": 70,
+   "keeps": "red dome on a disc"
+  }
+ ],
+ "steps": [
+  "Set the radii and hoop heights from the mesh and use true circles",
+  "Turn the foot profile and thread seat, add gasket",
+  "Build the lens as a hollow dome with inner lamp core",
+  "Bend one cage wire, copy it eight times and add hoops, ring, weld points and clips",
+  "Give the lens a steady red glow and a small red light on the hood below",
+  "Paint dust, scuffs and one bent wire"
+ ],
+ "proof": [
+  "Side and top view beside the original",
+  "Close view of hoop crossing and clip",
+  "Dark picture with red light on the hood",
+  "View through the lens to the lamp core",
+  "Wires stay round and even at 1 m distance",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [
+  "wire guard building method of 8-cell-block/caged-light"
+ ],
+ "decisions": [
+  {
+   "question": "Does it flash?",
+   "chosen": "Steady red light",
+   "why": "Nothing in the original moves or blinks, and a scanner lamp of this kind burns while the x-ray is ready."
+  },
+  {
+   "question": "How many upright wires?",
+   "chosen": "Eight, the count of the original mesh",
+   "why": "The counted uprights of the mesh are the first rule; the photos show other numbers."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g36-al-dims": {
+   "object": "red alarm lamp",
+   "source": "https://fedsig.com/sites/default/files/resource_library_document/Model%20121SLED%20Manual%20%7C%2025500629.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g8-lamp-us-guards": {
+   "object": "lamp",
+   "source": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/cage-light-from-usa/id-f_577830",
+   "license": "unstated, reference use only"
+  },
+  "g36-al-wire": {
+   "object": "red alarm lamp",
+   "source": "https://fedsig.com/sites/default/files/resource_library_document/Model%20121SLED%20Manual%20%7C%2025500629.pdf (page 2)",
+   "license": "unstated, reference use only"
+  },
+  "g8-lamp-guard-129": {
+   "object": "lamp",
+   "source": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/cage-light-from-usa/id-f_577830",
+   "license": "unstated, reference use only"
+  }
+ }
+}

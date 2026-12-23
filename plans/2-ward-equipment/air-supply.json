@@ -1,0 +1,1002 @@
+{
+ "object": "Air supply",
+ "slug": "air-supply",
+ "file": "PrisonNext/Review/Ward/game/Infirmary_LOD0.glb, node \"Air supply\"",
+ "original": {
+  "features": [
+   "Small long sheet box, pale grey-green with fine blotchy paint",
+   "Slotted vent field on both sides, on top and below, all near the rear end",
+   "Cover edge stands 3 mm round a sunk front plate",
+   "Red brush-like name at the upper left, round gauge at the upper right with white face and black ring",
+   "Six-sided knob low at the left with pointer line and marks round it",
+   "Dark sunk back with small vent and six-sided hose port low at one side",
+   "A dark screw at every corner of every face"
+  ],
+  "places": [
+   "compressorTatA02 at x 1638.11 y 1060.69 on a counter, bottom 889 mm",
+   "second copy A03 at x 1637.77 y 1060.36 with it"
+  ],
+  "size_mm": [
+   188.8,
+   119.8,
+   93.6
+  ],
+  "game_mesh": "compressorTatA02",
+  "game_triangles": 82
+ },
+ "current": {
+  "faults": [
+   "Teal color instead of pale grey-green",
+   "No pressure gauge, no red name",
+   "Knob without pointer and scale",
+   "Vents missing on some faces, no hose or cord"
+  ],
+  "keep": "Box size",
+  "picture": "air-supply.jpg"
+ },
+ "counterpart": {
+  "variant": "Hokanson AG101 cuff inflator air source with E20 controls, gauge as on the ACI VenaPulse VP-25",
+  "why": "A real medical air source: folded cover standing over a sunk front plate, knob, hose port behind and printed scale; the ACI unit from the same field gives the round gauge at the upper right and the grey-green paint.",
+  "sources": [
+   "https://www.directbids.com/medical-equipment-auctions/hokanson-ag101-cuff-inflator-air-source-e20-rapid-cuff-inflator-system",
+   "https://shop.unigreenscheme.co.uk/medical-equipment/other-medical/hokanson-e-20-rapid-cuff-inflator-medical-laboratory",
+   "https://www.ebay.com/itm/277597001895 (ACI VenaPulse VP-25 with gauge)",
+   "http://www.protocase.com/blog/2017/12/08/ventilation-options-for-your-custom-enclosure/ (vent slots)",
+   "https://web.archive.org/web/20020327130508/http://deh-inc.com:80/assets/product_images/AG101.jpg (maker picture of 2002)"
+  ],
+  "period": {
+   "introduced": 1991,
+   "source": "FDA 510(k) K905367, E-20 Rapid Cuff Inflator of D. E. Hokanson, Inc., cleared 6 March 1991 (https://api.fda.gov/device/510k.json?search=k_number:K905367)",
+   "note": "High confidence. The maker site showed the AG101 air source with the E20 on top in a picture saved on 27 March 2002, same boxes as in the photos. The gauge comes from the ACI VenaPulse, see gauge_period."
+  },
+  "gauge_period": {
+   "introduced": 1991,
+   "source": "FDA 510(k) K903894, VENAPULSE MODELS VP-25 AND VP-50, ACI Medical, cleared 3 April 1991 (https://api.fda.gov/device/510k.json?search=k_number:K903894)",
+   "note": "High confidence. The maker site showed the green box with the round gauge in a picture saved on 9 August 2001."
+  },
+  "vent_period": {
+   "introduced": "generic",
+   "source": "",
+   "note": "Plain rows of punched slots in a sheet metal case; the 2017 enclosure page is used only for the picture of a slot, a form as old as sheet metal cases."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "overall length, width, height",
+   "mm": [
+    189,
+    120,
+    94
+   ],
+   "from": "game mesh measured"
+  },
+  {
+   "what": "cover sheet",
+   "mm": 1.2,
+   "from": "photo proportion of the folded edge in g2-air-supply-front"
+  },
+  {
+   "what": "front plate sunk",
+   "mm": 3,
+   "from": "game mesh front view"
+  },
+  {
+   "what": "gauge outer diameter",
+   "mm": 42,
+   "from": "game picture: 84 px of 240 px width"
+  },
+  {
+   "what": "knob across flats and height",
+   "mm": [
+    27,
+    9
+   ],
+   "from": "game mesh"
+  },
+  {
+   "what": "vent field length and height",
+   "mm": [
+    52,
+    34
+   ],
+   "from": "game mesh side view"
+  },
+  {
+   "what": "vent slot",
+   "mm": [
+    2.2,
+    15
+   ],
+   "from": "eight slots in two rows fill the field; proportion of g2-air-supply-slots"
+  },
+  {
+   "what": "hose port across flats",
+   "mm": 14,
+   "from": "game mesh back view"
+  },
+  {
+   "what": "foot diameter and height",
+   "mm": [
+    12,
+    4
+   ],
+   "from": "photo proportion, 1 to 10 of the width"
+  }
+ ],
+ "views": {
+  "front": [
+   "g2-air-supply-front",
+   "g2-air-supply-green",
+   "g2-air-supply-source"
+  ],
+  "back": [
+   "g2-air-supply-back",
+   "g2-air-supply-pair"
+  ],
+  "side": [
+   "g2-air-supply-side",
+   "g2-air-supply-vented"
+  ],
+  "top": [
+   "g2-air-supply-vented",
+   "g2-air-supply-slots"
+  ],
+  "underside": {
+   "none": "No photo of the bottom of this small box type was found; sellers show front, back and sides only.",
+   "tried": [
+    "Hokanson AG101 bottom",
+    "cuff inflator air source underside",
+    "small instrument box bottom rubber feet",
+    "mini compressor metal box bottom vents"
+   ],
+   "instead": "The game mesh shows the bottom: the same slot field near the rear and four corner screws; four rubber feet are added like those in g2-centrifuge-bottom."
+  }
+ },
+ "parts": [
+  {
+   "id": "cover",
+   "shape": "U-shaped cover folded from 1.2 mm sheet, 189 x 120 x 94 mm, outer bend radius 2 mm, stands 3 mm over front and 5 mm over the back plate.",
+   "size_mm": [
+    189,
+    120,
+    94
+   ],
+   "joins": "Slides over the inner tray, two screws on every lower side",
+   "photos": [
+    "g2-air-supply-front",
+    "g2-air-supply-side",
+    "g2-air-supply-vented"
+   ],
+   "material": "Pale grey-green paint",
+   "details": [
+    "bend radius 2",
+    "joint to the tray 0.4 mm",
+    "small dent on the top edge",
+    "dark screw at every corner"
+   ]
+  },
+  {
+   "id": "vent-fields",
+   "shape": "Four fields of eight slots 2.2 x 15 mm in two rows, 52 x 34 mm, on both sides, top and bottom, 32 mm from the rear end as in the game; dark inside with fine mesh.",
+   "size_mm": [
+    52,
+    34,
+    1.2
+   ],
+   "joins": "Punched through the cover and tray",
+   "photos": [
+    "g2-air-supply-slots",
+    "g2-air-supply-vented"
+   ],
+   "material": "Pale grey-green paint",
+   "details": [
+    "punch burr inside",
+    "dust on lower slot edges",
+    "mesh 6 mm behind"
+   ]
+  },
+  {
+   "id": "front-plate",
+   "shape": "Flat plate 116 x 90 mm, 2 mm thick, same paint, 3 mm inside the cover edge with 0.5 mm air, four screws.",
+   "size_mm": [
+    116,
+    90,
+    2
+   ],
+   "joins": "Four corner screws into the tray",
+   "photos": [
+    "g2-air-supply-front",
+    "g2-air-supply-source"
+   ],
+   "material": "Pale grey-green paint",
+   "details": [
+    "dark dirt line round the edge",
+    "holes for gauge and knob",
+    "printed marks"
+   ]
+  },
+  {
+   "id": "gauge",
+   "shape": "Round gauge 42 mm, black ring 4 mm wide, white face 34 mm with twelve strokes, needle at 0, domed lens.",
+   "size_mm": [
+    42,
+    42,
+    14
+   ],
+   "joins": "Pushed in from the front, holds by its ring",
+   "photos": [
+    "g2-air-supply-gauge",
+    "g2-air-supply-green"
+   ],
+   "material": "White gauge face",
+   "details": [
+    "ring edge rubbed to metal",
+    "green and red arc",
+    "lens dome 2 mm",
+    "two small face screws"
+   ]
+  },
+  {
+   "id": "knob",
+   "shape": "Round black-grey knob 28 mm across and 13 mm high: skirt with 40 fine ribs, face slightly domed, raised pointer bar 3 mm wide with a white line, 1.2 mm from the plate.",
+   "size_mm": [
+    27,
+    27,
+    9
+   ],
+   "joins": "On a 6 mm shaft with a set screw in the side",
+   "photos": [
+    "g2-air-supply-front-off",
+    "g2-air-supply-gauge"
+   ],
+   "material": "Grey knob plastic",
+   "details": [
+    "pointer ridge with white line",
+    "bevel 1 mm",
+    "grip dirt",
+    "set screw"
+   ]
+  },
+  {
+   "id": "back-plate",
+   "shape": "Dark back plate 116 x 86 mm, 5 mm inside the cover, vent field 34 x 24 mm above, port below at the right.",
+   "size_mm": [
+    116,
+    86,
+    2
+   ],
+   "joins": "Four corner screws",
+   "photos": [
+    "g2-air-supply-back",
+    "g2-air-supply-pair"
+   ],
+   "material": "Dark printed plate",
+   "details": [
+    "two text blocks",
+    "rubbed print by the port",
+    "cord opening"
+   ]
+  },
+  {
+   "id": "hose-port",
+   "shape": "Hex steel fitting 14 mm across flats, 12 mm long with 1/8 inch thread and a barbed nipple 6 mm.",
+   "size_mm": [
+    14,
+    26,
+    14
+   ],
+   "joins": "Screwed in the back plate with a flat washer",
+   "photos": [
+    "g2-air-supply-back",
+    "g2-air-supply-side",
+    "g2-air-supply-gauge"
+   ],
+   "material": "Bare nickel steel",
+   "details": [
+    "thread rings",
+    "wrench marks",
+    "tape rest in the thread"
+   ]
+  },
+  {
+   "id": "hose",
+   "shape": "Clear-grey air hose 8 mm outside, 5 mm inside, two loose loops beside the box, end with a plug connector.",
+   "size_mm": [
+    8,
+    8,
+    900
+   ],
+   "joins": "Pushed 14 mm over the nipple with a spring clip",
+   "photos": [
+    "g2-air-supply-side",
+    "g2-air-supply-green"
+   ],
+   "material": "Grey hose rubber",
+   "details": [
+    "one flat kink",
+    "spring clip",
+    "bend radius 60 mm"
+   ]
+  },
+  {
+   "id": "cord",
+   "shape": "Black cord 6 mm through a grommet at the lower left of the back, to a wall plug.",
+   "size_mm": [
+    6,
+    6,
+    1300
+   ],
+   "joins": "Grommet with 12 mm collar in the back plate",
+   "photos": [
+    "g2-air-supply-back",
+    "g2-air-supply-front"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "grommet ribs",
+    "cord bends down over the counter edge",
+    "dusty top"
+   ]
+  },
+  {
+   "id": "feet",
+   "shape": "Four rubber feet 12 x 4 mm, one gone and only its glue ring left.",
+   "size_mm": [
+    12,
+    12,
+    4
+   ],
+   "joins": "Glued 9 mm from the edges",
+   "photos": [
+    "g2-centrifuge-bottom"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "flat worn",
+    "glue ring brown"
+   ]
+  },
+  {
+   "id": "inner-tray",
+   "shape": "Tray under the cover, zinc sheet 1.2 mm with the pump block 80 x 60 x 50 mm seen dark through the slots.",
+   "size_mm": [
+    182,
+    116,
+    88
+   ],
+   "joins": "Screwed to front and back plate",
+   "photos": [
+    "g2-air-supply-vented",
+    "g2-air-supply-back"
+   ],
+   "material": "Bare nickel steel",
+   "details": [
+    "pump block",
+    "dust layer",
+    "wire pair"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "face-screw",
+   "type": "machine screw M3",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "black, edge bright",
+   "size_mm": [
+    6,
+    6,
+    2.2
+   ],
+   "count": 8,
+   "where": "front and back plate corners",
+   "photos": [
+    "g2-air-supply-front",
+    "g2-air-supply-back"
+   ]
+  },
+  {
+   "id": "cover-screw",
+   "type": "machine screw M3",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "black",
+   "size_mm": [
+    6,
+    6,
+    2.2
+   ],
+   "count": 12,
+   "where": "corners of sides, top and bottom as in the game",
+   "photos": [
+    "g2-air-supply-vented",
+    "g2-air-supply-slots"
+   ]
+  },
+  {
+   "id": "knob-screw",
+   "type": "set screw M3",
+   "head": "headless",
+   "drive": "hex socket 1.5 mm",
+   "finish": "black",
+   "size_mm": [
+    3,
+    3,
+    3
+   ],
+   "count": 1,
+   "where": "knob side",
+   "photos": [
+    "g2-air-supply-front-off"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "knob",
+   "travel": "270 degrees",
+   "gap_mm": "1.2 to the plate"
+  },
+  {
+   "part": "gauge",
+   "travel": "needle 270 degrees, resting at 0",
+   "gap_mm": "0.8 under the lens"
+  },
+  {
+   "part": "hose",
+   "travel": "pulls off",
+   "gap_mm": "tight fit on the nipple"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "name",
+   "text": "ULTOR",
+   "source": "red name at the upper left in the game picture; name replaced",
+   "size_mm": [
+    44,
+    13
+   ],
+   "place": "front plate, upper left",
+   "sits": "red screen print, edges worn through",
+   "only_here": false
+  },
+  {
+   "id": "sub",
+   "text": "AIR SOURCE",
+   "source": "text on the front in g2-air-supply-source",
+   "size_mm": [
+    30,
+    3
+   ],
+   "place": "below the name",
+   "sits": "dark grey print",
+   "only_here": false
+  },
+  {
+   "id": "knob-scale",
+   "text": "SET PRESSURE  0  1  2  3  4  5",
+   "source": "words of g2-air-supply-front; marks round the knob in the game",
+   "size_mm": [
+    40,
+    34
+   ],
+   "place": "round the knob",
+   "sits": "printed, 3 and 4 half gone",
+   "only_here": false
+  },
+  {
+   "id": "gauge-face",
+   "text": "0 20 40 60 80 100 120 140 psi",
+   "source": "face in g2-air-supply-gauge",
+   "size_mm": [
+    34,
+    34
+   ],
+   "place": "gauge",
+   "sits": "printed on white metal",
+   "only_here": false
+  },
+  {
+   "id": "back-text",
+   "text": "CAUTION - SHOCK HAZARD. DO NOT REMOVE COVERS. SERVICE ONLY BY QUALIFIED PERSONNEL",
+   "source": "block on g2-air-supply-back",
+   "size_mm": [
+    42,
+    12
+   ],
+   "place": "back plate",
+   "sits": "pale print, scratched",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Pale grey-green paint",
+   "scan": [
+    "PaintedMetal014",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    136,
+    152,
+    140
+   ],
+   "roughness": [
+    0.45,
+    0.65
+   ],
+   "uv": "Cover unfolded in one strip, plates flat, 12 px per mm",
+   "wear": [
+    {
+     "what": "blotches",
+     "where": "all faces as in the game",
+     "how": "soft lighter and browner clouds 10 to 30 mm"
+    },
+    {
+     "what": "edge wear",
+     "where": "cover front rim, bends",
+     "how": "grey steel, 0.5 to 2 mm"
+    },
+    {
+     "what": "grime",
+     "where": "front plate edge, slots",
+     "how": "dark brown-grey line"
+    },
+    {
+     "what": "ring stain",
+     "where": "top",
+     "how": "one cup ring 62 mm, very faint"
+    }
+   ]
+  },
+  {
+   "name": "White gauge face",
+   "scan": [
+    "Paper001",
+    "Fingerprints002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    208,
+    207,
+    199
+   ],
+   "roughness": [
+    0.15,
+    0.5
+   ],
+   "uv": "Flat, 26 px per mm, lens as own clear layer",
+   "wear": [
+    {
+     "what": "yellowed",
+     "where": "lower face",
+     "how": "light"
+    },
+    {
+     "what": "scratches",
+     "where": "lens",
+     "how": "fine"
+    },
+    {
+     "what": "dust",
+     "where": "lens foot",
+     "how": "grey ring"
+    }
+   ]
+  },
+  {
+   "name": "Grey knob plastic",
+   "scan": [
+    "Plastic010",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    92,
+    95,
+    92
+   ],
+   "roughness": [
+    0.45,
+    0.65
+   ],
+   "uv": "Small island, 14 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "shine",
+     "where": "corners",
+     "how": "smoother"
+    },
+    {
+     "what": "dirt",
+     "where": "pointer foot",
+     "how": "dark"
+    },
+    {
+     "what": "chip",
+     "where": "one corner",
+     "how": "1 mm"
+    }
+   ]
+  },
+  {
+   "name": "Dark printed plate",
+   "scan": [
+    "Plastic010",
+    "Scratches003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    56,
+    58,
+    56
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "uv": "Flat, 14 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "rubs",
+     "where": "round the port",
+     "how": "grey"
+    },
+    {
+     "what": "dust",
+     "where": "lower edge",
+     "how": "felt"
+    },
+    {
+     "what": "fade",
+     "where": "text",
+     "how": "uneven"
+    }
+   ]
+  },
+  {
+   "name": "Bare nickel steel",
+   "scan": [
+    "Metal041A",
+    "Rust002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    152,
+    149,
+    141
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "uv": "Small islands, 10 px per mm",
+   "wear": [
+    {
+     "what": "wrench marks",
+     "where": "port corners",
+     "how": "bright"
+    },
+    {
+     "what": "stain",
+     "where": "thread",
+     "how": "brown"
+    },
+    {
+     "what": "dull haze",
+     "where": "flats",
+     "how": "cloudy"
+    }
+   ]
+  },
+  {
+   "name": "Grey hose rubber",
+   "scan": [
+    "Plastic018B"
+   ],
+   "finish": "clear",
+   "rgb": [
+    176,
+    178,
+    172
+   ],
+   "roughness": [
+    0.3,
+    0.5
+   ],
+   "uv": "Strip, 6 px per mm, cut line on the hidden side",
+   "wear": [
+    {
+     "what": "yellowed",
+     "where": "whole hose",
+     "how": "slight, uneven"
+    },
+    {
+     "what": "dirt",
+     "where": "last 80 mm",
+     "how": "grey"
+    },
+    {
+     "what": "kink",
+     "where": "at one place",
+     "how": "white crease"
+    }
+   ]
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    40,
+    40,
+    39
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "uv": "Strip and small islands, 6 px per mm",
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "grey"
+    },
+    {
+     "what": "flat worn",
+     "where": "feet",
+     "how": "smooth"
+    },
+    {
+     "what": "glue",
+     "where": "lost foot",
+     "how": "brown ring"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "cover",
+   "front-plate",
+   "back-plate"
+  ],
+  "labels and print": [
+   "front-plate",
+   "back-plate"
+  ],
+  "seams and panel gaps": [
+   "cover",
+   "front-plate"
+  ],
+  "vents and grilles": [
+   "vent-fields"
+  ],
+  "hinges and latches": {
+   "absent": "Closed box, no hinge"
+  },
+  "feet and casters": [
+   "feet"
+  ],
+  "cables and strain relief": [
+   "cord",
+   "hose"
+  ],
+  "welds": {
+   "absent": "Folded and screwed sheet without welds"
+  },
+  "screens and lights": {
+   "absent": "The game box has no lamp"
+  },
+  "back": [
+   "back-plate",
+   "hose-port"
+  ],
+  "underside": [
+   "vent-fields",
+   "feet"
+  ]
+ },
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 7000,
+   "keeps": "all parts, open slots"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 2800,
+   "keeps": "slots as texture, gauge 24 sided"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 700,
+   "keeps": "box, plates, knob, gauge disc"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 120,
+   "keeps": "box with front texture and knob"
+  }
+ ],
+ "steps": [
+  "Set the game mesh as guide and copy all places of vents, gauge, knob and port.",
+  "Fold the cover with open slot fields, add tray and pump block behind.",
+  "Add front plate with 3 mm step, gauge with lens and needle, six-sided knob with pointer.",
+  "Add back plate with small vent, hex port, nipple, grommet and cord.",
+  "Lay hose loops on the counter and lead the cord to the wall plug.",
+  "Set all corner screws, each turned differently, and three feet plus one glue ring.",
+  "Unwrap on one 1024 sheet with front plate at double density.",
+  "Paint the blotchy grey-green from the scans, then print, wear at the rims and dirt in slots.",
+  "Make lower levels; give the second copy another knob and needle position and hose loop."
+ ],
+ "proof": [
+  "Front corner beside the game picture",
+  "Front plate straight on with gauge and red name",
+  "Back with port and hose beside g2-air-supply-back",
+  "Bottom with vent field and feet",
+  "Close view of slots with depth"
+ ],
+ "reuse": [
+  "wall plug and black cord from the shared cables",
+  "small foot shared with centrifuge"
+ ],
+ "decisions": [
+  {
+   "question": "Teal or pale grey-green paint",
+   "chosen": "Pale grey-green, blotchy",
+   "why": "Color of the game box; less yellow than the usual cream"
+  },
+  {
+   "question": "Red name text on the front",
+   "chosen": "ULTOR in worn red print",
+   "why": "The game shows a red brush-like word that cannot be read; the project name goes there"
+  },
+  {
+   "question": "Size of the box",
+   "chosen": "Game size 189 mm long",
+   "why": "Real air sources are bigger; the counter layout of the game needs the small one"
+  }
+ ],
+ "open": [],
+ "class": "device",
+ "limits": [
+  {
+   "feature": "knob",
+   "original": "A lump with six flat sides, 27 across, with a painted pointer",
+   "real": "A turned or moulded round knob with a grip edge and one pointer line",
+   "photos": [
+    "g2-air-supply-front-off",
+    "g2-air-supply-front"
+   ],
+   "build": "Round knob 28 across with a finely ribbed skirt, domed face and a raised pointer bar, 32 sides near"
+  },
+  {
+   "feature": "gauge",
+   "original": "A small dark smudge with a ring drawn round it",
+   "real": "A round metal ring, printed white face, needle and domed lens",
+   "photos": [
+    "g2-air-supply-gauge",
+    "g2-air-supply-green"
+   ],
+   "build": "Gauge 42 across standing 6 out of the plate with ring, printed face, real needle and lens"
+  },
+  {
+   "feature": "hose port",
+   "original": "A six sided stub that ends open",
+   "real": "A hex fitting is right here, with thread, round nipple and a hose on it",
+   "photos": [
+    "g2-air-supply-back",
+    "g2-air-supply-side"
+   ],
+   "build": "Hex fitting kept because the real one is a hex, with round nipple and a hose pushed on"
+  },
+  {
+   "feature": "vents",
+   "original": "A dark checked square in the picture",
+   "real": "Rows of cut slots with dark space and mesh behind",
+   "photos": [
+    "g2-air-supply-slots",
+    "g2-air-supply-vented"
+   ],
+   "build": "Four fields of eight real slots with the pump seen dark behind"
+  },
+  {
+   "feature": "rear",
+   "original": "A plain dark square",
+   "real": "A printed plate with inlet, warning text and screws",
+   "photos": [
+    "g2-air-supply-back",
+    "g2-air-supply-pair"
+   ],
+   "build": "Dark printed plate with cord, port, warning text and four screws"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a round knob and a large round gauge that read at once",
+   "kept": "Both are round again, the gauge as large as the plate allows and the knob dark on a pale plate"
+  },
+  {
+   "better": "Its teal enamel has depth and a clean shine instead of a washed pale grey",
+   "kept": "The green grey is deepened to a clear sage, with enamel shine and wear only at edges and screws"
+  },
+  {
+   "better": "The rebuilt version has a good printed rear plate, screws and a real hose",
+   "kept": "All of that is kept"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary counters, two boxes",
+   "tattoo shop (sr2_chunk082_tt)",
+   "television studio (sr2_chunk094_cstv)"
+  ]
+ },
+ "photo_sources": {
+  "g2-air-supply-front": {
+   "object": "air supply",
+   "source": "https://shop.unigreenscheme.co.uk/medical-equipment/other-medical/hokanson-e-20-rapid-cuff-inflator-medical-laboratory",
+   "license": "unstated, reference use only"
+  },
+  "g2-air-supply-green": {
+   "object": "air supply",
+   "source": "https://www.ebay.com/itm/277597001895",
+   "license": "unstated, reference use only"
+  },
+  "g2-air-supply-source": {
+   "object": "air supply",
+   "source": "https://www.directbids.com/medical-equipment-auctions/hokanson-ag101-cuff-inflator-air-source-e20-rapid-cuff-inflator-system",
+   "license": "unstated, reference use only"
+  },
+  "g2-air-supply-back": {
+   "object": "air supply",
+   "source": "https://shop.unigreenscheme.co.uk/medical-equipment/other-medical/hokanson-e-20-rapid-cuff-inflator-medical-laboratory",
+   "license": "unstated, reference use only"
+  },
+  "g2-air-supply-pair": {
+   "object": "air supply",
+   "source": "https://www.directbids.com/medical-equipment-auctions/hokanson-ag101-cuff-inflator-air-source-e20-rapid-cuff-inflator-system",
+   "license": "unstated, reference use only"
+  },
+  "g2-air-supply-side": {
+   "object": "air supply",
+   "source": "https://shop.unigreenscheme.co.uk/medical-equipment/other-medical/hokanson-e-20-rapid-cuff-inflator-medical-laboratory",
+   "license": "unstated, reference use only"
+  },
+  "g2-air-supply-vented": {
+   "object": "air supply",
+   "source": "http://www.protocase.com/blog/2017/12/08/ventilation-options-for-your-custom-enclosure/",
+   "license": "unstated, reference use only"
+  },
+  "g2-air-supply-slots": {
+   "object": "air supply",
+   "source": "http://www.protocase.com/blog/2017/12/08/ventilation-options-for-your-custom-enclosure/",
+   "license": "unstated, reference use only"
+  },
+  "g2-air-supply-gauge": {
+   "object": "air supply",
+   "source": "https://shopee.ph/UKI-Air-Flow-Regulator",
+   "license": "unstated, reference use only"
+  },
+  "g2-air-supply-front-off": {
+   "object": "air supply",
+   "source": "https://www.directbids.com/medical-equipment-auctions/hokanson-ag101-cuff-inflator-air-source-e20-rapid-cuff-inflator-system",
+   "license": "unstated, reference use only"
+  },
+  "g2-centrifuge-bottom": {
+   "object": "centrifuge",
+   "source": "https://www.qoovee.com/en/immediate-buy-now/clay-adams-autocrit-420575-ultra-3-micro-hematocrit-centrifuge-rot",
+   "license": "unstated, reference use only"
+  }
+ }
+}

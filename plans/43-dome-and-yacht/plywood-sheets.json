@@ -1,0 +1,420 @@
+{
+ "object": "Loose full size plywood sheets of the derby arena",
+ "slug": "plywood-sheets",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1547,
+   194,
+   3242
+  ],
+  "features": [
+   "two sizes of flat sheet, both lying a little tilted",
+   "D122 larger, D121 smaller",
+   "brown wood with long grain, dark dirt patches on top of it",
+   "texture times tint 135,104,78, with the dirt layer 128,98,74"
+  ],
+  "places": [
+   "sr2_intarmisdome01 D121 and D122 and their copies, 12 objects in both arena areas, leaning on or lying over tires and barrels as small jump boards"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Weathered softwood plywood sheet with several cross glued layers, rough sheathing face with filled knots, used as ramp and cover board",
+  "why": "thin flat wide sheet with one continuous grain picture and layers at the edge is plywood; size class of a 4 by 8 foot sheet, the larger original is about a quarter bigger",
+  "sources": [
+   "library photos g13-ply-layers, g13-ply-torn-edge, g13-ply-face-worn, g13-ply-patched",
+   "library photo g27-pf-plyedge: clean layered edge"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic structural plywood; no product page was matched",
+   "note": "cross glued plywood sheets are far older than 2008 (general knowledge, no page opened)"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Large sheet box, tilted (1547 x 194 x 3242)",
+   "mm": [
+    1547,
+    194,
+    3242
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Small sheet box, tilted (1211 x 85 x 2529)",
+   "mm": [
+    1211,
+    85,
+    2529
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Sheet thickness",
+   "mm": 28,
+   "from": "read from the original side pictures"
+  },
+  {
+   "what": "Layers",
+   "mm": 7,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Bow of the lying sheet",
+   "mm": 22,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Torn corner (up to 160 deep)",
+   "mm": [
+    160
+   ],
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Tire print width",
+   "mm": 200,
+   "from": "from the tread of derby-tires"
+  }
+ ],
+ "views": {
+  "front": [
+   "g13-ply-face-worn",
+   "g13-ply-grey"
+  ],
+  "back": [
+   "g13-ply-patched"
+  ],
+  "side": [
+   "g27-pf-plyedge",
+   "g13-ply-torn-edge"
+  ],
+  "top": [
+   "g13-ply-grey",
+   "g13-ply-face-worn"
+  ],
+  "underside": [
+   "g13-ply-patched",
+   "g13-ply-layers"
+  ]
+ },
+ "parts": [
+  {
+   "id": "large-sheet",
+   "shape": "Thin board bowed 22 along its length and twisted 9, seven visible edge layers, one corner torn back in three steps, two edges with broken outer ply",
+   "size_mm": [
+    1510,
+    28,
+    3210
+   ],
+   "joins": "lies loose on tires, barrels or the dirt; touches at three points",
+   "photos": [
+    "g13-ply-face-worn",
+    "g13-ply-torn-edge"
+   ],
+   "material": "Weathered plywood",
+   "details": [
+    "two football shaped face patches",
+    "old nail holes in rows every 300",
+    "one through crack 400 long"
+   ]
+  },
+  {
+   "id": "small-sheet",
+   "shape": "Second shape: flatter, sawn edges, one long edge crushed soft by wheels, corner lifted 35",
+   "size_mm": [
+    1200,
+    28,
+    2520
+   ],
+   "joins": "lies loose; edge pressed into the dirt",
+   "photos": [
+    "g13-ply-grey",
+    "g13-ply-layers"
+   ],
+   "material": "Weathered plywood",
+   "details": [
+    "outer ply peeling in a 300 long tongue",
+    "boot prints"
+   ]
+  },
+  {
+   "id": "peeled-ply",
+   "shape": "Lifted tongues of the face layer, 2 thick, curling 10 to 30 up, as separate small geometry",
+   "size_mm": [
+    300,
+    20,
+    70
+   ],
+   "joins": "still fixed at one end to the face",
+   "photos": [
+    "g13-ply-layers",
+    "g13-ply-patched"
+   ],
+   "material": "Weathered plywood",
+   "details": [
+    "lighter clean wood where the tongue was",
+    "three on the large, two on the small sheet"
+   ]
+  },
+  {
+   "id": "nail-stubs",
+   "shape": "Bent and pulled nails left in the sheet, two with a torn scrap of black roofing paper under the head",
+   "size_mm": [
+    9,
+    30,
+    9
+   ],
+   "joins": "through the sheet, points show below",
+   "photos": [
+    "g13-ply-patched"
+   ],
+   "material": "Rusty nail steel",
+   "details": [
+    "rust ring in the wood round each"
+   ]
+  },
+  {
+   "id": "underside-face",
+   "shape": "Rougher lower face with open knots, glue lines and a dirt print where it lay",
+   "size_mm": [
+    1510,
+    2,
+    3210
+   ],
+   "joins": "lower face of the same boards",
+   "photos": [
+    "g13-ply-patched",
+    "g13-ply-layers"
+   ],
+   "material": "Weathered plywood",
+   "details": [
+    "stamp faded to an illegible red-brown smear",
+    "pale strip where another board covered it"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "pulled-nails",
+   "type": "common nail",
+   "head": "flat round 7",
+   "drive": "hammered",
+   "finish": "brown rust",
+   "size_mm": [
+    3.3,
+    64
+   ],
+   "count": 9,
+   "where": "two rows in both sheets",
+   "photos": [
+    "g13-ply-patched"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Weathered plywood",
+   "scan": [
+    "plywood",
+    "Wood066",
+    "Smear005",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.502,
+    0.384,
+    0.29
+   ],
+   "roughness": [
+    0.65,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "tire marks",
+     "where": "middle, along the length",
+     "how": "black-brown tread bars 200 wide"
+    },
+    {
+     "what": "clay",
+     "where": "low spots and edges",
+     "how": "dried brown film 92,74,54"
+    },
+    {
+     "what": "greying",
+     "where": "faces that lay up",
+     "how": "silver-grey on the raised grain"
+    },
+    {
+     "what": "splinters",
+     "where": "edges",
+     "how": "light fresh wood in dark dirty wood"
+    }
+   ],
+   "uv": "large sheet 2048 by 1024 on its own, small sheet another 2048 by 1024, edges on a trim strip with seven layers"
+  },
+  {
+   "name": "Rusty nail steel",
+   "scan": [
+    "Rust003",
+    "Metal064"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.329,
+    0.227,
+    0.165
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "all over",
+     "how": "brown crust"
+    },
+    {
+     "what": "bent bright spot",
+     "where": "bend",
+     "how": "grey"
+    },
+    {
+     "what": "stain",
+     "where": "wood around",
+     "how": "dark ring"
+    }
+   ],
+   "uv": "small area 64 by 64 on the wood sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Weathered plywood",
+   "Rusty nail steel"
+  ],
+  "labels and print": {
+   "absent": "the lumber stamp is only an illegible smear"
+  },
+  "seams and panel gaps": [
+   "large-sheet",
+   "peeled-ply"
+  ],
+  "vents and grilles": {
+   "absent": "closed board"
+  },
+  "hinges and latches": {
+   "absent": "loose board"
+  },
+  "feet and casters": {
+   "absent": "lies loose on other things"
+  },
+  "cables and strain relief": {
+   "absent": "no electricity"
+  },
+  "welds": {
+   "absent": "wood only"
+  },
+  "screens and lights": {
+   "absent": "no lamp on it"
+  },
+  "back": [
+   "underside-face"
+  ],
+  "underside": [
+   "underside-face",
+   "nail-stubs"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 900,
+   "keeps": "bow, torn corner steps, tongues, nails"
+  },
+  {
+   "triangles": 320,
+   "keeps": "bow and torn corner"
+  },
+  {
+   "triangles": 60,
+   "keeps": "thin bent box with five edges per side"
+  },
+  {
+   "triangles": 12,
+   "keeps": "plain thin box, dirt in picture"
+  }
+ ],
+ "steps": [
+  "Make both boards as thin bowed grids with few long rows along the grain, no extra triangles across flat parts.",
+  "Cut the torn corner in three ply steps and split two edges.",
+  "Add peeled tongues and nail stubs.",
+  "Lay grain along the length and the seven layer strip round the edge.",
+  "Paint tire prints from the arena tire tread, clay, greying and the paler underside print.",
+  "Place the 12 copies with original turns and tilt; let each touch its supports."
+ ],
+ "proof": [
+  "Beside D122 and D121 from above and from the edge.",
+  "Edge close-up: seven layers and torn corner.",
+  "Underside of a leaning copy.",
+  "Contact check on tires: no gap at the touching points.",
+  "Average colour near 128,98,74."
+ ],
+ "reuse": [
+  "derby-tires: tread pattern for the tire prints"
+ ],
+ "decisions": [
+  {
+   "question": "How thick should it be?",
+   "chosen": "28 with worn edges",
+   "why": "the original board looks this thick; real ramp boards are often 19 to 29"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g13-ply-face-worn": {
+   "object": "ply",
+   "source": "https://www.istockphoto.com/photo/dirty-and-moldy-plywood-gm1176400166-327968544",
+   "license": "unstated, reference use only"
+  },
+  "g13-ply-grey": {
+   "object": "ply",
+   "source": "https://www.dreamstime.com/weathered-plywood-texture-abstract-background-filled-frame-format-image147552717",
+   "license": "unstated, reference use only"
+  },
+  "g13-ply-patched": {
+   "object": "ply",
+   "source": "https://stock.adobe.com/images/old-plywood-background-delamination-of-plywood-layers-of-delaminated-old-plywood/728690678",
+   "license": "unstated, reference use only"
+  },
+  "g27-pf-plyedge": {
+   "object": "news desk platform",
+   "source": "https://commons.wikimedia.org/wiki/File:Birke_Multiplex.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g13-ply-torn-edge": {
+   "object": "ply",
+   "source": "https://www.istockphoto.com/photo/plywood-decking-damage-and-water-stains-from-rain-water-standing-gm1722496036-540933945",
+   "license": "unstated, reference use only"
+  },
+  "g13-ply-layers": {
+   "object": "ply",
+   "source": "https://www.istockphoto.com/photo/plywood-decking-damage-and-water-stains-from-rain-water-standing-gm1722496152-540933940",
+   "license": "unstated, reference use only"
+  }
+ }
+}

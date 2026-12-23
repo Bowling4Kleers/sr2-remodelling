@@ -1,0 +1,616 @@
+{
+ "original": {
+  "size_mm": [
+   3890,
+   3900,
+   5470
+  ],
+  "features": [
+   "slim cream trunk (.81,.75,.58) with dark marks",
+   "narrow light crown, bare below 1.3 m",
+   "bright green leaves (.39,.50,.27)",
+   "smallest tree of the island"
+  ],
+  "places": [
+   "PI140_Tree08 at x 1556.68, z -954.86 and PI140_Tree09 at x 1566.20, z -950.01 in sr2_chunk140, both 5.5 m high, in the yard garden",
+   "not in inventory.json"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; SR2 shows an old SpeedTree with few triangles and leaf cards that always turn to the camera",
+   "leaf cards are clumps of leaves in one flat picture, seen from inside they are empty",
+   "the trunk has a visible repeat and no roots; it stands on the ground like a post"
+  ],
+  "keep": [
+   "height, crown outline, lean and trunk place of every copy",
+   "mean leaf and bark colour"
+  ]
+ },
+ "counterpart": {
+  "variant": "Quaking aspen, Populus tremuloides, young single stemmed tree",
+  "why": "SR2 names it European aspen, but the bark picture is cream with black scars, which is the mark of the American species that grows wild round the northern lakes; leaf and crown shape are nearly the same.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Populus_tremuloides (read: 15 to 18 m, trunk about 25 cm, nearly round leaves 4 to 6 cm with small rounded teeth, flat leaf stalk 3 to 7 cm, whitish or pale green bark with thick black scars and knots, catkins 4 to 6 cm, sprouts from roots)",
+   "https://www.inaturalist.org/observations/200923458 (photo of a pale trunk with knots)",
+   "https://www.inaturalist.org/observations/91486447 (photo of a bark scar)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://en.wikipedia.org/wiki/Populus_tremuloides (read: 15 to 18 m, trunk about 25 cm, nearly round leaves 4 to 6 cm with small rounded teeth, flat leaf stalk 3 to 7 cm, whitish or pale green bark with thick black scars and knots, catkins 4 to 6 cm, sprouts from roots)",
+   "note": "Living wild tree of North America; no product and no year."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "width x depth x height",
+   "mm": [
+    3890,
+    3900,
+    5470
+   ],
+   "from": "measured on the SR2 tree at scale 5.5, zero is the trunk foot"
+  },
+  {
+   "what": "trunk width at 1.4 m",
+   "mm": 70,
+   "from": "measured on the SR2 tree"
+  },
+  {
+   "what": "trunk foot width at the ground",
+   "mm": 230,
+   "from": "measured on the SR2 tree"
+  },
+  {
+   "what": "lowest leaves above the ground",
+   "mm": 1340,
+   "from": "measured on the SR2 tree"
+  },
+  {
+   "what": "leaf width",
+   "mm": [
+    40,
+    60
+   ],
+   "from": "read on the Wikipedia page Populus tremuloides"
+  },
+  {
+   "what": "leaf stalk",
+   "mm": [
+    30,
+    70
+   ],
+   "from": "read on the Wikipedia page Populus tremuloides"
+  },
+  {
+   "what": "black scars",
+   "mm": [
+    15,
+    70
+   ],
+   "from": "estimate from g28-asp-eye, made smaller for a thin trunk"
+  },
+  {
+   "what": "new shoot card",
+   "mm": [
+    300,
+    240
+   ],
+   "from": "chosen so leaves keep real size"
+  }
+ ],
+ "views": {
+  "front": [
+   "g28-asp-snow",
+   "g28-asp-stand"
+  ],
+  "back": [
+   "g28-asp-knot",
+   "g28-asp-back"
+  ],
+  "side": [
+   "g28-asp-shrub",
+   "g28-asp-wind"
+  ],
+  "top": [
+   "g28-asp-face",
+   "g28-asp-twig"
+  ],
+  "underside": [
+   "g28-asp-under"
+  ]
+ },
+ "parts": [
+  {
+   "id": "trunk",
+   "shape": "Slim, slightly curved trunk with smooth cream skin, thin dark cross lines and black eye shaped scars below each branch.",
+   "size_mm": [
+    70,
+    70,
+    4300
+   ],
+   "joins": "rises from the root foot to the crown top",
+   "photos": [
+    "g28-asp-eye",
+    "g28-asp-snow",
+    "g28-asp-knot",
+    "g28-asp-black"
+   ],
+   "material": "Bark",
+   "details": [
+    "scars every 200 to 500 mm",
+    "chalky dust on the sunny side",
+    "greenish on the shaded side"
+   ]
+  },
+  {
+   "id": "root-foot",
+   "shape": "Trunk foot where the wood spreads into roots: folds between the roots, soil and dead leaves in the hollows, no straight cut line at the ground.",
+   "size_mm": [
+    230,
+    230,
+    150
+   ],
+   "joins": "runs 200 mm under the ground sheet, rim hidden by soil and leaves",
+   "photos": [
+    "g28-asp-foot",
+    "g28-asp-black"
+   ],
+   "material": "Bark",
+   "details": [
+    "dark rough skin on the lowest 150 mm",
+    "three thin roots",
+    "grass up to the bark"
+   ]
+  },
+  {
+   "id": "limbs",
+   "shape": "About 18 thin limbs, short, rising at 45 degrees, pale with a dark ring at the joint.",
+   "size_mm": [
+    1700,
+    25,
+    1200
+   ],
+   "joins": "leave the trunk above 1.2 m",
+   "photos": [
+    "g28-asp-knot",
+    "g28-asp-snow",
+    "g28-asp-under",
+    "g28-asp-shrub"
+   ],
+   "material": "Bark",
+   "details": [
+    "knotted ends",
+    "some dead thin ones below",
+    "smooth joints"
+   ]
+  },
+  {
+   "id": "leaf-shoots",
+   "shape": "Open cards with 6 to 10 round leaves on long flat stalks that hang and point every way.",
+   "size_mm": [
+    300,
+    240,
+    120
+   ],
+   "joins": "sit at the ends of the limbs",
+   "photos": [
+    "g28-asp-leaf",
+    "g28-asp-face",
+    "g28-asp-back",
+    "g28-asp-twig"
+   ],
+   "material": "AspenLeaf",
+   "details": [
+    "small rounded teeth",
+    "pale dull back",
+    "long gaps between leaves"
+   ]
+  },
+  {
+   "id": "twigs",
+   "shape": "Thin shiny red brown twigs with pointed brown buds between the leaves.",
+   "size_mm": [
+    350,
+    5,
+    5
+   ],
+   "joins": "between limb and leaves",
+   "photos": [
+    "g28-asp-twig",
+    "g28-asp-leaf"
+   ],
+   "material": "AspenTwig",
+   "details": [
+    "buds 5 to 8 mm",
+    "knobby year joints",
+    "pale pores"
+   ]
+  },
+  {
+   "id": "root-sprouts",
+   "shape": "Four knee high sprouts that come up from the roots in the lawn, each a thin stem with six to nine larger leaves.",
+   "size_mm": [
+    200,
+    200,
+    500
+   ],
+   "joins": "come out of the lawn within 2 m",
+   "photos": [
+    "g28-asp-shrub",
+    "g28-asp-foot"
+   ],
+   "material": "AspenLeaf",
+   "details": [
+    "one stem each",
+    "six to nine leaves",
+    "one bitten off"
+   ]
+  },
+  {
+   "id": "fallen-leaves",
+   "shape": "Few round yellow and brown leaves in the grass under the crown.",
+   "size_mm": [
+    2500,
+    2500,
+    15
+   ],
+   "joins": "lies on the ground sheet of group 29",
+   "photos": [
+    "g28-asp-mine",
+    "g28-asp-twig"
+   ],
+   "material": "DeadAspenLeaf",
+   "details": [
+    "yellow with black dots",
+    "pale backs up",
+    "sparse"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "trunk",
+   "travel": "bends 10 to 60 mm at the top in normal wind, 200 mm in storm, slow 0.25 per second",
+   "gap_mm": "none"
+  },
+  {
+   "part": "limbs",
+   "travel": "30 to 150 mm at the ends, each limb with its own time shift",
+   "gap_mm": "none"
+  },
+  {
+   "part": "leaf-shoots",
+   "travel": "15 to 50 mm sway with 5 to 15 mm quick tremble, visible even in light wind",
+   "gap_mm": "none"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Bark",
+   "scan": [
+    "Bark009",
+    "Bark010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.81,
+    0.745,
+    0.582
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "uv": "Strips along trunk and limbs at 2 px per mm; scars are placed by hand at each limb so there is no repeat.",
+   "wear": [
+    {
+     "what": "black scars",
+     "where": "below each limb",
+     "how": "eye shape with a raised rim"
+    },
+    {
+     "what": "green tint",
+     "where": "shaded side",
+     "how": "thin film"
+    },
+    {
+     "what": "black cracked foot",
+     "where": "lowest 150 mm",
+     "how": "rough dark skin"
+    },
+    {
+     "what": "scratches",
+     "where": "knee height",
+     "how": "brown healed lines"
+    }
+   ],
+   "scan_use": "only the fine cross lines of the scans are used; scars come from g28-asp-eye and g28-asp-knot"
+  },
+  {
+   "name": "AspenLeaf",
+   "scan": [
+    "Leaf003",
+    "Leaf001"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.386,
+    0.498,
+    0.272
+   ],
+   "roughness": [
+    0.35,
+    0.7
+   ],
+   "uv": "One 2048 px atlas with 12 shoots and 10 single leaves, front and back painted apart, about 3 px per mm on leaves; copies differ in color by 8 percent.",
+   "wear": [
+    {
+     "what": "miner trails",
+     "where": "one leaf in ten",
+     "how": "silver winding lines"
+    },
+    {
+     "what": "black spots",
+     "where": "older leaves",
+     "how": "1 to 4 mm"
+    },
+    {
+     "what": "yellow edge",
+     "where": "a few low leaves",
+     "how": "edge only"
+    }
+   ],
+   "scan_use": "library leaf scan gives only fine relief and vein depth; the picture is cut from the g28 photos",
+   "scan_to_add": "Nearest atlases to add: ambientCG LeafSet023 or LeafSet004 (heart shaped leaves, both sides); the teeth come from the photos. The ambientCG leaf atlases are not in the library catalog yet; their previews were looked at on ambientcg.com.",
+   "light_through": 0.45
+  },
+  {
+   "name": "AspenTwig",
+   "scan": [
+    "Bark012"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.38,
+    0.29,
+    0.23
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "uv": "Strips at 3 px per mm on the bark sheet.",
+   "wear": [
+    {
+     "what": "shine",
+     "where": "young wood",
+     "how": "smooth brown"
+    },
+    {
+     "what": "grey skin",
+     "where": "older wood",
+     "how": "matt film"
+    },
+    {
+     "what": "scars",
+     "where": "leaf places",
+     "how": "small dark marks"
+    }
+   ]
+  },
+  {
+   "name": "DeadAspenLeaf",
+   "scan": [
+    "ScatteredLeaves001",
+    "forest_leaves_03"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.56,
+    0.47,
+    0.25
+   ],
+   "roughness": [
+    0.75,
+    0.95
+   ],
+   "uv": "Forty single leaf cards on one 512 px sheet and no ground layer.",
+   "wear": [
+    {
+     "what": "dots",
+     "where": "whole leaf",
+     "how": "black spots"
+    },
+    {
+     "what": "curl",
+     "where": "edges",
+     "how": "up to 10 mm"
+    },
+    {
+     "what": "bleaching",
+     "where": "upper side",
+     "how": "pale straw"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Bark",
+   "AspenLeaf",
+   "AspenTwig"
+  ],
+  "labels and print": {
+   "absent": "living tree without a label or tag in the original"
+  },
+  "seams and panel gaps": [
+   "trunk",
+   "limbs"
+  ],
+  "vents and grilles": {
+   "absent": "living tree without grilles"
+  },
+  "hinges and latches": {
+   "absent": "living wood bends, nothing on hinges"
+  },
+  "feet and casters": [
+   "root-foot"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable or guy wire in the original"
+  },
+  "welds": {
+   "absent": "living tree, no metal"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "trunk",
+   "limbs"
+  ],
+  "underside": [
+   "leaf-shoots",
+   "limbs"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 8500,
+   "keeps": "closer than 14 m: 480 leaf cards, twigs, sprouts, scars in relief"
+  },
+  {
+   "triangles": 3300,
+   "keeps": "14 to 36 m: 200 bigger cards"
+  },
+  {
+   "triangles": 1100,
+   "keeps": "36 to 85 m: 75 cards and trunk"
+  },
+  {
+   "triangles": 12,
+   "keeps": "farther than 85 m: picture level of crossed views"
+  }
+ ],
+ "steps": [
+  "Read place, turn, scale and mirror of each SR2 copy from the chunk (the matrices are mirrored, so the tree must be mirrored too) and set zero at the trunk foot.",
+  "Rebuild the slim trunk and 18 limbs along the SR2 branch lines, bare below 1.3 m.",
+  "Paint cream bark and set one black scar under each limb from the photos.",
+  "Cut 12 open shoots from the g28 aspen photos with long flat stalks.",
+  "Fill the narrow crown lightly so that at least a third of the sky shows, inside 150 mm of the SR2 outline.",
+  "Set light-through to 0.45, the highest of the five trees.",
+  "Store wind weights: trunk 0 at the foot to 1 at the top in red, limb weight 0 at the fork to 1 at the end in green, strong leaf tremble around the stalk, 3 to 5 turns per second in blue and one random time shift for each limb in alpha.",
+  "Render the far picture level: 8 side views and 1 top view with color, normal and depth on one 1024 px sheet, crossed by angle, and check the outline against the SR2 tree.",
+  "Add four root sprouts and place the two copies with their own turn."
+ ],
+ "proof": [
+  "tree from four sides next to the SR2 tree with the same camera",
+  "trunk foot at eye height",
+  "view up into the crown against the sun with light through the leaves",
+  "shoot close at 0.5 m, front and back",
+  "all four detail levels at their switch distance",
+  "ten seconds of wind, normal and storm",
+  "the tree at its place in the yard garden"
+ ],
+ "reuse": [
+  "wind setup and far picture maker shared by all five trees",
+  "ground leaves and moss cushions shared with the other trees"
+ ],
+ "cost": "2 copies: 17,000 triangles if both stood near.",
+ "decisions": [
+  {
+   "question": "European aspen as SR2 names it, or quaking aspen?",
+   "chosen": "Quaking aspen",
+   "why": "cream bark with black scars is in the SR2 picture, and it is the native tree of northern lake shores"
+  },
+  {
+   "question": "Thicker trunk, since a real tree of 5.5 m with 70 mm is thin?",
+   "chosen": "Keep 70 mm",
+   "why": "the SR2 trunk size comes first and young aspens are slim"
+  }
+ ],
+ "season": "Late summer. Its hairy catkins (g28-asp-catkin) come before the leaves and are not built.",
+ "leaf_picture_rights": "Photo licenses are in photos.json; many iNaturalist photos are for non commercial use only. Cut the leaf atlas from the CC0, CC BY and public domain ones or from own photos if the model is ever published.",
+ "object": "Young aspen tree (SR2 tree european_aspen_1, 2 copies)",
+ "slug": "aspen-tree",
+ "file": "none yet",
+ "fasteners": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g28-asp-snow": {
+   "object": "aspen tree",
+   "source": "https://www.inaturalist.org/observations/200923458",
+   "license": "unstated, reference use only"
+  },
+  "g28-asp-stand": {
+   "object": "aspen tree",
+   "source": "https://www.inaturalist.org/observations/91486447",
+   "license": "unstated, reference use only"
+  },
+  "g28-asp-knot": {
+   "object": "aspen tree",
+   "source": "https://www.inaturalist.org/observations/200923458",
+   "license": "unstated, reference use only"
+  },
+  "g28-asp-back": {
+   "object": "aspen tree",
+   "source": "https://www.inaturalist.org/observations/45563475",
+   "license": "unstated, reference use only"
+  },
+  "g28-asp-shrub": {
+   "object": "aspen tree",
+   "source": "https://www.inaturalist.org/observations/301160719",
+   "license": "unstated, reference use only"
+  },
+  "g28-asp-wind": {
+   "object": "aspen tree",
+   "source": "https://www.inaturalist.org/observations/6556808",
+   "license": "unstated, reference use only"
+  },
+  "g28-asp-face": {
+   "object": "aspen tree",
+   "source": "https://www.inaturalist.org/observations/296530320",
+   "license": "unstated, reference use only"
+  },
+  "g28-asp-twig": {
+   "object": "aspen tree",
+   "source": "https://www.inaturalist.org/observations/91486447",
+   "license": "unstated, reference use only"
+  },
+  "g28-asp-under": {
+   "object": "aspen tree",
+   "source": "https://www.inaturalist.org/observations/317850170",
+   "license": "unstated, reference use only"
+  },
+  "g28-asp-eye": {
+   "object": "aspen tree",
+   "source": "https://www.inaturalist.org/observations/91486447",
+   "license": "unstated, reference use only"
+  },
+  "g28-asp-black": {
+   "object": "aspen tree",
+   "source": "https://www.inaturalist.org/observations/36484767",
+   "license": "unstated, reference use only"
+  },
+  "g28-asp-foot": {
+   "object": "aspen tree",
+   "source": "https://www.inaturalist.org/observations/187420756",
+   "license": "unstated, reference use only"
+  },
+  "g28-asp-leaf": {
+   "object": "aspen tree",
+   "source": "https://www.inaturalist.org/observations/301160719",
+   "license": "unstated, reference use only"
+  },
+  "g28-asp-mine": {
+   "object": "aspen tree",
+   "source": "https://www.inaturalist.org/observations/9550240",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,413 @@
+{
+ "object": "Dark steel handrails along the curved hall stairs, foyer stairs and platform",
+ "slug": "stair-handrails",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   13988,
+   17000,
+   61000
+  ],
+  "features": [
+   "thin dark round bars that follow every flight and landing",
+   "posts of the same dark steel at even distance from each step",
+   "one level bar at hand height and one lower bar",
+   "about 1 m above the steps",
+   "plain ends without knobs",
+   "game colors, 0 to 255 on screen: A05_DrainPipe2_tm: tint.py 80,80,81 (seen on the faces with its layers 82,82,83)"
+  ],
+  "places": [
+   "sr2_intmumisscimus, 5 object(s), world x, height, z in metres: object 1295 -716.7, 29.0, -1512.0; object 1300 -732.7, 40.4, -1503.7; object 1304 -717.8, 34.0, -1512.9; object 1305 -704.7, 40.4, -1525.8; object 1420 -730.5, 51.7, -1532.9. Rails of the hall stairs, platform and both foyer stairs"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "welded round steel tube stair rail, 42 mm hand bar, 1970s to 1990s",
+  "why": "round tube rails with welded posts follow stairs of any curve and look exactly like the thin bars of the original",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Handrail (read: 0.9 to 1 m height)",
+   "https://en.wikipedia.org/wiki/Stairs (read)",
+   "photos g37-hr-stair, g37-hr-foot, g37-st-guard, g37-gr-rail (seen)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://en.wikipedia.org/wiki/Handrail (read: 0.9 to 1 m height)",
+   "note": "welded tube rails unchanged for many decades"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Hand bar across",
+   "mm": 42,
+   "from": "usual tube size, estimated"
+  },
+  {
+   "what": "Lower bar across",
+   "mm": 27,
+   "from": "estimated"
+  },
+  {
+   "what": "Post across",
+   "mm": 42,
+   "from": "estimated"
+  },
+  {
+   "what": "Rail height",
+   "mm": 1000,
+   "from": "original object 1295, 1300, measured in the picture"
+  },
+  {
+   "what": "Post pitch",
+   "mm": 1300,
+   "from": "original picture, estimated"
+  },
+  {
+   "what": "Whole rails of the foyer (13988 x 61000)",
+   "mm": [
+    13988,
+    61000
+   ],
+   "from": "original object 1420"
+  },
+  {
+   "what": "Clearance to the tread end",
+   "mm": 60,
+   "from": "estimated"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-hr-stair",
+   "g37-st-guard"
+  ],
+  "back": [
+   "g37-hr-stair"
+  ],
+  "side": [
+   "g37-st-guard",
+   "g37-st-kings"
+  ],
+  "top": [
+   "g37-hr-stair",
+   "g37-hr-foot"
+  ],
+  "underside": [
+   "g37-gr-rail",
+   "g37-st-copper"
+  ]
+ },
+ "parts": [
+  {
+   "id": "hand-bar",
+   "shape": "Round tube 42 across swept as one smooth line over flights, turns and landings, no sharp bends smaller than 120 radius",
+   "size_mm": [
+    42,
+    42,
+    12000
+   ],
+   "joins": "welded on post heads, sleeve joint at each landing",
+   "photos": [
+    "g37-hr-stair",
+    "g37-gr-rail"
+   ],
+   "material": "Dark rail steel",
+   "details": [
+    "polished upper face",
+    "weld ground smooth",
+    "sleeve gap"
+   ]
+  },
+  {
+   "id": "lower-bar",
+   "shape": "Tube 27 across parallel to the hand bar at 450 below it, cut short at every post and welded in with a small ground bead",
+   "size_mm": [
+    27,
+    27,
+    12000
+   ],
+   "joins": "welded into the posts",
+   "photos": [
+    "g37-st-guard",
+    "g37-hr-stair"
+   ],
+   "material": "Dark rail steel",
+   "details": [
+    "kicked paint",
+    "small bend",
+    "dust below"
+   ]
+  },
+  {
+   "id": "posts",
+   "shape": "Round posts fixed on the tread box end by a side plate with two bolts, always plumb",
+   "size_mm": [
+    42,
+    1050,
+    42
+   ],
+   "joins": "side plate bolted to the tread end",
+   "photos": [
+    "g37-st-copper",
+    "g37-hr-foot"
+   ],
+   "material": "Dark rail steel",
+   "details": [
+    "plate edge",
+    "bolt heads",
+    "scuffs from shoes"
+   ]
+  },
+  {
+   "id": "landing-flanges",
+   "shape": "Round flanges with cover ring where posts stand on carpet landings",
+   "size_mm": [
+    110,
+    14,
+    110
+   ],
+   "joins": "four anchors below the ring",
+   "photos": [
+    "g37-hr-foot",
+    "g37-gr-base"
+   ],
+   "material": "Dark rail steel",
+   "details": [
+    "ring gap",
+    "cut carpet edge"
+   ]
+  },
+  {
+   "id": "ends",
+   "shape": "Hand bar turned down 90 degrees with a flat cap at start and end, reaching 300 past the last step",
+   "size_mm": [
+    42,
+    200,
+    300
+   ],
+   "joins": "welded elbow and cap",
+   "photos": [
+    "g37-st-guard",
+    "g37-gr-rail"
+   ],
+   "material": "Dark rail steel",
+   "details": [
+    "cap weld",
+    "chipped paint",
+    "old sticker rest"
+   ]
+  },
+  {
+   "id": "wall-brackets",
+   "shape": "Bent brackets where the rail runs beside concrete, 75 clear of the wall",
+   "size_mm": [
+    70,
+    75,
+    70
+   ],
+   "joins": "plate with three screws",
+   "photos": [
+    "g37-st-guard"
+   ],
+   "material": "Dark rail steel",
+   "details": [
+    "screws with paint in the slot",
+    "grey rub line on the wall"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plate-bolt",
+   "type": "hex bolt with washer",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dark paint, chipped",
+   "size_mm": [
+    17,
+    8
+   ],
+   "count": 260,
+   "where": "side plates",
+   "photos": [
+    "g37-st-copper"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dark rail steel",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    80,
+    80,
+    81
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "hand polish",
+     "where": "top of the hand bar",
+     "how": "smooth brighter grey band"
+    },
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and touch places",
+     "how": "dark grey steel line 1 to 3 wide"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and joints",
+     "how": "bare spots 2 to 10, some with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "grey film with finger wipes"
+    }
+   ],
+   "uv": "trim sheet 1024 px per m along the bar, each bar offset; edge wear from a curvature mask"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark rail steel"
+  ],
+  "labels and print": {
+   "absent": "no words on it in the original"
+  },
+  "seams and panel gaps": [
+   "hand-bar",
+   "posts"
+  ],
+  "vents and grilles": {
+   "absent": "no openings for air on it"
+  },
+  "hinges and latches": {
+   "absent": "no moving joint on it"
+  },
+  "feet and casters": [
+   "landing-flanges"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable belongs to it"
+  },
+  "welds": [
+   "hand-bar",
+   "posts"
+  ],
+  "screens and lights": {
+   "absent": "no lamp belongs to it"
+  },
+  "back": [
+   "posts"
+  ],
+  "underside": [
+   "hand-bar"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 7600,
+   "keeps": "12 sided bars, plates, flanges, elbows"
+  },
+  {
+   "triangles": 2900,
+   "keeps": "8 sided, plates as boxes"
+  },
+  {
+   "triangles": 850,
+   "keeps": "4 sided bars"
+  },
+  {
+   "triangles": 200,
+   "keeps": "crossed flat strips"
+  }
+ ],
+ "steps": [
+  "Take the original rail lines and fit smooth curves through them.",
+  "Sweep both bars, then compare it with the original picture.",
+  "Place one post at every fourth step end and at each landing.",
+  "Add side plates, flanges, brackets and ends.",
+  "Check 60 clearance to treads and lit strips.",
+  "Paint polish and scuffs, then compare it with the original picture."
+ ],
+ "proof": [
+  "Rail line over the original in side view.",
+  "Turn at the landing without kink.",
+  "Post foot on tread end at 0.5 m.",
+  "Rail ends turned down.",
+  "Height 1000 plus or minus 30 along the flights."
+ ],
+ "reuse": [
+  "black-bar-railing of this group for tube joints and flanges"
+ ],
+ "decisions": [
+  {
+   "question": "Choice of ends",
+   "chosen": "turned down with cap",
+   "why": "open ends in the original would catch sleeves"
+  },
+  {
+   "question": "Choice of lower bar",
+   "chosen": "kept as one bar",
+   "why": "the original shows two level bars"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g37-hr-stair": {
+   "object": "shell photos",
+   "source": "https://commons.wikimedia.org/wiki/File:Sveaplans_gymn_trappa_1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-st-guard": {
+   "object": "open tread stair",
+   "source": "https://www.wbdg.org/FFC/VA/VACAD/vadetails_division05.pdf (page 3)",
+   "license": "unstated, reference use only"
+  },
+  "g37-st-kings": {
+   "object": "steel stair",
+   "source": "https://commons.wikimedia.org/wiki/File:King%27s_Cross_Central_development_Coal_Drops_Yard_steps,_London,_England.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-hr-foot": {
+   "object": "wired glass partition",
+   "source": "https://commons.wikimedia.org/wiki/File:Age-friendly_stairs_with_2_anti-slip_rubber_lines.jpeg",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-rail": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 4)",
+   "license": "unstated, reference use only"
+  },
+  "g37-st-copper": {
+   "object": "steel stair",
+   "source": "https://commons.wikimedia.org/wiki/File:Copper_Row_access_stairs,_Bermondsey,_London,_England.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-gr-base": {
+   "object": "glass railing",
+   "source": "https://azure.crlaurence.com/techdocs/pdf/11M0308_P-Series_Post_Railing.pdf (page 9)",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,702 @@
+{
+ "object": "Small two engine airliner, cream above and red below, hung nose down",
+ "slug": "jet-airliner",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   30930,
+   11335,
+   30732
+  ],
+  "features": [
+   "cream upper half and red lower half with a sharp line along the body",
+   "grey silver wings with flap fairings and red front edges",
+   "red patch on the tail and fin",
+   "one engine under each wing with a cone at the back",
+   "row of dark windows and doors",
+   "wheels down with paired tyres",
+   "grey tail cone",
+   "game colors, 0 to 255 on screen: 737Jet_2: tint.py 120,125,124 (seen on the faces with its layers 122,128,126) | 737Jet_8: tint.py 130,47,47 | 737Jet_1: tint.py 144,137,97 (seen on the faces with its layers 144,137,98) | 737Jet_5: tint.py 134,127,90 (seen on the faces with its layers 128,122,86) | 737Jet_42: tint.py 55,55,54 (seen on the faces with its layers 55,54,50) | 737Jet_7: tint.py 138,131,93 (seen on the faces with its layers 137,131,93)"
+  ],
+  "places": [
+   "sr2_intmumisscimus, 1 object(s), world x, height, z in metres: object 1288 -699.5, 57.6, -1515.8. The largest exhibit; it hangs in the big hall at a steep angle"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Boeing 737-200 size with the wing engine pods of the first models, 1968",
+  "why": "length 30.73 m equals the read 30.53 m of the 737-200 and the texture names say 737; the span of 30.93 m stays 2.6 m wider as in the game",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boeing_737 - introduced 10 February 1968, 737-200 length 30.53 m, span 28.35 m, height 11.23 m, body width 12 ft 4 in (read)",
+   "https://en.wikipedia.org/wiki/Pratt_&_Whitney_JT8D - engine of the early 737, introduced 1963 (read)",
+   "original textures 737Jet_* (seen)"
+  ],
+  "period": {
+   "introduced": 1968,
+   "source": "https://en.wikipedia.org/wiki/Boeing_737 (read: introduction 10 February 1968)",
+   "note": "airliner type of 1968"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole plane, span x height x length (30930 x 11335 x 30732)",
+   "mm": [
+    30930,
+    11335,
+    30732
+   ],
+   "from": "original object 1288, own axes"
+  },
+  {
+   "what": "Real plane (28350 x 11230 x 30530)",
+   "mm": [
+    28350,
+    11230,
+    30530
+   ],
+   "from": "737-200 column of the page"
+  },
+  {
+   "what": "Body across",
+   "mm": 3760,
+   "from": "page: 12 ft 4 in"
+  },
+  {
+   "what": "Main wheel (1000 x 360)",
+   "mm": [
+    1000,
+    360
+   ],
+   "from": "original view from below, estimated"
+  },
+  {
+   "what": "Window pitch",
+   "mm": 508,
+   "from": "estimated from picture g37-je-pod and the original row"
+  },
+  {
+   "what": "Engine pod (1250 x 4600)",
+   "mm": [
+    1250,
+    4600
+   ],
+   "from": "original view from below, estimated"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-je-model"
+  ],
+  "back": [
+   "g37-je-back"
+  ],
+  "side": [
+   "g37-je-pod",
+   "g37-jt-nacelle"
+  ],
+  "top": {
+   "none": "No photo from above of a hung 737 was found in the allowed sources",
+   "tried": [
+    "Wikipedia article images Boeing 737",
+    "Wikipedia article images Boeing 737 (original)"
+   ],
+   "instead": "the original top picture gives color areas, flap lines and hatch places"
+  },
+  "underside": [
+   "g37-jt-under",
+   "g37-je-pod"
+  ]
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "Round body 3760 across with 28 sides near, skin laps every 2.5 m, cream and red meeting at a straight line, doors with 6 gap",
+   "size_mm": [
+    3760,
+    4000,
+    29500
+   ],
+   "joins": "wing box passes through with a smooth belly fairing",
+   "photos": [
+    "g37-je-pod",
+    "g37-je-model"
+   ],
+   "material": "Cream airliner paint",
+   "details": [
+    "window frames with rounded corners",
+    "door handles in dishes",
+    "blade aerials",
+    "drain masts",
+    "static plates"
+   ]
+  },
+  {
+   "id": "cockpit-nose",
+   "shape": "Rounded nose with a black weather cap line and six front panes, small roof panes, wipers parked",
+   "size_mm": [
+    3000,
+    2400,
+    2600
+   ],
+   "joins": "nose cap hinged above",
+   "photos": [
+    "g37-je-model"
+   ],
+   "material": "Cream airliner paint",
+   "details": [
+    "wipers",
+    "pitot tubes",
+    "pane seals",
+    "latches on the cap"
+   ]
+  },
+  {
+   "id": "wings",
+   "shape": "Swept wings with flaps, ailerons and spoilers as own pieces with 15 gap, red front edge, four canoe fairings per side",
+   "size_mm": [
+    30930,
+    1700,
+    7000
+   ],
+   "joins": "joined at the body with a fillet",
+   "photos": [
+    "g37-je-pod",
+    "g37-je-open"
+   ],
+   "material": "Dull aluminium skin",
+   "details": [
+    "fuel caps",
+    "fairing screws",
+    "tip lamp glass, dead",
+    "walkway lines"
+   ]
+  },
+  {
+   "id": "engines",
+   "shape": "Two long pods with round open mouth, first fan stage of 27 blades and cone, dark tail pipe and cone",
+   "size_mm": [
+    1250,
+    1250,
+    4600
+   ],
+   "joins": "on short pylons below the wing",
+   "photos": [
+    "g37-je-pod",
+    "g37-je-fan",
+    "g37-je-back"
+   ],
+   "material": "Dull aluminium skin",
+   "details": [
+    "cowl latches below",
+    "fan spiral mark",
+    "oil door",
+    "heat stain round the pipe"
+   ]
+  },
+  {
+   "id": "tail",
+   "shape": "Tall fin with rudder and level tail with elevators, red patch and grey silver metal, tail cone",
+   "size_mm": [
+    11000,
+    5200,
+    5000
+   ],
+   "joins": "level tail pivots through slots in the body",
+   "photos": [
+    "g37-je-model",
+    "g37-je-back"
+   ],
+   "material": "Red airliner paint",
+   "details": [
+    "rudder hinge covers",
+    "static wicks",
+    "tail skid",
+    "slot plates"
+   ]
+  },
+  {
+   "id": "gear",
+   "shape": "Two main legs with paired tyres and one nose leg with small paired tyres in open bays",
+   "size_mm": [
+    5600,
+    1900,
+    1000
+   ],
+   "joins": "legs pivot in bays 400 deep",
+   "photos": [
+    "g37-je-open",
+    "g37-bp-wheel"
+   ],
+   "material": "Dark tyre rubber",
+   "details": [
+    "brake stacks",
+    "hose bundles",
+    "torque links",
+    "hub caps",
+    "bay pipes in the normal map"
+   ]
+  },
+  {
+   "id": "hang-points",
+   "shape": "Six forged eyes on frame plates above wing root, nose and tail, each with shackle and 16 thick steel cable to the roof trusses",
+   "size_mm": [
+    160,
+    200,
+    160
+   ],
+   "joins": "plate bolted to the main frames inside the skin",
+   "photos": [
+    "g37-cs-hang",
+    "g37-bp-hang"
+   ],
+   "material": "Dull steel fittings",
+   "details": [
+    "eye with nut",
+    "shackle with split pin",
+    "two cable clamps",
+    "safety loop"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cowl-latch",
+   "type": "flush hook latch",
+   "head": "flat",
+   "drive": "none",
+   "finish": "bare metal",
+   "size_mm": [
+    90,
+    30
+   ],
+   "count": 8,
+   "where": "engine pod undersides",
+   "photos": [
+    "g37-je-open"
+   ]
+  },
+  {
+   "id": "fairing-screw",
+   "type": "countersunk screw",
+   "head": "flat",
+   "drive": "cross slot",
+   "finish": "bare metal",
+   "size_mm": [
+    8,
+    16
+   ],
+   "count": 160,
+   "where": "flap fairings, normal map only",
+   "photos": [
+    "g37-je-pod"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Cream airliner paint",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    144,
+    137,
+    98
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rain streaks",
+     "where": "below windows and doors",
+     "how": "thin grey runs 200 to 900 long"
+    },
+    {
+     "what": "dust film",
+     "where": "all upward faces, thickest where no cloth reaches",
+     "how": "soft grey layer with a few wipe lanes"
+    },
+    {
+     "what": "chips",
+     "where": "edges of panels, screw heads, steps and handles",
+     "how": "bare metal spots 1 to 6 with a darker rim"
+    },
+    {
+     "what": "oily fingers",
+     "where": "hatches, handles and edges within reach",
+     "how": "darker smooth prints"
+    },
+    {
+     "what": "faded side",
+     "where": "the side that faces the big windows",
+     "how": "slightly paler and duller color"
+    }
+   ],
+   "uv": "one trim sheet with panels, rivet rows and seams at 512 px per m on large skins and 1024 px per m on parts at eye level; second UV set for dust and streaks"
+  },
+  {
+   "name": "Red airliner paint",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    130,
+    47,
+    47
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "dust film",
+     "where": "all upward faces, thickest where no cloth reaches",
+     "how": "soft grey layer with a few wipe lanes"
+    },
+    {
+     "what": "chips",
+     "where": "edges of panels, screw heads, steps and handles",
+     "how": "bare metal spots 1 to 6 with a darker rim"
+    },
+    {
+     "what": "oily fingers",
+     "where": "hatches, handles and edges within reach",
+     "how": "darker smooth prints"
+    },
+    {
+     "what": "faded side",
+     "where": "the side that faces the big windows",
+     "how": "slightly paler and duller color"
+    }
+   ],
+   "uv": "one trim sheet with panels, rivet rows and seams at 512 px per m on large skins and 1024 px per m on parts at eye level; second UV set for dust and streaks"
+  },
+  {
+   "name": "Dull aluminium skin",
+   "scan": [
+    "Metal049B",
+    "Metal048C",
+    "Scratches002",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    122,
+    128,
+    126
+   ],
+   "roughness": [
+    0.22,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "oil streaks",
+     "where": "behind flap fairings",
+     "how": "brown lines with the air flow"
+    },
+    {
+     "what": "dull film",
+     "where": "whole surface, less on ridges",
+     "how": "fine grey oxide with soft clouds"
+    },
+    {
+     "what": "fine scratches",
+     "where": "length direction and round fasteners",
+     "how": "hair lines 10 to 80 long"
+    },
+    {
+     "what": "finger marks",
+     "where": "within reach of visitors",
+     "how": "dark prints with dull edges"
+    },
+    {
+     "what": "dust",
+     "where": "upward faces",
+     "how": "grey film with a clean line at each joint"
+    }
+   ],
+   "uv": "brush direction runs with the length of the part, 1024 px per m; second UV set for dust and heat stains"
+  },
+  {
+   "name": "Dark tinted panes",
+   "scan": [
+    "Fingerprints002",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    63,
+    69,
+    75
+   ],
+   "roughness": [
+    0.04,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "900 to 1600 above the floor, handles",
+     "how": "greasy clouds and prints"
+    },
+    {
+     "what": "dried run marks",
+     "where": "below the upper frame",
+     "how": "thin pale lines from cleaning"
+    },
+    {
+     "what": "edge dust",
+     "where": "lower corners",
+     "how": "grey wedge 5 to 20 wide"
+    }
+   ],
+   "uv": "one sheet per pane, 1024 px per m, dust thicker at the lower edge"
+  },
+  {
+   "name": "Dark tyre rubber",
+   "scan": [
+    "Rubber001",
+    "Rubber004",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    66,
+    66,
+    68
+   ],
+   "roughness": [
+    0.7,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "flat spot",
+     "where": "where the wheel stood for years",
+     "how": "slightly pressed face with fine cracks"
+    },
+    {
+     "what": "grey bloom",
+     "where": "side wall",
+     "how": "pale powdery film"
+    },
+    {
+     "what": "side cracks",
+     "where": "near the rim",
+     "how": "hair lines 5 to 20 long"
+    }
+   ],
+   "uv": "tread as a strip round the tyre, side wall as a ring, 1024 px per m"
+  },
+  {
+   "name": "Dull steel fittings",
+   "scan": [
+    "Metal049B",
+    "Metal048C",
+    "Scratches002",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    173,
+    175,
+    177
+   ],
+   "roughness": [
+    0.22,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull film",
+     "where": "whole surface, less on ridges",
+     "how": "fine grey oxide with soft clouds"
+    },
+    {
+     "what": "fine scratches",
+     "where": "length direction and round fasteners",
+     "how": "hair lines 10 to 80 long"
+    },
+    {
+     "what": "finger marks",
+     "where": "within reach of visitors",
+     "how": "dark prints with dull edges"
+    },
+    {
+     "what": "dust",
+     "where": "upward faces",
+     "how": "grey film with a clean line at each joint"
+    }
+   ],
+   "uv": "brush direction runs with the length of the part, 1024 px per m; second UV set for dust and heat stains"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Cream airliner paint",
+   "Red airliner paint",
+   "Dull aluminium skin",
+   "Dark tinted panes",
+   "Dark tyre rubber"
+  ],
+  "labels and print": {
+   "absent": "the original carries no airline name; the game brand Air HighJack is offered only as a choice"
+  },
+  "seams and panel gaps": [
+   "body",
+   "wings"
+  ],
+  "vents and grilles": [
+   "engines"
+  ],
+  "hinges and latches": [
+   "tail",
+   "wings"
+  ],
+  "feet and casters": [
+   "gear"
+  ],
+  "cables and strain relief": [
+   "hang-points",
+   "gear"
+  ],
+  "welds": {
+   "absent": "riveted aluminium skin, rivets only in the normal map"
+  },
+  "screens and lights": {
+   "absent": "lamps and windows are dark in the original"
+  },
+  "back": [
+   "tail",
+   "engines"
+  ],
+  "underside": [
+   "gear",
+   "wings"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 16000,
+   "keeps": "fan blades, flap gaps, gear, frames of the front panes, fairings"
+  },
+  {
+   "triangles": 6000,
+   "keeps": "windows and doors in the normal map, fan as disc with normal map"
+  },
+  {
+   "triangles": 1800,
+   "keeps": "body 12 sided, gear simple, engines 10 sided"
+  },
+  {
+   "triangles": 450,
+   "keeps": "body 8 sided, wings, tail, pods"
+  }
+ ],
+ "steps": [
+  "Trace the original views and set body, wing and tail to them.",
+  "Build a truly round body and the wing with separate flaps.",
+  "Cut out bays, engine mouths and slots.",
+  "Build engines, gear, nose panes and fairings.",
+  "Bake laps, rivets, doors and windows on tiling trims so no 8k sheet is needed.",
+  "Paint cream, red and bare areas on the lines of the original.",
+  "Add streaks, dust and hang points."
+ ],
+ "proof": [
+  "Color line cream to red at the same height along the whole body.",
+  "From the floor below the wings with flap fairings.",
+  "Engine mouth with fan from the gallery.",
+  "Nose panes and wipers from 4 m.",
+  "Round body without corners at 8 m.",
+  "Six cables reach the roof trusses."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Airline name",
+   "chosen": "no name is put on the plane",
+   "why": "the original shows none; Air HighJack exists in the game brand list if the user wants one"
+  },
+  {
+   "question": "Choice of wing span",
+   "chosen": "original span kept",
+   "why": "the hall and the hanging angle are built around it"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g37-je-model": {
+   "object": "jet engine",
+   "source": "https://commons.wikimedia.org/wiki/File:1-4_SCALE_JT-8D_TURBO_JET_ENGINE_-_NARA_-_17422354.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-je-back": {
+   "object": "jet engine",
+   "source": "https://commons.wikimedia.org/wiki/File:EI-FTV_737_Ryanair_CFM56_VLC_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-je-pod": {
+   "object": "jet engine",
+   "source": "https://commons.wikimedia.org/wiki/File:Pratt-707re-N707HE-071126-25-16.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-jt-nacelle": {
+   "object": "jet airliner",
+   "source": "https://commons.wikimedia.org/wiki/File:Boeing_737-200_(Brasilia_Air_Base)_JT8D.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-jt-under": {
+   "object": "jet airliner",
+   "source": "https://commons.wikimedia.org/wiki/File:Boeing_737-200_planform_view.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-je-open": {
+   "object": "jet engine",
+   "source": "https://commons.wikimedia.org/wiki/File:CFM56_P1220759.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-je-fan": {
+   "object": "jet engine",
+   "source": "https://commons.wikimedia.org/wiki/File:Boeing_737-400_Engine.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g37-bp-wheel": {
+   "object": "yellow biplane",
+   "source": "https://commons.wikimedia.org/wiki/File:North_Pole_Stearman.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g37-cs-hang": {
+   "object": "yellow high wing plane",
+   "source": "https://commons.wikimedia.org/wiki/File:Timm-Cook_Cessna_172_LV_NV.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-bp-hang": {
+   "object": "yellow biplane",
+   "source": "https://commons.wikimedia.org/wiki/File:16_19_061_PT17.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

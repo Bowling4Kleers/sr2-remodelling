@@ -1,0 +1,558 @@
+{
+ "object": "Box truss of steel angles with a lower pipe beam that carries two loudspeakers",
+ "slug": "speaker-hanging-truss",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   9460,
+   3460,
+   2100
+  ],
+  "features": [
+   "square box truss 9440 long of four corner angles 375 by 457, faces 1625 high and 1696 wide with upright bars and crossing thin diagonals, seven fields",
+   "below it one more angle beam 9440 long with open side, 0.9 m lower",
+   "all in one dark blue-grey steel",
+   "texture times tint 51,56,60, with layers 52,57,60"
+  ],
+  "places": [
+   "sr2_intarmisdome01 D42, D45, D48, D49 and four in sr2_intarmisdome_cars, 8 objects round the scoreboard, each on four of the hanging wires of plan arena-rod-lamps"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Welded steel box truss of angle chords, flat uprights and rod cross bracing, as shop built rigging beam",
+  "why": "angle chords with thin crossing bars and a separate lower beam are a shop welded steel truss, not a modern tube truss",
+  "sources": [
+   "library photos g18-sb-lattice, g17-riv-truss and g17-ab-wunder: angle and gusset joints",
+   "library photos g27-tr-side, g27-tr-corner and g27-tr-hung: box truss layout and hanging"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic welded steel box truss; no product page was matched",
+   "note": "angle steel trusses are far older than 2008 (general knowledge, no page opened)"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Corner angle (9440 x 375 x 457)",
+   "mm": [
+    9440,
+    375,
+    457
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Side lattice (8125 x 1625 x 133)",
+   "mm": [
+    8125,
+    1625,
+    133
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Top and bottom lattice (8139 x 62 x 1696)",
+   "mm": [
+    8139,
+    62,
+    1696
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Lower beam (9440 x 530 x 403)",
+   "mm": [
+    9440,
+    530,
+    403
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Drop of the lower beam",
+   "mm": 1436,
+   "from": "measured from beam foot to lower chord foot"
+  },
+  {
+   "what": "Uprights per side",
+   "mm": 6,
+   "from": "counted in the original"
+  },
+  {
+   "what": "Angle steel thickness",
+   "mm": 16,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Diagonal rod",
+   "mm": 32,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Gusset plate (300 x 260 x 10)",
+   "mm": [
+    300,
+    260,
+    10
+   ],
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g27-tr-side",
+   "g18-sb-lattice"
+  ],
+  "back": [
+   "g27-tr-side"
+  ],
+  "side": [
+   "g27-tr-corner",
+   "g17-ab-wunder"
+  ],
+  "top": [
+   "g27-tr-workshop"
+  ],
+  "underside": [
+   "g27-tr-hung",
+   "g18-sb-lattice"
+  ]
+ },
+ "parts": [
+  {
+   "id": "chords",
+   "shape": "Four real L shaped angles with 16 legs, turned with the open side inward as in the end view, cut ends with bolt holes",
+   "size_mm": [
+    9440,
+    375,
+    457
+   ],
+   "joins": "run through the full length, joined at middle by splice plates",
+   "photos": [
+    "g18-sb-lattice",
+    "g17-riv-truss"
+   ],
+   "material": "Blue-grey truss paint",
+   "details": [
+    "mill lip rounded",
+    "splice with eight bolts"
+   ]
+  },
+  {
+   "id": "side-lattice",
+   "shape": "Upright flat bars and pairs of crossing rods in five fields per side, rods touch and are tied at the crossing",
+   "size_mm": [
+    8125,
+    1625,
+    133
+   ],
+   "joins": "ends welded on gussets inside the chords",
+   "photos": [
+    "g18-sb-lattice",
+    "g27-tr-side"
+   ],
+   "material": "Blue-grey truss paint",
+   "details": [
+    "one rod bent",
+    "weld beads"
+   ]
+  },
+  {
+   "id": "top-bottom-lattice",
+   "shape": "Same pattern of cross bars and crossing rods lying flat between the two upper and the two lower chords",
+   "size_mm": [
+    8139,
+    62,
+    1696
+   ],
+   "joins": "welded inside the chord legs",
+   "photos": [
+    "g27-tr-workshop",
+    "g18-sb-lattice"
+   ],
+   "material": "Blue-grey truss paint",
+   "details": [
+    "dust on every upper face",
+    "old cable ties"
+   ]
+  },
+  {
+   "id": "gussets",
+   "shape": "Plates with cut corners at each upright foot, 10 thick, two bolts and weld seam, 48 in total",
+   "size_mm": [
+    300,
+    260,
+    10
+   ],
+   "joins": "lie flat on the chord legs",
+   "photos": [
+    "g17-ab-wunder",
+    "g17-riv-truss"
+   ],
+   "material": "Blue-grey truss paint",
+   "details": [
+    "rust from bolt edges"
+   ]
+  },
+  {
+   "id": "lower-beam",
+   "shape": "Angle beam with open side inward carried by four drop rods from the lower chords; loudspeaker chains lie over it",
+   "size_mm": [
+    9440,
+    530,
+    403
+   ],
+   "joins": "drop rods with eye nut above and nut plus washer below",
+   "photos": [
+    "g27-tr-hung",
+    "g37-tb-set"
+   ],
+   "material": "Blue-grey truss paint",
+   "details": [
+    "polished chain seats",
+    "end caps cut"
+   ]
+  },
+  {
+   "id": "hanging-points",
+   "shape": "Four plates with a hole near the truss corners, shackle and rope thimble with three clips, turnbuckle",
+   "size_mm": [
+    180,
+    420,
+    60
+   ],
+   "joins": "shackle joins the plate to the steel rope from the dome roof",
+   "photos": [
+    "g37-tb-set",
+    "g20-tb-eye",
+    "g27-tr-hung"
+   ],
+   "material": "Dull rigging steel",
+   "details": [
+    "rope end taped",
+    "safety pin"
+   ]
+  },
+  {
+   "id": "cable-tray",
+   "shape": "Loudspeaker cables tied along one lower chord, loops and drops to both cabinets",
+   "size_mm": [
+    9000,
+    60,
+    120
+   ],
+   "joins": "ties every 500; ends in the plugs of plan arena-speaker-cabinets, other end goes up a hanging rope",
+   "photos": [
+    "g27-tr-workshop",
+    "g27-tr-black"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "slack loop at the middle"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "splice-bolts",
+   "type": "hex bolt with nut",
+   "head": "hex 24",
+   "drive": "hex",
+   "finish": "painted, rusty",
+   "size_mm": [
+    16,
+    50
+   ],
+   "count": 32,
+   "where": "four chord splices",
+   "photos": [
+    "g17-ab-wunder"
+   ]
+  },
+  {
+   "id": "rope-clips",
+   "type": "U bolt rope clip",
+   "head": "hex 13 nuts",
+   "drive": "hex",
+   "finish": "zinc",
+   "size_mm": [
+    8,
+    30
+   ],
+   "count": 12,
+   "where": "three per hanging rope",
+   "photos": [
+    "g37-tb-set"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Blue-grey truss paint",
+   "scan": [
+    "PaintedMetal012",
+    "Rust003",
+    "Smear005",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.204,
+    0.224,
+    0.235
+   ],
+   "roughness": [
+    0.5,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "cloudy paint",
+     "where": "wide chords",
+     "how": "grey-blue spots like the original"
+    },
+    {
+     "what": "dust",
+     "where": "top faces",
+     "how": "thick grey-brown"
+    },
+    {
+     "what": "rust",
+     "where": "joints and bolt rims",
+     "how": "orange-brown"
+    },
+    {
+     "what": "rub marks",
+     "where": "chain and rope seats",
+     "how": "bare metal"
+    }
+   ],
+   "uv": "chords on a 2048 by 256 strip, rods on a 1024 by 64 strip"
+  },
+  {
+   "name": "Dull rigging steel",
+   "scan": [
+    "Metal064",
+    "Metal049A",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.455,
+    0.447,
+    0.424
+   ],
+   "roughness": [
+    0.4,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "grease",
+     "where": "rope",
+     "how": "black in the strands"
+    },
+    {
+     "what": "white rust",
+     "where": "clips",
+     "how": "pale"
+    },
+    {
+     "what": "polish",
+     "where": "shackle bow",
+     "how": "bright"
+    }
+   ],
+   "uv": "rigging parts on one 512 sheet, rope strip 256 by 32"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "Scratches003",
+    "SurfaceImperfections013"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.07,
+    0.068,
+    0.065
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "mop haze",
+     "where": "whole face",
+     "how": "grey dried film with level strokes"
+    },
+    {
+     "what": "scuffs",
+     "where": "outer corners",
+     "how": "pale grey rubbed patches"
+    },
+    {
+     "what": "loose ends",
+     "where": "one or two joints",
+     "how": "end stands off 2 to 5 with old brown glue"
+    }
+   ],
+   "uv": "1024 px per m strip, small parts packed on one 512 sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Blue-grey truss paint",
+   "Dull rigging steel"
+  ],
+  "labels and print": {
+   "absent": "no words on the original"
+  },
+  "seams and panel gaps": [
+   "chords",
+   "gussets"
+  ],
+  "vents and grilles": {
+   "absent": "open lattice"
+  },
+  "hinges and latches": [
+   "hanging-points"
+  ],
+  "feet and casters": {
+   "absent": "hangs on ropes"
+  },
+  "cables and strain relief": [
+   "cable-tray"
+  ],
+  "welds": [
+   "gussets",
+   "side-lattice"
+  ],
+  "screens and lights": {
+   "absent": "no lamps on it"
+  },
+  "back": [
+   "chords",
+   "side-lattice"
+  ],
+  "underside": [
+   "lower-beam",
+   "top-bottom-lattice"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 11200,
+   "keeps": "L chords, round rods, gussets, bolts, clips"
+  },
+  {
+   "triangles": 4200,
+   "keeps": "rods 5 sided, gussets as quads"
+  },
+  {
+   "triangles": 900,
+   "keeps": "chords as L, lattice as crossed strips"
+  },
+  {
+   "triangles": 150,
+   "keeps": "chords and lattice pictures on four planes"
+  }
+ ],
+ "steps": [
+  "Copy chord, lattice and beam axes from the nine mesh pieces.",
+  "Sweep the L profile and splice plates; weld uprights and rods to gussets.",
+  "Hang the lower beam with four rods and set the hanging points.",
+  "Join ropes to the wire objects D18 to D33 and their copies so that each touches.",
+  "Tie cables and lead them to the plugs.",
+  "Paint dust, rust and rub marks; place eight trusses with their turns."
+ ],
+ "proof": [
+  "Whole truss from the side beside D42.",
+  "End view: L chords with the open side inward.",
+  "Joint close-up with gusset, weld and crossing rods.",
+  "From below with speakers and chains.",
+  "Rope, clips and shackle at one corner."
+ ],
+ "reuse": [
+  "arena-speaker-cabinets: chains and plugs",
+  "arena-rod-lamps: steel ropes"
+ ],
+ "decisions": [
+  {
+   "question": "Welded or riveted?",
+   "chosen": "welded lattice with bolted splices",
+   "why": "the original shows no rivet heads; thin crossing bars are normally welded"
+  },
+  {
+   "question": "Lower beam floats in the original",
+   "chosen": "four drop rods are added",
+   "why": "the speakers need a load path; rods are thin and keep the outline"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g27-tr-side": {
+   "object": "lighting truss",
+   "source": "https://jthomaseng.com/products/aa/general-purpose-truss-15-×-15",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-lattice": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:Muengstener-Bruecke-Stahl-08158.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g27-tr-corner": {
+   "object": "lighting truss",
+   "source": "https://shopmtn.com/products/jte-general-purpose-truss-20-5-x-20-5-plated",
+   "license": "unstated, reference use only"
+  },
+  "g17-ab-wunder": {
+   "object": "metal bridge",
+   "source": "https://commons.wikimedia.org/wiki/File:Br%C3%BCcke_Blaues_Wunder_17.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g27-tr-workshop": {
+   "object": "lighting truss",
+   "source": "https://commons.wikimedia.org/wiki/File:Aluminium_box_trussing_at_Hatfield_Broad_Oak,_Essex,_England_2.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g27-tr-hung": {
+   "object": "lighting truss",
+   "source": "https://commons.wikimedia.org/wiki/File:E190ww-LDI-1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-riv-truss": {
+   "object": "steel guard tower",
+   "source": "https://commons.wikimedia.org/wiki/File:Hubbr%C3%BCcke_(Magdeburg).Ostteil.Tragwerk.Detail.1.ajb.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-tb-set": {
+   "object": "blue steel benches",
+   "source": "https://commons.wikimedia.org/wiki/File:Turnbuckles.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g20-tb-eye": {
+   "object": "admin building small pieces",
+   "source": "https://oldwestiron.com/products/5-8-dia-eye-to-eye-turnbuckles",
+   "license": "unstated, reference use only"
+  },
+  "g27-tr-black": {
+   "object": "lighting truss",
+   "source": "https://commons.wikimedia.org/wiki/File:Stage_lighting_-_Theatre_Hall_De_Vooruit_as_seen_from_above.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

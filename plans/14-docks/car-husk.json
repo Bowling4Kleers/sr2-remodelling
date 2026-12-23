@@ -1,0 +1,589 @@
+{
+ "object": "Stripped rusty old pickup truck body with loose door (CarHuskD01 + CarHuskDrDA01)",
+ "slug": "car-husk",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   2035,
+   1787,
+   5185
+  ],
+  "features": [
+   "Round shouldered old truck cab with roof, open windscreen and open side doors",
+   "Hood and two front fenders with wheel arches, front end smashed and open",
+   "Flat narrow deck behind the cab instead of a bed, bent rear bumper",
+   "No wheels, no glass, no lamps, no grille",
+   "Seat block and a piece of dash inside",
+   "One loose door with window frame lies beside the body",
+   "White paint with dark red brown rust runs and black green streaks"
+  ],
+  "places": [
+   "2 copies in sr2_chunk140_props, world position x, height, z in metres: object 43 at 1514.8, 9.7, -881.6; object 44 at 1514.8, 9.7, -881.6"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "American half ton pickup of about 1950 (round cab, separate fenders, alligator hood), body on frame, stripped of bed, wheels, glass and trim",
+  "why": "Cab outline, fender arches, hood and split between cab and bed match the photographed trucks of 1947 to 1955. The flat deck behind the cab is the frame with a sheet floor after the bed was taken off.",
+  "sources": [
+   "https://www.ebay.com/motors/blog/a-chevy-3100-truck-barn-find-ready-for-restoration",
+   "https://inthegaragemedia.com/1947-to-1955-chevy-ad-cab-corner-replacement/",
+   "https://commons.wikimedia.org/wiki/Category:Abandoned_trucks"
+  ],
+  "period": {
+   "introduced": "1947",
+   "source": "https://inthegaragemedia.com/1947-to-1955-chevy-ad-cab-corner-replacement/ (truck series sold 1947 to 1955)",
+   "note": "American pickup series with round cab and separate fenders, on sale from 1947 to 1955."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "body",
+   "mm": [
+    2035,
+    1787,
+    5185
+   ],
+   "from": "measured on the original mesh, object 44"
+  },
+  {
+   "what": "loose door",
+   "mm": [
+    553,
+    1412,
+    1073
+   ],
+   "from": "measured on the original mesh, object 43"
+  },
+  {
+   "what": "rear bumper",
+   "mm": [
+    1860,
+    430,
+    413
+   ],
+   "from": "measured on the original mesh, object 44"
+  },
+  {
+   "what": "seat and floor block",
+   "mm": [
+    1346,
+    997,
+    686
+   ],
+   "from": "measured on the original mesh, object 44"
+  },
+  {
+   "what": "cab sheet thickness",
+   "mm": 1.2,
+   "from": "usual body sheet of the type; torn edges are modelled 3 thick to be visible"
+  },
+  {
+   "what": "real truck length",
+   "mm": 4850,
+   "from": "usual length of a short bed half ton truck of about 1950"
+  },
+  {
+   "what": "deck height above the lowest point",
+   "mm": 330,
+   "from": "read from the original side view"
+  },
+  {
+   "what": "gap of cab to deck",
+   "mm": 20,
+   "from": "estimate from photo g14-car-top"
+  }
+ ],
+ "views": {
+  "front": [
+   "g14-car-front",
+   "g14-car-shell"
+  ],
+  "back": [
+   "g14-car-hulk"
+  ],
+  "side": [
+   "g14-car-old",
+   "g14-car-shell"
+  ],
+  "top": [
+   "g14-car-top"
+  ],
+  "underside": [
+   "g14-car-corner"
+  ]
+ },
+ "parts": [
+  {
+   "id": "cab-shell",
+   "shape": "Rounded cab of roof, rear wall with window hole, windscreen frame, two door openings and cowl; roof pressed in by 60 at one corner, lower rear corners rusted through as ragged holes, double walls at the posts",
+   "size_mm": [
+    1720,
+    1250,
+    1450
+   ],
+   "joins": "Stands on the frame on four mounts",
+   "photos": [
+    "g14-car-old",
+    "g14-car-cab",
+    "g14-car-shell",
+    "g14-car-corner"
+   ],
+   "material": "rust streaked white car paint",
+   "details": [
+    "ragged holes with thin edge",
+    "drip rail",
+    "pinch weld with empty rubber channel",
+    "rear window lip"
+   ]
+  },
+  {
+   "id": "hood",
+   "shape": "Long rounded hood with centre crease, sprung open by 40 at the front, two hinge arms behind, folded inner brace visible",
+   "size_mm": [
+    1150,
+    320,
+    1250
+   ],
+   "joins": "On cowl hinges between the fenders",
+   "photos": [
+    "g14-car-front",
+    "g14-car-top"
+   ],
+   "material": "rust streaked white car paint",
+   "details": [
+    "centre crease",
+    "brace holes",
+    "row of badge holes"
+   ]
+  },
+  {
+   "id": "front-fenders",
+   "shape": "Two bulged fenders with deep wheel arches and round empty lamp buckets, right one crushed inward by 120, rolled arch lip",
+   "size_mm": [
+    520,
+    720,
+    1450
+   ],
+   "joins": "Bolted to cowl and radiator frame",
+   "photos": [
+    "g14-car-front",
+    "g14-car-shell",
+    "g14-car-top"
+   ],
+   "material": "rust streaked white car paint",
+   "details": [
+    "lamp bucket with 7 screw holes",
+    "crease lines",
+    "lip torn 90 long"
+   ]
+  },
+  {
+   "id": "nose",
+   "shape": "Open radiator frame, lower apron and two bent grille bars left over, all pushed back at the low corner as in the original front",
+   "size_mm": [
+    1700,
+    560,
+    320
+   ],
+   "joins": "Between the fenders",
+   "photos": [
+    "g14-car-front",
+    "g14-car-shell"
+   ],
+   "material": "rust streaked white car paint",
+   "details": [
+    "empty bolt slots",
+    "two bent bars",
+    "torn apron"
+   ]
+  },
+  {
+   "id": "frame-and-deck",
+   "shape": "Two channel rails 150 high with rivets and five cross pieces, topped by a flat thin sheet deck with folded sides that is dented and holed; axle stubs cut by torch",
+   "size_mm": [
+    1250,
+    330,
+    3000
+   ],
+   "joins": "Carries the cab, runs to the rear bumper",
+   "photos": [
+    "g14-car-old",
+    "g14-car-corner",
+    "g14-car-shell"
+   ],
+   "material": "bare rusty steel",
+   "details": [
+    "rivet heads",
+    "torch cut stubs",
+    "deck holes",
+    "spring hangers"
+   ]
+  },
+  {
+   "id": "rear-bumper",
+   "shape": "Heavy pressed bumper with turned in ends, one end bent up by 90, on two brackets",
+   "size_mm": [
+    1860,
+    430,
+    413
+   ],
+   "joins": "Bolted to the frame ends",
+   "photos": [
+    "g14-car-top",
+    "g14-car-hulk"
+   ],
+   "material": "bare rusty steel",
+   "details": [
+    "bolt holes",
+    "bent bracket",
+    "empty plate slots"
+   ]
+  },
+  {
+   "id": "cab-inside",
+   "shape": "Dash with empty round gauge hole and glove box hole, steering column stump, pedals, floor with ribs, seat frame of springs with a rotten scrap of cover 1346 wide; hollow, never a flat cushion block",
+   "size_mm": [
+    1346,
+    997,
+    686
+   ],
+   "joins": "Inside the cab on the floor",
+   "photos": [
+    "g14-car-cab"
+   ],
+   "material": "bare rusty steel",
+   "details": [
+    "coil springs",
+    "cover scrap with bulge between the wires",
+    "loose wire loop",
+    "column stump"
+   ]
+  },
+  {
+   "id": "loose-door",
+   "shape": "Round shouldered door of outer skin and inner frame with open window frame, belt line, handle hole, two hinge straps, lock slot, lower edge rusted to lace",
+   "size_mm": [
+    553,
+    1412,
+    1073
+   ],
+   "joins": "Lies apart at the place of the original, fits the cab opening",
+   "photos": [
+    "g14-car-shell",
+    "g14-car-cab",
+    "g14-car-rust"
+   ],
+   "material": "rust streaked white car paint",
+   "details": [
+    "two hinge straps",
+    "handle hole",
+    "inner access holes",
+    "lace edge"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "body-bolts",
+   "type": "hex bolt with washer",
+   "head": "hex 14",
+   "drive": "wrench",
+   "finish": "rusted, some holes empty",
+   "size_mm": [
+    8,
+    25
+   ],
+   "count": 22,
+   "where": "fender edges, cowl and hood hinges",
+   "photos": [
+    "g14-car-shell",
+    "g14-car-front"
+   ]
+  },
+  {
+   "id": "frame-rivets",
+   "type": "round head rivet",
+   "head": "dome 18",
+   "drive": "hot set",
+   "finish": "rusted",
+   "size_mm": [
+    11,
+    8
+   ],
+   "count": 30,
+   "where": "frame rails and cross pieces",
+   "photos": [
+    "g14-car-old",
+    "g14-car-corner"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "maker-badge",
+   "text": "PeterLiner",
+   "symbol": "chrome script badge of the game truck maker",
+   "source": "library.py brand truck; the game puts it on its own truck",
+   "size_mm": "62 x 15",
+   "place": "right side of the hood, left badge is missing and leaves two holes",
+   "sits": "thin cast metal badge laid flat on the hood with two pins",
+   "brand": "PeterLiner",
+   "brand_file": "cut/peterliner.png",
+   "brand_texture": "l_peterliner"
+  },
+  {
+   "id": "door-letters",
+   "text": "SEMI BROKEN TRUCK SERVICE",
+   "symbol": "plain painted capitals in two lines",
+   "source": "library.py brand truck; the logo art is sharp to 8 cm only",
+   "size_mm": "letter height 70, width 620",
+   "place": "loose door below the belt line",
+   "sits": "painted flat, nine tenths faded, letters broken by rust",
+   "brand": "Semi Broken Truck Service",
+   "brand_file": "logos/semi-broken-truck-service.png gives the wording; plain text because the letters are wider than 8 cm",
+   "brand_texture": "bboardfran25d_wo"
+  }
+ ],
+ "materials": [
+  {
+   "name": "rust streaked white car paint",
+   "scan": [
+    "PaintedMetal004",
+    "rusty_painted_metal",
+    "Rust007",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    178,
+    182,
+    176
+   ],
+   "roughness": [
+    0.4,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "dark red brown rust runs",
+     "where": "below window lines, roof edge and arches",
+     "how": "62,34,32 with purple core as in the original layer, 20 to 160 wide"
+    },
+    {
+     "what": "orange blisters",
+     "where": "round the holes and drip rail",
+     "how": "122,66,34, raised 1 to 3"
+    },
+    {
+     "what": "black green streaks",
+     "where": "all standing faces downward",
+     "how": "thin, 52,62,50, 2 to 8 wide"
+    },
+    {
+     "what": "chalky flat paint",
+     "where": "roof and hood top",
+     "how": "roughness .85"
+    },
+    {
+     "what": "dent scrapes",
+     "where": "fenders",
+     "how": "bare grey lines"
+    }
+   ],
+   "uv": "Cab, hood, fenders and door on two 1024 sheets at .5 px per mm, left and right sides not mirrored because the runs differ"
+  },
+  {
+   "name": "bare rusty steel",
+   "scan": [
+    "rusty_metal_02",
+    "Rust004",
+    "Metal049A",
+    "Smear007"
+   ],
+   "finish": "textured",
+   "rgb": [
+    88,
+    58,
+    42
+   ],
+   "roughness": [
+    0.6,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "flaking brown rust",
+     "where": "frame and floor",
+     "how": "layers 1 to 3 thick"
+    },
+    {
+     "what": "old oil crust",
+     "where": "frame middle and cross pieces",
+     "how": "34,30,26, roughness .5"
+    },
+    {
+     "what": "dust and sand",
+     "where": "deck and cab floor",
+     "how": "130,116,94 in low places"
+    },
+    {
+     "what": "worn edge",
+     "where": "bumper top",
+     "how": "grey 116,110,102"
+    }
+   ],
+   "uv": "Frame, deck, bumper and inside on one 1024 sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "rust streaked white car paint",
+   "bare rusty steel"
+  ],
+  "labels and print": [
+   "loose-door",
+   "cab-shell"
+  ],
+  "seams and panel gaps": [
+   "hood",
+   "front-fenders",
+   "cab-shell"
+  ],
+  "vents and grilles": [
+   "nose"
+  ],
+  "hinges and latches": [
+   "hood",
+   "loose-door"
+  ],
+  "feet and casters": {
+   "absent": "wheels and axles are gone, the frame lies on the rock"
+  },
+  "cables and strain relief": [
+   "cab-inside"
+  ],
+  "welds": [
+   "frame-and-deck",
+   "cab-shell"
+  ],
+  "screens and lights": {
+   "absent": "lamp buckets are empty, nothing lit"
+  },
+  "back": [
+   "rear-bumper",
+   "cab-shell"
+  ],
+  "underside": [
+   "frame-and-deck"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 8200,
+   "keeps": "double walls at posts, holes, springs, dash, rivets, hinge straps"
+  },
+  {
+   "triangles": 3100,
+   "keeps": "single walls with thick edges, holes as cut-outs, seat frame as cards"
+  },
+  {
+   "triangles": 1000,
+   "keeps": "shell near the original, open cab, frame box"
+  },
+  {
+   "triangles": 210,
+   "keeps": "closed outline with dark window areas"
+  }
+ ],
+ "steps": [
+  "Load objects 44 and 43 and keep both world poses, the body stands steeply on the rocks",
+  "Build the cab from the original outline with rounded panels and thick posts",
+  "Add hood, fenders and nose; crush the right side and spring the hood",
+  "Build frame, deck, stubs and bumper; bend one bumper end",
+  "Fill the cab with dash, column, floor and the spring seat",
+  "Build the loose door and test it in the opening with a 6 gap before placing it apart",
+  "Cut rust holes where water stays: cab corners, door foot, arch lips, deck",
+  "Unwrap and paint the runs along the direction of a truck standing on its wheels, then add newer dirt along the present direction",
+  "Place badge and door letters flat; make the simpler versions"
+ ],
+ "proof": [
+  "Quarter view beside layers.jpg of the original",
+  "Front beside g14-car-front",
+  "Cab inside beside g14-car-cab",
+  "Rust close-up beside g14-car-rust",
+  "Lower side beside g14-car-corner",
+  "Placed on the rock with the loose door",
+  "Four levels in clay"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "White or bare rust?",
+   "chosen": "White paint with dark red brown runs",
+   "why": "The decal layer of the original shows white, red brown and black green; the pictures without that layer look plain white"
+  },
+  {
+   "question": "Is it on wheels or a wreck?",
+   "chosen": "A wreck without wheels that stands steeply on rock",
+   "why": "The original world pose tilts the body; no wheel is in the mesh"
+  },
+  {
+   "question": "Add a bed?",
+   "chosen": "No, only frame and deck",
+   "why": "The original has a flat deck behind the cab"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g14-car-front": {
+   "object": "car husk",
+   "source": "https://www.ebay.com/motors/blog/a-chevy-3100-truck-barn-find-ready-for-restoration",
+   "license": "unstated, reference use only"
+  },
+  "g14-car-shell": {
+   "object": "car husk",
+   "source": "https://inthegaragemedia.com/?p=25117",
+   "license": "unstated, reference use only"
+  },
+  "g14-car-hulk": {
+   "object": "car husk",
+   "source": "https://commons.wikimedia.org/wiki/File:10618_Minor_Damage_(5110090517).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g14-car-old": {
+   "object": "car husk",
+   "source": "https://commons.wikimedia.org/wiki/File:An_old_truck_and_a_well-used_boat_(out_of_water)_at_the_entryway_to_the_Port_Sonoma_Marina_in_Petaluma,_California_LCCN2013630778.tif",
+   "license": "unstated, reference use only"
+  },
+  "g14-car-top": {
+   "object": "car husk",
+   "source": "https://www.ebay.com/motors/blog/a-chevy-3100-truck-barn-find-ready-for-restoration",
+   "license": "unstated, reference use only"
+  },
+  "g14-car-corner": {
+   "object": "car husk",
+   "source": "https://inthegaragemedia.com/1947-to-1955-chevy-ad-cab-corner-replacement/",
+   "license": "unstated, reference use only"
+  },
+  "g14-car-cab": {
+   "object": "car husk",
+   "source": "https://www.ebay.com/motors/blog/a-chevy-3100-truck-barn-find-ready-for-restoration",
+   "license": "unstated, reference use only"
+  },
+  "g14-car-rust": {
+   "object": "car husk",
+   "source": "https://commons.wikimedia.org/wiki/File:011_Corrosion_panneau_arr_D.JPG",
+   "license": "unstated, reference use only"
+  }
+ }
+}

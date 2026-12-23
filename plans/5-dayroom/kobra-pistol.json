@@ -1,0 +1,1442 @@
+{
+ "object": "Kobra pistol",
+ "slug": "kobra-pistol",
+ "file": "SR2_Weapon_Study/Kobra_96/Kobra_LOD0.glb",
+ "original": {
+  "size_mm": [
+   334,
+   34,
+   203
+  ],
+  "features": [
+   "long flat-sided pistol with two stacked round front ends, the lower one larger",
+   "blue-grey steel above, pinkish grey lower shroud with three upright slots open at the bottom",
+   "stepped dark gap line running from the grip to the shroud",
+   "narrow brass band and a brass rectangle beside it on both sides",
+   "scope with thin rear tube and thick front tube, front end cut at a slant",
+   "brown wood grip with wavy grain, blue steel front strap with finger grooves and a flared foot",
+   "word Kobra on the left side only, round lever on the right side only"
+  ],
+  "places": [
+   "carried weapon Holt_55 in items_3d.xtbl, mesh p_holt55, no fixed place in a room",
+   "in-game magazine cover Stilwater Surplus, headline killa kobra"
+  ]
+ },
+ "current": {
+  "faults": [
+   "26 of the materials came out of the texture check as flat: even color, hardly any surface structure",
+   "steel, shroud, magazine and scope all look equally new; wear is only soft clouds",
+   "fine edges are bright all around by the same amount, as if drawn by a rule",
+   "the dark wood stripes across the grip are too strong and even; pores and fine lengthwise grain are missing",
+   "the farthest model still has 46,760 triangles counting both magazines, and each level file is about 125 to 135 MB",
+   "front openings and slots are plain black without dust or edge wear"
+  ],
+  "keep": [
+   "outer shape, proportions and part gaps",
+   "KOBRA lettering, FIRE and SAFE labels",
+   "brass band, brass rectangle, scope shape and screws",
+   "existing node names and pivot points, so the animations go on working"
+  ]
+ },
+ "counterpart": {
+  "variant": "Outside look of a large steel pistol of the Desert Eagle Mark XIX type; wood and polish after a Colt Python with walnut grip",
+  "why": "The Kobra is invented by the game and has no real twin. The Desert Eagle has the same broad flat sides, stepped upper part, slotted screw heads and dark magazine foot, the Python shows wood against blued steel. They serve only for surfaces and small outside details; the shape stays that of the game.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:DesertEagle_50AE.jpg",
+   "https://commons.wikimedia.org/wiki/File:Desert_Eagle_44_mag._private_sale_3.jpg",
+   "https://commons.wikimedia.org/wiki/File:Flickr_-_~Steve_Z~_-_Colt_Python_Stocks_(1).jpg",
+   "https://commons.wikimedia.org/wiki/File:Flickr_-_~Steve_Z~_-_Colt_Python_Barrel.jpg",
+   "https://commons.wikimedia.org/wiki/File:EAW_monta%C5%BEa.JPG",
+   "README.md",
+   "https://www.americanrifleman.org/content/desert-eagle-mark-xix",
+   "https://www.americanrifleman.org/content/a-colt-s-python-primer/"
+  ],
+  "period": {
+   "introduced": "by 1999",
+   "source": "https://www.americanrifleman.org/content/desert-eagle-mark-xix",
+   "note": "American Rifleman says the Mark XIX was released in the mid 1990s, so it was on sale by 1999; no exact year was found in a source that could be read. The pistol of the game itself is invented. The magazine date 5-95 of the model fits this time."
+  },
+  "wood_period": {
+   "introduced": "1955",
+   "source": "https://www.americanrifleman.org/content/a-colt-s-python-primer/",
+   "note": "American Rifleman says the first Colt Pythons left the factory on 2 June 1955. The walnut grip and blue steel in the photos follow this revolver."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "length, thickness, height of the original with scope",
+   "mm": [
+    334,
+    34,
+    203
+   ],
+   "from": "original mesh, source.npz"
+  },
+  {
+   "what": "length and thickness of the current model",
+   "mm": [
+    338,
+    44,
+    272
+   ],
+   "from": "Kobra_LOD0.glb with the long magazine; 44 mm is across the two side buttons of the release"
+  },
+  {
+   "what": "upper cover",
+   "mm": [
+    164,
+    31,
+    47
+   ],
+   "from": "node Sliding cowl"
+  },
+  {
+   "what": "front upper body",
+   "mm": [
+    229,
+    31,
+    29
+   ],
+   "from": "node Horizon"
+  },
+  {
+   "what": "lower shroud",
+   "mm": [
+    133,
+    31,
+    32
+   ],
+   "from": "node Fluted apron"
+  },
+  {
+   "what": "wood grip",
+   "mm": [
+    53,
+    37,
+    93
+   ],
+   "from": "node Sculpted walnut wrap"
+  },
+  {
+   "what": "grip foot",
+   "mm": [
+    64,
+    28,
+    21
+   ],
+   "from": "node Oval grip heel"
+  },
+  {
+   "what": "scope, all parts",
+   "mm": [
+    171,
+    28,
+    37
+   ],
+   "from": "scope nodes from the front edge to the rear trim, clamps included"
+  },
+  {
+   "what": "visible part of the long magazine below the foot",
+   "mm": 73,
+   "from": "foot ends at -98.8 mm, magazine at -172.0 mm"
+  },
+  {
+   "what": "gap between cover and frame",
+   "mm": 0.4,
+   "from": "estimate, chosen so the line is still visible at arm length"
+  },
+  {
+   "what": "gap between wood and steel",
+   "mm": 0.5,
+   "from": "estimate after the thin dark joint in g5-kobra-walnut"
+  }
+ ],
+ "views": {
+  "front": {
+   "none": "No free photo looks straight at the front end of a comparable pistol; every useful one is taken from the side or at an angle.",
+   "tried": [
+    "Commons category Desert Eagle, 44 pictures looked at",
+    "Commons category Colt Python, 40 pictures looked at",
+    "Commons category Telescopic sights, 52 pictures looked at",
+    "Commons category Pistol grips, 5 pictures looked at",
+    "Commons search: Desert Eagle",
+    "Commons search: walnut pistol grip"
+   ],
+   "instead": "Use ref Orthos.png front three-quarter, FinalFront.png and the front view in original_views.png for shape. Both round ends are closed dark cups, 5 mm deep, with a bright worn rim."
+  },
+  "back": {
+   "none": "No free photo looks straight at the rear end of a comparable pistol; every useful one is taken from the side or at an angle.",
+   "tried": [
+    "Commons category Desert Eagle, 44 pictures looked at",
+    "Commons category Colt Python, 40 pictures looked at",
+    "Commons category Telescopic sights, 52 pictures looked at",
+    "Commons category Pistol grips, 5 pictures looked at",
+    "Commons search: Desert Eagle",
+    "Commons search: walnut pistol grip"
+   ],
+   "instead": "Use FinalRear.png, CleanRearMetal.png and the rear view in original_views.png: ribbed spur, tail with shallow trough, end of the scope, wood back of the grip."
+  },
+  "side": [
+   "g5-kobra-black-left",
+   "g5-kobra-steel",
+   "g5-kobra-twotone"
+  ],
+  "top": {
+   "none": "No free photo looks straight at the top of a comparable pistol; every useful one is taken from the side or at an angle.",
+   "tried": [
+    "Commons category Desert Eagle, 44 pictures looked at",
+    "Commons category Colt Python, 40 pictures looked at",
+    "Commons category Telescopic sights, 52 pictures looked at",
+    "Commons category Pistol grips, 5 pictures looked at",
+    "Commons search: Desert Eagle",
+    "Commons search: walnut pistol grip"
+   ],
+   "instead": "Use the from-above view in original_views.png and FinalFront.png: toothed rail, sight rib, scope and clamps seen from above; surfaces after g5-kobra-rail-scratched."
+  },
+  "underside": [
+   "g5-kobra-grip-end"
+  ]
+ },
+ "parts": [
+  {
+   "id": "upper-cover",
+   "shape": "Rounded steel cover over the rear half, highest behind the scope and falling to the tail. Sides are flat with a 6 mm rounded shoulder; a raised step runs along the upper front edge.",
+   "size_mm": [
+    164,
+    31,
+    47
+   ],
+   "joins": "Sits on the frame with a 0.4 mm dark line all around",
+   "photos": [
+    "g5-kobra-black-left",
+    "g5-kobra-steel",
+    "g5-kobra-blued"
+   ],
+   "material": "BluedSteel",
+   "details": [
+    "shallow quarter-round field around the lever, 0.6 mm deep with soft edge",
+    "brush lines run lengthwise",
+    "edge radius 0.8 mm along the step"
+   ]
+  },
+  {
+   "id": "front-body",
+   "shape": "Long upper body with flat side, slanted upper face and narrow flat top. Its front end carries an upright steel yoke around both round ends.",
+   "size_mm": [
+    229,
+    31,
+    29
+   ],
+   "joins": "Meets the cover in an upright joint; shroud hangs below it",
+   "photos": [
+    "g5-kobra-black-left",
+    "g5-kobra-steel",
+    "g5-kobra-blued"
+   ],
+   "material": "BluedSteel",
+   "details": [
+    "lettering field left smooth",
+    "slanted face catches a narrow long highlight",
+    "lower edge has a 1 mm dark line toward the shroud"
+   ]
+  },
+  {
+   "id": "front-yoke",
+   "shape": "Upright steel block with cut corners that ties the upper and lower round end together, flat front face, one slotted screw on each side.",
+   "size_mm": [
+    15,
+    37,
+    49
+   ],
+   "joins": "Encloses the front of upper body and shroud",
+   "photos": [
+    "g5-kobra-black-left"
+   ],
+   "material": "BluedSteel",
+   "details": [
+    "front corners cut 3 mm",
+    "edges rubbed bright from laying the prop down",
+    "faint soot-grey film around the upper round end"
+   ]
+  },
+  {
+   "id": "round-ends",
+   "shape": "Two short round collars at the front, the upper 18.5 mm and the lower 21.6 mm across, each with a rounded rim. Modeled only as closed dark cups 5 mm deep.",
+   "size_mm": [
+    28,
+    22,
+    47
+   ],
+   "joins": "Stand 7 mm out of the yoke at the top, 5 mm at the bottom",
+   "photos": [
+    "g5-kobra-blued",
+    "g5-kobra-old-steel"
+   ],
+   "material": "DarkSteel",
+   "details": [
+    "rim 1.4 mm wide with bright worn ring",
+    "cup wall fades to black, floor closed and matte",
+    "light dust in the lower cup"
+   ]
+  },
+  {
+   "id": "lower-shroud",
+   "shape": "Pale grey metal shroud with flat sides, chamfered lower edges and three upright slots with round upper ends, open at the bottom.",
+   "size_mm": [
+    133,
+    31,
+    32
+   ],
+   "joins": "Hangs below the upper body, stops 0.8 mm before the frame",
+   "photos": [
+    "g5-kobra-steel",
+    "g5-kobra-twotone"
+   ],
+   "material": "PaleSteel",
+   "details": [
+    "slots 6.6 mm wide on 11.9 mm centers, 18.6 mm high, read from FinalSide.png and FinalReverse.png",
+    "slot edges rounded 0.5 mm, dark dirty inner faces",
+    "thin line of a rounded panel 17 x 23 mm near the front; it runs over shroud and upper body, line 0.4 mm wide"
+   ]
+  },
+  {
+   "id": "frame",
+   "shape": "Blue steel lower frame with trigger guard and front strap in one piece. The guard is angular at the front; the strap has three deep finger grooves.",
+   "size_mm": [
+    143,
+    25,
+    143
+   ],
+   "joins": "Carries cover, shroud, pale inlay and wood",
+   "photos": [
+    "g5-kobra-black-left",
+    "g5-kobra-steel",
+    "g5-kobra-twotone"
+   ],
+   "material": "BluedSteel",
+   "details": [
+    "guard strip about 7 mm wide with 1 mm edge radius",
+    "finger grooves polished by the hand",
+    "two round flat screw caps at the lower guard corner"
+   ]
+  },
+  {
+   "id": "pale-inlay",
+   "shape": "Pale metal piece running from the grip shoulder forward along the frame, stepping up once and ending beside the brass parts.",
+   "size_mm": [
+    154,
+    28,
+    40
+   ],
+   "joins": "Set into the frame, dark stepped line of 1 mm above it",
+   "photos": [
+    "g5-kobra-twotone",
+    "g5-kobra-steel"
+   ],
+   "material": "PaleSteel",
+   "details": [
+    "step angle about 45 degrees as in the original",
+    "soft hollow at the grip shoulder where the hand lies"
+   ]
+  },
+  {
+   "id": "brass-parts",
+   "shape": "On each side one rounded brass band 11 x 20 mm with a shallow hollow in the middle and one flat ribbed brass rectangle 16 x 6 mm in front of it.",
+   "size_mm": [
+    30,
+    44,
+    20
+   ],
+   "joins": "Band stands 6 mm out of the side; rectangle lies in a dark frame",
+   "photos": [
+    "g5-kobra-old-steel"
+   ],
+   "material": "Brass",
+   "details": [
+    "rectangle has fine upright ribs, 0.8 mm apart",
+    "band edges rounded 1.5 mm",
+    "dark tarnish in the frame corners"
+   ]
+  },
+  {
+   "id": "trigger-guard-part",
+   "shape": "Dark curved finger piece seen inside the guard, 7 mm wide with rounded front face.",
+   "size_mm": [
+    14,
+    7,
+    26
+   ],
+   "joins": "Comes out of the frame through a narrow dark slot",
+   "photos": [
+    "g5-kobra-black-left",
+    "g5-kobra-steel"
+   ],
+   "material": "DarkSteel",
+   "details": [
+    "front face rubbed smooth and lighter",
+    "edges rounded 0.8 mm"
+   ]
+  },
+  {
+   "id": "rear-spur",
+   "shape": "Dark grey rear spur with concave rear face and fine cross ribs at the upper edge, standing in a narrow slot of the cover.",
+   "size_mm": [
+    24,
+    10,
+    34
+   ],
+   "joins": "Stands in the cover slot with 0.5 mm air on each side",
+   "photos": [
+    "g5-kobra-black-left",
+    "g5-kobra-old-steel"
+   ],
+   "material": "DarkSteel",
+   "details": [
+    "six ribs, about 1.5 mm apart, tips worn silver",
+    "soft hollow for the thumb"
+   ]
+  },
+  {
+   "id": "side-lever",
+   "shape": "Small flat lever with rounded tip on a round boss with a slotted screw head, right side only.",
+   "size_mm": [
+    21,
+    4,
+    21
+   ],
+   "joins": "Boss lies in a round recess of the cover",
+   "photos": [
+    "g5-kobra-black-left",
+    "g5-kobra-steel"
+   ],
+   "material": "BareSteel",
+   "details": [
+    "boss 10.4 mm across, lever 5.9 mm wide",
+    "rubbed quarter-circle track on the cover below the lever tip"
+   ]
+  },
+  {
+   "id": "wood-grip",
+   "shape": "Wood piece wrapped around both sides and the back of the grip, swelling in the middle, slanted straight upper edge and rounded lower corners.",
+   "size_mm": [
+    53,
+    37,
+    93
+   ],
+   "joins": "Lies flush with the front strap, 0.5 mm dark joint",
+   "photos": [
+    "g5-kobra-walnut",
+    "g5-kobra-scope-rings",
+    "g5-kobra-old-steel"
+   ],
+   "material": "Walnut",
+   "details": [
+    "pores and fine grain run from the top to the foot; soft wavy bands across the grip, faint, as in the original",
+    "open dark pores 0.2 x 1 to 3 mm",
+    "edges rounded 1.2 mm; one small chip at the lower rear corner"
+   ]
+  },
+  {
+   "id": "grip-foot",
+   "shape": "Flared oval steel foot below the wood with sloping sides and a short front toe.",
+   "size_mm": [
+    64,
+    28,
+    21
+   ],
+   "joins": "Closes the grip below wood and front strap",
+   "photos": [
+    "g5-kobra-grip-end",
+    "g5-kobra-black-left"
+   ],
+   "material": "BluedSteel",
+   "details": [
+    "lower rim worn bare in several places",
+    "dents 0.3 mm deep on the front toe"
+   ]
+  },
+  {
+   "id": "magazine-shell",
+   "shape": "Plain dark folded-metal box standing 73 mm below the foot, with a long pressed groove near the front and four small round marks with numbers. Only the visible outside is needed, closed at the top.",
+   "size_mm": [
+    42,
+    20,
+    73
+   ],
+   "joins": "Disappears into the foot with 0.6 mm air around it",
+   "photos": [
+    "g5-kobra-twotone"
+   ],
+   "material": "MagazineSteel",
+   "details": [
+    "round marks 3 mm across, closed dark floors",
+    "groove 4 mm wide, 1 mm deep, rounded lower end",
+    "upright rub marks where it enters the foot"
+   ]
+  },
+  {
+   "id": "magazine-base",
+   "shape": "Flat dark plate with narrow turned-up edges below the shell and one small round button in the center.",
+   "size_mm": [
+    37,
+    21,
+    9
+   ],
+   "joins": "Slid around the lower edge of the shell",
+   "photos": [
+    "g5-kobra-black-left",
+    "g5-kobra-twotone"
+   ],
+   "material": "MagazineSteel",
+   "details": [
+    "front lip stands out 2 mm",
+    "button 7 mm across, 0.3 mm recessed"
+   ]
+  },
+  {
+   "id": "top-rail",
+   "shape": "Short toothed rail behind and a lower smooth rib in front of it on the upper body.",
+   "size_mm": [
+    204,
+    19,
+    6
+   ],
+   "joins": "Lies on the flat top of the upper body",
+   "photos": [
+    "g5-kobra-rail-scratched"
+   ],
+   "material": "ScopeBlack",
+   "details": [
+    "tooth edges chamfered 0.5 mm",
+    "bright chips on the corners that the clamp touches",
+    "dust in the cross grooves"
+   ]
+  },
+  {
+   "id": "front-sight",
+   "shape": "Low block with an upright blade; a small white dot sits in a bright cup on its rear face.",
+   "size_mm": [
+    16,
+    16,
+    16
+   ],
+   "joins": "Stands on the yoke",
+   "photos": [
+    "g5-kobra-blued"
+   ],
+   "material": "ScopeBlack",
+   "details": [
+    "blade 5.7 mm wide with cut upper corners",
+    "dot 3.8 mm across, slightly yellowed"
+   ]
+  },
+  {
+   "id": "scope",
+   "shape": "Round scope with thin rear tube, short cone and thick front tube ending in a slanted cover edge and a ribbed ring. Slightly domed blue-green glass in front, small dark glass behind.",
+   "size_mm": [
+    171,
+    28,
+    28
+   ],
+   "joins": "Held by one ring clamp and one low saddle on the rail",
+   "photos": [
+    "g5-kobra-scope-rings",
+    "g5-kobra-scope-worn"
+   ],
+   "material": "ScopeBlack",
+   "details": [
+    "three fine turned lines on the rear tube",
+    "ribbed ring 5 mm wide with 0.9 mm ribs",
+    "front glass lies 1.5 mm behind the bright rim"
+   ]
+  },
+  {
+   "id": "scope-clamps",
+   "shape": "Ring clamp around the rear tube with a split at half height, and a low sliding saddle with slanted ends below the front tube.",
+   "size_mm": [
+    66,
+    25,
+    30
+   ],
+   "joins": "Both grip the toothed rail from the sides",
+   "photos": [
+    "g5-kobra-scope-rings",
+    "g5-kobra-rail-scratched"
+   ],
+   "material": "ScopeBlack",
+   "details": [
+    "split line 0.6 mm",
+    "small gold screw on each side of the saddle",
+    "edges rubbed to grey metal"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "yoke-screws",
+   "type": "machine screw, flat head level with the surface",
+   "head": "round, 5.2 mm across",
+   "drive": "slot 1 mm wide, 0.7 mm deep",
+   "finish": "dark steel, slot edges bright",
+   "size_mm": [
+    5.2,
+    5.2,
+    0.7
+   ],
+   "count": 2,
+   "where": "upper part of the yoke, one on each side",
+   "photos": [
+    "g5-kobra-black-left",
+    "g5-kobra-old-steel"
+   ]
+  },
+  {
+   "id": "panel-screws",
+   "type": "machine screw, flat head level with the surface",
+   "head": "round, 5.2 mm across",
+   "drive": "slot 1 mm wide, 0.7 mm deep",
+   "finish": "dark steel with brown rim",
+   "size_mm": [
+    5.2,
+    5.2,
+    0.7
+   ],
+   "count": 2,
+   "where": "upper part of the rounded panel, on the blue upper body, one on each side",
+   "photos": [
+    "g5-kobra-black-left",
+    "g5-kobra-old-steel"
+   ]
+  },
+  {
+   "id": "guard-caps",
+   "type": "flat round cap",
+   "head": "round, 4.8 mm across",
+   "drive": "slot on the right side, smooth on the left side, read from FinalSide.png and FinalReverse.png",
+   "finish": "bare steel, rubbed",
+   "size_mm": [
+    4.8,
+    4.8,
+    0.9
+   ],
+   "count": 2,
+   "where": "lower front corner of the trigger guard",
+   "photos": [
+    "g5-kobra-steel"
+   ]
+  },
+  {
+   "id": "lever-screw",
+   "type": "slotted screw in the lever boss",
+   "head": "round, 5.1 mm across",
+   "drive": "slot 0.9 mm wide",
+   "finish": "bare steel, slot slightly burred",
+   "size_mm": [
+    5.1,
+    5.1,
+    0.3
+   ],
+   "count": 1,
+   "where": "center of the side lever",
+   "photos": [
+    "g5-kobra-black-left",
+    "g5-kobra-steel"
+   ]
+  },
+  {
+   "id": "saddle-screws",
+   "type": "slotted screw with rounded edge",
+   "head": "round, 8.7 mm across",
+   "drive": "slot 1.2 mm wide, 0.6 mm deep",
+   "finish": "brass color, tarnished in the slot",
+   "size_mm": [
+    8.7,
+    8.7,
+    0.6
+   ],
+   "count": 2,
+   "where": "scope saddle, one on each side",
+   "photos": [
+    "g5-kobra-old-steel"
+   ]
+  },
+  {
+   "id": "ring-side-screws",
+   "type": "screw through the ring clamp foot",
+   "head": "round, 7.1 mm across",
+   "drive": "cross on the right side, slot on the left side as in the current file",
+   "finish": "black, bright at the drive edges",
+   "size_mm": [
+    7.1,
+    7.1,
+    0.4
+   ],
+   "count": 2,
+   "where": "foot of the ring clamp",
+   "photos": [
+    "g5-kobra-scope-rings"
+   ]
+  },
+  {
+   "id": "ring-top-screws",
+   "type": "small cap screw",
+   "head": "round, 3.4 mm across",
+   "drive": "hex socket about 2 mm",
+   "finish": "black",
+   "size_mm": [
+    3.4,
+    3.4,
+    0.5
+   ],
+   "count": 4,
+   "where": "upper half of the ring clamp, two on each side",
+   "photos": [
+    "g5-kobra-scope-rings"
+   ]
+  },
+  {
+   "id": "saddle-pins",
+   "type": "small slotted screw",
+   "head": "round, 2.8 mm across",
+   "drive": "slot 0.5 mm wide",
+   "finish": "dark steel",
+   "size_mm": [
+    2.8,
+    2.8,
+    0.2
+   ],
+   "count": 2,
+   "where": "slanted front end of the saddle, one on each side",
+   "photos": [
+    "g5-kobra-scope-rings"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "upper-cover",
+   "travel": "existing animation node Slide, path unchanged",
+   "gap_mm": 0.4
+  },
+  {
+   "part": "rear-spur",
+   "travel": "existing animation node Hammer, path unchanged",
+   "gap_mm": 0.5
+  },
+  {
+   "part": "trigger-guard-part",
+   "travel": "existing animation node Trigger, path unchanged",
+   "gap_mm": 0.4
+  },
+  {
+   "part": "side-lever",
+   "travel": "quarter turn between the labels SAFE and FIRE, node Lever",
+   "gap_mm": 0.3
+  },
+  {
+   "part": "scope",
+   "travel": "ribbed front ring turns, node Focus",
+   "gap_mm": 0.2
+  },
+  {
+   "part": "magazine-shell",
+   "travel": "slides out along the grip axis as one closed prop, node Extended",
+   "gap_mm": 0.6
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "kobra-name",
+   "text": "KOBRA",
+   "source": "ref/Original.png and holt55_d.tga.png show the word Kobra on the left side; capitals and both sides after FinalSide.png and FinalReverse.png",
+   "size_mm": [
+    32,
+    7
+   ],
+   "place": "flat side of the front upper body just before the joint, both sides",
+   "sits": "cut 0.4 mm deep, dark inside, edges softened by wear"
+  },
+  {
+   "id": "fire-label",
+   "text": "FIRE",
+   "source": "current model, CleanRearMetal.png",
+   "size_mm": [
+    8.5,
+    2.5
+   ],
+   "place": "right side above the lever field",
+   "sits": "stamped 0.2 mm deep, dark filling half worn away"
+  },
+  {
+   "id": "safe-label",
+   "text": "SAFE",
+   "source": "current model, CleanRearMetal.png",
+   "size_mm": [
+    10,
+    2.5
+   ],
+   "place": "right side behind the lever field",
+   "sits": "stamped 0.2 mm deep, dark filling half worn away"
+  },
+  {
+   "id": "magazine-numbers",
+   "text": "4 5 6 7",
+   "source": "current model FinalSerial.png after ref/Mag.png",
+   "size_mm": [
+    2.6,
+    3.7
+   ],
+   "place": "beside the four round marks on both sides of the magazine",
+   "sits": "stamped, dark and flat"
+  },
+  {
+   "id": "magazine-date",
+   "text": "5-95",
+   "source": "current model FinalSerial.png after ref/Mag.png",
+   "size_mm": [
+    5.3,
+    2
+   ],
+   "place": "lower part of the magazine side",
+   "sits": "stamped, faint and partly rubbed away"
+  }
+ ],
+ "materials": [
+  {
+   "name": "BluedSteel",
+   "scan": [
+    "Metal049B",
+    "Scratches003",
+    "Fingerprints006",
+    "SurfaceImperfections013"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    52,
+    62,
+    76
+   ],
+   "roughness": [
+    0.26,
+    0.5
+   ],
+   "uv": "Side faces laid flat without mirroring at 12 px per mm; brush lines always run along the length of the pistol.",
+   "wear": [
+    {
+     "what": "silver edges",
+     "where": "front yoke corners, foot rim, cover step, only where the prop rubs in a holster",
+     "how": "bare grey steel 0.3 to 1.5 mm wide and broken up, never an even line"
+    },
+    {
+     "what": "brown thin places",
+     "where": "front strap grooves and guard",
+     "how": "blue gone, brownish grey steel, smoother"
+    },
+    {
+     "what": "long fine scratches",
+     "where": "both flat sides",
+     "how": "bright hairlines at 5 to 15 degrees to the length"
+    },
+    {
+     "what": "finger marks",
+     "where": "cover sides and guard",
+     "how": "greasy marks seen in the reflection only"
+    },
+    {
+     "what": "small rust dots",
+     "where": "below the brass band and at the foot",
+     "how": "dark brown dots 0.3 to 1 mm"
+    }
+   ]
+  },
+  {
+   "name": "PaleSteel",
+   "scan": [
+    "Metal010",
+    "Scratches002",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    150,
+    143,
+    136
+   ],
+   "roughness": [
+    0.36,
+    0.58
+   ],
+   "uv": "Shroud unfolded over the lower edge in one piece at 12 px per mm, brush lines lengthwise.",
+   "wear": [
+    {
+     "what": "grey-brown spots",
+     "where": "shroud sides",
+     "how": "dark round spots after old damp, seen in reflection and color"
+    },
+    {
+     "what": "dirt in the slots",
+     "where": "three slots and the panel line",
+     "how": "black-brown, matte"
+    },
+    {
+     "what": "scuffs",
+     "where": "chamfered lower edges",
+     "how": "bright short lines across the edge"
+    },
+    {
+     "what": "polished hollow",
+     "where": "grip shoulder",
+     "how": "smoother and lighter where the hand lies"
+    }
+   ]
+  },
+  {
+   "name": "DarkSteel",
+   "scan": [
+    "Metal055A",
+    "Scratches005",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    44,
+    45,
+    48
+   ],
+   "roughness": [
+    0.38,
+    0.62
+   ],
+   "uv": "Small parts laid flat at 16 px per mm.",
+   "wear": [
+    {
+     "what": "worn rib tips",
+     "where": "rear spur",
+     "how": "silver tips, dark valleys"
+    },
+    {
+     "what": "rubbed front face",
+     "where": "finger piece in the guard",
+     "how": "smooth grey stripe down the middle"
+    },
+    {
+     "what": "grey film",
+     "where": "both round ends",
+     "how": "matte soot-grey ring fading outward"
+    }
+   ]
+  },
+  {
+   "name": "BareSteel",
+   "scan": [
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    138,
+    137,
+    133
+   ],
+   "roughness": [
+    0.3,
+    0.48
+   ],
+   "uv": "Lever and screw heads each with their own turned direction at 16 px per mm.",
+   "wear": [
+    {
+     "what": "burred slots",
+     "where": "screw heads",
+     "how": "tiny bright nicks beside the slot"
+    },
+    {
+     "what": "dark ring",
+     "where": "around the lever boss",
+     "how": "old oil and dust"
+    },
+    {
+     "what": "hand polish",
+     "where": "tip of the lever",
+     "how": "smoother and lighter"
+    }
+   ]
+  },
+  {
+   "name": "Brass",
+   "scan": [
+    "Metal048C",
+    "Scratches005",
+    "Fingerprints008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    150,
+    111,
+    52
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "uv": "Band unrolled over its curve at 14 px per mm, ribs upright.",
+   "wear": [
+    {
+     "what": "tarnish",
+     "where": "edges and frame corners",
+     "how": "brown to nearly black"
+    },
+    {
+     "what": "rubbed crown",
+     "where": "middle of the band",
+     "how": "clear yellow and smooth"
+    },
+    {
+     "what": "scratches",
+     "where": "band face",
+     "how": "fine crossing lines"
+    },
+    {
+     "what": "green trace",
+     "where": "lower frame corner",
+     "how": "thin dull green edge"
+    }
+   ]
+  },
+  {
+   "name": "Walnut",
+   "scan": [
+    "american_walnut_veneer",
+    "Scratches002",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    104,
+    62,
+    36
+   ],
+   "roughness": [
+    0.34,
+    0.58
+   ],
+   "uv": "One continuous sheet around the grip with the seam hidden in the joint at the front strap, grain from top to foot, 12 px per mm.",
+   "wear": [
+    {
+     "what": "oil gloss",
+     "where": "swelling in the middle and the back",
+     "how": "darker and smoother"
+    },
+    {
+     "what": "scratches and dents",
+     "where": "both sides near the foot",
+     "how": "light lines 0.1 to 0.3 mm deep, dented pores"
+    },
+    {
+     "what": "dry pale edge",
+     "where": "lower rear corner and the small chip",
+     "how": "light brown bare wood"
+    },
+    {
+     "what": "dirt line",
+     "where": "along the joint to the steel",
+     "how": "dark thin line"
+    }
+   ]
+  },
+  {
+   "name": "MagazineSteel",
+   "scan": [
+    "Metal055A",
+    "Scratches003",
+    "SurfaceImperfections014"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    56,
+    55,
+    54
+   ],
+   "roughness": [
+    0.42,
+    0.66
+   ],
+   "uv": "Side, front and back as one unfolded strip at 10 px per mm, scan lines upright.",
+   "wear": [
+    {
+     "what": "upright rub marks",
+     "where": "upper part of the visible shell",
+     "how": "bright parallel lines from sliding in and out"
+    },
+    {
+     "what": "bare corners",
+     "where": "base plate edges",
+     "how": "silver with small dents"
+    },
+    {
+     "what": "dust",
+     "where": "pressed groove and round marks",
+     "how": "grey-brown"
+    }
+   ]
+  },
+  {
+   "name": "ScopeBlack",
+   "scan": [
+    "Metal049B",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    34,
+    36,
+    40
+   ],
+   "roughness": [
+    0.4,
+    0.64
+   ],
+   "uv": "Tubes unrolled with the seam below at 12 px per mm; clamps laid flat.",
+   "wear": [
+    {
+     "what": "grey metal",
+     "where": "ends of the thin tube, clamp and tooth corners",
+     "how": "black coat rubbed off to grey"
+    },
+    {
+     "what": "clamp ring marks",
+     "where": "thin tube beside the ring",
+     "how": "narrow bright line around the tube"
+    },
+    {
+     "what": "dust",
+     "where": "ribs, turned lines, rail grooves",
+     "how": "pale grey"
+    },
+    {
+     "what": "finger marks",
+     "where": "thick front tube",
+     "how": "greasy marks seen in the reflection"
+    }
+   ]
+  },
+  {
+   "name": "ScopeGlass",
+   "scan": [
+    "Fingerprints009",
+    "SurfaceImperfections003"
+   ],
+   "finish": "clear",
+   "rgb": [
+    42,
+    78,
+    82
+   ],
+   "roughness": [
+    0.03,
+    0.16
+   ],
+   "uv": "Front and rear glass as round flat pieces at 14 px per mm.",
+   "wear": [
+    {
+     "what": "dust ring",
+     "where": "along the rim",
+     "how": "pale narrow ring"
+    },
+    {
+     "what": "wiped mark",
+     "where": "upper half of the front glass",
+     "how": "curved smear seen in the reflection"
+    },
+    {
+     "what": "tiny scratches",
+     "where": "center of the rear glass",
+     "how": "three fine arcs"
+    }
+   ]
+  },
+  {
+   "name": "SightWhite",
+   "scan": [
+    "Plastic013A",
+    "Scratches005",
+    "SurfaceImperfections014"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    214,
+    209,
+    194
+   ],
+   "roughness": [
+    0.45,
+    0.62
+   ],
+   "uv": "Single round dot at 20 px per mm.",
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "whole dot",
+     "how": "slightly warm white, not yellow"
+    },
+    {
+     "what": "dirt ring",
+     "where": "edge of the dot",
+     "how": "thin grey line"
+    },
+    {
+     "what": "small chip",
+     "where": "lower edge",
+     "how": "dark spot 0.4 mm"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "BluedSteel",
+   "PaleSteel",
+   "Walnut",
+   "Brass"
+  ],
+  "labels and print": [
+   "front-body",
+   "upper-cover",
+   "magazine-shell"
+  ],
+  "seams and panel gaps": [
+   "upper-cover",
+   "pale-inlay",
+   "wood-grip",
+   "lower-shroud"
+  ],
+  "vents and grilles": [
+   "lower-shroud"
+  ],
+  "hinges and latches": [
+   "side-lever"
+  ],
+  "feet and casters": {
+   "absent": "a carried prop without feet; the lower end is grip-foot"
+  },
+  "cables and strain relief": {
+   "absent": "nothing electrical on it"
+  },
+  "welds": {
+   "absent": "no visible weld; the magazine shell shows only its folded edge"
+  },
+  "screens and lights": {
+   "absent": "nothing is lit, the front glass only reflects"
+  },
+  "back": [
+   "rear-spur",
+   "wood-grip",
+   "scope"
+  ],
+  "underside": [
+   "magazine-base",
+   "grip-foot",
+   "frame"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 60000,
+   "keeps": "all screws with slots, ribs, joints, lettering as geometry, round scope with 64 sides, one magazine"
+  },
+  {
+   "triangles": 24000,
+   "keeps": "joints, slots, large screws, lettering in the normal map, scope with 32 sides"
+  },
+  {
+   "triangles": 7500,
+   "keeps": "outline, three slots, brass band, scope with 16 sides, screws only painted"
+  },
+  {
+   "triangles": 1500,
+   "keeps": "outline with scope, grip and magazine, slots painted dark"
+  }
+ ],
+ "steps": [
+  "Open Kobra_LOD0.glb, keep every outer surface, node name and pivot; delete the loose display pieces inside and the second magazine from this file.",
+  "Close both round ends as 5 mm cups and close the magazine shell at the top, so no inside is modeled.",
+  "Set the joints to the listed gaps, round the edges as listed and add dents, the wood chip and the lever track.",
+  "Merge the 35 materials into the ten of this plan and lay new texture coordinates, large outer faces unmirrored.",
+  "Lay scans in the listed directions; turn the walnut so that its pores run from top to foot and mix in the soft wavy cross bands.",
+  "Paint wear by place: holster rub at front and foot, hand polish on strap, lever and wood, dust in slots and grooves.",
+  "Cut KOBRA on both sides and stamp the small labels; check them for reading direction on each side.",
+  "Bake to one 4096 px set for the pistol and one 2048 px set for scope and magazine, with smaller sets for the far levels.",
+  "Build the four levels, export, import again, play the existing animations and render the proof pictures."
+ ],
+ "proof": [
+  "right and left side beside ref/Original.png at the same scale",
+  "rear three-quarter beside the Orthos.png sheet",
+  "close picture of the wood against g5-kobra-walnut: grain direction, pores, joint",
+  "close picture of cover and brass with low light: scratches, broken edge wear, tarnish",
+  "front ends: closed dark cups with worn rim",
+  "underside of foot and magazine base",
+  "farthest level under 1500 triangles beside the nearest at 80 px height"
+ ],
+ "reuse": [
+  "slotted screw heads can serve other props with old machine screws",
+  "brass surface shared with the band on the coffee table"
+ ],
+ "decisions": [
+  {
+   "question": "Which version of the file counts? Folders up to Kobra_101 and Kobra_Final exist besides Kobra_96.",
+   "chosen": "Kobra_96, as listed",
+   "why": "The list names this file. Shape and wear of this plan fit the later versions too; before building, the user may prefer to start from Kobra_Final."
+  },
+  {
+   "question": "Dark blue steel with brown walnut or the pale colors of the original game?",
+   "chosen": "Dark blue steel with walnut",
+   "why": "It is the look of the model sheet Orthos.png and of the current file. The pale look exists there as a second finish and can use the same wear maps."
+  },
+  {
+   "question": "Long magazine or closed grip foot?",
+   "chosen": "Long magazine as a separate piece",
+   "why": "The listed file shows it and the in-game magazine cover shows a magazine standing out of the grip. The game mesh itself has a closed foot, so hiding the piece gives the original outline."
+  },
+  {
+   "question": "KOBRA on one side or on both?",
+   "chosen": "Both sides",
+   "why": "The original has it on the left only; the current file has it on both, and it stays readable from either side."
+  },
+  {
+   "question": "Which real pistol gives the outside details?",
+   "chosen": "Desert Eagle type for steel, Colt Python for wood",
+   "why": "No real pistol matches the invented shape. These two have the closest surfaces in free, sharp photos."
+  },
+  {
+   "question": "Wood bands across the grip as in the game or grain along it as on real grips?",
+   "chosen": "Both: pores along, faint bands across",
+   "why": "The original texture shows wavy bands across. Figured walnut can show such bands over a lengthwise grain, so both can be true."
+  },
+  {
+   "question": "Show anything inside?",
+   "chosen": "No, all openings are closed and dark",
+   "why": "The job is the outside of a game prop; loose inner pieces of the current file only cost triangles."
+  }
+ ],
+ "open": [],
+ "class": "complex",
+ "budget_why": "It is held right in front of the camera and seen from all sides in the hand and in the shop, so it gets the highest class.",
+ "limits": [
+  {
+   "feature": "round ends",
+   "original": "Tubes with six sides",
+   "real": "Turned steel with a rounded rim",
+   "photos": [
+    "g5-kobra-blued",
+    "g5-kobra-old-steel"
+   ],
+   "build": "Truly round collars of 32 points with soft rims"
+  },
+  {
+   "feature": "scope",
+   "original": "A stack of six sided tubes",
+   "real": "Round tube with rings, clamps and glass",
+   "photos": [
+    "g5-kobra-scope-rings",
+    "g5-kobra-scope-worn"
+   ],
+   "build": "Round tubes with ring clamps, domed glass and rubbed black finish"
+  },
+  {
+   "feature": "steel faces",
+   "original": "One cloudy grey picture",
+   "real": "Polished and blued steel with worn edges",
+   "photos": [
+    "g5-kobra-black-left",
+    "g5-kobra-steel",
+    "g5-kobra-blued"
+   ],
+   "build": "Different steels with uneven polish, holster wear and fine scratches"
+  },
+  {
+   "feature": "wood grip",
+   "original": "Flat side with wavy stripes",
+   "real": "Shaped walnut with pores",
+   "photos": [
+    "g5-kobra-walnut",
+    "g5-kobra-old-steel"
+   ],
+   "build": "Swelling walnut with fine pores, faint bands and dark hand wear"
+  },
+  {
+   "feature": "part gaps",
+   "original": "Dark lines in the picture",
+   "real": "Real joints between fitted parts",
+   "photos": [
+    "g5-kobra-twotone",
+    "g5-kobra-steel"
+   ],
+   "build": "Real narrow gaps with rounded edges and dirt"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has the exact outline, lettering, brass parts and clear warm wood",
+   "kept": "Outline, gaps, lettering, brass and warm wood stay; steel finishes become different from part to part"
+  }
+ ],
+ "shared": {
+  "single": "A carried weapon seen in the hand of the player and in shops, without a fixed place in any room of the game."
+ },
+ "photo_sources": {
+  "g5-kobra-black-left": {
+   "object": "kobra pistol",
+   "source": "https://commons.wikimedia.org/wiki/File:DesertEagle_50AE.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-kobra-steel": {
+   "object": "kobra pistol",
+   "source": "https://commons.wikimedia.org/wiki/File:Desert_Eagle_Chrome_(cropped).JPG",
+   "license": "unstated, reference use only"
+  },
+  "g5-kobra-twotone": {
+   "object": "kobra pistol",
+   "source": "https://commons.wikimedia.org/wiki/File:Desert_Eagle_44_mag._private_sale_3.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-kobra-grip-end": {
+   "object": "kobra pistol",
+   "source": "https://commons.wikimedia.org/wiki/File:2014-_Desert_Eagle_.50_Action_Express_Semi-Automatic_Pistol,_Prague,_Czech_Republic_(_Ank_Kumar_)_03.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-kobra-blued": {
+   "object": "kobra pistol",
+   "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_~Steve_Z~_-_Colt_Python_Barrel.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-kobra-old-steel": {
+   "object": "kobra pistol",
+   "source": "https://commons.wikimedia.org/wiki/File:Pistol,_pepper_box_(AM_1959.93-13).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-kobra-walnut": {
+   "object": "kobra pistol",
+   "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_~Steve_Z~_-_Colt_Python_Stocks_(1).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-kobra-scope-rings": {
+   "object": "kobra pistol",
+   "source": "https://commons.wikimedia.org/wiki/File:EAW_monta%C5%BEa.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g5-kobra-rail-scratched": {
+   "object": "kobra pistol",
+   "source": "https://commons.wikimedia.org/wiki/File:Scope_mount_on_Gamo_airgun.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-kobra-scope-worn": {
+   "object": "kobra pistol",
+   "source": "https://commons.wikimedia.org/wiki/File:Kikarsikte_m-1941_till_gev%C3%A4r_m-1941_-_Arm%C3%A9museum.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

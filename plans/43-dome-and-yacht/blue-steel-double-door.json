@@ -1,0 +1,565 @@
+{
+ "object": "Tall dark blue steel double door with deep dark frame",
+ "slug": "blue-steel-double-door",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1755,
+   2771,
+   2981
+  ],
+  "features": [
+   "two leaves, each 1406 wide, 2684 high, 64 thick, no windows",
+   "dark blue-green paint with brown rubbed fields and a light bare metal line along the meeting edge with a small key plate",
+   "three light hinge spots at the outer edge",
+   "frame 354 deep, 2981 wide, 2771 high of flat dark steel",
+   "texture times tint: leaf 31,59,71, frame 51,56,60",
+   "with layers: leaf 30,58,69, frame 51,56,60"
+  ],
+  "places": [
+   "sr2_intarmisdome01 D171 to D173 at the player start room on the track level, and the same three in sr2_intarmisdome_cars, 6 objects"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Hollow metal flush double door of pressed sheet steel in a wrapped steel frame, commercial grade, with butt hinges, flush bolts and mortise lock",
+  "why": "flush leaves with bare lock edge, key plate and three hinges are a plain hollow steel door pair as in photo g37-dr-steel2",
+  "sources": [
+   "library photos g37-dr-steel and g37-dr-steel2: worn flush steel doors with closer and frame",
+   "plan photos g34-dr-kick2 and g37-ro-steeldoor: steel door edge, frame and hinges"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic hollow steel double door; no product page was matched",
+   "note": "flush hollow metal doors are far older than 2008 (general knowledge, no page opened)"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Leaf (64 x 2684 x 1406)",
+   "mm": [
+    64,
+    2684,
+    1406
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Frame (354 x 2771 x 2981)",
+   "mm": [
+    354,
+    2771,
+    2981
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Frame face width",
+   "mm": 75,
+   "from": "read from the original front view"
+  },
+  {
+   "what": "Meeting edge line",
+   "mm": 60,
+   "from": "read from the original texture"
+  },
+  {
+   "what": "Hinge height",
+   "mm": 114,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Hinges per leaf",
+   "mm": 3,
+   "from": "three light spots in the original texture"
+  },
+  {
+   "what": "Gap round the leaf",
+   "mm": 3,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Door sheet",
+   "mm": 1.5,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Floor gap",
+   "mm": 12,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Key plate (40 x 70)",
+   "mm": [
+    40,
+    70
+   ],
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-dr-steel",
+   "g37-dr-steel2"
+  ],
+  "back": [
+   "g37-ro-steeldoor"
+  ],
+  "side": [
+   "g37-ro-steeldoor",
+   "g34-dr-kick2"
+  ],
+  "top": [
+   "g37-dr-closer2"
+  ],
+  "underside": [
+   "g34-dr-kick2",
+   "g37-dr-steel"
+  ]
+ },
+ "parts": [
+  {
+   "id": "left-leaf",
+   "shape": "Flat hollow leaf with folded edges, 64 thick, two 6 deep dents at bumper height, face seam 30 from the lock edge, U channel closed top",
+   "size_mm": [
+    1406,
+    2684,
+    64
+   ],
+   "joins": "hangs on three hinges, 3 gap to frame and other leaf",
+   "photos": [
+    "g37-dr-steel",
+    "g37-dr-steel2"
+   ],
+   "material": "Dark blue door paint",
+   "details": [
+    "spot weld dimples in a row",
+    "slight bow of 4"
+   ]
+  },
+  {
+   "id": "right-leaf",
+   "shape": "Second leaf with overlapping flat astragal bar 50 wide on the meeting edge, key plate and pull handle; edges folded, 64 thick",
+   "size_mm": [
+    1406,
+    2684,
+    64
+   ],
+   "joins": "astragal covers the 3 gap, screwed every 250",
+   "photos": [
+    "g37-dr-steel2",
+    "g34-dr-kick2"
+   ],
+   "material": "Dark blue door paint",
+   "details": [
+    "astragal bent out 5 low down",
+    "scrapes round the lock"
+   ]
+  },
+  {
+   "id": "frame",
+   "shape": "Pressed deep steel frame with 16 stop step, face returns 75, mitred welded corners, throat 354 deep into the wall",
+   "size_mm": [
+    2981,
+    2771,
+    354
+   ],
+   "joins": "anchored in the concrete wall, sealant line outside",
+   "photos": [
+    "g37-dr-steel",
+    "g37-ro-steeldoor"
+   ],
+   "material": "Dark steel paint",
+   "details": [
+    "weld line at the corners",
+    "rust foot",
+    "plugged holes of an old closer"
+   ]
+  },
+  {
+   "id": "hinges",
+   "shape": "Three five knuckle steel butt hinges per leaf, 114 high, pins with flat heads, leaves let into edge and frame",
+   "size_mm": [
+    25,
+    114,
+    45
+   ],
+   "joins": "four screws in the leaf and four in the frame",
+   "photos": [
+    "g37-ro-steeldoor",
+    "g20-dr-hinge"
+   ],
+   "material": "Bare worn steel",
+   "details": [
+    "paint broken at the knuckles",
+    "grease and dust drip below"
+   ]
+  },
+  {
+   "id": "lock-set",
+   "shape": "Oval key plate, steel pull with two posts on the outside and a lever inside, latch bolt in the edge plate",
+   "size_mm": [
+    120,
+    240,
+    70
+   ],
+   "joins": "through bolts hold pull and lever together",
+   "photos": [
+    "door0_7",
+    "g34-dr-kick2"
+   ],
+   "material": "Bare worn steel",
+   "details": [
+    "polished grip",
+    "key scratches",
+    "loose lower screw"
+   ]
+  },
+  {
+   "id": "flush-bolts",
+   "shape": "Edge bolts at the top and bottom of the left leaf with sunk lever, rods go into frame head and floor socket",
+   "size_mm": [
+    25,
+    170,
+    20
+   ],
+   "joins": "sit in the leaf edge, rod enters a real hole",
+   "photos": [
+    "g37-dr-steel2"
+   ],
+   "material": "Bare worn steel",
+   "details": [
+    "lower socket full of dirt"
+   ]
+  },
+  {
+   "id": "threshold-and-seal",
+   "shape": "Flat ribbed steel threshold 120 wide, worn felt strip in the stop",
+   "size_mm": [
+    2830,
+    12,
+    120
+   ],
+   "joins": "four floor screws; leaves pass 12 above",
+   "photos": [
+    "g37-dr-steel"
+   ],
+   "material": "Bare worn steel",
+   "details": [
+    "bright walking track in the middle",
+    "clay in the ribs"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "hinge-screws",
+   "type": "flat head machine screw",
+   "head": "flat 12",
+   "drive": "phillips",
+   "finish": "steel, paint in the slots",
+   "size_mm": [
+    6,
+    16
+   ],
+   "count": 48,
+   "where": "hinge leaves",
+   "photos": [
+    "g37-ro-steeldoor"
+   ]
+  },
+  {
+   "id": "astragal-screws",
+   "type": "flat head screw",
+   "head": "flat 9",
+   "drive": "phillips",
+   "finish": "painted",
+   "size_mm": [
+    5,
+    16
+   ],
+   "count": 11,
+   "where": "astragal bar",
+   "photos": [
+    "g37-dr-steel2"
+   ]
+  },
+  {
+   "id": "threshold-screws",
+   "type": "flat head screw",
+   "head": "flat 12",
+   "drive": "phillips",
+   "finish": "worn bright",
+   "size_mm": [
+    6,
+    40
+   ],
+   "count": 8,
+   "where": "threshold",
+   "photos": [
+    "g37-dr-steel"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "left-leaf",
+   "travel": "swings 95 degrees on its hinges",
+   "gap_mm": 3
+  },
+  {
+   "part": "right-leaf",
+   "travel": "swings 95 degrees on its hinges",
+   "gap_mm": 3
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dark blue door paint",
+   "scan": [
+    "PaintedMetal004",
+    "Rust007",
+    "Scratches003",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.118,
+    0.227,
+    0.271
+   ],
+   "roughness": [
+    0.4,
+    0.78
+   ],
+   "wear": [
+    {
+     "what": "brown rubbed fields",
+     "where": "at hand and shoulder height",
+     "how": "thin paint with brown under it as in the original"
+    },
+    {
+     "what": "chips",
+     "where": "meeting edge and foot",
+     "how": "bare light steel"
+    },
+    {
+     "what": "scrapes",
+     "where": "200 to 900 above the floor",
+     "how": "level lines from carts"
+    },
+    {
+     "what": "rust",
+     "where": "lower fold",
+     "how": "orange-brown runs"
+    }
+   ],
+   "uv": "each leaf face 2048 by 1024 per 2.7 m, left and right with different wear"
+  },
+  {
+   "name": "Dark steel paint",
+   "scan": [
+    "PaintedMetal012",
+    "Rust003",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.2,
+    0.22,
+    0.235
+   ],
+   "roughness": [
+    0.5,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "grey bloom",
+     "where": "wide faces",
+     "how": "cloudy as in the original"
+    },
+    {
+     "what": "rust",
+     "where": "foot",
+     "how": "brown to 150 high"
+    },
+    {
+     "what": "scrapes",
+     "where": "left side",
+     "how": "bare lines"
+    }
+   ],
+   "uv": "frame on a strip 2048 by 512 with mitred corners"
+  },
+  {
+   "name": "Bare worn steel",
+   "scan": [
+    "Metal049A",
+    "Scratches002",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.557,
+    0.549,
+    0.525
+   ],
+   "roughness": [
+    0.25,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "polish",
+     "where": "grips",
+     "how": "bright"
+    },
+    {
+     "what": "rust",
+     "where": "pins and screws",
+     "how": "brown"
+    },
+    {
+     "what": "grease",
+     "where": "knuckles",
+     "how": "black"
+    }
+   ],
+   "uv": "fittings packed on one 512 sheet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark blue door paint",
+   "Dark steel paint"
+  ],
+  "labels and print": {
+   "absent": "no words on the original doors"
+  },
+  "seams and panel gaps": [
+   "left-leaf",
+   "right-leaf",
+   "frame"
+  ],
+  "vents and grilles": {
+   "absent": "closed leaves"
+  },
+  "hinges and latches": [
+   "hinges",
+   "flush-bolts"
+  ],
+  "feet and casters": [
+   "threshold-and-seal"
+  ],
+  "cables and strain relief": {
+   "absent": "no electric lock"
+  },
+  "welds": [
+   "frame"
+  ],
+  "screens and lights": {
+   "absent": "no lamp on it"
+  },
+  "back": [
+   "lock-set",
+   "left-leaf"
+  ],
+  "underside": [
+   "threshold-and-seal"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5200,
+   "keeps": "dents, hinges with knuckles, lock parts, folded edges"
+  },
+  {
+   "triangles": 1900,
+   "keeps": "hinges as barrels, handle, astragal"
+  },
+  {
+   "triangles": 360,
+   "keeps": "two leaves, frame step, handle block"
+  },
+  {
+   "triangles": 60,
+   "keeps": "two slabs and U frame"
+  }
+ ],
+ "steps": [
+  "Set leaves and frame to the mesh sizes and closed pose; check the 3 gap all round.",
+  "Build leaf with folded edges, seam and dents in few triangles.",
+  "Make frame with stop, returns and corner welds.",
+  "Fit hinges, key plate, pull, lever, flush bolts with real sockets.",
+  "Paint brown rubbed fields, bright meeting edge and hinge spots in the places of the original.",
+  "Add clay and polish on the threshold and dirt on the floor below."
+ ],
+ "proof": [
+  "Front beside D171 to D173.",
+  "Meeting edge with astragal, key plate and gap.",
+  "Hinge close-up with screws and frame step.",
+  "Low view under the leaves.",
+  "Back side with lever and flush bolts."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Leaf is 1.4 m wide and 2.7 m high",
+   "chosen": "size stays",
+   "why": "the opening of the original room needs it; industrial leaves are made that wide"
+  },
+  {
+   "question": "Handles are not in the mesh",
+   "chosen": "added flat to the leaf",
+   "why": "the texture shows a key plate and bare edge; a door without a grip is not real"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g37-dr-steel": {
+   "object": "fire door with bar",
+   "source": "https://commons.wikimedia.org/wiki/File:Art_K-s_Daimy%C5%8D_The_fire_door_on_the_5th_floor_Daimy%C5%8D_1-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_20250630.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-dr-steel2": {
+   "object": "fire door with bar",
+   "source": "https://commons.wikimedia.org/wiki/File:3hr_cfd_double_door_inside_v460_durasteel_wall.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-steeldoor": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/mt0338",
+   "license": "unstated, reference use only"
+  },
+  "g34-dr-kick2": {
+   "object": "ward doors",
+   "source": "https://commons.wikimedia.org/wiki/File:Canaan_Valley_National_Wildlife_Refuge_Entry_front_door_installed_with_kick_plate_(49552714812).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-dr-closer2": {
+   "object": "fire door with bar",
+   "source": "https://commons.wikimedia.org/wiki/File:Automatic_door_lock_system_846.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g20-dr-hinge": {
+   "object": "admin building shell and roof",
+   "source": "https://www.1stdibs.com/furniture/building-garden/doors-gates/arched-double-door-transom/id-f_2802922",
+   "license": "unstated, reference use only"
+  },
+  "door0_7": {
+   "object": "Hollow metal door with kick plate",
+   "source": "https://magnificenthardware.com/products/entrance-door-stainless-kick-plate",
+   "license": "unstated, reference use only"
+  }
+ }
+}

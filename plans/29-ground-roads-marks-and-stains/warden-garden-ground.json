@@ -1,0 +1,690 @@
+{
+ "object": "Ground of the walled garden of the warden: lawn, cobble drive, wood chip beds, terrace and aprons",
+ "slug": "warden-garden-ground",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   69800,
+   550,
+   68700
+  ],
+  "features": [
+   "dark green lawn worn to brown along beds, faint mower lines",
+   "pale blue grey cobble drive that forks at the gate and bends to garage and side gate",
+   "long red brown wood chip beds below hedges and one path with step stones",
+   "round cobble terrace with table",
+   "pale concrete aprons at the garage and gates",
+   "tire tracks cut through the lawn in four places"
+  ],
+  "places": [
+   "8 objects, number, list name and place x, height, z in metres; sr2_chunk140 (8): 827 PI140_01wardengrnd01c at 1539.1, 25.0, -940.5; 828 PI140_01wardengrnd01b at 1564.4, 25.2, -931.4; 829 PI140_01wardengrnd01a at 1576.2, 25.3, -956.8; 1287 PI140_01ConstructTireTrack04 at 1538.3, 25.1, -957.4; 1289 PI140_01ConstructTireTrack03 at 1533.4, 25.1, -935.5; 1290 PI140_01ConstructTireTrack02 at 1550.9, 25.1, -927.4; 1291 PI140_01ConstructTireTrack01 at 1564.2, 25.1, -936.3; 1305 PI140_01wardengrnd01 at 1550.8, 25.0, -966.1"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "House garden ground with mown lawn, stone sett drive, bark beds and poured aprons",
+  "why": "The four old sheets show exactly these surfaces with soft blends between lawn and bark. Photos show setts in rows with sand joints, bark against a clean lawn edge and a narrow garden path in an old garden.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Lawns_in_the_United_States (opened; photos g29-wg-lawn, g29-wg-path, g29-wg-blade)",
+   "https://www.jlconline.com/how-to/foundations/joints-in-concrete-slabs_o (joints in concrete slabs; opened; article of 2018, used for sizes only)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://commons.wikimedia.org/wiki/Category:Lawns_in_the_United_States",
+   "note": "Lawn, setts and bark have no product year; g29-wg-path is an old hand colored slide."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "garden over all",
+   "mm": [
+    69800,
+    68700
+   ],
+   "from": "original meshes 140/827, 828, 829, 1305"
+  },
+  {
+   "what": "height range, y",
+   "mm": [
+    24900,
+    25500
+   ],
+   "from": "original meshes; new ground stays within 15 of it"
+  },
+  {
+   "what": "lawn area in square meters",
+   "mm": 2006,
+   "from": "measured on the meshes"
+  },
+  {
+   "what": "drive area in square meters",
+   "mm": 388,
+   "from": "same"
+  },
+  {
+   "what": "drive width",
+   "mm": 5200,
+   "from": "estimate from the top picture t_w1"
+  },
+  {
+   "what": "sett size",
+   "mm": [
+    90,
+    160
+   ],
+   "from": "original texture at 1.88 m per tile"
+  },
+  {
+   "what": "small cobble",
+   "mm": [
+    60,
+    110
+   ],
+   "from": "original texture at 1.19 m per tile"
+  },
+  {
+   "what": "bark layer",
+   "mm": 60,
+   "from": "estimate"
+  },
+  {
+   "what": "sett joint",
+   "mm": 12,
+   "from": "estimate from g29-wg-setts"
+  },
+  {
+   "what": "lawn above drive edge",
+   "mm": 25,
+   "from": "estimate, stays inside the old height by lowering the joint"
+  }
+ ],
+ "views": {
+  "front": [
+   "g29-wg-lawn",
+   "g29-wg-path",
+   "g29-wg-rows"
+  ],
+  "back": [
+   "g29-co-drive",
+   "g29-co-new2"
+  ],
+  "side": [
+   "g29-cu-edge",
+   "g29-wg-edge"
+  ],
+  "top": [
+   "g29-wg-setts",
+   "g29-wg-worn",
+   "g29-wg-mulch"
+  ],
+  "underside": {
+   "none": "The ground is never seen from below: soil, rock or the sea wall is under it everywhere on the island.",
+   "tried": [
+    "Commons category Asphalt concrete",
+    "Commons category Damaged roads",
+    "Commons category Pavement distress",
+    "Commons category Potholes in the United States"
+   ],
+   "instead": "No underside mesh. Where an edge is broken open, the side shows the layer thickness as in photos g29-cr-under and g29-cr-ring."
+  }
+ },
+ "parts": [
+  {
+   "id": "lawn",
+   "shape": "Low ground mesh with short grass: scan with height, plus grass cards of 30 to 50 in the near range and thin spots where the old blend is brown.",
+   "size_mm": [
+    69800,
+    68700,
+    50
+   ],
+   "joins": "meets beds and drive on a soft worn edge",
+   "photos": [
+    "g29-wg-lawn",
+    "g29-wg-blade",
+    "g29-wg-path"
+   ],
+   "material": "thin green lawn on brown soil",
+   "details": [
+    "mower lines",
+    "bare soil at the bed edge",
+    "leaves",
+    "mole hump",
+    "longer grass at posts"
+   ]
+  },
+  {
+   "id": "cobble-drive",
+   "shape": "Forked drive of stone setts in fan rows with edge row of longer stones.",
+   "size_mm": [
+    5200,
+    42000,
+    40
+   ],
+   "joins": "edge row in mortar against lawn; ends at concrete aprons with a straight joint",
+   "photos": [
+    "g29-wg-setts",
+    "g29-wg-worn",
+    "g29-wg-rows",
+    "g29-wg-one"
+   ],
+   "material": "pale grey cobble drive",
+   "details": [
+    "crown of 40",
+    "two sunk tracks",
+    "oil drops",
+    "patch with other stones of one square meter"
+   ]
+  },
+  {
+   "id": "bark-beds",
+   "shape": "Wood chip beds below the hedges and round the house, with irregular spill edge.",
+   "size_mm": [
+    2200,
+    33000,
+    60
+   ],
+   "joins": "fills up to hedge stems of group 28 and house walls of group 22",
+   "photos": [
+    "g29-wg-mulch",
+    "g29-wg-edge"
+   ],
+   "material": "red brown wood chips",
+   "details": [
+    "long fibers",
+    "stems and roots stick out",
+    "hose print",
+    "cigarette ends near the gate"
+   ]
+  },
+  {
+   "id": "bark-path",
+   "shape": "Straight bark path in the lawn with the step stones that are planned in group 15.",
+   "size_mm": [
+    2600,
+    14000,
+    60
+   ],
+   "joins": "step stones sit 15 above the bark",
+   "photos": [
+    "g29-wg-mulch",
+    "g29-wg-path"
+   ],
+   "material": "red brown wood chips",
+   "details": [
+    "trodden middle",
+    "edges washed out",
+    "chips on the stones"
+   ]
+  },
+  {
+   "id": "round-terrace",
+   "shape": "Round place of small cobbles in rings with a stone rim, for the table with umbrella.",
+   "size_mm": [
+    8400,
+    8400,
+    40
+   ],
+   "joins": "rim level with the lawn; furniture feet stand flat",
+   "photos": [
+    "g29-wg-setts",
+    "g29-wg-worn"
+   ],
+   "material": "small round cobbles",
+   "details": [
+    "ring rows",
+    "sunk place below one chair",
+    "ash and wax spots",
+    "moss in the shade side"
+   ]
+  },
+  {
+   "id": "aprons",
+   "shape": "Poured slabs at the garage, gates and door path with joints and tooled edges.",
+   "size_mm": [
+    7000,
+    6000,
+    120
+   ],
+   "joins": "joint of 15 to setts; meets the garage sill at old height",
+   "photos": [
+    "g29-co-new2",
+    "g29-co-drive",
+    "g29-co-new"
+   ],
+   "material": "light concrete apron",
+   "details": [
+    "diagonal corner crack",
+    "oil at the garage",
+    "tire film",
+    "name plate free, no words"
+   ]
+  },
+  {
+   "id": "lawn-tracks",
+   "shape": "Four curved tire tracks through the lawn with pressed soil and torn grass, fading ends.",
+   "size_mm": [
+    15140,
+    25300,
+    40
+   ],
+   "joins": "dent of up to 40 in the lawn height map, no own edge",
+   "photos": [
+    "g29-gb2-track",
+    "g29-gr-tread",
+    "g29-gr-mud"
+   ],
+   "material": "silt and dust film",
+   "details": [
+    "tread blocks",
+    "grass lies in the driving direction",
+    "clods thrown to the outside",
+    "water in the deepest place"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "thin green lawn on brown soil",
+   "scan": [
+    "grass_ground",
+    "sparse_grass",
+    "Grass004",
+    "Ground037"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.19,
+    0.25,
+    0.13
+   ],
+   "roughness": [
+    0.8,
+    0.98
+   ],
+   "wear": [
+    {
+     "what": "bare lanes",
+     "where": "along beds and where guards walk",
+     "how": "brown soil and flat straw"
+    },
+    {
+     "what": "mower stripes",
+     "where": "middle",
+     "how": "light and dark bands 530 wide, faint"
+    },
+    {
+     "what": "clover and leaf bits",
+     "where": "whole field",
+     "how": "spots 50 to 200"
+    }
+   ],
+   "uv": "2 x 2 m scan tile with random offset, painted 64 px/m mask for bare soil and stripes; Repeats are hidden in four ways: tiles are drawn with random offset and turn per cell (stochastic tiling), two scans are mixed by a slow noise mask, one painted mask per sheet at 64 px/m carries paths, damp and moss, and the loose decals of the sibling plans break the rest."
+  },
+  {
+   "name": "pale grey cobble drive",
+   "scan": [
+    "PavingStones046",
+    "cobblestone_floor_08",
+    "cobblestone_05"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.45,
+    0.46,
+    0.48
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "polished tops",
+     "where": "two wheel tracks",
+     "how": "smooth and paler"
+    },
+    {
+     "what": "sunk stones",
+     "where": "track middle",
+     "how": "rows 10 to 15 lower"
+    },
+    {
+     "what": "moss and sand",
+     "where": "joints",
+     "how": "green in shade of the hedge"
+    }
+   ],
+   "uv": "fan pattern of 1.88 m from four forms, turned with the drive line in a strip map, 1024 px/m"
+  },
+  {
+   "name": "red brown wood chips",
+   "scan": [
+    "Bark007",
+    "Ground110",
+    "ScatteredLeaves005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.35,
+    0.22,
+    0.15
+   ],
+   "roughness": [
+    0.85,
+    0.98
+   ],
+   "wear": [
+    {
+     "what": "grey top",
+     "where": "older parts",
+     "how": "sun bleached chips"
+    },
+    {
+     "what": "spill",
+     "where": "edge to the lawn",
+     "how": "single chips up to 400 out"
+    },
+    {
+     "what": "mud holes",
+     "where": "foot prints",
+     "how": "dark soil shows"
+    }
+   ],
+   "uv": "2 x 2 m tile with random offset, 1024 px/m"
+  },
+  {
+   "name": "light concrete apron",
+   "scan": [
+    "Concrete049",
+    "brushed_concrete_2",
+    "concrete_floor_02"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.52,
+    0.5,
+    0.46
+   ],
+   "roughness": [
+    0.7,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "oil drops",
+     "where": "garage middle",
+     "how": "black drops 10 to 40"
+    },
+    {
+     "what": "tire film",
+     "where": "two tracks",
+     "how": "grey rubber"
+    },
+    {
+     "what": "edge chips",
+     "where": "joint to the lawn",
+     "how": "20 to 80"
+    }
+   ],
+   "uv": "slab islands as in yard-slab-paving, 1024 px/m"
+  },
+  {
+   "name": "small round cobbles",
+   "scan": [
+    "cobblestone_floor_04",
+    "PavingStones046"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.38,
+    0.38,
+    0.36
+   ],
+   "roughness": [
+    0.65,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "foot polish",
+     "where": "path middle",
+     "how": "dull shine"
+    },
+    {
+     "what": "lost stones",
+     "where": "edge",
+     "how": "sand pits 80 wide"
+    },
+    {
+     "what": "moss",
+     "where": "joints",
+     "how": "green lines"
+    }
+   ],
+   "uv": "1.19 m tile from three forms, turned round the terrace center, 1024 px/m"
+  },
+  {
+   "name": "silt and dust film",
+   "scan": [
+    "brown_mud_dry",
+    "Ground108",
+    "SurfaceImperfections007"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.38,
+    0.31,
+    0.24
+   ],
+   "roughness": [
+    0.9,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "washed fans",
+     "where": "below edges and at drains",
+     "how": "thin tongues of silt that follow the fall"
+    },
+    {
+     "what": "wheel lines",
+     "where": "through the film",
+     "how": "clean lines 200 wide where tires pick it up"
+    },
+    {
+     "what": "drying rims",
+     "where": "around old puddles",
+     "how": "pale narrow line on the high water mark"
+    }
+   ],
+   "uv": "mask layer over the ground material, 512 px/m, not a tile of its own"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "thin green lawn on brown soil",
+   "pale grey cobble drive",
+   "red brown wood chips",
+   "light concrete apron",
+   "small round cobbles",
+   "silt and dust film"
+  ],
+  "labels and print": {
+   "absent": "no words on this ground"
+  },
+  "seams and panel gaps": [
+   "aprons",
+   "cobble-drive"
+  ],
+  "vents and grilles": {
+   "absent": "no drain in the original garden; water runs to the gravel road"
+  },
+  "hinges and latches": {
+   "absent": "gates are in group 15"
+  },
+  "feet and casters": [
+   "round-terrace"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "no metal"
+  },
+  "screens and lights": {
+   "absent": "no lamp in the ground; garden lamps belong to other plans"
+  },
+  "back": [
+   "aprons"
+  ],
+  "underside": [
+   "thin green lawn on brown soil"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 8200,
+   "keeps": "ground sheets 2400 with smooth drive edge, grass cards near the camera"
+  },
+  {
+   "triangles": 2600,
+   "keeps": "no cards, drive edge smooth"
+  },
+  {
+   "triangles": 900,
+   "keeps": "as the old sheets"
+  },
+  {
+   "triangles": 260,
+   "keeps": "two large sheets with painted masks"
+  }
+ ],
+ "steps": [
+  "Take outline and height of the four old sheets and rebuild them as one ground with smooth drive, bed and terrace lines.",
+  "Paint the mask sheet from the old blend channels so brown lanes and bed edges keep their places.",
+  "Lay setts along the drive line in a strip map, with edge row and the small repair.",
+  "Lay cobble rings round the terrace center and set rim stones.",
+  "Build the bark with loose chips at the edge and leave free places for hedges and step stones.",
+  "Press the four tire tracks in the lawn height with tread print and thrown clods.",
+  "Add grass cards of three heights near walls and posts, none on tracks.",
+  "Compare with t_w1 and e_w3 at the same cameras; check gate, garage door, table and hedges for contact."
+ ],
+ "proof": [
+  "Ground height within 15 of the old one at 200 points.",
+  "Drive outline within 50 of the old line and without corners.",
+  "No tile border in the lawn seen from the tower height.",
+  "Tracks show tread and direction, ends fade within 1.5 m.",
+  "House, hedges, table and gate pillars have no gap at the foot."
+ ],
+ "reuse": [
+  "step stones and garden walls: 15-warden-yard-decor",
+  "rut film on the drive: ground-stains",
+  "house: 22-warden-house-and-barracks"
+ ],
+ "decisions": [
+  {
+   "question": "Is the drive stone or concrete?",
+   "chosen": "stone setts",
+   "why": "the old texture shows fan rows of cut stones, only the ends are concrete"
+  },
+  {
+   "question": "Who cuts the lawn on a prison island?",
+   "chosen": "kept but worn",
+   "why": "the original is green in the middle and brown at the edges"
+  },
+  {
+   "question": "Grass blades as mesh?",
+   "chosen": "cards near the camera only",
+   "why": "2006 square meters must stay cheap"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g29-wg-lawn": {
+   "object": "warden garden ground",
+   "source": "https://commons.wikimedia.org/wiki/File:4200GlenalbynDrive_Back_Lawn_Pool.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-wg-path": {
+   "object": "warden garden ground",
+   "source": "https://commons.wikimedia.org/wiki/File:%22A_good_back_garden%22_(5242672492).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-wg-rows": {
+   "object": "warden garden ground",
+   "source": "https://commons.wikimedia.org/wiki/File:Koleje_do_vinohradsk%C3%A9_vozovny.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-drive": {
+   "object": "harbour apron",
+   "source": "https://commons.wikimedia.org/wiki/File:2017-09-05_18_22_55_Concrete_driveway_severely_cracked_and_buckled_by_tree_roots_along_Glen_Mawr_Drive_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-new2": {
+   "object": "yard slab paving",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-08-12_19_05_12_A_cement_driveway_after_being_edged_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-cu-edge": {
+   "object": "asphalt road",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-08-14_19_05_03_A_freshly-edged_concrete_curb_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-wg-edge": {
+   "object": "warden garden ground",
+   "source": "https://commons.wikimedia.org/wiki/File:A_World_Divided_(32080439160).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-wg-setts": {
+   "object": "warden garden ground",
+   "source": "https://commons.wikimedia.org/wiki/File:Gatsten_kullersten.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-wg-worn": {
+   "object": "warden garden ground",
+   "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_Batch_1_(719).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-wg-mulch": {
+   "object": "warden garden ground",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-08-12_Mulch.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-wg-blade": {
+   "object": "warden garden ground",
+   "source": "https://commons.wikimedia.org/wiki/File:A_maple_seed_on_the_grass,_Salt_Lake_City_Utah.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-wg-one": {
+   "object": "warden garden ground",
+   "source": "https://commons.wikimedia.org/wiki/File:Lausitzer_lamprophyr.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g29-co-new": {
+   "object": "yard slab paving",
+   "source": "https://commons.wikimedia.org/wiki/File:2022-08-12_19_04_22_A_cement_driveway_after_being_edged_along_Aquetong_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-gr-tread": {
+   "object": "gravel road and tracks",
+   "source": "https://commons.wikimedia.org/wiki/File:Beach_Tracks_(20358482365).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g29-gr-mud": {
+   "object": "gravel road and tracks",
+   "source": "https://commons.wikimedia.org/wiki/File:Debris_Removal--St._Paul_-_DPLA_-_4aad7df96903f800febed5c479adda3b.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

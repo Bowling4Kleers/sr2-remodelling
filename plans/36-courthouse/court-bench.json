@@ -1,0 +1,621 @@
+{
+ "object": "Public bench of the courtrooms in three lengths (bench01 and following)",
+ "slug": "court-bench",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   8269,
+   860,
+   1142
+  ],
+  "features": [
+   "solid end panels with a slanted back, notched seat line and a stepped foot",
+   "blue-grey band along the sloped front edge of the end panels",
+   "back with close upright ribs on the rear face",
+   "plank seat",
+   "long bench has one middle support",
+   "lengths 8269, 4649 and 4021 with the same section",
+   "red-brown oak"
+  ],
+  "places": [
+   "World position x, height, z in metres. 13 in sr2_intdtmiscourt: object 467 at -630.8, 24.3, -950.3; object 468 at -631.5, 24.3, -947.8; object 469 at -632.2, 24.3, -945.4; object 470 at -632.9, 24.3, -943.1; object 471 at -622.7, 24.3, -947.9; object 472 at -623.4, 24.3, -945.4; object 473 at -624.1, 24.3, -943.0; object 474 at -624.7, 24.3, -940.8; object 508 at -574.0, 25.4, -927.6; object 509 at -574.7, 25.4, -925.3; object 510 at -575.4, 25.4, -922.9; object 511 at -576.0, 25.4, -920.6; object 521 at -576.7, 25.4, -918.3. Benches stand in rows and face the judge."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "fixed oak courtroom bench on solid end panels",
+  "why": "The original is a pew with solid ends and a ribbed back. Fixed wood benches are the usual public seats of a courtroom and the design guide of 1997 plans benches for spectators.",
+  "sources": [
+   "U.S. Courts Design Guide of 19 December 1997, pages 141 to 154, courtroom sizes and finishes (opened and read) - https://www.wbdg.org/FFC/GSA/ARCHIVES/courts1997.pdf",
+   "oak pew from behind with middle support - https://www.1stdibs.com/furniture/seating/benches/oak-church-pew/id-f_31619182",
+   "jury bench tipped over, seat planks and corner blocks - https://www.1stdibs.com/furniture/seating/benches/large-oak-jury-bench-att-to-gunlocke/id-f_46715932",
+   "wood benches in a courthouse - https://www.dhr.virginia.gov/SlideShows/HenryCoCourthouse/HenCoCtHse_Slide9.html",
+   "half round slats, end profile - https://www.wwhardware.com/omega-national-solid-wood-tambour-sheet-half-round-slats-npsw15"
+  ],
+  "period": {
+   "introduced": 1997,
+   "source": "U.S. Courts Design Guide, 19 December 1997, https://www.wbdg.org/FFC/GSA/ARCHIVES/courts1997.pdf",
+   "note": "The guide was opened and read. It asks for hardwood veneer panels with solid hardwood edges, stained and sealed clear, for the fixed courtroom furniture."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "long bench (8269 x 860 x 1142)",
+   "mm": [
+    8269,
+    860,
+    1142
+   ],
+   "from": "mesh C471"
+  },
+  {
+   "what": "middle bench length",
+   "mm": 4649,
+   "from": "mesh C508"
+  },
+  {
+   "what": "short bench length",
+   "mm": 4021,
+   "from": "mesh C467"
+  },
+  {
+   "what": "seat height",
+   "mm": 455,
+   "from": "side picture of the mesh, own reading"
+  },
+  {
+   "what": "end panel thickness",
+   "mm": 95,
+   "from": "mesh, own reading"
+  },
+  {
+   "what": "rib pitch",
+   "mm": 32,
+   "from": "texture H06_WdPnl01 on the mesh, own reading"
+  },
+  {
+   "what": "seat board",
+   "mm": 28,
+   "from": "estimate from photo g9-bench-under"
+  },
+  {
+   "what": "gap under the end panels",
+   "mm": 2,
+   "from": "estimate, floor levelling pieces"
+  }
+ ],
+ "views": {
+  "front": [
+   "g9-pew-front",
+   "g36-ct-dojgallery"
+  ],
+  "back": [
+   "g9-pew-back",
+   "g36-tb-roll"
+  ],
+  "side": [
+   "g9-pew-end",
+   "g36-ct-henry"
+  ],
+  "top": [
+   "g9-pew-angle"
+  ],
+  "underside": [
+   "g9-bench-under"
+  ]
+ },
+ "parts": [
+  {
+   "id": "end-panel",
+   "shape": "Solid oak side 95 thick built from upright boards, sloped back edge, notch at the seat, stepped foot; outer edges rounded 4.",
+   "size_mm": [
+    95,
+    860,
+    1142
+   ],
+   "joins": "seat and back sit in 12 deep grooves, screwed through hidden cleats",
+   "photos": [
+    "g9-pew-end",
+    "g9-pew-angle"
+   ],
+   "material": "Stained oak boards",
+   "details": [
+    "board joints 0.3 wide every 140",
+    "worn edge at the arm",
+    "two filled screw plugs at the foot"
+   ]
+  },
+  {
+   "id": "edge-band",
+   "shape": "Flat blue-grey metal band 60 wide on the sloped front edge and seat notch of the end panels, 3 thick, ends cut square.",
+   "size_mm": [
+    60,
+    3,
+    980
+   ],
+   "joins": "six flat screws into the end panel",
+   "photos": [
+    "g9-pew-end",
+    "g9-frame-hangers"
+   ],
+   "material": "Dark blue-grey metal",
+   "details": [
+    "worn bright at the arm",
+    "lower end bent out 1 on one bench"
+   ]
+  },
+  {
+   "id": "seat",
+   "shape": "Three glued oak planks with a front edge rounded 12 and a slight hollow of 6 across the depth, tilted back 3 degrees.",
+   "size_mm": [
+    8080,
+    430,
+    28
+   ],
+   "joins": "in the grooves of the ends and on the middle support, blocks below",
+   "photos": [
+    "g9-pew-front",
+    "g9-bench-under",
+    "g36-ct-henry"
+   ],
+   "material": "Stained oak boards",
+   "details": [
+    "two long plank joints",
+    "dull sitting places every 560",
+    "scratches along the front edge"
+   ]
+  },
+  {
+   "id": "back-frame",
+   "shape": "Back frame of a cap board 90 high and a lower rail 110 high with flat front panels between uprights.",
+   "size_mm": [
+    8080,
+    40,
+    680
+   ],
+   "joins": "mortised uprights, fixed in the end grooves",
+   "photos": [
+    "g9-pew-front",
+    "g9-pew-angle"
+   ],
+   "material": "Stained oak boards",
+   "details": [
+    "cap board rounded 8 and darker by hands",
+    "panel seams at each upright"
+   ]
+  },
+  {
+   "id": "ribbed-back",
+   "shape": "Rear face of upright half round ribs 32 apart, each 24 wide and 10 high, on a thin board; the near model has them as real shape.",
+   "size_mm": [
+    8080,
+    14,
+    470
+   ],
+   "joins": "glued on the back frame between cap and lower rail",
+   "photos": [
+    "g36-tb-half",
+    "g36-tb-face",
+    "g36-tb-roll"
+   ],
+   "material": "Ribbed oak panel",
+   "details": [
+    "groove bottoms darker",
+    "dust",
+    "three ribs with short splits"
+   ]
+  },
+  {
+   "id": "middle-support",
+   "shape": "Upright board under seat and up the rear of the back at the middle of the long bench, same outline as the end but smaller.",
+   "size_mm": [
+    60,
+    780,
+    1040
+   ],
+   "joins": "screwed to seat and back rails from below",
+   "photos": [
+    "g9-pew-back",
+    "g9-pew-front"
+   ],
+   "material": "Stained oak boards",
+   "details": [
+    "only on the 8269 bench",
+    "scuffed foot"
+   ]
+  },
+  {
+   "id": "under-rail",
+   "shape": "Long square rail under the seat with triangular corner blocks at every support, unfinished paler wood.",
+   "size_mm": [
+    8060,
+    45,
+    70
+   ],
+   "joins": "screwed and glued to the seat from below",
+   "photos": [
+    "g9-bench-under"
+   ],
+   "material": "Stained oak boards",
+   "details": [
+    "saw marks",
+    "glue drops",
+    "two chewing gum spots",
+    "screw heads"
+   ]
+  },
+  {
+   "id": "floor-plate",
+   "shape": "Small steel angle inside each end that ties the bench to the floor.",
+   "size_mm": [
+    60,
+    40,
+    40
+   ],
+   "joins": "one screw to the wood and one to the floor",
+   "photos": [
+    "g9-bench-under",
+    "g9-pew-end"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "hidden behind the end panel, seen from below only"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "band-screw",
+   "type": "wood screw",
+   "head": "flat",
+   "drive": "slotted",
+   "finish": "dull zinc",
+   "size_mm": [
+    8,
+    2,
+    8
+   ],
+   "count": 6,
+   "where": "edge band of each end panel",
+   "photos": [
+    "g9-frame-hangers"
+   ]
+  },
+  {
+   "id": "rail-screw",
+   "type": "wood screw",
+   "head": "round",
+   "drive": "slotted",
+   "finish": "dull zinc",
+   "size_mm": [
+    9,
+    4,
+    40
+   ],
+   "count": 14,
+   "where": "under-rail and blocks from below",
+   "photos": [
+    "g9-bench-under"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Stained oak boards",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.45,
+    0.25,
+    0.15
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "rubbed corners",
+     "where": "outer corners and top edges",
+     "how": "paler bare wood 2 to 8 wide with a soft border"
+    },
+    {
+     "what": "hand film",
+     "where": "where people lean or grip",
+     "how": "darker, slightly shiny patches 40 to 120 wide"
+    },
+    {
+     "what": "short scratches",
+     "where": "lower third and edges",
+     "how": "pale lines 10 to 80 long, along and across the grain"
+    },
+    {
+     "what": "dust in joints",
+     "where": "inner corners and grooves",
+     "how": "grey line 1 to 3 wide"
+    },
+    {
+     "what": "dull lane",
+     "where": "along seat and hand edges",
+     "how": "sealer worn off, matt and lighter, soft border"
+    }
+   ],
+   "uv": "Grain follows the long side of every board; own offset per board; 10.24 px per cm, edges on the trim sheet"
+  },
+  {
+   "name": "Ribbed oak panel",
+   "scan": [
+    "Wood066",
+    "dark_wood",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.36,
+    0.22,
+    0.16
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dust in the grooves",
+     "where": "lower third of every groove",
+     "how": "grey line 1 to 2 wide"
+    },
+    {
+     "what": "rubbed ribs",
+     "where": "600 to 900 above the floor, where knees and hands pass",
+     "how": "paler tops, soft border"
+    },
+    {
+     "what": "kick marks",
+     "where": "lowest 150",
+     "how": "dark short lines and two chipped ribs per long panel"
+    }
+   ],
+   "uv": "Grain runs along each rib; one strip of eight different ribs, shifted per rib, 10.24 px per cm"
+  },
+  {
+   "name": "Dark blue-grey metal",
+   "scan": [
+    "Metal015",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.2,
+    0.21,
+    0.22
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "bright rubbed strip",
+     "where": "at arm height",
+     "how": "smoother and lighter, soft border"
+    },
+    {
+     "what": "scratches",
+     "where": "whole band",
+     "how": "short lines from bags and buttons"
+    },
+    {
+     "what": "dark dirt",
+     "where": "along both edges",
+     "how": "line 1 wide toward the wood"
+    }
+   ],
+   "uv": "Straight strip along the band at 10.24 px per cm"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Stained oak boards",
+   "Ribbed oak panel",
+   "Dark blue-grey metal"
+  ],
+  "labels and print": {
+   "absent": "courtroom benches carry no label or number in the original or in the photos"
+  },
+  "seams and panel gaps": [
+   "end-panel",
+   "seat",
+   "ribbed-back"
+  ],
+  "vents and grilles": {
+   "absent": "open wood furniture without vents"
+  },
+  "hinges and latches": {
+   "absent": "fixed bench, nothing folds"
+  },
+  "feet and casters": [
+   "end-panel",
+   "floor-plate"
+  ],
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": {
+   "absent": "wood joints and screws only"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "back": [
+   "ribbed-back",
+   "middle-support"
+  ],
+  "underside": [
+   "under-rail",
+   "floor-plate"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 7200,
+   "keeps": "long bench with real ribs, rounded edges, rails and blocks below"
+  },
+  {
+   "triangles": 2600,
+   "keeps": "ribs in the normal texture, edges rounded in two steps, rails kept"
+  },
+  {
+   "triangles": 620,
+   "keeps": "ends, seat, back and support as plain boards"
+  },
+  {
+   "triangles": 120,
+   "keeps": "outline of ends with seat and back plates"
+  }
+ ],
+ "steps": [
+  "Trace the end panel outline from the side picture of the original and build it once for all lengths",
+  "Build one bay of seat and back and set the three lengths 8269, 4649 and 4021 from it",
+  "Make one rib with three ends variations and repeat it 32 apart over the rear face",
+  "Add the metal band, plugs and screws, then under-rail, blocks and floor angles from the underside photo",
+  "Lay each board on the oak sheet with an own offset and put the ribs on the strip",
+  "Paint sitting places, hand film on the cap and kick marks in a second UV set per bench",
+  "Make the four detail levels and place all benches on the exact original points and turns"
+ ],
+ "proof": [
+  "Three quarter rear view beside the original with the same light",
+  "Side view of the end panel with the original outline on top",
+  "Underside view with rails, blocks and floor angles",
+  "Close view of ribs, cap board and end groove",
+  "Rows of benches in courtroom A from the judge side",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [
+  "rib strip shared with judges-bench, jury-box, courtroom-bar-rail and cafeteria-counter"
+ ],
+ "decisions": [
+  {
+   "question": "Is the seat padded?",
+   "chosen": "Bare oak seat",
+   "why": "The original seat has the same wood texture as the back and no cushion shape."
+  },
+  {
+   "question": "Ribs in relief or only drawn?",
+   "chosen": "Real half round ribs at the near level",
+   "why": "The texture shows light and dark ribs; real ribs give the right edge when seen along the bench."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g9-pew-front": {
+   "object": "police bench",
+   "source": "https://www.1stdibs.com/furniture/seating/benches/oak-church-pew/id-f_31619182",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-dojgallery": {
+   "object": "courtroom",
+   "source": "https://www.justice.gov/usao/justice-101/courtroom-image-gallery",
+   "license": "unstated, reference use only"
+  },
+  "g9-pew-back": {
+   "object": "police bench",
+   "source": "https://www.1stdibs.com/furniture/seating/benches/oak-church-pew/id-f_31619182",
+   "license": "unstated, reference use only"
+  },
+  "g36-tb-roll": {
+   "object": "ribbed wood",
+   "source": "https://www.vandykes.com/half-round-red-oak-tambour/p/205854/",
+   "license": "unstated, reference use only"
+  },
+  "g9-pew-end": {
+   "object": "police bench",
+   "source": "https://www.1stdibs.com/furniture/seating/benches/oak-church-pew/id-f_31619182",
+   "license": "unstated, reference use only"
+  },
+  "g36-ct-henry": {
+   "object": "courtroom",
+   "source": "https://www.dhr.virginia.gov/SlideShows/HenryCoCourthouse/HenCoCtHse_Slide9.html",
+   "license": "unstated, reference use only"
+  },
+  "g9-pew-angle": {
+   "object": "police bench",
+   "source": "https://www.1stdibs.com/furniture/seating/benches/oak-church-pew/id-f_31619182",
+   "license": "unstated, reference use only"
+  },
+  "g9-bench-under": {
+   "object": "police bench",
+   "source": "https://www.1stdibs.com/furniture/seating/benches/large-oak-jury-bench-att-to-gunlocke/id-f_46715932",
+   "license": "unstated, reference use only"
+  },
+  "g9-frame-hangers": {
+   "object": "picture frames",
+   "source": "https://www.jacksonsart.com/blog/?p=1565043",
+   "license": "unstated, reference use only"
+  },
+  "g36-tb-half": {
+   "object": "ribbed wood",
+   "source": "https://www.wwhardware.com/omega-national-solid-wood-tambour-sheet-half-round-slats-npsw15",
+   "license": "unstated, reference use only"
+  },
+  "g36-tb-face": {
+   "object": "ribbed wood",
+   "source": "https://www.vandykes.com/half-round-red-oak-tambour/p/205854/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

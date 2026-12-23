@@ -1,0 +1,571 @@
+{
+ "object": "Bronze stair hand rails and grey stairwell railing",
+ "slug": "wall-handrails",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   7886,
+   5174,
+   323
+  ],
+  "features": [
+   "two straight flat bronze coloured hand rails 84 by 123 along the grand stair, slope 32.5 degrees",
+   "each on three thin wall arms 240 long, short level pieces at both ends",
+   "in the square stairwell one grey metal railing 57 high rail on upright square posts 62 wide and 1000 high that follows three flights and the upper level"
+  ],
+  "places": [
+   "World position x, height, z in metres. 1 in sr2_intdtmiscourt: object 398 at -626.8, 22.4, -906.9. 2 in sr2_intdtmiscourt_lbby: object 65 at -592.2, 21.4, -921.2; object 66 at -594.3, 21.4, -913.9. Grand stair of the lobby and carpeted stairwell."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "stamped bracket wall rail and square tube guard railing",
+  "why": "The bracket sheet shows arm, saddle and screws; tube railings are shown in the library photos.",
+  "sources": [
+   "bracket in section - https://znapi.wagnercompanies.com/Data/Media/3b78c9e3-da3d-4c0b-a26d-30f9809a5f6514.pdf (page 1)",
+   "steel stair with tube rail - https://abandonedphotos.com/abandoned-prisons/",
+   "dark hand rail on a solid wall - https://commons.wikimedia.org/wiki/File:Concrete_Staircase_-_geograph.org.uk_-_779469.jpg"
+  ],
+  "period": {
+   "introduced": "by 1962",
+   "source": "https://patents.google.com/patent/US3051426A/en (US patent 3051426, Hand rail bracket and filler, granted 1962)",
+   "note": "Patent page opened, title and date read there. It names a stamped metal wall bracket for a hand rail."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "grand stair rail (7886 x 5173 x 323)",
+   "mm": [
+    7886,
+    5173,
+    323
+   ],
+   "from": "mesh L65 and L66"
+  },
+  {
+   "what": "rail section (84 x 123)",
+   "mm": [
+    84,
+    123
+   ],
+   "from": "mesh L65: 146 upright, turned by the slope"
+  },
+  {
+   "what": "arm (35 x 41 x 240)",
+   "mm": [
+    35,
+    41,
+    240
+   ],
+   "from": "mesh L65"
+  },
+  {
+   "what": "arm places along the rail (1434, 4015, 6533)",
+   "mm": [
+    1434,
+    4015,
+    6533
+   ],
+   "from": "mesh L65"
+  },
+  {
+   "what": "stairwell railing (5869 x 7213 x 3567)",
+   "mm": [
+    5869,
+    7213,
+    3567
+   ],
+   "from": "mesh C398"
+  },
+  {
+   "what": "stairwell post (62 x 1000)",
+   "mm": [
+    62,
+    1000
+   ],
+   "from": "mesh C398"
+  },
+  {
+   "what": "stairwell rail",
+   "mm": 57,
+   "from": "mesh C398"
+  },
+  {
+   "what": "wall flange",
+   "mm": 76,
+   "from": "estimate from g36-hr-bracket"
+  }
+ ],
+ "views": {
+  "front": [
+   "g30-stair-steel",
+   "g17-cc-stair"
+  ],
+  "back": [
+   "g36-hr-bracket"
+  ],
+  "side": [
+   "g36-hr-bracket"
+  ],
+  "top": [
+   "g30-stair-steel"
+  ],
+  "underside": [
+   "g36-hr-bracket"
+  ]
+ },
+ "parts": [
+  {
+   "id": "bronze-rail",
+   "shape": "Flat rail with well rounded upper edges and a shallow finger groove on both sides.",
+   "size_mm": [
+    9300,
+    123,
+    84
+   ],
+   "joins": "on three saddles, two screws each from below",
+   "photos": [
+    "g36-hr-bracket"
+   ],
+   "material": "Aged bronze",
+   "details": [
+    "bright upper face",
+    "dark underside",
+    "joint in the middle"
+   ]
+  },
+  {
+   "id": "rail-ends",
+   "shape": "Short level end pieces with closed rounded caps that turn toward the wall.",
+   "size_mm": [
+    300,
+    123,
+    84
+   ],
+   "joins": "welded and ground to the rail",
+   "photos": [
+    "g17-cc-stair"
+   ],
+   "material": "Aged bronze",
+   "details": [
+    "bright worn tip",
+    "hair seam"
+   ]
+  },
+  {
+   "id": "arms",
+   "shape": "Forged arms 240 long, 35 wide, slightly tapered, with a curved saddle on top.",
+   "size_mm": [
+    35,
+    41,
+    240
+   ],
+   "joins": "one piece with the flange",
+   "photos": [
+    "g36-hr-bracket"
+   ],
+   "material": "Aged bronze",
+   "details": [
+    "dust on the upper side",
+    "file marks"
+   ]
+  },
+  {
+   "id": "flanges",
+   "shape": "Round wall plates 76 across and 8 thick with an eased rim and three sunk screws.",
+   "size_mm": [
+    76,
+    76,
+    8
+   ],
+   "joins": "screwed into the stone wall",
+   "photos": [
+    "g36-hr-bracket"
+   ],
+   "material": "Aged bronze",
+   "details": [
+    "dirt ring on the stone",
+    "one odd screw"
+   ]
+  },
+  {
+   "id": "grey-rail",
+   "shape": "Square tube 57 high with radius 4 and mitred corners that follows all flights without a break.",
+   "size_mm": [
+    5869,
+    57,
+    57
+   ],
+   "joins": "welded on the posts",
+   "photos": [
+    "g30-stair-steel"
+   ],
+   "material": "Worn grey rail metal",
+   "details": [
+    "polished upper face",
+    "weld lines at the corners"
+   ]
+  },
+  {
+   "id": "grey-posts",
+   "shape": "Square tube posts 62 wide and 1000 high, plumb, edge radius 4, welded on foot plates.",
+   "size_mm": [
+    62,
+    1000,
+    62
+   ],
+   "joins": "welded to a foot plate on the string",
+   "photos": [
+    "g30-stair-steel"
+   ],
+   "material": "Worn grey rail metal",
+   "details": [
+    "shoe marks low",
+    "carpet fibres at the foot"
+   ]
+  },
+  {
+   "id": "foot-plates",
+   "shape": "Flat plates 120 square with four bolts and a thin gap to the carpet.",
+   "size_mm": [
+    120,
+    8,
+    120
+   ],
+   "joins": "bolted in the concrete below",
+   "photos": [
+    "g36-gr-post"
+   ],
+   "material": "Worn grey rail metal",
+   "details": [
+    "vacuum cleaner scratches"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "flange-screw",
+   "type": "wood screw",
+   "head": "flat",
+   "drive": "cross",
+   "finish": "aged bronze",
+   "size_mm": [
+    10,
+    6,
+    50
+   ],
+   "count": 18,
+   "where": "six flanges",
+   "photos": [
+    "g36-hr-bracket"
+   ]
+  },
+  {
+   "id": "foot-bolt",
+   "type": "hex bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    17,
+    10,
+    70
+   ],
+   "count": 24,
+   "where": "six foot plates",
+   "photos": [
+    "g36-gr-post"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Aged bronze",
+   "scan": [
+    "Metal008",
+    "Metal048C",
+    "Scratches003",
+    "Fingerprints002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.44,
+    0.31,
+    0.17
+   ],
+   "roughness": [
+    0.3,
+    0.58
+   ],
+   "wear": [
+    {
+     "what": "brown film",
+     "where": "inner corners and lower edges",
+     "how": "dark soft line 1 to 4 wide"
+    },
+    {
+     "what": "bright rubbed places",
+     "where": "outer edges and tops within reach of hands",
+     "how": "lighter gold tone, smoother"
+    },
+    {
+     "what": "fine cleaning scratches",
+     "where": "flat faces",
+     "how": "thin curved lines in all directions"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film"
+    }
+   ],
+   "uv": "Shared bronze sheet, flat faces at 10.24 px per cm, edges on a strip"
+  },
+  {
+   "name": "Worn grey rail metal",
+   "scan": [
+    "Metal009",
+    "Metal013",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "polish by hands",
+     "where": "upper side of the rail",
+     "how": "bright soft band"
+    },
+    {
+     "what": "hand film",
+     "where": "below the band",
+     "how": "cloudy grey"
+    },
+    {
+     "what": "scuffs",
+     "where": "lower part of the posts",
+     "how": "dark lines"
+    },
+    {
+     "what": "dust",
+     "where": "foot plates",
+     "how": "grey ring"
+    }
+   ],
+   "uv": "Strip along each bar at 10.24 px per cm"
+  },
+  {
+   "name": "Blue-grey painted steel",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.2,
+    0.21,
+    0.22
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "chips to bare metal",
+     "where": "outer edges and lower corners",
+     "how": "0.5 to 4 wide, dark steel with a thin rust rim"
+    },
+    {
+     "what": "rubbed dull patches",
+     "where": "at hand height",
+     "how": "smoother and slightly darker, soft border"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper faces",
+     "how": "soft film with wiped tracks"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Aged bronze",
+   "Worn grey rail metal"
+  ],
+  "labels and print": {
+   "absent": "plain part without any text in the original"
+  },
+  "seams and panel gaps": [
+   "bronze-rail",
+   "grey-rail"
+  ],
+  "vents and grilles": {
+   "absent": "solid bars and closed tubes"
+  },
+  "hinges and latches": {
+   "absent": "fixed rails"
+  },
+  "feet and casters": [
+   "foot-plates",
+   "flanges"
+  ],
+  "cables and strain relief": {
+   "absent": "no wire in the rails"
+  },
+  "welds": [
+   "grey-rail",
+   "grey-posts",
+   "rail-ends"
+  ],
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "back": [
+   "arms",
+   "flanges"
+  ],
+  "underside": [
+   "bronze-rail",
+   "arms"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2600,
+   "keeps": "per rail set: rounded section, saddles, screws"
+  },
+  {
+   "triangles": 1000,
+   "keeps": "section with fewer steps, flanges eight sided"
+  },
+  {
+   "triangles": 260,
+   "keeps": "square bars and plain arms"
+  },
+  {
+   "triangles": 60,
+   "keeps": "square bars without arms and foot plates"
+  }
+ ],
+ "steps": [
+  "Take slope, arm places and post places from the meshes",
+  "Sweep the rounded rail section along the path with level ends",
+  "Build arms with saddle and flange",
+  "Build the grey tube railing with mitred corners and foot plates",
+  "Check that a hand has a clear gap to the wall and no post cuts a step",
+  "Paint polish on top, dirt ring at the flanges"
+ ],
+ "proof": [
+  "Both rails beside the original",
+  "Close view of a bracket from below",
+  "Close view of the rail end",
+  "Close view of a mitred tube corner",
+  "Foot plate on the carpet",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [
+  "bracket details of 30 stair-hand-rails"
+ ],
+ "decisions": [
+  {
+   "question": "Rail distance of 239 to the wall?",
+   "chosen": "Kept as measured",
+   "why": "It is far more than usual, but the stone base line stands forward there; the arm length of the mesh is kept."
+  },
+  {
+   "question": "Is there infill in the stairwell railing?",
+   "chosen": "No, as in the original",
+   "why": "A real building code asks for infill; the original has only posts and rail and its look comes first."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g30-stair-steel": {
+   "object": "stair hall and upper passages",
+   "source": "https://abandonedphotos.com/abandoned-prisons/",
+   "license": "unstated, reference use only"
+  },
+  "g17-cc-stair": {
+   "object": "steel platform and stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Concrete_Staircase_-_geograph.org.uk_-_779469.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g36-hr-bracket": {
+   "object": "wall handrails",
+   "source": "https://znapi.wagnercompanies.com/Data/Media/3b78c9e3-da3d-4c0b-a26d-30f9809a5f6514.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g36-gr-post": {
+   "object": "glass railings",
+   "source": "https://www.viewrail.com/glass-railing/posts/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,607 @@
+{
+ "object": "Fire alarm pull station with T handle",
+ "slug": "fire-alarm-pull-station",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   195,
+   51,
+   239
+  ],
+  "features": [
+   "dark red upright box 195 x 239, about 50 deep, front edges beveled",
+   "white round knob 30 across near the top",
+   "raised square frame 151 x 140 around a recess",
+   "large white T handle in the frame, pale worn edges"
+  ],
+  "places": [
+   "four in sr2_intsrmisprison: 936, 975, 1103, 1243, each beside a fire extinguisher cabinet, center about 1.3 m above the floor"
+  ],
+  "frame": "width x, depth y with the wall at the back, z up"
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, only the 94 triangle game mesh",
+   "handle and frame are flat plates without slot, depth or lettering"
+  ],
+  "keep": [
+   "size, frame, round knob, T handle"
+  ]
+ },
+ "counterpart": {
+  "variant": "US die cast single action pull station, T handle type, about 1965, on a surface wall box",
+  "why": "Red cast box, recess with a wide white T handle and a round lock above it are the shared build of this class in the photos. The game box is larger, so the wall box is drawn as part of the outline.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Grinnell_Fire_Alarm_Pull_Station.jpg (T handle in recess)",
+   "https://www.mcmaster.com/fire-alarm-pull-switches (typical size 4.5 x 3.25 x 1 in)",
+   "https://commons.wikimedia.org/wiki/Category:Fire_alarm_pull_stations"
+  ],
+  "year": "about 1965",
+  "period": {
+   "introduced": "by 1937",
+   "source": "https://patents.google.com/patent/US2083324/en (US patent 2083324, Alarm signal station, granted 1937-06-08); https://patents.google.com/patent/US4551707/en (US patent 4551707, Fire alarm pull station, granted 1985-11-05)",
+   "note": "Edwards patented a wall station with pull lever in 1937. The photographed die cast T handle station follows the same way of working; its type is of the 1950s to 1970s."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "outside",
+   "mm": [
+    195,
+    51,
+    239
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "front bevel",
+   "mm": 11,
+   "from": "original mesh, slope around the front"
+  },
+  {
+   "what": "raised frame outside",
+   "mm": [
+    140,
+    151
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "recess opening",
+   "mm": [
+    112,
+    104
+   ],
+   "from": "inside of the original frame"
+  },
+  {
+   "what": "recess depth",
+   "mm": 26,
+   "from": "half the box depth, as in g10-pull-front"
+  },
+  {
+   "what": "T handle bar",
+   "mm": [
+    101,
+    26,
+    9
+   ],
+   "from": "original mesh 101 x 26; thickness made real"
+  },
+  {
+   "what": "T handle stem",
+   "mm": [
+    26,
+    67,
+    9
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "round lock",
+   "mm": 30,
+   "from": "original mesh"
+  },
+  {
+   "what": "casting wall",
+   "mm": 3,
+   "from": "zinc die casting, seen on the open station g10-pull-open"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-pull-front",
+   "g10-pull-wall"
+  ],
+  "back": [
+   "g10-pull-open"
+  ],
+  "side": [
+   "g10-pull-side"
+  ],
+  "top": [
+   "g10-pull-worn"
+  ],
+  "underside": [
+   "g10-pull-under"
+  ]
+ },
+ "parts": [
+  {
+   "id": "wall-box",
+   "shape": "Cast rear box 191 by 235 and 24 deep with 8 corner radius, open to the front, threaded conduit hub 32 across on top.",
+   "size_mm": [
+    191,
+    24,
+    235
+   ],
+   "joins": "two screws into the wall; cover closes on it with a 1 wide shadow gap",
+   "photos": [
+    "g10-pull-wall",
+    "g10-pull-open"
+   ],
+   "material": "Red cast enamel",
+   "details": [
+    "hub with 3 thread turns",
+    "knock-out circle at the bottom",
+    "paint line on the wall"
+   ]
+  },
+  {
+   "id": "cover",
+   "shape": "Front casting 27 deep with an 11 bevel all round and 5 edge radius. Raised frame 6 high around the recess; the inside is hollow with 3 walls.",
+   "size_mm": [
+    195,
+    27,
+    239
+   ],
+   "joins": "hinged at the bottom edge, locked at the top by the round lock",
+   "photos": [
+    "g10-pull-front",
+    "g10-pull-side",
+    "g10-pull-open"
+   ],
+   "material": "Red cast enamel",
+   "details": [
+    "soft cast corners",
+    "frame inner edge sharp",
+    "gap 1 to the wall box",
+    "two hinge ears below"
+   ]
+  },
+  {
+   "id": "recess-tray",
+   "shape": "Red tray 112 by 104 and 26 deep behind the frame with sloped lower wall and a slot 30 by 52 in which the handle stem runs.",
+   "size_mm": [
+    112,
+    26,
+    104
+   ],
+   "joins": "cast in one piece with the cover",
+   "photos": [
+    "g10-pull-front"
+   ],
+   "material": "Red cast enamel",
+   "details": [
+    "dust in lower corners",
+    "dark slot with visible steel lever behind"
+   ]
+  },
+  {
+   "id": "t-handle",
+   "shape": "White T: bar 101 by 26 with 4 edge radius, finger lip 7 deep along the lower back edge, stem 26 by 67 running down into the slot.",
+   "size_mm": [
+    101,
+    16,
+    93
+   ],
+   "joins": "stem riveted to the steel lever, 3 clear to the tray wall",
+   "photos": [
+    "g10-pull-front",
+    "g10-pull-side"
+   ],
+   "material": "White handle paint",
+   "details": [
+    "red words on the bar, arrow on the stem",
+    "worn lower lip",
+    "one chip to grey zinc"
+   ]
+  },
+  {
+   "id": "lock",
+   "shape": "Round lock 30 across, 8 high, chrome plated with a dished face and a key slot 7 by 1.6.",
+   "size_mm": [
+    30,
+    8,
+    30
+   ],
+   "joins": "pressed into the cover 60 above the frame center line",
+   "photos": [
+    "g10-pull-front",
+    "g10-pull-open"
+   ],
+   "material": "Dull chrome",
+   "details": [
+    "scratches around the slot",
+    "ring gap 0.5",
+    "faint rust freckles"
+   ]
+  },
+  {
+   "id": "inner-lever",
+   "shape": "Steel lever and snap switch block 48 by 30 by 36 with two screw terminals, seen as a dark shape through the slot.",
+   "size_mm": [
+    48,
+    20,
+    36
+   ],
+   "joins": "screwed to the wall box behind the slot",
+   "photos": [
+    "g10-pull-open"
+   ],
+   "material": "Dull chrome",
+   "details": [
+    "two wires in red and black",
+    "bent spring end"
+   ]
+  },
+  {
+   "id": "conduit-stub",
+   "shape": "Steel conduit stub 21.3 across and 60 long with a hex lock ring entering the top hub.",
+   "size_mm": [
+    28,
+    28,
+    60
+   ],
+   "joins": "screwed in the hub, meets wall conduit where one exists",
+   "photos": [
+    "g10-pull-wall"
+   ],
+   "material": "Red cast enamel",
+   "details": [
+    "painted over with wall paint on the upper 40",
+    "ring 28 across flats"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cover-screws",
+   "type": "pan head screw No. 8",
+   "head": "round 8 across, 3 high",
+   "drive": "slot",
+   "finish": "painted red, slot worn bare",
+   "size_mm": [
+    8,
+    8,
+    3
+   ],
+   "count": 2,
+   "where": "lower corners of the cover, 14 from the edges",
+   "photos": [
+    "g10-pull-worn",
+    "g10-pull-side"
+   ]
+  },
+  {
+   "id": "terminal-screws",
+   "type": "binding head screw No. 6",
+   "head": "round 8 across",
+   "drive": "slot",
+   "finish": "brass",
+   "size_mm": [
+    8,
+    8,
+    2.5
+   ],
+   "count": 2,
+   "where": "on the inner switch block",
+   "photos": [
+    "g10-pull-open"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "t-handle",
+   "travel": "drops 22 along the slot and tips out 12 degrees",
+   "gap_mm": "3 to the slot sides, 5 to the tray floor"
+  },
+  {
+   "part": "cover",
+   "travel": "opens down 100 degrees on the two lower ears",
+   "gap_mm": "1 to the wall box"
+  }
+ ],
+ "marks": [
+  {
+   "id": "words-top",
+   "text": "FIRE ALARM",
+   "source": "common wording, seen in g10-pull-front; set in a plain bold sans of our own spacing",
+   "size_mm": [
+    128,
+    13
+   ],
+   "place": "above the frame, split left and right of the lock",
+   "sits": "raised 0.6 and painted white, worn on the high corners"
+  },
+  {
+   "id": "words-handle",
+   "text": "PULL DOWN",
+   "source": "common wording, seen in g10-pull-front",
+   "size_mm": [
+    78,
+    11
+   ],
+   "place": "middle of the T bar",
+   "sits": "flat red print under a clear coat, rubbed thin by fingers"
+  },
+  {
+   "id": "arrow",
+   "symbol": "plain downward arrow, 9 wide and 30 long",
+   "source": "g10-pull-side",
+   "size_mm": [
+    9,
+    30
+   ],
+   "place": "middle of the stem",
+   "sits": "flat red print"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Red cast enamel",
+   "scan": [
+    "PaintedMetal014",
+    "PaintedMetal013",
+    "SurfaceImperfections008",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.33,
+    0.035,
+    0.03
+   ],
+   "roughness": [
+    0.3,
+    0.58
+   ],
+   "wear": [
+    {
+     "what": "worn edges",
+     "where": "front bevel and frame corners",
+     "how": "pale pinkish grey zinc shows in lines 1 to 4 wide, as in the original"
+    },
+    {
+     "what": "finger grime",
+     "where": "below the recess and beside the handle",
+     "how": "dull dark film"
+    },
+    {
+     "what": "fading",
+     "where": "upper bevel",
+     "how": "slightly lighter and matter red"
+    },
+    {
+     "what": "wall paint",
+     "where": "outer rim of the wall box",
+     "how": "cream overlap line 1 to 2 wide"
+    },
+    {
+     "what": "dust",
+     "where": "recess floor",
+     "how": "grey soft layer"
+    }
+   ],
+   "uv": "4 px per mm, front face its own island",
+   "scan_use": "PaintedMetal013 only for chip outlines, colours from rgb"
+  },
+  {
+   "name": "White handle paint",
+   "scan": [
+    "Plastic012A",
+    "SurfaceImperfections014",
+    "Scratches003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.74,
+    0.71,
+    0.64
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "yellowed coat",
+     "where": "whole handle",
+     "how": "slightly warm, stronger in the corners"
+    },
+    {
+     "what": "rubbed lip",
+     "where": "lower edge of the bar",
+     "how": "grey zinc line"
+    },
+    {
+     "what": "print wear",
+     "where": "middle of both words",
+     "how": "letters 30 percent thinner"
+    }
+   ],
+   "uv": "5 px per mm, front of the T unwrapped flat with its rim",
+   "scan_use": "Plastic012A gives the fine paint grain"
+  },
+  {
+   "name": "Dull chrome",
+   "scan": [
+    "Metal009",
+    "Scratches005",
+    "SurfaceImperfections013"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.52,
+    0.51,
+    0.49
+   ],
+   "roughness": [
+    0.22,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "key scratches",
+     "where": "around the slot",
+     "how": "fine arcs"
+    },
+    {
+     "what": "rust freckles",
+     "where": "ring edge",
+     "how": "brown dots under 0.5"
+    },
+    {
+     "what": "film",
+     "where": "dish",
+     "how": "slight haze"
+    }
+   ],
+   "uv": "5 px per mm, shared small part area",
+   "scan_use": "metal grain only"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Red cast enamel",
+   "White handle paint",
+   "Dull chrome"
+  ],
+  "labels and print": [
+   "cover",
+   "t-handle"
+  ],
+  "seams and panel gaps": [
+   "cover",
+   "wall-box"
+  ],
+  "vents and grilles": {
+   "absent": "closed housing, only the handle slot is open"
+  },
+  "hinges and latches": [
+   "cover",
+   "lock"
+  ],
+  "feet and casters": {
+   "absent": "hung on the wall"
+  },
+  "cables and strain relief": [
+   "conduit-stub"
+  ],
+  "welds": {
+   "absent": "cast parts"
+  },
+  "screens and lights": {
+   "absent": "the white round part is a lock, it does not glow in the original"
+  },
+  "back": [
+   "wall-box"
+  ],
+  "underside": [
+   "wall-box",
+   "cover"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2600,
+   "keeps": "raised letters, recess, handle lip, lock, hub"
+  },
+  {
+   "triangles": 1100,
+   "keeps": "letters baked, simple lock"
+  },
+  {
+   "triangles": 380,
+   "keeps": "recess with flat floor, box handle"
+  },
+  {
+   "triangles": 90,
+   "keeps": "box with frame and T as in the original"
+  }
+ ],
+ "steps": [
+  "Block wall box and cover over the original box, wall face at y 0, total depth 51.",
+  "Cut the recess, raise the frame by 6 and slope the lower tray wall; cut the handle slot.",
+  "Model the T handle with finger lip, keep 3 clear in the slot, origin at its lever axis.",
+  "Add lock, lever block, hinge ears, screws, hub and conduit stub.",
+  "Set the raised words in own lettering, thickness 0.6, only in the first level.",
+  "Unwrap with the front at 4 px per mm, paint enamel, worn edges, grime and wall paint line.",
+  "Bake to one 1024 sheet; make a second wear version for two of the four places.",
+  "Reduce to four levels and compare the outline with the original from the front.",
+  "Place the four copies beside their extinguisher cabinets, check they touch the wall."
+ ],
+ "proof": [
+  "Front view beside the original, same outline",
+  "Three quarter view showing recess depth and handle lip",
+  "Handle pulled down, slot and lever seen",
+  "Lock and raised words at 100",
+  "Side with cover gap and wall box",
+  "Two wear versions side by side"
+ ],
+ "decisions": [
+  {
+   "question": "Keep the large size?",
+   "chosen": "Yes, 195 x 239",
+   "why": "The size of the original leads; the extra width goes into the wall box and bevel so it stays believable."
+  },
+  {
+   "question": "Round white part: lamp or lock?",
+   "chosen": "A lock with key slot",
+   "why": "It carries no lit texture in the game and the photographed stations have a lock at this spot."
+  },
+  {
+   "question": "Maker name on the face?",
+   "chosen": "None, plain face",
+   "why": "The face stays our own layout with only plain working words."
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "reuse": [],
+ "open": [],
+ "photo_sources": {
+  "g10-pull-front": {
+   "object": "fire alarm pull station",
+   "source": "https://commons.wikimedia.org/wiki/File:Grinnell_Fire_Alarm_Pull_Station.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pull-wall": {
+   "object": "fire alarm pull station",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_alarm_horn_strobe_and_pull_station_at_East_Liberty_Presbyterian_Church_(10620547634).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pull-open": {
+   "object": "fire alarm pull station",
+   "source": "https://commons.wikimedia.org/wiki/File:Simplex_pull_stations.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pull-side": {
+   "object": "fire alarm pull station",
+   "source": "https://commons.wikimedia.org/wiki/File:Cerberus_pyrotronics_fire_alarm_pull_station_(9642864782).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pull-worn": {
+   "object": "fire alarm pull station",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_Alarm_Pull_Station.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pull-under": {
+   "object": "fire alarm pull station",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_alarm_pull_station_at_Wheaton_Metro_parking_garage_-01-_(9717578009).jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

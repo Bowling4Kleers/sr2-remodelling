@@ -1,0 +1,676 @@
+{
+ "object": "Wall cabinet",
+ "slug": "wall-cabinet",
+ "file": "PrisonNext/Review/Ward/game/Infirmary_LOD0.glb, node \"Wall cabinet\"",
+ "original": {
+  "size_mm": [
+   3640,
+   664,
+   900
+  ],
+  "features": [
+   "One long white case, 3640 mm, with six flat doors in three pairs; 33 mm rail inside a pair and 153 mm between pairs.",
+   "Door 512 x 834 mm, 27 mm above the lower edge, thin dark line all round.",
+   "One small dark bow pull per door, 119 mm long, always near the left edge in the lower quarter.",
+   "Warm grey white, a little darker toward the lower edge and end panels."
+  ],
+  "places": [
+   "Two on the ward walls, lower edge 1.69 m and upper edge 2.59 m above the floor."
+  ]
+ },
+ "current": {
+  "faults": [
+   "Doors are flat plates without edge thickness, hinges or gaps to a dark inside.",
+   "Everything has one even speckle, so 3.6 m of steel reads as one card.",
+   "No underside, no way it hangs on the wall."
+  ],
+  "keep": "Outer size, six doors, position."
+ },
+ "counterpart": {
+  "variant": "Kewaunee Scientific welded steel wall cabinet, inset doors, five-knuckle hinges, three 47-3/4 in cases joined in one run",
+  "why": "Painted steel laboratory casework is what US state infirmaries bought for decades; its white face frame with doors set inside is the layout of the original.",
+  "sources": [
+   "https://ipf.msu.edu/sites/default/files/2018-08/CS_TEC_2004_123110_METAL_LABORATORY_CASEWORK.PDF (steel thickness and door gaps)",
+   "https://kewaunee.com/steel-casework/ (steel casework product pages, photos g3-casework-run and g3-casework-hinges)",
+   "https://1stdibs.com/furniture/storage-case-pieces/cabinets/st-charles-mid-century-modern-steel-kitchen-cabinet-wall-mount-gray-original/id-f_17384582",
+   "https://web.archive.org/web/20060320093023/http://www.kewaunee.com/documents/PDFs/Brochures/Steel%20Furniture%20Brochure.pdf"
+  ],
+  "period": {
+   "introduced": "by 2002",
+   "source": "Kewaunee brochure Steel Laboratory Furniture, printed 08/02, copyright 2002: https://web.archive.org/web/20060320093023/http://www.kewaunee.com/documents/PDFs/Brochures/Steel%20Furniture%20Brochure.pdf",
+   "note": "Style 01 with inset fronts, wire pulls and five-knuckle hinges is shown there. On sale in 2002 at the latest; steel casework of this kind is much older."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole run",
+   "mm": [
+    3640,
+    664,
+    900
+   ],
+   "from": "mesh 1231 measured"
+  },
+  {
+   "what": "Case depth without pulls",
+   "mm": 636,
+   "from": "mesh 1231"
+  },
+  {
+   "what": "Door",
+   "mm": [
+    512,
+    16,
+    834
+   ],
+   "from": "mesh 1231: x 91 to 603, z 27 to 861"
+  },
+  {
+   "what": "Rail inside a pair",
+   "mm": 33,
+   "from": "mesh 1231: 604 to 637"
+  },
+  {
+   "what": "Stile between pairs",
+   "mm": 153,
+   "from": "mesh 1231: 1149 to 1302"
+  },
+  {
+   "what": "End stiles",
+   "mm": [
+    91,
+    74
+   ],
+   "from": "mesh 1231, left and right"
+  },
+  {
+   "what": "Gap round each door",
+   "mm": 2.4,
+   "from": "casework specification: 1/16 to 3/32 in"
+  },
+  {
+   "what": "Sheet steel",
+   "mm": [
+    0.84,
+    1.34
+   ],
+   "from": "0.0329 in doors, 0.0528 in frame rails, casework specification"
+  },
+  {
+   "what": "Pull",
+   "mm": [
+    12,
+    28,
+    119
+   ],
+   "from": "mesh 1231"
+  },
+  {
+   "what": "Pull height, middle",
+   "mm": 243,
+   "from": "above the lower edge, mesh 1231: 183 to 302"
+  }
+ ],
+ "views": {
+  "front": [
+   "g3-kew-2002-inset",
+   "g3-lab-run"
+  ],
+  "side": [
+   "g3-lab-side"
+  ],
+  "back": [
+   "g3-cabinet-back"
+  ],
+  "top": [
+   "g3-paint-worn"
+  ],
+  "underside": {
+   "none": "Makers and dealers photograph wall cabinets from the front; the lower face shows only as a thin flat strip in g3-casework-run.",
+   "tried": [
+    "vintage metal kitchen wall cabinet white steel painted rust interior shelves hanging rail bottom view photos salvage",
+    "used steel laboratory wall cabinet base cabinet surplus white painted worn double door photos university surplus auction lot",
+    "Kewaunee steel laboratory casework base cabinet dimensions drawer pull hinge shelf leg levelers construction details 35 inch sitting standing height spec",
+    "steel wall cabinet underside bottom panel laboratory casework photo from below"
+   ],
+   "instead": "Folded pan floor recessed 12 mm behind a 25 mm return flange on all four sides, spot weld dimples every 150 mm, case joints visible as 1 mm lines at 1225 and 2433 mm."
+  }
+ },
+ "parts": [
+  {
+   "id": "case",
+   "shape": "Three welded steel boxes side by side, joints at 1225 and 2433 mm. End panels 636 mm deep with 1.5 mm outside bend radius, flat roof, floor recessed 12 mm below the front rail.",
+   "size_mm": [
+    3640,
+    636,
+    900
+   ],
+   "joins": "Boxes bolted through the side walls; joint line 0.6 mm wide, filled with paint",
+   "photos": [
+    "g3-kew-2002-inset",
+    "g3-lab-side"
+   ],
+   "material": "White enamel",
+   "details": [
+    "Middle box sits 0.8 mm further out",
+    "Spot weld dimples 6 mm wide every 150 mm on the end panels",
+    "Interior is a dark 60 mm deep blind box behind the gaps"
+   ]
+  },
+  {
+   "id": "face-frame",
+   "shape": "Front frame of folded steel, flush with the doors: end stiles 91 and 74, stiles 153 between pairs, rails 33 inside pairs, top rail 39 and lower rail 27 mm. Corners welded and ground.",
+   "size_mm": [
+    3640,
+    19,
+    900
+   ],
+   "joins": "Welded to the case; doors sit inside its openings",
+   "photos": [
+    "g3-kew-2002-inset",
+    "g3-cabinet-back"
+   ],
+   "material": "White enamel",
+   "details": [
+    "Inner edges folded back 19 mm",
+    "Faint weld mark at rail ends"
+   ]
+  },
+  {
+   "id": "door",
+   "shape": "Double-wall door 512 x 834 x 16 mm: outer pan with four folded sides, edge radius 1.6 mm, inner pan set 1 mm in. Hollow, stiffened, very slightly bowed 0.7 mm in the middle.",
+   "size_mm": [
+    512,
+    16,
+    834
+   ],
+   "joins": "Hangs on two hinges at the right side, magnetic catch at the left",
+   "photos": [
+    "g3-casework-hinges",
+    "g3-casework-open",
+    "g3-cabinet-back"
+   ],
+   "material": "White enamel",
+   "details": [
+    "Door 2 hangs 1.5 mm low at the pull side",
+    "Door 5 stands 3 mm open at the lower corner",
+    "Two black rubber bumpers inside, seen only in the open gap"
+   ]
+  },
+  {
+   "id": "hinge",
+   "shape": "Inset five-knuckle steel hinge 64 mm long, barrel 8 mm, standing 5 mm in front of the face between door and frame. Pin ends rounded.",
+   "size_mm": [
+    14,
+    9,
+    64
+   ],
+   "joins": "Leaves screwed out of sight to frame and door edge, 75 mm from door top and bottom",
+   "photos": [
+    "g3-casework-hinges"
+   ],
+   "material": "Satin steel",
+   "details": [
+    "0.3 mm lines between knuckles",
+    "White paint in two of twelve barrels"
+   ]
+  },
+  {
+   "id": "pull",
+   "shape": "Bow pull of 9 mm round steel wire, 119 mm long, rises 28 mm, both legs bent with 14 mm radius and seated on 13 mm flanges.",
+   "size_mm": [
+    13,
+    28,
+    119
+   ],
+   "joins": "Two screws from behind the outer pan, 96 mm apart",
+   "photos": [
+    "g3-lab-drawer",
+    "g3-cabinet-back",
+    "g3-casework-base"
+   ],
+   "material": "Satin steel",
+   "details": [
+    "Pull on door 3 turned 1.5 degrees",
+    "Dark ring round each flange"
+   ]
+  },
+  {
+   "id": "hanging",
+   "shape": "Two steel rails 60 mm high behind the back panel hold the run 3 mm off the wall; painted sealant bead along the top front to wall edge.",
+   "size_mm": [
+    3580,
+    4,
+    60
+   ],
+   "joins": "Rails bolted to wall studs every 406 mm, case hooks over them",
+   "photos": [
+    "g3-cabinet-back",
+    "g3-casework-open"
+   ],
+   "material": "White enamel",
+   "details": [
+    "Shadow gap 3 mm along the end panels",
+    "Bead broken for 400 mm at the left"
+   ]
+  },
+  {
+   "id": "stock-label",
+   "shape": "Small paper property sticker on the lower left of door 1 and a torn tape rest on door 4.",
+   "size_mm": [
+    50,
+    25,
+    0.1
+   ],
+   "joins": "Stuck flat on the enamel",
+   "photos": [
+    "g3-cabinet-sticker"
+   ],
+   "material": "Sticker paper",
+   "details": [
+    "Edges brown",
+    "Tape rest 60 x 19 mm with grey glue"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "pull-screw",
+   "type": "machine screw #8-32",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc",
+   "size_mm": [
+    7,
+    2.4,
+    19
+   ],
+   "count": 12,
+   "where": "inside the doors, hidden from the room",
+   "photos": [
+    "g3-lab-drawer"
+   ]
+  },
+  {
+   "id": "hinge-screw",
+   "type": "sheet-metal screw no. 8",
+   "head": "flat",
+   "drive": "Phillips",
+   "finish": "nickel",
+   "size_mm": [
+    7.5,
+    2.5,
+    10
+   ],
+   "count": 48,
+   "where": "under the closed hinge leaves",
+   "photos": [
+    "g3-casework-hinges"
+   ]
+  },
+  {
+   "id": "case-bolt",
+   "type": "hex bolt 1/4-20",
+   "head": "hex 7/16 in",
+   "drive": "hex",
+   "finish": "zinc",
+   "size_mm": [
+    11.1,
+    4,
+    25
+   ],
+   "count": 8,
+   "where": "through neighbouring side walls inside the boxes",
+   "photos": [
+    "g3-casework-open"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "door",
+   "travel": "swings 170 degrees to the right",
+   "gap_mm": "2.4 to the frame, 1.2 between bumper and frame"
+  }
+ ],
+ "marks": [
+  {
+   "id": "property",
+   "source": "property sticker layout made from ULTOR brand; number invented for the scene in the usual six-digit form",
+   "size_mm": [
+    50,
+    25
+   ],
+   "place": "door 1, lower left",
+   "sits": "printed sticker, flat",
+   "text": "ULTOR / PROPERTY NO. 004172 / INFIRMARY",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "White enamel",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "SurfaceImperfections016",
+    "Fingerprints003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    213,
+    210,
+    200
+   ],
+   "roughness": [
+    0.32,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "hand grease",
+     "where": "80 mm round each pull",
+     "how": "brown grey cloud, roughness 0.28"
+    },
+    {
+     "what": "chips",
+     "where": "door corners and lower frame edge",
+     "how": "grey steel with rust rim, 1 to 6 mm"
+    },
+    {
+     "what": "rust bleed",
+     "where": "lower rail near the joints",
+     "how": "brown runs 10 to 25 mm"
+    },
+    {
+     "what": "dust",
+     "where": "top panel",
+     "how": "thick grey felt, 0.9 roughness"
+    },
+    {
+     "what": "yellow shift",
+     "where": "upper third",
+     "how": "3 percent, very light"
+    }
+   ],
+   "uv": "Two 4096 sheets: fronts at 2.2 px per mm, case at 1.2 px per mm; each door own map space so wear differs; orange-peel bump 0.03 mm"
+  },
+  {
+   "name": "Satin steel",
+   "scan": [
+    "Metal041A",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    150,
+    147,
+    140
+   ],
+   "roughness": [
+    0.3,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "rubbed bright",
+     "where": "middle of each pull",
+     "how": "roughness 0.2"
+    },
+    {
+     "what": "tarnish",
+     "where": "flanges and hinge ends",
+     "how": "brown film"
+    },
+    {
+     "what": "paint slips",
+     "where": "hinge barrels",
+     "how": "white 1 to 3 mm"
+    }
+   ],
+   "uv": "512 sheet, pulls and hinges mirrored in three variants, 5 px per mm"
+  },
+  {
+   "name": "Sticker paper",
+   "scan": [
+    "Paper003",
+    "SurfaceImperfections012"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    205,
+    196,
+    172
+   ],
+   "roughness": [
+    0.5,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "brown edge",
+     "where": "all sides",
+     "how": "glue seep 1.5 mm"
+    },
+    {
+     "what": "rubbed ink",
+     "where": "middle",
+     "how": "grey broken letters"
+    },
+    {
+     "what": "tear",
+     "where": "right corner",
+     "how": "fibre edge"
+    }
+   ],
+   "uv": "512 x 256 px, 10 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "White enamel",
+   "Satin steel"
+  ],
+  "labels and print": [
+   "stock-label"
+  ],
+  "seams and panel gaps": [
+   "case",
+   "door",
+   "face-frame"
+  ],
+  "vents and grilles": {
+   "absent": "closed steel cabinets have no vents"
+  },
+  "hinges and latches": [
+   "hinge",
+   "door"
+  ],
+  "feet and casters": {
+   "absent": "hangs on the wall, no feet"
+  },
+  "cables and strain relief": {
+   "absent": "no cables on this cabinet"
+  },
+  "welds": [
+   "case",
+   "face-frame"
+  ],
+  "screens and lights": {
+   "absent": "no lamp or screen on it"
+  },
+  "back": [
+   "hanging",
+   "case"
+  ],
+  "underside": [
+   "case"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 15000,
+   "keeps": "cases, frame, six doors, hinges, pulls, rails"
+  },
+  {
+   "triangles": 5000,
+   "keeps": "hinges as boxes with normal map, pulls 6-sided"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "door edges kept as bevels, pulls flat bows"
+  },
+  {
+   "triangles": 140,
+   "keeps": "one box with doors in the color map"
+  }
+ ],
+ "steps": [
+  "Build the three cases with joints at 1225 and 2433 mm and set the middle one 0.8 mm forward.",
+  "Build the face frame with the measured stiles and rails and cut the six openings.",
+  "Model one folded door, copy six times, then apply the listed sag, bow and open corner per door.",
+  "Add blind dark box, bumpers and the 2.4 mm gap; check that no light passes behind.",
+  "Add 12 hinges at the right sides and six pulls at the left, 243 mm above the lower edge.",
+  "Add recessed floor, hanging rails, 3 mm wall gap, sealant bead and stickers.",
+  "Unwrap doors separately, paint base, then grease, chips, rust runs, dust on top.",
+  "Bake three simpler versions, place both runs with different sticker and wear seeds."
+ ],
+ "proof": [
+  "Same view as Cabinet.png: pairs, rail widths, pull side",
+  "Straight front over 3.6 m: gaps even except the listed two doors",
+  "Close-up of pull with grease ring",
+  "Close-up of hinge and gap in raking light",
+  "From 1.5 m height looking up at the underside",
+  "Both placed runs side by side"
+ ],
+ "reuse": [
+  "Hinge, pull and White enamel are shared with base-cabinet"
+ ],
+ "decisions": [
+  {
+   "question": "Are the doors overlay or inset?",
+   "chosen": "Inset in a face frame",
+   "why": "The original draws a white frame round each door."
+  },
+  {
+   "question": "Real wall units are 330 mm deep, the original 636 mm",
+   "chosen": "Keep 636 mm",
+   "why": "Changing it would leave a gap over the matching base run."
+  },
+  {
+   "question": "Hinges are not visible in the original",
+   "chosen": "Add slim five-knuckle hinges opposite the pulls",
+   "why": "Real inset steel doors show them, and the pull side fixes on which side they sit."
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "open": [],
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "doors",
+   "original": "Thin lines on one flat face",
+   "real": "Hollow steel doors with folded edges in a frame",
+   "photos": [
+    "g3-casework-hinges",
+    "g3-casework-open",
+    "g3-cabinet-back"
+   ],
+   "build": "Six separate doors 16 thick with rounded folds and 2.5 dark gaps, one 5 ajar"
+  },
+  {
+   "feature": "pulls",
+   "original": "Dark strokes in the picture",
+   "real": "Round wire pulls on flanges",
+   "photos": [
+    "g3-lab-drawer",
+    "g3-cabinet-back"
+   ],
+   "build": "Round 9 wire pulls with smooth bends standing 28 out"
+  },
+  {
+   "feature": "hinges",
+   "original": "Missing, doors hang on nothing",
+   "real": "Five knuckle hinges at the free edge",
+   "photos": [
+    "g3-casework-hinges"
+   ],
+   "build": "Two hinges per door with round barrels"
+  },
+  {
+   "feature": "case joints",
+   "original": "One box 3.6 metres long",
+   "real": "Three cases joined in a row with fine lines",
+   "photos": [
+    "g3-kew-2002-inset",
+    "g3-lab-side"
+   ],
+   "build": "Two joint lines and three floors seen from below"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake is a clean clear white, brighter than the wall behind it",
+   "kept": "Clean warm white with dirt only at pulls, lower edges and joints; no wood like vertical streaks in the enamel"
+  },
+  {
+   "better": "The rebuilt version has bent pulls, an ajar door and case joints",
+   "kept": "All of them are kept"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary, two runs",
+   "multiplayer copy of the prison"
+  ]
+ },
+ "photo_sources": {
+  "g3-lab-run": {
+   "object": "base cabinet",
+   "source": "https://shop.unigreenscheme.co.uk/general-laboratory/laboratory-furniture/laboratory-cupboards/4-x-white-laboratory-cupboards-cabinets-drawers-lab",
+   "license": "unstated, reference use only"
+  },
+  "g3-lab-side": {
+   "object": "base cabinet",
+   "source": "https://shop.unigreenscheme.co.uk/general-laboratory/laboratory-furniture/laboratory-cupboards/4-x-white-laboratory-cupboards-cabinets-drawers-lab",
+   "license": "unstated, reference use only"
+  },
+  "g3-cabinet-back": {
+   "object": "wall cabinet",
+   "source": "https://1stdibs.com/furniture/storage-case-pieces/cabinets/st-charles-mid-century-modern-steel-kitchen-cabinet-wall-mount-gray-original/id-f_17384582",
+   "license": "unstated, reference use only"
+  },
+  "g3-paint-worn": {
+   "object": "wall cabinet",
+   "source": "https://www.1stdibs.com/furniture/more-furniture-collectibles/vintage-metal-kitchen-unit/id-f_677114",
+   "license": "unstated, reference use only"
+  },
+  "g3-casework-hinges": {
+   "object": "wall cabinet",
+   "source": "https://kewaunee.com/steel-casework/",
+   "license": "unstated, reference use only"
+  },
+  "g3-casework-open": {
+   "object": "base cabinet",
+   "source": "https://kewaunee.com/steel-casework/",
+   "license": "unstated, reference use only"
+  },
+  "g3-lab-drawer": {
+   "object": "base cabinet",
+   "source": "https://shop.unigreenscheme.co.uk/general-laboratory/laboratory-furniture/laboratory-cupboards/4-x-white-laboratory-cupboards-cabinets-drawers-lab",
+   "license": "unstated, reference use only"
+  },
+  "g3-casework-base": {
+   "object": "base cabinet",
+   "source": "https://kewaunee.com/steel-casework/",
+   "license": "unstated, reference use only"
+  },
+  "g3-cabinet-sticker": {
+   "object": "wall cabinet",
+   "source": "https://1stdibs.com/furniture/storage-case-pieces/cabinets/st-charles-mid-century-modern-steel-kitchen-cabinet-wall-mount-gray-original/id-f_17384582",
+   "license": "unstated, reference use only"
+  }
+ }
+}

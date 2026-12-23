@@ -1,0 +1,532 @@
+{
+ "object": "Green street trash can with rusty roof on a concrete slab",
+ "slug": "green-trash-can-on-base",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   874,
+   1229,
+   823
+  ],
+  "features": [
+   "eight sided green body that gets a little wider upward, about 700 across and 820 high",
+   "rusty square pyramid roof with cut top that stands 90 above the body on four thin legs",
+   "rust brown rim",
+   "square slab with bevelled edge 80 high",
+   "whole can leans about 6 degrees on its slab",
+   "body 65,63,48 average, slab 86,89,84 with layers"
+  ],
+  "places": [
+   "Visitor paths of the great hall and by the kiosk. 14 in sr2_ug_chunk069_cv (object at x, height, z in metres): 748 at -1010.0, -82.4, 621.9; 749 at -1010.0, -82.0, 621.9; 955 at -1034.2, -83.1, 614.3; 956 at -1034.2, -82.7, 614.3; 1087 at -950.3, -81.3, 608.4; 1088 at -950.4, -80.9, 608.4; 1089 at -1053.5, -71.7, 667.1; 1117 at -964.0, -81.5, 617.1; 1118 at -1061.0, -70.7, 685.2; 1119 at -1061.0, -70.3, 685.2; 1120 at -1041.3, -84.1, 622.9; 1121 at -1041.3, -83.7, 622.9; 1159 at -964.0, -81.9, 617.1; 1160 at -1053.5, -72.1, 667.0"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Steel park trash receptacle with raised rain cover on legs, bolted to a concrete pad",
+  "why": "open drum body, liner, raised cover on legs and a bolted foot are how park cans of the 1980s were built; roof shape follows the original",
+  "sources": [
+   "https://patents.google.com/patent/US2303067A/en - container on a post, 1942 (title, dates and figures seen)",
+   "Wikipedia article Waste container, pictures only (own photos g45-tc-litter, g45-tc-nacka, g45-tc-sea)"
+  ],
+  "period": {
+   "introduced": "1942",
+   "source": "https://patents.google.com/patent/US2303067A/en",
+   "note": "lidded street containers patent of 1942; park cans with rain covers are ordinary before 2008"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole can (874 x 1229 x 823)",
+   "mm": [
+    874,
+    1229,
+    823
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Body (700 x 820)",
+   "mm": [
+    700,
+    820
+   ],
+   "from": "read from the side picture"
+  },
+  {
+   "what": "Gap under the roof",
+   "mm": 90,
+   "from": "read from the side picture"
+  },
+  {
+   "what": "Roof (640 x 110)",
+   "mm": [
+    640,
+    110
+   ],
+   "from": "read from the side picture"
+  },
+  {
+   "what": "Slab height",
+   "mm": 80,
+   "from": "read from the side picture"
+  },
+  {
+   "what": "Sheet thickness",
+   "mm": 2,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Rim bead",
+   "mm": 14,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Lean (6 degrees)",
+   "mm": [
+    6
+   ],
+   "from": "read from the front picture"
+  }
+ ],
+ "views": {
+  "front": [
+   "g45-tc-litter",
+   "g45-tc-sea"
+  ],
+  "back": [
+   "g45-tc-litter"
+  ],
+  "side": [
+   "g45-tc-nacka",
+   "g45-tc-litter"
+  ],
+  "top": [
+   "g45-tc-nacka"
+  ],
+  "underside": [
+   "g16-lb-crack",
+   "g16-bp-foot"
+  ]
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "Eight sided folded sheet body with rounded folds radius 20 and one upright lap seam; rolled bead at rim and foot",
+   "size_mm": [
+    700,
+    820,
+    700
+   ],
+   "joins": "foot flange bolted through the slab at four corners",
+   "photos": [
+    "g45-tc-litter"
+   ],
+   "material": "Old green painted steel",
+   "details": [
+    "upright shallow press lines",
+    "dent at knee height",
+    "rust holes near the foot"
+   ]
+  },
+  {
+   "id": "rim-ring",
+   "shape": "Rust brown pressed ring 40 high that caps the upper edge with a rolled inner lip",
+   "size_mm": [
+    706,
+    40,
+    706
+   ],
+   "joins": "spot welded on the body rim",
+   "photos": [
+    "g45-tc-nacka",
+    "g45-tc-litter"
+   ],
+   "material": "Rusty steel",
+   "details": [
+    "lip polished by bags"
+   ]
+  },
+  {
+   "id": "roof",
+   "shape": "Square pyramid sheet roof with flat top 90 square, edges folded down 25, corners seamed",
+   "size_mm": [
+    640,
+    110,
+    640
+   ],
+   "joins": "four legs bolted inside the rim",
+   "photos": [
+    "g45-tc-nacka"
+   ],
+   "material": "Rusty steel",
+   "details": [
+    "flat top pushed in",
+    "peeled green paint in the folds"
+   ]
+  },
+  {
+   "id": "roof-legs",
+   "shape": "Four flat steel strips 25 by 4 that rise from the inner rim to the roof corners with a twist",
+   "size_mm": [
+    25,
+    190,
+    4
+   ],
+   "joins": "one bolt at each end",
+   "photos": [
+    "g45-tc-nacka"
+   ],
+   "material": "Rusty steel",
+   "details": [
+    "one bent outward"
+   ]
+  },
+  {
+   "id": "liner",
+   "shape": "Loose round inner bucket with grey bag folded over its rim, half full of cups and paper",
+   "size_mm": [
+    540,
+    700,
+    540
+   ],
+   "joins": "stands on the body floor",
+   "photos": [
+    "g45-tb-black",
+    "g45-tc-nacka"
+   ],
+   "material": "Dark trash bag film",
+   "details": [
+    "wrinkled bag edge",
+    "paper cup on top"
+   ]
+  },
+  {
+   "id": "slab",
+   "shape": "Square cast slab with a 40 bevel all round its upper edge, one corner broken off rough",
+   "size_mm": [
+    874,
+    80,
+    823
+   ],
+   "joins": "lies on the cave floor, four sunk bolts",
+   "photos": [
+    "g16-lb-crack",
+    "g45-tc-litter"
+   ],
+   "material": "Damp cast concrete",
+   "details": [
+    "rust stain fans from the bolts"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "anchor-bolts",
+   "type": "hex bolt",
+   "head": "hex 19",
+   "drive": "hex",
+   "finish": "rust",
+   "size_mm": [
+    12,
+    60
+   ],
+   "count": 4,
+   "where": "inside the foot flange corners",
+   "photos": [
+    "g16-lb-rust"
+   ]
+  },
+  {
+   "id": "leg-bolts",
+   "type": "hex bolt",
+   "head": "hex 10",
+   "drive": "hex",
+   "finish": "rust",
+   "size_mm": [
+    6,
+    16
+   ],
+   "count": 8,
+   "where": "ends of the roof legs",
+   "photos": [
+    "g45-tc-nacka"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Old green painted steel",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "Rust003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.255,
+    0.294,
+    0.216
+   ],
+   "roughness": [
+    0.5,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    },
+    {
+     "what": "rust seams",
+     "where": "lap seam and foot",
+     "how": "orange-brown runs"
+    },
+    {
+     "what": "mineral drip film",
+     "where": "below ceiling drips, upper faces and one flank",
+     "how": "pale grey-tan crust in thin runs and dots, dull against the paint"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Rusty steel",
+   "scan": [
+    "Rust003",
+    "Rust004",
+    "PaintedMetal012",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.329,
+    0.227,
+    0.157
+   ],
+   "roughness": [
+    0.65,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "scale",
+     "where": "whole face",
+     "how": "dark brown plates with lifted orange edges 5 to 30"
+    },
+    {
+     "what": "runs",
+     "where": "below bolts, laps and holes",
+     "how": "orange streaks 50 to 300 long"
+    },
+    {
+     "what": "rubbed metal",
+     "where": "edges and hand places",
+     "how": "dark smooth grey-brown steel"
+    }
+   ],
+   "uv": "1024 px per m on a 2 by 2 m sheet, every piece starts elsewhere; second UV set for runs"
+  },
+  {
+   "name": "Dark trash bag film",
+   "scan": [
+    "Plastic004",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.204,
+    0.204,
+    0.212
+   ],
+   "roughness": [
+    0.25,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "scuffs",
+     "where": "edges and corners",
+     "how": "paler matt strokes 5 to 80 long"
+    },
+    {
+     "what": "grime",
+     "where": "grooves and inner corners",
+     "how": "brown-grey fill"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin tan film with wiped spots"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; second UV set for dust"
+  },
+  {
+   "name": "Damp cast concrete",
+   "scan": [
+    "Concrete034",
+    "Concrete048",
+    "SurfaceImperfections008",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.337,
+    0.349,
+    0.329
+   ],
+   "roughness": [
+    0.7,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "water stain",
+     "where": "below edges and joints",
+     "how": "dark tongues with a pale lime rim"
+    },
+    {
+     "what": "worn lane",
+     "where": "middle of walking faces",
+     "how": "smoother, stones of the mix showing"
+    },
+    {
+     "what": "chips",
+     "where": "outer edges",
+     "how": "rough pale breaks 10 to 80 across"
+    },
+    {
+     "what": "lime crust",
+     "where": "drip lines",
+     "how": "white-tan raised dots and runs"
+    }
+   ],
+   "uv": "world mapping at 512 px per m on a 4 by 4 m sheet; second UV set at 128 px per m for stains placed by hand"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Old green painted steel",
+   "Rusty steel",
+   "Damp cast concrete"
+  ],
+  "labels and print": {
+   "absent": "no words or labels on the original"
+  },
+  "seams and panel gaps": [
+   "body"
+  ],
+  "vents and grilles": {
+   "absent": "open gap under the roof"
+  },
+  "hinges and latches": {
+   "absent": "roof is fixed; the liner is lifted out sideways"
+  },
+  "feet and casters": [
+   "slab"
+  ],
+  "cables and strain relief": {
+   "absent": "no electricity in it"
+  },
+  "welds": [
+   "rim-ring"
+  ],
+  "screens and lights": {
+   "absent": "gives no light"
+  },
+  "back": [
+   "body"
+  ],
+  "underside": [
+   "slab"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2300,
+   "keeps": "liner, trash, rolled beads, bolts"
+  },
+  {
+   "triangles": 800,
+   "keeps": "body with rim, roof, legs"
+  },
+  {
+   "triangles": 260,
+   "keeps": "8 sided body, roof, slab"
+  },
+  {
+   "triangles": 60,
+   "keeps": "box body with roof"
+  }
+ ],
+ "steps": [
+  "Fold the eight sided body from the measured outline with radius 20 folds.",
+  "Press rim ring and pyramid roof, bend the four legs.",
+  "Add liner, bag and top layer of trash.",
+  "Cast the slab, break one corner and set the can on it with the 6 degree lean, loose bolts lifted on one side.",
+  "Bevel every outer edge that a player can see from 1 m, unwrap by material and bake the fine shapes into the lower detail levels.",
+  "Paint the wear listed with each material from its cause: ceiling drips, hands, feet and damp ground; no even noise.",
+  "Place all copies from the original positions and give each its own turn of wear and drips."
+ ],
+ "proof": [
+  "Side beside the original: lean, roof gap, slab.",
+  "Look in under the roof: bag and trash, no empty hole.",
+  "Foot with lifted bolts.",
+  "Close-up from 0.5 m at the joints and fasteners: every part touches or is held by the part named in the plan.",
+  "Back and underside pictures show finished faces without holes or missing sides.",
+  "Same camera and light as the original picture: outline, colour and proportions agree side by side."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Brand or city words on the can?",
+   "chosen": "no words are put on it",
+   "why": "the original texture shows only paint and rust"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g16-lb-crack": {
+   "object": "street lamp post",
+   "source": "https://www.ledlightingsupply.com/blog/the-complete-guide-to-light-pole-maintenance",
+   "license": "unstated, reference use only"
+  },
+  "g16-bp-foot": {
+   "object": "barrier pole",
+   "source": "https://surplus-steel.com/steel-surplus-metal-products/steel-pipe-bollards/",
+   "license": "unstated, reference use only"
+  },
+  "g16-lb-rust": {
+   "object": "street lamp post",
+   "source": "https://www.ledlightingsupply.com/blog/the-complete-guide-to-light-pole-maintenance",
+   "license": "unstated, reference use only"
+  }
+ }
+}

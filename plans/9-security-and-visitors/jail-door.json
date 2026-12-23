@@ -1,0 +1,765 @@
+{
+ "object": "Jail door with round bars",
+ "slug": "jail-door",
+ "file": "none, no remake exists yet",
+ "original": {
+  "size_mm": [
+   1340,
+   62,
+   2280
+  ],
+  "features": [
+   "pale grey-white frame and flat bars, worn through to dark brown on the edges",
+   "six round dark brown upright bars 23 across, 220 apart",
+   "level flat bars 57 deep at z 333, 1025, 1225 and 1730",
+   "open gap 170 high between the two middle bars, crossed only by the two bars that run full height",
+   "square lock box 294 x 283 x 36 at the free edge, under the food gap, dark rusty steel with a key hole",
+   "both hands exist, mirrored"
+  ],
+  "places": [
+   "20 copies in sr2_intsrmisprison and 3 in sr2_intsrmisprison02: every cell and corridor opening of the bar walls (opening 1342 wide, 2282 high)",
+   "jail-bar-walls holds the posts and headers around it"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake exists; the original has 208 triangles, six-sided bars, no hinge, no bolt, lock drawn as a flat picture",
+   "the leaf is 1340 wide in a 1342 opening, so it would scrape in reality"
+  ],
+  "keep": [
+   "place, turn and outer size of every copy in the game"
+  ]
+ },
+ "counterpart": {
+  "variant": "American grille cell door of about 1930, 7/8 inch round bars through 2-1/4 inch flat bars, with a screwed lock box",
+  "why": "The door from an American jail of the 1920s to 1930s shown on 1stDibs has the same pale paint, the same level bars at the same heights and the same dark red-brown square lock box between two level bars at the free edge. The 23 mm bars and 57 mm flats of the game are the inch sizes 7/8 and 2-1/4 named in ASTM A627 for detention bars.",
+  "sources": [
+   "1stDibs listing: American jail door, 1920s to 1930s (whole front)",
+   "Collectors Weekly 188710: cell door of the 1930 police station in Hamilton, with lock, hinges and key stamped Joliet",
+   "ASTM A627: round bars 7/8 and 1 inch, flat bars up to 2-1/2 inch for detention use",
+   "measured game mesh JailDoor, parts listed piece by piece"
+  ],
+  "period": {
+   "introduced": "by 1930",
+   "source": "https://www.collectorsweekly.com/stories/188710 (cell door of the 1930 police station in Hamilton with lock, hinges and key stamped Joliet); https://patents.google.com/patent/US1007316A/en",
+   "note": "The door with this lock box comes from a police station built in 1930. The bar and flat bar construction is older, see the patent of 1911."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "leaf width",
+   "mm": [
+    1328.0,
+    7.0
+   ],
+   "note": "1328, leaves 7 to each post",
+   "from": "opening 1342 measured in jail-bar-walls"
+  },
+  {
+   "what": "leaf height",
+   "mm": [
+    2262.0,
+    10.0,
+    10.0
+   ],
+   "note": "2262, 10 above the floor and 10 below the header",
+   "from": "opening 2282 measured"
+  },
+  {
+   "what": "frame bar",
+   "mm": [
+    31.75,
+    62.0
+   ],
+   "note": "31.75 x 62",
+   "from": "game mesh 31 x 62 = 1-1/4 x 2-1/2 inch bar"
+  },
+  {
+   "what": "round bars",
+   "mm": 22.2,
+   "from": "game 23; ASTM A627 7/8 inch"
+  },
+  {
+   "what": "flat cross bars",
+   "mm": [
+    19.0,
+    57.2
+   ],
+   "note": "19 x 57.2",
+   "from": "game 57 deep; thickness from the photo of the 1930 door"
+  },
+  {
+   "what": "bar centers",
+   "mm": [
+    126.0,
+    346.0,
+    563.0,
+    783.0,
+    1003.0,
+    1224.0,
+    1340.0
+   ],
+   "note": "126, 346, 563, 783, 1003, 1224 from the hinge edge of the 1340 original",
+   "from": "game mesh"
+  },
+  {
+   "what": "level bar centers",
+   "mm": [
+    348.0,
+    1040.0,
+    1240.0,
+    1745.0
+   ],
+   "note": "348, 1040, 1240, 1745",
+   "from": "game mesh"
+  },
+  {
+   "what": "food gap",
+   "mm": 170,
+   "from": "game mesh, 1055 to 1225"
+  },
+  {
+   "what": "lock box",
+   "mm": [
+    294.0,
+    283.0,
+    38.0
+   ],
+   "note": "294 x 283 x 38",
+   "from": "game mesh"
+  },
+  {
+   "what": "hinge barrel",
+   "mm": [
+    44.0,
+    150.0
+   ],
+   "note": "44 across, 150 high",
+   "from": "scaled on the 62 mm edge bar in the hinge photo"
+  }
+ ],
+ "views": {
+  "front": [
+   "g9-jaildoor-front",
+   "g9-foodgap"
+  ],
+  "back": [
+   "g9-jaildoor-side",
+   "g9-jaildoor-lock"
+  ],
+  "side": [
+   "g9-jaildoor-side",
+   "g9-jaildoor-hinge"
+  ],
+  "top": {
+   "none": "No page shows the upper end of a grille cell door; the photo of the hinge corner ends 40 mm above the top bar and only shows its front.",
+   "tried": [
+    "Library of Congress HABS prison cell block sliding cell door bars photograph lock Folger Adam Pauly Jail",
+    "antique jail cell door for sale flat bar round bar food pass lock plate Pauly Jail Building Company photos",
+    "detention grille specification 7/8 inch round tool-resisting steel bars flat crossbars 3/8 x 2-1/4 spacing security grille door lock box food pass",
+    "antique jail cell door top edge bottom edge closeup flat bars pierced round bars riveted end detail photo"
+   ],
+   "instead": "A plain ground flat bar 31.75 wide by 62 deep with two mitred corner welds filed level; the round bars stop inside it, so nothing shows from above except dust and paint sags."
+  },
+  "underside": {
+   "none": "Sellers photograph these doors standing or leaning; no picture of the lower edge was found, only the underside of the cross bars in photo g9-bars-below.",
+   "tried": [
+    "Library of Congress HABS prison cell block sliding cell door bars photograph lock Folger Adam Pauly Jail",
+    "antique jail cell door for sale flat bar round bar food pass lock plate Pauly Jail Building Company photos",
+    "detention grille specification 7/8 inch round tool-resisting steel bars flat crossbars 3/8 x 2-1/4 spacing security grille door lock box food pass",
+    "antique jail cell door top edge bottom edge closeup flat bars pierced round bars riveted end detail photo"
+   ],
+   "instead": "Same flat bar as the top, paint gone over the whole lower face, rust film and four grey scrape lines from the floor along the free 500 mm."
+  }
+ },
+ "parts": [
+  {
+   "id": "edge-bars",
+   "shape": "Four flat steel bars 31.75 x 62 form the outer frame, corners mitred and welded, welds ground nearly level with a 1 mm hollow left; outer arrises rounded 1.5.",
+   "size_mm": [
+    1328,
+    62,
+    2262
+   ],
+   "joins": "welded to each other; every level bar is welded into the uprights",
+   "photos": [
+    "g9-jaildoor-front",
+    "g9-jaildoor-hinge"
+   ],
+   "material": "Chipped grey-white bar paint",
+   "details": [
+    "slight bow of 2 mm in the free edge",
+    "paint sag at the lower corners",
+    "bolt mouth 22 x 52 in the free edge at z 884"
+   ]
+  },
+  {
+   "id": "cross-bars",
+   "shape": "Four flat bars 19 high by 57.2 deep with round holes 23 across punched through them, a raised lip of .8 around every hole from punching.",
+   "size_mm": [
+    1264,
+    57.2,
+    19
+   ],
+   "joins": "ends welded into the edge bars with 6 mm fillets on both faces",
+   "photos": [
+    "g9-jaildoor-lock",
+    "g9-jaildoor-hinge",
+    "g9-bars-rust"
+   ],
+   "material": "Chipped grey-white bar paint",
+   "details": [
+    "paint bead around every hole",
+    "upper faces hold dust",
+    "bar above the food gap worn bright in the middle"
+   ]
+  },
+  {
+   "id": "full-bars",
+   "shape": "Two round bars 22.2 across that run the whole height through all four level bars (centers 126 and 1003), ends buried in the frame.",
+   "size_mm": [
+    22.2,
+    22.2,
+    2224
+   ],
+   "joins": "pass through the punched holes, small weld spot at the back of every crossing",
+   "photos": [
+    "g9-jaildoor-lock",
+    "g9-jaildoor-front"
+   ],
+   "material": "Dark brown handled bar steel",
+   "details": [
+    "one bar bent 3 mm toward the corridor",
+    "weld spots 8 mm at the back"
+   ]
+  },
+  {
+   "id": "split-bars",
+   "shape": "Four round bars 22.2 across that stop at the food gap: lower lengths 1001, upper lengths 999, centers 346, 563, 783; the one at 1224 is broken by the lock box instead.",
+   "size_mm": [
+    22.2,
+    22.2,
+    1001
+   ],
+   "joins": "end in blind holes in the bars above and below the food gap",
+   "photos": [
+    "g9-foodgap",
+    "g9-jaildoor-lock"
+   ],
+   "material": "Dark brown handled bar steel",
+   "details": [
+    "lower ends show rust rings",
+    "ends sit 1 mm proud under the gap bar"
+   ]
+  },
+  {
+   "id": "lock-box",
+   "shape": "Folded steel box 294 x 283 x 38 with rounded 4 mm corners; front and back covers are separate 4 mm plates set on it with a .6 shadow line.",
+   "size_mm": [
+    294,
+    38,
+    283
+   ],
+   "joins": "welded to the free edge bar and to the level bar at z 1040; bar 1224 enters it above and below",
+   "photos": [
+    "g9-jaildoor-lock",
+    "g9-jaildoor-front"
+   ],
+   "material": "Rust-stained lock box steel",
+   "details": [
+    "cover edge filed uneven",
+    "one screw of the back cover missing, dark threaded hole",
+    "cover dished .8 in the middle"
+   ]
+  },
+  {
+   "id": "escutcheon",
+   "shape": "Round steel disc 62 across, 2.5 thick with a chamfer, round hole 14 and slot 5 x 30 for a paracentric bit key; one on each cover.",
+   "size_mm": [
+    62,
+    2.5,
+    62
+   ],
+   "joins": "held by two countersunk screws 40 apart on the cover, center 98 from the free edge and 122 below the box top",
+   "photos": [
+    "g9-jaildoor-lock"
+   ],
+   "material": "Worn escutcheon steel",
+   "details": [
+    "real opening 25 deep with dark wards inside",
+    "off level by 3 degrees at the back"
+   ]
+  },
+  {
+   "id": "bolt",
+   "shape": "Flat steel bolt 19 x 50 with a slanted nose, end showing in the free edge; throws 25 mm into the post.",
+   "size_mm": [
+    70,
+    19,
+    50
+   ],
+   "joins": "slides in the lock box, comes out through the mouth in the edge bar",
+   "photos": [
+    "g9-doorpull",
+    "g9-celllinkage"
+   ],
+   "material": "Worn escutcheon steel",
+   "details": [
+    "bright wear on the two flats",
+    "grease line around the mouth"
+   ]
+  },
+  {
+   "id": "pull",
+   "shape": "Bent round bar handle 13 across, 150 high, standing 45 off, with two flat feet 28 x 38 on the lock box edge side.",
+   "size_mm": [
+    28,
+    45,
+    190
+   ],
+   "joins": "two rivets per foot through the level bar plate next to the box, on the corridor side only",
+   "photos": [
+    "g9-doorpull"
+   ],
+   "material": "Worn escutcheon steel",
+   "details": [
+    "middle rubbed bright",
+    "feet painted over with the box"
+   ]
+  },
+  {
+   "id": "hinges",
+   "shape": "Three steel barrel hinges, 44 across and 150 high, made of two halves with a loose pin and a flat bearing ring of 3 between; domed upper cap.",
+   "size_mm": [
+    60,
+    44,
+    150
+   ],
+   "joins": "lower half welded to the wall post, upper half to the edge bar; centers z 300, 1140, 1980",
+   "photos": [
+    "g9-jaildoor-hinge",
+    "g9-jaildoor-side"
+   ],
+   "material": "Oiled hinge steel",
+   "details": [
+    "1.5 gap at the joint",
+    "cap screwdriver slot filled with paint",
+    "fillet weld 6 along both sides"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cover-screws",
+   "type": "round head machine screw 1/4 inch",
+   "head": "round dome 11.5 across, 4 high",
+   "drive": "straight slot 1.6 wide",
+   "finish": "same paint as the cover, slot worn to steel",
+   "size_mm": [
+    11.5,
+    11.5,
+    4
+   ],
+   "count": 16,
+   "where": "8 per cover: four corners and four middles, 14 from the edge",
+   "photos": [
+    "g9-jaildoor-lock"
+   ]
+  },
+  {
+   "id": "escutcheon-screws",
+   "type": "countersunk 10-24",
+   "head": "flat 9 across",
+   "drive": "straight slot 1.4",
+   "finish": "worn steel",
+   "size_mm": [
+    9,
+    9,
+    1
+   ],
+   "count": 4,
+   "where": "two per disc, above and below the key hole, 20 from center",
+   "photos": [
+    "g9-jaildoor-lock"
+   ]
+  },
+  {
+   "id": "pull-rivets",
+   "type": "dome rivet 1/4 inch",
+   "head": "dome 12 across, 5 high",
+   "drive": "none",
+   "finish": "painted over",
+   "size_mm": [
+    12,
+    12,
+    5
+   ],
+   "count": 4,
+   "where": "two in each pull foot",
+   "photos": [
+    "g9-doorpull"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "whole door leaf",
+   "travel": "turns 0 to 95 degrees outward to the corridor about the pin line, 22 outside the hinge edge",
+   "gap_mm": "7 to each post, 10 to the header, 10 to the floor; free corner sweeps a radius of 1352"
+  },
+  {
+   "part": "bolt",
+   "travel": "25 mm straight out of the free edge",
+   "gap_mm": "1 around the bolt in its mouth"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Chipped grey-white bar paint",
+   "scan": [
+    "PaintedMetal014",
+    "PaintedMetal006",
+    "Scratches003",
+    "SurfaceImperfections013"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.8,
+    0.8,
+    0.77
+   ],
+   "roughness": [
+    0.38,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "worn through to dark steel",
+     "where": "edges of all flat bars and the free edge of the door from z 800 to 1300",
+     "how": "bright dark-brown core with a thin darker rim, 2 to 9 mm wide, wider at the lock side"
+    },
+    {
+     "what": "chips",
+     "where": "weld corners and the bottom bar where shoes and food carts hit it",
+     "how": "sharp little islands down to brown primer, 3 to 12 mm"
+    },
+    {
+     "what": "hand grease",
+     "where": "flat bars around the food gap",
+     "how": "yellow-grey film, smoother, roughness .38"
+    },
+    {
+     "what": "drip runs",
+     "where": "underside of each level bar beside each upright",
+     "how": "hardened paint tears 3 mm long"
+    }
+   ],
+   "uv": "one strip per bar turned to run along the strip, 1.0 px per mm; four different strips shared in turn"
+  },
+  {
+   "name": "Dark brown handled bar steel",
+   "scan": [
+    "Metal053C",
+    "Rust003",
+    "PaintedMetal014",
+    "Scratches005"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.33,
+    0.28,
+    0.25
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "hand polish",
+     "where": "front and both sides of the round bars from z 900 to 1700",
+     "how": "darker, shiny .34, fading out over 150 mm"
+    },
+    {
+     "what": "old paint remains",
+     "where": "the 20 mm next to each level bar",
+     "how": "pale grey-white crust with a broken rim"
+    },
+    {
+     "what": "fine rust",
+     "where": "lower 250 mm",
+     "how": "orange-brown dust, rough .66"
+    },
+    {
+     "what": "ring scratches",
+     "where": "at z 1000 to 1250",
+     "how": "thin level lines from cups and cuffs"
+    }
+   ],
+   "uv": "round bars unrolled, 1.0 px per mm; six bars get six offsets on two strips"
+  },
+  {
+   "name": "Rust-stained lock box steel",
+   "scan": [
+    "PaintedMetal014",
+    "Rust003",
+    "Metal053C",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.35,
+    0.31,
+    0.26
+   ],
+   "roughness": [
+    0.36,
+    0.72
+   ],
+   "wear": [
+    {
+     "what": "key scratches",
+     "where": "a fan of short lines 25 to 40 mm around the key hole",
+     "how": "bright steel, directions follow a turning key"
+    },
+    {
+     "what": "grease halo",
+     "where": "around the escutcheon, 70 mm across",
+     "how": "dark smooth ring"
+    },
+    {
+     "what": "rust from the screws",
+     "where": "below each cover screw",
+     "how": "thin 10 to 25 mm run"
+    },
+    {
+     "what": "hand wear",
+     "where": "upper edge and free edge",
+     "how": "paint gone, dull steel showing"
+    }
+   ],
+   "uv": "cover, sides and back as one island, 2.5 px per mm"
+  },
+  {
+   "name": "Worn escutcheon steel",
+   "scan": [
+    "Metal009",
+    "Scratches002",
+    "Fingerprints006"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.62,
+    0.6,
+    0.56
+   ],
+   "roughness": [
+    0.22,
+    0.48
+   ],
+   "wear": [
+    {
+     "what": "turn marks",
+     "where": "round the key slot",
+     "how": "fine arcs"
+    },
+    {
+     "what": "dirt",
+     "where": "in the screw slots and the rim",
+     "how": "dark line .3 mm"
+    },
+    {
+     "what": "tarnish",
+     "where": "outer 4 mm of the disc",
+     "how": "brown film"
+    }
+   ],
+   "uv": "2.5 px per mm, on the lock sheet"
+  },
+  {
+   "name": "Oiled hinge steel",
+   "scan": [
+    "Metal053C",
+    "Rust005",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.24,
+    0.22,
+    0.2
+   ],
+   "roughness": [
+    0.3,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "oil run",
+     "where": "under each barrel, 120 mm down the edge bar",
+     "how": "dark shiny streak with dust on its rim"
+    },
+    {
+     "what": "rubbed ring",
+     "where": "joint between the two barrel halves",
+     "how": "bright line 1 mm"
+    },
+    {
+     "what": "paint skin",
+     "where": "upper half of the barrel",
+     "how": "cracked grey-white coat"
+    }
+   ],
+   "uv": "barrels unrolled, 1.6 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Chipped grey-white bar paint",
+   "Dark brown handled bar steel",
+   "Rust-stained lock box steel"
+  ],
+  "labels and print": {
+   "absent": "cell doors of this kind carry no plate; the cell number hangs on the wall as its own object"
+  },
+  "seams and panel gaps": [
+   "lock-box",
+   "edge-bars",
+   "bolt"
+  ],
+  "vents and grilles": {
+   "absent": "open bar door"
+  },
+  "hinges and latches": [
+   "hinges"
+  ],
+  "feet and casters": {
+   "absent": "hung door, no feet"
+  },
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": [
+   "cross-bars",
+   "edge-bars",
+   "hinges"
+  ],
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "lock-box",
+   "escutcheon",
+   "full-bars"
+  ],
+  "underside": [
+   "edge-bars"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 14800,
+   "keeps": "all welds, screws with slots, real key hole, 16-sided bars"
+  },
+  {
+   "triangles": 4600,
+   "keeps": "10-sided bars, screws as flat discs, welds in the normal map"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "6-sided bars, lock box with drawn screws, hinges as 8-sided pieces"
+  },
+  {
+   "triangles": 260,
+   "keeps": "4-sided bars and boxes, same outline and food gap"
+  }
+ ],
+ "steps": [
+  "Set the pivot on the hinge pin line, 22 outside the hinge edge, floor at z 0; make the free side by mirroring for the other hand.",
+  "Lay the four edge bars, bevel 1.5, then the four level bars at the measured heights with punched lips.",
+  "Run the two full bars and the four split bars; check that the food gap stays 170 clear and that no bar pokes out of the frame.",
+  "Build the lock box, covers, disc with a cut key slot and inner wards, bolt and mouth.",
+  "Add the pull, rivets, screws with different slot turns and the three hinges.",
+  "Add weld beads as thin bent strips 6 wide on the closest version, normal map on the others.",
+  "Unwrap bars along their length, paint from the two bar strips, then the wear masks by height: hands 900 to 1700, shoes below 250.",
+  "Bend one full bar 3 mm and bow the free edge 2 mm after unwrapping.",
+  "Test swing with the bar wall: 0 to 95 degrees without touching the header, floor or post."
+ ],
+ "proof": [
+  "Front beside the original at the same size",
+  "Lock box at 300 mm: key hole has depth and screws have slots",
+  "Hinge corner with weld and pierced bar",
+  "Lower corner with worn paint",
+  "Door open 95 degrees in the bar wall",
+  "Edge view with bolt mouth",
+  "All four detail levels at 3, 8, 16 and 30 m"
+ ],
+ "reuse": [
+  "frame bar, round bar, cross bar strips and both bar materials are shared with jail-bar-walls",
+  "the lock box and hinges are shared with jail-bar-walls gates; yard-jail-door of group 11 can take the same lock box"
+ ],
+ "decisions": [
+  {
+   "question": "Keep the leaf 1340 wide?",
+   "chosen": "Leaf 1328 with 7 gaps, total with hinges stays inside the opening",
+   "why": "The original touches the posts; a real door needs room and nobody sees 12 mm at play distance."
+  },
+  {
+   "question": "Swinging or sliding?",
+   "chosen": "Swinging, three barrel hinges",
+   "why": "The game doors hang between posts without a track and the matching real doors are hinged."
+  },
+  {
+   "question": "Is the open gap a mistake of the original?",
+   "chosen": "Kept as a food pass gap of 170",
+   "why": "Jails used this gap for trays; the photo of the old jail door shows the same."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g9-jaildoor-front": {
+   "object": "jail door",
+   "source": "https://www.1stdibs.com/furniture/wall-decorations/wall-mounted-sculptures/1920s-1930s-american-jail-door/id-f_3806632",
+   "license": "unstated, reference use only"
+  },
+  "g9-foodgap": {
+   "object": "jail door",
+   "source": "https://commons.wikimedia.org/wiki/File:OMPMScellwithscreen.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g9-jaildoor-side": {
+   "object": "jail door",
+   "source": "https://collectorsweekly.com/stories/188710-1930s-jail-cell-door-with-original-key?in=1129",
+   "license": "unstated, reference use only"
+  },
+  "g9-jaildoor-lock": {
+   "object": "jail door",
+   "source": "https://collectorsweekly.com/stories/188710-1930s-jail-cell-door-with-original-key?in=1129",
+   "license": "unstated, reference use only"
+  },
+  "g9-jaildoor-hinge": {
+   "object": "jail door",
+   "source": "https://collectorsweekly.com/stories/188710-1930s-jail-cell-door-with-original-key?in=1129",
+   "license": "unstated, reference use only"
+  },
+  "g9-bars-rust": {
+   "object": "jail bar walls",
+   "source": "https://www.oldessexcountyjail.org/construction-materials-technology/",
+   "license": "unstated, reference use only"
+  },
+  "g9-doorpull": {
+   "object": "jail door",
+   "source": "https://www.flickr.com/photos/30764972@N06/3763879941",
+   "license": "unstated, reference use only"
+  },
+  "g9-celllinkage": {
+   "object": "jail bar walls",
+   "source": "https://www.oldessexcountyjail.org/construction-materials-technology/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

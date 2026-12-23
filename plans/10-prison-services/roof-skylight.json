@@ -1,0 +1,700 @@
+{
+ "object": "Glazed roof lights: long barrel type and round type",
+ "slug": "roof-skylight",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   11602,
+   4004,
+   1679
+  ],
+  "features": [
+   "long curved glass roof on a straight upright curb with closed curved end walls",
+   "five panes in length and four around the curve, thin bars between them",
+   "round version 5695 across with eighteen edges, flat cone of two pane rings",
+   "pale grey painted frame, glass shown as bright, dusty grey-white panes with dark edges"
+  ],
+  "places": [
+   "sr2_intsrmisprison: frame 86 at 1641.5, 47.9, -1048.9; three more barrel frames and the round frame are pieces of object 698; panes 41 and 1466 fill them between 1645.1 and 1674.2",
+   "light shafts 59 and 60 in sr2_intsrmisprison02 are drawn light, not a solid part"
+  ],
+  "frame": "x along the barrel, y across, z up; origin in the middle at the ceiling level, lower curb edge"
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, only the game meshes",
+   "bars are flat strips, panes float beside them, frame 86 has no panes in the game list"
+  ],
+  "keep": [
+   "curb size and height, curve, pane count, round frame outline, bright dusty glass"
+  ]
+ },
+ "counterpart": {
+  "variant": "US ridge-free barrel vault and round roof light of rolled steel tee bars with putty-set wired glass on a sheet metal curb, institutional building about 1930",
+  "why": "The bank hall roof in the photos shows the same curved ribs with rows of small panes, the prison hall shows a barrel light over a gallery, and the curb photo shows upright sheet sides, bars and dirty obscure glass.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Skylights_in_the_United_States (barrel, round and curb photos)",
+   "https://commons.wikimedia.org/wiki/Category:Skylights_from_outside",
+   "https://www.nps.gov/orgs/1739/upload/preservation-brief-13-steel-windows.pdf (old rolled steel glazing sections, putty and repair)"
+  ],
+  "year": "about 1930",
+  "period": {
+   "introduced": "by 1921",
+   "source": "https://patents.google.com/patent/US1379359/en (US patent 1379359, Puttyless steel skylight, granted 1921-05-24); https://patents.google.com/patent/US439066/en (US patent 439066, Thomas william helliwell, granted 1911-10-17)",
+   "note": "Metal skylights with glazing bars and a sheet metal curb are in patents of 1890 and 1921. Putty-set wired glass on rolled tee bars belongs to buildings of about 1930."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "barrel frame outside",
+   "mm": [
+    11602,
+    4004,
+    1679
+   ],
+   "from": "original mesh 86"
+  },
+  {
+   "what": "round frame outside",
+   "mm": [
+    5695,
+    5695,
+    1272
+   ],
+   "from": "original mesh 698"
+  },
+  {
+   "what": "curb height barrel",
+   "mm": 985,
+   "from": "original mesh 86, 6805 to 7790"
+  },
+  {
+   "what": "curb height round",
+   "mm": 870,
+   "from": "original mesh 698, -640 to 230"
+  },
+  {
+   "what": "barrel panes",
+   "mm": [
+    2159,
+    936,
+    6
+   ],
+   "from": "original mesh 41, 5 by 4; two inner rows 835 wide"
+  },
+  {
+   "what": "round panes outer ring",
+   "mm": [
+    1000,
+    960,
+    6
+   ],
+   "from": "original mesh 41"
+  },
+  {
+   "what": "main tee bar",
+   "mm": [
+    44,
+    38,
+    6
+   ],
+   "from": "rolled steel tee, common for old roof glazing; original strip about 45"
+  },
+  {
+   "what": "wire mesh in the glass",
+   "mm": [
+    13,
+    13,
+    0.5
+   ],
+   "from": "photo sk-wired grid, about 1/2 in"
+  },
+  {
+   "what": "lower flange on the ceiling",
+   "mm": [
+    160,
+    6
+   ],
+   "from": "original mesh 86 edge ring"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-sk-barrel",
+   "g10-sk-prison"
+  ],
+  "back": [
+   "g10-sk-esp2",
+   "g10-sk-prison"
+  ],
+  "side": [
+   "g10-sk-esp2",
+   "g10-sk-curb",
+   "g10-sk-domeout",
+   "g10-sk-frame"
+  ],
+  "top": [
+   "g10-sk-gum",
+   "g10-sk-panes",
+   "g10-sk-frame"
+  ],
+  "underside": [
+   "g10-sk-barrel",
+   "g10-sk-dome",
+   "g10-sk-curb"
+  ]
+ },
+ "parts": [
+  {
+   "id": "B1-curb-barrel",
+   "shape": "Upright box of 1.6 sheet on angles, 985 high, 11282 by 3684 inside, with sheet joints every 1450 and a 160 flange flat on the ceiling.",
+   "size_mm": [
+    11602,
+    4004,
+    985
+   ],
+   "joins": "flange screwed to the ceiling, top angle carries the bars",
+   "photos": [
+    "g10-sk-curb"
+   ],
+   "material": "Pale grey roof paint",
+   "details": [
+    "standing sheet joints 3 high",
+    "drip trough 40 wide inside",
+    "water stains"
+   ]
+  },
+  {
+   "id": "B2-end-walls",
+   "shape": "Two curved end plates that close the barrel, 694 rise, one upright bar in the middle and an edge angle.",
+   "size_mm": [
+    60,
+    3684,
+    694
+   ],
+   "joins": "riveted to curb and first rib",
+   "photos": [
+    "g10-sk-prison",
+    "g10-sk-curb"
+   ],
+   "material": "Pale grey roof paint",
+   "details": [
+    "edge angle 38",
+    "sheet seam",
+    "two small vent holes 60 with mesh"
+   ],
+   "count": 2
+  },
+  {
+   "id": "B3-ribs",
+   "shape": "Six curved tee bars over the width, foot of the tee up and web down 38, bent in the original curve of four panes made smooth.",
+   "size_mm": [
+    44,
+    3684,
+    694
+   ],
+   "joins": "bolted clips on the top angle",
+   "photos": [
+    "g10-sk-barrel",
+    "g10-sk-dome"
+   ],
+   "material": "Pale grey roof paint",
+   "details": [
+    "clip with two bolts",
+    "paint flakes at the feet",
+    "putty line"
+   ],
+   "count": 6
+  },
+  {
+   "id": "B4-long-bars",
+   "shape": "Five long tee bars, cut between the ribs, with a middle support bar 25 between the main lines to halve each pane.",
+   "size_mm": [
+    11282,
+    44,
+    38
+   ],
+   "joins": "notched and riveted on each rib",
+   "photos": [
+    "g10-sk-barrel",
+    "g10-sk-curb",
+    "g10-sk-panes"
+   ],
+   "material": "Pale grey roof paint",
+   "details": [
+    "notches",
+    "rivet heads",
+    "drip dirt below"
+   ],
+   "count": 5
+  },
+  {
+   "id": "B5-panes",
+   "shape": "Wired cast glass panes, 20 openings per barrel, 6 thick, curve kept by flat panes with a bend at each long bar. Three have cracks and one is replaced by a painted sheet.",
+   "size_mm": [
+    2159,
+    936,
+    6
+   ],
+   "joins": "lies in putty on the tee feet with 3 overlap at the lower edge",
+   "photos": [
+    "g10-sk-wired",
+    "g10-sk-barrel",
+    "g10-sk-curb"
+   ],
+   "material": "Wired roof glass",
+   "details": [
+    "wire grid in the normal and colour map",
+    "putty edge 12",
+    "leaf dirt line"
+   ],
+   "count": 20
+  },
+  {
+   "id": "R1-round-curb",
+   "shape": "Round curb 5375 across inside, 870 high, 36 sides near, made of eighteen sheets with cover strips, flange 160.",
+   "size_mm": [
+    5695,
+    5695,
+    870
+   ],
+   "joins": "screwed to the ceiling ring",
+   "photos": [
+    "g10-sk-dome",
+    "g10-sk-curb",
+    "g10-sk-domeout"
+   ],
+   "material": "Pale grey roof paint",
+   "details": [
+    "eighteen joints as in the game edges",
+    "stain runs",
+    "top angle ring"
+   ]
+  },
+  {
+   "id": "R2-round-bars",
+   "shape": "Twelve radial tee bars, one ring at 1700 radius and a crossed pair of main bars through the middle 820 apart, flat top cone rising 400.",
+   "size_mm": [
+    5300,
+    5300,
+    410
+   ],
+   "joins": "clips on top ring, riveted at the crossings",
+   "photos": [
+    "g10-sk-dome"
+   ],
+   "material": "Pale grey roof paint",
+   "details": [
+    "middle plate where bars meet",
+    "rod eye for the fan"
+   ]
+  },
+  {
+   "id": "R3-round-panes",
+   "shape": "Twenty outer panes and thirteen inner cut panes of the same wired glass, shaped to the original pieces.",
+   "size_mm": [
+    1000,
+    960,
+    6
+   ],
+   "joins": "putty on the bars",
+   "photos": [
+    "g10-sk-dome",
+    "g10-sk-wired"
+   ],
+   "material": "Wired roof glass",
+   "details": [
+    "one pane clearer than the rest",
+    "bird dirt outside",
+    "dust fans in the corners"
+   ],
+   "count": 33
+  },
+  {
+   "id": "R4-fan-rod",
+   "shape": "Rod 46 across from the middle bar plate down to a disc 147 across and 47 high that carries the large wheel of plan ventilation-fan.",
+   "size_mm": [
+    147,
+    147,
+    1130
+   ],
+   "joins": "pin at the bars, wheel hub below",
+   "photos": [
+    "g10-cf-hub",
+    "g10-cf-dust"
+   ],
+   "material": "Pale grey roof paint",
+   "details": [
+    "bolt through the rod",
+    "grease ring",
+    "brace rods 10 across to four sides"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "flange-screws",
+   "type": "round head screw 1/4 in with washer",
+   "head": "12 across, washer 20",
+   "drive": "slot",
+   "finish": "painted, rust ring",
+   "size_mm": [
+    20,
+    20,
+    5
+   ],
+   "count": 60,
+   "where": "flange on the ceiling, every 500",
+   "photos": [
+    "g10-sk-curb"
+   ]
+  },
+  {
+   "id": "bar-rivets",
+   "type": "round head rivet 1/4 in",
+   "head": "11 across, 4 high",
+   "drive": "none",
+   "finish": "painted",
+   "size_mm": [
+    11,
+    11,
+    4
+   ],
+   "count": 60,
+   "where": "every bar crossing",
+   "photos": [
+    "g10-sk-barrel"
+   ]
+  },
+  {
+   "id": "clip-bolts",
+   "type": "hex bolt 5/16 in",
+   "head": "12.7 across flats",
+   "drive": "hex",
+   "finish": "painted",
+   "size_mm": [
+    13,
+    15,
+    6
+   ],
+   "count": 24,
+   "where": "rib feet",
+   "photos": [
+    "g10-sk-curb"
+   ]
+  }
+ ],
+ "glow": [
+  {
+   "part": "B5-panes and R3-round-panes",
+   "color": [
+    0.8,
+    0.89,
+    1.0
+   ],
+   "where": "daylight from outside: weak even shine of the glass, strongest at the crown, plus an area light below each roof light; the three light shafts of 59 and 60 stay as soft drawn light and are no part of the mesh"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Pale grey roof paint",
+   "scan": [
+    "PaintedMetal014",
+    "PaintedMetal011",
+    "Rust003",
+    "SurfaceImperfections016"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.52,
+    0.54,
+    0.53
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "bar feet, clips and joints",
+     "how": "brown bubbles and edge chips"
+    },
+    {
+     "what": "water stains",
+     "where": "curb below joints",
+     "how": "grey-brown runs with pale rim"
+    },
+    {
+     "what": "flaking",
+     "where": "sun side of the bars",
+     "how": "curled islands with primer"
+    },
+    {
+     "what": "dust",
+     "where": "flange and trough",
+     "how": "dark soft layer"
+    }
+   ],
+   "uv": "1 px per mm for curbs as tiling sheets, 2 px per mm for bars",
+   "scan_use": "PaintedMetal014 fine grain, flakes from PaintedMetal011"
+  },
+  {
+   "name": "Wired roof glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "SurfaceImperfections013",
+    "Smear004",
+    "Scratches003"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.82,
+    0.86,
+    0.84
+   ],
+   "roughness": [
+    0.25,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "corners and lower edges",
+     "how": "grey-white fans, middle cleaner"
+    },
+    {
+     "what": "water marks",
+     "where": "along the slope",
+     "how": "pale runs"
+    },
+    {
+     "what": "green dirt",
+     "where": "lower putty line",
+     "how": "thin dark green band"
+    },
+    {
+     "what": "cracks",
+     "where": "three panes",
+     "how": "one main line with two branches, held by the wire"
+    }
+   ],
+   "uv": "1 px per mm; six pane layouts turned at random",
+   "scan_use": "scans only for haze and roughness; wire grid drawn at 13"
+  },
+  {
+   "name": "Old putty",
+   "scan": [
+    "Concrete034",
+    "SurfaceImperfections014",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.46,
+    0.44,
+    0.39
+   ],
+   "roughness": [
+    0.7,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "cracks",
+     "where": "along all panes",
+     "how": "short cross splits"
+    },
+    {
+     "what": "missing bits",
+     "where": "lower edges",
+     "how": "20 to 60 long gaps showing steel"
+    },
+    {
+     "what": "dirt",
+     "where": "top side",
+     "how": "dark film"
+    }
+   ],
+   "uv": "2 px per mm along the bars, one tiling strip",
+   "scan_use": "fine grain only"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Pale grey roof paint",
+   "Wired roof glass",
+   "Old putty"
+  ],
+  "labels and print": {
+   "absent": "no print in the original; glass carries no stamp"
+  },
+  "seams and panel gaps": [
+   "B1-curb-barrel",
+   "R1-round-curb"
+  ],
+  "vents and grilles": [
+   "B2-end-walls"
+  ],
+  "hinges and latches": {
+   "absent": "fixed roof lights, nothing opens"
+  },
+  "feet and casters": [
+   "B1-curb-barrel",
+   "R1-round-curb"
+  ],
+  "cables and strain relief": {
+   "absent": "no wires on the frames"
+  },
+  "welds": [
+   "B4-long-bars",
+   "R2-round-bars"
+  ],
+  "screens and lights": [
+   "B5-panes",
+   "R3-round-panes"
+  ],
+  "back": [
+   "B2-end-walls"
+  ],
+  "underside": [
+   "B1-curb-barrel",
+   "B3-ribs",
+   "R2-round-bars"
+  ]
+ },
+ "kit_table": {
+  "pieces": {
+   "barrel": "B1 to B5",
+   "round": "R1 to R4"
+  },
+  "originals": {
+   "86": "one barrel frame, placed at 1641.5, -1048.9",
+   "698 pieces": "three barrel frames and one round frame, placed as in the game",
+   "41": "60 barrel panes and 33 round panes in 25 pieces, replaced by B5 and R3",
+   "1466": "grey sheet behind the panes, replaced by the glass itself",
+   "p02_59 60": "light shafts, kept as light effect"
+  },
+  "rule": "also fill frame 86 with panes, since a frame without glass would be open to the rain"
+ },
+ "lods": [
+  {
+   "triangles": 8200,
+   "keeps": "one barrel: smooth curve of 16 parts, tee bars, clips, putty strips; round one 7400"
+  },
+  {
+   "triangles": 3000,
+   "keeps": "bars as boxes, curve of 8 parts, no clips"
+  },
+  {
+   "triangles": 900,
+   "keeps": "bars drawn in the pane map, curb and end walls kept"
+  },
+  {
+   "triangles": 180,
+   "keeps": "original outline with one bright glass sheet"
+  }
+ ],
+ "steps": [
+  "Set curb, flange and end walls over original 86, round the curve from 4 to 16 parts through the same points.",
+  "Place ribs and long bars on the pane borders of 41, then add thin middle bars.",
+  "Cut the glass panes with 3 play to the bars and add putty strips.",
+  "Build the round curb with 36 sides on the 18 original corners, then bars and shaped panes.",
+  "Add fan rod, disc and braces and check them with the large wheel at 47.3.",
+  "Add clips, rivets, screws, trough and vent holes.",
+  "Paint curb stains from the joints down, dust in pane corners, and cracks on three panes.",
+  "Set the daylight glow and the light below, compare the bright pattern with the game panes.",
+  "Copy the barrel to the four places and reduce to four levels."
+ ],
+ "proof": [
+  "Barrel from the hall floor with daylight",
+  "Barrel frame over original 86",
+  "Corner of curb, rib foot and trough at 200",
+  "Wired pane with putty and crack at 150",
+  "Round light from below with the fan wheel",
+  "Outside from above",
+  "All five places in one hall view"
+ ],
+ "reuse": [
+  "ventilation-fan gives the large wheel below the round light"
+ ],
+ "decisions": [
+  {
+   "question": "Pane size: keep the big game panes?",
+   "chosen": "Keep the openings, add a thin middle bar",
+   "why": "2159 by 936 is too large for old wired glass, the added thin bars halve it without changing the pattern from below."
+  },
+  {
+   "question": "Is the glass lit?",
+   "chosen": "Yes, by daylight only",
+   "why": "The game panes are bright and light shafts hang below them, but there is no lamp in the frame."
+  },
+  {
+   "question": "Frame 86 has no panes",
+   "chosen": "Same glass as the others",
+   "why": "It is the same frame at the same height; an open hole would look unfinished."
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g10-sk-barrel": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Ceiling_02_-_north-south_banking_hall_-_925_Euclid_(44131224621).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-prison": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Prison_Block_(4692414499).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-esp2": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Eastern_Pen_Two_Story_Wing.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-curb": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Coulton_Skylight_NOLA.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-domeout": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Botanical_Dome_Ablaze_(15337270389).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-frame": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Smith-richmond001.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-gum": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:GUM-old-04.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-panes": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:07-06-21-tallinn-by-RalfR-150.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-dome": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-03-14_Sky_view_through_the_dome_in_Woodruff_Park.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-wired": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Lucarne_de_toit.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-cf-hub": {
+   "object": "exhaust fan",
+   "source": "https://commons.wikimedia.org/wiki/File:A_ceiling_fan;.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

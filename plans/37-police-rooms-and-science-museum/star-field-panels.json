@@ -1,0 +1,411 @@
+{
+ "object": "Twinkling yellow star points over the walls and columns of the space hall",
+ "slug": "star-field-panels",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   88262,
+   27007,
+   24432
+  ],
+  "features": [
+   "large curved layer with tiny yellow star points, no visible ground",
+   "narrow upright strips with the same points on columns",
+   "points get brighter and weaker as a cloud pattern runs over them",
+   "everything else on the layer is clear",
+   "game colors, 0 to 255 on screen: StarsSky_co: seen on the faces 253,212,86 (sr2-illumscroll1_s, tint.py leaves this tint out)"
+  ],
+  "places": [
+   "sr2_intmumisscimus, 5 object(s), world x, height, z in metres: object 208 -754.1, 51.0, -1514.3; object 209 -746.9, 50.9, -1523.9; object 235 -719.7, 51.0, -1545.4; object 236 -706.7, 51.0, -1551.5; object 269 -733.3, 56.4, -1533.5. M208 M209 M235 M236 strips, M269 the large layer (its place is the middle of the hall); check the numbers of the strips in list.md"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "fibre optic star field: light points of 0.75 to 2 mm set through dark painted board, fed by lamps with a turning color or shutter disc",
+  "why": "museums and planetarium halls used such star walls; a slowly turning disc gives the same slow twinkle as the moving mask of the original",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Optical_fiber (pictures of the page seen: glowing fiber ends)",
+   "original textures StarsSky_co, clouds03 and shader sr2-illumscroll1 (seen)",
+   "photos g37-mu-hall, g37-at-glass for hall surfaces (seen)"
+  ],
+  "period": {
+   "introduced": "before 2000",
+   "source": "method is general knowledge; year estimated, no page read",
+   "note": "fibre star fields existed in museums before 2008"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Large layer (88262 x 27007 x 24432)",
+   "mm": [
+    88262,
+    27007,
+    24432
+   ],
+   "from": "original object 269"
+  },
+  {
+   "what": "Strip (4497 x 16303)",
+   "mm": [
+    4497,
+    16303
+   ],
+   "from": "original object 208"
+  },
+  {
+   "what": "Star point across (1 to 3)",
+   "mm": [
+    1,
+    3
+   ],
+   "from": "estimated for the real fibre; the texture points are larger"
+  },
+  {
+   "what": "Points per square metre",
+   "mm": 6,
+   "from": "original picture, estimated"
+  },
+  {
+   "what": "Board depth behind",
+   "mm": 120,
+   "from": "estimated"
+  },
+  {
+   "what": "Shutter disc turn, seconds",
+   "mm": 20,
+   "from": "estimated"
+  }
+ ],
+ "views": {
+  "front": {
+   "none": "No free photo of a star wall in a museum was found",
+   "tried": [
+    "Wikipedia article images Museum",
+    "Wikipedia article images Museum of Science and Industry (Chicago)"
+   ],
+   "instead": "density, color and size of the points come from the original texture"
+  },
+  "back": {
+   "none": "The rear with fibre bundles cannot be seen",
+   "tried": [
+    "Wikipedia article images Museum",
+    "Wikipedia article images Museum of Science and Industry (Chicago)"
+   ],
+   "instead": "not built, only named for the method"
+  },
+  "side": {
+   "none": "No side photo was found in the searches listed here",
+   "tried": [
+    "Wikipedia article images Museum",
+    "Wikipedia article images Museum of Science and Industry (Chicago)"
+   ],
+   "instead": "the layer lies 5 in front of walls and columns, points only"
+  },
+  "top": {
+   "none": "No photo from above was found in the searches listed here",
+   "tried": [
+    "Wikipedia article images Museum",
+    "Wikipedia article images Museum of Science and Industry (Chicago)"
+   ],
+   "instead": "upper edge ends behind the ceiling line"
+  },
+  "underside": {
+   "none": "No photo from below was found in the searches listed here",
+   "tried": [
+    "Wikipedia article images Museum",
+    "Wikipedia article images Museum of Science and Industry (Chicago)"
+   ],
+   "instead": "lower edge ends at the wall base strip"
+  }
+ },
+ "parts": [
+  {
+   "id": "large-field",
+   "shape": "Star points as a second lit layer in the wall and ceiling material itself, no separate floating sheet",
+   "size_mm": [
+    88262,
+    27007,
+    5
+   ],
+   "joins": "part of the wall material",
+   "photos": [
+    "g37-mu-hall"
+   ],
+   "material": "Yellow star light",
+   "details": [
+    "three point sizes",
+    "uneven density",
+    "a few dark dead points"
+   ]
+  },
+  {
+   "id": "column-strips",
+   "shape": "Same layer on the four column strips, 16.3 and 8.7 m high, lit points only, column joints stay visible between them",
+   "size_mm": [
+    4497,
+    16303,
+    5
+   ],
+   "joins": "part of the column material",
+   "photos": [
+    "g37-mu-hall"
+   ],
+   "material": "Yellow star light",
+   "details": [
+    "points continue across the strip edge"
+   ]
+  },
+  {
+   "id": "point-ends",
+   "shape": "Near viewers see each point as a tiny domed fibre end in a 3 hole with a soft halo of 10",
+   "size_mm": [
+    3,
+    3,
+    2
+   ],
+   "joins": "set in the board",
+   "photos": [
+    "g37-mu-hall"
+   ],
+   "material": "Yellow star light",
+   "details": [
+    "holes in the normal map",
+    "one fibre stands out 4"
+   ]
+  },
+  {
+   "id": "twinkle-mask",
+   "shape": "Slow cloud mask that runs over the field and changes the light between 30 and 100 percent",
+   "size_mm": [
+    8000,
+    8000,
+    1
+   ],
+   "joins": "texture movement",
+   "photos": [
+    "g37-mu-hall"
+   ],
+   "material": "Yellow star light",
+   "details": [
+    "two masks with different speed so no pattern is seen"
+   ]
+  },
+  {
+   "id": "dark-ground",
+   "shape": "Wall below keeps its own dark concrete or paint with a faint cloud stain",
+   "size_mm": [
+    88262,
+    27007,
+    1
+   ],
+   "joins": "wall material of the hall shell",
+   "photos": [
+    "g37-at-concrete"
+   ],
+   "material": "Dark wall ground",
+   "details": [
+    "board joints every 2400",
+    "dust"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "large-field",
+   "color": "yellow 253,212,86, each point changes slowly between 30 and 100 percent over 3 to 8 seconds",
+   "where": "walls of the space hall"
+  },
+  {
+   "part": "column-strips",
+   "color": "same as the field",
+   "where": "four columns"
+  }
+ ],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Yellow star light",
+   "scan": [
+    "Fingerprints002",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    253,
+    212,
+    86
+   ],
+   "roughness": [
+    0.04,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "900 to 1600 above the floor, handles",
+     "how": "greasy clouds and prints"
+    },
+    {
+     "what": "dried run marks",
+     "where": "below the upper frame",
+     "how": "thin pale lines from cleaning"
+    },
+    {
+     "what": "edge dust",
+     "where": "lower corners",
+     "how": "grey wedge 5 to 20 wide"
+    }
+   ],
+   "uv": "one sheet per pane, 1024 px per m, dust thicker at the lower edge"
+  },
+  {
+   "name": "Dark wall ground",
+   "scan": [
+    "Concrete034",
+    "Concrete042A",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    60,
+    58,
+    55
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "air holes",
+     "where": "all faces",
+     "how": "small pits 1 to 6 across"
+    },
+    {
+     "what": "shoe marks",
+     "where": "lowest 150",
+     "how": "black rubber strokes"
+    },
+    {
+     "what": "chipped edges",
+     "where": "lower edges and corners",
+     "how": "paler breaks 5 to 25 across"
+    },
+    {
+     "what": "hand grease",
+     "where": "top edge and sign side",
+     "how": "darker smooth patches"
+    }
+   ],
+   "uv": "box mapping at 1024 px per m, every block turned and moved so pores never repeat side by side; second UV set for stains"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Yellow star light",
+   "Dark wall ground"
+  ],
+  "labels and print": {
+   "absent": "no words on it in the original"
+  },
+  "seams and panel gaps": [
+   "dark-ground"
+  ],
+  "vents and grilles": {
+   "absent": "no openings for air on it"
+  },
+  "hinges and latches": {
+   "absent": "no moving joint on it"
+  },
+  "feet and casters": {
+   "absent": "it is part of the wall"
+  },
+  "cables and strain relief": {
+   "absent": "no cable belongs to it"
+  },
+  "welds": {
+   "absent": "no weld is visible on it"
+  },
+  "screens and lights": [
+   "large-field",
+   "column-strips",
+   "twinkle-mask"
+  ],
+  "back": [
+   "dark-ground"
+  ],
+  "underside": [
+   "large-field"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 0,
+   "keeps": "no triangles of its own: layer in the wall material"
+  },
+  {
+   "triangles": 0,
+   "keeps": "same, without the fibre holes"
+  },
+  {
+   "triangles": 0,
+   "keeps": "points as a blurred picture"
+  },
+  {
+   "triangles": 0,
+   "keeps": "off at far distance when points are smaller than a pixel"
+  }
+ ],
+ "steps": [
+  "Copy point density and color from the original texture.",
+  "Draw a new star mask with three point sizes and no visible repeat in 12 m.",
+  "Add it as lit layer to the wall and column materials.",
+  "Run two slow masks for the twinkle.",
+  "Set strength so points show in the dim hall but do not light it.",
+  "Check for shimmer when the camera moves; fade small points."
+ ],
+ "proof": [
+  "Only points are visible, no yellow sheet.",
+  "No repeating star group within one view.",
+  "Twinkle slower than one second.",
+  "No flicker at far distance.",
+  "Columns and wall fit together."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Floating sheet or wall layer",
+   "chosen": "wall layer",
+   "why": "one sheet of 88 m drawn over everything costs fill rate and floats"
+  },
+  {
+   "question": "Real method",
+   "chosen": "fibre optic points",
+   "why": "a turning disc lamp makes exactly this slow twinkle"
+  }
+ ],
+ "open": [],
+ "simple": true,
+ "photo_sources": {
+  "g37-mu-hall": {
+   "object": "museum",
+   "source": "https://commons.wikimedia.org/wiki/File:Interior_view_-_Museum_of_Science_and_Industry_(Chicago)_-_DSC06895.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g37-at-concrete": {
+   "object": "museum shell",
+   "source": "https://commons.wikimedia.org/wiki/File:Gould_Court_atrium_at_the_College_of_Architecture_and_Urban_Planning,_University_of_Washington.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,441 @@
+{
+ "object": "Hung aged steel grid under the roof light",
+ "slug": "hung-steel-grid",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   22605,
+   2095,
+   11923
+  ],
+  "features": [
+   "flat open lattice of 8 by 4 square fields of about 2.8 m, 150 high",
+   "dark aged brown metal with stains and dents",
+   "25 thin rods up to the ceiling, one at every second crossing",
+   "hangs level 1.5 m below the roof light ceiling",
+   "no filling in the fields",
+   "game colors, 0 to 255 on screen: TT_Metal02agedD_me: tint.py 54,48,42 (seen on the faces with its layers 49,35,17) | CHgrunS: seen on the faces 83,85,88 (bb-simplediffusedecal_s, tint.py leaves this tint out)"
+  ],
+  "places": [
+   "sr2_intsrmispolice01 A444 (grid) and A445 (rods); x -632.8 to -610.2, z 385.5 to 397.4, y 20.20 to 20.35, rods up to 21.8 and 22.2"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Hung lattice of welded steel channels, ceiling feature of a 1950s to 1970s public hall",
+  "why": "an open square lattice below a roof light is a common metal ceiling form; the original draws plain bars with aged metal, so stock channels with bolted crossings are the matching real method",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dropped_ceiling - hung grid idea and suspension by rods and wires (read)",
+   "https://www.loc.gov/item/il0323/ - painted steel members and ground welds (seen)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://en.wikipedia.org/wiki/Dropped_ceiling (read there: hung ceilings older than 1923)",
+   "note": "stock channels, bolts and rods; no single product"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Lattice (22605 x 150 x 11923)",
+   "mm": [
+    22605,
+    150,
+    11923
+   ],
+   "from": "original A444"
+  },
+  {
+   "what": "Field",
+   "mm": 2800,
+   "from": "original: 22605 by 8 fields"
+  },
+  {
+   "what": "Bar height",
+   "mm": 150,
+   "from": "original A444"
+  },
+  {
+   "what": "Bar width",
+   "mm": 100,
+   "from": "estimate from the original top picture"
+  },
+  {
+   "what": "Rod in the original (61 x 1540 x 53)",
+   "mm": [
+    61,
+    1540,
+    53
+   ],
+   "from": "original A445"
+  },
+  {
+   "what": "Rod in the remake",
+   "mm": 16,
+   "from": "decided: 5/8 in threaded rod"
+  },
+  {
+   "what": "Height above gallery floor",
+   "mm": 3790,
+   "from": "original 20.20 over 16.41"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-ct-grid",
+   "g10-ph-ceiling"
+  ],
+  "back": [
+   "g37-ro-beam"
+  ],
+  "side": [
+   "g37-gw-corner",
+   "g37-ro-beam"
+  ],
+  "top": [
+   "g17-fe-m4",
+   "g10-ph-ceiling"
+  ],
+  "underside": [
+   "g37-ro-beam",
+   "g17-ru-stairs"
+  ]
+ },
+ "parts": [
+  {
+   "id": "long-bars",
+   "shape": "Five continuous boxed channels 150 high and 100 wide over the full length, joined every 5650 by inner plates with four bolts",
+   "size_mm": [
+    22605,
+    150,
+    100
+   ],
+   "joins": "carry the cross bars, hang on the rods",
+   "photos": [
+    "g37-gw-corner",
+    "g37-ro-beam"
+   ],
+   "material": "Aged brown steel",
+   "details": [
+    "joint line with four bolt heads",
+    "brown runs from the bolts",
+    "dust on top"
+   ]
+  },
+  {
+   "id": "cross-bars",
+   "shape": "Nine lines of short boxed channels between the long bars, ends coped, 2 gap",
+   "size_mm": [
+    2700,
+    150,
+    100
+   ],
+   "joins": "angle cleats with two bolts each side inside the corner",
+   "photos": [
+    "g37-df-corner",
+    "g17-fe-m4"
+   ],
+   "material": "Aged brown steel",
+   "details": [
+    "two bars sit 3 out of line",
+    "stained lower edge"
+   ]
+  },
+  {
+   "id": "corner-cleats",
+   "shape": "Angles 80 by 80 by 8 and 110 high in two opposite corners of each crossing",
+   "size_mm": [
+    80,
+    110,
+    80
+   ],
+   "joins": "two bolts into each bar",
+   "photos": [
+    "g17-fe-m4",
+    "g19-an-bradley"
+   ],
+   "material": "Aged brown steel",
+   "details": [
+    "rust edge round the washers"
+   ]
+  },
+  {
+   "id": "rods",
+   "shape": "Threaded rods 16 across with nut, washer and locknut at a plate on top of the crossings",
+   "size_mm": [
+    16,
+    1940,
+    16
+   ],
+   "joins": "through the bar, up to a flange at the ceiling",
+   "photos": [
+    "g10-ph-ceiling",
+    "g25-po-flange"
+   ],
+   "material": "Zinc plated steel",
+   "details": [
+    "dull grey, dust strings, thread end 20 below the nut"
+   ]
+  },
+  {
+   "id": "ceiling-flanges",
+   "shape": "Round plates 110 across and 6 thick with a 3 bevel, a middle hole for the rod and two screws",
+   "size_mm": [
+    110,
+    6,
+    110
+   ],
+   "joins": "screwed to the slab through the tile ceiling",
+   "photos": [
+    "g25-po-flange",
+    "g10-ph-ceiling"
+   ],
+   "material": "Zinc plated steel",
+   "details": [
+    "ring of cracked paint and cut tile edge"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cleat-bolt",
+   "type": "hex bolt with washer",
+   "head": "hex",
+   "drive": "none",
+   "finish": "rusty brown",
+   "size_mm": [
+    19,
+    12
+   ],
+   "count": 256,
+   "where": "cleats and joint plates",
+   "photos": [
+    "g17-fe-m4"
+   ]
+  },
+  {
+   "id": "rod-nut",
+   "type": "hex nut and locknut",
+   "head": "hex",
+   "drive": "none",
+   "finish": "dull zinc",
+   "size_mm": [
+    24,
+    20
+   ],
+   "count": 50,
+   "where": "rods",
+   "photos": [
+    "g10-ph-ceiling"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Aged brown steel",
+   "scan": [
+    "Metal041A",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    49,
+    35,
+    17
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "brown patina",
+     "where": "whole bars",
+     "how": "cloudy brown and grey spots 50 to 400 as in the aged original texture"
+    },
+    {
+     "what": "rust runs",
+     "where": "below bolts and joints",
+     "how": "orange-brown thin lines"
+    },
+    {
+     "what": "dust bed",
+     "where": "upper faces",
+     "how": "thick grey layer, edges blown clean"
+    },
+    {
+     "what": "dents",
+     "where": "lower arris",
+     "how": "shallow bright-rimmed marks"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m, brushed direction along the bar; second UV set for grime as in genGrdGrime01"
+  },
+  {
+   "name": "Zinc plated steel",
+   "scan": [
+    "Metal049B",
+    "Metal041A",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    133,
+    130,
+    122
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dull bloom",
+     "where": "flat faces",
+     "how": "chalky grey film"
+    },
+    {
+     "what": "brown rust",
+     "where": "slots and edges",
+     "how": "orange-brown points"
+    },
+    {
+     "what": "driver marks",
+     "where": "slots",
+     "how": "bright burrs"
+    }
+   ],
+   "uv": "one 512 sheet for all small steel parts, 2048 px per m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Aged brown steel",
+   "Zinc plated steel"
+  ],
+  "labels and print": {
+   "absent": "no words on it"
+  },
+  "seams and panel gaps": [
+   "long-bars",
+   "cross-bars"
+  ],
+  "vents and grilles": {
+   "absent": "open fields"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": {
+   "absent": "it hangs on rods"
+  },
+  "cables and strain relief": {
+   "absent": "no lamp or wire hangs on it in the original"
+  },
+  "welds": {
+   "absent": "bolted joints"
+  },
+  "screens and lights": {
+   "absent": "no lamp on it; roof light shines through"
+  },
+  "back": [
+   "long-bars",
+   "corner-cleats"
+  ],
+  "underside": [
+   "long-bars",
+   "cross-bars"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3100,
+   "keeps": "boxed bars with bevel, cleats, bolts, rods 8 sided"
+  },
+  {
+   "triangles": 1300,
+   "keeps": "plain bars with one bevel, rods 4 sided"
+  },
+  {
+   "triangles": 420,
+   "keeps": "plain bars, rods as crossed planes"
+  },
+  {
+   "triangles": 48,
+   "keeps": "one plane with alpha fields"
+  }
+ ],
+ "steps": [
+  "Place the five long lines and nine cross lines from A444.",
+  "Model one bar profile with bevel and cope the cross bars at the crossings.",
+  "Add cleats, joint plates and bolts.",
+  "Hang the rods at the original 25 points and end them with flange plates at the ceiling height of each place.",
+  "Texture with patina and runs that start at bolts, dust bed only on upper faces.",
+  "Check the shadow of the lattice below the roof light."
+ ],
+ "proof": [
+  "From the gallery floor up to the roof light.",
+  "Crossing close with cleat, bolts and rod.",
+  "Joint plate of a long bar with rust runs.",
+  "Top view with dust bed.",
+  "Shadow pattern on the hall floor."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Rod thickness",
+   "chosen": "16 instead of 53 by 61",
+   "why": "the square rods of the original are only coarse stand-ins for thin hangers"
+  }
+ ],
+ "open": [],
+ "repeats": "one lattice",
+ "max_distance_to_old_surface_mm": 5,
+ "openings": [],
+ "photo_sources": {
+  "g10-ph-ceiling": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_sprinkler_victaulic_couplings.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-corner": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g17-fe-m4": {
+   "object": "fire escape",
+   "source": "https://commons.wikimedia.org/wiki/File:Feuerleiter_in_Manhattan_004.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g17-ru-stairs": {
+   "object": "scaffolding",
+   "source": "https://commons.wikimedia.org/wiki/File:Rusty_stairs_(32562495077).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-df-corner": {
+   "object": "door frames",
+   "source": "https://steeldoor.org/wp-content/uploads/2020/02/SDI_111.pdf (page 6)",
+   "license": "unstated, reference use only"
+  },
+  "g19-an-bradley": {
+   "object": "concrete cell block wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Wall_tie,_T_%5E_W_BRADLEY_NEWARK_-_geograph.org.uk_-_3118073.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g25-po-flange": {
+   "object": "dance pole stage",
+   "source": "https://sweets.construction.com/Manufacturer/KegWorks-NST154579/products/5--Heavy-Duty-Floor---Ceiling-Flange---Polished-Brass---2--OD-NST762009-P",
+   "license": "unstated, reference use only"
+  }
+ }
+}

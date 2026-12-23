@@ -1,0 +1,868 @@
+{
+ "object": "Large popcorn machine with hanging kettle and corn heap",
+ "slug": "popcorn-machine",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1080,
+   1400,
+   880
+  ],
+  "features": [
+   "wide cabinet with a flat mottled grey metal roof and a curved raised header on one long side",
+   "four slim posts",
+   "brown tinted glass on all four sides with rounded corners",
+   "closed grey lower walls 230 high round the corn",
+   "projecting shelf edge",
+   "tapered lower tub on four small feet",
+   "round ribbed kettle on two flat hangers with a handle",
+   "heap of popped corn",
+   "two hinges on one side"
+  ],
+  "places": [
+   "World position x, height, z in metres. 5 in sr2_intdtmiscourt: object 86 at -628.0, 20.7, -915.3; object 87 at -628.4, 20.7, -915.9; object 88 at -627.8, 20.7, -916.1; object 89 at -627.5, 20.7, -915.6; object 90 at -627.9, 20.6, -915.7. Five meshes: body C90 and four panes C86 to C89. In the game the panes float beside the frame because the glass mesh is 920 wide on all sides; they belong in the openings."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "counter size theatre popcorn popper with glass cabinet",
+  "why": "A hung kettle with stirrer in a glass cabinet is the classic popper; exploded drawings of 2004 to 2017 machines and photos of old machines show all parts.",
+  "sources": [
+   "cabinet front and dome - https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 18)",
+   "operator side - https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 19)",
+   "kettle with lids and arms - https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 16)",
+   "kettle from below - https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 17)",
+   "corn behind glass - https://pinrepair.com/arcade/corn.htm",
+   "motor - https://pinrepair.com/arcade/corn.htm",
+   "door hinge - https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 20)"
+  ],
+  "period": {
+   "introduced": "by 1997",
+   "source": "https://patents.google.com/patent/US5694830A/en (US patent 5694830, Automated corn popper, granted 1997)",
+   "note": "Patent page opened, title and date read there. The text read there says the older machines have a heated kettle that tips, with a driven rotor and hinged top, in a cabinet with clear sides."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (1080 x 1400 x 880)",
+   "mm": [
+    1080,
+    1400,
+    880
+   ],
+   "from": "mesh C90"
+  },
+  {
+   "what": "pane (920 x 600 x 10)",
+   "mm": [
+    920,
+    600,
+    10
+   ],
+   "from": "mesh C86"
+  },
+  {
+   "what": "kettle (350 x 144 x 354)",
+   "mm": [
+    350,
+    144,
+    354
+   ],
+   "from": "mesh C90"
+  },
+  {
+   "what": "hinge plate (80 x 80 x 10)",
+   "mm": [
+    80,
+    80,
+    10
+   ],
+   "from": "mesh C90"
+  },
+  {
+   "what": "foot height",
+   "mm": 40,
+   "from": "mesh C90"
+  },
+  {
+   "what": "lower wall top",
+   "mm": 440,
+   "from": "mesh C90, read from the height steps"
+  },
+  {
+   "what": "shelf edge height",
+   "mm": 230,
+   "from": "mesh C90, middle of 220 and 240"
+  },
+  {
+   "what": "glass corner radius",
+   "mm": 35,
+   "from": "reckoned from the glass texture, estimate"
+  },
+  {
+   "what": "popped corn",
+   "mm": 22,
+   "from": "normal size of popped corn, estimate"
+  }
+ ],
+ "views": {
+  "front": [
+   "g36-pc-cabfront",
+   "g36-pc-popwindow"
+  ],
+  "back": [
+   "g36-pc-cabrear"
+  ],
+  "side": [
+   "g36-pc-cabfront",
+   "g36-pc-front"
+  ],
+  "top": [
+   "g36-pc-dome"
+  ],
+  "underside": [
+   "g36-pc-kettlebottom"
+  ]
+ },
+ "parts": [
+  {
+   "id": "roof",
+   "shape": "Flat sheet roof with folded edge 90 deep and a curved header board on one long side.",
+   "size_mm": [
+    1080,
+    120,
+    880
+   ],
+   "joins": "on four posts, screws inside the edge",
+   "photos": [
+    "g36-pc-dome",
+    "g36-pc-cabfront"
+   ],
+   "material": "Mottled popper steel",
+   "details": [
+    "grease haze",
+    "dents",
+    "folded seams at the corners"
+   ]
+  },
+  {
+   "id": "posts",
+   "shape": "Four slim square posts of folded sheet with rounded bead edges and an inner channel for the glass.",
+   "size_mm": [
+    40,
+    620,
+    40
+   ],
+   "joins": "between tub and roof",
+   "photos": [
+    "g36-pc-cabfront"
+   ],
+   "material": "Smooth grey popper steel",
+   "details": [
+    "rust at the lower ends",
+    "rubbed corners"
+   ]
+  },
+  {
+   "id": "panes",
+   "shape": "Four brown tinted panes with rounded corners, one pair on the operator side as doors.",
+   "size_mm": [
+    920,
+    600,
+    6
+   ],
+   "joins": "in rubber channels; doors on two hinge plates",
+   "photos": [
+    "g36-pc-front",
+    "g36-pc-hinge",
+    "g36-pc-popwindow"
+   ],
+   "material": "Brown tinted glass",
+   "details": [
+    "grease fog in the upper half",
+    "finger ovals round the handle"
+   ]
+  },
+  {
+   "id": "hinges",
+   "shape": "Square hinge plates 80 wide with a round pin and two screws each.",
+   "size_mm": [
+    80,
+    80,
+    10
+   ],
+   "joins": "screwed on post and glass",
+   "photos": [
+    "g36-pc-hinge"
+   ],
+   "material": "Smooth grey popper steel",
+   "details": [
+    "bright pin",
+    "dark grease"
+   ]
+  },
+  {
+   "id": "tub",
+   "shape": "Lower box with straight walls, a projecting folded shelf edge and sloped lower part.",
+   "size_mm": [
+    1000,
+    400,
+    800
+   ],
+   "joins": "on four feet",
+   "photos": [
+    "g36-pc-cabfront",
+    "g36-pc-cabrear"
+   ],
+   "material": "Mottled popper steel",
+   "details": [
+    "kicked corners",
+    "brown runs below the shelf"
+   ]
+  },
+  {
+   "id": "corn-pan",
+   "shape": "Perforated inner floor below the heap with crumb slots, brown fat film.",
+   "size_mm": [
+    900,
+    3,
+    700
+   ],
+   "joins": "lies in the tub",
+   "photos": [
+    "g36-pc-pan",
+    "g36-pc-mesh"
+   ],
+   "material": "Smooth grey popper steel",
+   "details": [
+    "old kernels in holes"
+   ]
+  },
+  {
+   "id": "corn-heap",
+   "shape": "Uneven heap of popped corn, highest under the kettle, single corns modelled on the outer layer.",
+   "size_mm": [
+    880,
+    260,
+    700
+   ],
+   "joins": "lies in the pan against the glass",
+   "photos": [
+    "g36-pc-popwindow",
+    "g36-pc-front"
+   ],
+   "material": "Popped corn",
+   "details": [
+    "unpopped brown kernels at the glass",
+    "butter yellow spots"
+   ]
+  },
+  {
+   "id": "kettle",
+   "shape": "Round ribbed kettle with two half lids, tilt handle and shaft of the stirrer, bottom with heater ring.",
+   "size_mm": [
+    350,
+    144,
+    354
+   ],
+   "joins": "hangs on two flat arms, turns on pins",
+   "photos": [
+    "g36-pc-kettle",
+    "g36-pc-kettlebottom"
+   ],
+   "material": "Burnt kettle metal",
+   "details": [
+    "brown burnt fat below the rim",
+    "bright handle grip"
+   ]
+  },
+  {
+   "id": "hangers",
+   "shape": "Two flat steel arms 5 thick, bent once near the top, from the roof frame down to the kettle pins.",
+   "size_mm": [
+    54,
+    256,
+    58
+   ],
+   "joins": "bolted to the roof frame",
+   "photos": [
+    "g36-pc-hanger",
+    "g36-pc-kettle"
+   ],
+   "material": "Smooth grey popper steel",
+   "details": [
+    "fat drips",
+    "bolt heads"
+   ]
+  },
+  {
+   "id": "motor-switches",
+   "shape": "Motor cover under the roof with three rocker switches and a cable to the kettle plug.",
+   "size_mm": [
+    260,
+    90,
+    120
+   ],
+   "joins": "screwed under the roof",
+   "photos": [
+    "g36-pc-motor",
+    "g36-pc-hanger"
+   ],
+   "material": "Smooth grey popper steel",
+   "details": [
+    "one switch lit",
+    "fat film",
+    "cable plugged at both ends"
+   ]
+  },
+  {
+   "id": "cord",
+   "shape": "Thick power cord from the operator side with strain relief, through the counter hole into the outlet below.",
+   "size_mm": [
+    11,
+    11,
+    1600
+   ],
+   "joins": "strain relief at the tub, plug in the outlet",
+   "photos": [
+    "g36-pc-cabrear"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "two soft bends",
+    "dust",
+    "both ends joined"
+   ]
+  },
+  {
+   "id": "feet",
+   "shape": "Four tapered metal feet with rubber pads, short as in the original.",
+   "size_mm": [
+    40,
+    40,
+    40
+   ],
+   "joins": "screwed under the tub",
+   "photos": [
+    "g36-pc-cabrear"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "clean rings on the stone",
+    "fat dust"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "hinge-screw",
+   "type": "machine screw",
+   "head": "round",
+   "drive": "cross",
+   "finish": "dull zinc",
+   "size_mm": [
+    8,
+    3,
+    12
+   ],
+   "count": 8,
+   "where": "hinge plates",
+   "photos": [
+    "g36-pc-hinge"
+   ]
+  },
+  {
+   "id": "roof-screw",
+   "type": "sheet metal screw",
+   "head": "pan",
+   "drive": "cross",
+   "finish": "dull zinc",
+   "size_mm": [
+    8,
+    3,
+    12
+   ],
+   "count": 16,
+   "where": "inside of the roof edge",
+   "photos": [
+    "g36-pc-dome"
+   ]
+  },
+  {
+   "id": "hanger-bolt",
+   "type": "hex bolt",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    13,
+    6,
+    25
+   ],
+   "count": 4,
+   "where": "hanger arms",
+   "photos": [
+    "g36-pc-hanger"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "kettle",
+   "travel": "tilts 95 degrees on its pins, still in the game",
+   "gap_mm": "4"
+  },
+  {
+   "part": "operator doors",
+   "travel": "open 110 degrees",
+   "gap_mm": "3"
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "motor-switches",
+   "color": "amber, weak",
+   "where": "one lit rocker while the machine is on"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "outlet under the counter",
+   "standard": "grounded 125 volt 15 amp outlet with two flat slots and a round ground hole",
+   "depth_mm": 17
+  }
+ ],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Mottled popper steel",
+   "scan": [
+    "Metal017",
+    "Metal009",
+    "PaintedMetal014",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.33,
+    0.33,
+    0.33
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "grease haze",
+     "where": "roof and upper edge",
+     "how": "yellow-brown film"
+    },
+    {
+     "what": "rubbed corners",
+     "where": "outer edges",
+     "how": "bright steel 1 to 4 wide"
+    },
+    {
+     "what": "dents",
+     "where": "lower corners",
+     "how": "soft spots"
+    },
+    {
+     "what": "stains",
+     "where": "below the shelf",
+     "how": "brown runs, from the stain layer of the original"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm"
+  },
+  {
+   "name": "Smooth grey popper steel",
+   "scan": [
+    "Metal009",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.42,
+    0.42,
+    0.42
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "fat film",
+     "where": "near the kettle",
+     "how": "brown shiny layer"
+    },
+    {
+     "what": "wiping scratches",
+     "where": "flat faces",
+     "how": "curved lines"
+    },
+    {
+     "what": "rust",
+     "where": "lower post ends",
+     "how": "small brown dots"
+    }
+   ],
+   "uv": "10.24 px per cm, bars on a strip"
+  },
+  {
+   "name": "Brown tinted glass",
+   "scan": [
+    "Fingerprints006",
+    "Scratches003",
+    "SurfaceImperfections003"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.3,
+    0.24,
+    0.17
+   ],
+   "roughness": [
+    0.05,
+    0.3
+   ],
+   "wear": [
+    {
+     "what": "grease fog",
+     "where": "upper half",
+     "how": "soft yellow haze"
+    },
+    {
+     "what": "finger ovals",
+     "where": "handle side",
+     "how": "greasy marks"
+    },
+    {
+     "what": "salt dust",
+     "where": "lowest 60",
+     "how": "white film"
+    }
+   ],
+   "uv": "Pane mapped once, own version per side"
+  },
+  {
+   "name": "Popped corn",
+   "scan": [
+    "Plaster001",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.75,
+    0.7,
+    0.54
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "butter spots",
+     "where": "upper corns",
+     "how": "yellow soft spots"
+    },
+    {
+     "what": "brown hulls",
+     "where": "between the corns",
+     "how": "thin brown skins"
+    },
+    {
+     "what": "burnt bits",
+     "where": "near the glass",
+     "how": "dark dots"
+    }
+   ],
+   "uv": "Corn sheet from the game texture redrawn at 20 px per cm"
+  },
+  {
+   "name": "Burnt kettle metal",
+   "scan": [
+    "Metal013",
+    "Metal041A",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.33,
+    0.32,
+    0.3
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "burnt fat",
+     "where": "rim and lower half",
+     "how": "dark brown crust"
+    },
+    {
+     "what": "bright grip",
+     "where": "handle",
+     "how": "clean metal"
+    },
+    {
+     "what": "drips",
+     "where": "below lids",
+     "how": "brown runs"
+    }
+   ],
+   "uv": "Kettle unrolled, 10.24 px per cm"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.055,
+    0.055,
+    0.057
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey floor dust",
+     "where": "lower half",
+     "how": "fine grey film with rubbed tracks"
+    },
+    {
+     "what": "flattened edge",
+     "where": "floor contact ring",
+     "how": "smoother, 1 to 3 wide"
+    },
+    {
+     "what": "dry pale bloom",
+     "where": "sides",
+     "how": "slightly paler clouds"
+    }
+   ],
+   "uv": "Along the length on a shared strip at 10.24 px per cm"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Mottled popper steel",
+   "Brown tinted glass",
+   "Popped corn",
+   "Burnt kettle metal"
+  ],
+  "labels and print": {
+   "absent": "no word stands on the original; the header stays plain metal"
+  },
+  "seams and panel gaps": [
+   "roof",
+   "tub",
+   "posts"
+  ],
+  "vents and grilles": [
+   "corn-pan"
+  ],
+  "hinges and latches": [
+   "hinges",
+   "kettle"
+  ],
+  "feet and casters": [
+   "feet"
+  ],
+  "cables and strain relief": [
+   "cord",
+   "motor-switches"
+  ],
+  "welds": [
+   "hangers",
+   "tub"
+  ],
+  "screens and lights": [
+   "motor-switches"
+  ],
+  "back": [
+   "panes",
+   "motor-switches"
+  ],
+  "underside": [
+   "tub",
+   "feet",
+   "kettle"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 12500,
+   "keeps": "outer corns, kettle ribs, hinges, switches, channels"
+  },
+  {
+   "triangles": 4800,
+   "keeps": "heap with fewer corns, kettle and posts"
+  },
+  {
+   "triangles": 1100,
+   "keeps": "heap as shaped surface, frame and glass"
+  },
+  {
+   "triangles": 220,
+   "keeps": "box, glass and yellow heap"
+  }
+ ],
+ "steps": [
+  "Build roof, header, posts and tub from C90",
+  "Set the four panes in the real openings instead of the shifted places",
+  "Model the kettle with lids, handle, bottom ring and hangers",
+  "Lay the heap as a surface with single corns on top, hulls and kernels at the glass",
+  "Add switches, lamp, hinge plates and cords with both ends joined",
+  "Paint grease fog, burnt fat and drips",
+  "Check the heap against the glass so nothing cuts through"
+ ],
+ "proof": [
+  "Corner view beside the original",
+  "Operator side with open door",
+  "Close view of the kettle from below",
+  "Close view of corn at the glass",
+  "Hinge and channel close",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Where do the panes go?",
+   "chosen": "In the four openings",
+   "why": "In the game the four panes stand out of the frame, plainly a placing fault; glass 920 wide fits the long sides and is cut to 740 on the short sides."
+  },
+  {
+   "question": "Is there a name on the header?",
+   "chosen": "No name, plain metal",
+   "why": "The original header is plain metal without print; adding a name is not needed."
+  },
+  {
+   "question": "Is the machine running?",
+   "chosen": "Switched on but still",
+   "why": "No corn flies and the kettle does not turn in the original."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g36-pc-cabfront": {
+   "object": "popcorn machine",
+   "source": "https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 18)",
+   "license": "unstated, reference use only"
+  },
+  "g36-pc-popwindow": {
+   "object": "popcorn machine",
+   "source": "https://pinrepair.com/arcade/corn.htm",
+   "license": "unstated, reference use only"
+  },
+  "g36-pc-cabrear": {
+   "object": "popcorn machine",
+   "source": "https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 19)",
+   "license": "unstated, reference use only"
+  },
+  "g36-pc-front": {
+   "object": "popcorn machine",
+   "source": "https://pinrepair.com/arcade/corn2.htm",
+   "license": "unstated, reference use only"
+  },
+  "g36-pc-dome": {
+   "object": "popcorn machine",
+   "source": "https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 23)",
+   "license": "unstated, reference use only"
+  },
+  "g36-pc-kettlebottom": {
+   "object": "popcorn machine",
+   "source": "https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 17)",
+   "license": "unstated, reference use only"
+  },
+  "g36-pc-hinge": {
+   "object": "popcorn machine",
+   "source": "https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 20)",
+   "license": "unstated, reference use only"
+  },
+  "g36-pc-pan": {
+   "object": "popcorn machine",
+   "source": "https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 22)",
+   "license": "unstated, reference use only"
+  },
+  "g36-pc-mesh": {
+   "object": "popcorn machine",
+   "source": "https://pinrepair.com/arcade/corn.htm",
+   "license": "unstated, reference use only"
+  },
+  "g36-pc-kettle": {
+   "object": "popcorn machine",
+   "source": "https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 16)",
+   "license": "unstated, reference use only"
+  },
+  "g36-pc-hanger": {
+   "object": "popcorn machine",
+   "source": "https://www.partstown.com/modelManual/GLDM-2085-2656_spm.pdf (page 21)",
+   "license": "unstated, reference use only"
+  },
+  "g36-pc-motor": {
+   "object": "popcorn machine",
+   "source": "https://pinrepair.com/arcade/corn.htm",
+   "license": "unstated, reference use only"
+  },
+  "3": {
+   "object": "skylight",
+   "source": "https://solarinnovations.com/our-products/aluminum-structures/canopies",
+   "license": "unstated, reference use only"
+  }
+ }
+}

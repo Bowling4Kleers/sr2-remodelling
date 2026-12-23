@@ -1,0 +1,657 @@
+{
+ "object": "Triangular blue grey cooler box under the ceiling with four fans",
+ "slug": "freezer-fan-unit",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   4060,
+   1298,
+   640
+  ],
+  "features": [
+   "Game colours with the tint of the game multiplied in, measured with tint.py, average RGB 0 to 255: TT_Metal02D_me [80 84 89] in set unit, B35_metal03_me [123 123 123] in set unit, TT_Metal02D_me [18 24 31] in set blades. These numbers lead for every paint colour, unless a decision in this plan names a painted layer of the game that covers it",
+   "long three sided box in blue grey with rusty edges",
+   "four round openings with cross struts and dark four blade fans on the slanted front",
+   "four grey round motor plates on the wall side",
+   "panel seams between the fans"
+  ],
+  "places": [
+   "World position x, height, z in metres. 5 in sr2_intfamismeatplant: object 240 at -560.4, 9.0, 618.2; object 277 at -561.0, 9.0, 615.3; object 282 at -560.6, 9.0, 617.2; object 288 at -560.8, 9.0, 616.2; object 292 at -560.4, 9.0, 618.2. 5 in sr2_intfamismeatplant02: object 119 at -589.1, 7.7, 618.1; object 121 at -589.1, 9.7, 618.1; object 124 at -589.1, 8.7, 618.1; object 125 at -589.1, 10.8, 618.1; object 126 at -589.1, 10.8, 618.1. The unit hangs at the freezer ceiling, the four blade sets are separate objects."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "ceiling hung unit cooler with four axial fans",
+  "why": "The Genemco evaporators show round fan rings, wire guards, motors on struts, side covers, drain pan and hanger brackets of the class.",
+  "sources": [
+   "wedge shaped ceiling cooler with four fans, dark galvanised - https://genemco.com/products/imeco-icb-4c-606-3-5-ammonia-evaporator-coil-2284-tr-4-fans-low-temperature-nmd19",
+   "wedge cooler from the end: sloped fan face, coil bends, hanger rail - https://genemco.com/products/imeco-icb-4c-606-3-5-ammonia-evaporator-coil-2284-tr-4-fans-low-temperature-nmd19",
+   "coil face with fins and cross bracing - https://genemco.com/products/imeco-icb-4c-606-3-5-ammonia-evaporator-coil-2284-tr-4-fans-low-temperature-nmd19",
+   "stainless four fan cooler with guards and pipe - https://genemco.com/products/ammonia-evaporator-coil-4-fans-bbell25",
+   "fan rings with wire guards and motors - https://genemco.com/products/ammonia-evaporator-coil-3-fans-bbell20"
+  ],
+  "period": {
+   "introduced": 1956,
+   "source": "https://patents.google.com/patent/US2773364A/en (US patent, Cooler unit, published 1956)",
+   "note": "Patent page opened, title and dates read there. Ceiling cooler unit; only title and dates were read on the page."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole (4060 x 1298 x 640)",
+   "mm": [
+    4060,
+    1298,
+    640
+   ],
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "fan opening across",
+   "mm": 620,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "blade set across",
+   "mm": 685,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "blade length",
+   "mm": 235,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "panel width",
+   "mm": 1000,
+   "from": "estimate read off the pictures of the original mesh, not measured"
+  },
+  {
+   "what": "round plate across",
+   "mm": 640,
+   "from": "measured on the game mesh"
+  },
+  {
+   "what": "pipe across",
+   "mm": 35,
+   "from": "estimate from the photos named in this plan"
+  },
+  {
+   "what": "hanger rod across",
+   "mm": 12,
+   "from": "estimate from the photos named in this plan"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-fu-front",
+   "g39-fu-steelq"
+  ],
+  "back": [
+   "g39-fu-back",
+   "g39-fu-backpan"
+  ],
+  "side": [
+   "g39-fu-steelend",
+   "g39-fu-yardq"
+  ],
+  "top": {
+   "none": "all units are photographed from the front and rear on the ground",
+   "tried": [
+    "Flickr tags coldstorage door",
+    "genemco.com collection evaporators",
+    "Flickr tags icicles pipe",
+    "Flickr tags frozen fish",
+    "Commons search cold storage door"
+   ],
+   "instead": "build a flat upper sheet with four hanger brackets, rods and frost dust"
+  },
+  "underside": [
+   "g39-fu-backpan"
+  ]
+ },
+ "parts": [
+  {
+   "id": "casing",
+   "shape": "Three sided sheet casing from four panels with folded seams and end covers, edges rounded by 5.",
+   "size_mm": [
+    4060,
+    1298,
+    640
+   ],
+   "joins": "four hanger brackets to the ceiling",
+   "photos": [
+    "g39-fu-front",
+    "g39-fu-steelq"
+   ],
+   "material": "Blue grey cooler paint",
+   "details": [
+    "panel seams 2",
+    "rust along folds",
+    "screw row"
+   ]
+  },
+  {
+   "id": "fan-rings",
+   "shape": "Round pressed inlet rings with rolled lip in the slanted front.",
+   "size_mm": [
+    660,
+    60,
+    660
+   ],
+   "joins": "spot welded in the panels",
+   "photos": [
+    "g39-fu-guard",
+    "g39-fu-guard2"
+   ],
+   "material": "Blue grey cooler paint",
+   "details": [
+    "lip",
+    "frost edge",
+    "bent spot"
+   ]
+  },
+  {
+   "id": "struts",
+   "shape": "Four flat struts per opening that carry the motor in the middle.",
+   "size_mm": [
+    620,
+    40,
+    30
+   ],
+   "joins": "screwed to the ring",
+   "photos": [
+    "g39-fu-guard2",
+    "g39-fu-guard"
+   ],
+   "material": "Dark blade paint",
+   "details": [
+    "screw ends",
+    "dust side"
+   ]
+  },
+  {
+   "id": "blades",
+   "shape": "Four broad twisted sheet blades on a round hub, 4 thick with rounded tips.",
+   "size_mm": [
+    685,
+    90,
+    685
+   ],
+   "joins": "hub with set screw on the motor shaft",
+   "photos": [
+    "g39-fu-guard2",
+    "g39-fn-wall"
+   ],
+   "material": "Dark blade paint",
+   "details": [
+    "rust at the tips",
+    "hub rivets"
+   ]
+  },
+  {
+   "id": "guards",
+   "shape": "Wire guard rings before each fan, wires 3 thick with 14 gap.",
+   "size_mm": [
+    660,
+    40,
+    660
+   ],
+   "joins": "four clips at the ring",
+   "photos": [
+    "g39-fu-guard",
+    "g39-fu-steelq"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "one bent wire",
+    "ice beads"
+   ]
+  },
+  {
+   "id": "motor-plates",
+   "shape": "Round grey steel covers on the wall side, 640 across, slightly domed.",
+   "size_mm": [
+    640,
+    40,
+    640
+   ],
+   "joins": "six screws each",
+   "photos": [
+    "g39-fu-back"
+   ],
+   "material": "Grey round cover steel",
+   "details": [
+    "screw circle",
+    "cloudy zinc",
+    "drip stains"
+   ]
+  },
+  {
+   "id": "coil",
+   "shape": "Fin block with copper bends at both ends behind the casing gaps.",
+   "size_mm": [
+    3800,
+    600,
+    200
+   ],
+   "joins": "held by the end covers",
+   "photos": [
+    "g39-fu-back",
+    "g39-fu-yard"
+   ],
+   "material": "Grey round cover steel",
+   "details": [
+    "bent fins",
+    "frost",
+    "copper turns"
+   ]
+  },
+  {
+   "id": "pan-and-drain",
+   "shape": "Folded drain pan along the lower edge with pipe 35 across to the wall.",
+   "size_mm": [
+    4000,
+    60,
+    300
+   ],
+   "joins": "screws along the casing, pipe nut",
+   "photos": [
+    "g39-fu-backpan"
+   ],
+   "material": "Blue grey cooler paint",
+   "details": [
+    "ice drip",
+    "pipe insulation torn"
+   ]
+  },
+  {
+   "id": "feed",
+   "shape": "Cable box at the end cover with steel conduit to the switch box on the wall.",
+   "size_mm": [
+    140,
+    140,
+    90
+   ],
+   "joins": "glands at both ends",
+   "photos": [
+    "g39-fu-steelend",
+    "g9-wall-boxes"
+   ],
+   "material": "Dull zinc hardware",
+   "details": [
+    "cover screws",
+    "cable clip"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cover-screw",
+   "type": "sheet screw",
+   "head": "hex washer",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    10,
+    5,
+    10
+   ],
+   "count": 64,
+   "where": "panel seams and end covers",
+   "photos": [
+    "g39-fu-steelq"
+   ]
+  },
+  {
+   "id": "plate-screw",
+   "type": "sheet screw",
+   "head": "pan",
+   "drive": "cross",
+   "finish": "dull zinc",
+   "size_mm": [
+    9,
+    4,
+    9
+   ],
+   "count": 24,
+   "where": "round covers, 6 each",
+   "photos": [
+    "g39-fu-back"
+   ]
+  },
+  {
+   "id": "hanger-nut",
+   "type": "nut with washer on rod",
+   "head": "hex",
+   "drive": "hex",
+   "finish": "dull zinc",
+   "size_mm": [
+    19,
+    14,
+    19
+   ],
+   "count": 8,
+   "where": "hanger rods",
+   "photos": [
+    "g39-rl-scale2"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "blades",
+   "travel": "turn round the shaft; the original gives the blades their own objects, so they can spin at about 1100 turns per minute, estimate from normal unit coolers",
+   "gap_mm": "18"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Blue grey cooler paint",
+   "scan": [
+    "PaintedMetal014",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.314,
+    0.329,
+    0.349
+   ],
+   "roughness": [
+    0.4,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "folds and panel seams",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "white frost",
+     "where": "fan rings and lower lip",
+     "how": "fine crystal film, thickest in inner corners"
+    },
+    {
+     "what": "rust runs",
+     "where": "below screws",
+     "how": "thin brown lines 2 to 6 wide going straight down, fading after 50 to 300"
+    },
+    {
+     "what": "grey dust",
+     "where": "top",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 5.12 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dark blade paint",
+   "scan": [
+    "PaintedMetal010",
+    "Rust003",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.071,
+    0.094,
+    0.122
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "blade tips and edges",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "white frost",
+     "where": "leading edges",
+     "how": "fine crystal film, thickest in inner corners"
+    },
+    {
+     "what": "grey dust",
+     "where": "rear faces",
+     "how": "soft film, wiped clean where hands or product pass"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Grey round cover steel",
+   "scan": [
+    "Metal041A",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.482,
+    0.482,
+    0.482
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "water marks",
+     "where": "drip lines",
+     "how": "pale chalk rings and lower tide line 5 to 30 high"
+    },
+    {
+     "what": "rust",
+     "where": "screw holes",
+     "how": "brown-orange clouds with darker core, 5 to 60 wide, flaking edge"
+    },
+    {
+     "what": "white frost",
+     "where": "lower rim",
+     "how": "fine crystal film, thickest in inner corners"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm; every copy and every long face gets its own offset, edges and small parts on the shared trim sheet"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Blue grey cooler paint",
+   "Dark blade paint",
+   "Grey round cover steel",
+   "Dull zinc hardware"
+  ],
+  "labels and print": {
+   "absent": "no words on the original casing"
+  },
+  "screens and lights": {
+   "absent": "the object is not lit in the original"
+  },
+  "seams and panel gaps": [
+   "casing"
+  ],
+  "vents and grilles": [
+   "fan-rings",
+   "coil"
+  ],
+  "hinges and latches": {
+   "absent": "screwed covers only"
+  },
+  "feet and casters": {
+   "absent": "hangs from the ceiling"
+  },
+  "cables and strain relief": [
+   "feed"
+  ],
+  "welds": [
+   "fan-rings"
+  ],
+  "back": [
+   "motor-plates",
+   "coil"
+  ],
+  "underside": [
+   "pan-and-drain"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 7200,
+   "keeps": "rings 32 sides, twisted blades, guards as wires, screws"
+  },
+  {
+   "triangles": 2900,
+   "keeps": "guards as cut out, rings 20 sides"
+  },
+  {
+   "triangles": 800,
+   "keeps": "casing with round sinks and flat blades"
+  },
+  {
+   "triangles": 180,
+   "keeps": "three sided box with fan picture"
+  }
+ ],
+ "steps": [
+  "Build one panel with ring, struts, motor and guard and repeat it four times",
+  "Fold the casing with end covers on the original triangle section",
+  "Twist and round the blades, fit the hub on the original centre points",
+  "Build round covers, coil ends and drain pan",
+  "Hang the box with brackets and rods, lead drain and conduit to the wall",
+  "Paint rust at folds, frost at rings and dust on top",
+  "Spin one blade set in a test and check 8 free gap to the ring"
+ ],
+ "proof": [
+  "Slanted front beside the original",
+  "One fan close with blades, struts and guard",
+  "Wall side with round covers",
+  "Drain pan and pipe from below",
+  "End cover with conduit",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Do the fans spin?",
+   "chosen": "They may spin, slow start state is standing",
+   "why": "Blade sets are separate objects in the original; if the game does not turn them there, they stay still."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g39-fu-front": {
+   "object": "freezer fan unit",
+   "source": "https://genemco.com/products/imeco-icb-4c-606-3-5-ammonia-evaporator-coil-2284-tr-4-fans-low-temperature-nmd19",
+   "license": "unstated, reference use only"
+  },
+  "g39-fu-steelq": {
+   "object": "freezer fan unit",
+   "source": "https://genemco.com/products/ammonia-evaporator-coil-4-fans-bbell25",
+   "license": "unstated, reference use only"
+  },
+  "g39-fu-back": {
+   "object": "freezer fan unit",
+   "source": "https://genemco.com/products/imeco-icb-4c-606-3-5-ammonia-evaporator-coil-2284-tr-4-fans-low-temperature-nmd19",
+   "license": "unstated, reference use only"
+  },
+  "g39-fu-backpan": {
+   "object": "freezer fan unit",
+   "source": "https://genemco.com/products/imeco-icb-4c-606-3-5-ammonia-evaporator-coil-2284-tr-4-fans-low-temperature-nmd19",
+   "license": "unstated, reference use only"
+  },
+  "g39-fu-steelend": {
+   "object": "freezer fan unit",
+   "source": "https://genemco.com/products/ammonia-evaporator-coil-4-fans-bbell25",
+   "license": "unstated, reference use only"
+  },
+  "g39-fu-yardq": {
+   "object": "freezer fan unit",
+   "source": "https://genemco.com/products/imeco-icb-4c-606-3-5-ammonia-evaporator-coil-2284-tr-4-fans-low-temperature-nmd19",
+   "license": "unstated, reference use only"
+  },
+  "g39-fu-guard": {
+   "object": "freezer fan unit",
+   "source": "https://genemco.com/products/ammonia-evaporator-coil-3-fans-bbell20",
+   "license": "unstated, reference use only"
+  },
+  "g39-fu-guard2": {
+   "object": "freezer fan unit",
+   "source": "https://genemco.com/products/ammonia-evaporator-coil-3-fans-bbell20",
+   "license": "unstated, reference use only"
+  },
+  "g39-fn-wall": {
+   "object": "big wall exhaust fan",
+   "source": "https://www.flickr.com/photos/skipmoore/53141178079/",
+   "license": "unstated, reference use only"
+  },
+  "g39-fu-yard": {
+   "object": "freezer fan unit",
+   "source": "https://genemco.com/products/imeco-icb-4c-606-3-5-ammonia-evaporator-coil-2284-tr-4-fans-low-temperature-nmd19",
+   "license": "unstated, reference use only"
+  },
+  "g9-wall-boxes": {
+   "object": "main power door",
+   "source": "https://www.pakutaso.com/en/20230547130post-46120.html",
+   "license": "unstated, reference use only"
+  },
+  "g39-rl-scale2": {
+   "object": "green overhead rail",
+   "source": "https://waltons.com/categories/trollies-rails",
+   "license": "unstated, reference use only"
+  }
+ }
+}

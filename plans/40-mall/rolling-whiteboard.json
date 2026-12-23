@@ -1,0 +1,583 @@
+{
+ "object": "Large free standing whiteboard in a plywood frame",
+ "slug": "rolling-whiteboard",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   2720,
+   2243,
+   350
+  ],
+  "features": [
+   "over all 2720 wide, 2243 high, 350 deep",
+   "white steel writing face about 2620 wide and 1390 high (tint.py RGB 184,185,184), smeared with grey, on one side only",
+   "thin frame, plain back sheet and stand of dark plywood with knots (RGB 93,70,47)",
+   "two slim posts that reach only to half the height of the board, one low cross bar just above the floor, two foot bars 350 long and 34 high",
+   "no castors in the mesh although the list calls it a rolling board"
+  ],
+  "places": [
+   "sr2_ug_chunk159_mall_int A647, one place, about x -62, y -26, z -1499"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Porcelain steel writing board in a shop made stained plywood stand with flat feet",
+  "why": "steel face with a wood stand fits the mesh; the feet are flat bars, so the stand is moved by carrying and not on wheels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Whiteboard (read)",
+   "Commons categories Whiteboards and Flip charts: photos saved as g40-wb-*"
+  ],
+  "period": {
+   "introduced": "before 1995",
+   "source": "https://en.wikipedia.org/wiki/Whiteboard (read there)",
+   "note": "the page says whiteboards became commercially available in the early 1960s and common in business by the early 1990s"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Over all (2720 x 2243 x 350)",
+   "mm": [
+    2720,
+    2243,
+    350
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Board with frame (2690 x 1440)",
+   "mm": [
+    2690,
+    1440
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Writing face (2620 x 1390)",
+   "mm": [
+    2620,
+    1390
+   ],
+   "from": "read from the front view"
+  },
+  {
+   "what": "Foot bar (350 x 34 x 48)",
+   "mm": [
+    350,
+    34,
+    48
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Post height",
+   "mm": 1470,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Post (36 x 48)",
+   "mm": [
+    36,
+    48
+   ],
+   "from": "read from the views"
+  },
+  {
+   "what": "Board thickness",
+   "mm": 22,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Marker tray (600 x 60 x 25)",
+   "mm": [
+    600,
+    60,
+    25
+   ],
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Frame face",
+   "mm": 35,
+   "from": "read from the front view"
+  }
+ ],
+ "views": {
+  "front": [
+   "g40-wb-tray",
+   "g40-wb-stand"
+  ],
+  "back": [
+   "g1-tvs-nails",
+   "g9-board-mount"
+  ],
+  "side": [
+   "g40-wb-castor",
+   "g9-board-profile"
+  ],
+  "top": [
+   "g9-board-profile"
+  ],
+  "underside": [
+   "g34-as-foot"
+  ]
+ },
+ "parts": [
+  {
+   "id": "face",
+   "shape": "White enamelled steel sheet on a fibre board, flat with a very slight wave, corner radius 4",
+   "size_mm": [
+    2620,
+    1390,
+    12
+   ],
+   "joins": "pressed in the groove of the frame",
+   "photos": [
+    "g40-wb-ghost",
+    "g40-wb-tray",
+    "g9-board-front"
+   ],
+   "material": "White writing enamel",
+   "details": [
+    "grey wiped haze in arcs",
+    "ghost lines of old green and red writing without readable words",
+    "two small rust chips"
+   ]
+  },
+  {
+   "id": "board-frame",
+   "shape": "Plywood strips 35 by 24 round the face, mitred, inner edge bevelled 3",
+   "size_mm": [
+    2690,
+    35,
+    24
+   ],
+   "joins": "glued and screwed from behind",
+   "photos": [
+    "g9-board-profile",
+    "g13-ply-corner"
+   ],
+   "material": "Dark stained plywood",
+   "details": [
+    "marker strokes that ran over the edge",
+    "pale rubbed lower strip"
+   ]
+  },
+  {
+   "id": "back-sheet",
+   "shape": "Plywood sheet 9 thick behind the board with two level battens",
+   "size_mm": [
+    2690,
+    1440,
+    9
+   ],
+   "joins": "screwed on the frame",
+   "photos": [
+    "g1-tvs-nails"
+   ],
+   "material": "Dark stained plywood",
+   "details": [
+    "screw rows",
+    "cup ring",
+    "pencil lines"
+   ]
+  },
+  {
+   "id": "posts",
+   "shape": "Two slim upright bars 36 by 48 beside the board, 1470 high, so they end at the middle of the board; tops rounded radius 6",
+   "size_mm": [
+    36,
+    1470,
+    48
+   ],
+   "joins": "two bolts per side with washers into the board frame",
+   "photos": [
+    "g40-wb-stand",
+    "g32-pod-side"
+   ],
+   "material": "Dark stained plywood",
+   "details": [
+    "hand rubbed area at 1300",
+    "split at one bolt"
+   ]
+  },
+  {
+   "id": "cross-bar",
+   "shape": "Low straight bar 36 by 40 between the posts, 40 above the floor, long edges rounded radius 3, ends cut square",
+   "size_mm": [
+    2650,
+    36,
+    40
+   ],
+   "joins": "mortised into the posts",
+   "photos": [
+    "g40-wb-castor"
+   ],
+   "material": "Dark stained plywood",
+   "details": [
+    "shoe scuffs and dust on top"
+   ]
+  },
+  {
+   "id": "feet",
+   "shape": "Flat bars 350 long, 34 high, ends bevelled, two rubber pads below each",
+   "size_mm": [
+    48,
+    34,
+    350
+   ],
+   "joins": "post stands in a slot, two screws from below",
+   "photos": [
+    "g34-as-foot",
+    "g5-bench-foot"
+   ],
+   "material": "Dark stained plywood",
+   "details": [
+    "scraped underside",
+    "one pad missing its edge"
+   ]
+  },
+  {
+   "id": "tray",
+   "shape": "Thin aluminium marker tray with rounded lip at the lower frame edge, with two markers and a felt eraser lying in it",
+   "size_mm": [
+    600,
+    25,
+    60
+   ],
+   "joins": "three screws into the frame",
+   "photos": [
+    "g40-wb-tray",
+    "g9-board-profile"
+   ],
+   "material": "Tray aluminium",
+   "details": [
+    "black marker dust",
+    "markers with grey bodies and black and red caps, no print"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "post-bolt",
+   "type": "carriage bolt with nut",
+   "head": "round",
+   "drive": "none, square neck",
+   "finish": "dull zinc",
+   "size_mm": [
+    20,
+    5
+   ],
+   "count": 4,
+   "where": "post to board frame",
+   "photos": [
+    "g4-slatbolt"
+   ]
+  },
+  {
+   "id": "back-screw",
+   "type": "countersunk wood screw",
+   "head": "flat",
+   "drive": "cross slot",
+   "finish": "brass",
+   "size_mm": [
+    8,
+    0
+   ],
+   "count": 18,
+   "where": "back sheet edge",
+   "photos": [
+    "g1-tvs-nails"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dark stained plywood",
+   "scan": [
+    "plywood",
+    "Wood066",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.365,
+    0.275,
+    0.184
+   ],
+   "roughness": [
+    0.42,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "worn varnish",
+     "where": "edges and hand places",
+     "how": "paler dry wood, 5 to 30 wide"
+    },
+    {
+     "what": "splinters and dents",
+     "where": "lower edges and corners",
+     "how": "small torn face layer with light wood below"
+    },
+    {
+     "what": "rings and spots",
+     "where": "level faces",
+     "how": "dull cup rings and dark drops"
+    },
+    {
+     "what": "layer lines",
+     "where": "cut edges",
+     "how": "five to nine thin layers show, dirt in the open ones"
+    }
+   ],
+   "uv": "grain with the long side of each board; 1024 px per m, each board starts elsewhere; edge strip with layers on the trim sheet"
+  },
+  {
+   "name": "White writing enamel",
+   "scan": [
+    "PaintedMetal014",
+    "SurfaceImperfections014",
+    "Fingerprints006"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.722,
+    0.725,
+    0.722
+   ],
+   "roughness": [
+    0.12,
+    0.35
+   ],
+   "wear": [
+    {
+     "what": "marker haze",
+     "where": "middle and lower right",
+     "how": "grey arcs with small green and red tint"
+    },
+    {
+     "what": "ghost writing",
+     "where": "middle",
+     "how": "faint lines, not readable"
+    },
+    {
+     "what": "chips",
+     "where": "edge",
+     "how": "dark dots with rust"
+    },
+    {
+     "what": "wipe streaks",
+     "where": "whole face",
+     "how": "level pale streaks"
+    }
+   ],
+   "uv": "2048 by 1280 px over the face, unique"
+  },
+  {
+   "name": "Tray aluminium",
+   "scan": [
+    "Metal009",
+    "Metal049B",
+    "Fingerprints006",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.667,
+    0.671,
+    0.667
+   ],
+   "roughness": [
+    0.28,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "where hands reach, 850 to 1500 above the floor",
+     "how": "darker cloudy prints on the brush lines"
+    },
+    {
+     "what": "fine scratches",
+     "where": "lower half and edges",
+     "how": "short bright lines across the brush direction"
+    },
+    {
+     "what": "dirt in corners",
+     "where": "against frames, screws and joints",
+     "how": "grey-brown line 2 to 6 wide"
+    },
+    {
+     "what": "cleaning runs",
+     "where": "below level edges",
+     "how": "thin pale dried streaks"
+    }
+   ],
+   "uv": "brush lines run with the length of each strip; trim sheet 1024 px per m, every piece starts at another place; second UV set for prints and dirt"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark stained plywood",
+   "White writing enamel"
+  ],
+  "labels and print": {
+   "absent": "no readable words on the original"
+  },
+  "seams and panel gaps": [
+   "board-frame",
+   "back-sheet"
+  ],
+  "vents and grilles": {
+   "absent": "no opening"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens here"
+  },
+  "feet and casters": [
+   "feet"
+  ],
+  "cables and strain relief": {
+   "absent": "no electric part"
+  },
+  "welds": {
+   "absent": "wood joints only"
+  },
+  "screens and lights": {
+   "absent": "no lamp on it"
+  },
+  "back": [
+   "back-sheet",
+   "posts"
+  ],
+  "underside": [
+   "feet",
+   "tray"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1900,
+   "keeps": "bevels, tray lip, bolts, markers and eraser"
+  },
+  {
+   "triangles": 750,
+   "keeps": "no markers, bolts in the normal map"
+  },
+  {
+   "triangles": 220,
+   "keeps": "plain boxes for board, posts and feet"
+  },
+  {
+   "triangles": 30,
+   "keeps": "board and two posts"
+  }
+ ],
+ "steps": [
+  "Take board, post and foot outlines from A647.",
+  "Build board, frame and back sheet as one flat unit.",
+  "Add posts, cross bar and flat feet, no castors.",
+  "Set tray, markers and eraser on the lower edge.",
+  "Paint haze and ghost lines with wide wiping arcs that a hand would make.",
+  "Bake edge wear on the plywood and dust on the cross bar."
+ ],
+ "proof": [
+  "Front beside A647.",
+  "Back with battens and screws.",
+  "Side with foot length 350.",
+  "Tray close with contents.",
+  "Raking light over the face shows haze and wave."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Castors or fixed feet",
+   "chosen": "flat fixed feet, no castors",
+   "why": "the original mesh has flat foot bars and no wheels"
+  },
+  {
+   "question": "Marker tray",
+   "chosen": "small tray added",
+   "why": "the mesh has a plain lower edge; a used board needs a place for markers and it stays inside the outline"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g40-wb-tray": {
+   "object": "rolling whiteboard",
+   "source": "https://commons.wikimedia.org/wiki/File:A_white_board.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g40-wb-stand": {
+   "object": "rolling whiteboard",
+   "source": "https://commons.wikimedia.org/wiki/File:Affiche_revendications_otjm_sfax.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g1-tvs-nails": {
+   "object": "tv shelf",
+   "source": "https://www.woodcraft.com/blogs/cabinetry-furniture-making/build-a-better-bookcase",
+   "license": "unstated, reference use only"
+  },
+  "g9-board-mount": {
+   "object": "big whiteboard",
+   "source": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Ghent-M4-Series-InstallationInstructions.PDF",
+   "license": "unstated, reference use only"
+  },
+  "g40-wb-castor": {
+   "object": "rolling whiteboard",
+   "source": "https://commons.wikimedia.org/wiki/File:Bl%C3%A4dderblock.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g9-board-profile": {
+   "object": "big whiteboard",
+   "source": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Ghent-M4-Series-InstallationInstructions.PDF",
+   "license": "unstated, reference use only"
+  },
+  "g34-as-foot": {
+   "object": "ad stands",
+   "source": "https://floorstands.com/products/14x22-pedestal-sign-holder-with-square-base-slide-in-design",
+   "license": "unstated, reference use only"
+  },
+  "g40-wb-ghost": {
+   "object": "rolling whiteboard",
+   "source": "https://commons.wikimedia.org/wiki/File:A_stable_star.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g9-board-front": {
+   "object": "big whiteboard",
+   "source": "https://madisonliquidators.com/item/magnetic-whiteboard-with-aluminum-frame/64140",
+   "license": "unstated, reference use only"
+  },
+  "g13-ply-corner": {
+   "object": "ply",
+   "source": "https://mbspbs.com/p/34-in-x-4-ft-x-8-ft-cdx-plywood/34CDX",
+   "license": "unstated, reference use only"
+  },
+  "g32-pod-side": {
+   "object": "podium",
+   "source": "https://commons.wikimedia.org/wiki/File:PotterParkMemorialDayCeremony2019LecternAndCeremonialBell.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-bench-foot": {
+   "object": "weight bench",
+   "source": "https://www.roguefitness.com/rogue-flat-utility-bench-2-0",
+   "license": "unstated, reference use only"
+  },
+  "g4-slatbolt": {
+   "object": "park bench",
+   "source": "https://www.istockphoto.com/photo/old-weathered-wooden-bench-slats-fixed-with-eroded-carriage-bolts-vignette-background-gm1494050921-517526077",
+   "license": "unstated, reference use only"
+  }
+ }
+}

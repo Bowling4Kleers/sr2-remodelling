@@ -1,0 +1,526 @@
+{
+ "object": "Snack bar counters: dark wood front, stone look steel top and a glass food case",
+ "slug": "burger-counter",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   6938,
+   928,
+   4927
+  ],
+  "features": [
+   "two long straight counters, one behind the other",
+   "dark red-brown wood fronts with upright grain",
+   "pale grey top 60 thick that hangs over",
+   "in the front counter a sunken place with a low glass box",
+   "no sinks or taps",
+   "game colors, 0 to 255 on screen: G01_counterwo_wo: tint.py 94,55,27 | G01_counterwo_wo: tint.py 62,30,12 (seen on the faces with its layers 79,43,20) | G01_mirror4_gl: seen on the faces 159,158,159 (bb-flatreflect1_s, tint.py leaves this tint out) | refGenericInside: glass, bb-glass1_s"
+  ],
+  "places": [
+   "sr2_intmumisscimus, 3 object(s), world x, height, z in metres: object 1283 -736.7, 43.0, -1539.7; object 1260 -735.0, 43.0, -1535.6; object 1267 -735.0, 43.0, -1535.6. M1283 rear counter, M1267 front counter, M1260 its glass"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "built-in snack bar counter: plywood boxes with wood laminate, stainless steel top and heated glass case",
+  "why": "top reflects in the original as metal; glass guard over food is what the read page calls sneeze guard",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sneeze_guard - glass or acrylic screen over food (read)",
+   "https://en.wikipedia.org/wiki/Plywood (read)",
+   "photos g37-fc-counter, g37-cf-line, g37-sg-guard (seen)",
+   "original textures G01_counterwo_wo, G01_mirror4_gl (seen)"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://en.wikipedia.org/wiki/Sneeze_guard (read)",
+   "note": "laminate snack bars ordinary before 2008"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Rear counter (5789 x 893 x 588)",
+   "mm": [
+    5789,
+    893,
+    588
+   ],
+   "from": "original object 1283"
+  },
+  {
+   "what": "Glass box (1514 x 442 x 713)",
+   "mm": [
+    1514,
+    442,
+    713
+   ],
+   "from": "original object 1260"
+  },
+  {
+   "what": "Top overhang",
+   "mm": 40,
+   "from": "original picture, estimated"
+  },
+  {
+   "what": "Top thickness",
+   "mm": 60,
+   "from": "original picture, estimated"
+  },
+  {
+   "what": "Glass thickness",
+   "mm": 6,
+   "from": "estimated"
+  },
+  {
+   "what": "Kick space (100 x 60)",
+   "mm": [
+    100,
+    60
+   ],
+   "from": "estimated"
+  }
+ ],
+ "views": {
+  "front": [
+   "g37-fc-counter",
+   "g37-cf-line"
+  ],
+  "back": {
+   "none": "No free photo from the staff side was found",
+   "tried": [
+    "Wikipedia article images Fast-food restaurant",
+    "Wikipedia article images Countertop",
+    "Wikipedia article images Cafeteria"
+   ],
+   "instead": "staff side gets open shelves, doors, bin flap and outlet strip"
+  },
+  "side": [
+   "g37-cf-line"
+  ],
+  "top": [
+   "g37-gt-stone"
+  ],
+  "underside": {
+   "none": "Counters stand on the floor in the searches listed here",
+   "tried": [
+    "Wikipedia article images Countertop"
+   ],
+   "instead": "dark kick space with grease and crumbs"
+  }
+ },
+ "parts": [
+  {
+   "id": "fronts",
+   "shape": "Laminate panels 1200 wide with 3 joints, edge strips and a black kick plate",
+   "size_mm": [
+    5789,
+    790,
+    20
+   ],
+   "joins": "screwed to plywood boxes",
+   "photos": [
+    "g37-fc-counter",
+    "g37-cf-line"
+   ],
+   "material": "Dark counter wood",
+   "details": [
+    "panel joints",
+    "shoe scuffs at the foot",
+    "chipped laminate edge",
+    "sticky runs"
+   ]
+  },
+  {
+   "id": "steel-top",
+   "shape": "Bent stainless top with 12 rounded front edge, welded seam and 80 back lip",
+   "size_mm": [
+    5789,
+    60,
+    640
+   ],
+   "joins": "glued on board",
+   "photos": [
+    "g37-cf-line"
+   ],
+   "material": "Brushed counter steel",
+   "details": [
+    "brush lines",
+    "knife scratches",
+    "seam",
+    "water spots"
+   ]
+  },
+  {
+   "id": "glass-case",
+   "shape": "Four glass panes with slim corner posts, sliding rear doors, top shelf and a warm lamp bar",
+   "size_mm": [
+    1514,
+    442,
+    713
+   ],
+   "joins": "set in a steel frame",
+   "photos": [
+    "g37-sg-guard",
+    "g37-cf-line"
+   ],
+   "material": "Green edged case glass",
+   "details": [
+    "green glass edge",
+    "finger marks",
+    "sticker",
+    "crumbs"
+   ]
+  },
+  {
+   "id": "food-pan",
+   "shape": "Sunken steel tray with three pans, paper sheet and tongs, three pans 325 by 265, rims overlap, a tray slide in front",
+   "size_mm": [
+    1450,
+    120,
+    600
+   ],
+   "joins": "drops in the cut-out",
+   "photos": [
+    "g37-cf-line"
+   ],
+   "material": "Brushed counter steel",
+   "details": [
+    "pans",
+    "grease",
+    "tongs"
+   ]
+  },
+  {
+   "id": "staff-side",
+   "shape": "Open shelves with cup sleeves, two doors, waste flap, outlet strip",
+   "size_mm": [
+    5789,
+    790,
+    500
+   ],
+   "joins": "boxes screwed together under the top",
+   "photos": [
+    "g37-cf-line"
+   ],
+   "material": "White cabinet board",
+   "details": [
+    "boxes",
+    "cables of register and machines run to the strip"
+   ]
+  },
+  {
+   "id": "ends",
+   "shape": "End panels and lift-up flap where staff go in 600 wide with a rounded front corner, flap rests on a felt stop",
+   "size_mm": [
+    600,
+    890,
+    20
+   ],
+   "joins": "piano hinge",
+   "photos": [
+    "g37-fc-counter"
+   ],
+   "material": "Dark counter wood",
+   "details": [
+    "hinge",
+    "rub mark",
+    "stop"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [
+  {
+   "part": "ends",
+   "travel": "flap lifts 90 degrees",
+   "gap_mm": 4
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "glass-case",
+   "color": "warm lamp bar 2700 K look, steady; off when the bar is shut (default off, the original glass has no light)",
+   "where": "under the top shelf"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "staff-side",
+   "standard": "NEMA 5-15 double outlets on a strip, blades 12 deep",
+   "depth_mm": 12
+  }
+ ],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Dark counter wood",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    88,
+    49,
+    23
+   ],
+   "roughness": [
+    0.28,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "rubbed varnish",
+     "where": "edges and hand places",
+     "how": "paler dull wood 5 to 20 wide"
+    },
+    {
+     "what": "rings and spots",
+     "where": "level faces",
+     "how": "white water rings 60 to 80 across"
+    },
+    {
+     "what": "dents",
+     "where": "corners",
+     "how": "small pressed marks with a dark line"
+    }
+   ],
+   "uv": "grain runs with the length of each piece, 1024 px per m, end grain on cut ends"
+  },
+  {
+   "name": "Brushed counter steel",
+   "scan": [
+    "Metal049B",
+    "Metal048C",
+    "Scratches002",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    159,
+    158,
+    159
+   ],
+   "roughness": [
+    0.22,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "dull film",
+     "where": "whole surface, less on ridges",
+     "how": "fine grey oxide with soft clouds"
+    },
+    {
+     "what": "fine scratches",
+     "where": "length direction and round fasteners",
+     "how": "hair lines 10 to 80 long"
+    },
+    {
+     "what": "finger marks",
+     "where": "within reach of visitors",
+     "how": "dark prints with dull edges"
+    },
+    {
+     "what": "dust",
+     "where": "upward faces",
+     "how": "grey film with a clean line at each joint"
+    }
+   ],
+   "uv": "brush direction runs with the length of the part, 1024 px per m; second UV set for dust and heat stains"
+  },
+  {
+   "name": "Green edged case glass",
+   "scan": [
+    "Fingerprints002",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    82,
+    101,
+    105
+   ],
+   "roughness": [
+    0.04,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "900 to 1600 above the floor, handles",
+     "how": "greasy clouds and prints"
+    },
+    {
+     "what": "dried run marks",
+     "where": "below the upper frame",
+     "how": "thin pale lines from cleaning"
+    },
+    {
+     "what": "edge dust",
+     "where": "lower corners",
+     "how": "grey wedge 5 to 20 wide"
+    }
+   ],
+   "uv": "one sheet per pane, 1024 px per m, dust thicker at the lower edge"
+  },
+  {
+   "name": "White cabinet board",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal010",
+    "SurfaceImperfections003",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    180,
+    178,
+    170
+   ],
+   "roughness": [
+    0.34,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "dust film",
+     "where": "all upward faces, thickest where no cloth reaches",
+     "how": "soft grey layer with a few wipe lanes"
+    },
+    {
+     "what": "chips",
+     "where": "edges of panels, screw heads, steps and handles",
+     "how": "bare metal spots 1 to 6 with a darker rim"
+    },
+    {
+     "what": "oily fingers",
+     "where": "hatches, handles and edges within reach",
+     "how": "darker smooth prints"
+    },
+    {
+     "what": "faded side",
+     "where": "the side that faces the big windows",
+     "how": "slightly paler and duller color"
+    }
+   ],
+   "uv": "one trim sheet with panels, rivet rows and seams at 512 px per m on large skins and 1024 px per m on parts at eye level; second UV set for dust and streaks"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark counter wood",
+   "Brushed counter steel",
+   "Green edged case glass"
+  ],
+  "labels and print": [
+   "glass-case"
+  ],
+  "seams and panel gaps": [
+   "fronts",
+   "steel-top"
+  ],
+  "vents and grilles": [
+   "food-pan"
+  ],
+  "hinges and latches": [
+   "ends",
+   "staff-side"
+  ],
+  "feet and casters": [
+   "fronts"
+  ],
+  "cables and strain relief": [
+   "staff-side"
+  ],
+  "welds": {
+   "absent": "no weld is visible on it"
+  },
+  "screens and lights": [
+   "glass-case"
+  ],
+  "back": [
+   "staff-side"
+  ],
+  "underside": [
+   "fronts"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2600,
+   "keeps": "edge radius, glass case, pans, staff shelves"
+  },
+  {
+   "triangles": 1000,
+   "keeps": "pans simple, shelves flat"
+  },
+  {
+   "triangles": 200,
+   "keeps": "boxes and glass"
+  },
+  {
+   "triangles": 30,
+   "keeps": "two boxes, same outline and color as the near level"
+  }
+ ],
+ "steps": [
+  "Trace both counters, cut-out and glass.",
+  "Build boxes, kick space, panels and tops.",
+  "Build the glass case with posts, doors and lamp.",
+  "Set pans, tongs and paper, then compare it with the original picture.",
+  "Fit the staff side with shelves, doors and outlets.",
+  "Paint scuffs, grease, scratches and stains by use."
+ ],
+ "proof": [
+  "Counter lines follow the original.",
+  "Machines of the bar stand on the top without gaps.",
+  "Glass edge green, panes thin.",
+  "Panel joints every 1200.",
+  "Staff side is not empty."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Top material",
+   "chosen": "stainless steel",
+   "why": "the original material reflects like metal"
+  },
+  {
+   "question": "Food in the case",
+   "chosen": "empty with crumbs",
+   "why": "the original glass box is empty"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g37-fc-counter": {
+   "object": "food court",
+   "source": "https://commons.wikimedia.org/wiki/File:Food_court_edo_japan_la_belle_province_basha.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-cf-line": {
+   "object": "burger counter goods",
+   "source": "https://commons.wikimedia.org/wiki/File:HHU_Mensa.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g37-gt-stone": {
+   "object": "burger counter goods",
+   "source": "https://commons.wikimedia.org/wiki/File:Kitchen_stone_countertops.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-sg-guard": {
+   "object": "burger counter goods",
+   "source": "https://commons.wikimedia.org/wiki/File:Acrylic_Sneeze_Guard_for_Desk.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

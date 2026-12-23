@@ -1,0 +1,425 @@
+{
+ "object": "Fallen tube guard rail lying on its side",
+ "slug": "steel-tube-bike-rail",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1022,
+   130,
+   6178
+  ],
+  "features": [
+   "flat lying frame 6178 long and 1022 wide",
+   "thick tube about 100 with both ends bent 90 degrees radius 200",
+   "thin second bar 700 beside it",
+   "six thin cross bars, not evenly spaced",
+   "grey brown steel 93,93,88"
+  ],
+  "places": [
+   "Parking corner, on the floor beside the marked lines. 1 in sr2_ug_chunk069_cv (object at x, height, z in metres): 3069 at -1130.3, -37.8, 747.9"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Low pipe barrier rail with bent ends, broken loose and laid down (listed as park fence in the game)",
+  "why": "the photos of welded pipe rails show the same bent end corners, thinner lower bar and weld marks",
+  "sources": [
+   "g11-pf-hoop: galvanized tubular hoop barrier, top rail bends into both legs, one mid rail coped onto the legs - https://cityscapedirect.com/collections/railings-for-transport",
+   "g11-pf-pipe: welded galvanized pipe rail with bent corners, posts sunk in a concrete edge - https://www.alleghenyfence.com/railings-columns-ind.php",
+   "g11-pf-pipe2: welded galvanized pipe rail, mid rail coped onto the posts, plain on both sides - https://www.alleghenyfence.com/railings-columns-res.php",
+   "g45-br-wave: blue tube rack with rings hung on a level bar, foot plates - https://commons.wikimedia.org/wiki/File:Bicycle_stand.JPG",
+   "g11-pf-armco: guard rail from above, closed post tops, bars welded into the lower rail, dirt at the foot - https://www.armcodirect.co.uk/pedestrian-guardrails/pedestrian-guardrail-standard-detail/",
+   "g45-br-apo: small white rack with wheel hoops between two rails - https://commons.wikimedia.org/wiki/File:Gr%C3%BCne_Apotheke_Fahrradst%C3%A4nder_KA_2012.JPG",
+   "g11-pf-under: rusty rail corner from below, rust starts at the weld of each bar - https://www.alamy.com/rust-of-metals-on-iron-railing-or-handrail-corrosion-of-metal-rust-and-corrosion-in-the-weld-corrosive-rust-on-old-iron-grunge-rust-texture-image619595544.html"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic welded pipe rail; no product page was matched",
+   "note": "bent tube with welded cross bars; the form has stayed the same for decades because it is joined by hand from ordinary stock material"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Whole frame (1022 x 130 x 6178)",
+   "mm": [
+    1022,
+    130,
+    6178
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Main tube",
+   "mm": 101.6,
+   "from": "read from the original picture"
+  },
+  {
+   "what": "Bend radius",
+   "mm": 200,
+   "from": "read from the original picture"
+  },
+  {
+   "what": "Second bar",
+   "mm": 26.9,
+   "from": "read from the original picture"
+  },
+  {
+   "what": "Cross bars",
+   "mm": 21.3,
+   "from": "read from the original picture"
+  },
+  {
+   "what": "Second bar from main tube",
+   "mm": 700,
+   "from": "read from the original picture"
+  },
+  {
+   "what": "Tube wall",
+   "mm": 4,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g11-pf-hoop",
+   "g11-pf-pipe"
+  ],
+  "back": [
+   "g11-pf-pipe2"
+  ],
+  "side": [
+   "g45-br-wave",
+   "g11-pf-hoop"
+  ],
+  "top": [
+   "g11-pf-armco",
+   "g45-br-apo"
+  ],
+  "underside": [
+   "g11-pf-under"
+  ]
+ },
+ "parts": [
+  {
+   "id": "main-tube",
+   "shape": "Round tube 101.6 with two smooth bends, inner side of each bend slightly flattened",
+   "size_mm": [
+    1022,
+    102,
+    6178
+   ],
+   "joins": "one piece, legs cut off rough at the ends",
+   "photos": [
+    "g11-pf-hoop",
+    "g11-pf-rusthoop"
+   ],
+   "material": "Worn painted steel tube",
+   "details": [
+    "paint curled at the bends"
+   ]
+  },
+  {
+   "id": "second-bar",
+   "shape": "Thin straight round bar parallel to the main tube, bowed 25 in the middle",
+   "size_mm": [
+    27,
+    27,
+    5970
+   ],
+   "joins": "welded to both legs",
+   "photos": [
+    "g11-pf-pipe2"
+   ],
+   "material": "Worn painted steel tube",
+   "details": [
+    "kink beside one cross bar"
+   ]
+  },
+  {
+   "id": "cross-bars",
+   "shape": "Six round bars 21 thick at uneven distances as in the original",
+   "size_mm": [
+    700,
+    21,
+    21
+   ],
+   "joins": "coped and welded to both long tubes",
+   "photos": [
+    "g11-pf-under",
+    "g11-pf-tee"
+   ],
+   "material": "Worn painted steel tube",
+   "details": [
+    "one weld broken, bar lifted 15"
+   ]
+  },
+  {
+   "id": "welds",
+   "shape": "Low fillet beads with ripples and a rust edge round every joint",
+   "size_mm": [
+    30,
+    5,
+    30
+   ],
+   "joins": "between the tubes",
+   "photos": [
+    "g11-pf-under",
+    "g11-pf-weldhole"
+   ],
+   "material": "Rusty steel",
+   "details": [
+    "rust fans on the tube below"
+   ]
+  },
+  {
+   "id": "cut-ends",
+   "shape": "Torch cut leg ends with rough lip, dark hollow inside and lumps of old concrete",
+   "size_mm": [
+    110,
+    60,
+    110
+   ],
+   "joins": "end of the main tube legs",
+   "photos": [
+    "g11-pf-base",
+    "g11-pf-basecr"
+   ],
+   "material": "Rusty steel",
+   "details": [
+    "brown stain ring 60 wide"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Worn painted steel tube",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal012",
+    "Scratches003",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.365,
+    0.365,
+    0.345
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    },
+    {
+     "what": "floor rub",
+     "where": "lowest line of the tube",
+     "how": "bare bright steel with rust edge"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Rusty steel",
+   "scan": [
+    "Rust003",
+    "Rust004",
+    "PaintedMetal012",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.431,
+    0.282,
+    0.188
+   ],
+   "roughness": [
+    0.65,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "scale",
+     "where": "whole face",
+     "how": "dark brown plates with lifted orange edges 5 to 30"
+    },
+    {
+     "what": "runs",
+     "where": "below bolts, laps and holes",
+     "how": "orange streaks 50 to 300 long"
+    },
+    {
+     "what": "rubbed metal",
+     "where": "edges and hand places",
+     "how": "dark smooth grey-brown steel"
+    }
+   ],
+   "uv": "1024 px per m on a 2 by 2 m sheet, every piece starts elsewhere; second UV set for runs"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Worn painted steel tube",
+   "Rusty steel"
+  ],
+  "labels and print": {
+   "absent": "no words or labels on the original"
+  },
+  "seams and panel gaps": {
+   "absent": "one welded frame"
+  },
+  "vents and grilles": {
+   "absent": "no openings for air"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": [
+   "cut-ends"
+  ],
+  "cables and strain relief": {
+   "absent": "no electricity in it"
+  },
+  "welds": [
+   "welds"
+  ],
+  "screens and lights": {
+   "absent": "gives no light"
+  },
+  "back": [
+   "second-bar"
+  ],
+  "underside": [
+   "main-tube"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1500,
+   "keeps": "round tubes 16 sides, welds"
+  },
+  {
+   "triangles": 600,
+   "keeps": "10 sides, same outline"
+  },
+  {
+   "triangles": 200,
+   "keeps": "6 sides, same outline"
+  },
+  {
+   "triangles": 60,
+   "keeps": "flat strips"
+  }
+ ],
+ "steps": [
+  "Bend the main tube along the measured path.",
+  "Add second bar and the six cross bars at the original places.",
+  "Model weld beads, one broken joint and the torch cut ends.",
+  "Bevel every outer edge that a player can see from 1 m, unwrap by material and bake the fine shapes into the lower detail levels.",
+  "Paint the wear listed with each material from its cause: ceiling drips, hands, feet and damp ground; no even noise.",
+  "Lay it flat at its original place; it must touch the floor at three points and show a gap elsewhere."
+ ],
+ "proof": [
+  "Top view beside the original: cross bar places.",
+  "Close-up of a weld and a cut end.",
+  "Close-up from 0.5 m at the joints and fasteners: every part touches or is held by the part named in the plan.",
+  "Back and underside pictures show finished faces without holes or missing sides.",
+  "Same camera and light as the original picture: outline, colour and proportions agree side by side."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Rail that stands or lies?",
+   "chosen": "it lies flat",
+   "why": "the mesh is 130 high and 6178 long at floor height; it is the fallen or stored rail"
+  },
+  {
+   "question": "Is it a bike rail?",
+   "chosen": "treated as a fallen barrier rail",
+   "why": "the game name says park fence; bike stands are only a likeness"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g11-pf-hoop": {
+   "object": "yard park fence",
+   "source": "https://cityscapedirect.com/collections/railings-for-transport",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-pipe": {
+   "object": "yard park fence",
+   "source": "https://www.alleghenyfence.com/railings-columns-ind.php",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-pipe2": {
+   "object": "yard park fence",
+   "source": "https://www.alleghenyfence.com/railings-columns-res.php",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-armco": {
+   "object": "yard park fence",
+   "source": "https://www.armcodirect.co.uk/pedestrian-guardrails/pedestrian-guardrail-standard-detail/",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-under": {
+   "object": "yard park fence",
+   "source": "https://www.alamy.com/rust-of-metals-on-iron-railing-or-handrail-corrosion-of-metal-rust-and-corrosion-in-the-weld-corrosive-rust-on-old-iron-grunge-rust-texture-image619595544.html",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-rusthoop": {
+   "object": "yard park fence",
+   "source": "https://www.freepik.com/premium-photo/close-up-rusty-railing_117669490.htm",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-tee": {
+   "object": "yard park fence",
+   "source": "https://www.dreamstime.com/rusty-steel-galvanised-fence-post-hand-rail-green-grass-background-image208105254",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-weldhole": {
+   "object": "yard park fence",
+   "source": "https://info.isescorp.com/blog/building-designs-and-maintainability-working-together-in-harmony",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-base": {
+   "object": "yard park fence",
+   "source": "https://info.isescorp.com/blog/building-designs-and-maintainability-working-together-in-harmony",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-basecr": {
+   "object": "yard park fence",
+   "source": "https://www.simplifiedbuilding.com/projects/attaching-railing-to-a-concrete-base-or-wall",
+   "license": "unstated, reference use only"
+  }
+ }
+}

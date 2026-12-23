@@ -1,0 +1,491 @@
+{
+ "object": "Loose steel power boxes lying open in the camp",
+ "slug": "tipped-power-boxes",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1247,
+   1107,
+   872
+  ],
+  "features": [
+   "grey steel cabinet about 870 by 830 by 480 with two doors, one swung open",
+   "dark empty inside with one small box on the floor",
+   "raised press frames, round locks, yellow lightning triangle and white label",
+   "rust spots and level streaks",
+   "lies on its back or leans",
+   "metal 120,123,124 and 148,150,151 with layers"
+  ],
+  "places": [
+   "Camp cave 2. 4 in sr2_ug_chunk069b_cv (object at x, height, z in metres): 580 at -1033.2, -52.5, 544.0; 587 at -1024.8, -49.2, 535.1; 1989 at -929.1, -48.7, 737.1; 1990 at -913.0, -47.0, 753.1"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Stripped two door electrical cabinet, dumped, hinges bent",
+  "why": "same folded steel cabinet family as the standing one, here empty; hinges, rear mounting ears and wire holes are taken from open cabinet photos",
+  "sources": [
+   "https://patents.google.com/patent/US3784727A/en - lockable enclosure for transformers, 1974 (title, dates and figures seen)",
+   "photo pages of library ids g39-cb-open and g34-fb-open"
+  ],
+  "period": {
+   "introduced": "1974",
+   "source": "https://patents.google.com/patent/US3784727A/en",
+   "note": "folded steel cabinets with key locks, patent published 1974"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Leaning box (863 x 1039 x 866)",
+   "mm": [
+    863,
+    1039,
+    866
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Lying box with open door (1247 x 1107 x 872)",
+   "mm": [
+    1247,
+    1107,
+    872
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Case depth",
+   "mm": 480,
+   "from": "read from the end picture"
+  },
+  {
+   "what": "Door (420 x 830)",
+   "mm": [
+    420,
+    830
+   ],
+   "from": "read from the front picture"
+  },
+  {
+   "what": "Sheet",
+   "mm": 2,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Door lip",
+   "mm": 18,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Inner small box (160 x 120 x 100)",
+   "mm": [
+    160,
+    120,
+    100
+   ],
+   "from": "read from the front picture"
+  },
+  {
+   "what": "Knock-out hole",
+   "mm": 50,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g39-cb-open",
+   "g34-fb-closed"
+  ],
+  "back": [
+   "g45-pc-box",
+   "g34-fb-inside"
+  ],
+  "side": [
+   "g34-fb-open",
+   "g9-rust-box"
+  ],
+  "top": [
+   "g10-pb-old"
+  ],
+  "underside": [
+   "g45-pc-box"
+  ]
+ },
+ "parts": [
+  {
+   "id": "case",
+   "shape": "Folded sheet box with raised frames, back wall with four mounting ears and three round cable holes",
+   "size_mm": [
+    870,
+    830,
+    480
+   ],
+   "joins": "lies on the camp floor, one corner sunk in",
+   "photos": [
+    "g45-pc-box",
+    "g34-fb-inside"
+   ],
+   "material": "Grey cabinet paint",
+   "details": [
+    "crushed lower corner",
+    "cut cable stubs"
+   ]
+  },
+  {
+   "id": "shut-door",
+   "shape": "Left door leaf with folded lips, bent so that its lower corner stands 15 off the case",
+   "size_mm": [
+    420,
+    830,
+    25
+   ],
+   "joins": "two pin hinges",
+   "photos": [
+    "g39-cb-open",
+    "g34-fb-closed"
+   ],
+   "material": "Grey cabinet paint",
+   "details": [
+    "scratches from a crowbar at the edge"
+   ]
+  },
+  {
+   "id": "open-door",
+   "shape": "Right door swung 120 degrees, inside with stiffener rib and torn wiring card",
+   "size_mm": [
+    420,
+    830,
+    25
+   ],
+   "joins": "lower hinge only, upper pin lost",
+   "photos": [
+    "g34-fb-open",
+    "g39-cb-open"
+   ],
+   "material": "Grey cabinet paint",
+   "details": [
+    "rust along the lower lip"
+   ]
+  },
+  {
+   "id": "locks",
+   "shape": "Round key locks 30 across at the door corners and one flat pull handle with a padlock eye",
+   "size_mm": [
+    30,
+    10,
+    30
+   ],
+   "joins": "cam behind the door",
+   "photos": [
+    "g9-rust-box",
+    "g34-fb-closed"
+   ],
+   "material": "Worn bare metal",
+   "details": [
+    "one hole empty"
+   ]
+  },
+  {
+   "id": "inner-parts",
+   "shape": "Bare mounting plate with rail stubs, four cut wires and one small junction box",
+   "size_mm": [
+    700,
+    650,
+    40
+   ],
+   "joins": "four stand-off bolts on the back wall",
+   "photos": [
+    "g34-fb-inside",
+    "g10-pb-inside"
+   ],
+   "material": "Worn bare metal",
+   "details": [
+    "pale marks where devices sat"
+   ]
+  },
+  {
+   "id": "labels",
+   "shape": "Yellow lightning triangle and white label with worn grey lines",
+   "size_mm": [
+    210,
+    280,
+    1
+   ],
+   "joins": "stuck on the left door and one side",
+   "photos": [
+    "g9-rust-box"
+   ],
+   "material": "Printed warning label",
+   "details": [
+    "half scraped off"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [
+  {
+   "part": "open-door",
+   "travel": "hangs open at 120 degrees, fixed pose",
+   "gap_mm": 6
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "warning",
+   "text": "lightning bolt in a triangle, no words",
+   "symbol": "high voltage triangle",
+   "source": "original texture B45_Elec1_me",
+   "size_mm": [
+    210,
+    190
+   ],
+   "place": "left door",
+   "sits": "printed flat, half scraped",
+   "brand": "unbranded",
+   "brand_file": "",
+   "brand_texture": "B45_Elec1_me"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Grey cabinet paint",
+   "scan": [
+    "PaintedMetal010",
+    "PaintedMetal012",
+    "Scratches003",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.471,
+    0.482,
+    0.486
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners and handled edges",
+     "how": "bare grey steel shows 1 to 4 wide"
+    },
+    {
+     "what": "chips",
+     "where": "corners and round screws",
+     "how": "bare spots 2 to 12, some with a brown rust rim"
+    },
+    {
+     "what": "grime",
+     "where": "inner corners and below level edges",
+     "how": "soft brown-grey streaks"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film with wiped patches"
+    },
+    {
+     "what": "scrape marks",
+     "where": "all corners",
+     "how": "bare steel with fresh rust"
+    }
+   ],
+   "uv": "unique unwrap at 1024 px per m; edge wear from a curvature mask, second UV set for grime"
+  },
+  {
+   "name": "Worn bare metal",
+   "scan": [
+    "Metal049B",
+    "Metal030",
+    "Rust003",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.549,
+    0.557,
+    0.557
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "white rust",
+     "where": "level faces and laps",
+     "how": "chalky pale spots 5 to 40"
+    },
+    {
+     "what": "red rust",
+     "where": "cut edges, welds and bolt holes",
+     "how": "orange-brown rim with a run below"
+    },
+    {
+     "what": "mineral drip film",
+     "where": "below ceiling drips, upper faces and one flank",
+     "how": "pale grey-tan crust in thin runs and dots, dull against the paint"
+    }
+   ],
+   "uv": "trim sheet 1024 px per m along each length, own offset per piece; second UV set for rust and drips"
+  },
+  {
+   "name": "Printed warning label",
+   "scan": [
+    "Paper001",
+    "Plastic004",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.871,
+    0.667,
+    0.157
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "fade",
+     "where": "whole",
+     "how": "paler yellow"
+    },
+    {
+     "what": "scrape",
+     "where": "lower half",
+     "how": "grey steel shows"
+    },
+    {
+     "what": "peel",
+     "where": "one corner",
+     "how": "curled dark edge"
+    }
+   ],
+   "uv": "atlas 512 shared with the standing cabinet"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey cabinet paint",
+   "Worn bare metal"
+  ],
+  "labels and print": [
+   "labels"
+  ],
+  "seams and panel gaps": [
+   "case"
+  ],
+  "vents and grilles": {
+   "absent": "closed case, only cable holes in the back"
+  },
+  "hinges and latches": [
+   "open-door",
+   "shut-door"
+  ],
+  "feet and casters": {
+   "absent": "lies loose on the ground"
+  },
+  "cables and strain relief": [
+   "inner-parts"
+  ],
+  "welds": [
+   "case"
+  ],
+  "screens and lights": {
+   "absent": "gives no light"
+  },
+  "back": [
+   "case"
+  ],
+  "underside": [
+   "case"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2200,
+   "keeps": "inner plate, wires, hinges"
+  },
+  {
+   "triangles": 750,
+   "keeps": "open door, frames in the normal map"
+  },
+  {
+   "triangles": 220,
+   "keeps": "box with dark inside and open door"
+  },
+  {
+   "triangles": 48,
+   "keeps": "box with one leaf"
+  }
+ ],
+ "steps": [
+  "Fold the case with back ears and cable holes.",
+  "Make both doors with lips; bend one and swing the other to 120 degrees.",
+  "Add inner plate, stubs and cut wires.",
+  "Lay the two poses as in the original so that a corner touches the ground.",
+  "Bevel every outer edge that a player can see from 1 m, unwrap by material and bake the fine shapes into the lower detail levels.",
+  "Paint the wear listed with each material from its cause: ceiling drips, hands, feet and damp ground; no even noise.",
+  "Place all copies from the original positions and give each its own turn of wear and drips."
+ ],
+ "proof": [
+  "Both poses beside the original.",
+  "Look into the open door.",
+  "Back side with ears and holes.",
+  "Close-up from 0.5 m at the joints and fasteners: every part touches or is held by the part named in the plan.",
+  "Back and underside pictures show finished faces without holes or missing sides.",
+  "Same camera and light as the original picture: outline, colour and proportions agree side by side."
+ ],
+ "reuse": [],
+ "decisions": [],
+ "open": [],
+ "photo_sources": {
+  "g39-cb-open": {
+   "object": "dial cabinet with condenser",
+   "source": "https://genemco.com/products/electrical-cabinet-aceu897",
+   "license": "unstated, reference use only"
+  },
+  "g34-fb-closed": {
+   "object": "wall fuse box",
+   "source": "https://collectorsweekly.com/stories/300630-square-d-electric-fuse-box-complete",
+   "license": "unstated, reference use only"
+  },
+  "g34-fb-inside": {
+   "object": "wall fuse box",
+   "source": "https://collectorsweekly.com/stories/300630-square-d-electric-fuse-box-complete",
+   "license": "unstated, reference use only"
+  },
+  "g34-fb-open": {
+   "object": "wall fuse box",
+   "source": "https://collectorsweekly.com/stories/300630-square-d-electric-fuse-box-complete",
+   "license": "unstated, reference use only"
+  },
+  "g9-rust-box": {
+   "object": "main power door",
+   "source": "https://www.ecmweb.com/violations/illustrated-catastrophes-rusty-box-and-exposed-live-parts",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-old": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:EU-EE-TLN-PT-Telliskivi-old_Soviet_fuse_box.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-inside": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Antarctica_electrical_panel,_wired.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

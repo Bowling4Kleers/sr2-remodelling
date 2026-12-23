@@ -1,0 +1,548 @@
+{
+ "object": "Ward log",
+ "slug": "ward-log",
+ "file": "WardB_QC/game/LOD0/NotepadA05.glb",
+ "simple": true,
+ "original": {
+  "size_mm": [
+   250,
+   375,
+   14
+  ],
+  "features": [
+   "Portrait writing pad, white sheets with pale blue rules and a red margin line.",
+   "Dark green band along the top with small unreadable pale print.",
+   "Thick block, brown board at the back.",
+   "Lies flat, no clip and no pen."
+  ],
+  "places": [
+   "On the ward desk, one piece."
+  ]
+ },
+ "current": {
+  "faults": [
+   "Header carries an invented place name.",
+   "Entries are repeated scribbles.",
+   "Block has no separate sheets and no curl."
+  ],
+  "keep": "Size, green band, white ruled paper and brown board."
+ },
+ "counterpart": {
+  "variant": "Perforated ruled legal pad with 50 sheets and chipboard back, used with a prison sick call log form",
+  "why": "The original is plainly a legal pad with a bound green top band. The form columns come from a published prison sick call log, so the content fits an infirmary.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Bloc_de_nots.jpg",
+   "https://web.archive.org/web/20031212233946/http://www.doc.state.ok.us:80/Offtech/140117b.pdf"
+  ],
+  "period": {
+   "introduced": "by 2003",
+   "source": "Oklahoma DOC form 140117B, revision 11/03, PDF of 18 November 2003: https://web.archive.org/web/20031212233946/http://www.doc.state.ok.us:80/Offtech/140117b.pdf",
+   "note": "Dates the log columns. The perforated legal pad itself is a plain form without a year."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Pad",
+   "mm": [
+    250,
+    375,
+    14
+   ],
+   "from": "mesh 127 measured"
+  },
+  {
+   "what": "Green band height",
+   "mm": 23,
+   "from": "original texture: 5.5 percent of the length at the front"
+  },
+  {
+   "what": "Paper block",
+   "mm": 12.6,
+   "from": "pad less the board"
+  },
+  {
+   "what": "Board",
+   "mm": 1.4,
+   "from": "chipboard, estimate"
+  },
+  {
+   "what": "Rule spacing",
+   "mm": 8.7,
+   "from": "wide ruling 11/32 in"
+  },
+  {
+   "what": "Margin line from the left",
+   "mm": 32,
+   "from": "1 1/4 in legal rule"
+  },
+  {
+   "what": "First rule below the band",
+   "mm": 30,
+   "from": "photo proportion"
+  },
+  {
+   "what": "Perforation below the band",
+   "mm": 4,
+   "from": "photo proportion"
+  }
+ ],
+ "views": {
+  "front": [
+   "g3-pad-worn",
+   "g3-sicklog"
+  ],
+  "side": [
+   "ward-log0"
+  ],
+  "top": [
+   "g3-pad-worn"
+  ],
+  "back": [
+   "ward-log1"
+  ],
+  "underside": [
+   "ward-log1"
+  ]
+ },
+ "parts": [
+  {
+   "id": "page-block",
+   "shape": "Forty remaining sheets as one block 250 x 374 x 11 mm; edges stepped by up to 1.2 mm, lower right corner fanned open 5 mm.",
+   "size_mm": [
+    250,
+    374,
+    11
+   ],
+   "joins": "Glued and stapled under the band",
+   "photos": [
+    "g3-pad-worn"
+   ],
+   "material": "Ruled paper",
+   "details": [
+    "Edge lines 0.28 mm apart in the normal map",
+    "Block shifted 2 mm to the right at the lower end"
+   ]
+  },
+  {
+   "id": "loose-sheets",
+   "shape": "Three top sheets as separate curved surfaces. The first lifts 14 mm at the lower right corner, the second 6 mm.",
+   "size_mm": [
+    250,
+    350,
+    14
+   ],
+   "joins": "Held at the perforation",
+   "photos": [
+    "g3-pad-worn"
+   ],
+   "material": "Ruled paper",
+   "details": [
+    "Old folded corner 28 mm at the upper left of the third sheet",
+    "Soft wave 2 mm over the width"
+   ]
+  },
+  {
+   "id": "stubs",
+   "shape": "Torn remains of about ten used sheets under the band, 1 to 4 mm high and ragged.",
+   "size_mm": [
+    250,
+    4,
+    1
+   ],
+   "joins": "Behind the perforation",
+   "photos": [
+    "g3-pad-worn"
+   ],
+   "material": "Ruled paper",
+   "details": [
+    "One wide scrap 45 x 11 mm at the right"
+   ]
+  },
+  {
+   "id": "band",
+   "shape": "Green paper binding wrapped over the top edge, 23 mm at the front and 23 mm at the back, 0.25 mm thick.",
+   "size_mm": [
+    250,
+    23,
+    14.5
+   ],
+   "joins": "Glued around block and board",
+   "photos": [
+    "g3-pad-worn"
+   ],
+   "material": "Green binding",
+   "details": [
+    "Two staples 60 mm from the sides",
+    "Corner worn to the board",
+    "Rubbed crease along the top"
+   ]
+  },
+  {
+   "id": "board",
+   "shape": "Chipboard back 250 x 375 x 1.4 mm with rounded, soft corners and a bend of 2 mm at the lower left.",
+   "size_mm": [
+    250,
+    375,
+    1.4
+   ],
+   "joins": "Under the block, held by the band",
+   "photos": [
+    "ward-log1",
+    "ward-log0"
+   ],
+   "material": "Brown board",
+   "details": [
+    "Layers open at one corner",
+    "Ring stain on the underside"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "staple",
+   "type": "flat wire staple 12 x 0.7 mm",
+   "head": "flat bridge",
+   "drive": "none",
+   "finish": "steel, slightly rusty",
+   "size_mm": [
+    12,
+    0.7,
+    8
+   ],
+   "count": 2,
+   "where": "in the band, 60 mm from each side",
+   "photos": [
+    "g3-pad-worn"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "band",
+   "source": "plain brand line in place of the unreadable print of the original",
+   "size_mm": [
+    80,
+    6
+   ],
+   "place": "right half of the band",
+   "sits": "pale green print",
+   "text": "ULTOR  MEDICAL FORMS",
+   "only_here": false
+  },
+  {
+   "id": "header",
+   "source": "title and first line of form DOC 140117B, revision 11/03, with the place filled in",
+   "size_mm": [
+    190,
+    16
+   ],
+   "place": "first ruled space, written by hand",
+   "sits": "on the first loose sheet, a separate part that is left off in other places",
+   "text": "SICK CALL LOG   Facility: STILWATER   Year: 2007",
+   "only_here": true
+  },
+  {
+   "id": "columns",
+   "source": "column heads of form DOC 140117B in its revision of 11/03, photo g3-log-form-2003",
+   "size_mm": [
+    214,
+    8
+   ],
+   "place": "second ruled line, drawn with a pen and ruler",
+   "sits": "on the first loose sheet, a separate part that is left off in other places",
+   "text": "Date of Request | Name | Disposition | Complaint | Priority | Appt. Date",
+   "only_here": true
+  },
+  {
+   "id": "entries",
+   "source": "made-up names set in the columns and priority classes I Emergency, II Urgent, III Routine of the form",
+   "size_mm": [
+    205,
+    130
+   ],
+   "place": "lines 3 to 17, one entry per 2 to 3 lines",
+   "sits": "on the first loose sheet, a separate part that is left off in other places",
+   "text": "3/12 MORRIS sore throat III 3/14; 3/12 REYES cut hand II 3/12; 3/13 DUNN refill III 3/15; 3/13 COLE back pain III 3/16; 3/14 HALE burn, kitchen I 3/14; 3/15 PRICE dental III 3/19",
+   "only_here": true
+  }
+ ],
+ "materials": [
+  {
+   "name": "Ruled paper",
+   "scan": [
+    "Paper003",
+    "Paper001",
+    "SurfaceImperfections006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    222,
+    220,
+    207
+   ],
+   "roughness": [
+    0.7,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "hand dirt",
+     "where": "lower right edge",
+     "how": "grey film"
+    },
+    {
+     "what": "coffee ring",
+     "where": "upper right of page 1",
+     "how": "thin 70 mm arc"
+    },
+    {
+     "what": "pressed writing",
+     "where": "whole page",
+     "how": "0.05 mm grooves in the normal map"
+    },
+    {
+     "what": "yellowing",
+     "where": "outer 10 mm",
+     "how": "5 percent"
+    }
+   ],
+   "uv": "2048 x 3072 px for the top sheet, 8 px per mm; the block edge has its own strip"
+  },
+  {
+   "name": "Green binding",
+   "scan": [
+    "Paper003",
+    "Scratches004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    35,
+    72,
+    46
+   ],
+   "roughness": [
+    0.55,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rubbed crease",
+     "where": "top edge",
+     "how": "pale paper core"
+    },
+    {
+     "what": "scratches",
+     "where": "right half",
+     "how": "thin pale lines"
+    },
+    {
+     "what": "dirt",
+     "where": "corners",
+     "how": "dark grey"
+    }
+   ],
+   "uv": "2048 x 256 px, 8 px per mm"
+  },
+  {
+   "name": "Brown board",
+   "scan": [
+    "Cardboard001",
+    "Cardboard003",
+    "SurfaceImperfections005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    112,
+    83,
+    57
+   ],
+   "roughness": [
+    0.75,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "soft corners",
+     "where": "all four",
+     "how": "pale fibers"
+    },
+    {
+     "what": "ring stain",
+     "where": "underside",
+     "how": "dark 85 mm ring"
+    },
+    {
+     "what": "scratches",
+     "where": "underside",
+     "how": "pale lines"
+    }
+   ],
+   "uv": "1024 x 1536 px, 4 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Ruled paper",
+   "Green binding",
+   "Brown board"
+  ],
+  "labels and print": [
+   "band",
+   "loose-sheets"
+  ],
+  "seams and panel gaps": [
+   "band",
+   "page-block"
+  ],
+  "vents and grilles": {
+   "absent": "paper pad without openings"
+  },
+  "hinges and latches": {
+   "absent": "sheets lift but nothing is hinged"
+  },
+  "feet and casters": {
+   "absent": "lies on its board"
+  },
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "paper, nothing welded"
+  },
+  "screens and lights": {
+   "absent": "no light"
+  },
+  "back": [
+   "board"
+  ],
+  "underside": [
+   "board"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1200,
+   "keeps": "stepped block, three curved sheets, torn remains, band, board"
+  },
+  {
+   "triangles": 420,
+   "keeps": "block, one curved sheet, band, board"
+  },
+  {
+   "triangles": 120,
+   "keeps": "block with band and board"
+  },
+  {
+   "triangles": 24,
+   "keeps": "two flat boxes"
+  }
+ ],
+ "steps": [
+  "Build board and block with the small shift and fan at the lower corner.",
+  "Add the three free sheets with different curl and the folded corner.",
+  "Add ragged stubs and wrap the green band with staples.",
+  "Draw rules at 8.7 mm and the red margin as vector lines in pale blue and red.",
+  "Write title, columns and entries with a pen-like brush in three hands; press them into the normal map.",
+  "Paint hand dirt, ring stain and worn band, then bake simpler versions."
+ ],
+ "proof": [
+  "Same view as NotepadA05_Original.png",
+  "Straight view of the page: columns and entries readable",
+  "Edge close-up with sheets and board",
+  "Lifted corner",
+  "Underside with ring stain"
+ ],
+ "decisions": [
+  {
+   "question": "Printed form or legal pad?",
+   "chosen": "Legal pad with hand-drawn log columns",
+   "why": "The original shows only plain rules and a margin line."
+  },
+  {
+   "question": "What does the band say?",
+   "chosen": "ULTOR MEDICAL FORMS",
+   "why": "The pale print of the original cannot be read; the brand rule applies."
+  },
+  {
+   "question": "Print the full prison form name?",
+   "chosen": "Only its title and column heads",
+   "why": "The rest names a real state agency that has no place in this world."
+  },
+  {
+   "question": "Which edition of the log form?",
+   "chosen": "Revision 11/03",
+   "why": "The edition linked before is revision 12/21. The one of 2003 was in use in 2007 and heads the first two columns Date of Request and Name."
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "reuse": [],
+ "open": [],
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "page block",
+   "original": "One block with even sides",
+   "real": "Single sheets that lie a little uneven and curl",
+   "photos": [
+    "g3-pad-worn"
+   ],
+   "build": "Stepped edges, fanned corner and three separate curved top sheets"
+  },
+  {
+   "feature": "band",
+   "original": "A flat green stripe in the picture",
+   "real": "A paper strip wrapped over the top edge",
+   "photos": [
+    "g3-pad-worn"
+   ],
+   "build": "Thin strip running over the edge to the rear, with torn page remains below it"
+  },
+  {
+   "feature": "rear board",
+   "original": "A plain dark face",
+   "real": "Brown chipboard with soft corners",
+   "photos": [
+    "ward-log1",
+    "ward-log0"
+   ],
+   "build": "Brown board 1.4 thick, standing out a little under the sheets"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has clear dark green bands and readable pen lines on cream paper",
+   "kept": "Clear green band and pen writing stay, on nearly white ruled paper"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary desk",
+   "the same note pad stands in ten parts of the game"
+  ]
+ },
+ "photo_sources": {
+  "g3-pad-worn": {
+   "object": "ward log",
+   "source": "https://commons.wikimedia.org/wiki/File:Bloc_de_nots.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-sicklog": {
+   "object": "ward log",
+   "source": "https://www.oklahoma.gov/content/dam/ok/en/doc/documents/policy/section-14/140117b.pdf#page=1",
+   "license": "unstated, reference use only"
+  },
+  "ward-log0": {
+   "object": "Hardboard clipboard",
+   "source": "https://www.daraz.lk/products/high-quality-clip-board-for-office-school-use-i165188435.html",
+   "license": "unstated, reference use only"
+  },
+  "ward-log1": {
+   "object": "Hardboard clipboard",
+   "source": "https://www.bazic.com/products/1805",
+   "license": "unstated, reference use only"
+  }
+ }
+}

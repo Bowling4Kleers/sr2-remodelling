@@ -1,0 +1,595 @@
+{
+ "object": "Three-blade steel ceiling fan with rod, canopy and motor",
+ "slug": "exhaust-fan",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   1776,
+   2006,
+   840
+  ],
+  "features": [
+   "three flat grey metal blades 202 wide with clipped outer corners",
+   "round hub 275 across that turns between two motor shells",
+   "white body above and below the hub on a thin rod",
+   "six-sided ceiling canopy 315 across"
+  ],
+  "places": [
+   "blades 788 794 827 829 831 833 in sr2_intsrmisprison, each inside a fixed body named PI_Intobj377 such as 787 at 1628.4, 39.4, -1064.0",
+   "blade set 628 and its eight copies belong to the wood-blade fan planned in 4-building/ceiling-fan"
+  ],
+  "frame": "x and y in the blade plane, z up; origin on the shaft at mid hub"
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, only the game meshes",
+   "canopy has six sides and the motor is two loose cones"
+  ],
+  "keep": [
+   "blade circle, clipped tips, rod length, gap between the shells"
+  ]
+ },
+ "counterpart": {
+  "variant": "US commercial three-blade steel ceiling fan, short 14 in rod, about 1980",
+  "why": "A plain white motor drum, thin rod and three pressed metal blades are the commercial type sold for halls and barns. The maker manual shows the same order: canopy, rod, yoke, motor, blade irons, blades.",
+  "sources": [
+   "https://www.marleymep.com/wp-content/uploads/5200-2398-007.pdf (parts, 56 in sweep, 1/4 in canopy gap)",
+   "https://commons.wikimedia.org/wiki/Category:Ceiling_fans_with_three_blades (photographed fans)"
+  ],
+  "year": "about 1980",
+  "period": {
+   "introduced": "by 1978",
+   "source": "https://patents.google.com/patent/US4073598/en (US patent 4073598, Ceiling fan, granted 1978-02-14)",
+   "note": "The patent of 1978 shows the short rod, canopy, motor shells and three wide steel blades of this commercial ceiling fan."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "blade circle",
+   "mm": 2220,
+   "from": "original mesh, radius 1110 at the tip corners; the maker type is 1422, original size leads"
+  },
+  {
+   "what": "blade",
+   "mm": [
+    850,
+    202,
+    1.6
+   ],
+   "from": "original mesh 202 wide; 16 gauge sheet"
+  },
+  {
+   "what": "hub ring",
+   "mm": [
+    275,
+    275,
+    40
+   ],
+   "from": "original mesh 788"
+  },
+  {
+   "what": "motor shells",
+   "mm": [
+    275,
+    275,
+    54
+   ],
+   "from": "original mesh 787, two shells 100 apart"
+  },
+  {
+   "what": "rod across",
+   "mm": 26.7,
+   "from": "3/4 in pipe; the original tapered bar is 20 to 40"
+  },
+  {
+   "what": "canopy",
+   "mm": [
+    315,
+    315,
+    115
+   ],
+   "from": "original mesh, made round"
+  },
+  {
+   "what": "total height below ceiling",
+   "mm": 796,
+   "from": "original mesh 787"
+  },
+  {
+   "what": "blade pitch degrees",
+   "mm": 10,
+   "from": "original tilt 22 to 35 over 202 width"
+  },
+  {
+   "what": "gap between shell and hub",
+   "mm": 6,
+   "from": "maker manual 1/4 in"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-cf-hall",
+   "g10-cf-rust"
+  ],
+  "back": [
+   "g10-cf-rust"
+  ],
+  "side": [
+   "g10-cf-hub",
+   "g10-cf-rust"
+  ],
+  "top": [
+   "g10-cf-dust"
+  ],
+  "underside": [
+   "g10-cf-three",
+   "g10-cf-black",
+   "g10-cf-old"
+  ]
+ },
+ "parts": [
+  {
+   "id": "canopy",
+   "shape": "Spun steel bowl 315 across and 115 high, open at the ceiling with a 4 roll at the rim, tapering in one curve to a collar 44 across.",
+   "size_mm": [
+    315,
+    315,
+    115
+   ],
+   "joins": "slides on the rod, held 5 below the ceiling by a set screw",
+   "photos": [
+    "g10-cf-hub",
+    "g10-cf-rust",
+    "g10-cf-dust"
+   ],
+   "material": "White fan enamel",
+   "details": [
+    "rim roll",
+    "set screw boss",
+    "gap shadow at the ceiling"
+   ]
+  },
+  {
+   "id": "hook-and-shackle",
+   "shape": "Steel J hook 12.7 thick and U shackle with rubber roller inside the canopy, seen only when looking up at the gap.",
+   "size_mm": [
+    70,
+    40,
+    110
+   ],
+   "joins": "hook screwed to the ceiling, clevis pin through the rod end",
+   "photos": [
+    "g10-cf-rust"
+   ],
+   "material": "Dull steel",
+   "details": [
+    "rubber roller 32 across",
+    "cotter pin loop",
+    "two wire nuts"
+   ]
+  },
+  {
+   "id": "rod",
+   "shape": "Pipe 26.7 across and 480 visible, straight, with a cable leaving at the top.",
+   "size_mm": [
+    27,
+    27,
+    560
+   ],
+   "joins": "pinned to shackle above and to the motor yoke below",
+   "photos": [
+    "g10-cf-hub",
+    "g10-cf-rust"
+   ],
+   "material": "White fan enamel",
+   "details": [
+    "lap seam at the back",
+    "cross pin 8 at the lower end",
+    "small paint runs"
+   ]
+  },
+  {
+   "id": "motor-shells",
+   "shape": "Two spun shells 275 across and 54 high, upper dome with a 90 collar around the rod, lower dish with a round cap 62 across. Outer edges roll in 8.",
+   "size_mm": [
+    275,
+    275,
+    154
+   ],
+   "joins": "fixed on the still shaft, 46 open between them for the hub",
+   "photos": [
+    "g10-cf-hub",
+    "g10-cf-three",
+    "g10-cf-black"
+   ],
+   "material": "White fan enamel",
+   "details": [
+    "four vent slots 40 by 5 in the upper shell",
+    "dust ring",
+    "lower cap with small bright screw"
+   ]
+  },
+  {
+   "id": "hub-ring",
+   "shape": "Turning motor ring 268 across and 40 high with three flat pads for the blade irons and twelve cooling ribs.",
+   "size_mm": [
+    275,
+    275,
+    40
+   ],
+   "joins": "turns on bearings, 6 clear of both shells",
+   "photos": [
+    "g10-cf-three",
+    "g10-cf-hub"
+   ],
+   "material": "Dull steel",
+   "details": [
+    "ribs dusty",
+    "pads with two screws each"
+   ]
+  },
+  {
+   "id": "blade-irons",
+   "shape": "Three pressed channels 171 long, 42 wide and 31 high, from radius 125 to 296, thin steel with folded sides.",
+   "size_mm": [
+    171,
+    42,
+    31
+   ],
+   "joins": "two screws into the hub pad, three into the blade",
+   "photos": [
+    "g10-cf-three",
+    "g10-cf-screws",
+    "g10-cf-black"
+   ],
+   "material": "Dull steel",
+   "details": [
+    "fold radius 4",
+    "oval slots",
+    "rust at the holes"
+   ],
+   "count": 3
+  },
+  {
+   "id": "blades",
+   "shape": "Three sheet blades 850 long, 202 wide, pressed long rib 14 wide and 4 high down the middle, both outer corners clipped 45 as in the original, edges folded over 3.",
+   "size_mm": [
+    850,
+    202,
+    8
+   ],
+   "joins": "bolted under the irons at 10 degree pitch",
+   "photos": [
+    "g10-cf-black",
+    "g10-cf-hub",
+    "g10-cf-dust",
+    "g10-cf-rust"
+   ],
+   "material": "Grey blade paint",
+   "details": [
+    "one blade bent down 6 at the tip",
+    "edge fold line",
+    "dust roll on the leading edge"
+   ],
+   "count": 3
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "blade-screws",
+   "type": "pan head machine screw No. 10 with lock washer",
+   "head": "9 across, 3 high",
+   "drive": "Phillips",
+   "finish": "zinc",
+   "size_mm": [
+    9,
+    9,
+    3
+   ],
+   "count": 9,
+   "where": "three per blade in a triangle through blade and iron",
+   "photos": [
+    "g10-cf-screws",
+    "g10-cf-three"
+   ]
+  },
+  {
+   "id": "iron-screws",
+   "type": "hex bolt 1/4 in",
+   "head": "11 across flats",
+   "drive": "hex",
+   "finish": "zinc, brown edges",
+   "size_mm": [
+    11,
+    13,
+    5
+   ],
+   "count": 6,
+   "where": "two per iron on the hub pads",
+   "photos": [
+    "g10-cf-screws"
+   ]
+  },
+  {
+   "id": "canopy-set-screw",
+   "type": "set screw No. 8",
+   "head": "6 across",
+   "drive": "slot",
+   "finish": "zinc",
+   "size_mm": [
+    6,
+    6,
+    4
+   ],
+   "count": 1,
+   "where": "canopy collar",
+   "photos": [
+    "g10-cf-hub"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "hub-ring with blade-irons and blades",
+   "travel": "turns without end round z, 75 turns a minute, clockwise from below, with a 1 mm wobble at the hub",
+   "gap_mm": "6 to each motor shell; 560 from blade to ceiling"
+  }
+ ],
+ "materials": [
+  {
+   "name": "White fan enamel",
+   "scan": [
+    "PaintedMetal014",
+    "SurfaceImperfections014",
+    "Rust004"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.68,
+    0.67,
+    0.62
+   ],
+   "roughness": [
+    0.32,
+    0.58
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper domes",
+     "how": "grey-brown soft layer"
+    },
+    {
+     "what": "rust freckles",
+     "where": "rim roll and collar",
+     "how": "orange dots with faint runs"
+    },
+    {
+     "what": "yellowed coat",
+     "where": "lower dish",
+     "how": "slight warm tint"
+    },
+    {
+     "what": "finger smears",
+     "where": "lower cap",
+     "how": "dull patches"
+    }
+   ],
+   "uv": "2 px per mm, domes unwrapped as rings",
+   "scan_use": "PaintedMetal014 only for fine grain"
+  },
+  {
+   "name": "Grey blade paint",
+   "scan": [
+    "PaintedMetal014",
+    "Metal063",
+    "SurfaceImperfections014",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.38,
+    0.39,
+    0.37
+   ],
+   "roughness": [
+    0.42,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "dust roll",
+     "where": "leading edge and rib",
+     "how": "thick pale line 6 wide on top"
+    },
+    {
+     "what": "rust breaks",
+     "where": "around screw holes and clipped corners",
+     "how": "brown patches 10 to 40"
+    },
+    {
+     "what": "grease film",
+     "where": "underside near the hub",
+     "how": "dark warm streaks thrown outward"
+    },
+    {
+     "what": "scuffs",
+     "where": "tips",
+     "how": "pale rub marks"
+    }
+   ],
+   "uv": "1.5 px per mm; three blades each unique",
+   "scan_use": "Metal063 inside the rust mask only"
+  },
+  {
+   "name": "Dull steel",
+   "scan": [
+    "Metal009",
+    "Rust002",
+    "SurfaceImperfections013"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.4,
+    0.39,
+    0.37
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "oxide",
+     "where": "irons",
+     "how": "cloudy grey"
+    },
+    {
+     "what": "rust",
+     "where": "slots and cut edges",
+     "how": "thin orange line"
+    },
+    {
+     "what": "oil dirt",
+     "where": "hub ribs",
+     "how": "dark fill"
+    }
+   ],
+   "uv": "2 px per mm, small parts packed in one strip",
+   "scan_use": "grain and rust shapes"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "White fan enamel",
+   "Grey blade paint",
+   "Dull steel"
+  ],
+  "labels and print": {
+   "absent": "no print in the original; the maker sticker is above the shell and unseen"
+  },
+  "seams and panel gaps": [
+   "canopy",
+   "motor-shells"
+  ],
+  "vents and grilles": [
+   "motor-shells"
+  ],
+  "hinges and latches": {
+   "absent": "hub turns on bearings, listed under moving"
+  },
+  "feet and casters": {
+   "absent": "hangs from the ceiling"
+  },
+  "cables and strain relief": [
+   "rod",
+   "hook-and-shackle"
+  ],
+  "welds": {
+   "absent": "pressed and bolted"
+  },
+  "screens and lights": {
+   "absent": "no lamp on this fan"
+  },
+  "back": [
+   "motor-shells",
+   "canopy"
+  ],
+  "underside": [
+   "motor-shells",
+   "blades"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3400,
+   "keeps": "24-sided domes, rolled rims, ribs, irons, folded blades with rib, screws"
+  },
+  {
+   "triangles": 1400,
+   "keeps": "16 sides, blade rib baked, screws gone"
+  },
+  {
+   "triangles": 480,
+   "keeps": "10 sides, flat irons"
+  },
+  {
+   "triangles": 120,
+   "keeps": "six-sided canopy, box hub and three plates"
+  }
+ ],
+ "steps": [
+  "Join originals 787 and 788 at their world places; put the origin on the shaft at mid hub.",
+  "Spin canopy and both motor shells over the original outline with round sections.",
+  "Add rod, yoke pin and the hook group inside the canopy.",
+  "Build hub ring with ribs and pads; test 6 clear above and below.",
+  "Model one iron and one blade with rib, folded edges and clipped corners; set 10 degrees pitch.",
+  "Copy twice at 120 degrees as one turning object, separate from the still body.",
+  "Bend one blade tip slightly and give each blade its own dirt.",
+  "Unwrap into one 2048 sheet; paint enamel, dust, rust and grease thrown outward.",
+  "Build four levels and turn the fan at 75 turns a minute under a ceiling lamp to check shadows."
+ ],
+ "proof": [
+  "Three quarter view from below beside the joined original",
+  "Straight from below with blade circle",
+  "Hub gap at 150 showing 6 clear",
+  "Blade top with dust roll",
+  "Canopy gap and hook from a low angle",
+  "Eight frames of turning"
+ ],
+ "decisions": [
+  {
+   "question": "Which fan does each number belong to?",
+   "chosen": "788 family here, 628 family to 4-building/ceiling-fan",
+   "why": "628 stands exactly inside the wood fan body, 788 inside body 787 which nobody has planned."
+  },
+  {
+   "question": "Turning speed",
+   "chosen": "75 turns a minute",
+   "why": "The maker allows 211 for a 1422 sweep; the same tip speed at 2220 gives 135, and a slow setting suits a tired hall and lets players see the blades."
+  },
+  {
+   "question": "Six-sided canopy",
+   "chosen": "Made round",
+   "why": "It is only a low polygon circle in the game; width and height stay."
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "reuse": [],
+ "open": [],
+ "photo_sources": {
+  "g10-cf-hall": {
+   "object": "exhaust fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Ceiling_in_old_disused_mechanical_workshop.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-cf-rust": {
+   "object": "exhaust fan",
+   "source": "https://commons.wikimedia.org/wiki/File:A_picture_from_China_every_day_133.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-cf-hub": {
+   "object": "exhaust fan",
+   "source": "https://commons.wikimedia.org/wiki/File:A_ceiling_fan;.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-cf-three": {
+   "object": "exhaust fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Fan_2024.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-cf-black": {
+   "object": "exhaust fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Ceiling_Fan.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-cf-old": {
+   "object": "exhaust fan",
+   "source": "https://commons.wikimedia.org/wiki/File:Ceiling_fan_in_india_(1962).JPG",
+   "license": "unstated, reference use only"
+  }
+ }
+}

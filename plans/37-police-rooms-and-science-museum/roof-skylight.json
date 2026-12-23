@@ -1,0 +1,602 @@
+{
+ "object": "Sloped roof light with four dark bars over the halls",
+ "slug": "roof-skylight",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   7990,
+   766,
+   5919
+  ],
+  "features": [
+   "rectangular roof opening 8 by 5.9 m closed by a flat glass roof with a slight fall to one side",
+   "red-brown wood lining board round the opening 300 high",
+   "black steel edge frame and three wide black cross bars that make four long glass fields",
+   "pale blue-grey clear glass",
+   "game colors, 0 to 255 on screen: refGenericInside: glass, bb-glass3_s | TT_Metal02D_me: tint.py 48,48,48 | refGenericInside: glass, bb-glass3_s | genIntWall01: seen on the faces 100,43,16 (bb-simplediffusedecal_s, tint.py leaves this tint out)"
+  ],
+  "places": [
+   "sr2_intsrmispolice01 A443 (two side by side, x -631.2 to -613.2, z 389.7 to 395.6, y 21.72 to 22.49) and sr2_intsrmispolice02 B969 (one, x -655.7, z 382.8, y 10.73 to 11.04)"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Puttyless single slope skylight with wired glass on a curb, American public building before 1970",
+  "why": "low sloped steel or aluminium bar skylights with wired glass on a curb were standard sheet metal work long before the building was made; the original has the same flat fields with wide bars",
+  "sources": [
+   "g10 photos of wired roof glass and curb, copied from group 10 (seen)",
+   "g19 skylight drawings of the Library of Congress, copied from group 19 (seen)"
+  ],
+  "period": {
+   "introduced": "before 1920",
+   "source": "Library of Congress photo of a skylight of about 1909, copied from group 19 (seen)",
+   "note": "metal bar skylight with wire glass"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "One roof light (7990 x 766 x 5919)",
+   "mm": [
+    7990,
+    766,
+    5919
+   ],
+   "from": "original A443"
+  },
+  {
+   "what": "Low version",
+   "mm": 310,
+   "from": "original B969"
+  },
+  {
+   "what": "Glass field (1850 x 5500)",
+   "mm": [
+    1850,
+    5500
+   ],
+   "from": "original top picture, estimated from 7990 with three bars"
+  },
+  {
+   "what": "Cross bar width",
+   "mm": 200,
+   "from": "original top picture, estimated"
+  },
+  {
+   "what": "Wood lining height",
+   "mm": 300,
+   "from": "original side picture, estimated"
+  },
+  {
+   "what": "Fall of the glass",
+   "mm": 450,
+   "from": "original side picture of A443, estimated"
+  },
+  {
+   "what": "Glass thickness",
+   "mm": 6,
+   "from": "1/4 in wired glass, usual size from knowledge"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-sk-curb",
+   "g19-sk-1909i"
+  ],
+  "back": [
+   "g19-sk-1909r",
+   "g19-sk-curbd"
+  ],
+  "side": [
+   "g19-sk-curbd",
+   "g10-sk-frame"
+  ],
+  "top": [
+   "g10-sk-panes",
+   "g19-sk-1909"
+  ],
+  "underside": [
+   "g10-sk-curb",
+   "g19-sk-1909i"
+  ]
+ },
+ "parts": [
+  {
+   "id": "wood-lining",
+   "shape": "Red-brown boards 300 high and 25 thick round the opening, lower edge 20 below the ceiling with a small round arris, mitred corners",
+   "size_mm": [
+    7990,
+    300,
+    25
+   ],
+   "joins": "screwed to the curb, covers the cut ceiling edge",
+   "photos": [
+    "g36-tb-corner",
+    "g4-woodcore"
+   ],
+   "material": "Red-brown wood trim",
+   "details": [
+    "sun bleached on the side facing south",
+    "dark drip runs",
+    "open mitre 2"
+   ]
+  },
+  {
+   "id": "curb",
+   "shape": "Steel curb box 100 wide behind the lining, black inside face above the wood, outside clad with folded sheet",
+   "size_mm": [
+    7990,
+    460,
+    100
+   ],
+   "joins": "bolted to the roof beams",
+   "photos": [
+    "g19-sk-curbd",
+    "g10-sk-curb"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "flaking paint",
+    "brown water marks in the corners"
+   ]
+  },
+  {
+   "id": "cross-bars",
+   "shape": "Three bars 200 wide and 90 high: a black folded cover with a 25 gutter lip on each side below the glass",
+   "size_mm": [
+    200,
+    90,
+    5600
+   ],
+   "joins": "cleated to the curb at both ends",
+   "photos": [
+    "g19-sk-1909l",
+    "g10-sk-frame"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "condensation drip rust",
+    "dust rolls",
+    "two screws missing"
+   ]
+  },
+  {
+   "id": "edge-frame",
+   "shape": "Black angle frame 120 wide round the glass with a flat cap strip on the outside",
+   "size_mm": [
+    7990,
+    60,
+    120
+   ],
+   "joins": "screwed to the curb head, corners lapped",
+   "photos": [
+    "g19-sk-curbd",
+    "g10-sk-panes"
+   ],
+   "material": "Black painted steel frame",
+   "details": [
+    "sealant smears",
+    "lifted cap corner"
+   ]
+  },
+  {
+   "id": "glass-fields",
+   "shape": "Four fields of pale blue-grey wired glass 6 thick, each of two panes lapped by 50 in the middle",
+   "size_mm": [
+    1850,
+    6,
+    5500
+   ],
+   "joins": "lie on gutter lips with felt, held by the cap strips",
+   "photos": [
+    "g10-sk-wired",
+    "g19-sk-1909"
+   ],
+   "material": "Pale wired glass",
+   "details": [
+    "dirt bow along the lower edge",
+    "leaves",
+    "one pane cracked along the wire",
+    "bird marks"
+   ]
+  },
+  {
+   "id": "cap-strips",
+   "shape": "Flat outside strips 60 wide and 5 thick along each bar with a middle row of screws every 300",
+   "size_mm": [
+    60,
+    5,
+    5700
+   ],
+   "joins": "screwed through to the bars",
+   "photos": [
+    "g10-sk-panes",
+    "g19-sk-fact"
+   ],
+   "material": "Dull grey steel",
+   "details": [
+    "rust rings round the screws",
+    "sealant patches"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cap-screw",
+   "type": "pan head sheet screw with rubber washer",
+   "head": "pan",
+   "drive": "slotted",
+   "finish": "rusty zinc",
+   "size_mm": [
+    10,
+    5
+   ],
+   "count": 110,
+   "where": "cap strips every 300",
+   "photos": [
+    "g10-sk-panes"
+   ]
+  },
+  {
+   "id": "lining-screw",
+   "type": "wood screw under wood plug",
+   "head": "plugged",
+   "drive": "none",
+   "finish": "wood plug",
+   "size_mm": [
+    10,
+    1
+   ],
+   "count": 40,
+   "where": "wood lining",
+   "photos": [
+    "g4-woodbottom"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Red-brown wood trim",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    100,
+    43,
+    16
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed varnish",
+     "where": "hand height and every outer edge",
+     "how": "paler orange-brown wood, dull, 5 to 30 wide"
+    },
+    {
+     "what": "dents and shoe marks",
+     "where": "lowest 200",
+     "how": "black rubber strokes and small pressed dents with bright rims"
+    },
+    {
+     "what": "dust line",
+     "where": "upper ledges and against the wall",
+     "how": "grey film with finger wipes"
+    },
+    {
+     "what": "open joints",
+     "where": "mitres and butt joints",
+     "how": "dark gap 0.5 to 1.5, varnish chipped beside it"
+    },
+    {
+     "what": "sun bleach",
+     "where": "upper half",
+     "how": "paler orange grey wood with a soft edge"
+    }
+   ],
+   "uv": "grain runs with the length of each strip; trim sheet 1024 px per m, every length starts at another place of the sheet"
+  },
+  {
+   "name": "Black painted steel frame",
+   "scan": [
+    "PaintedMetal010",
+    "Metal041A",
+    "Scratches003",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    48,
+    48,
+    48
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed edges",
+     "where": "outer corners from 300 to 1700",
+     "how": "dark grey steel shows as a line 1 to 3 wide"
+    },
+    {
+     "what": "cleaner film",
+     "where": "beside the glass",
+     "how": "pale dried run marks and wipe arcs"
+    },
+    {
+     "what": "chips",
+     "where": "lower ends and at door posts",
+     "how": "bare spots 3 to 15, a few with brown rust"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces of level bars",
+     "how": "grey film, thick where no hand reaches"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m along the bar, each bar offset; edge wear from a curvature mask in the second UV set"
+  },
+  {
+   "name": "Pale wired glass",
+   "scan": [
+    "SurfaceImperfections003",
+    "Fingerprints002",
+    "Fingerprints008"
+   ],
+   "finish": "clear",
+   "rgb": [
+    107,
+    122,
+    140
+   ],
+   "roughness": [
+    0.03,
+    0.22
+   ],
+   "wear": [
+    {
+     "what": "roof dirt",
+     "where": "lower third of each field",
+     "how": "brown-grey bow with leaves"
+    },
+    {
+     "what": "wire mesh",
+     "where": "whole pane",
+     "how": "fine square mesh 13 with small distortions"
+    },
+    {
+     "what": "condensation runs",
+     "where": "inside",
+     "how": "pale run lines"
+    },
+    {
+     "what": "bird marks",
+     "where": "outside",
+     "how": "white spots 10 to 60"
+    }
+   ],
+   "uv": "512 px per m, every pane takes its own part of a 4096 dirt sheet; glass 6 thick with green-black edge where an edge is free"
+  },
+  {
+   "name": "Dull grey steel",
+   "scan": [
+    "Metal048C",
+    "Metal049B",
+    "Scratches002",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    128,
+    128,
+    126
+   ],
+   "roughness": [
+    0.34,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "finger polish",
+     "where": "900 to 1400",
+     "how": "smoother, darker with prints"
+    },
+    {
+     "what": "scratches",
+     "where": "lowest 600 and round the locks",
+     "how": "fine bright lines in all directions"
+    },
+    {
+     "what": "brown corners",
+     "where": "welded corners and floor ends",
+     "how": "thin rust film 10 to 40 wide"
+    },
+    {
+     "what": "run marks",
+     "where": "below level bars",
+     "how": "thin pale streaks from cleaning"
+    }
+   ],
+   "uv": "trim sheet, 1024 px per m, brushed direction along the bar; second UV set for grime as in genGrdGrime01"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Red-brown wood trim",
+   "Black painted steel frame",
+   "Pale wired glass"
+  ],
+  "labels and print": {
+   "absent": "no words on it"
+  },
+  "seams and panel gaps": [
+   "glass-fields",
+   "wood-lining",
+   "cap-strips"
+  ],
+  "vents and grilles": {
+   "absent": "no opening vent in the original"
+  },
+  "hinges and latches": {
+   "absent": "fixed glass"
+  },
+  "feet and casters": [
+   "curb"
+  ],
+  "cables and strain relief": {
+   "absent": "no motor or cable in the original"
+  },
+  "welds": {
+   "absent": "screwed and cleated joints"
+  },
+  "screens and lights": {
+   "absent": "daylight only, no lamp"
+  },
+  "back": [
+   "cap-strips",
+   "curb"
+  ],
+  "underside": [
+   "wood-lining",
+   "cross-bars"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1500,
+   "keeps": "gutter lips, lining with round arris, cap screws near"
+  },
+  {
+   "triangles": 620,
+   "keeps": "bars as boxes with bevel"
+  },
+  {
+   "triangles": 200,
+   "keeps": "frame, bars, one glass plane per field"
+  },
+  {
+   "triangles": 40,
+   "keeps": "one plane with dark lines and four edges"
+  }
+ ],
+ "steps": [
+  "Take opening, fall and bar positions from A443 and B969.",
+  "Build lining and curb as closed rings with mitred corners.",
+  "Add edge frame and three gutter bars, then the lapped glass fields.",
+  "Place cap strips and screws on the outside for views from above.",
+  "Give the glass light passing through with wire mesh and dirt in the alpha and roughness maps.",
+  "Use one mesh three times: two full height, one with the low curb."
+ ],
+ "proof": [
+  "From the hall floor against the sky.",
+  "Corner of lining and bar from below.",
+  "Outside with cap strips and dirt.",
+  "Low version over the mezzanine hall.",
+  "Light on the steel lattice below at noon."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Wired glass",
+   "chosen": "wire mesh added",
+   "why": "overhead single glass in American public buildings of that time was normally wired; the original texture is only a plain tint"
+  }
+ ],
+ "open": [],
+ "repeats": "three pieces in two heights",
+ "max_distance_to_old_surface_mm": 5,
+ "openings": [
+  {
+   "what": "light opening",
+   "place": "inside the wood lining",
+   "size_mm": [
+    7700,
+    5650
+   ]
+  }
+ ],
+ "photo_sources": {
+  "g10-sk-curb": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Coulton_Skylight_NOLA.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-sk-1909i": {
+   "object": "roof light",
+   "source": "https://www.urbanremainschicago.com/rare-and-hard-to-find-completely-intact-c-1909-exterior-residential-compact-double-pitched-metal-wire-glass-rooftop-skylight-with-nicely-aged-copper-flashings-and-ventilator.html",
+   "license": "unstated, reference use only"
+  },
+  "g19-sk-1909r": {
+   "object": "roof light",
+   "source": "https://www.urbanremainschicago.com/rare-and-hard-to-find-completely-intact-c-1909-exterior-residential-compact-double-pitched-metal-wire-glass-rooftop-skylight-with-nicely-aged-copper-flashings-and-ventilator.html",
+   "license": "unstated, reference use only"
+  },
+  "g19-sk-curbd": {
+   "object": "roof light",
+   "source": "https://chestofbooks.com/architecture/Cyclopedia-Carpentry-Building-7-10/Construction.html",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-frame": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Smith-richmond001.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-panes": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:07-06-21-tallinn-by-RalfR-150.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-sk-1909": {
+   "object": "roof light",
+   "source": "https://www.urbanremainschicago.com/rare-and-hard-to-find-completely-intact-c-1909-exterior-residential-compact-double-pitched-metal-wire-glass-rooftop-skylight-with-nicely-aged-copper-flashings-and-ventilator.html",
+   "license": "unstated, reference use only"
+  },
+  "g36-tb-corner": {
+   "object": "ribbed wood",
+   "source": "https://andorwillow.com/products/super-flexible-ribbed-wood-panels",
+   "license": "unstated, reference use only"
+  },
+  "g4-woodcore": {
+   "object": "isolation door",
+   "source": "https://www.climadoor.co.uk/blog/understanding-timber-door-construction-choosing-the-right-type-for-your-home/",
+   "license": "unstated, reference use only"
+  },
+  "g19-sk-1909l": {
+   "object": "roof light",
+   "source": "https://www.urbanremainschicago.com/rare-and-hard-to-find-completely-intact-c-1909-exterior-residential-compact-double-pitched-metal-wire-glass-rooftop-skylight-with-nicely-aged-copper-flashings-and-ventilator.html",
+   "license": "unstated, reference use only"
+  },
+  "g10-sk-wired": {
+   "object": "roof skylight",
+   "source": "https://commons.wikimedia.org/wiki/File:Lucarne_de_toit.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-sk-fact": {
+   "object": "roof light",
+   "source": "https://urbanremainschicago.com/products/one-of-three-original-early-20th-century-antique-american-industrial-salvaged-chicago-factory-skylight-with-chicken-wire-glass",
+   "license": "unstated, reference use only"
+  },
+  "g4-woodbottom": {
+   "object": "isolation door",
+   "source": "https://grandentrydoors.com/blog/what-is-an-engineered-core-wood-door/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

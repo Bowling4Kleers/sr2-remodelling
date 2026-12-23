@@ -1,0 +1,878 @@
+{
+ "object": "Free standing elevator blocks: dark granite, three elevators, wood rings",
+ "slug": "lobby-elevator-blocks",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   17654,
+   7647,
+   6219
+  ],
+  "features": [
+   "block 11460 by 4860 with rounded corners",
+   "walls 3560 high in dark granite with pale joints (tint.py average RGB 67,67,67, joints 195), slabs about 1200",
+   "big wood ring all round 6220 by 12860, 550 high, from 3560 to 4110 above the floor (RGB 102,46,18)",
+   "above it a set back wall of diamond plate steel (RGB 137,136,133) and in the lower lobby two more wood rings, the upper one to 7470",
+   "one long side has three elevator doors 2320 wide and 2280 high at 3400 spacing, two leaves each of grey-blue metal (RGB 103,101,96), with floor row 1 2 3 4 5 and two arrows above",
+   "call plates between them",
+   "lower block B40 has a side wall 4150 long, 1000 thick and 2230 high, dark granite on one side, white panel on the other, wood cap, ending at a lobby column"
+  ],
+  "places": [
+   "sr2_ug_chunk158_mall_int B40 (lower lobby) and B80 (upper lobby, 5565 high, without side wall)"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Bank of three passenger elevators with side or centre opening two leaf doors and floor indicator above each door",
+  "why": "doors, frames, sills and indicators follow plan 37 elevator-doors; block shape from the mesh",
+  "sources": [
+   "Original meshes B40, B80 and picture E50_elevator_me",
+   "Library photos g37-el-entr, g37-ro-lift, g40-ev-nix, g40-ev-nix2, g40-ev-hansen, g40-ev-hansen2; plan 37-police-rooms-and-science-museum/elevator-doors"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "passenger elevators; no product page was matched for these doors",
+   "note": "library photos of older buildings show the same sill, leaf and indicator parts"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Lower block with side wall (17654 x 7647 x 6219)",
+   "mm": [
+    17654,
+    7647,
+    6219
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Upper block (12858 x 5565 x 6219)",
+   "mm": [
+    12858,
+    5565,
+    6219
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Block walls (11460 x 4860)",
+   "mm": [
+    11460,
+    4860
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Granite height",
+   "mm": 3560,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Big wood ring (12860 x 6220, 550 high)",
+   "mm": [
+    12860,
+    6220,
+    550
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Door opening (2320 x 2280)",
+   "mm": [
+    2320,
+    2280
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Door spacing",
+   "mm": 3400,
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Door leaf (1160 x 2280)",
+   "mm": [
+    1160,
+    2280
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Side wall (4150 x 2230 x 1000)",
+   "mm": [
+    4150,
+    2230,
+    1000
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Call button height",
+   "mm": 1050,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Corner radius",
+   "mm": 700,
+   "from": "read from the plan view"
+  }
+ ],
+ "views": {
+  "front": [
+   "g40-ev-nix",
+   "g40-ev-hansen"
+  ],
+  "back": [
+   "g27-mw-polish",
+   "g35-gt-tile"
+  ],
+  "side": [
+   "g40-ev-nix2",
+   "g27-mw-slabs"
+  ],
+  "top": [
+   "g27-mw-ledge"
+  ],
+  "underside": [
+   "g37-el-entr",
+   "g40-ev-hansen2"
+  ]
+ },
+ "parts": [
+  {
+   "id": "granite-walls",
+   "shape": "Slabs 1200 by 1200 and 30 thick, joints 4, corner pieces bent in one true round of radius 700, wider base slab 150 high set back 10",
+   "size_mm": [
+    11460,
+    3560,
+    4860
+   ],
+   "joins": "pins and mortar",
+   "photos": [
+    "g40-ev-nix",
+    "g27-mw-polish",
+    "g35-gt-tile"
+   ],
+   "material": "Dark granite slab",
+   "details": [
+    "hand film beside the call plates",
+    "chip at the base",
+    "drips under the ring"
+   ]
+  },
+  {
+   "id": "big-ring",
+   "shape": "Wood ring standing 700 out, 550 high, closed level underside, rounded corners bent in layers, lower and upper edge radius 8, joints every 2400",
+   "size_mm": [
+    12860,
+    550,
+    6220
+   ],
+   "joins": "steel brackets through the wall",
+   "photos": [
+    "g37-gw-hearth",
+    "g36-ce-lobby"
+   ],
+   "material": "Red-brown veneer wood",
+   "details": [
+    "open joints 1",
+    "dust on top",
+    "scratches by ladders"
+   ]
+  },
+  {
+   "id": "upper-rings",
+   "shape": "Two narrower wood rings 530 and 300 high with a shadow gap between, lower block only",
+   "size_mm": [
+    12500,
+    530,
+    5900
+   ],
+   "joins": "brackets on the plate wall",
+   "photos": [
+    "g37-gw-hearth"
+   ],
+   "material": "Red-brown veneer wood",
+   "details": [
+    "one field lighter",
+    "dust line"
+   ]
+  },
+  {
+   "id": "plate-zone",
+   "shape": "Diamond plate sheets round the block between the rings, bent at the corners, screwed",
+   "size_mm": [
+    11460,
+    2010,
+    4790
+   ],
+   "joins": "screwed to rails",
+   "photos": [
+    "g10-gr-plate",
+    "g10-gr-close"
+   ],
+   "material": "Diamond plate steel",
+   "details": [
+    "rust freckles at screws",
+    "drips"
+   ]
+  },
+  {
+   "id": "elevator-doors",
+   "shape": "Three openings with 100 deep frames, two leaves each, sills with grooves, gibs and dark gap 6; the door set is reused from plan elevator-doors with a width of 2320",
+   "size_mm": [
+    2320,
+    2280,
+    180
+   ],
+   "joins": "frames anchored in the wall",
+   "photos": [
+    "g37-el-entr",
+    "g37-ro-lift",
+    "g40-ev-hansen2"
+   ],
+   "material": "Grey-blue elevator metal",
+   "details": [
+    "hand film at the leading edges",
+    "cart dents",
+    "sill packed with dirt"
+   ]
+  },
+  {
+   "id": "indicators",
+   "shape": "Pale plate above each door with round floor numbers 1 2 3 4 5 in a row and two arrows below",
+   "size_mm": [
+    1100,
+    300,
+    20
+   ],
+   "joins": "four screws",
+   "photos": [
+    "g37-el-entr",
+    "g32-ev-iron"
+   ],
+   "material": "Brushed pale steel",
+   "details": [
+    "lens slightly yellow",
+    "one number weaker"
+   ]
+  },
+  {
+   "id": "call-plates",
+   "shape": "Steel plate 110 by 250 with two round buttons with ring lens and a key switch, centred 1050 high between the doors",
+   "size_mm": [
+    110,
+    250,
+    12
+   ],
+   "joins": "four tamper screws in a wall box",
+   "photos": [
+    "g37-el-entr",
+    "g40-ev-nix"
+   ],
+   "material": "Brushed pale steel",
+   "details": [
+    "worn bright round the lower button",
+    "finger film"
+   ]
+  },
+  {
+   "id": "side-wall",
+   "shape": "Wall 1000 thick and 2230 high, granite outside, white scored panel to the hall, wood cap 60 thick with rounded edge",
+   "size_mm": [
+    4150,
+    2230,
+    1000
+   ],
+   "joins": "runs into the last column",
+   "photos": [
+    "g40-ev-nix",
+    "g27-mw-ledge"
+   ],
+   "material": "White scored wall panel",
+   "details": [
+    "scuffs",
+    "cap edge worn"
+   ]
+  },
+  {
+   "id": "foot-trim",
+   "shape": "Brown and pale brown foot strip 130 high and 50 deep round the upper block",
+   "size_mm": [
+    11560,
+    130,
+    5010
+   ],
+   "joins": "glued to the granite base slab",
+   "photos": [
+    "g4-terrcove"
+   ],
+   "material": "Pale brown foot trim",
+   "details": [
+    "mop line",
+    "corner crack"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plate-screw",
+   "type": "round head screw",
+   "head": "dome",
+   "drive": "cross slot",
+   "finish": "steel",
+   "size_mm": [
+    10,
+    4
+   ],
+   "count": 220,
+   "where": "plate zone, picture beyond 3 m",
+   "photos": [
+    "g10-gr-close"
+   ]
+  },
+  {
+   "id": "call-screw",
+   "type": "tamper pin screw",
+   "head": "flat",
+   "drive": "pin hex",
+   "finish": "steel",
+   "size_mm": [
+    6,
+    1
+   ],
+   "count": 16,
+   "where": "call plates and indicators",
+   "photos": [
+    "g37-el-entr"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "elevator-doors",
+   "travel": "two leaves slide 1160 apart",
+   "gap_mm": 6
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "indicators",
+   "color": "the lit floor number, warm white; it changes only with a really moving car",
+   "where": "above each door"
+  },
+  {
+   "part": "call-plates",
+   "color": "red ring lens while a call is waiting",
+   "where": "round the button"
+  }
+ ],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "floor-row",
+   "text": "1 2 3 4 5",
+   "symbol": "",
+   "source": "picture E50_elevator_me",
+   "size_mm": [
+    620,
+    60
+   ],
+   "place": "upper half of each indicator plate",
+   "sits": "printed film behind a clear lens, level with the plate"
+  },
+  {
+   "id": "arrows",
+   "text": "",
+   "symbol": "one arrow left and one arrow right as in the original picture",
+   "source": "picture E50_elevator_me",
+   "size_mm": [
+    110,
+    70
+   ],
+   "place": "lower half of each indicator plate",
+   "sits": "two lenses standing 1 proud"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Dark granite slab",
+   "scan": [
+    "Granite004A",
+    "Granite006B",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.263,
+    0.263,
+    0.263
+   ],
+   "roughness": [
+    0.15,
+    0.45
+   ],
+   "wear": [
+    {
+     "what": "pale joints",
+     "where": "all joints",
+     "how": "3 wide, pale grey filler with dirt in the lower half"
+    },
+    {
+     "what": "hand film",
+     "where": "900 to 1500 high or walked lane",
+     "how": "dull clouds on the polish"
+    },
+    {
+     "what": "chips",
+     "where": "free corners",
+     "how": "small pale shells 4 to 12"
+    },
+    {
+     "what": "drip dirt",
+     "where": "below ledges",
+     "how": "thin brown vertical lines"
+    }
+   ],
+   "uv": "1024 px per slab, eight different slabs turned at random; second UV set for drips"
+  },
+  {
+   "name": "Red-brown veneer wood",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "Scratches003",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.18,
+    0.071
+   ],
+   "roughness": [
+    0.32,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "rubbed varnish",
+     "where": "hand height and every outer edge",
+     "how": "paler orange-brown wood, dull, 5 to 30 wide"
+    },
+    {
+     "what": "dents and shoe marks",
+     "where": "lowest 200",
+     "how": "black rubber strokes and small pressed dents with bright rims"
+    },
+    {
+     "what": "dust line",
+     "where": "upper ledges and against the wall",
+     "how": "grey film with finger wipes"
+    },
+    {
+     "what": "open joints",
+     "where": "mitres and butt joints",
+     "how": "dark gap 0.5 to 1.5, varnish chipped beside it"
+    }
+   ],
+   "uv": "grain runs with the length of each strip; trim sheet 1024 px per m, every length starts at another place of the sheet"
+  },
+  {
+   "name": "Diamond plate steel",
+   "scan": [
+    "DiamondPlate001",
+    "Metal041A",
+    "Scratches003",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.537,
+    0.533,
+    0.522
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper side of each raised bar",
+     "how": "grey-brown line"
+    },
+    {
+     "what": "drip dirt",
+     "where": "below joints",
+     "how": "thin brown lines"
+    },
+    {
+     "what": "rub marks",
+     "where": "reach of trolleys",
+     "how": "bright scratches"
+    },
+    {
+     "what": "rust",
+     "where": "cut edges and screws",
+     "how": "orange-brown freckles"
+    }
+   ],
+   "uv": "512 px per m, bars 25 long as in the old picture; sheets 1200 by 2400 with their own offset"
+  },
+  {
+   "name": "Grey-blue elevator metal",
+   "scan": [
+    "Metal009",
+    "Fingerprints006",
+    "Scratches002",
+    "Metal041A"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.404,
+    0.396,
+    0.376
+   ],
+   "roughness": [
+    0.3,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "hand film",
+     "where": "900 to 1400 at the leading edges",
+     "how": "dull cloud"
+    },
+    {
+     "what": "cart dents",
+     "where": "300 to 700",
+     "how": "soft dents with bright line"
+    },
+    {
+     "what": "cleaning swirls",
+     "where": "whole leaf",
+     "how": "fine arcs"
+    }
+   ],
+   "uv": "1024 px over one leaf, brush lines upright"
+  },
+  {
+   "name": "Brushed pale steel",
+   "scan": [
+    "Metal009",
+    "Metal049B",
+    "Fingerprints006",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.733,
+    0.737,
+    0.733
+   ],
+   "roughness": [
+    0.28,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "finger film",
+     "where": "where hands reach, 850 to 1500 above the floor",
+     "how": "darker cloudy prints on the brush lines"
+    },
+    {
+     "what": "fine scratches",
+     "where": "lower half and edges",
+     "how": "short bright lines across the brush direction"
+    },
+    {
+     "what": "dirt in corners",
+     "where": "against frames, screws and joints",
+     "how": "grey-brown line 2 to 6 wide"
+    },
+    {
+     "what": "cleaning runs",
+     "where": "below level edges",
+     "how": "thin pale dried streaks"
+    }
+   ],
+   "uv": "brush lines run with the length of each strip; trim sheet 1024 px per m, every piece starts at another place; second UV set for prints and dirt"
+  },
+  {
+   "name": "White scored wall panel",
+   "scan": [
+    "Concrete046",
+    "Plaster002",
+    "PaintedPlaster016",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.745,
+    0.737,
+    0.714
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "dirt in grooves",
+     "where": "all level grooves",
+     "how": "grey-brown line, darker below 1500"
+    },
+    {
+     "what": "shoe and mop marks",
+     "where": "lowest 200",
+     "how": "black strokes and a brown splash edge"
+    },
+    {
+     "what": "bench rub",
+     "where": "400 to 950 where seats stand",
+     "how": "grey polished band 80 to 150 high"
+    },
+    {
+     "what": "chipped arrises",
+     "where": "groove edges near doors",
+     "how": "white core shows 3 to 15"
+    }
+   ],
+   "uv": "1024 px per m; four grooves on 2 by 2 m as in the texture C02_wallco; second UV set for dirt"
+  },
+  {
+   "name": "Pale brown foot trim",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections008",
+    "Scratches003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.408,
+    0.361,
+    0.322
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "mop line",
+     "where": "upper edge",
+     "how": "grey-white line"
+    },
+    {
+     "what": "kick marks",
+     "where": "whole face",
+     "how": "black strokes"
+    },
+    {
+     "what": "dust",
+     "where": "top edge",
+     "how": "grey"
+    }
+   ],
+   "uv": "own strip layout, 1024 px per m along the foot, no tiling seam in view"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Dark granite slab",
+   "Red-brown veneer wood",
+   "Diamond plate steel",
+   "Grey-blue elevator metal"
+  ],
+  "labels and print": [
+   "indicators"
+  ],
+  "seams and panel gaps": [
+   "granite-walls",
+   "big-ring",
+   "plate-zone"
+  ],
+  "vents and grilles": {
+   "absent": "no grille on the block"
+  },
+  "hinges and latches": {
+   "absent": "sliding doors only"
+  },
+  "feet and casters": [
+   "foot-trim",
+   "granite-walls"
+  ],
+  "cables and strain relief": {
+   "absent": "wires run inside the block"
+  },
+  "welds": {
+   "absent": "no visible weld"
+  },
+  "screens and lights": [
+   "indicators",
+   "call-plates"
+  ],
+  "back": [
+   "granite-walls"
+  ],
+  "underside": [
+   "big-ring"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 21000,
+   "keeps": "round corners 24 steps, slab joints, doors with sills, buttons and lenses"
+  },
+  {
+   "triangles": 8800,
+   "keeps": "corners 12 steps, joints in the normal map"
+  },
+  {
+   "triangles": 2600,
+   "keeps": "rings as boxes, doors as recess"
+  },
+  {
+   "triangles": 420,
+   "keeps": "block with three bands and door picture"
+  }
+ ],
+ "steps": [
+  "Take plan, ring heights and door axes from B40 and B80.",
+  "Build the granite walls with bent corner slabs.",
+  "Bend rings with constant radius and add brackets above.",
+  "Set the three door units from the elevator plan at 3400 spacing.",
+  "Add indicator plates and call plates, numbers read left to right.",
+  "Build the side wall into column number one of the lobby.",
+  "Paint film, dents, drips and dust."
+ ],
+ "proof": [
+  "Door side beside the original.",
+  "Corner with rings from below.",
+  "Door sill and leaf gap close.",
+  "Indicator with numbers and arrows, not mirrored.",
+  "Side wall meeting the column.",
+  "Upper block in its sunken place."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Arrow direction",
+   "chosen": "kept left and right",
+   "why": "the original picture shows side arrows; a real one would show up and down, so the user may want to change it"
+  },
+  {
+   "question": "Elevator door parts",
+   "chosen": "reuse of the elevator plan",
+   "why": "same picture and same job, only the opening is 2320 wide here"
+  },
+  {
+   "question": "Upper rings on B80",
+   "chosen": "left out there",
+   "why": "the upper block ends under its ceiling"
+  }
+ ],
+ "open": [],
+ "repeats": "Repeats are hidden in three ways: eight granite slabs are turned at random; neighbouring pieces start at a different offset; the second UV set carries one-off dirt drawn for this place only.",
+ "max_distance_to_old_surface_mm": 35,
+ "openings": [
+  {
+   "what": "elevator openings",
+   "place": "long side, three at 3400 spacing",
+   "size_mm": [
+    2320,
+    2280
+   ]
+  }
+ ],
+ "photo_sources": {
+  "g40-ev-nix": {
+   "object": "lobby elevator blocks",
+   "source": "https://www.loc.gov/item/2010718961/",
+   "license": "unstated, reference use only"
+  },
+  "g40-ev-hansen": {
+   "object": "lobby elevator blocks",
+   "source": "https://www.loc.gov/item/2020724039/",
+   "license": "unstated, reference use only"
+  },
+  "g27-mw-polish": {
+   "object": "morning set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Granite_slab_in_a_warehouse_in_New_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g35-gt-tile": {
+   "object": "granite tile",
+   "source": "https://solidshape.com/collections/gray-tile/products/gris-carmel-12x12-speckled-granite-tile",
+   "license": "unstated, reference use only"
+  },
+  "g40-ev-nix2": {
+   "object": "lobby elevator blocks",
+   "source": "https://www.loc.gov/item/2010718965/",
+   "license": "unstated, reference use only"
+  },
+  "g27-mw-slabs": {
+   "object": "morning set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Slabs_of_granite_(Berlin_2008).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g27-mw-ledge": {
+   "object": "morning set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Jubilee_Cross,_Jersey.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g37-el-entr": {
+   "object": "elevator doors",
+   "source": "https://cfm.va.gov/cfm/til/sDetail/Div14ConveyEquip/SD142100-08.pdf (page 1)",
+   "license": "unstated, reference use only"
+  },
+  "g40-ev-hansen2": {
+   "object": "lobby elevator blocks",
+   "source": "https://www.loc.gov/item/2020724047/",
+   "license": "unstated, reference use only"
+  },
+  "g37-gw-hearth": {
+   "object": "glass wall",
+   "source": "https://www.loc.gov/item/il0323",
+   "license": "unstated, reference use only"
+  },
+  "g36-ce-lobby": {
+   "object": "courtroom",
+   "source": "https://evergreene.com/?p=11570",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-plate": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-close": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Texture_P7150108.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g37-ro-lift": {
+   "object": "police rooms",
+   "source": "https://www.loc.gov/item/mt0338",
+   "license": "unstated, reference use only"
+  },
+  "g32-ev-iron": {
+   "object": "elevator button plate",
+   "source": "https://www.urbanremainschicago.com/c-1930-s-american-antique-industrial-refinished-cast-iron-kieckhefer-freight-elevator-up-and-down-flush-mount-push-button-call-box.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-terrcove": {
+   "object": "ward walls and floor",
+   "source": "https://www.bradhedges.com/post/precast-vs-poured-in-place-terrazzo",
+   "license": "unstated, reference use only"
+  }
+ }
+}

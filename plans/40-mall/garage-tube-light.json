@@ -1,0 +1,586 @@
+{
+ "object": "Bare tube light on two rusty wedge brackets",
+ "slug": "garage-tube-light",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   170,
+   125,
+   2151
+  ],
+  "features": [
+   "one level tube 2000 long, 69 by 80 in section, pale lit (tint.py RGB 144,142,135) with grey ends",
+   "two wedge shaped brackets 170 by 125 by 79 at both ends, dark red-brown rusty metal (RGB 101,62,50)",
+   "no housing between them"
+  ],
+  "places": [
+   "sr2_ug_chunk158_mall_int B225, 60 copies on the walls and beams of the garage levels"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Eight foot class enclosed tube light: one fluorescent tube inside a clear round sleeve between two steel end brackets",
+  "why": "the section of 69 by 80 is too thick for a bare tube, so it is read as a clear protective sleeve round a T12 tube, a usual way to guard tubes in wet places",
+  "sources": [
+   "Library photos g4-tubeexplode, g27-nw-tube, g4-ballastopen, g27-nw-aged",
+   "US 5,722,721 and other patents were read for other parts, none shows this lamp; no product match"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "generic guarded tube light; no product page was matched",
+   "note": "tube lights with end lampholders are far older than 2008"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "Sleeve (2000 long, 69 x 80)",
+   "mm": [
+    2000,
+    69,
+    80
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Bracket (170 x 125 x 79)",
+   "mm": [
+    170,
+    125,
+    79
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Over all (2151 x 170 x 125)",
+   "mm": [
+    2151,
+    170,
+    125
+   ],
+   "from": "original mesh, measured in the game file"
+  },
+  {
+   "what": "Tube inside",
+   "mm": 38,
+   "from": "T12 class, general knowledge"
+  },
+  {
+   "what": "Sleeve wall",
+   "mm": 3,
+   "from": "estimate for the remake"
+  },
+  {
+   "what": "Conduit",
+   "mm": 21,
+   "from": "estimate for the remake"
+  }
+ ],
+ "views": {
+  "front": [
+   "g4-wraplit",
+   "g27-nw-aged"
+  ],
+  "back": [
+   "g4-ballastopen"
+  ],
+  "side": [
+   "g4-tubeexplode",
+   "g27-nw-tube"
+  ],
+  "top": [
+   "g4-ballast2"
+  ],
+  "underside": [
+   "g4-wraplit",
+   "g4-ballast1"
+  ]
+ },
+ "parts": [
+  {
+   "id": "sleeve",
+   "shape": "Clear round acrylic sleeve 74 across and 2000 long with rolled steel end rings, slightly cloudy",
+   "size_mm": [
+    2000,
+    74,
+    74
+   ],
+   "joins": "plugs into the end caps with a black ring seal",
+   "photos": [
+    "g4-tubeexplode",
+    "g4-wraplit"
+   ],
+   "material": "Cloudy clear sleeve",
+   "details": [
+    "dead flies on the lower inside",
+    "yellowed upper side",
+    "scratches"
+   ]
+  },
+  {
+   "id": "tube",
+   "shape": "White fluorescent tube 38 across inside, metal ends with two pins, grey burn rings 40 wide near both ends",
+   "size_mm": [
+    1980,
+    38,
+    38
+   ],
+   "joins": "pins turned into the lampholders",
+   "photos": [
+    "g27-nw-tube",
+    "g27-nw-aged"
+   ],
+   "material": "Lit tube",
+   "details": [
+    "burn rings",
+    "printed type line near one end"
+   ]
+  },
+  {
+   "id": "end-caps",
+   "shape": "Round black caps 80 across and 45 deep with lampholder, seal ring and cable gland on the wall side",
+   "size_mm": [
+    80,
+    80,
+    45
+   ],
+   "joins": "two screws into the bracket",
+   "photos": [
+    "g27-nw-tube",
+    "g4-tubeexplode"
+   ],
+   "material": "Black plastic trim",
+   "details": [
+    "dust",
+    "one cracked rim"
+   ]
+  },
+  {
+   "id": "brackets",
+   "shape": "Wedge brackets of folded plate 4 thick: tall side at the wall, slanted lower side, open below with inner rib, corners radius 4",
+   "size_mm": [
+    79,
+    125,
+    170
+   ],
+   "joins": "two anchors in the concrete",
+   "photos": [
+    "g10-ph-bracket",
+    "g9-wall-boxes"
+   ],
+   "material": "Rusty bracket steel",
+   "details": [
+    "scaling rust below",
+    "old paint flakes",
+    "rust tear on the wall"
+   ]
+  },
+  {
+   "id": "supply",
+   "shape": "Steel conduit 21 across along the wall between both brackets with a round box at one end that holds the ballast wires",
+   "size_mm": [
+    2151,
+    60,
+    60
+   ],
+   "joins": "saddles every 700, locknuts at the box",
+   "photos": [
+    "g9-rust-box",
+    "g10-pb-conduits"
+   ],
+   "material": "Zinc plated steel",
+   "details": [
+    "white bloom",
+    "dust upper side"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "anchor",
+   "type": "hex nut on stud",
+   "head": "hex",
+   "drive": "hex 13",
+   "finish": "rusty",
+   "size_mm": [
+    13,
+    8
+   ],
+   "count": 4,
+   "where": "brackets",
+   "photos": [
+    "g10-ph-bolt"
+   ]
+  },
+  {
+   "id": "cap-screw",
+   "type": "pan head screw",
+   "head": "pan",
+   "drive": "cross slot",
+   "finish": "zinc",
+   "size_mm": [
+    8,
+    3
+   ],
+   "count": 4,
+   "where": "end caps",
+   "photos": [
+    "g10-pb-sub"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "tube",
+   "color": "cool white RGB 236,242,232 estimated",
+   "where": "whole length, weaker over the end rings; steady, old ones flicker at the ends"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "lampholders inside both end caps",
+   "standard": "two pin turn-in holder for T12 tubes, pins fully seated",
+   "depth_mm": 12,
+   "place": "both ends of the sleeve",
+   "each_place": "all 60 lamps"
+  }
+ ],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Cloudy clear sleeve",
+   "scan": [
+    "SurfaceImperfections003",
+    "Scratches005"
+   ],
+   "finish": "clear",
+   "rgb": [
+    0.784,
+    0.776,
+    0.737
+   ],
+   "roughness": [
+    0.12,
+    0.35
+   ],
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "upper half",
+     "how": "warm film"
+    },
+    {
+     "what": "flies",
+     "where": "lower inside",
+     "how": "dark specks"
+    },
+    {
+     "what": "scratches",
+     "where": "outside",
+     "how": "fine rings"
+    }
+   ],
+   "uv": "2000 by 230 strip at 512 px per m"
+  },
+  {
+   "name": "Lit tube",
+   "scan": [
+    "SurfaceImperfections014"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.565,
+    0.557,
+    0.529
+   ],
+   "roughness": [
+    0.3,
+    0.4
+   ],
+   "wear": [
+    {
+     "what": "burn rings",
+     "where": "both ends",
+     "how": "grey-brown 40 wide"
+    },
+    {
+     "what": "type print",
+     "where": "one end",
+     "how": "tiny black line"
+    },
+    {
+     "what": "dust",
+     "where": "top",
+     "how": "grey"
+    }
+   ],
+   "uv": "strip 1024 by 64 along the tube, with glow map"
+  },
+  {
+   "name": "Black plastic trim",
+   "scan": [
+    "Plastic004",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.06,
+    0.06,
+    0.065
+   ],
+   "roughness": [
+    0.45,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "top",
+     "how": "grey"
+    },
+    {
+     "what": "crack",
+     "where": "one rim",
+     "how": "thin pale line"
+    },
+    {
+     "what": "grime",
+     "where": "seal",
+     "how": "brown"
+    }
+   ],
+   "uv": "round parts on one 512 px trim sheet, 1024 px per m"
+  },
+  {
+   "name": "Rusty bracket steel",
+   "scan": [
+    "Rust003",
+    "Metal053C",
+    "PaintedMetal014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.396,
+    0.243,
+    0.196
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "scale",
+     "where": "lower side",
+     "how": "flaking layers"
+    },
+    {
+     "what": "old paint",
+     "where": "protected inner corner",
+     "how": "grey patches"
+    },
+    {
+     "what": "water marks",
+     "where": "wall edge",
+     "how": "dark run"
+    }
+   ],
+   "uv": "1024 px per m, two brackets with separate parts"
+  },
+  {
+   "name": "Zinc plated steel",
+   "scan": [
+    "Metal049B",
+    "Metal041A",
+    "Rust003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.52,
+    0.51,
+    0.48
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "dull bloom",
+     "where": "flat faces",
+     "how": "chalky grey film"
+    },
+    {
+     "what": "brown rust",
+     "where": "slots and edges",
+     "how": "orange-brown points"
+    },
+    {
+     "what": "driver marks",
+     "where": "slots",
+     "how": "bright burrs"
+    }
+   ],
+   "uv": "one 512 sheet for all small steel parts, 2048 px per m"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Rusty bracket steel",
+   "Cloudy clear sleeve"
+  ],
+  "labels and print": [
+   "tube"
+  ],
+  "seams and panel gaps": [
+   "sleeve",
+   "end-caps"
+  ],
+  "vents and grilles": {
+   "absent": "closed lamp"
+  },
+  "hinges and latches": {
+   "absent": "sleeve is pulled out by hand"
+  },
+  "feet and casters": {
+   "absent": "fixed on the wall"
+  },
+  "cables and strain relief": [
+   "supply"
+  ],
+  "welds": [
+   "brackets"
+  ],
+  "screens and lights": [
+   "tube"
+  ],
+  "back": [
+   "brackets",
+   "supply"
+  ],
+  "underside": [
+   "sleeve",
+   "brackets"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1500,
+   "keeps": "round sleeve and tube with pins, bracket rib"
+  },
+  {
+   "triangles": 700,
+   "keeps": "16 sided sleeve, no pins"
+  },
+  {
+   "triangles": 220,
+   "keeps": "8 sided tube, wedges"
+  },
+  {
+   "triangles": 40,
+   "keeps": "glowing box with two wedges"
+  }
+ ],
+ "steps": [
+  "Take tube length and bracket wedges from B225.",
+  "Make sleeve, tube and caps round.",
+  "Fold the brackets with inner rib and anchors.",
+  "Run conduit and box between them on the wall side.",
+  "Paint rust, flies and burn rings.",
+  "Set one in twelve lamps dark or with a weak flicker at the ends, all others steady."
+ ],
+ "proof": [
+  "Whole lamp beside B225.",
+  "End cap with pins, seal and bracket.",
+  "From below, lit.",
+  "Wall side with conduit and rust tear.",
+  "Row of four along a beam."
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Thick tube shape",
+   "chosen": "T12 tube in a clear sleeve",
+   "why": "keeps the 80 outline and gives a real lamp"
+  },
+  {
+   "question": "Flicker of old tubes",
+   "chosen": "five of sixty lamps, at the ends only",
+   "why": "an old tube flickers near its end rings when it wears out (general knowledge)"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g4-wraplit": {
+   "object": "fluorescent",
+   "source": "https://www.lighting-gallery.net/gallery/displayimage.php?pos=-60197",
+   "license": "unstated, reference use only"
+  },
+  "g27-nw-aged": {
+   "object": "news set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:Dirty_fluorescent_light_fixture_on_the_Red_Line.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-ballastopen": {
+   "object": "fluorescent",
+   "source": "https://www.thespruce.com/ballast-gone-ballistic-1152461",
+   "license": "unstated, reference use only"
+  },
+  "g4-tubeexplode": {
+   "object": "fluorescent",
+   "source": "https://publicism.info/engineering/wiring/10.html",
+   "license": "unstated, reference use only"
+  },
+  "g27-nw-tube": {
+   "object": "news set wall",
+   "source": "https://commons.wikimedia.org/wiki/File:D78_Stock_Philips_fluorescent_tube.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-ballast2": {
+   "object": "fluorescent",
+   "source": "https://diy.stackexchange.com/questions/98705/how-to-bypass-the-ballast-on-this-fluorescent-fixture",
+   "license": "unstated, reference use only"
+  },
+  "g4-ballast1": {
+   "object": "fluorescent",
+   "source": "https://diy.stackexchange.com/questions/267736/removing-and-replacing-flourescent-ballast",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bracket": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Switzerland-03650_-_Big_Wheel_keep_on_turning.._(23482589104),_pipe_clamps.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g9-wall-boxes": {
+   "object": "main power door",
+   "source": "https://www.pakutaso.com/en/20230547130post-46120.html",
+   "license": "unstated, reference use only"
+  },
+  "g9-rust-box": {
+   "object": "main power door",
+   "source": "https://www.ecmweb.com/violations/illustrated-catastrophes-rusty-box-and-exposed-live-parts",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-conduits": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Conduit_busduct.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bolt": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Bolt_Nice_Light.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-sub": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Electrical_panel_and_subpanel_with_cover_removed_from_subpanel.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

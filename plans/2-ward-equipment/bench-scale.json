@@ -1,0 +1,1205 @@
+{
+ "object": "Bench scale",
+ "slug": "bench-scale",
+ "file": "WardB_QC/game/LOD0/ScaleA04.glb",
+ "original": {
+  "features": [
+   "Low square box, 351 deep front to back by 311 wide, 114 tall on its feet",
+   "Thin flat platform covers nearly the whole top, 9 mm high, set in 15 mm from the case edges",
+   "Front is a full width slope, 36 degrees off level, 65 mm deep, holding one long recessed window 210 x 38 mm",
+   "Window glows dull blue-green, the only color on the object",
+   "Dark charcoal grey everywhere, slightly lighter on worn faces",
+   "A 38 x 14 mm slide control stands out on the left side near the back",
+   "Four round feet, 55 mm across and 23 mm tall, inset at the corners"
+  ],
+  "places": [
+   "ScaleA04 on the laboratory desk of the infirmary, underside at z 876 mm, one copy"
+  ],
+  "size_mm": [
+   350.7,
+   317.1,
+   113.8
+  ],
+  "game_mesh": "ScaleA04",
+  "game_triangles": 144
+ },
+ "current": {
+  "faults": [
+   "Red LED digits instead of the green-blue window of the original",
+   "Reads METRIC although no real balance carries that word there",
+   "Vent slots in the front face where no real balance has them",
+   "Flat one-color dark plastic, no scan texture, no wear at the keys",
+   "Platform is a plain slab, no pressed step, no skirt, no gap below",
+   "Underside and connectors not modeled"
+  ],
+  "keep": "Overall 351 x 317 x 114 mm envelope and the position on the desk",
+  "picture": "bench-scale.jpg"
+ },
+ "counterpart": {
+  "variant": "Mettler PM30-K top-loading balance, 32 kg x 1 g, as in the manual of 1998",
+  "why": "Same proportions as the game mesh (360 x 330 x 130 mm against 351 x 317 x 114), platform covering the whole top, one full width dark sloped front and a long window with a blue-green vacuum fluorescent display.",
+  "sources": [
+   "https://www.hylandscientific.com/product/mettler-toledo-pm30-k-toploading-balance/",
+   "https://www.labmakelaar.eu/shop/all/saleable/balances-and-scales/industrial-scales/mettler-toledo-pm30-scale-2/",
+   "https://cdn.shopify.com/s/files/1/0252/1228/9072/files/0680K-BALANCE.pdf (operating instructions, control drawing page 6, sizes page 47)",
+   "https://s-a-le.nl/product/1461-used-mettler-toledo-top-loading-balance-pm30/"
+  ],
+  "period": {
+   "introduced": "by 1998",
+   "source": "Operating instructions High-Capacity PM-Scales, copyright Mettler-Toledo GmbH 1998, print mark 9810: https://cdn.shopify.com/s/files/1/0252/1228/9072/files/0680K-BALANCE.pdf",
+   "note": "The manual lists the PM30-K, its size, connectors and fuse. The green fluorescent display and the brown-grey case are of the same series."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "real casing width, depth, height",
+   "mm": [
+    360,
+    330,
+    130
+   ],
+   "from": "operating instructions 0680K, page 47"
+  },
+  {
+   "what": "real platform width x depth",
+   "mm": [
+    350,
+    245
+   ],
+   "from": "operating instructions 0680K, page 47"
+  },
+  {
+   "what": "model casing width, depth, height over feet",
+   "mm": [
+    317,
+    351,
+    114
+   ],
+   "from": "game mesh ScaleA04 measured"
+  },
+  {
+   "what": "model platform width x depth x skirt",
+   "mm": [
+    308,
+    262,
+    30
+   ],
+   "from": "real platform scaled 0.88 in width and stretched to the game depth; skirt from side photo proportion"
+  },
+  {
+   "what": "front slope length and angle in degrees",
+   "mm": [
+    65,
+    36
+   ],
+   "from": "game mesh side view"
+  },
+  {
+   "what": "window opening",
+   "mm": [
+    128,
+    34
+   ],
+   "from": "photo proportion on PM30-K: 0.40 of front width"
+  },
+  {
+   "what": "casing seam height above bottom edge",
+   "mm": 34,
+   "from": "side photo: seam at 0.42 of casing height"
+  },
+  {
+   "what": "level bubble window diameter",
+   "mm": 13,
+   "from": "photo proportion against the 128 mm window"
+  },
+  {
+   "what": "levelling foot diameter x height",
+   "mm": [
+    36,
+    14
+   ],
+   "from": "side photo proportion; casing 91 mm + 14 mm + platform"
+  },
+  {
+   "what": "gap between platform skirt and casing",
+   "mm": 6,
+   "from": "side photo proportion"
+  },
+  {
+   "what": "power inlet opening",
+   "mm": [
+    27,
+    20
+   ],
+   "from": "IEC 60320 C14 snap-in face, library socket record iec-c14"
+  },
+  {
+   "what": "platform step across the depth",
+   "mm": 2.5,
+   "from": "side photo: ridge line 0.4 of the way from front, depth estimated from highlight width"
+  }
+ ],
+ "views": {
+  "front": [
+   "g2-bench-scale-front-lit",
+   "g2-bench-scale-key-panel"
+  ],
+  "back": [
+   "g2-bench-scale-back",
+   "g2-bench-scale-back-corner"
+  ],
+  "side": [
+   "g2-bench-scale-side"
+  ],
+  "top": [
+   "g2-bench-scale-top-lit",
+   "g2-bench-scale-manual-open"
+  ],
+  "underside": {
+   "none": "No photo from below a PM30 was found; the pictures used before showed the case of a model from 2010 with other feet and labels.",
+   "tried": [
+    "Mettler PM30 balance underside bottom view feet photo",
+    "Mettler PM6100 PM4600 balance teardown lower case bottom cover feet",
+    "Mettler operating manual 0680K, all drawings of its 52 pages"
+   ],
+   "instead": "Flat lower case with six screw wells, two screw feet behind and two fixed feet in front, placed as numbered in g2-bench-scale-manual-connections; one plain plug over the hanger opening named in the equipment list"
+  }
+ },
+ "parts": [
+  {
+   "id": "lower-case",
+   "shape": "Open tray, injection moulded, 317 x 351 mm with 1.5 degree draft on all walls, corner radius 9 mm, front lip rising to meet the upper case. 34 mm tall. Rear wall has one long recessed bay 250 x 22 x 6 mm for all connections.",
+   "size_mm": [
+    317,
+    351,
+    34
+   ],
+   "joins": "Meets the upper case at a 1.2 mm wide, 1 mm deep seam; held by 6 screws from below",
+   "photos": [
+    "g2-bench-scale-back",
+    "g2-bench-scale-side",
+    "g2-bench-scale-key-panel"
+   ],
+   "material": "Case plastic lower",
+   "details": [
+    "seam groove all round",
+    "rear connector bay with rounded ends",
+    "six recessed screw wells",
+    "two moulded foot bosses at the back, two fixed feet at the front"
+   ]
+  },
+  {
+   "id": "upper-case",
+   "shape": "Moulded hood that forms the deck under the platform and the sloped front. Deck 262 mm deep at 68 mm above the tray edge, front wall rises in a wedge to a ridge, then falls 36 degrees to the front edge. Corners 9 mm radius, ridge edge 2 mm radius.",
+   "size_mm": [
+    317,
+    351,
+    57
+   ],
+   "joins": "Sits on the lower case tongue in groove; carries the key panel in a 1.5 mm deep recess",
+   "photos": [
+    "g2-bench-scale-key-panel",
+    "g2-bench-scale-side",
+    "g2-bench-scale-display"
+   ],
+   "material": "Case plastic upper",
+   "details": [
+    "raised collar 32 mm dia round each of the four platform posts",
+    "drip lip along the ridge behind the panel",
+    "dust line in the corner between deck and wedge"
+   ]
+  },
+  {
+   "id": "key-panel",
+   "shape": "One moulded elastomer skin that fills the slope, 311 x 62 x 3 mm, with a raised rounded frame round the window and four raised key caps moulded in the same piece. Outer corners 6 mm, frame corners 5 mm, key caps 1.6 mm proud with 2 mm shadow channels round them.",
+   "size_mm": [
+    311,
+    62,
+    3
+   ],
+   "joins": "Glued into the recess of the upper case, 0.5 mm shadow gap all round",
+   "photos": [
+    "g2-bench-scale-key-panel",
+    "g2-bench-scale-display"
+   ],
+   "material": "Panel rubber",
+   "details": [
+    "round level window 13 mm at far left",
+    "keys Off, F with arrow, Print in the top row, each 38 x 17 mm",
+    "one long bar below, 128 x 17 mm, On, Menu, Re-Zero",
+    "window frame 3 mm wide, stands 1.5 mm proud"
+   ]
+  },
+  {
+   "id": "display-window",
+   "shape": "Smoked acrylic pane 128 x 34 x 2 mm set 3 mm below the frame edge, parallel to the slope. Behind it, 9 mm deeper, stands the flat glass display tube with visible faint unlit segments and a fine grid.",
+   "size_mm": [
+    128,
+    34,
+    2
+   ],
+   "joins": "Pressed in behind the rubber frame",
+   "photos": [
+    "g2-bench-scale-display",
+    "g2-bench-scale-front-lit",
+    "g2-bench-scale-top-lit"
+   ],
+   "material": "Smoked window",
+   "details": [
+    "lit segments 11 mm tall, slanted 6 degrees",
+    "unlit 8 shapes just visible",
+    "two small status boxes above the digits at left",
+    "ring of radial bars at right, one bar lit"
+   ]
+  },
+  {
+   "id": "platform",
+   "shape": "Stainless sheet 1.2 mm, folded: flat top 308 x 262 mm with a 2.5 mm pressed step across the width 105 mm behind the front edge, skirts 30 mm deep on all sides, front skirt folded back under at 40 degrees to clear the panel. Corner seams welded and ground, outside radius 3 mm.",
+   "size_mm": [
+    308,
+    262,
+    30
+   ],
+   "joins": "Rests loose on the carrier by its own weight, 6 mm above the casing on every side",
+   "photos": [
+    "g2-bench-scale-top-lit",
+    "g2-bench-scale-side",
+    "g2-bench-scale-connectors",
+    "g2-bench-scale-display"
+   ],
+   "material": "Brushed stainless",
+   "details": [
+    "brush grain runs left to right",
+    "pressed step catches a line of light",
+    "ground weld at each corner with grain crossing",
+    "inside of skirt 0.4 mm darker with dried drips"
+   ]
+  },
+  {
+   "id": "carrier",
+   "shape": "Flat pressed aluminium support 230 x 190 x 9 mm with 6 mm turned down edges, small lugs at the edges, one recess near a corner and four short pins below. Seen through the 6 mm gap and when the platform is lifted.",
+   "size_mm": [
+    230,
+    190,
+    9
+   ],
+   "joins": "Four pins below sit in the rubber grommets of the case; platform lies on top",
+   "photos": [
+    "g2-bench-scale-manual-open"
+   ],
+   "material": "Cast aluminium",
+   "details": [
+    "turned edge 6 mm",
+    "edge lugs 12 mm wide",
+    "recess 16 mm square",
+    "four pins 6 mm dia"
+   ]
+  },
+  {
+   "id": "posts",
+   "shape": "Four black rubber grommets on the raised case top, 24 mm dia x 9 mm, domed, each with a centre hole 6 mm for the pin of the platform support.",
+   "size_mm": [
+    24,
+    24,
+    15
+   ],
+   "joins": "Pressed into the collars of the weighing cell bridge; pins of the support stand in them",
+   "photos": [
+    "g2-bench-scale-manual-open"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "domed top with hole",
+    "2 mm gap round the collar",
+    "flattened ring where the support sits"
+   ]
+  },
+  {
+   "id": "levelling-feet",
+   "shape": "Two round screw feet at the rear corners, 36 mm dia x 10 mm, knurled rim of 64 teeth, flat face, on an M8 stem with a rubber button 14 mm dia below. They stand 4 mm past the side of the case so a thumb can turn them.",
+   "size_mm": [
+    36,
+    36,
+    14
+   ],
+   "joins": "M8 stem screws into the bosses of the lower case",
+   "photos": [
+    "g2-bench-scale-manual-connections",
+    "g2-bench-scale-side",
+    "g2-bench-scale-manual-open"
+   ],
+   "material": "Case plastic lower",
+   "details": [
+    "knurled rim",
+    "flat face with fine turning rings",
+    "rubber button proud by 1 mm",
+    "one is screwed 1.5 mm further out than the other"
+   ]
+  },
+  {
+   "id": "front-feet",
+   "shape": "Two fixed round feet, 24 mm dia x 12 mm, plastic ring with a soft rubber disc pressed in, 0.8 mm edge round.",
+   "size_mm": [
+    24,
+    24,
+    12
+   ],
+   "joins": "Pressed into sockets moulded in the lower case",
+   "photos": [
+    "g2-bench-scale-key-panel",
+    "g2-bench-scale-side"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "rubber disc worn flat and grey",
+    "lint stuck at the edge"
+   ]
+  },
+  {
+   "id": "hanger-plug",
+   "shape": "One black press-in plug 30 mm dia, thin, 1 mm proud, plain and slightly dished; it closes the opening for the weighing hanger.",
+   "size_mm": [
+    30,
+    30,
+    2
+   ],
+   "joins": "Pressed into a round hole in the centre of the lower case",
+   "photos": [
+    "g2-bench-scale-manual-connections"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "slight dish",
+    "sits 0.5 mm crooked"
+   ]
+  },
+  {
+   "id": "data-connectors",
+   "shape": "Two black 12-pin square connectors side by side in one steel plate, each 21 x 17 mm outside with rounded inner opening, 12 round contact holes in 3 rows, plate held by two jack screws.",
+   "size_mm": [
+    62,
+    20,
+    8
+   ],
+   "joins": "Plate screwed into the left part of the rear bay",
+   "photos": [
+    "g2-bench-scale-connectors",
+    "g2-bench-scale-plate",
+    "g2-bench-scale-back"
+   ],
+   "material": "Black glass-filled plastic",
+   "details": [
+    "12 holes of 1.6 mm in each",
+    "gold contacts deep in the holes",
+    "plate edge rusty at one screw"
+   ]
+  },
+  {
+   "id": "power-inlet",
+   "shape": "Standard three pin power inlet with cut upper corners, black, 27 x 20 mm opening, flange 40 x 22 mm with two countersunk screws, three flat pins 4 x 2 mm.",
+   "size_mm": [
+    40,
+    22,
+    24
+   ],
+   "joins": "Screwed into the right end of the rear bay",
+   "photos": [
+    "g2-bench-scale-back",
+    "g2-bench-scale-back-corner"
+   ],
+   "material": "Black glass-filled plastic",
+   "details": [
+    "pins 2 mm thick with rounded ends",
+    "opening 15 mm deep to the floor",
+    "flange screws"
+   ]
+  },
+  {
+   "id": "fuse-holder",
+   "shape": "Round black bayonet fuse cap 15 mm dia x 9 mm with a screwdriver slot 9 x 1.5 mm, seated in a round recess beside a small rating label.",
+   "size_mm": [
+    15,
+    15,
+    9
+   ],
+   "joins": "Screws into the rear bay left of the power inlet",
+   "photos": [
+    "g2-bench-scale-back",
+    "g2-bench-scale-back-corner"
+   ],
+   "material": "Black glass-filled plastic",
+   "details": [
+    "slot chewed at one end",
+    "rating label 16 x 8 mm below"
+   ]
+  },
+  {
+   "id": "mains-lead",
+   "shape": "Grey-black PVC cord 7 mm dia with a moulded socket plug 55 x 26 x 20 mm that fills the inlet, ribbed strain relief of 6 rings 25 mm long. Runs down behind the desk, 1.8 m, to the nearest wall outlet.",
+   "size_mm": [
+    1800,
+    7,
+    7
+   ],
+   "joins": "Plug seated 15 mm deep in the inlet; far end plugged into the outlet of the room",
+   "photos": [
+    "g2-bench-scale-plate",
+    "g2-bench-scale-top-lit"
+   ],
+   "material": "Cord PVC",
+   "details": [
+    "loose S-curve, touches the desk",
+    "kink 90 mm from the plug",
+    "ribbed strain relief both ends"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "case-screw",
+   "type": "machine screw M4",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc, dull",
+   "size_mm": [
+    8,
+    8,
+    3
+   ],
+   "count": 6,
+   "where": "recessed wells in the underside",
+   "photos": [
+    "g2-bench-scale-back-corner",
+    "g2-bench-scale-manual-connections"
+   ]
+  },
+  {
+   "id": "jack-screw",
+   "type": "screw M3",
+   "head": "pan",
+   "drive": "Phillips",
+   "finish": "zinc, spotted",
+   "size_mm": [
+    5.5,
+    5.5,
+    2
+   ],
+   "count": 2,
+   "where": "ends of the data connector plate",
+   "photos": [
+    "g2-bench-scale-connectors",
+    "g2-bench-scale-plate"
+   ]
+  },
+  {
+   "id": "inlet-screw",
+   "type": "countersunk screw M3",
+   "head": "countersunk",
+   "drive": "slotted",
+   "finish": "black oxide",
+   "size_mm": [
+    5.5,
+    5.5,
+    1
+   ],
+   "count": 2,
+   "where": "power inlet flange",
+   "photos": [
+    "g2-bench-scale-back",
+    "g2-bench-scale-back-corner"
+   ]
+  },
+  {
+   "id": "seal-screw",
+   "type": "round head screw 3 mm",
+   "head": "round",
+   "drive": "slotted",
+   "finish": "nickel, dull",
+   "size_mm": [
+    5,
+    5,
+    2
+   ],
+   "count": 2,
+   "where": "ends of the approval plate on the left side",
+   "photos": [
+    "g2-bench-scale-seal",
+    "g2-bench-scale-side"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "platform",
+   "travel": "lifts off straight up; sinks 0.8 mm under load",
+   "gap_mm": "6 to the casing on all sides"
+  },
+  {
+   "part": "levelling-feet",
+   "travel": "turn, 8 mm up or down",
+   "gap_mm": "1.5 between wheel rim and casing"
+  },
+  {
+   "part": "key-panel",
+   "travel": "each key 1.2 mm in",
+   "gap_mm": "key caps have a 2 mm channel round them"
+  }
+ ],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "display-window",
+   "color": "blue-green 120,255,200, soft halo 2 mm",
+   "where": "digits 0.0 with unit g, two status boxes and one bar of the ring; unlit segments stay at 3 percent"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "power-inlet",
+   "standard": "IEC 60320 C14",
+   "depth_mm": 15
+  },
+  {
+   "part": "data-connectors",
+   "standard": "two 12-way square data connectors, DATA I/O and GM",
+   "depth_mm": 7
+  }
+ ],
+ "marks": [
+  {
+   "id": "model",
+   "text": "ULTOR PM30-K",
+   "source": "photo g2-bench-scale-display, maker name replaced by ULTOR",
+   "size_mm": "44 x 5",
+   "place": "strip under the window on the key panel",
+   "sits": "printed flat, white on charcoal",
+   "only_here": false
+  },
+  {
+   "id": "keys",
+   "text": "Off; F; Print; On; Menu; Re-Zero",
+   "source": "photo g2-bench-scale-key-panel",
+   "size_mm": [
+    6,
+    2.6
+   ],
+   "place": "on the key caps",
+   "sits": "printed white, Re-Zero and On worn half away",
+   "only_here": false
+  },
+  {
+   "id": "type-plate",
+   "text": "ULTOR / TYPE PM30-K / SNR K83924 / 100/115 V~ 100mA / 200/230 V~ 70mA / 50-60 Hz",
+   "source": "photo g2-bench-scale-plate; maker lines and address left out",
+   "size_mm": [
+    62,
+    20
+   ],
+   "place": "left end of the rear bay",
+   "sits": "flat aluminium foil label, 0.2 mm, silver print on black",
+   "only_here": false
+  },
+  {
+   "id": "ports",
+   "text": "DATA I/O   GM",
+   "source": "photo g2-bench-scale-connectors",
+   "size_mm": [
+    36,
+    3.5
+   ],
+   "place": "above the data connectors",
+   "sits": "printed black on the bay floor",
+   "only_here": false
+  },
+  {
+   "id": "fuse",
+   "text": "T200mA/250V",
+   "source": "operating instructions 0680K page 47, 200 mA at 220 V",
+   "size_mm": [
+    16,
+    5
+   ],
+   "place": "under the fuse holder",
+   "sits": "small flat silver sticker",
+   "only_here": false
+  },
+  {
+   "id": "service-sticker",
+   "text": "CALIBRATED / DATE 03-05 / DUE 03-06 / BY",
+   "source": "photo g2-bench-scale-front-lit shows a green handwritten service sticker of this layout",
+   "size_mm": [
+    48,
+    30
+   ],
+   "place": "right side of the case, corner lifting 1 mm",
+   "sits": "flat paper label under clear film, slightly shiny",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "name": "Case plastic lower",
+   "scan": [
+    "Plastic013B",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    62,
+    63,
+    62
+   ],
+   "roughness": [
+    0.42,
+    0.62
+   ],
+   "uv": "Unwrapped by wall, seam at the bottom edges, 8 px per mm on one 2048 sheet; grain of the scan at real scale 0.4 mm",
+   "wear": [
+    {
+     "what": "dark hand grime",
+     "where": "rear corners where it is dragged",
+     "how": "brown-grey mask, edge blurred over 20 mm"
+    },
+    {
+     "what": "scuffs",
+     "where": "bottom 10 mm of all walls",
+     "how": "fine light lines along the desk direction"
+    },
+    {
+     "what": "dust",
+     "where": "rear bay floor and seam groove",
+     "how": "light grey, 35 percent, denser at the ends"
+    }
+   ]
+  },
+  {
+   "name": "Case plastic upper",
+   "scan": [
+    "Plastic013B",
+    "Fingerprints006"
+   ],
+   "finish": "textured",
+   "rgb": [
+    72,
+    73,
+    71
+   ],
+   "roughness": [
+    0.38,
+    0.58
+   ],
+   "uv": "Same sheet as the lower case, 8 px per mm, deck under the platform at 4 px per mm",
+   "wear": [
+    {
+     "what": "yellowed strip",
+     "where": "wedge behind the panel that sees daylight",
+     "how": "shift 6 percent toward yellow, no hard edge"
+    },
+    {
+     "what": "dried drips",
+     "where": "side walls below the platform skirt",
+     "how": "3 to 5 thin streaks with a darker end"
+    },
+    {
+     "what": "dust",
+     "where": "corner between deck and wedge",
+     "how": "continuous light line 3 mm wide"
+    }
+   ]
+  },
+  {
+   "name": "Panel rubber",
+   "scan": [
+    "Rubber004",
+    "Fingerprints002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    46,
+    48,
+    51
+   ],
+   "roughness": [
+    0.45,
+    0.75
+   ],
+   "uv": "Flat front projection, 12 px per mm, key print in the same map",
+   "wear": [
+    {
+     "what": "polished keys",
+     "where": "On and Re-Zero caps",
+     "how": "roughness down to 0.35 in a thumb oval"
+    },
+    {
+     "what": "worn print",
+     "where": "On, Re-Zero",
+     "how": "print alpha broken to 50 percent"
+    },
+    {
+     "what": "pale dust",
+     "where": "channels round the keys",
+     "how": "grey line in the bottom of each channel"
+    }
+   ]
+  },
+  {
+   "name": "Smoked window",
+   "scan": [
+    "SurfaceImperfections013",
+    "Fingerprints009"
+   ],
+   "finish": "clear",
+   "rgb": [
+    14,
+    18,
+    18
+   ],
+   "roughness": [
+    0.05,
+    0.28
+   ],
+   "uv": "One flat island, 14 px per mm, lit map on its own layer behind",
+   "wear": [
+    {
+     "what": "hairline scratches",
+     "where": "centre of the pane",
+     "how": "short, mostly horizontal, 15 percent"
+    },
+    {
+     "what": "wipe haze",
+     "where": "whole pane",
+     "how": "roughness arcs from a cloth"
+    },
+    {
+     "what": "dust",
+     "where": "lower edge at the frame",
+     "how": "1 mm light line"
+    }
+   ]
+  },
+  {
+   "name": "Brushed stainless",
+   "scan": [
+    "Metal012",
+    "Scratches003",
+    "Fingerprints008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    186,
+    186,
+    182
+   ],
+   "roughness": [
+    0.24,
+    0.46
+   ],
+   "uv": "Top as one island with grain left to right, skirts turned so grain runs along them, 8 px per mm",
+   "wear": [
+    {
+     "what": "use scratches",
+     "where": "middle of the platform",
+     "how": "random short arcs, brighter than the grain"
+    },
+    {
+     "what": "dull drag marks",
+     "where": "from the front edge inward",
+     "how": "roughness plus 0.12 in 8 mm wide lanes"
+    },
+    {
+     "what": "dried liquid rings",
+     "where": "two, rear left",
+     "how": "thin darker outline 60 mm across"
+    },
+    {
+     "what": "fingerprints",
+     "where": "skirt edges",
+     "how": "roughness only"
+    }
+   ]
+  },
+  {
+   "name": "Cast aluminium",
+   "scan": [
+    "Metal050A",
+    "SurfaceImperfections014"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    150,
+    150,
+    146
+   ],
+   "roughness": [
+    0.5,
+    0.7
+   ],
+   "uv": "Planar from top, 4 px per mm, mostly hidden",
+   "wear": [
+    {
+     "what": "grey oxide",
+     "where": "whole face",
+     "how": "patchy lighter clouds"
+    },
+    {
+     "what": "dust",
+     "where": "between ribs",
+     "how": "fills corners"
+    },
+    {
+     "what": "rub marks",
+     "where": "under the platform contact",
+     "how": "bright small spots"
+    }
+   ]
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    34,
+    34,
+    33
+   ],
+   "roughness": [
+    0.62,
+    0.88
+   ],
+   "uv": "Small box-mapped islands, 6 px per mm",
+   "wear": [
+    {
+     "what": "grey bloom",
+     "where": "grommet tops and foot discs",
+     "how": "15 percent lighter film"
+    },
+    {
+     "what": "compression ring",
+     "where": "grommets",
+     "how": "smoother ring 16 mm across"
+    },
+    {
+     "what": "lint",
+     "where": "edges of the feet",
+     "how": "short pale specks"
+    }
+   ]
+  },
+  {
+   "name": "Black glass-filled plastic",
+   "scan": [
+    "Plastic012B"
+   ],
+   "finish": "textured",
+   "rgb": [
+    30,
+    30,
+    31
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "uv": "Small islands, 12 px per mm for the faces with holes",
+   "wear": [
+    {
+     "what": "scrapes",
+     "where": "round the inlet mouth",
+     "how": "light grey lines from missed plugs"
+    },
+    {
+     "what": "dust",
+     "where": "inside corners",
+     "how": "light grey"
+    },
+    {
+     "what": "oxide bloom",
+     "where": "screw flange",
+     "how": "brown specks next to screws"
+    }
+   ]
+  },
+  {
+   "name": "Cord PVC",
+   "scan": [
+    "Rubber002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    58,
+    58,
+    57
+   ],
+   "roughness": [
+    0.4,
+    0.62
+   ],
+   "uv": "Strip along the cord, 5 px per mm, tiling every 200 mm",
+   "wear": [
+    {
+     "what": "scuffed grey",
+     "where": "where it bends over the desk edge",
+     "how": "lighter band 30 mm"
+    },
+    {
+     "what": "sticky dirt",
+     "where": "near the plug",
+     "how": "dark blotches"
+    },
+    {
+     "what": "flattened shine",
+     "where": "near the wall plug",
+     "how": "lower roughness"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "platform",
+   "lower-case",
+   "upper-case",
+   "key-panel"
+  ],
+  "labels and print": [
+   "key-panel",
+   "lower-case",
+   "data-connectors",
+   "fuse-holder"
+  ],
+  "seams and panel gaps": [
+   "lower-case",
+   "upper-case",
+   "platform"
+  ],
+  "vents and grilles": {
+   "absent": "No vents: the balance draws 8 VA and its casing is closed on every photo"
+  },
+  "hinges and latches": {
+   "absent": "No hinge or latch: the platform only lies on the carrier"
+  },
+  "feet and casters": [
+   "levelling-feet",
+   "front-feet"
+  ],
+  "cables and strain relief": [
+   "mains-lead",
+   "power-inlet"
+  ],
+  "welds": [
+   "platform"
+  ],
+  "screens and lights": [
+   "display-window"
+  ],
+  "back": [
+   "lower-case",
+   "data-connectors",
+   "power-inlet",
+   "fuse-holder"
+  ],
+  "underside": [
+   "lower-case",
+   "levelling-feet",
+   "hanger-plug"
+  ]
+ },
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 14000,
+   "keeps": "everything, knurls, grommets, connector holes, cord"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 5200,
+   "keeps": "all outlines; keys and connector holes from the normal map"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 1500,
+   "keeps": "case, platform with step and skirt, window, feet as cylinders"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 320,
+   "keeps": "case wedge, platform slab, lit window"
+  }
+ ],
+ "steps": [
+  "Block the case at 317 x 351 x 91 mm from the side profile in the game mesh; check the profile against g2-bench-scale-side before any bevel.",
+  "Cut the seam 34 mm above the lower edge as a real 1.2 x 1 mm groove; split into upper and lower case; add 9 mm corners and 1.5 degree draft.",
+  "Cut the rear bay 250 x 22 x 6 mm. Place, left to right seen from behind: type plate, data connectors, empty bay with blank cover, fuse holder, power inlet.",
+  "Model the key panel as one skin with window frame, four caps and the level window; set the smoked pane 3 mm deep and the lit display 9 mm behind it.",
+  "Fold the platform from 1.2 mm sheet with thickness, step and undercut nose; keep 6 mm air all round; add carrier, grommets and pins under it.",
+  "Build the underside: six screw wells with screws, two knurled screw feet, two fixed feet, one hanger plug. Set total height to 114 mm.",
+  "Route the mains lead from the plugged inlet over the desk edge to the wall outlet with sag; no part may pass through the desk.",
+  "Unwrap: case and platform share one 2048 sheet at 8 px per mm, panel, window and connectors share one 1024 sheet at 12 px per mm.",
+  "Paint base colors on the scans, then print, then wear in this order: sun shift, scuffs, scratches, grime, drips, dust, fingerprints in roughness only.",
+  "Bake normals for the grain and print edges, make the lit layer for digits and status boxes, then reduce to the three lower levels and compare outlines."
+ ],
+ "proof": [
+  "Front three-quarter beside g2-bench-scale-front-lit: digits glow blue-green, keys readable",
+  "Side view beside g2-bench-scale-side: nose undercut, 6 mm gap, foot wheel",
+  "Back beside g2-bench-scale-back: all four connections in order, lead plugged in",
+  "Underside with screw feet, plug and six screws",
+  "Top in grazing light: step line, brush grain and scratches",
+  "Overlay on the original game mesh from the front and the side: outline within 5 mm",
+  "In the room on the lab desk at eye height, window readable from 2 m"
+ ],
+ "reuse": [
+  "power inlet IEC C14 with flange (shared with centrifuge, bedside monitor)",
+  "moulded C13 plug and 7 mm cord",
+  "M3 and M4 Phillips screw heads"
+ ],
+ "decisions": [
+  {
+   "question": "Mettler is cream, the game scale is dark grey",
+   "chosen": "Dark warm grey case, charcoal panel, stainless platform",
+   "why": "The game mesh and its texture lead on color; early PM30 units with dark taupe front exist, see g2-bench-scale-front-lit"
+  },
+  {
+   "question": "Game mesh has four big round feet and a slide on the side",
+   "chosen": "Real feet: two screw feet behind, two fixed in front; the slide becomes the approval plate with two seal screws",
+   "why": "No balance of this type has a side slide; the plate sits at the same place on the real one"
+  },
+  {
+   "question": "Red display in the current model",
+   "chosen": "Blue-green fluorescent display",
+   "why": "The original window is blue-green and so is the real tube"
+  },
+  {
+   "question": "Platform support, grommets and feet",
+   "chosen": "Drawn from the PM manual of 1998, page 5 and 6",
+   "why": "The photos of these hidden parts were of a Mettler sold from about 2010. The manual of the real scale shows the flat support with four pins, the grommets in the case and the two screw feet."
+  }
+ ],
+ "open": [],
+ "class": "device",
+ "limits": [
+  {
+   "feature": "feet",
+   "original": "Four thick lumps 55 across, larger than on any scale",
+   "real": "Two small screw feet at the rear and two fixed rubber feet in front",
+   "photos": [
+    "g2-bench-scale-manual-connections",
+    "g2-bench-scale-side"
+   ],
+   "build": "Real screw feet 36 across with a knurled rim and two rubber feet 24 across"
+  },
+  {
+   "feature": "window",
+   "original": "One long strip with an even dull glow",
+   "real": "A smoked pane in a raised rubber frame with a digit tube deeper behind",
+   "photos": [
+    "g2-bench-scale-display",
+    "g2-bench-scale-front-lit",
+    "g2-bench-scale-top-lit"
+   ],
+   "build": "Smoked pane 3 deep with a green lit digit tube 9 behind it"
+  },
+  {
+   "feature": "keys",
+   "original": "None, the slope is bare",
+   "real": "Four raised key caps moulded in one rubber skin",
+   "photos": [
+    "g2-bench-scale-key-panel",
+    "g2-bench-scale-display"
+   ],
+   "build": "Rubber skin with four raised caps and printed words"
+  },
+  {
+   "feature": "platform",
+   "original": "A flat slab lying on the box",
+   "real": "Folded steel sheet with a pressed step and skirts over a gap",
+   "photos": [
+    "g2-bench-scale-top-lit",
+    "g2-bench-scale-side",
+    "g2-bench-scale-connectors"
+   ],
+   "build": "Folded sheet with step, 30 skirts and a clear gap to the case"
+  },
+  {
+   "feature": "rear",
+   "original": "Blank dark face",
+   "real": "Long bay with connectors, inlet, fuse and rating plate",
+   "photos": [
+    "g2-bench-scale-back",
+    "g2-bench-scale-back-corner",
+    "g2-bench-scale-plate"
+   ],
+   "build": "All connections in the bay and the cord plugged in"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "The first remake has a near black case under bright brushed steel, a strong and handsome contrast",
+   "kept": "Case goes back to dark charcoal and the steel stays bright with fine brush lines; no brown film over the whole top"
+  },
+  {
+   "better": "The rebuilt version has the right wedge front, a lit window and real rear connections",
+   "kept": "Shape, window and connections are kept"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary, laboratory desk",
+   "mission hospital (sr2_intbamishospital)",
+   "multiplayer copy of the prison"
+  ]
+ },
+ "photo_sources": {
+  "g2-bench-scale-front-lit": {
+   "object": "bench scale",
+   "source": "https://www.labmakelaar.eu/shop/all/saleable/balances-and-scales/industrial-scales/mettler-toledo-pm30-scale-2/",
+   "license": "unstated, reference use only"
+  },
+  "g2-bench-scale-key-panel": {
+   "object": "bench scale",
+   "source": "https://www.hylandscientific.com/product/mettler-toledo-pm30-k-toploading-balance/",
+   "license": "unstated, reference use only"
+  },
+  "g2-bench-scale-back": {
+   "object": "bench scale",
+   "source": "https://www.labmakelaar.eu/shop/all/saleable/balances-and-scales/industrial-scales/mettler-toledo-pm30-scale-2/",
+   "license": "unstated, reference use only"
+  },
+  "g2-bench-scale-back-corner": {
+   "object": "bench scale",
+   "source": "https://www.hylandscientific.com/product/mettler-toledo-pm30-k-toploading-balance/",
+   "license": "unstated, reference use only"
+  },
+  "g2-bench-scale-side": {
+   "object": "bench scale",
+   "source": "https://s-a-le.nl/product/1461-used-mettler-toledo-top-loading-balance-pm30/",
+   "license": "unstated, reference use only"
+  },
+  "g2-bench-scale-top-lit": {
+   "object": "bench scale",
+   "source": "https://www.cap-lab.fr/showroom/preparation/balances/p2207-1810-balance-mettler-toledo-pm30/",
+   "license": "unstated, reference use only"
+  },
+  "g2-bench-scale-display": {
+   "object": "bench scale",
+   "source": "https://www.hylandscientific.com/product/mettler-toledo-pm30-k-toploading-balance/",
+   "license": "unstated, reference use only"
+  },
+  "g2-bench-scale-connectors": {
+   "object": "bench scale",
+   "source": "https://s-a-le.nl/product/1461-used-mettler-toledo-top-loading-balance-pm30/",
+   "license": "unstated, reference use only"
+  },
+  "g2-bench-scale-plate": {
+   "object": "bench scale",
+   "source": "https://www.cap-lab.fr/showroom/preparation/balances/p2207-1810-balance-mettler-toledo-pm30/",
+   "license": "unstated, reference use only"
+  },
+  "g2-bench-scale-seal": {
+   "object": "bench scale",
+   "source": "https://www.cap-lab.fr/showroom/preparation/balances/p2207-1810-balance-mettler-toledo-pm30/",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,585 @@
+{
+ "object": "Red wall lamp with FIRE on both sides (fire alarm light)",
+ "slug": "corridor-fire-lamp",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   119,
+   84,
+   265
+  ],
+  "features": [
+   "red upright back plate with wide bevel",
+   "narrow white lens fin standing 64 out of the plate, front rounded",
+   "FIRE in dark red letters one below the other on both side faces",
+   "soft foot moulding between fin and plate"
+  ],
+  "places": [
+   "corridor walls between the ward doors",
+   "11 objects in sr2_intsrcuthospital, world x, height, z in metres: object 0 at -1124.5, -85.9, 290.2; object 1 at -1122.5, -85.9, 273.7; object 2 at -1113.8, -85.9, 277.1; object 3 at -1102.5, -85.9, 274.1; object 4 at -1112.5, -85.9, 265.7; object 5 at -1105.5, -85.9, 252.2; object 6 at -1100.7, -85.9, 259.1; object 7 at -1124.5, -85.9, 299.8; object 8 at -1121.9, -85.9, 259.1; object 9 at -1139.5, -85.9, 256.8; object 10 at -1130.3, -85.9, 253.1"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Cerberus Pyrotronics S17-FS single gang fire alarm strobe: red bevelled plate, white fin lens with upright FIRE on both sides",
+  "why": "It is the same object: narrow red bevelled plate, white projecting lens box, the word FIRE upright in red on both side faces.",
+  "sources": [
+   "https://firealarms.tv/?p=1435",
+   "https://firealarm.com/product/simplex-4904-9174/",
+   "https://patents.google.com/patent/US4694281A/en"
+  ],
+  "period": {
+   "introduced": "by 1987",
+   "source": "https://patents.google.com/patent/US4694281A/en",
+   "note": "Patent for a visual fire signal with flash tube on an alarm plate, published 15 September 1987, page opened. The first sale year of the S17-FS is not stated on the collection page."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole lamp",
+   "mm": [
+    119,
+    84,
+    265
+   ],
+   "from": "measured on the original mesh"
+  },
+  {
+   "what": "lens fin",
+   "mm": [
+    36,
+    64,
+    198
+   ],
+   "from": "measured on the original front and side pictures, 2 mm accuracy"
+  },
+  {
+   "what": "plate thickness with bevel",
+   "mm": [
+    15
+   ],
+   "from": "measured on the original top picture, 2 mm accuracy"
+  },
+  {
+   "what": "letter height",
+   "mm": [
+    31
+   ],
+   "from": "measured on the original side picture, 2 mm accuracy"
+  },
+  {
+   "what": "single gang box opening",
+   "mm": [
+    51,
+    76
+   ],
+   "from": "estimate, usual size of a US single gang box"
+  },
+  {
+   "what": "lens wall",
+   "mm": [
+    2
+   ],
+   "from": "estimate from g34-fl-right"
+  }
+ ],
+ "views": {
+  "front": [
+   "g34-fl-front",
+   "g34-fl-simplex"
+  ],
+  "back": [
+   "g34-fl-back"
+  ],
+  "side": [
+   "g34-fl-right",
+   "g34-fl-left"
+  ],
+  "top": [
+   "g34-fl-left",
+   "g34-fl-front"
+  ],
+  "underside": [
+   "g34-fl-right",
+   "g34-fl-gentex"
+  ]
+ },
+ "parts": [
+  {
+   "id": "back-plate",
+   "shape": "Pressed steel plate 119 x 265 with 14 wide sloped border and hollow rear, corners 2 radius, edge thickness 1.2",
+   "size_mm": [
+    119,
+    15,
+    265
+   ],
+   "joins": "Two screws into the wall box",
+   "photos": [
+    "g34-fl-front",
+    "g34-fl-back"
+   ],
+   "material": "red plate paint",
+   "details": [
+    "sloped border",
+    "flat field",
+    "screw holes",
+    "chipped corner"
+   ]
+  },
+  {
+   "id": "gasket",
+   "shape": "Black rubber frame 2 thick showing as a 1.5 line round the lens foot",
+   "size_mm": [
+    42,
+    4,
+    204
+   ],
+   "joins": "Pressed between lens and plate",
+   "photos": [
+    "g34-fl-left"
+   ],
+   "material": "black lens gasket",
+   "details": [
+    "thin dark line",
+    "one bulged corner"
+   ]
+  },
+  {
+   "id": "lens-fin",
+   "shape": "White milky box lens 36 x 198 standing 62 out, side draft 1 degree, front round with 14 radius, foot fillet of 9 as in the original",
+   "size_mm": [
+    36,
+    64,
+    198
+   ],
+   "joins": "Clips through the plate, gasket below",
+   "photos": [
+    "g34-fl-right",
+    "g34-fl-left"
+   ],
+   "material": "milky lens",
+   "details": [
+    "side draft",
+    "inner shadow of reflector",
+    "yellowed top",
+    "hair crack"
+   ]
+  },
+  {
+   "id": "flash-front",
+   "shape": "Clear front shell 30 wide over a small flash tube with ball shaped inner lens, kept inside the rounded front",
+   "size_mm": [
+    30,
+    12,
+    180
+   ],
+   "joins": "Snaps on the fin edges",
+   "photos": [
+    "g34-fl-front"
+   ],
+   "material": "clear flash lens",
+   "details": [
+    "ball lens",
+    "tube",
+    "reflector",
+    "dust"
+   ]
+  },
+  {
+   "id": "wires",
+   "shape": "Two red and two black leads 2.2 thick through a 17 bushing into the wall box, wire nuts at the ends",
+   "size_mm": [
+    17,
+    60,
+    40
+   ],
+   "joins": "Joined in the wall box behind the plate",
+   "photos": [
+    "g34-fl-back"
+   ],
+   "material": "black lens gasket",
+   "details": [
+    "bushing",
+    "four leads",
+    "wire nuts"
+   ]
+  },
+  {
+   "id": "wall-box",
+   "shape": "Steel single gang box 51 x 76 x 54 in the wall with a 2 plaster ring gap",
+   "size_mm": [
+    51,
+    54,
+    76
+   ],
+   "joins": "Set into the wall behind the plate",
+   "photos": [
+    "g34-fl-back"
+   ],
+   "material": "bare box steel",
+   "details": [
+    "plaster ring",
+    "knock-outs",
+    "paint line on the wall"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plate-screw",
+   "type": "6-32 x 1 inch oval head",
+   "head": "7 across",
+   "drive": "slot",
+   "finish": "red painted, bright slot",
+   "size_mm": [
+    3.5,
+    25
+   ],
+   "count": 2,
+   "where": "left and right of the fin at middle height",
+   "photos": [
+    "g34-fl-front"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [
+  {
+   "part": "lens-fin",
+   "color": "warm white 255,236,206, weak steady glow as in the original",
+   "where": "inside the lens, letters stay dark red"
+  }
+ ],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "fire",
+   "text": "FIRE",
+   "symbol": "",
+   "source": "Game texture HospFireLightDEC, letters one below the other",
+   "size_mm": [
+    24,
+    150
+   ],
+   "place": "both side faces of the fin",
+   "sits": "printed dark red 128,40,40"
+  },
+  {
+   "id": "maker",
+   "text": "ULTOR",
+   "symbol": "",
+   "source": "No fire alarm brand found in the library",
+   "size_mm": [
+    26,
+    5
+   ],
+   "place": "right plate field, upright",
+   "sits": "raised small letters",
+   "brand": "ULTOR"
+  }
+ ],
+ "materials": [
+  {
+   "name": "red plate paint",
+   "scan": [
+    "PaintedMetal002",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    164,
+    38,
+    34
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "chip",
+     "where": "two corners",
+     "how": "grey primer and steel"
+    },
+    {
+     "what": "wall paint line",
+     "where": "outer rim",
+     "how": "216,210,192 thin smear"
+    },
+    {
+     "what": "dust",
+     "where": "upper slope",
+     "how": "128,96,88"
+    }
+   ],
+   "uv": "Own strip on the shared sheet of this prop, 700 px per metre, seams on hidden edges"
+  },
+  {
+   "name": "milky lens",
+   "scan": [
+    "Plastic013A",
+    "Fingerprints001"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    226,
+    224,
+    210
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "yellowing",
+     "where": "top third",
+     "how": "214,200,150"
+    },
+    {
+     "what": "dust film",
+     "where": "top edge",
+     "how": "144,136,120"
+    },
+    {
+     "what": "fine scratches",
+     "where": "front edge",
+     "how": "dull lines"
+    },
+    {
+     "what": "letter wear",
+     "where": "lower E",
+     "how": "small gaps"
+    }
+   ],
+   "uv": "Own strip on the shared sheet of this prop, 700 px per metre, seams on hidden edges"
+  },
+  {
+   "name": "black lens gasket",
+   "scan": [
+    "Rubber004"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    26,
+    26,
+    26
+   ],
+   "roughness": [
+    0.6,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "upper line",
+     "how": "grey"
+    },
+    {
+     "what": "paint",
+     "where": "one side",
+     "how": "red edge"
+    },
+    {
+     "what": "dry crack",
+     "where": "corner",
+     "how": "fine"
+    }
+   ],
+   "uv": "Own strip on the shared sheet of this prop, 700 px per metre, seams on hidden edges"
+  },
+  {
+   "name": "clear flash lens",
+   "scan": [
+    "SurfaceImperfections003"
+   ],
+   "finish": "clear",
+   "rgb": [
+    214,
+    218,
+    220
+   ],
+   "roughness": [
+    0.05,
+    0.2
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "top",
+     "how": "grey"
+    },
+    {
+     "what": "scratch",
+     "where": "middle",
+     "how": "fine"
+    },
+    {
+     "what": "insect",
+     "where": "foot",
+     "how": "two dark dots"
+    }
+   ],
+   "uv": "Own strip on the shared sheet of this prop, 700 px per metre, seams on hidden edges"
+  },
+  {
+   "name": "bare box steel",
+   "scan": [
+    "Metal009"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    150,
+    152,
+    150
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "white bloom",
+     "where": "corners",
+     "how": "pale"
+    },
+    {
+     "what": "plaster",
+     "where": "rim",
+     "how": "216,212,200"
+    },
+    {
+     "what": "scratch",
+     "where": "screw",
+     "how": "bright"
+    }
+   ],
+   "uv": "Own strip on the shared sheet of this prop, 700 px per metre, seams on hidden edges"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "red plate paint",
+   "milky lens"
+  ],
+  "labels and print": [
+   "lens-fin"
+  ],
+  "seams and panel gaps": [
+   "gasket"
+  ],
+  "vents and grilles": {
+   "absent": "closed small lamp"
+  },
+  "hinges and latches": {
+   "absent": "clip lens, no hinge"
+  },
+  "feet and casters": {
+   "absent": "wall mounted"
+  },
+  "cables and strain relief": [
+   "wires"
+  ],
+  "welds": {
+   "absent": "pressed plate and moulded lens"
+  },
+  "screens and lights": [
+   "lens-fin",
+   "flash-front"
+  ],
+  "back": [
+   "back-plate"
+  ],
+  "underside": [
+   "lens-fin"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2100,
+   "keeps": "fillet, bevel, ball lens, tube, screws"
+  },
+  {
+   "triangles": 900,
+   "keeps": "fillet 2 steps, tube in the picture"
+  },
+  {
+   "triangles": 260,
+   "keeps": "plate with bevel, rounded fin 5 sided"
+  },
+  {
+   "triangles": 60,
+   "keeps": "plate and box"
+  }
+ ],
+ "steps": [
+  "Import object 0 of sr2_intsrcuthospital and keep size and fin place",
+  "Build the plate with sloped border and hollow rear",
+  "Build fin with fillet, draft and rounded front, then gasket line",
+  "Add flash parts inside, screws, wires and wall box",
+  "Set letters from the original texture on both sides, straight and equal",
+  "Paint yellowing, dust and paint line, two wear sets",
+  "Make four levels and compare front, both sides and q1"
+ ],
+ "proof": [
+  "q1 and q4 beside the original",
+  "Side close view beside g34-fl-right",
+  "Plate corner with chip and paint line",
+  "Lamp lit and unlit in the corridor",
+  "Row of three with two wear sets"
+ ],
+ "reuse": [
+  "34-hospital-props/corridor-call-light: wall box and lens skin"
+ ],
+ "decisions": [
+  {
+   "question": "Does it flash?",
+   "chosen": "No, steady",
+   "why": "The original shows a steady lit lens; a flash would be a new behaviour, so the flash tube stays off."
+  },
+  {
+   "question": "One size or real size?",
+   "chosen": "Original size",
+   "why": "The real single gang plate is about 115 high; the game lamp is 265 high and stays so."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g34-fl-front": {
+   "object": "corridor fire lamp",
+   "source": "https://firealarms.tv/?p=1435",
+   "license": "unstated, reference use only"
+  },
+  "g34-fl-simplex": {
+   "object": "corridor fire lamp",
+   "source": "https://firealarm.com/product/simplex-4904-9174/",
+   "license": "unstated, reference use only"
+  },
+  "g34-fl-back": {
+   "object": "corridor fire lamp",
+   "source": "https://firealarms.tv/?p=1435",
+   "license": "unstated, reference use only"
+  },
+  "g34-fl-right": {
+   "object": "corridor fire lamp",
+   "source": "https://firealarms.tv/?p=1435",
+   "license": "unstated, reference use only"
+  },
+  "g34-fl-left": {
+   "object": "corridor fire lamp",
+   "source": "https://firealarms.tv/?p=1435",
+   "license": "unstated, reference use only"
+  },
+  "g34-fl-gentex": {
+   "object": "corridor fire lamp",
+   "source": "https://firealarms.tv/collection/simplex-2903-9001",
+   "license": "unstated, reference use only"
+  }
+ }
+}

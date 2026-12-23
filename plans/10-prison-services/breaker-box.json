@@ -1,0 +1,649 @@
+{
+ "object": "Small rusty breaker box",
+ "slug": "breaker-box",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   282,
+   191,
+   449
+  ],
+  "features": [
+   "very rusty box in two steps: rear body 255 x 395 x 87, larger lid 282 x 449 x 87",
+   "light grey square plate 193 x 190 high on the front, 21 thick",
+   "rust picture runs over both steps while the plate is clean"
+  ],
+  "places": [
+   "two in sr2_intsrmisprison, 555 and 569"
+  ],
+  "frame": "width x, front toward minus y, z up; wall at the back"
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, only the game mesh",
+   "two plain blocks with one stretched rust picture"
+  ],
+  "keep": [
+   "size, stepped outline, rust, pale small door"
+  ]
+ },
+ "counterpart": {
+  "variant": "US surface load center, six breakers, about 10 by 16 in, with overlapping cover and small flip door, 1955 to 1965",
+  "why": "The step in the outline is a cover that overlaps its box, and the pale plate sits where such small panels have their flip door over the breakers. The photographed panels show door, breakers and circuit card.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Fuse_boxes (photographed panels)",
+   "https://www.mcmaster.com/electrical-panels (size class)"
+  ],
+  "year": "about 1960",
+  "period": {
+   "introduced": "by 1959",
+   "source": "https://patents.google.com/patent/US2871284/en (US patent 2871284, Enclosed panelboard mounting, granted 1959-01-27); https://patents.google.com/patent/US3202881/en (US patent 3202881, Electrical panelboard enclosure, granted 1965-08-24)",
+   "note": "Enclosed panelboards with rear body, inner plate and cover are in patents of 1959 and 1965 (the second by Square D), the years of the six breaker surface load center."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "rear body",
+   "mm": [
+    255,
+    87,
+    395
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "cover",
+   "mm": [
+    282,
+    87,
+    449
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "flip door",
+   "mm": [
+    193,
+    21,
+    190
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "breaker face",
+   "mm": [
+    25.4,
+    76
+   ],
+   "from": "1 in wide plug-in breakers"
+  },
+  {
+   "what": "breaker opening",
+   "mm": [
+    158,
+    92
+   ],
+   "from": "six breakers in two rows of three, turned sideways"
+  },
+  {
+   "what": "sheet",
+   "mm": 1.5,
+   "from": "16 gauge"
+  },
+  {
+   "what": "conduit nipple",
+   "mm": 26.7,
+   "from": "3/4 in conduit"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-bb-closed",
+   "g10-bb-box"
+  ],
+  "back": {
+   "none": "Mounted panels are never photographed from the wall side, so the rear stays unseen in public pictures.",
+   "tried": [
+    "load center back view knockouts",
+    "breaker panel rear mounting holes",
+    "old breaker box removed back side",
+    "Commons category Fuse boxes"
+   ],
+   "instead": "Flat rear sheet with three keyhole slots 7 by 14 and a row of ring knock-outs, taken from the inside view g10-pb-inside."
+  },
+  "side": [
+   "g10-bb-rust",
+   "g10-pb-sub"
+  ],
+  "top": [
+   "g10-pb-inside",
+   "g10-bb-rust"
+  ],
+  "underside": [
+   "g10-bb-rust"
+  ]
+ },
+ "parts": [
+  {
+   "id": "rear-body",
+   "shape": "Folded box 255 by 395 by 87 of 1.5 sheet, open to the front, with ring knock-outs 28 across on top, bottom and sides.",
+   "size_mm": [
+    255,
+    87,
+    395
+   ],
+   "joins": "three screws through keyholes into the wall",
+   "photos": [
+    "g10-bb-rust"
+   ],
+   "material": "Rusted panel steel",
+   "details": [
+    "lapped corners",
+    "one knock-out missing below",
+    "wall paint edge"
+   ]
+  },
+  {
+   "id": "cover",
+   "shape": "Deep folded cover overlapping the body by 13 to 27 each side, front edges 6 radius, square opening for the flip door.",
+   "size_mm": [
+    282,
+    87,
+    449
+   ],
+   "joins": "four corner screws into tabs of the body",
+   "photos": [
+    "g10-bb-closed",
+    "g10-bb-box"
+   ],
+   "material": "Rusted panel steel",
+   "details": [
+    "bent lower corner",
+    "rust-through hole 6 by 14 near the bottom edge",
+    "overlap gap 3"
+   ]
+  },
+  {
+   "id": "flip-door",
+   "shape": "Small pan door 193 by 190, 21 deep with folded rim and a finger tab 40 wide on the right.",
+   "size_mm": [
+    193,
+    21,
+    190
+   ],
+   "joins": "hinged at the left on two short knuckles",
+   "photos": [
+    "g10-bb-closed",
+    "g10-bb-open"
+   ],
+   "material": "Pale door enamel",
+   "details": [
+    "rim fold",
+    "spring dimple",
+    "old paint thicker at the edges"
+   ]
+  },
+  {
+   "id": "breakers",
+   "shape": "Six black breakers in two rows, each 25.4 wide with sloped nose and lever 9 by 16; one lever tripped to the middle.",
+   "size_mm": [
+    158,
+    40,
+    92
+   ],
+   "joins": "snapped behind the inner cover plate",
+   "photos": [
+    "g10-bb-inner",
+    "g10-bb-row",
+    "g10-bb-open"
+   ],
+   "material": "Black breaker plastic",
+   "details": [
+    "white rating numbers",
+    "lever ridges",
+    "gap 0.8 between units"
+   ]
+  },
+  {
+   "id": "inner-plate",
+   "shape": "Inner steel plate with breaker window, folded edge and two empty square blanks.",
+   "size_mm": [
+    180,
+    8,
+    176
+   ],
+   "joins": "two screws to the body",
+   "photos": [
+    "g10-bb-inner",
+    "g10-bb-open"
+   ],
+   "material": "Pale door enamel",
+   "details": [
+    "scratches at the window",
+    "pen marks beside each breaker"
+   ]
+  },
+  {
+   "id": "circuit-card",
+   "shape": "Paper card 150 by 140 behind the door with ruled lines and pen words.",
+   "size_mm": [
+    150,
+    0.4,
+    140
+   ],
+   "joins": "glued inside the flip door",
+   "photos": [
+    "g10-bb-inner",
+    "g10-bb-open"
+   ],
+   "material": "Circuit card",
+   "details": [
+    "brown water edge",
+    "one corner loose"
+   ]
+  },
+  {
+   "id": "conduit-entry",
+   "shape": "Two conduits 26.7 across, 90 long above the box with hex connectors and one below.",
+   "size_mm": [
+    33,
+    33,
+    90
+   ],
+   "joins": "lock ring in the top knock-outs",
+   "photos": [
+    "g10-pb-inside",
+    "g10-pb-pipes"
+   ],
+   "material": "Rusted panel steel",
+   "details": [
+    "set screw",
+    "thread turns",
+    "paint on upper end"
+   ],
+   "count": 3
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cover-screws",
+   "type": "round head screw 1/4 in",
+   "head": "12 across, 4 high",
+   "drive": "slot",
+   "finish": "rusty, one missing",
+   "size_mm": [
+    12,
+    12,
+    4
+   ],
+   "count": 4,
+   "where": "cover corners, 18 from the edges",
+   "photos": [
+    "g10-bb-closed",
+    "g10-bb-box"
+   ]
+  },
+  {
+   "id": "plate-screws",
+   "type": "pan head screw No. 8",
+   "head": "8 across",
+   "drive": "slot",
+   "finish": "zinc",
+   "size_mm": [
+    8,
+    8,
+    3
+   ],
+   "count": 2,
+   "where": "inner plate top and bottom",
+   "photos": [
+    "g10-bb-inner"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "flip-door",
+   "travel": "opens left 0 to 105 degrees",
+   "gap_mm": "1 all round, 6 from its inside to the levers"
+  },
+  {
+   "part": "breaker levers",
+   "travel": "tilt 34 degrees between on and off",
+   "gap_mm": "0.5 in the slot"
+  }
+ ],
+ "marks": [
+  {
+   "id": "card-words",
+   "text": "1 CELLS A  2 CELLS B  3 HALL  4 PUMP  5 SPARE  6 SPARE",
+   "source": "own wording in the manner of the hand-filled cards in g10-bb-inner",
+   "size_mm": [
+    120,
+    90
+   ],
+   "place": "circuit card",
+   "sits": "flat ink on paper"
+  },
+  {
+   "id": "ratings",
+   "text": "20",
+   "source": "plain ampere figure as on common breakers, g10-bb-row",
+   "size_mm": [
+    5,
+    4
+   ],
+   "place": "tip of each lever",
+   "sits": "flat white print"
+  },
+  {
+   "id": "door-word",
+   "text": "PANEL 2",
+   "source": "own stencil word",
+   "size_mm": [
+    90,
+    16
+   ],
+   "place": "flip door, upper third",
+   "sits": "flat black stencil, half rubbed off"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Rusted panel steel",
+   "scan": [
+    "Metal063",
+    "Metal064",
+    "Rust005",
+    "PaintedMetal009"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.24,
+    0.16,
+    0.1
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "heavy rust",
+     "where": "cover front and lower half",
+     "how": "scaly brown with orange powder"
+    },
+    {
+     "what": "paint islands",
+     "where": "upper cover edges and behind the door",
+     "how": "grey-green flakes with curled edge"
+    },
+    {
+     "what": "rust holes",
+     "where": "lower edge",
+     "how": "dark gap with thin border"
+    },
+    {
+     "what": "run marks",
+     "where": "under the cover screws",
+     "how": "orange streaks"
+    }
+   ],
+   "uv": "3 px per mm, front unique",
+   "scan_use": "Metal063 and Metal064 mixed by mask so both copies differ"
+  },
+  {
+   "name": "Pale door enamel",
+   "scan": [
+    "PaintedMetal014",
+    "Rust004",
+    "SurfaceImperfections008"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.47,
+    0.47,
+    0.44
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "rust bleed",
+     "where": "rim and hinge",
+     "how": "brown edge 2 to 6"
+    },
+    {
+     "what": "finger grime",
+     "where": "tab",
+     "how": "dark greasy patch"
+    },
+    {
+     "what": "scratches",
+     "where": "around the tab",
+     "how": "thin grey lines"
+    }
+   ],
+   "uv": "4 px per mm, outside and inside faces unwrapped flat",
+   "scan_use": "newer replacement door, less rust as in the original"
+  },
+  {
+   "name": "Black breaker plastic",
+   "scan": [
+    "Plastic010",
+    "SurfaceImperfections014",
+    "Scratches003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "between units",
+     "how": "grey fill"
+    },
+    {
+     "what": "polish",
+     "where": "lever tips",
+     "how": "smoother"
+    },
+    {
+     "what": "paint specks",
+     "where": "two faces",
+     "how": "cream dots"
+    }
+   ],
+   "uv": "6 px per mm, one breaker unwrapped and reused",
+   "scan_use": "fine grain only"
+  },
+  {
+   "name": "Circuit card",
+   "scan": [
+    "Paper001",
+    "SurfaceImperfections016",
+    "Smear004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.66,
+    0.6,
+    0.46
+   ],
+   "roughness": [
+    0.85,
+    0.97
+   ],
+   "wear": [
+    {
+     "what": "water ring",
+     "where": "lower third",
+     "how": "brown line"
+    },
+    {
+     "what": "folds",
+     "where": "loose corner",
+     "how": "soft crease"
+    },
+    {
+     "what": "finger dirt",
+     "where": "edges",
+     "how": "grey tint"
+    }
+   ],
+   "uv": "4 px per mm, card front as one flat island",
+   "scan_use": "paper fibre"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Rusted panel steel",
+   "Pale door enamel",
+   "Black breaker plastic",
+   "Circuit card"
+  ],
+  "labels and print": [
+   "flip-door",
+   "circuit-card",
+   "breakers"
+  ],
+  "seams and panel gaps": [
+   "cover",
+   "rear-body"
+  ],
+  "vents and grilles": {
+   "absent": "closed, only a rust hole"
+  },
+  "hinges and latches": [
+   "flip-door"
+  ],
+  "feet and casters": {
+   "absent": "wall mounted"
+  },
+  "cables and strain relief": [
+   "conduit-entry"
+  ],
+  "welds": [
+   "rear-body"
+  ],
+  "screens and lights": {
+   "absent": "no lamp or glass on this box"
+  },
+  "back": [
+   "rear-body"
+  ],
+  "underside": [
+   "rear-body",
+   "cover"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3000,
+   "keeps": "open-ready door, breakers with levers, folded cover, conduits"
+  },
+  {
+   "triangles": 900,
+   "keeps": "closed door, no inside"
+  },
+  {
+   "triangles": 260,
+   "keeps": "stepped box with door and baked screws"
+  },
+  {
+   "triangles": 60,
+   "keeps": "two boxes and plate"
+  }
+ ],
+ "steps": [
+  "Fold rear body and cover on the original steps, wall at the back plane.",
+  "Cut the front opening and fit the flip door at the original plate place.",
+  "Build inner plate, six breakers and card behind it.",
+  "Add connectors, conduits, screws and the rust hole with real thickness.",
+  "Move one cover corner 4 outward as a dent.",
+  "Unwrap front and door unique, breakers shared.",
+  "Mix both rust scans by mask, paint flakes and runs, bake one 1024 sheet; second version for 569.",
+  "Build four levels, inside only in the first.",
+  "Check door swing and that conduit ends meet the wall pipes or a cover ring."
+ ],
+ "proof": [
+  "Three quarter view beside original q1",
+  "Door open with breakers and card",
+  "Side view with cover step",
+  "Rust hole and corner at 100",
+  "Both wear versions"
+ ],
+ "decisions": [
+  {
+   "question": "What is the pale plate?",
+   "chosen": "A flip door over breakers",
+   "why": "Position and size fit a small load center door; it is thicker than any label."
+  },
+  {
+   "question": "Rust level",
+   "chosen": "Heavy on the cover, light on the door",
+   "why": "The game shows exactly this contrast, so the door reads as a later replacement."
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "reuse": [],
+ "open": [],
+ "photo_sources": {
+  "g10-bb-closed": {
+   "object": "breaker box",
+   "source": "https://commons.wikimedia.org/wiki/File:Eaton_circuit_breaker_panel_closed.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-bb-box": {
+   "object": "breaker box",
+   "source": "https://commons.wikimedia.org/wiki/File:Caja_secundaria_Interruptores.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-bb-rust": {
+   "object": "breaker box",
+   "source": "https://commons.wikimedia.org/wiki/File:220v_service_panel.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-sub": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Electrical_panel_and_subpanel_with_cover_removed_from_subpanel.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-inside": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Antarctica_electrical_panel,_wired.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-bb-open": {
+   "object": "breaker box",
+   "source": "https://commons.wikimedia.org/wiki/File:Eaton_circuit_breaker_panel_open.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-bb-inner": {
+   "object": "breaker box",
+   "source": "https://commons.wikimedia.org/wiki/File:Electrical_panel_opened.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-bb-row": {
+   "object": "breaker box",
+   "source": "https://commons.wikimedia.org/wiki/File:Distribution_board_in_Slovakia_07.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-pipes": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Conduit_and_damper_penetrations.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

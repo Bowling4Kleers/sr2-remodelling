@@ -1,0 +1,657 @@
+{
+ "object": "Speaker podium with gooseneck microphone (SRPS_Podium01)",
+ "slug": "podium",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   888,
+   622,
+   1419
+  ],
+  "features": [
+   "red-brown wood podium",
+   "straight body, dark plinth band at the floor",
+   "wider head box with sloped open top",
+   "reading board sunk inside the head box, dark",
+   "front of the head box higher than the speaker side",
+   "thin grey gooseneck microphone standing inside at the right rear, bent once, short round head",
+   "no words, no lamp"
+  ],
+  "places": [
+   "World position x, height, z in metres. 1 in sr2_intsrmispolice01: object 590 at -690.4, -1.5, 387.0. On the stage of the press room, front to the chairs."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "solid wood veneer lectern with sunk reading board and gooseneck microphone",
+  "why": "Closed wood lecterns with a wider head and a sunk sloped reading board are the normal speaker stand of halls; the speaker side is open with a shelf.",
+  "sources": [
+   "lectern from the speaker side - https://www.webstaurantstore.com/oklahoma-sound-600-mo-medium-oak-finish-aristocrat-floor-lectern/386600MO.html",
+   "plain lectern front - https://commons.wikimedia.org/wiki/File:Opening_ceremony_lectern_(52451828236).jpg",
+   "dark lectern before flags - https://commons.wikimedia.org/wiki/File:State_Reception_Room,_Rhode_Island_State_House.jpg",
+   "lectern with speaker - https://commons.wikimedia.org/wiki/File:2026_Veterans_Day_ceremony_by_the_United_States_Embassy_in_the_Philippines_on_November_7,_2026_-_55.jpg"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://commons.wikimedia.org/wiki/File:PotterParkMemorialDayCeremony2019LecternAndCeremonialBell.jpg",
+   "note": "The photo page shows an old wood lectern; the form has no product year. Gooseneck microphones on lecterns are normal before 2008, known to me and not read on an opened page."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "podium (888 x 622 x 1419)",
+   "mm": [
+    888,
+    622,
+    1419
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "body and head",
+   "mm": 1378,
+   "from": "mesh, without microphone"
+  },
+  {
+   "what": "head overhang",
+   "mm": 55,
+   "from": "mesh picture, 8 exact"
+  },
+  {
+   "what": "head height at the front",
+   "mm": 255,
+   "from": "mesh picture, 10 exact"
+  },
+  {
+   "what": "head height at the speaker side",
+   "mm": 45,
+   "from": "mesh picture, 10 exact"
+  },
+  {
+   "what": "plinth",
+   "mm": 115,
+   "from": "mesh picture, 10 exact"
+  },
+  {
+   "what": "microphone stem (63 x 29 x 278)",
+   "mm": [
+    63,
+    29,
+    278
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "microphone head (65 x 51 x 41)",
+   "mm": [
+    65,
+    51,
+    41
+   ],
+   "from": "mesh"
+  },
+  {
+   "what": "stem diameter",
+   "mm": 10,
+   "from": "normal gooseneck, estimate"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-pod-front",
+   "g32-pod-seal"
+  ],
+  "back": [
+   "g32-pod-back",
+   "g32-pod-behind"
+  ],
+  "side": [
+   "g32-pod-side"
+  ],
+  "top": [
+   "g32-pod-top",
+   "g32-pod-wood"
+  ],
+  "underside": {
+   "none": "No photo of the underside of a lectern was found.",
+   "tried": [
+    "lectern underside glides",
+    "podium bottom panel photo",
+    "wood lectern base casters bottom",
+    "oklahoma sound lectern bottom"
+   ],
+   "instead": "Closed bottom board with four round glides 25 across, dark dust line and cable hole near the speaker side."
+  }
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "Closed box of veneered boards 19 thick with mitred upright edges rounded 2, open toward the speaker with one shelf.",
+   "size_mm": [
+    790,
+    530,
+    1010
+   ],
+   "joins": "glued and screwed from inside",
+   "photos": [
+    "g32-pod-front",
+    "g32-pod-back"
+   ],
+   "material": "Red-brown cherry veneer",
+   "details": [
+    "the original shows a closed speaker side, so the opening is set as a flush door 560 x 700"
+   ]
+  },
+  {
+   "id": "head-box",
+   "shape": "Wider sloped head with rim 25 thick, front side 255 high, falling to the speaker side in a straight line.",
+   "size_mm": [
+    888,
+    622,
+    255
+   ],
+   "joins": "screwed on the body from below",
+   "photos": [
+    "g32-pod-side",
+    "g32-pod-wood"
+   ],
+   "material": "Red-brown cherry veneer",
+   "details": [
+    "rim polished where hands hold it"
+   ]
+  },
+  {
+   "id": "reading-board",
+   "shape": "Sloped board sunk 45 under the rim, with a book stop strip 18 high.",
+   "size_mm": [
+    830,
+    560,
+    19
+   ],
+   "joins": "on two side strips",
+   "photos": [
+    "g32-pod-back",
+    "g32-pod-top"
+   ],
+   "material": "Red-brown cherry veneer",
+   "details": [
+    "paper scratches",
+    "cable hole with rubber ring"
+   ]
+  },
+  {
+   "id": "plinth",
+   "shape": "Dark base band set back 6, straight, with a scuffed lower edge.",
+   "size_mm": [
+    790,
+    530,
+    115
+   ],
+   "joins": "glued to the body",
+   "photos": [
+    "g32-pod-seal"
+   ],
+   "material": "Dark cherry bars",
+   "details": [
+    "shoe marks on the speaker side"
+   ]
+  },
+  {
+   "id": "door",
+   "shape": "Flush veneered door 19 thick on the speaker side with a round finger hole 30 across and a 2 gap.",
+   "size_mm": [
+    560,
+    19,
+    700
+   ],
+   "joins": "two hidden hinges at the left",
+   "photos": [
+    "g32-pod-back"
+   ],
+   "material": "Red-brown cherry veneer",
+   "details": [
+    "gap 2"
+   ]
+  },
+  {
+   "id": "mic-base",
+   "shape": "Round screw flange with cable strain ring on the reading board.",
+   "size_mm": [
+    45,
+    45,
+    12
+   ],
+   "joins": "three screws",
+   "photos": [
+    "g32-pod-wood"
+   ],
+   "material": "Black microphone metal",
+   "details": [
+    "dust"
+   ]
+  },
+  {
+   "id": "mic-stem",
+   "shape": "Ribbed flexible stem 10 across with a stiff lower part, bent in the same line as the original.",
+   "size_mm": [
+    10,
+    63,
+    278
+   ],
+   "joins": "screwed in the flange",
+   "photos": [
+    "g32-pod-wood",
+    "g32-pod-behind"
+   ],
+   "material": "Black microphone metal",
+   "details": [
+    "rings 1.5 apart as normal texture"
+   ]
+  },
+  {
+   "id": "mic-head",
+   "shape": "Short round capsule with fine steel net and a foam cover pushed half on.",
+   "size_mm": [
+    32,
+    65,
+    41
+   ],
+   "joins": "screwed on the stem",
+   "photos": [
+    "g32-pod-seal",
+    "g32-pod-wood"
+   ],
+   "material": "Black foam",
+   "details": [
+    "foam torn at one side"
+   ]
+  },
+  {
+   "id": "glides",
+   "shape": "Four round dark glides 25 across and 5 high with a rounded edge under the bottom board.",
+   "size_mm": [
+    25,
+    25,
+    5
+   ],
+   "joins": "nailed to the bottom board",
+   "photos": [
+    "g32-pod-side"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "floor gap 5"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "M1",
+   "type": "flat head screw",
+   "head": "round 6",
+   "drive": "phillips",
+   "finish": "black",
+   "size_mm": [
+    6,
+    6,
+    1
+   ],
+   "count": 3,
+   "where": "microphone flange",
+   "photos": [
+    "g32-pod-wood"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "door",
+   "travel": "opens 100 degrees to the left",
+   "gap_mm": 2
+  },
+  {
+   "part": "stem",
+   "travel": "bends by hand",
+   "gap_mm": 0.5
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [
+  {
+   "part": "body",
+   "standard": "XLR three pin socket inside behind the door",
+   "depth_mm": 15
+  }
+ ],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Red-brown cherry veneer",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.32,
+    0.13,
+    0.065
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "rubbed corners",
+     "where": "outer corners and top edges",
+     "how": "paler bare wood 2 to 8 wide with a soft border"
+    },
+    {
+     "what": "hand film",
+     "where": "where people lean or grip",
+     "how": "darker, slightly shiny patches 40 to 120 wide"
+    },
+    {
+     "what": "short scratches",
+     "where": "lower third and edges",
+     "how": "pale lines 10 to 80 long, along and across the grain"
+    },
+    {
+     "what": "dust in joints",
+     "where": "inner corners and grooves",
+     "how": "grey line 1 to 3 wide"
+    }
+   ],
+   "uv": "Grain follows the long side of every board; own offset per board; 10.24 px per cm, edges on the trim sheet"
+  },
+  {
+   "name": "Dark cherry bars",
+   "scan": [
+    "Wood066",
+    "european_walnut_veneer_05",
+    "SurfaceImperfections003",
+    "Scratches002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.13,
+    0.045,
+    0.028
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "rubbed corners",
+     "where": "outer corners and top edges",
+     "how": "paler bare wood 2 to 8 wide with a soft border"
+    },
+    {
+     "what": "hand film",
+     "where": "where people lean or grip",
+     "how": "darker, slightly shiny patches 40 to 120 wide"
+    },
+    {
+     "what": "short scratches",
+     "where": "lower third and edges",
+     "how": "pale lines 10 to 80 long, along and across the grain"
+    },
+    {
+     "what": "dust in joints",
+     "where": "inner corners and grooves",
+     "how": "grey line 1 to 3 wide"
+    }
+   ],
+   "uv": "Grain follows the long side of every board; own offset per board; 10.24 px per cm, edges on the trim sheet"
+  },
+  {
+   "name": "Black microphone metal",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "roughness": [
+    0.35,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "rubbed bend",
+     "where": "middle of the stem",
+     "how": "grey metal"
+    },
+    {
+     "what": "dust",
+     "where": "flange",
+     "how": "film"
+    },
+    {
+     "what": "scratches",
+     "where": "screw heads",
+     "how": "bright"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Black foam",
+   "scan": [
+    "Fabric031"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "roughness": [
+    0.95,
+    1.0
+   ],
+   "wear": [
+    {
+     "what": "tear",
+     "where": "one side",
+     "how": "pale fibres"
+    },
+    {
+     "what": "dust",
+     "where": "top",
+     "how": "grey"
+    },
+    {
+     "what": "pressed spot",
+     "where": "front",
+     "how": "smoother"
+    }
+   ],
+   "uv": "Small tile at 40 px per cm"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.055,
+    0.055,
+    0.057
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey floor dust",
+     "where": "lower half",
+     "how": "fine grey film with rubbed tracks"
+    },
+    {
+     "what": "flattened edge",
+     "where": "floor contact ring",
+     "how": "smoother, 1 to 3 wide"
+    },
+    {
+     "what": "dry pale bloom",
+     "where": "sides",
+     "how": "slightly paler clouds"
+    }
+   ],
+   "uv": "Along the length on a shared strip at 10.24 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Red-brown cherry veneer",
+   "Dark cherry bars",
+   "Black microphone metal"
+  ],
+  "labels and print": {
+   "absent": "no words in the original"
+  },
+  "seams and panel gaps": [
+   "body",
+   "door"
+  ],
+  "vents and grilles": {
+   "absent": "no openings"
+  },
+  "hinges and latches": [
+   "door"
+  ],
+  "feet and casters": [
+   "glides"
+  ],
+  "cables and strain relief": [
+   "mic-base"
+  ],
+  "welds": {
+   "absent": "glued wood"
+  },
+  "screens and lights": {
+   "absent": "no lamp in the original"
+  },
+  "back": [
+   "door",
+   "body"
+  ],
+  "underside": [
+   "glides"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2300,
+   "keeps": "stem and head round, door gap, book stop, rounded rim"
+  },
+  {
+   "triangles": 900,
+   "keeps": "stem with 6 sides, no hinges"
+  },
+  {
+   "triangles": 260,
+   "keeps": "stem with 3 sides"
+  },
+  {
+   "triangles": 48,
+   "keeps": "body and head as two boxes, slope kept"
+  }
+ ],
+ "steps": [
+  "Build body, plinth and sloped head at the original sizes",
+  "Sink the reading board and add the book stop",
+  "Cut the door on the speaker side",
+  "Follow the original microphone line with a round stem and capsule",
+  "Texture with grain upright on the body and along the rim",
+  "Wear: rim polish, paper scratches, shoe marks",
+  "Compare every view with the original pictures and correct what differs"
+ ],
+ "proof": [
+  "Front, speaker side and side view beside the original",
+  "View from the speaker into the head box",
+  "Close view of microphone and flange",
+  "Low view of plinth",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [
+  "veneer shared with chief-memorial-plaque"
+ ],
+ "decisions": [
+  {
+   "question": "Seal on the front?",
+   "chosen": "No seal, plain front",
+   "why": "The original front is plain; the seal hangs on the wall behind it."
+  },
+  {
+   "question": "Closed or open speaker side?",
+   "chosen": "Closed with a flush door",
+   "why": "The original shows a plain board there; a door keeps this look and gives the lectern a use."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g32-pod-front": {
+   "object": "podium",
+   "source": "https://commons.wikimedia.org/wiki/File:Opening_ceremony_lectern_(52451828236).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g32-pod-seal": {
+   "object": "podium",
+   "source": "https://commons.wikimedia.org/wiki/File:State_Reception_Room,_Rhode_Island_State_House.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g32-pod-back": {
+   "object": "podium",
+   "source": "https://www.webstaurantstore.com/oklahoma-sound-600-mo-medium-oak-finish-aristocrat-floor-lectern/386600MO.html",
+   "license": "unstated, reference use only"
+  },
+  "g32-pod-behind": {
+   "object": "podium",
+   "source": "https://commons.wikimedia.org/wiki/File:2026_Veterans_Day_ceremony_by_the_United_States_Embassy_in_the_Philippines_on_November_7,_2026_-_55.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g32-pod-side": {
+   "object": "podium",
+   "source": "https://commons.wikimedia.org/wiki/File:PotterParkMemorialDayCeremony2019LecternAndCeremonialBell.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g32-pod-top": {
+   "object": "podium",
+   "source": "https://commons.wikimedia.org/wiki/File:Shtender.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g32-pod-wood": {
+   "object": "podium",
+   "source": "https://commons.wikimedia.org/wiki/File:Alice_Bah_Kuhnke_2010-11-30_001.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

@@ -1,0 +1,502 @@
+{
+ "object": "row of six steel cover plates with frames at the loading area",
+ "frame": "Origin on the ground at the middle of the bounding box, Z up, long row along Y.",
+ "covers": "Object 1035 (six plates) and object 1034 (their six frames) in sr2_chunk140.",
+ "original": {
+  "size_mm": [
+   7829,
+   11546,
+   113
+  ],
+  "features": [
+   "six large rectangular frames in an L-shaped row",
+   "closed brown rusty plates inside the frames",
+   "one frame and plate shifted and turned by about 15 degrees over its neighbor",
+   "grey blotchy zinc frames 100 deep"
+  ],
+  "places": [
+   "loading area beside the concrete platforms in sr2_chunk140"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet",
+   "game mesh: plates are single flat pictures, turned plate cuts into the next frame"
+  ],
+  "keep": [
+   "six places and sizes, the turned one, brown plates and grey frames"
+  ]
+ },
+ "counterpart": {
+  "period": {
+   "introduced": "generic",
+   "source": "Flat steel cover plates in angle frames need no model; rolled steel floor plate is documented in 1930: Marine Review, June 1930, page 78, advertisement for A.W. diamond pattern rolled steel floor plate (https://images.maritimehistoryofthegreatlakes.ca/126737/page/80), seen as a search result, page not opened",
+   "note": "Plain steel plate and angle have not changed in form for decades, so no product year is needed."
+  },
+  "variant": "Steel floor cover plates (road or trench plates) in angle frames",
+  "why": "The brown texture is a closed steel sheet with scratches and rust, so the object is a set of heavy cover plates, not an open grate; photographed plate decks show the same joints, bolts and wear.",
+  "sources": [
+   "Library photos g10-gr-plate, g10-gr-close, g10-gr-rusty",
+   "Library photo g9-hatch-open (steel floor door underside)",
+   "Commons photo g17-br-exp (steel edge angles in concrete)"
+  ]
+ },
+ "dimensions": [
+  {
+   "what": "whole field",
+   "mm": [
+    7829,
+    11546,
+    113
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "frame 1",
+   "mm": [
+    4232,
+    3088
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "frames 2 and 3",
+   "mm": [
+    4019,
+    2679
+   ],
+   "from": "original mesh, second one 3809 x 2679"
+  },
+  {
+   "what": "frames 4 to 6",
+   "mm": [
+    [
+     3809,
+     2252
+    ],
+    [
+     3809,
+     2252
+    ],
+    [
+     3809,
+     2262
+    ]
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "frame depth",
+   "mm": 100,
+   "from": "original mesh"
+  },
+  {
+   "what": "turn of the shifted frame",
+   "mm": 15,
+   "from": "original mesh, degrees, read from the top view"
+  },
+  {
+   "what": "plate thickness",
+   "mm": 20,
+   "from": "estimate, usual heavy cover plate"
+  },
+  {
+   "what": "gap plate to frame",
+   "mm": 8,
+   "from": "estimate"
+  },
+  {
+   "what": "frame bar width",
+   "mm": 90,
+   "from": "estimate from the original top view"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-gr-plate",
+   "g17-br-exp"
+  ],
+  "back": [
+   "g9-hatch-open"
+  ],
+  "side": [
+   "g17-br-exp",
+   "g10-gr-landing"
+  ],
+  "top": [
+   "g10-gr-plate",
+   "g10-gr-close"
+  ],
+  "underside": [
+   "g9-hatch-open"
+  ]
+ },
+ "parts": [
+  {
+   "id": "L1-frame",
+   "count": 6,
+   "shape": "Frame of heavy angle steel, level leg 90 outward and 100 deep upright leg, mitred and welded corners, inner ledge 40 wide that carries the plate.",
+   "size_mm": [
+    3809,
+    2252,
+    100
+   ],
+   "joins": "lies in the ground, 13 above it",
+   "photos": [
+    "g17-br-exp",
+    "g11-td-steel"
+   ],
+   "material": "Aged zinc frame steel",
+   "details": [
+    "weld bead at mitres",
+    "ground anchor ears each metre",
+    "one bent corner",
+    "dirt packed along the ledge",
+    "six frames in the measured sizes"
+   ]
+  },
+  {
+   "id": "L2-plate",
+   "count": 6,
+   "shape": "Closed steel plate 20 thick with rounded corners of 25, slightly bowed 6 mm in the middle, one weld seam across.",
+   "size_mm": [
+    3720,
+    2160,
+    20
+   ],
+   "joins": "lies on the ledge, gap 8 all around",
+   "photos": [
+    "g10-gr-plate",
+    "g10-gr-rusty"
+   ],
+   "material": "Brown rusted deck plate",
+   "details": [
+    "countersunk bolts at the corners",
+    "tire scuffs",
+    "lifted edge with bright scraped rim",
+    "paint number remains without readable text"
+   ]
+  },
+  {
+   "id": "L3-lift-point",
+   "count": 12,
+   "shape": "Sunk lifting pocket with a round bar across it, 90 wide and 35 deep, rubber dirt inside.",
+   "size_mm": [
+    120,
+    90,
+    35
+   ],
+   "joins": "welded below a cut in the plate",
+   "photos": [
+    "g11-td-steel",
+    "g9-hatch-open"
+   ],
+   "material": "Aged zinc frame steel",
+   "details": [
+    "round bar 16",
+    "worn rim",
+    "standing dirt"
+   ]
+  },
+  {
+   "id": "L4-stiffener",
+   "count": 18,
+   "shape": "Flat bars 80 x 12 on edge under each plate, three per plate.",
+   "size_mm": [
+    2100,
+    12,
+    80
+   ],
+   "joins": "fillet welded under L2, ends 60 before the ledge",
+   "photos": [
+    "g9-hatch-open"
+   ],
+   "material": "Brown rusted deck plate",
+   "details": [
+    "stitch welds",
+    "seen on the lifted plate edge"
+   ]
+  },
+  {
+   "id": "L5-shifted-plate",
+   "count": 1,
+   "shape": "The fourth frame lies loose on top: turned 15 degrees, one corner resting on the neighbor frame and tilted 1.5 degrees, so it no longer cuts through it.",
+   "size_mm": [
+    4120,
+    3100,
+    170
+   ],
+   "joins": "rests on L1 of the neighbor and on the ground",
+   "photos": [
+    "g10-gr-plate",
+    "g9-hatch-open"
+   ],
+   "material": "Aged zinc frame steel",
+   "details": [
+    "drag scratches on the plate below",
+    "gravel under the low side",
+    "stiffener visible in the gap"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "corner-bolts",
+   "type": "countersunk bolt M16",
+   "head": "30 across, flush",
+   "drive": "hex socket",
+   "finish": "dirty steel",
+   "size_mm": [
+    30,
+    30,
+    2
+   ],
+   "count": 24,
+   "where": "one at each plate corner; four missing with open holes",
+   "photos": [
+    "g10-gr-plate"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "L5-shifted-plate",
+   "travel": "fixed in its shifted place",
+   "gap_mm": "up to 60 at the raised side"
+  }
+ ],
+ "marks": [
+  {
+   "id": "rating",
+   "text": "ULTOR 20 T",
+   "source": "plain weld-bead letters, no artwork needed",
+   "size_mm": [
+    300,
+    90,
+    2
+   ],
+   "place": "near one corner of two plates",
+   "sits": "raised weld bead, worn flat in part",
+   "brand": "ULTOR"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Brown rusted deck plate",
+   "scan": [
+    "MetalPlates010",
+    "rusty_metal_04",
+    "Rust003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.27,
+    0.19,
+    0.1
+   ],
+   "roughness": [
+    0.55,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "dark scratches",
+     "where": "walking line and stair opening",
+     "how": "thin long lines as in the original brown plate picture"
+    },
+    {
+     "what": "orange rust",
+     "where": "weld seams and plate edges",
+     "how": "bands 20 to 60 wide"
+    },
+    {
+     "what": "water rings",
+     "where": "low corners",
+     "how": "dried dark edges"
+    },
+    {
+     "what": "dents",
+     "where": "middle of plates",
+     "how": "flat bowls up to 8 deep across 300"
+    }
+   ],
+   "uv": "Plates 1.2 x 2.4 m share two sheets at 1 px per mm, turned and mirrored, detail picture at 4 px per mm, seams and dirt in vertex color masks",
+   "scan_use": ""
+  },
+  {
+   "name": "Aged zinc frame steel",
+   "scan": [
+    "Metal041A",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.45,
+    0.46,
+    0.45
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "white rust",
+     "where": "level faces",
+     "how": "chalk blotches as in the original grey picture"
+    },
+    {
+     "what": "brown rust",
+     "where": "weld corners and scraped edges",
+     "how": "thin rims and tears"
+    },
+    {
+     "what": "concrete smear",
+     "where": "outer edge",
+     "how": "grey crust remains"
+    }
+   ],
+   "uv": "Strip along the bar at 1 px per mm, detail picture at 4 px per mm",
+   "scan_use": ""
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Brown rusted deck plate",
+   "Aged zinc frame steel"
+  ],
+  "labels and print": [
+   "L2-plate"
+  ],
+  "seams and panel gaps": [
+   "L1-frame",
+   "L2-plate"
+  ],
+  "vents and grilles": {
+   "absent": "closed plates in the original texture"
+  },
+  "hinges and latches": [
+   "L3-lift-point"
+  ],
+  "feet and casters": [
+   "L1-frame"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable in the original"
+  },
+  "welds": [
+   "L1-frame",
+   "L4-stiffener"
+  ],
+  "screens and lights": {
+   "absent": "the original is unlit"
+  },
+  "back": [
+   "L4-stiffener"
+  ],
+  "underside": [
+   "L4-stiffener",
+   "L5-shifted-plate"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 3000,
+   "keeps": "angle profile, rounded plate corners, pockets, bolts, stiffeners at the lifted plate"
+  },
+  {
+   "triangles": 1100,
+   "keeps": "no bolts, pockets as pictures, frames with ledge"
+  },
+  {
+   "triangles": 380,
+   "keeps": "frames as boxes with recessed plates"
+  },
+  {
+   "triangles": 110,
+   "keeps": "six plates with frame in the picture, turned one tilted"
+  }
+ ],
+ "lod_check": "outline difference at most 1, 2 and 4 percent of the length",
+ "steps": [
+  "Trace the six frame rectangles from the original top view, including the shifted one.",
+  "Build one mitred angle profile corner and make the six frames with straight lengths between the corners.",
+  "Build plates with bow, rounded corners, seam, bolt places and lifting pockets.",
+  "Tilt the shifted frame and plate so its corner rests on the neighbor and check with a section that nothing cuts through.",
+  "Add stiffeners below and gravel contact at the low side.",
+  "Lay out plate sheets with a different turn each, paint scuffs, drag marks and dirt along the ledges.",
+  "Make levels 1 to 3 and compare with the original top and side views."
+ ],
+ "proof": [
+  "Top view beside the original",
+  "Low view along the row at 1.6 m eye height",
+  "Shifted plate corner at 0.5 m",
+  "Lifting pocket and bolt at 0.3 m",
+  "Section through frame, ledge and plate",
+  "Levels 0 to 3"
+ ],
+ "reuse": [
+  "deck plate sheet from fire-escape",
+  "zinc sheet from roof-air-unit"
+ ],
+ "decisions": [
+  {
+   "question": "Open grate or closed plate?",
+   "chosen": "Closed steel plate",
+   "why": "The list calls it a grate, but the texture is a solid brown sheet without holes."
+  },
+  {
+   "question": "Shifted frame",
+   "chosen": "Keep it and tilt it slightly",
+   "why": "It is a visible feature; the small tilt removes the cut through its neighbor."
+  },
+  {
+   "question": "Choice of brand",
+   "chosen": "ULTOR in weld bead",
+   "why": "The lookup lists no game brand for a grate or plate."
+  }
+ ],
+ "file": "none yet",
+ "slug": "loading-grate",
+ "open": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "photo_sources": {
+  "g10-gr-plate": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-br-exp": {
+   "object": "metal bridge",
+   "source": "https://commons.wikimedia.org/wiki/File:Canadian_Bridge_Expansion_Joint.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g9-hatch-open": {
+   "object": "fence gate indoor",
+   "source": "https://accessdoorsandpanels.com/30-x-48-type-q-steel-floor-hatch-angle-frame",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-landing": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Laufgitter_Treppe_und_Laufgitter-Gang_P4420737-HDR.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-close": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Texture_P7150108.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g11-td-steel": {
+   "object": "tower door",
+   "source": "https://www.etsy.com/listing/1732916589/custom-hatch-door-for-easy-cellar-and",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-rusty": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Tread_metal_rusty.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}

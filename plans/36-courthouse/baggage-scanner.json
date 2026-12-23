@@ -1,0 +1,819 @@
+{
+ "object": "Baggage x-ray station of the lobby: two mirrored belt counters with black tunnel hoods",
+ "slug": "baggage-scanner",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1401,
+   2222,
+   6758
+  ],
+  "features": [
+   "two equal halves in one line with the hoods toward each other and about 290 between them, each 1389 wide, 2222 high and 3232 long",
+   "pale counter body on a black plinth 167 high",
+   "dark rim with a thin bronze line below it",
+   "roller field of many narrow brown-grey rollers",
+   "big black hood with cut upper corners over the inner end, reaching down over the side of the counter",
+   "pale grey tunnel frame",
+   "curtain of eight black strips at every tunnel mouth",
+   "one red signal lamp on top"
+  ],
+  "places": [
+   "World position x, height, z in metres. 10 in sr2_intdtmiscourt_lbby: object 208 at -607.7, 19.5, -907.3; object 209 at -613.9, 19.5, -905.3; object 210 at -612.9, 19.5, -908.8; object 211 at -610.8, 19.9, -906.3; object 212 at -608.7, 19.5, -903.8; object 219 at -599.1, 19.5, -937.4; object 238 at -604.4, 19.5, -938.9; object 239 at -602.2, 19.9, -936.4; object 240 at -600.1, 19.5, -933.9; object 242 at -605.3, 19.5, -935.4. Halves, belts and strip curtains are separate meshes; the lamp on top has its own plan red-alarm-lamp."
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "floor standing conveyor x-ray scanner built into counters",
+  "why": "Hood, tunnel frame, strip curtain and roller table follow the real scanner photos of the shared library; the closed counter body follows the original.",
+  "sources": [
+   "whole scanner - https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "tunnel mouth with strips - https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "rear end - https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "belt and rollers - https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "roller table - https://sigmaequipment.com/equipment/used/dynavision-910-se-43512"
+  ],
+  "period": {
+   "introduced": "by 1975",
+   "source": "https://patents.google.com/patent/US3919467A/en (US patent 3919467, X-ray baggage inspection system, granted 1975)",
+   "note": "Patent page opened, title and date read there. Together with US patent 4047035, Baggage inspection device, granted 1977 (page opened too), it proves the machine type long before 2008. The page text for its drawings was not readable."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "one half (1389 x 2222 x 3232)",
+   "mm": [
+    1389,
+    2222,
+    3232
+   ],
+   "from": "mesh L208"
+  },
+  {
+   "what": "counter (1232 x 1017 x 3216)",
+   "mm": [
+    1232,
+    1017,
+    3216
+   ],
+   "from": "mesh L208"
+  },
+  {
+   "what": "hood (1389 x 1485 x 1361)",
+   "mm": [
+    1389,
+    1485,
+    1361
+   ],
+   "from": "mesh L208"
+  },
+  {
+   "what": "tunnel frame (1223 x 1124 x 80)",
+   "mm": [
+    1223,
+    1124,
+    80
+   ],
+   "from": "mesh L208"
+  },
+  {
+   "what": "plinth height",
+   "mm": 167,
+   "from": "mesh L208"
+  },
+  {
+   "what": "curtain strip (94 x 1006 x 8)",
+   "mm": [
+    94,
+    1006,
+    8
+   ],
+   "from": "mesh L211"
+  },
+  {
+   "what": "curtain strip spacing",
+   "mm": 135,
+   "from": "mesh L211"
+  },
+  {
+   "what": "cut hood corner",
+   "mm": 84,
+   "from": "mesh L208, own reading from the height steps"
+  },
+  {
+   "what": "roller across",
+   "mm": 32,
+   "from": "reckoned from the roller texture, estimate"
+  },
+  {
+   "what": "gap between rollers",
+   "mm": 8,
+   "from": "reckoned from the roller texture, estimate"
+  }
+ ],
+ "views": {
+  "front": [
+   "g32-xr-whole",
+   "g32-xr-end"
+  ],
+  "back": [
+   "g32-xr-end2"
+  ],
+  "side": [
+   "g32-xr-edge",
+   "g32-xr-table"
+  ],
+  "top": [
+   "g32-xr-belt",
+   "g32-xr-table"
+  ],
+  "underside": {
+   "none": "No photo that looks below a baggage scanner was found; the pages list casters and leveling feet in words only.",
+   "tried": [
+    "x-ray baggage scanner underside photo leveling feet casters frame below conveyor roller table side bearings close up used equipment"
+   ],
+   "instead": "Closed steel base frame of 60 x 40 box section with four round leveling feet 60 across, 10 above the floor and hidden behind the dark plinth."
+  }
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "Closed counter of pale painted steel panels, three fields per long side with 3 wide joints, corners rounded 4.",
+   "size_mm": [
+    1232,
+    850,
+    3216
+   ],
+   "joins": "on the plinth frame",
+   "photos": [
+    "g32-xr-edge",
+    "g32-xr-whole"
+   ],
+   "material": "Pale scanner panel",
+   "details": [
+    "quarter turn locks at the panel edges",
+    "trolley scuffs",
+    "stains below the rim"
+   ]
+  },
+  {
+   "id": "plinth",
+   "shape": "Dark set forward base strip 167 high round the counter, welded corners, small gap to the floor.",
+   "size_mm": [
+    1389,
+    167,
+    3232
+   ],
+   "joins": "bolted to the frame",
+   "photos": [
+    "g32-xr-whole"
+   ],
+   "material": "Blue-grey painted steel",
+   "details": [
+    "kick marks",
+    "wax line",
+    "two leveling feet behind it"
+   ]
+  },
+  {
+   "id": "rim",
+   "shape": "Dark raised frame round the roller field with a thin bronze strip below, inner lip against bags.",
+   "size_mm": [
+    1240,
+    142,
+    3224
+   ],
+   "joins": "screwed on the body",
+   "photos": [
+    "g32-xr-table"
+   ],
+   "material": "Blue-grey painted steel",
+   "details": [
+    "long polished rub marks",
+    "bronze line with brown film"
+   ]
+  },
+  {
+   "id": "rollers",
+   "shape": "Row of true round steel rollers with end caps in side bearings, each turned a little different.",
+   "size_mm": [
+    1010,
+    32,
+    32
+   ],
+   "joins": "spring axles in the side rails",
+   "photos": [
+    "g32-xr-table",
+    "g32-xr-belt"
+   ],
+   "material": "Worn roller steel",
+   "details": [
+    "dull running band in the middle",
+    "dark ends",
+    "lint wound on two ends"
+   ]
+  },
+  {
+   "id": "belt",
+   "shape": "Black rubber belt through the tunnel with a woven underside, joint line across, over the last rollers.",
+   "size_mm": [
+    960,
+    6,
+    1500
+   ],
+   "joins": "round the drive drum in the hood",
+   "photos": [
+    "g32-xr-belt"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "grey tracks of bags",
+    "one glued joint",
+    "frayed edge"
+   ]
+  },
+  {
+   "id": "hood",
+   "shape": "Large box of folded sheet with bevelled long edges, reaching down over both counter sides, two service covers behind.",
+   "size_mm": [
+    1389,
+    1485,
+    1361
+   ],
+   "joins": "four corner bolts to the frame",
+   "photos": [
+    "g32-xr-whole",
+    "g32-xr-end2"
+   ],
+   "material": "Blue-grey painted steel",
+   "details": [
+    "fine panel joints",
+    "hand smears near the mouth",
+    "dents at the lower corner"
+   ]
+  },
+  {
+   "id": "tunnel-frame",
+   "shape": "Pale grey inner frame 80 deep with rounded inside corners, set 20 in from the hood edge.",
+   "size_mm": [
+    1223,
+    1124,
+    80
+   ],
+   "joins": "screwed in the hood mouth",
+   "photos": [
+    "g32-xr-end",
+    "g32-xr-end2"
+   ],
+   "material": "Pale scanner panel",
+   "details": [
+    "scraped lower corners",
+    "black rubber traces"
+   ]
+  },
+  {
+   "id": "curtain",
+   "shape": "Eight heavy black strips side by side, small gaps, slightly curled ends and different lengths as in the original.",
+   "size_mm": [
+    94,
+    1006,
+    8
+   ],
+   "joins": "clamped under a flat bar behind the frame",
+   "photos": [
+    "g32-xr-end",
+    "g32-xr-end2"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "pale scratches",
+    "two strips caught open",
+    "cut lower corners"
+   ]
+  },
+  {
+   "id": "console-cable",
+   "shape": "Thick black cable from the lower rear cover to a floor box, with strain relief at both ends.",
+   "size_mm": [
+    14,
+    14,
+    900
+   ],
+   "joins": "plug at the cover, plate in the floor",
+   "photos": [
+    "g32-xr-end2",
+    "g32-xr-console"
+   ],
+   "material": "Black rubber",
+   "details": [
+    "lies flat with one soft bend"
+   ]
+  },
+  {
+   "id": "stop-knob",
+   "shape": "Red mushroom stop knob in a yellow round plate on the rim beside the tunnel, both halves.",
+   "size_mm": [
+    40,
+    30,
+    40
+   ],
+   "joins": "screwed through the rim",
+   "photos": [
+    "g32-xr-end",
+    "g32-xr-console"
+   ],
+   "material": "Red stop plastic",
+   "details": [
+    "rubbed face",
+    "dirt ring"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "panel-lock",
+   "type": "quarter turn lock",
+   "head": "round",
+   "drive": "slot",
+   "finish": "dull zinc",
+   "size_mm": [
+    16,
+    2,
+    12
+   ],
+   "count": 12,
+   "where": "edges of the long side panels",
+   "photos": [
+    "g32-xr-edge"
+   ]
+  },
+  {
+   "id": "hood-bolt",
+   "type": "cap screw",
+   "head": "round",
+   "drive": "hex socket",
+   "finish": "black",
+   "size_mm": [
+    13,
+    8,
+    30
+   ],
+   "count": 4,
+   "where": "lower hood corners",
+   "photos": [
+    "g32-xr-end2"
+   ]
+  },
+  {
+   "id": "frame-screw",
+   "type": "machine screw",
+   "head": "pan",
+   "drive": "cross",
+   "finish": "dull zinc",
+   "size_mm": [
+    8,
+    3,
+    14
+   ],
+   "count": 10,
+   "where": "tunnel frame",
+   "photos": [
+    "g32-xr-end"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "rollers",
+   "travel": "turn only when a bag moves; still in the game",
+   "gap_mm": "8"
+  },
+  {
+   "part": "curtain strips",
+   "travel": "swing up to 60 degrees when a bag passes",
+   "gap_mm": "3"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Pale scanner panel",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.52,
+    0.5,
+    0.46
+   ],
+   "roughness": [
+    0.42,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "trolley scuffs",
+     "where": "150 to 500 height",
+     "how": "dark lines 20 to 150 long"
+    },
+    {
+     "what": "run marks",
+     "where": "below the rim",
+     "how": "thin grey streaks"
+    },
+    {
+     "what": "chips",
+     "where": "panel edges",
+     "how": "1 to 3 wide with rust rim"
+    },
+    {
+     "what": "hand film",
+     "where": "near the tunnel",
+     "how": "cloudy ovals"
+    }
+   ],
+   "uv": "World size mapping at 10.24 px per cm"
+  },
+  {
+   "name": "Blue-grey painted steel",
+   "scan": [
+    "PaintedMetal014",
+    "Metal041A",
+    "Scratches002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.2,
+    0.21,
+    0.22
+   ],
+   "roughness": [
+    0.4,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "chips to bare metal",
+     "where": "outer edges and lower corners",
+     "how": "0.5 to 4 wide, dark steel with a thin rust rim"
+    },
+    {
+     "what": "rubbed dull patches",
+     "where": "at hand height",
+     "how": "smoother and slightly darker, soft border"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 200",
+     "how": "black and grey rubber lines 10 to 90 long"
+    },
+    {
+     "what": "grey dust",
+     "where": "upper faces",
+     "how": "soft film with wiped tracks"
+    }
+   ],
+   "uv": "Large faces at 5.12 px per cm, edges and small parts on the trim sheet at 10.24 px per cm"
+  },
+  {
+   "name": "Worn roller steel",
+   "scan": [
+    "Metal009",
+    "Metal013",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.33,
+    0.29,
+    0.28
+   ],
+   "roughness": [
+    0.3,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "running band",
+     "where": "middle two thirds",
+     "how": "brighter fine cross scratches"
+    },
+    {
+     "what": "dark ends",
+     "where": "outer 60",
+     "how": "brown grease film"
+    },
+    {
+     "what": "dents",
+     "where": "single rollers",
+     "how": "small dull spots"
+    }
+   ],
+   "uv": "One roller strip with six versions"
+  },
+  {
+   "name": "Red stop plastic",
+   "scan": [
+    "Plastic012B",
+    "SurfaceImperfections003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.5,
+    0.07,
+    0.05
+   ],
+   "roughness": [
+    0.3,
+    0.5
+   ],
+   "wear": [
+    {
+     "what": "rubbed face",
+     "where": "top",
+     "how": "matt middle"
+    },
+    {
+     "what": "dirt ring",
+     "where": "edge",
+     "how": "dark line"
+    },
+    {
+     "what": "scratches",
+     "where": "side",
+     "how": "short pale lines"
+    }
+   ],
+   "uv": "Small round island at 10.24 px per cm"
+  },
+  {
+   "name": "Thin bronze strip",
+   "scan": [
+    "Metal008",
+    "Metal048C",
+    "Scratches003",
+    "Fingerprints002",
+    "SurfaceImperfections003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.44,
+    0.31,
+    0.17
+   ],
+   "roughness": [
+    0.3,
+    0.58
+   ],
+   "wear": [
+    {
+     "what": "brown film",
+     "where": "inner corners and lower edges",
+     "how": "dark soft line 1 to 4 wide"
+    },
+    {
+     "what": "bright rubbed places",
+     "where": "outer edges and tops within reach of hands",
+     "how": "lighter gold tone, smoother"
+    },
+    {
+     "what": "fine cleaning scratches",
+     "where": "flat faces",
+     "how": "thin curved lines in all directions"
+    },
+    {
+     "what": "dust",
+     "where": "upper faces",
+     "how": "thin grey film"
+    }
+   ],
+   "uv": "Shared bronze sheet, flat faces at 10.24 px per cm, edges on a strip"
+  },
+  {
+   "name": "Black rubber",
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.055,
+    0.055,
+    0.057
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grey floor dust",
+     "where": "lower half",
+     "how": "fine grey film with rubbed tracks"
+    },
+    {
+     "what": "flattened edge",
+     "where": "floor contact ring",
+     "how": "smoother, 1 to 3 wide"
+    },
+    {
+     "what": "dry pale bloom",
+     "where": "sides",
+     "how": "slightly paler clouds"
+    }
+   ],
+   "uv": "Along the length on a shared strip at 10.24 px per cm"
+  },
+  {
+   "name": "Dull zinc hardware",
+   "scan": [
+    "Metal041A",
+    "Metal049B",
+    "SurfaceImperfections008"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "bright drive edges",
+     "where": "screw recesses",
+     "how": "sharper brighter metal, dark centre"
+    },
+    {
+     "what": "rust dots",
+     "where": "edges near the floor",
+     "how": "0.5 to 2 wide orange-brown"
+    },
+    {
+     "what": "grey oxide film",
+     "where": "flat faces",
+     "how": "cloudy, darker toward corners"
+    }
+   ],
+   "uv": "Small shared hardware sheet at 20 px per cm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Pale scanner panel",
+   "Blue-grey painted steel",
+   "Worn roller steel",
+   "Black rubber"
+  ],
+  "labels and print": {
+   "absent": "the original station has no text; none is added"
+  },
+  "seams and panel gaps": [
+   "body",
+   "hood",
+   "rim"
+  ],
+  "vents and grilles": {
+   "absent": "vents would sit in the hidden rear of the hood; the original shows closed faces"
+  },
+  "hinges and latches": [
+   "body"
+  ],
+  "feet and casters": [
+   "plinth"
+  ],
+  "cables and strain relief": [
+   "console-cable"
+  ],
+  "welds": [
+   "plinth",
+   "hood"
+  ],
+  "screens and lights": {
+   "absent": "the counter itself is not lit; its red lamp is the plan red-alarm-lamp"
+  },
+  "back": [
+   "hood",
+   "tunnel-frame"
+  ],
+  "underside": [
+   "plinth",
+   "body"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 9800,
+   "keeps": "every roller round, strips, joints, locks, cable"
+  },
+  {
+   "triangles": 4200,
+   "keeps": "eight sided rollers, strips flat"
+  },
+  {
+   "triangles": 1000,
+   "keeps": "body, hood, frame, roller field as texture"
+  },
+  {
+   "triangles": 180,
+   "keeps": "two boxes per half"
+  }
+ ],
+ "steps": [
+  "Build one half from mesh L208 and mirror only its placing, not its rubbed marks",
+  "Lay the rollers one by one between the side rails with real axles",
+  "Build the hood as folded sheet with bevels and set the pale frame and curtain in both mouths",
+  "Add belt, stop knob, panel locks and cable with both ends joined",
+  "Copy the length differences of the curtain strips from L211",
+  "Put the lamp of red-alarm-lamp on the hood at its original place",
+  "Paint scuffs by height and run marks under the rim"
+ ],
+ "proof": [
+  "Both halves beside the original from two corners",
+  "View along the rollers with round ends",
+  "Close view of the curtain and tunnel frame",
+  "Close view of rim, bronze strip and panel joint",
+  "Rear view with cable at both ends",
+  "Mirror test: words in the pictures of the room read the right way round before any left or right side is built",
+  "Outline of the new model laid over the original front, side and top picture: difference at most 1 percent of the size"
+ ],
+ "reuse": [
+  "strip curtain, belt and roller parts of 32-police-station/baggage-x-ray"
+ ],
+ "decisions": [
+  {
+   "question": "Is the scanner one of ours already?",
+   "chosen": "New plan, not the police one",
+   "why": "The police scanner has another mesh, open legs and other sizes; only details are shared."
+  },
+  {
+   "question": "Add a screen?",
+   "chosen": "No screen on the body",
+   "why": "The original station shows none; an operator screen belongs to the desk beside it."
+  },
+  {
+   "question": "Add the stop knob?",
+   "chosen": "Yes, small and on the rim",
+   "why": "Every scanner photo shows a stop knob; it does not change the outline."
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g32-xr-whole": {
+   "object": "baggage x ray",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "license": "unstated, reference use only"
+  },
+  "g32-xr-end": {
+   "object": "baggage x ray",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "license": "unstated, reference use only"
+  },
+  "g32-xr-end2": {
+   "object": "baggage x ray",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "license": "unstated, reference use only"
+  },
+  "g32-xr-edge": {
+   "object": "baggage x ray",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "license": "unstated, reference use only"
+  },
+  "g32-xr-table": {
+   "object": "baggage x ray",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "license": "unstated, reference use only"
+  },
+  "g32-xr-belt": {
+   "object": "baggage x ray",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "license": "unstated, reference use only"
+  },
+  "g32-xr-console": {
+   "object": "baggage x ray",
+   "source": "https://sigmaequipment.com/equipment/used/dynavision-910-se-43512",
+   "license": "unstated, reference use only"
+  },
+  "3": {
+   "object": "skylight",
+   "source": "https://solarinnovations.com/our-products/aluminum-structures/canopies",
+   "license": "unstated, reference use only"
+  }
+ }
+}

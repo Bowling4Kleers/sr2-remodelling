@@ -1,0 +1,635 @@
+{
+ "object": "Square galvanized air duct kit with elbows, outlets and wall plates",
+ "slug": "roof-air-ducts",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   748,
+   748,
+   1450
+  ],
+  "features": [
+   "square duct 748 across in dull grey spotted zinc",
+   "thin dark raised joint rib about 780 square at every 1450 to 1500",
+   "tight 90 degree elbows made of flat gores with a small round throat",
+   "outlet hoods 840 square with six dark louver blades",
+   "long runs bend slightly at joints instead of using elbows"
+  ],
+  "places": [
+   "sr2_intsrmisprison: runs 114 334 591 592 744 1308 1445, pieces 372 468 469 482, risers 478 480 481 483 484, plates 373 477 479 1122 1302 1303 1304 1306 1307"
+  ],
+  "frame": "duct runs along x, piece origin at the middle of its left joint face, z up"
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, only game meshes",
+   "outlet blades are only painted, ribs have no flange profile"
+  ],
+  "keep": [
+   "748 width, run routes, joint spacing, gored elbows, outlet size"
+  ]
+ },
+ "counterpart": {
+  "variant": "US galvanized low pressure rectangular duct, 30 by 30 in, four-bolt flange joints with pressed corners, cross-broken sheets, about 1985",
+  "why": "Photos of real ducts show the same rib at each joint. The loose corner piece and flange strip in g10-du-corner show how that rib is built, and 30 in is 762, the nearest US size to 748 plus sheet folds.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Ductwork (photographed ducts and flange parts)",
+   "https://www.mcmaster.com/ductwork (flange and corner sizes)"
+  ],
+  "year": "about 1985",
+  "period": {
+   "introduced": "by 1980",
+   "source": "https://patents.google.com/patent/US4218079/en (US patent 4218079, Flange type duct joint assembly, granted 1980-08-19)",
+   "note": "Four-bolt flange joints with pressed corners were patented by Ductmate in 1980. Cross broken rectangular sheet ducts are older."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "duct outside",
+   "mm": [
+    748,
+    748
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "joint spacing",
+   "mm": 1450,
+   "from": "original meshes 1450 to 1500"
+  },
+  {
+   "what": "joint flange",
+   "mm": [
+    784,
+    784,
+    38
+   ],
+   "from": "original rib 780; two 19 wide rolled flanges back to back"
+  },
+  {
+   "what": "sheet",
+   "mm": 0.9,
+   "from": "20 gauge galvanized"
+  },
+  {
+   "what": "elbow",
+   "mm": [
+    1208,
+    762,
+    956
+   ],
+   "from": "original mesh 482 with end flanges"
+  },
+  {
+   "what": "elbow throat radius",
+   "mm": 150,
+   "from": "original mesh"
+  },
+  {
+   "what": "outlet hood",
+   "mm": [
+    840,
+    780,
+    840
+   ],
+   "from": "original mesh 372"
+  },
+  {
+   "what": "louver blades",
+   "mm": [
+    670,
+    95,
+    1.2
+   ],
+   "from": "original picture, six blades at 112 spacing"
+  },
+  {
+   "what": "small wall plate",
+   "mm": [
+    907,
+    940,
+    96
+   ],
+   "from": "original mesh 477"
+  },
+  {
+   "what": "large wall plate",
+   "mm": [
+    1504,
+    1559,
+    159
+   ],
+   "from": "original mesh 1302"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-du-end",
+   "g10-du-hang"
+  ],
+  "back": [
+   "g10-du-joint"
+  ],
+  "side": [
+   "g10-du-elbow",
+   "g10-du-brick"
+  ],
+  "top": [
+   "g10-du-floor"
+  ],
+  "underside": [
+   "g10-du-joint",
+   "g10-du-end",
+   "g10-du-hang"
+  ]
+ },
+ "parts": [
+  {
+   "id": "D1-straight",
+   "shape": "Square tube 748 by 748, 1450 long, corners folded with 3 radius, one raised lock seam 9 wide along a lower corner, each side cross-broken 5 outward between corners.",
+   "size_mm": [
+    1450,
+    748,
+    748
+   ],
+   "joins": "flange faces meet the next piece with a 3 thick grey gasket line",
+   "photos": [
+    "g10-du-joint",
+    "g10-du-floor",
+    "g10-du-end"
+   ],
+   "material": "Galvanized sheet",
+   "details": [
+    "cross-break lines",
+    "lock seam",
+    "one oil-can dent",
+    "inside visible 200 deep at open ends",
+    "length may be cut from 300 to 1450"
+   ]
+  },
+  {
+   "id": "D2-flange-joint",
+   "shape": "Two rolled flange frames 19 deep each with 32 high webs, four pressed corners with bolts, two sliding cleats 150 long per side.",
+   "size_mm": [
+    38,
+    784,
+    784
+   ],
+   "joins": "sits over every joint between two pieces",
+   "photos": [
+    "g10-du-corner",
+    "g10-du-joint",
+    "g10-du-end"
+   ],
+   "material": "Galvanized sheet",
+   "details": [
+    "corner plates 3 gap at the miter",
+    "cleat bent at one end",
+    "grey sealer squeezed out in spots"
+   ]
+  },
+  {
+   "id": "D3-kink",
+   "shape": "Short wedge ring that turns the run by 4, 8 or 15 degrees, 300 long on the outer side, for the curved runs of the building.",
+   "size_mm": [
+    300,
+    748,
+    748
+   ],
+   "joins": "between two flange joints in place of 300 of D1",
+   "photos": [
+    "g10-du-joint"
+   ],
+   "material": "Galvanized sheet",
+   "details": [
+    "sheet folded at the miter",
+    "extra sealer band on the inner side"
+   ]
+  },
+  {
+   "id": "D4-elbow",
+   "shape": "90 degree elbow of five flat gores with outer radius 898 and throat radius 150, standing seam 6 high at each gore, flange on both ends.",
+   "size_mm": [
+    1208,
+    762,
+    956
+   ],
+   "joins": "flanges bolt to D1, D5 or D7",
+   "photos": [
+    "g10-du-elbow",
+    "g10-du-brick"
+   ],
+   "material": "Galvanized sheet",
+   "details": [
+    "gore seams",
+    "corner lock beads along both cheeks",
+    "sheet waves on the cheek",
+    "rust line at the low seam"
+   ]
+  },
+  {
+   "id": "D5-outlet-hood",
+   "shape": "Quarter-round hood of four gores from a 748 square neck to an 840 square face frame 40 wide and 45 deep.",
+   "size_mm": [
+    840,
+    780,
+    840
+   ],
+   "joins": "neck flange meets the branch, face frame holds the grille",
+   "photos": [
+    "g10-du-hang",
+    "g10-du-elbow"
+   ],
+   "material": "Galvanized sheet",
+   "details": [
+    "frame miters",
+    "two sheet screws per side",
+    "soot fan around the mouth"
+   ]
+  },
+  {
+   "id": "D6-louver-grille",
+   "shape": "Six fixed blades 670 long and 95 deep at 35 degrees in an inner frame 700 square, dark wire screen 40 behind.",
+   "size_mm": [
+    700,
+    90,
+    700
+   ],
+   "joins": "pushed into the hood face, held by eight screws",
+   "photos": [
+    "g10-du-hang"
+   ],
+   "material": "Dark grille steel",
+   "details": [
+    "bent third blade",
+    "dust felt on the front edges",
+    "screen 12 squares as alpha"
+   ]
+  },
+  {
+   "id": "D7-branch-and-cap",
+   "shape": "Short tap 300 long with a 25 flat collar for branches on runs, plus a flat cap 784 square with a 25 folded rim.",
+   "size_mm": [
+    784,
+    784,
+    300
+   ],
+   "joins": "collar screws to the side of D1; cap closes D1 on 481 and 483",
+   "photos": [
+    "g10-du-end",
+    "g10-du-joint"
+   ],
+   "material": "Galvanized sheet",
+   "details": [
+    "collar corners notched",
+    "cap cross-broken",
+    "rim pushed in at one spot"
+   ]
+  },
+  {
+   "id": "D8-wall-plate",
+   "shape": "Flat folded plate 40 thick with one lip 96 or 159 high along one edge, in 907 by 940 and 1504 by 1559.",
+   "size_mm": [
+    1504,
+    1559,
+    159
+   ],
+   "joins": "lies on the wall or slab opening with the lip against the duct",
+   "photos": [
+    "g10-du-brick"
+   ],
+   "material": "Galvanized sheet",
+   "details": [
+    "hemmed edge",
+    "four corner screws",
+    "water ring on the upper face"
+   ],
+   "count": 2
+  },
+  {
+   "id": "D9-strap-hanger",
+   "shape": "Two flat straps 25 by 1.5 running to the ceiling, screwed to the duct sides beside each second joint where no trapeze exists.",
+   "size_mm": [
+    25,
+    1.5,
+    900
+   ],
+   "joins": "screwed to duct cheek and ceiling",
+   "photos": [
+    "g10-du-hang",
+    "g10-du-joint"
+   ],
+   "material": "Galvanized sheet",
+   "details": [
+    "twist of 90 degrees near the top",
+    "screw pair",
+    "loose end"
+   ],
+   "count": 2
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "corner-bolts",
+   "type": "hex bolt 3/8 in with nut",
+   "head": "14 across flats, 32 long",
+   "drive": "hex",
+   "finish": "zinc, orange edges",
+   "size_mm": [
+    14,
+    16,
+    32
+   ],
+   "count": 4,
+   "where": "one in each corner of every flange joint",
+   "photos": [
+    "g10-du-corner",
+    "g10-du-rust"
+   ]
+  },
+  {
+   "id": "sheet-screws",
+   "type": "hex washer screw No. 8",
+   "head": "6.4 across flats, washer 9",
+   "drive": "hex",
+   "finish": "zinc",
+   "size_mm": [
+    9,
+    9,
+    4
+   ],
+   "count": 8,
+   "where": "around hood face, branch collar and plates",
+   "photos": [
+    "g10-du-elbow",
+    "g10-du-rust"
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "Galvanized sheet",
+   "scan": [
+    "Metal039",
+    "Metal040",
+    "Rust001",
+    "Scratches003",
+    "SurfaceImperfections014"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.36,
+    0.38,
+    0.38
+   ],
+   "roughness": [
+    0.38,
+    0.72
+   ],
+   "wear": [
+    {
+     "what": "white zinc bloom",
+     "where": "lower side and below joints",
+     "how": "chalky pale cloud"
+    },
+    {
+     "what": "rust",
+     "where": "flange corners, bolts and low seams",
+     "how": "thin orange line with short run"
+    },
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "dull grey layer hiding the spangle"
+    },
+    {
+     "what": "hand smears",
+     "where": "beside joints",
+     "how": "darker wiped patches"
+    },
+    {
+     "what": "scratches",
+     "where": "cheeks",
+     "how": "pale long lines from fitting work"
+    }
+   ],
+   "uv": "0.7 px per mm on straights with a 2048 tiling sheet, 1.4 px per mm on flanges and grille",
+   "scan_use": "Metal039 spangle at real grain 8 to 25; darker rgb follows the original"
+  },
+  {
+   "name": "Dark grille steel",
+   "scan": [
+    "PaintedMetal009",
+    "Metal063",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "dust felt",
+     "where": "front blade edges",
+     "how": "soft grey band"
+    },
+    {
+     "what": "rust",
+     "where": "blade ends",
+     "how": "brown spots 5 to 20"
+    },
+    {
+     "what": "bare steel",
+     "where": "third blade bend",
+     "how": "thin bright crease"
+    }
+   ],
+   "uv": "1.5 px per mm; blades share one strip",
+   "scan_use": "PaintedMetal009 for rough coat"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Galvanized sheet",
+   "Dark grille steel"
+  ],
+  "labels and print": {
+   "absent": "the game ducts are unmarked, coil stamps are left off"
+  },
+  "seams and panel gaps": [
+   "D2-flange-joint",
+   "D1-straight",
+   "D4-elbow"
+  ],
+  "vents and grilles": [
+   "D6-louver-grille"
+  ],
+  "hinges and latches": {
+   "absent": "no access door in the original"
+  },
+  "feet and casters": [
+   "D9-strap-hanger"
+  ],
+  "cables and strain relief": {
+   "absent": "air only"
+  },
+  "welds": [
+   "D2-flange-joint"
+  ],
+  "screens and lights": [
+   "D6-louver-grille"
+  ],
+  "back": [
+   "D1-straight",
+   "D5-outlet-hood"
+  ],
+  "underside": [
+   "D1-straight",
+   "D2-flange-joint"
+  ]
+ },
+ "kit_table": {
+  "pieces": {
+   "D1": "straight, any length to 1450",
+   "D2": "flange joint",
+   "D3": "kink of 4, 8 or 15 degrees",
+   "D4": "90 degree elbow",
+   "D5": "outlet hood",
+   "D6": "grille",
+   "D7": "branch tap and cap",
+   "D8": "wall plate small and large",
+   "D9": "strap pair"
+  },
+  "originals": {
+   "482": "1 D4 with 2 D2",
+   "372 468 469": "1 D5 with 1 D6 and 1 D2",
+   "478": "2 D1 with 1 D2 and 1 D3 of 4 degrees, total 2451",
+   "480": "2 D1 with 1 D2, total 2233",
+   "481": "2 D1 with 1 D2 and cap D7, total 2190",
+   "483 484": "6 D1 with 6 D2 and cap D7, total 8036",
+   "114": "two curved runs: D1 and D3 in turn, 3 D4",
+   "334": "four straight runs of D1, 4 D4, tee contacts with D7 collars",
+   "591": "D1 runs with D3 along the arc, 6 D4, 2 S-turns of two D4, 3 D5 with D6",
+   "592": "D1 and D3 arc, 5 D4, 1 D5",
+   "744": "two runs, 6 D4, 4 D5 with D6, D3 on the arc end",
+   "1308": "D1 and D3 arc, 4 D4",
+   "1445": "long loop: D1 with D3 at each kink, D4 at each turn, D5 with D6 at the 5 outlets",
+   "373": "7 small D8 at the mesh places",
+   "477 479 1122": "1 small D8",
+   "1302 1303 1304 1306 1307": "1 large D8"
+  },
+  "rule": "piece counts for the long runs are read from the pictures; the builder follows the center line of the game mesh, which decides"
+ },
+ "lods": [
+  {
+   "triangles": 1100,
+   "keeps": "one 1450 straight with joint: 260 for the sheet, 840 for flange, cleats and bolts; elbow 1500, hood with grille 1900"
+  },
+  {
+   "triangles": 320,
+   "keeps": "flange as stepped ring, bolts baked"
+  },
+  {
+   "triangles": 80,
+   "keeps": "ring as one band"
+  },
+  {
+   "triangles": 24,
+   "keeps": "plain square tube, ribs only in the texture"
+  }
+ ],
+ "steps": [
+  "Set all pieces to one joint face: square 748, origin in its middle, so every piece snaps to every other.",
+  "Build D1 with cross-break and lock seam; keep a version that lengthens only between the ends.",
+  "Build D2 from the flange profile in the photo, add corners, cleats and bolts.",
+  "Build D4 with five gores inside 1208 by 762 by 956 and compare with 482.",
+  "Build D5 and D6 with real blades and the screen, compare with 372.",
+  "Add D3 in three angles, D7, D8 in two sizes, D9.",
+  "Extract the center line of each long original and lay pieces along it, longest straights first, cut lengths at the end of a run.",
+  "Paint one tiling zinc sheet, one trim sheet for joints and blades, and a mask sheet for rust and bloom; vary by world position.",
+  "Join each finished run into parts below 20 m so that far parts drop detail on their own.",
+  "Reduce to four levels and check run 1445 stays below 45000 triangles at the first level."
+ ],
+ "proof": [
+  "482 rebuilt beside the original",
+  "372 with real blades beside the original",
+  "Joint close view with corner bolt and cleat",
+  "Run 744 whole, laid over the game mesh",
+  "483 riser with six joints and cap",
+  "View from below along a curved run"
+ ],
+ "reuse": [
+  "trapezes come from pipe-hangers; duct zinc matches 4-building/return-vent"
+ ],
+ "decisions": [
+  {
+   "question": "Dark spotted look of the game",
+   "chosen": "Aged zinc with dust, a little darker than new duct",
+   "why": "The spots of the game texture are a coarse zinc pattern; the real spangle photo gives the right grain."
+  },
+  {
+   "question": "Bends in curved runs",
+   "chosen": "Small wedge pieces at joints",
+   "why": "The routes follow the round building and the mesh bends only at joints."
+  },
+  {
+   "question": "Branch ducts as own object?",
+   "chosen": "No, part of this kit",
+   "why": "They have the same width, rib and material as the runs."
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g10-du-end": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Duct_end_closed.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-hang": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Air_duct.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-joint": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Duct_connected_01.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-elbow": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Ductos_UMA.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-brick": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Brick_(2307780813).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-floor": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Ductwork_at_the_46th_Street_node_of_the_future_LIRR_passenger_concourse.(CM014B,_03-19-2019)_(47388705812).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-corner": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Duct_corner_piece.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-du-rust": {
+   "object": "roof air ducts",
+   "source": "https://commons.wikimedia.org/wiki/File:Detail_einer_Abluftanlage.jpg",
+   "license": "unstated, reference use only"
+  }
+ }
+}
