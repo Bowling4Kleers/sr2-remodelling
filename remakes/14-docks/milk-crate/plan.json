@@ -1,0 +1,411 @@
+{
+ "object": "Grey plastic milk crate (3CrateMilk)",
+ "slug": "milk-crate",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   300,
+   300,
+   300
+  ],
+  "features": [
+   "Square crate, grey picture tinted per area, equal in all three directions",
+   "Hand opening with cut upper corners near the top of all four sides",
+   "Closed walls with raised ribs: one large cross in the middle field, narrow crosses in the side fields, a row of small crosses along the foot",
+   "Square grid floor",
+   "Dirty worn plastic with darker corners"
+  ],
+  "places": [
+   "3 copies in sr2_chunk140_props, world position x, height, z in metres: object 190 at 1470.1, -1.3, -958.5; object 191 at 1467.7, -1.3, -958.6; object 192 at 1470.2, -1.3, -963.1"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Square 16 quart dairy crate in grey polyethylene, type sold since the 1960s",
+  "why": "Square dairy crate with hand holes in all four walls, ribbed walls, stack step and grid floor; the maker page shows all sides, inside and bottom. The rib layout itself follows the original, not the diamond lattice of the maker.",
+  "sources": [
+   "https://www.milkcratesdirect.com/red-square-milk-crate",
+   "https://www.webstaurantstore.com/red-16-qt-square-milk-crate-13-x-13-x-11/227MC16RED.html"
+  ],
+  "period": {
+   "introduced": "by 1968",
+   "source": "https://patents.google.com/patent/US3390808/en (US patent 3390808, Milk crate, granted 1968-07-02); https://patents.google.com/patent/US3419182/en (US patent 3419182, Reinforced milk crate, granted 1968-12-31)",
+   "note": "Molded milk crates with open grid and hand holes, first replacing wire crates in the 1960s."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole crate",
+   "mm": [
+    300,
+    300,
+    300
+   ],
+   "from": "measured on the original mesh, object 190"
+  },
+  {
+   "what": "real crate",
+   "mm": [
+    330,
+    330,
+    279
+   ],
+   "from": "maker text, 13 x 13 x 11 inches"
+  },
+  {
+   "what": "hand opening",
+   "mm": [
+    165,
+    46
+   ],
+   "from": "read from the original side view, 80 of 146 px width and 22 px height"
+  },
+  {
+   "what": "foot row with small crosses",
+   "mm": 62,
+   "from": "read from the original side view, 30 of 146 px"
+  },
+  {
+   "what": "wall rib, thick and deep",
+   "mm": [
+    4,
+    9
+   ],
+   "from": "estimate from photo g14-crate-corner against the band height"
+  },
+  {
+   "what": "floor grid pitch",
+   "mm": 34,
+   "from": "eight holes counted in the original floor texture over the 280 wide floor"
+  }
+ ],
+ "views": {
+  "front": [
+   "crate-hang2",
+   "crate-red"
+  ],
+  "back": [
+   "crate-hang2",
+   "crate-hdpe"
+  ],
+  "side": [
+   "crate-hdpe",
+   "crate-red"
+  ],
+  "top": [
+   "crate-red"
+  ],
+  "underside": [
+   "crate-hang2"
+  ]
+ },
+ "parts": [
+  {
+   "id": "corner-posts",
+   "shape": "Four upright square posts 8 wide, one at each corner between foot rim and top rim, moulded with the walls, outer edge rounded 3",
+   "size_mm": [
+    8,
+    8,
+    290
+   ],
+   "joins": "Moulded in one piece with all walls",
+   "photos": [
+    "crate-hdpe",
+    "crate-red"
+   ],
+   "material": "worn grey crate plastic",
+   "details": [
+    "scuffed outer edge"
+   ]
+  },
+  {
+   "id": "wall-ribs",
+   "shape": "Thin closed wall 3 thick with ribs standing 9 out in the layout of the original: two vertical ribs, one horizontal rib through the middle, one large cross in the middle field and one narrow cross in each side field",
+   "size_mm": [
+    232,
+    12,
+    170
+   ],
+   "joins": "Between the foot row and the hand opening on each side",
+   "photos": [
+    "crate-hang2",
+    "crate-hdpe"
+   ],
+   "material": "worn grey crate plastic",
+   "details": [
+    "softened rib edges",
+    "dirt in the corners"
+   ]
+  },
+  {
+   "id": "hand-rails",
+   "shape": "Slot opening with slanted upper corners on each side with a smooth thickened tube edge 12 across, set 38 below the rim, short angled ribs on both sides of it",
+   "size_mm": [
+    165,
+    14,
+    46
+   ],
+   "joins": "In the upper part of each wall",
+   "photos": [
+    "crate-hang2",
+    "crate-red"
+   ],
+   "material": "worn grey crate plastic",
+   "details": [
+    "thick grip edge",
+    "grip polished"
+   ]
+  },
+  {
+   "id": "top-rim",
+   "shape": "Flat rim 11 wide and 9 high with softened edges, a second rib 34 below the top",
+   "size_mm": [
+    300,
+    300,
+    9
+   ],
+   "joins": "Joins posts and walls at the top",
+   "photos": [
+    "crate-red",
+    "crate-hdpe"
+   ],
+   "material": "worn grey crate plastic",
+   "details": [
+    "worn upper edge"
+   ]
+  },
+  {
+   "id": "lower-band",
+   "shape": "Two rows of small slanted ribs under the walls, split by three upright ribs, in the star pattern of the original",
+   "size_mm": [
+    298,
+    298,
+    67
+   ],
+   "joins": "Under the lattice, carries the floor",
+   "photos": [
+    "crate-hang2",
+    "crate-hdpe",
+    "crate-red"
+   ],
+   "material": "worn grey crate plastic",
+   "details": [
+    "small slanted ribs",
+    "dirt in the corners"
+   ]
+  },
+  {
+   "id": "floor-grid",
+   "shape": "Flat floor with an grid of about eight by eight of square holes as in the original, ribs 5 wide and 10 deep, foot rim 6 high round the edge below",
+   "size_mm": [
+    280,
+    280,
+    16
+   ],
+   "joins": "Moulded to the lower band",
+   "photos": [
+    "crate-hang2",
+    "crate-red"
+   ],
+   "material": "worn grey crate plastic",
+   "details": [
+    "dirt in the rib corners",
+    "foot rim"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "worn grey crate plastic",
+   "scan": [
+    "Plastic013A",
+    "Plastic006",
+    "Scratches003",
+    "SurfaceImperfections007"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    164,
+    161,
+    154
+   ],
+   "roughness": [
+    0.35,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "brown grey dirt",
+     "where": "rib corners, wall fields and floor",
+     "how": "stronger near ribs and low down"
+    },
+    {
+     "what": "white stress marks",
+     "where": "corners and hand slots",
+     "how": "short pale lines"
+    },
+    {
+     "what": "scuffed edges",
+     "where": "rib crests, foot rim, posts and rim",
+     "how": "pale fine scratches, rougher"
+    }
+   ],
+   "uv": "One wall unwrapped with thickness and used four times with a second dirt layer; floor grid gets its own quarter used four times"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "worn grey crate plastic"
+  ],
+  "labels and print": [
+   "lower-band"
+  ],
+  "seams and panel gaps": [
+   "corner-posts",
+   "lower-band"
+  ],
+  "vents and grilles": [
+   "hand-rails",
+   "floor-grid"
+  ],
+  "hinges and latches": {
+   "absent": "one moulded piece"
+  },
+  "feet and casters": [
+   "floor-grid"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable"
+  },
+  "welds": {
+   "absent": "moulded plastic"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "wall-ribs",
+   "hand-rails"
+  ],
+  "underside": [
+   "floor-grid"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2776,
+   "keeps": "all ribs, collars, open floor grid"
+  },
+  {
+   "triangles": 1392,
+   "keeps": "all ribs with sharp edges"
+  },
+  {
+   "triangles": 728,
+   "keeps": "main ribs and crosses, collars, open floor"
+  },
+  {
+   "triangles": 240,
+   "keeps": "flat walls with real hand openings, floor grid"
+  }
+ ],
+ "steps": [
+  "Load object 190 as guide, keep 300 in all directions",
+  "Build one corner post, the band and the double rim as an L and turn it four times",
+  "Build one wall as thin sheet with the ribs, crosses and hand slot of the original, thick grip edge",
+  "Build the floor with the 8 by 8 holes and the foot rim",
+  "Break one rib, push one corner in and twist the whole crate by 1 degree",
+  "Bake the ribs to the flat walls of the lower levels",
+  "Paint bleaching, dirt, stress lines and scuffs; the three copies turn the bleached side differently",
+  "Add the raised text to the normal map and check it can be read at 1 m"
+ ],
+ "proof": [
+  "Front beside g14-crate-front and original q1",
+  "Inside from above beside g14-crate-top",
+  "Bottom beside g14-crate-under",
+  "Broken rib close-up",
+  "Three copies stacked with the stack step fitting",
+  "Four levels in clay"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Which color, red or grey?",
+   "chosen": "Grey, as at the prison",
+   "why": "The game has one grey crate picture and tints it per area; the tint of the three prison crates is plain grey, and a grey base still takes the tints of other areas."
+  },
+  {
+   "question": "Open lattice or closed ribbed walls?",
+   "chosen": "Closed thin walls with the crosses of the original",
+   "why": "The old wall is closed with one large cross; the original shape wins over the photographed lattice."
+  },
+  {
+   "question": "Open or closed floor?",
+   "chosen": "An open grid floor, eight fields each way",
+   "why": "The old picture shows the grid; real crates let water out."
+  },
+  {
+   "question": "Add an owner text?",
+   "chosen": "No lettering, as in the original",
+   "why": "The old crate has none."
+  }
+ ],
+ "open": [],
+ "photo_sources": {},
+ "class": "furniture",
+ "earlier": {
+  "none": "No earlier remake of this crate exists in the group list."
+ },
+ "shared": {
+  "places": [
+   "prison harbour",
+   "shops, back yards and kitchens of the city",
+   "online map copies"
+  ]
+ },
+ "limits": [
+  {
+   "feature": "ribs",
+   "original": "All ribs are painted on a flat box.",
+   "real": "Thin wall with ribs that stand out and catch dirt.",
+   "photos": [
+    "crate-red",
+    "crate-hang2"
+   ],
+   "build": "Every rib of the old picture stands 6 to 7 mm out of the wall."
+  },
+  {
+   "feature": "hand openings",
+   "original": "A hole with a thin flat edge.",
+   "real": "A thick smooth grip edge around the opening.",
+   "photos": [
+    "crate-red",
+    "crate-hdpe"
+   ],
+   "build": "Rounded collar round all four openings."
+  },
+  {
+   "feature": "floor",
+   "original": "A grid painted on a closed plate.",
+   "real": "An open grid of plastic bars.",
+   "photos": [
+    "crate-hang2"
+   ],
+   "build": "Seven bars each way with real holes between them."
+  }
+ ]
+}
