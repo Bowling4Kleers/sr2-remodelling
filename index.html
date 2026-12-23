@@ -52,13 +52,16 @@ dialog{color:var(--text);background:var(--ground);border:1px solid #565a57;borde
 .dh{position:sticky;top:0;z-index:2;background:var(--ground);display:flex;gap:18px;justify-content:space-between;align-items:start;padding:20px 26px 14px;border-bottom:1px solid var(--line)}.dh .b{flex:none}
 .db{padding:20px 26px 34px}.db section{margin-top:30px}.db h3{margin-bottom:10px}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
-.pics:empty{display:none}.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px;margin:16px 0}.pics figure{margin:0}.pics img{width:100%;border-radius:4px;display:block;background:#cfd0cd}.pics .one{grid-column:1/-1}.pics .one img{max-height:460px;object-fit:contain}figcaption{font-size:.9rem;color:var(--soft);margin-top:5px}
+.viewer{display:grid;grid-template-columns:minmax(0,1fr) 268px;gap:4px 26px;margin:16px 0 0;align-items:start}.viewer.solo{grid-template-columns:minmax(0,1fr)}.stage{all:unset;display:flex;align-items:center;justify-content:center;width:100%;height:min(64vh,540px);background:#2f3131;border-radius:4px;overflow:hidden;cursor:default}.stage.flip{cursor:pointer}.stage:focus-visible{outline:3px solid var(--enamel);outline-offset:2px}.stage img{width:100%;height:100%;object-fit:contain;display:block}
+.sw{border:0;margin:0 0 18px;padding:0;min-width:0}.sw legend{color:var(--soft);padding:0;margin-bottom:6px}.sw div{display:flex;flex-wrap:wrap;gap:6px}.sw .lod{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.sw label{position:relative;cursor:pointer}.sw input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.sw label span{display:block;font:600 1rem/1.15 var(--head);padding:10px 12px;border:1px solid #565a57;border-radius:4px}.sw label small{display:block;font:400 .84rem/1.2 var(--body);color:var(--soft);font-variant-numeric:tabular-nums;margin-top:3px}
+.sw label:hover span{border-color:var(--soft)}.sw input:checked+span{background:var(--text);border-color:var(--text);color:var(--ground)}.sw input:checked+span small{color:#4a4d4a}.sw input:focus-visible+span{outline:3px solid var(--enamel);outline-offset:2px}.sw input:disabled{cursor:default}.sw input:disabled+span{opacity:.45;border-color:var(--line)}
 dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:7px 22px;margin:0}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 .note{border:1px solid var(--fixes);border-radius:4px;padding:10px 14px;margin:14px 0}
 details{border-top:1px solid var(--line);padding:11px 0}details:last-of-type{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600}details>*:not(summary){margin-top:9px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{font:.88rem/1 var(--mono);color:var(--text);background:var(--raised);border:1px solid var(--line);border-radius:3px;padding:8px 9px;cursor:pointer}.chips button:hover{border-color:var(--soft)}
 [hidden]{display:none!important}
-@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}.hide{display:none}}
+@media(max-width:820px){.viewer{grid-template-columns:minmax(0,1fr);gap:14px}.stage{height:min(44vh,82vw)}.sw{margin-bottom:12px}.two{grid-template-columns:minmax(0,1fr)}.hide{display:none}}
 @media(max-width:560px){.wrap{padding:0 16px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.dh,.db{padding-left:16px;padding-right:16px}dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:9px}select{flex:1 1 130px}}
 </style>
 </head>
@@ -157,16 +160,40 @@ function claimBox(k,st,h){
  if(st==='finished')return'';
  if(h)return`<p>Held by ${h.issue?`<a href="https://github.com/${REPO}/issues/${+h.issue}">${esc(h.by)}</a>`:esc(h.by)} since ${esc(h.since)}.</p>`;
  return`<div class="acts"><a class="b main" href="${esc(claimUrl(k))}" target="_blank" rel="noopener">Claim this</a></div>`}
+const VN={original:'In the game',first:'Earlier remake',latest:'Now'},cap=t=>t[0].toUpperCase()+t.slice(1);
+let VS;
+// One picture for a model. sets: version -> view -> address. lods: triangle counts when every detail level has pictures.
+function viewer(sets,names,lods){
+ const vers=Object.keys(sets).filter(v=>Object.keys(sets[v]).length);if(!vers.length){VS=null;return''}
+ const views=[...new Set(vers.flatMap(v=>Object.keys(sets[v])))],ver=vers.at(-1);VS={sets,names,lods,vers,views,ver,view:Object.keys(sets[ver])[0],lod:0,wire:false};
+ const row=(t,n,L)=>`<fieldset class="sw"><legend>${t}</legend><div${n==='lod'?' class="lod"':''}>${L.map(([v,x])=>`<label><input type="radio" name="${n}" value="${esc(v)}"><span>${x}</span></label>`).join('')}</div></fieldset>`;
+ const flip=vers.length>1;const side=flip||views.length>1||lods;return`<div class="viewer${side?'':' solo'}"><button class="stage${flip?' flip':''}" id="stage"${flip?' title="Flip between the game and the remake"':''}><img alt=""></button>${side?'<div>':''}`+
+ (flip?row('Version','ver',vers.map(v=>[v,esc(names[v])])):'')+(views.length>1?row('Side','view',views.map(v=>[v,esc(cap(v))])):'')+
+ (lods?row('Detail','lod',lods.n.map((n,i)=>[i,`LOD${i}<small>${nf(n)} triangles</small>`]))+'<div class="sw"><label><input type="checkbox" id="wire"><span>Show triangles</span></label></div>':'')+(flip?'<p class="soft" style="font-size:.92rem;margin:0">Tap the picture to flip between the game and the remake.</p>':'')+(side?'</div>':'')+'</div>'}
+const LP=/latest_(?=[\w-]+\.\w+$)/,lodPic=(src,l,w)=>w?src.replace(LP,`wire${l}_`):l?src.replace(LP,`lod${l}_`):src;
+function draw(){
+ if(!VS)return;const q=VS;if(!q.sets[q.ver][q.view])q.view=Object.keys(q.sets[q.ver])[0];const now=q.ver==='latest'&&q.lods?.v.includes(q.view),src=q.sets[q.ver][q.view],u=now?lodPic(src,q.lod,q.wire):src,im=$('stage').firstChild,b=$('dbody');
+ for(const i of b.querySelectorAll('.sw input[type=radio]')){i.checked=i.name==='lod'?!!now&&+i.value===q.lod:q[i.name]===i.value;if(i.name==='view')i.disabled=!q.sets[q.ver][i.value];if(i.name==='lod')i.disabled=!q.lods.v.includes(q.view)}
+ if($('wire')){$('wire').checked=!!now&&q.wire;$('wire').disabled=!q.lods.v.includes(q.view)}
+ const n=new Image;q.want=u;n.src=u;n.decode().catch(()=>{}).then(()=>{if(VS===q&&q.want===u){im.src=u;im.alt=`${q.names[q.ver]}, ${q.view}${now?`, LOD${q.lod}${q.wire?', triangles':''}`:''}`}
+  if(q.warm!==q.view+q.wire){q.warm=q.view+q.wire;for(const v of q.vers)if(q.sets[v][q.view])new Image().src=q.sets[v][q.view];if(q.lods?.v.includes(q.view))for(let l=0;l<4;l++)new Image().src=lodPic(q.sets.latest[q.view],l,q.wire)}})}
+$('dbody').addEventListener('change',e=>{const i=e.target;if(!VS||!i.closest('.sw'))return;if(i.id==='wire'){VS.wire=i.checked;VS.ver='latest'}else if(i.name==='lod'){VS.lod=+i.value;VS.ver='latest'}else VS[i.name]=i.value;draw()});
+$('dbody').addEventListener('click',e=>{if(!VS||!e.target.closest('#stage')||VS.vers.length<2)return;const a=VS.vers[0],z=VS.vers.at(-1);VS.ver=VS.ver===a?z:a;draw()});
+// A folder in remakes/: original_front, first_front, latest_front, lod1_front, wire0_front and so on. Anything else is a close-up.
+function shots(s){const t={original:{},first:{},latest:{}},x={},L=[],n=s.pictures||[];for(const f of n){const[,a,v]=/^(original|first|latest|lod[1-3]|wire[0-3])_(.+)\.\w+$/.exec(f)||[];if(t[a])t[a][v]=s.folder+'/'+f;else if(!a)x[f.replace(/\.\w+$/,'').replace(/[-_]/g,' ')]=s.folder+'/'+f}
+ for(const v in t.latest){const e=t.latest[v].split('.').pop();if(['lod1','lod2','lod3','wire0','wire1','wire2','wire3'].every(a=>n.includes(`${a}_${v}.${e}`)))L.push(v)}
+ Object.assign(t.latest,x);return{sets:t,lods:s.tris&&L.length?{n:s.tris,v:L}:null}}
 function openPlan(k){
- const p=P[k];if(!p)return close();const st=planStatus(k),h=C[k],s=S[k]||{},V={original:'In the game',first:'Earlier remake',latest:st==='older'?'Earlier remake':'Now'};let pics='';
- if(s.folder&&s.pictures)pics+=s.pictures.map(x=>`<figure><img src="${esc(s.folder+'/'+x)}" alt="" loading="lazy"><figcaption>Now</figcaption></figure>`).join('');
- for(const v of p.pics||[]){pics+='</div><div class="pics">';for(const x of['original','first','latest'])if(v[x])pics+=`<figure><img src="${esc(v[x])}" alt="${esc(V[x])}, ${esc(v.view)}" loading="lazy"><figcaption>${V[x]}, ${esc(v.view)}</figcaption></figure>`}
- if(p.pic&&!p.pics?.some(v=>v.original))pics+=`<figure class="one"><img src="${esc(p.pic)}" alt="The original in the game"><figcaption>In the game</figcaption></figure>`;
+ const p=P[k];if(!p)return close();const st=planStatus(k),h=C[k],s=S[k]||{},sets={original:{},first:{},latest:{}};
+ for(const v of p.pics||[])for(const x in sets)if(v[x])sets[x][v.view]=v[x];
+ if(p.pic&&!Object.keys(sets.original).length)sets.original[Object.keys(sets.latest)[0]||'front']=p.pic;
+ const own=s.folder&&s.pictures?.length?shots(s):null;if(own)for(const x in sets)if(Object.keys(own.sets[x]).length)sets[x]=own.sets[x];
+ const lv=(p.pics||[]).filter(v=>v.lods).map(v=>v.view),lods=own?own.lods:p.tris&&lv.length?{n:p.tris,v:lv}:null,pics=viewer(sets,{...VN,...(st==='older'?{latest:'Earlier remake'}:{})},lods);
  $('dt').textContent=p.name;$('ds').innerHTML=badge(st)+' · '+esc(groupName(k.split('/')[0]));
- $('dbody').innerHTML=`${s.note?`<div class="note">${st==='older'?'':'Open: '}${esc(s.note)}</div>`:''}${p.text?`<p>${esc(p.text)}</p>`:''}${p.added?'<p class="soft">Added by us. It is not one of the game’s own models.</p>':''}${claimBox(k,st,h)}<div class="pics">${pics}</div>
- ${p.tris?`<p class="soft num">Triangles from near to far: ${p.tris.map(nf).join(', ')}${p.lods?`. Limit in the plan: ${p.lods.map(x=>typeof x==='number'?nf(x):esc(x)).join(', ')}`:''}</p>`:''}
+ $('dbody').innerHTML=`${s.note?`<div class="note">${st==='older'?'':'Open: '}${esc(s.note)}</div>`:''}${p.text?`<p>${esc(p.text)}</p>`:''}${p.added?'<p class="soft">Added by us. It is not one of the game’s own models.</p>':''}${claimBox(k,st,h)}${pics}
+ ${p.tris&&!lods?`<p class="soft num" style="margin-top:14px">Triangles from near to far: ${p.tris.map(nf).join(', ')}${p.lods?`. Limit in the plan: ${p.lods.map(x=>typeof x==='number'?nf(x):esc(x)).join(', ')}`:''}</p>`:''}
  ${sec('Models it covers',p.models.length?`<div class="chips">${p.models.map(m=>`<button data-m="${m}" title="${esc(byId.get(m)?.n)}">${sr(m)}</button>`).join('')}</div>`:p.added?'':'<p class="soft">Not matched to a number in the list yet.</p>')}<div id="full">${p.plan==='none'?'':'<p class="soft">Loading the plan…</p>'}</div>`;
- show();if(p.plan!=='none')json(`plans/${k}.json`).then(d=>{if(location.hash.slice(1)!=='plan/'+k)return;const o=d.original||{},c=d.counterpart||{};
+ show();draw();if(p.plan!=='none')json(`plans/${k}.json`).then(d=>{if(location.hash.slice(1)!=='plan/'+k)return;const o=d.original||{},c=d.counterpart||{};
   $('full').innerHTML=(p.plan==='draft'?'<div class="note">Draft. Measured and researched, but written before the newest rules. Correct it before building.</div>':'')+sec('The original',dl({'size in mm':o.size_mm,features:o.features,places:o.places}))+sec('The real object',typeof c==='object'?dl(c):`<p>${esc(c)}</p>`)+
   sec('Measurements',arr(d.dimensions).length?'<div class="scroll"><table><tbody>'+arr(d.dimensions).map(x=>typeof x==='object'?`<tr><td>${esc(x.what)}</td><td class="r">${val(x.mm)}</td><td class="soft hide">${val(x.from)}</td></tr>`:`<tr><td>${esc(x)}</td></tr>`).join('')+'</tbody></table></div>':'')+
   sec('Parts',items(d.parts,'id'))+sec('Screws and joints',items(d.fasteners,'what'))+sec('Labels and signs',items(d.marks,'what'))+sec('Materials and wear',items(d.materials,'name'))+sec('Decisions',items(d.decisions,'question'))+sec('Still open',items(d.open,'what'))+
@@ -175,9 +202,9 @@ function openPlan(k){
 function openModel(id){
  const r=byId.get(id);if(!r)return close();const ks=byModel.get(id)||[],k=sr(id),h=holder(k,id),s=S[k]||{};$('dt').textContent=r.n;$('ds').innerHTML=badge(r.st)+' · '+k;
  $('dbody').innerHTML=(s.note?`<div class="note">Open: ${esc(s.note)}</div>`:'')+(skip.has(r.k)?'<p>Not counted: this is '+(r.k==='far'?'a coarse copy shown from far away.':'an invisible helper.')+'</p>':ks.length?'':claimBox(k,r.st,h))+
- (s.folder?`<div class="pics">${(s.pictures||[]).map(x=>`<figure><img src="${esc(s.folder+'/'+x)}" alt="" loading="lazy"></figure>`).join('')}</div>`:'')+
+ (s.folder?viewer(shots(s).sets,VN,shots(s).lods):(VS=null,''))+
  (ks.length?`<section><h3>${ks.length>1?'Plans for it':'Plan for it'}</h3><div class="grid">${ks.map(q=>`<button class="card" data-p="${esc(q)}">${P[q].pic?`<span class="im"><img src="${esc(P[q].pic)}" alt="" loading="lazy"></span>`:''}<b>${esc(P[q].name)}</b><span class="st">${badge(planStatus(q))}</span></button>`).join('')}</div></section>`:'')+
- sec('About it',dl({kind:KIND[r.k],'size in mm':r.s,triangles:r.t?nf(r.t):'','placed in the game':nf(r.u)+(r.u===1?' time':' times')+(r.o?', only online':''),'parts of the map':r.a.map(a=>M.areas[a]).join(', '),'also called':r.x.join(', ')}));show()}
+ sec('About it',dl({kind:KIND[r.k],'size in mm':r.s,triangles:r.t?nf(r.t):'','placed in the game':nf(r.u)+(r.u===1?' time':' times')+(r.o?', only online':''),'parts of the map':r.a.map(a=>M.areas[a]).join(', '),'also called':r.x.join(', ')}));show();draw()}
 const show=()=>{$('dbody').parentElement.open||$('dlg').showModal();$('dlg').scrollTop=0},close=()=>$('dlg').open&&$('dlg').close();
 let tab='plans';$('dx').onclick=()=>$('dlg').close();$('dlg').onclose=()=>{if(/^#(plan|model)\//.test(location.hash))history.replaceState(null,'','#'+tab)};$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
 function route(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('plan/'))return openPlan(h.slice(5));if(h.startsWith('model/'))return openModel(+h.slice(6));close();if(['plans','models','kinds','claims','join'].includes(h))tab=h;for(const t of['plans','models','kinds','claims','join'])$('v-'+t).hidden=t!==tab;document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}

@@ -65,27 +65,50 @@ Pictures of the originals are in `pics/original/GROUP/NAME.webp`. No game files 
 | device: machines, lamps | 12,000 | 5,000 | 2,200 | 700 |
 | complex: needs a reason in `budget_why` | 35,000 | 15,000 | 6,000 | 2,000 |
 
-## Handing in
+## Uploading a finished model
 
-A folder `remakes/GROUP/NAME/` (or `remakes/SR2-00123/`) with:
+Every model on the page is one picture with switches: version (in the game, earlier remake, now), side, detail level LOD0 to LOD3, and a view of the triangles. That works only when all pictures exist, come from the same camera and have the right names. Do every step, in this order, for every model.
 
-- `shape.py`, `paint.py`, `model.json` and your corrected `plan.json`. They rebuild the model in minutes, so the big model files stay out of here. You may link them in `files`.
-- three to eight pictures as webp or jpg, at most 1600 pixels: front, back, original beside new, close-ups
-- `status.json`:
+1. **Finish it.** All checks of realistic-model-remaster pass, and you have looked at all four levels beside the original and the photos yourself.
+2. **Make the folder** `remakes/GROUP/NAME/`, or `remakes/SR2-00123/` for a model without a plan. Put in `shape.py`, `paint.py`, `model.json` and your corrected `plan.json`. They rebuild the model in minutes, so the big model files stay out of here. You may link those in `files`.
+3. **Make the pictures.** One command makes all of them and writes the triangle counts into `status.json`. The second path is the folder with your four files `NAME_LOD0.glb` to `NAME_LOD3.glb`:
+   ```
+   blender -b --factory-startup --python tools/pictures.py -- remakes/GROUP/NAME PATH/TO/game
+   ```
+   `front` must show the real front: if it does not, add `--turn 90`, `180` or `270`. Add `--wall` for things on a wall, `--views front,side,under` for things on a ceiling, `--views top,back` for flat things. Add `--original FILE.glb` if you exported the game's own model from your copy of the game, and `--first FILE.glb` if you replace an earlier remake. Without `--original` the page shows the picture we already have.
+4. **Look at every picture.** All levels must show the same thing from the same place. A piece that is gone at LOD1 or LOD2, a hole, a dark smear or a picture of the wrong side goes back to step 1.
+5. **Add close-ups if they show something**, such as `label.webp` or `hinge.webp`, and list them in `pictures`. The name is the text on the page.
+6. **Fill in `status.json`**:
+   ```json
+   {
+    "what": "32-police-station/desk-lamp",
+    "status": "finished",
+    "by": "your GitHub name",
+    "class": "device",
+    "note": "",
+    "files": "",
+    "triangles": [8531, 3090, 1391, 464],
+    "pictures": ["latest_front.webp", "lod1_front.webp", "..."]
+   }
+   ```
+   `status` is `finished` only when all checks pass and it holds up beside the photos. Otherwise write `fixes` and say in `note` what is open. `triangles` and `pictures` are filled in by step 3; do not write counts by hand.
+7. **Check the folder**: `python tools/check_remake.py remakes/GROUP/NAME` must say OK.
+8. **Look at the page itself.** Run `python tools/update.py --offline`, then `python -m http.server` in this folder, open `http://localhost:8000/#plan/GROUP/NAME` and press every switch. Then undo what that changed: `git checkout data README.md`.
+9. **Open a pull request** with only your folder in it and `Closes #ISSUE` in the text. After the merge the page and the percentage update by themselves.
+10. **When you change a model later**, make all pictures again in the same pull request. Old pictures beside a new model are an error.
 
-```json
-{
- "what": "32-police-station/desk-lamp",
- "status": "finished",
- "by": "your GitHub name",
- "class": "device",
- "triangles": [21400, 7300, 1900, 520],
- "pictures": ["beside.webp", "front.webp", "back.webp"],
- "note": "",
- "files": ""
-}
-```
+The names, if you make pictures another way:
 
-`status` is `finished` when all checks pass and it holds up beside the photos. Use `fixes` and say in `note` what is open if not.
+| file | shows |
+|---|---|
+| `original_VIEW.webp` | the game's own model |
+| `first_VIEW.webp` | the earlier remake |
+| `latest_VIEW.webp` | the new model, LOD0 |
+| `lod1_VIEW.webp` to `lod3_VIEW.webp` | the new model, farther levels |
+| `wire0_VIEW.webp` to `wire3_VIEW.webp` | the triangles of LOD0 to LOD3 |
 
-Run `python tools/check_remake.py remakes/GROUP/NAME`, then open a pull request with `Closes #ISSUE` in the text. Do not change anything in `data/`: it updates itself after the merge. No personal data, computer names or folder paths in any file.
+`VIEW` is `front`, `back`, `side`, `top` or `under`. At least two sides, each with all levels and triangles. Same camera, size and light for every file of one side. 900 pixels wide, at most 1600.
+
+Never upload game files, reference photos of other people, personal data, computer names or folder paths. Do not change anything in `data/` or `pics/`.
+
+**Models of genesisdone and Claude** (groups 1 to 6) follow the same rules. Their pictures are in `pics/built/` as `SLUG_VERSION_VIEW.webp` with the same version and side names, listed under `pics` in `data/plans.json` with `"lods": 1` on each side that has all levels, `tris` beside it, and the state in `data/progress.json`. Pictures, counts and state change together in one commit.

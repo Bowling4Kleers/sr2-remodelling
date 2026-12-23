@@ -19,7 +19,15 @@ def look(d,by=None):
     if s.get('status')=='fixes' and not s.get('note'):bad.append('"note" must say what is still open')
     if s.get('class') not in TOP:bad.append('"class" must be one of '+', '.join(TOP))
     pics=[x for x in s.get('pictures',[]) if (d/str(x)).is_file()]
-    if len(pics)<3:bad.append('at least three pictures are needed: front, back and original beside new')
+    V={x.split('_',1)[1].rsplit('.',1)[0] for x in pics if x.startswith('latest_')};H={x.rsplit('.',1)[0] for x in pics}
+    if len(V)<2:bad.append('pictures from at least two sides are needed, latest_front and latest_back or latest_side: run tools/pictures.py')
+    for v in sorted(V):
+        no=[n for n in('lod1','lod2','lod3','wire0','wire1','wire2','wire3') if f'{n}_{v}' not in H]
+        if no:bad.append(f'the {v} side has no picture for {", ".join(no)}: run tools/pictures.py')
+    for x in s.get('pictures',[]):
+        if x not in pics:bad.append(f'{x} is listed in "pictures" but is not in the folder')
+        elif (d/x).stat().st_size>1.5e6:bad.append(f'{x} is over 1.5 MB, save it as webp at most 1600 pixels wide')
+    if len(pics)>70:bad.append('at most 70 pictures')
     t=s.get('triangles');t=t if isinstance(t,list) and len(t)==4 and all(isinstance(x,int) and x>0 for x in t) else None
     if not t:bad.append('"triangles" must be four numbers, LOD0 to LOD3')
     for i,x in enumerate(sorted(d.glob('*_LOD[0-3].glb'))):
