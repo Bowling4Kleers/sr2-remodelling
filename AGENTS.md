@@ -45,22 +45,25 @@ Pictures of the originals are in `pics/original/GROUP/NAME.webp`. No game files 
 **The original says what a thing is, not how well it was made.** It gives size, place, working parts and color family. The real object decides shape, joints, surface and wear. An eight-sided lamp in the game is a round lamp. A box with a picture of buttons gets real buttons.
 
 - **A real model of its time.** Everything follows one real product you can show in photos, and that product was sold before 2008. The game plays in 2007.
-- **Every small part counts.** Ports, buttons, screws, rivets, hinges, casters: each follows a real one, with its true shape and depth. Sockets are holes, not squares. Moving parts clear their case. Cables reach what they plug into.
+- **Every small part counts.** Ports, buttons, screws, rivets, hinges, casters: each follows a real one, with its true shape and depth. Sockets are holes, not squares. Moving parts clear their case. Cables go fully into what they plug into and come out straight.
 - **No flat color.** Every surface uses a scanned material with changes in roughness. Texture matters more than anything else.
 - **Nothing looks new.** Wear sits where hands, feet, dust and cleaning put it. Do not overdo it: office printers stay almost white.
 - **Cushions bulge.** Never a flat pad.
 - **Signs and symbols are real ones**, from the real product or a standard, never drawn by an image generator. Raised symbols stand clear of the button. Stickers are thin, flat, slightly shiny and a bit worn.
 - **Brands.** Use the game's own made-up brand if the original shows one. Otherwise ULTOR for office computer gear. Never a real company name.
 - **Lights that shine in the game shine here.** A lamp may be added or blink only where the real thing would do that.
-- **Triangles** go where the outline or the light needs them:
+- **Print has a reason.** Words and labels are there because the real thing has them in that spot, and never lie under a screw, lamp or handle.
+- **Props used in many rooms stay neutral.** No room names or stickers on a light switch.
+- **Every piece at every level.** LOD0 is seen up close in the game. LOD1 and LOD2 keep every piece of it, only simpler. LOD3 keeps every shape you can still make out.
+- **Triangles** go where the outline or the light needs them. These are the most a model may use:
 
 | class | LOD0 | LOD1 | LOD2 | LOD3 |
 |---|---|---|---|---|
 | sheet: paper, mats, decals | 500 | 160 | 50 | 12 |
-| simple: bottles, switches | 2,500 | 800 | 250 | 80 |
-| furniture | 15,000 | 5,000 | 1,400 | 400 |
-| device: machines, lamps | 30,000 | 10,000 | 2,600 | 800 |
-| complex: needs a reason in `budget_why` | 60,000 | 24,000 | 7,500 | 2,200 |
+| simple: bottles, switches | 1,500 | 800 | 350 | 120 |
+| furniture | 8,000 | 4,000 | 1,600 | 500 |
+| device: machines, lamps | 12,000 | 5,000 | 2,200 | 700 |
+| complex: needs a reason in `budget_why` | 35,000 | 15,000 | 6,000 | 2,000 |
 
 ## Handing in
 

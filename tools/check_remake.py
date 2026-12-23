@@ -2,7 +2,7 @@
  python tools/check_remake.py FOLDER... [--by LOGIN]"""
 import json,re,struct,sys
 from pathlib import Path
-R=Path(__file__).resolve().parent.parent;TOP=dict(sheet=(500,160,50,12),simple=(2500,800,250,80),furniture=(15000,5000,1400,400),device=(30000,10000,2600,800),complex=(60000,24000,7500,2200))
+R=Path(__file__).resolve().parent.parent;TOP=dict(sheet=(500,160,50,12),simple=(1500,800,350,120),furniture=(8000,4000,1600,500),device=(12000,5000,2200,700),complex=(35000,15000,6000,2000))
 def triangles(p):
     with open(p,'rb') as f:
         h=f.read(20);assert h[:4]==b'glTF','not a GLB file';j=json.loads(f.read(struct.unpack('<I',h[12:16])[0]))
