@@ -17,9 +17,9 @@ def white(p,w):
  "Off-white shop enamel, painted over once by brush in place."
  a=n(p.S('PaintedMetal014','Roughness',4,61));c=full(p,(187,193,190))*(1+.014*a+.010*far(p,.7,6))[...,None];r=.43+.035*a;m=np.zeros(p.shape,'f');h=.5+.014*a;s=.8*p.slope('Plastic010',4,8.,64);k0=p.key.split('/')[0];side=np.abs(p.N[...,1])>.7
  if k0=='housing0':
-  # maker's print on both sides, half lost under a later coat
+  # maker's print on both sides, stencilled, a little rubbed
   for sg in(-1,1):
-   K=16;a_=Image.open(BR/'wordmark.png').getchannel('A');a_=a_.crop(a_.getbbox());W_=52;H_=W_*a_.height/a_.width;t=np.asarray(a_.resize((W_*K,int(H_*K)),Image.LANCZOS)).astype('f')/255;u=(p.x+2296)*(1 if sg<0 else -1)+W_/2;v=H_/2-(p.z-2416);q_=cv.remap(t,np.float32(u*K),np.float32(v*K),cv.INTER_AREA if 0 else cv.INTER_LINEAR,borderValue=0)*(p.N[...,1]*sg>.7);c=mix(c,.75*q_*(sat(.55+.45*far(p,2.2,17)) if w else 1),(98,100,98))
+   K=16;a_=Image.open(BR/'wordmark.png').getchannel('A');a_=a_.crop(a_.getbbox());W_=52;H_=W_*a_.height/a_.width;t=cv.GaussianBlur(cv.copyMakeBorder(np.asarray(a_.resize((W_*K,int(H_*K)),Image.LANCZOS)).astype('f')/255,K,K,K,K,cv.BORDER_CONSTANT),(0,0),.5*K/p.s);u=(p.x+2296)*(1 if sg<0 else -1)+W_/2;v=H_/2-(p.z-2416);q_=cv.remap(t,np.float32((u+1)*K),np.float32((v+1)*K),cv.INTER_AREA if 0 else cv.INTER_LINEAR,borderValue=0)*(p.N[...,1]*sg>.7);c=mix(c,.93*q_*(sat(.93+.12*far(p,2.2,17)) if w else 1),(56,60,62))
  if not w:return c,r,m,h,s
  q=soil(p);f=far(p,.55,83);b=far(p,.16,85);c=c*(1+.03*q.cloud+.035*f+.03*b)[...,None]*np.array([1.,.988,.945],'f')
  up=sat(p.N[...,2]);dn=sat(-p.N[...,2]);inner=(k0.startswith('housing'))*sat(1.5*(1-p.ao)-.2)

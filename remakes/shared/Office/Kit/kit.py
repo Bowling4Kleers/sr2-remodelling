@@ -107,7 +107,7 @@ def poly(name,kind,P,uv,holes=(),mat=M0,grain='u',dens=1.):
  """A flat face with holes. P is a loop of points (already thinned), uv their flat places in millimetres."""
  L=[np.asarray(P,float)]+[np.asarray(h,float) for h,_ in holes];T=[np.asarray(uv,float)]+[np.asarray(t,float) for _,t in holes];lo=T[0].min(0);hi=T[0].max(0);_k=cur['share']+'/'+name
  if not lod:NEAR_LO.setdefault(_k,(lo,hi))
- elif _k in NEAR_LO and (np.abs(lo-NEAR_LO[_k][0])<=.25*(hi-lo)+1).all() and (np.abs(hi-NEAR_LO[_k][1])<=.25*(hi-lo)+1).all():lo,hi=NEAR_LO[_k];T=[np.clip(t,lo,hi) for t in T] if len(T)<2 else T # a far outline with fewer corners is smaller: its picture stays where the closest level has it
+ elif _k in NEAR_LO and (lo>=NEAR_LO[_k][0]*1.1-NEAR_LO[_k][1]*.1-1).all() and (hi<=NEAR_LO[_k][1]*1.1-NEAR_LO[_k][0]*.1+1).all():lo,hi=NEAR_LO[_k];T=[np.clip(t,lo,hi) for t in T] if len(T)<2 else T # a far outline with fewer corners is smaller: its picture stays where the closest level has it
  key=island(name,*(hi-lo),kind,grain,dens,mat);from mathutils import Vector
  if len(T)>1 and 'holes' not in isl[key]:isl[key]['holes']=[(t-lo).round(3).tolist() for t in T[1:]] # far levels close them: the painter shows them as dark openings
  tri=tessellate_polygon([[Vector((*t,0)) for t in q] for q in T]);W_=np.concatenate(T);cr=lambda t:(W_[t[1]]-W_[t[0]])[0]*(W_[t[2]]-W_[t[0]])[1]-(W_[t[1]]-W_[t[0]])[1]*(W_[t[2]]-W_[t[0]])[0];tri=[t if cr(t)>=0 else t[::-1] for t in map(tuple,tri)];add(np.concatenate(L),tri,np.concatenate(T)-lo,key)
