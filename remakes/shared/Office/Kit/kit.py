@@ -19,8 +19,12 @@ def part(name,upto=3,orient=True,share=None,face=None):
  global cur
  if share is None and CFG.get('share'):share=next((q for q in CFG['share'] if name.startswith(q)),None)
  cur=dict(name=name,on=lod<=max(upto,CFG.get('keep',2)),v=[],f=[],share=share or name,face=face);yield
- if cur['on'] and cur['f']:close_part(orient)
+ if (cur['on'] or seen_far(cur['v'])) and cur['f']:close_part(orient)
  cur=None
+def seen_far(v):
+ """model.json "farthest": mm. A piece whose two longest sides make a patch this big stays in the farthest level as well."""
+ if not CFG.get('farthest') or not v:return False
+ e=np.sort(np.ptp(np.array(v,float),axis=0));return float(np.sqrt(e[1]*e[2]))>=CFG['farthest']
 def close_part(orient):
  P=np.array(cur['v']);k,first,inv=np.unique(np.round(P,2),axis=0,return_index=True,return_inverse=True);inv=inv.ravel();P=P[first];faces=[]
  for ids,uv,i in cur['f']:
