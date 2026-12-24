@@ -1,0 +1,519 @@
+{
+ "object": "Yard barbell with welded plates",
+ "slug": "barbell",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   2040,
+   382,
+   377
+  ],
+  "features": [
+   "one plain round bar 35 mm thick over the whole length",
+   "three plates per side in falling size: 377, 341 and 250 mm",
+   "13 mm of air between the plate rims",
+   "raised word BARBELL in three fields between three ribs, notches around the rim",
+   "grey pitted iron, bright bar"
+  ],
+  "places": [
+   "prison yard weight area, sr2_chunk151, 11 pieces: on the bench uprights, on the racks and on the ground"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, the game shows only the low SR2 mesh with small tinted textures",
+   "original plates are 12-sided disks with no depth, letters are only a drawing"
+  ],
+  "keep": [
+   "length, bar thickness, plate sizes and plate places"
+  ]
+ },
+ "counterpart": {
+  "variant": "Plain 35 mm steel bar with cast iron three-rib plates and spring collars",
+  "why": "The original has a plain bar, three-rib plates with raised words and the two V handles of a spring collar at each end. The photos show a cast plate with raised rim and letters, a three-spoke plate, stacked worn plates and the spring collar.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Gewichtschijf.jpg (cast plate, photographed 2008-01 or before)",
+   "https://commons.wikimedia.org/wiki/File:Weight_plate_2.jpg",
+   "https://commons.wikimedia.org/wiki/File:Barbell-collars-olympic-range.jpg (first from the left)"
+  ],
+  "period": {
+   "introduced": "by 1949",
+   "source": "https://patents.google.com/patent/US2470815/en (US patent 2470815, Athletic apparatus, granted 1949-05-24); https://patents.google.com/patent/US3235255/en (US patent 3235255, Bar bell exercising device with slidable carriage, granted 1966-02-15)",
+   "note": "Loaded bars with cast disc weights are in the patents of 1949 and 1966. The photographed Olympic plates are sold as used vintage pieces without a proven year; welded prison bars like this are shown in the prison workout photo of the sources."
+  }
+ },
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "plate-word",
+   "text": "BARBELL",
+   "source": "original texture BarBell_d, three times on every plate",
+   "size_mm": [
+    165,
+    28
+   ],
+   "place": "each of the three fields, bent along the rim, tops outward",
+   "sits": "raised 2 mm, part of the casting",
+   "only_here": false
+  }
+ ],
+ "reuse": [
+  "plate meshes go to barbell-rack storage pegs at the same three sizes",
+  "YardIron material for all loose weights"
+ ],
+ "open": [],
+ "dimensions": [
+  {
+   "what": "bar length",
+   "mm": 2040,
+   "from": "original mesh"
+  },
+  {
+   "what": "bar thickness",
+   "mm": 35,
+   "from": "original mesh, 1-3/8 in bar = 34.9 mm"
+  },
+  {
+   "what": "plate diameters",
+   "mm": [
+    377,
+    341,
+    250
+   ],
+   "from": "original mesh; real 35, 25 and 10 lb deep dish plates are 362, 279 and 229 mm"
+  },
+  {
+   "what": "plate thickness at the rim",
+   "mm": 29,
+   "from": "original mesh"
+  },
+  {
+   "what": "inner faces of the plates from the middle",
+   "mm": [
+    798,
+    840,
+    878
+   ],
+   "from": "mean of both sides of the original, hubs touching"
+  },
+  {
+   "what": "hub thickness",
+   "mm": [
+    42,
+    38,
+    34
+   ],
+   "from": "chosen so hubs touch while rims stay 13 mm apart as in the original"
+  },
+  {
+   "what": "hub diameter",
+   "mm": [
+    104,
+    96,
+    84
+   ],
+   "from": "ratio 0.27 measured on g11-bb-standard"
+  },
+  {
+   "what": "plate hole",
+   "mm": 50.8,
+   "from": "2 in Olympic hole, hidden behind the keeper plates"
+  },
+  {
+   "what": "letter height",
+   "mm": [
+    27,
+    24,
+    18
+   ],
+   "from": "measured on g11-bb-standard, 9 percent of the plate diameter"
+  },
+  {
+   "what": "rim width",
+   "mm": [
+    30,
+    27,
+    20
+   ],
+   "from": "g11-bb-standard, 8 percent of the diameter"
+  },
+  {
+   "what": "collar wire",
+   "mm": 6,
+   "from": "ratio to the coil in g11-bb-collars"
+  }
+ ],
+ "views": {
+  "front": [
+   "g11-bb-disc",
+   "g11-bb-collars"
+  ],
+  "back": [
+   "g11-bb-stack",
+   "g11-bb-collars"
+  ],
+  "side": [
+   "g11-bb-stack"
+  ],
+  "top": [
+   "g11-bb-three",
+   "g11-bb-stack"
+  ],
+  "underside": {
+   "none": "A barbell is round, so the lower side is the same turned surface; no separate picture from below exists",
+   "tried": [
+    "rusty barbell from below",
+    "barbell on rack underside photo",
+    "prison weights lying upside down",
+    "olympic plate resting on concrete edge"
+   ],
+   "instead": "Same round shapes below; the rims get flat ground marks, a mud line and more rust in the lowest 60 mm of the pieces that lie on the ground"
+  }
+ },
+ "parts": [
+  {
+   "id": "bar",
+   "shape": "Solid round steel bar without sleeves, both ends sawn flat with a 2 mm bevel. It bows down by 2 mm in the middle under the plates. No knurling except two worn bands 300 mm wide, 110 mm left and right of the middle.",
+   "size_mm": [
+    2040,
+    35,
+    35
+   ],
+   "joins": "Runs loosely through all plates, which the collars hold",
+   "photos": [
+    "g11-bb-collars",
+    "g11-bb-three"
+   ],
+   "material": "BarSteel",
+   "details": [
+    "diamond knurl 1.2 mm in the normal map only, nearly smooth in the grip zone",
+    "two shiny bands 100 mm wide where the bench hooks carry the bar, at 591 mm from the middle",
+    "saw marks and rust on the end faces"
+   ]
+  },
+  {
+   "id": "plates-large",
+   "shape": "Two deep dish cast plates: flat back, raised rounded rim, sunk field 14 mm lower, three straight ribs 9 mm wide from hub to rim and a turned hub disk. Rim edge rounded 6 mm, casting taper 5 degrees on ribs.",
+   "size_mm": [
+    42,
+    377,
+    377
+   ],
+   "joins": "Hub touches the next plate, the collar holds the stack",
+   "photos": [
+    "g11-bb-disc",
+    "g11-bb-stack"
+   ],
+   "material": "YardIron",
+   "details": [
+    "raised letters 3 mm high with sloped sides",
+    "each plate turned by another angle",
+    "one casting nick of 12 mm in the rim",
+    "sand grain 0.4 mm in the normal map"
+   ]
+  },
+  {
+   "id": "plates-middle",
+   "shape": "Two plates of the same casting pattern, 341 mm across, field 12 mm deep, three ribs 8 mm wide. They sit with the ribbed face outward like the others.",
+   "size_mm": [
+    38,
+    341,
+    341
+   ],
+   "joins": "Hub touches the next plate, the collar holds the stack",
+   "photos": [
+    "g11-bb-disc",
+    "g11-bb-stack"
+   ],
+   "material": "YardIron",
+   "details": [
+    "raised letters 2.8 mm",
+    "rim rubbed dark at the top"
+   ]
+  },
+  {
+   "id": "plates-small",
+   "shape": "Two plates of 250 mm with the same three ribs, field 9 mm deep; the outer face is fully visible because nothing covers it except the keeper.",
+   "size_mm": [
+    34,
+    250,
+    250
+   ],
+   "joins": "Hub touches the next plate, the collar holds the stack",
+   "photos": [
+    "g11-bb-disc",
+    "g11-bb-collars"
+   ],
+   "material": "YardIron",
+   "details": [
+    "raised letters 2.2 mm"
+   ]
+  },
+  {
+   "id": "spring-collars",
+   "shape": "Spring steel wire 6 thick wound three times round the bar, both ends led up and outward in a V and folded back at the tip.",
+   "size_mm": [
+    28,
+    48,
+    98
+   ],
+   "joins": "grips the bar and rests against the outer plate",
+   "photos": [
+    "g11-bb-collars"
+   ],
+   "material": "BarSteel",
+   "details": [
+    "rusty between the coils",
+    "handles rubbed bright"
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "YardIron",
+   "scan": [
+    "Metal053C",
+    "PaintedMetal014",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    104,
+    84,
+    70
+   ],
+   "roughness": [
+    0.55,
+    0.88
+   ],
+   "uv": "Front and back disk planar at 4 px per mm, rim as a strip; three plate sizes share one 2048 sheet, each plate instance turned to another angle.",
+   "wear": [
+    {
+     "what": "full surface rust",
+     "where": "recessed fields and rim, heavier in the lower half where water stands",
+     "how": "even brown orange with darker pits 1 to 3 mm, as on the rusted York plate"
+    },
+    {
+     "what": "old grey paint",
+     "where": "remains in the lee of the ribs and letters, about 25 percent of the face",
+     "how": "mid grey flakes with sharp edges"
+    },
+    {
+     "what": "rub marks",
+     "where": "raised rim, hub ring and letter tops",
+     "how": "darker smooth iron, slightly shiny"
+    },
+    {
+     "what": "flat ground marks",
+     "where": "rim at the points that touch the ground",
+     "how": "small dents and pale concrete scratches"
+    },
+    {
+     "what": "dirt",
+     "where": "inner corner between dish and rim",
+     "how": "tan dust line 2 to 5 mm wide"
+    }
+   ]
+  },
+  {
+   "name": "BarSteel",
+   "scan": [
+    "Metal055A",
+    "Metal053C",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    150,
+    148,
+    146
+   ],
+   "roughness": [
+    0.32,
+    0.7
+   ],
+   "uv": "Bar unrolled as one strip 2040 x 110 mm at 4 px per mm, ends planar.",
+   "wear": [
+    {
+     "what": "hand polish",
+     "where": "two grip bands beside the middle",
+     "how": "bright smooth steel, knurl nearly gone"
+    },
+    {
+     "what": "hook rub",
+     "where": "bands at 591 mm from the middle",
+     "how": "fine rings around the bar, brightest spot below"
+    },
+    {
+     "what": "thin rust",
+     "where": "middle 180 mm and next to the keepers",
+     "how": "orange brown film with fingertip gaps"
+    },
+    {
+     "what": "rust pits",
+     "where": "around the welds",
+     "how": "dark dots 0.5 to 2 mm"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "YardIron",
+   "BarSteel"
+  ],
+  "labels and print": [
+   "plates-large",
+   "plates-small"
+  ],
+  "seams and panel gaps": [
+   "plates-middle"
+  ],
+  "vents and grilles": {
+   "absent": "solid iron and steel, no housing"
+  },
+  "hinges and latches": {
+   "absent": "nothing hinges, all welded"
+  },
+  "feet and casters": {
+   "absent": "it has no feet"
+  },
+  "cables and strain relief": {
+   "absent": "nothing electrical"
+  },
+  "welds": {
+   "absent": "the plates are loose and held by spring collars, nothing is welded"
+  },
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "plates-large"
+  ],
+  "underside": [
+   "bar",
+   "plates-large"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 10484,
+   "keeps": "round plates with rim, ribs and hub, coiled spring collars with folded handles"
+  },
+  {
+   "triangles": 3180,
+   "keeps": "rims, ribs and hubs with fewer sides, collars with fewer steps"
+  },
+  {
+   "triangles": 1340,
+   "keeps": "discs with rim step and ribs, thin collar"
+  },
+  {
+   "triangles": 436,
+   "keeps": "six plain discs and the bar"
+  }
+ ],
+ "steps": [
+  "Turn the bar at original length and thickness, bevel the ends and bend it by 2 mm.",
+  "Revolve the 377 mm plate profile (flat back, dish, rim, hub), add three ribs with taper and round the rim edges.",
+  "Bend the raised words along the rim, 9 percent of the diameter high, check that letters read clockwise from outside.",
+  "Derive the 341 and 250 mm plates from the same profile with their own depth and letter sizes, not by plain scaling of the edges.",
+  "Set the plates at 813, 855 and 893 mm on both sides, mirrored places but ribbed faces outward on both sides, each turned differently.",
+  "Add the keeper plates with hand welds and spatter, slightly turned.",
+  "Paint rust by cause: standing water in the lower field, rubbed rim and hub, polished grips and hook bands.",
+  "Make two rust variants for the 11 placed copies, build four levels, import again and render the proof pictures."
+ ],
+ "proof": [
+  "full side view beside the original: same length, same three plate steps per side with air gaps",
+  "front close-up of the outer plate: ribs, raised words ULTOR, BARBELL, STANDARD and keeper with weld",
+  "low three-quarter view of the rims like g11-bb-loaded",
+  "inner side of the stack: flat back and inner keeper",
+  "grip zone close-up: polished steel, faint knurl, hook bands",
+  "the barbell lying on the hooks of the bench-press model without touching the uprights"
+ ],
+ "decisions": [
+  {
+   "question": "Is the plate twelve-sided?",
+   "chosen": "Round with three ribs",
+   "why": "The texture draws a round rim with notches and three ribs; twelve corners come from the low polygon count."
+  },
+  {
+   "question": "What are the two flat cards at each end?",
+   "chosen": "The handles of a spring collar",
+   "why": "They stand up in a V right beside the outer plate, as in g11-bb-collars."
+  },
+  {
+   "question": "Which words?",
+   "chosen": "BARBELL three times, as in the original",
+   "why": "The game texture shows nothing else."
+  }
+ ],
+ "photo_sources": {
+  "g11-bb-disc": {
+   "object": "weights",
+   "source": "https://commons.wikimedia.org/wiki/File:Gewichtschijf.jpg",
+   "license": "Wikimedia Commons, see page"
+  },
+  "g11-bb-stack": {
+   "object": "weights",
+   "source": "https://commons.wikimedia.org/wiki/File:Weight_plate_2.jpg",
+   "license": "Wikimedia Commons, see page"
+  },
+  "g11-bb-three": {
+   "object": "weights",
+   "source": "https://commons.wikimedia.org/wiki/File:Weight_plate_3.jpg",
+   "license": "Wikimedia Commons, see page"
+  },
+  "g11-bb-collars": {
+   "object": "weights",
+   "source": "https://commons.wikimedia.org/wiki/File:Barbell-collars-olympic-range.jpg",
+   "license": "Wikimedia Commons, see page"
+  }
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "plates",
+   "original": "twelve flat sides, ribs and words only in the picture",
+   "real": "round castings with raised rim, ribs, hub and words",
+   "photos": [
+    "g11-bb-disc",
+    "g11-bb-three"
+   ],
+   "build": "turned plates, modelled ribs and hub, words as relief"
+  },
+  {
+   "feature": "collars",
+   "original": "two flat cards in a V that touch nothing",
+   "real": "spring collar: three coils round the bar and two handles",
+   "photos": [
+    "g11-bb-collars"
+   ],
+   "build": "coiled wire with two folded handles, tight against the last plate"
+  },
+  {
+   "feature": "plate stack",
+   "original": "left and right stack 31 mm apart in their distance, left collar inside a plate",
+   "real": "both sides loaded alike",
+   "photos": [
+    "g11-bb-stack"
+   ],
+   "build": "both sides at the same distance, hubs touching"
+  }
+ ],
+ "earlier": {
+  "none": "No earlier remake of this barbell exists in the group list."
+ },
+ "shared": {
+  "places": [
+   "prison yard: benches, racks and ground, 11 copies"
+  ]
+ }
+}
