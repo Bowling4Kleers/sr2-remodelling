@@ -108,6 +108,7 @@ def keys():
 # handset: ear end in the cradle, mouth end on the lower cover. a runs along it, n away from the case
 _ad=np.array([160.,18.5]);_ad=_ad/np.hypot(*_ad)
 H=Fr((0,0,0),(1,0,0),(0,-_ad[1],_ad[0]));H=Fr(P3(0,26-31*_ad[0],F_(26)+2.2-31*_ad[1]),H.x,H.y)
+STICK=11.2 # half the width of the strip that carries the sticker
 def handset():
  sm=lambda x,a,b:(lambda t:t*t*(3-2*t))(np.clip((x-a)/(b-a),0,1));N=16
  A=(0,.6,1.6,3.4,6,9.4,14,20,28,38,48,55,61,68,80,111,142,155,161,167,174,184,194,201,207.6,212.6,216.5,219.2,221,222)
@@ -120,13 +121,16 @@ def handset():
  rows=[]
  for a in A:
   w,l,h=half(a),lo(a),max(hi(a),lo(a)+1.5);t=np.linspace(0,np.pi,N+1);wa=sm(a,55,68)*(1-sm(a,155,168));e=.62-.22*wa;x=(w+(soft(a)-w)*np.sin(t)**.5)*np.sign(np.cos(t))*np.abs(np.cos(t))**e;n=l+(h-l)*np.sin(t)**(.78-.34*wa);k=2.2*wa;x[0]-=k*.3;x[-1]+=k*.3
+  # the sticker on its back lies between two straight columns, so its edges stay straight at every level: points 4 and 12 are always the same distance from the middle
+  T_=np.linspace(0,np.pi,801);X_=(w+(soft(a)-w)*np.sin(T_)**.5)*np.sign(np.cos(T_))*np.abs(np.cos(T_))**e;tq=np.interp(-STICK*min(1,w/16.3),-X_,T_);t=np.r_[np.linspace(0,tq,5),np.linspace(tq,np.pi-tq,9)[1:],np.linspace(np.pi-tq,np.pi,5)[1:]]
+  x=(w+(soft(a)-w)*np.sin(t)**.5)*np.sign(np.cos(t))*np.abs(np.cos(t))**e;x[8]=0;n=l+(h-l)*np.sin(t)**(.78-.34*wa);x[0]-=k*.3;x[-1]+=k*.3
   q=[(x[i],n[i]) for i in range(N+1)]+[(-w+k+.4,l),(w-k-.4,l)]
   q[0]=(x[0],l+k);q[N]=(x[-1],l+k)
   q.append(q[0]);q=np.array(q);rows.append(H(q[:,0],a,q[:,1]))
  rows=np.array(rows)
  with part('handset',orient=False):
-  R_=rows[:,::-1];C_=(range(20),(0,3,5,7,9,11,13,15,17,19),(0,3,5,8,11,14,17,19),(0,3,7,11,15,19))[lod] # counted the other way round: 19, 3 and 0 are the edges of the grip, 11 its ridge
-  i0,i1=4,26;sheet('body',CR,R_[i0:i1+1],rows=(range(23),(0,2,4,6,8,10,11,12,14,16,18,20,22),(0,3,6,9,11,13,16,19,22),(0,4,9,13,18,22))[lod],cols=C_,dens=1.1,split=[11])
+  R_=rows[:,::-1];C_=(range(20),(0,3,5,7,9,11,13,15,17,19),(0,3,5,7,11,15,17,19),(0,3,5,7,11,15,17,19))[lod] # counted the other way round: 19, 3 and 0 are the edges of the grip, 11 its ridge
+  i0,i1=4,26;sheet('body',CR,R_[i0:i1+1],rows=(range(23),(0,2,4,6,7,9,11,13,15,16,18,20,22),(0,3,5,7,9,11,13,15,18,22),(0,4,7,9,13,15,18,22))[lod],cols=C_,dens=1.1,split=[7,15])
   for nm,q in(('end0',R_[:i0+1]),('end1',R_[i1:])): # the rounded ends keep a round picture of their own, unrolled from the tip
    t=q if nm=='end0' else q[::-1];o=t[0].mean(0);e=t[0]-o;a_=np.arctan2(e@H.z,e@H.x);d=np.linalg.norm(e,axis=1)+np.r_[[np.zeros(t.shape[1])],np.linalg.norm(np.diff(t,axis=0),axis=2).cumsum(0)];fl=np.stack([d*np.cos(a_),d*np.sin(a_)],-1);m=len(q)-1;r_=(range(m+1),(0,2,m) if nm=='end0' else (0,m-2,m),(0,2,m) if nm=='end0' else (0,m-2,m),(0,m))[lod]
    sheet(nm,CR,q,rows=r_,cols=C_,flat=fl if nm=='end0' else fl[::-1],dens=1.1)

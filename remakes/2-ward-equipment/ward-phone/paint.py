@@ -21,7 +21,7 @@ def beige(p,w):
   im=Image.new('RGB',(2200,420),(206,200,182));d=ImageDraw.Draw(im);O_=(178,86,34);d.rectangle((0,0,640,420),fill=O_);d.rectangle((1640,0,2200,420),fill=O_);WH=(214,206,186)
   for i in range(3):d.polygon([(660+i*34,420),(720+i*34,0),(738+i*34,0),(678+i*34,420)],fill=O_)
   d.text((320,120),'INFIRMARY',font=A_(92),fill=WH,anchor='mm');d.text((320,250),'EXT. 241',font=A_(104),fill=WH,anchor='mm');d.text((1200,130),'STAFF PHONE',font=A_(112),fill=O_,anchor='mm');d.text((1200,250),'DIAL 9 FOR AN',font=A_(78),fill=O_,anchor='mm');d.text((1200,350),'OUTSIDE LINE',font=A_(78),fill=O_,anchor='mm');d.text((1920,130),'KEEP IT',font=A_(84),fill=WH,anchor='mm');d.text((1920,250),'SHORT',font=A_(104),fill=WH,anchor='mm')
-  on=(nn_>52)*step(nn_,54,57);c,r,m,h,s,t=paperlabel(p,c,r,m,h,s,im,112.,21.,a-111,-x+.4,on,w,44,torn=5.)
+  on=(nn_>45)*1.;c,r,m,h,s,t=paperlabel(p,c,r,m,h,s,im,112.,21.,a-111,-x+.4,on,w,44,torn=2.2)
   g=(np.abs(x)<7.4)*(np.abs(a-111)<15)*(nn_<41);e=np.maximum(np.abs(np.abs(x)-0)-7,np.abs(a-111)-14);h=h-.22*g*ga(e+.4,.4)
   im,d,P,f=sheet_im(28,14,40);d.text(P(0,2.6),'Superphone',font=f(3.4),fill=255,anchor='mm');d.text(P(0,-2.6),'G3A  11-77',font=f(2.8),fill=255,anchor='mm');q_=lay(p,im,28,14,a-111,x)*g;h=h+.2*q_;c=mix(c,.14*q_,(146,138,118))
  if cp:
