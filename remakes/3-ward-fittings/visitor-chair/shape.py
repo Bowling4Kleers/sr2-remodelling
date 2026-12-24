@@ -51,7 +51,7 @@ def pad(name,L,fr,z0,rise,roll,shape,pitch,cnt,y0):
   return
  Li=inset(L,2.4);lo,hi=Li[:,1].min(),Li[:,1].max();q=nn(4,3);e=np.unique(np.round(np.clip(Li[:,1],lo+1e-3,hi-1e-3),3));e=e[np.concatenate([[True],np.diff(e)>.5])]
  y=y0+pitch*np.arange(0,cnt*q+1)/q;y=y[(np.abs(y[:,None]-e).min(1)>nn(1.8,5))&(y>lo)&(y<hi)];y=np.unique(np.concatenate([e,y])) # a row at every point of the round corners, the rest on seams and crowns
- ch=chords(Li,y);m=nn(14 if cnt==13 else 12,8 if cnt==13 else 6);u=.86*(.5-.5*np.cos(np.linspace(0,pi,m+1)))+.14*np.linspace(0,1,m+1);x=ch[:,:1]+(ch[:,1:]-ch[:,:1])*u;p=np.stack([x,np.repeat(y[:,None],m+1,1)],-1)
+ ch=chords(Li,y);m=nn(14,8 if cnt==13 else 6);u=.86*(.5-.5*np.cos(np.linspace(0,pi,m+1)))+.14*np.linspace(0,1,m+1);x=ch[:,:1]+(ch[:,1:]-ch[:,:1])*u;p=np.stack([x,np.repeat(y[:,None],m+1,1)],-1)
  g,out=edge_gap(Li,p,True);k=np.clip(g/roll,0,1);z=z0+rise*np.sqrt(1-(1-k)**2)+shape(x,p[...,1],g)*np.clip((g+.1*roll)/(roll*1.2),0,1)
  a=np.linspace(0,1,60);zz=np.hypot(np.diff(a)*roll,rise*np.diff(np.sqrt(1-(1-a)**2)));more=np.concatenate([(zz-np.diff(a)*roll)[::-1].cumsum()[::-1],[0]]);uv=p+out*np.interp(k,a,more)[...,None]
  with part(name):sheet('skin','vinyl',fr(x,p[...,1],z),tol=.02,least=p.shape[:2],flat=uv)
