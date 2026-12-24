@@ -1,0 +1,565 @@
+{
+ "object": "two-door steel staff locker (PI_LockerA)",
+ "slug": "tall-locker",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   1095,
+   665,
+   2183
+  ],
+  "features": [
+   "one plain dark grey box with two tall doors side by side",
+   "each door is darker than the frame and stands 17 mm proud, frame visible 34 to 42 mm wide around it",
+   "four long louvers at the top and four at the bottom of each door",
+   "one thin upright bar pull near the right edge of each door at 953 to 1161 mm height",
+   "no legs and no base step, box sits flat on the floor"
+  ],
+  "places": [
+   "staff locker room behind the prison office, 17 pieces in rows against the walls and back to back"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, the game shows only the low SR2 mesh with small tinted textures"
+  ],
+  "keep": [
+   "outer size, place and turn of the original"
+  ]
+ },
+ "counterpart": {
+  "variant": "Two-door full height steel locker with louvers at top and bottom, institutional type of the 1970s",
+  "why": "The lockers on the 1973 office photo have the same two full-height doors in one frame, louver fields at top and bottom and dark grey paint; the other photos show louver form, sheet edges and worn paint.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:BlueLockersCampusChiapas.jpg",
+   "https://commons.wikimedia.org/wiki/File:Boys_school_in_Perth.JPG",
+   "https://commons.wikimedia.org/wiki/File:ASTRONAUT_CONRAD,_CHARLES_-_SKYLAB-II_-_JSC.jpg",
+   "https://patents.google.com/patent/US3133772/en"
+  ],
+  "period": {
+   "introduced": "by 1964",
+   "source": "https://patents.google.com/patent/US3133772/en (US patent 3133772, Locker, granted 1964-05-19); https://patents.google.com/patent/US3819246/en (US patent 3819246, Storage locker, granted 1974-06-25)",
+   "note": "Sheet steel lockers with frame, door, louvers and hasp are in the patents of 1964 and 1974."
+  }
+ },
+ "fasteners": [
+  {
+   "id": "pull-screws",
+   "type": "8-32 machine screw",
+   "head": "pan",
+   "drive": "Phillips no. 2",
+   "finish": "worn zinc",
+   "size_mm": [
+    8,
+    8,
+    2.6
+   ],
+   "count": 4,
+   "where": "one in each foot of the bar pulls",
+   "photos": [
+    "g12-lk-worn"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "doors",
+   "travel": "turn 110 degrees on the left hinges, kept closed in the game",
+   "gap_mm": "4"
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "reuse": [
+  "same model serves 12-staff-and-kitchen/locker-b",
+  "slotted round bolt and pan screw from the shared fastener set"
+ ],
+ "open": [],
+ "dimensions": [
+  {
+   "what": "outer box",
+   "mm": [
+    1095,
+    620,
+    2183
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "door",
+   "mm": [
+    496,
+    17,
+    2125
+   ],
+   "from": "original mesh, left door; the right one is 491 wide"
+  },
+  {
+   "what": "frame bar between the doors",
+   "mm": 32,
+   "from": "original mesh, 562 minus 530"
+  },
+  {
+   "what": "louver",
+   "mm": [
+    196,
+    30
+   ],
+   "from": "measured on the front render at 2.6 mm per pixel"
+  },
+  {
+   "what": "louver pitch",
+   "mm": 52,
+   "from": "measured on the front render"
+  },
+  {
+   "what": "pull",
+   "mm": [
+    13,
+    29,
+    208
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "pull lower end above floor",
+   "mm": 953,
+   "from": "original mesh"
+  },
+  {
+   "what": "sheet thickness of box and doors",
+   "mm": 1.5,
+   "from": "16 gauge steel, the common gauge printed for locker doors; no caliper photo exists"
+  },
+  {
+   "what": "louver height out of the door",
+   "mm": 8,
+   "from": "estimate, no measured source: read against the louver width on g12-lk-louver2"
+  },
+  {
+   "what": "gap round the doors",
+   "mm": 4,
+   "from": "estimate, no measured source: read against the frame bar on g12-lk-louver"
+  }
+ ],
+ "views": {
+  "front": [
+   "g12-lk-tall",
+   "g12-lk-worn"
+  ],
+  "back": {
+   "none": "No photo shows the rear of a two-frame locker straight on; g12-lk-stack only shows rear walls at a flat angle.",
+   "tried": [
+    "back of vintage metal locker rear panel rivets rust showing the back",
+    "metal wardrobe locker back view rear panel used gray",
+    "used steel lockers back view riveted rear panel single tier used lockers gray",
+    "back of two door metal locker unpainted rear sheet"
+   ],
+   "instead": "One flat sheet 1095 x 2183 with a hemmed 18 mm flange turned round it, a lapped seam in the middle and round-head bolt heads every 300 mm along both edges, spacing read from the side wall on g12-lk-side."
+  },
+  "side": [
+   "g12-lk-blue"
+  ],
+  "top": [
+   "g12-lk-blue"
+  ],
+  "underside": [
+   "g12-lk-blue"
+  ]
+ },
+ "parts": [
+  {
+   "id": "case",
+   "shape": "Box of folded sheet, 1095 x 620 x 2183: two side walls, top, rear and bottom with bends of radius 3 mm, the top sheet lapping 30 mm down over the sides",
+   "size_mm": [
+    1095,
+    620,
+    2183
+   ],
+   "joins": "Side and top sheets bolt to the front frame from inside, rear sheet laps 18 mm",
+   "photos": [
+    "g12-lk-blue"
+   ],
+   "material": "LockerPaint",
+   "details": [
+    "lap line of the top 30 mm below the edge",
+    "scuffs at shoulder and cart height"
+   ]
+  },
+  {
+   "id": "front-frame",
+   "shape": "Face frame 34 to 42 mm wide at the sides, 33 mm in the middle and 29 mm at top and bottom, flush with the box, with a dark gap round every door",
+   "size_mm": [
+    1095,
+    32,
+    2183
+   ],
+   "joins": "Welded at the corners, side sheets bolted behind it",
+   "photos": [
+    "g12-lk-tall"
+   ],
+   "material": "LockerPaint",
+   "details": [
+    "dark gap round the doors",
+    "lower bar scraped by shoes"
+   ]
+  },
+  {
+   "id": "doors",
+   "shape": "Two folded door pans 496 and 491 mm wide, 2125 mm high and 17 mm proud with edge bends of radius 3 mm",
+   "size_mm": [
+    496,
+    17,
+    2125
+   ],
+   "joins": "Three hinges on the left edge, latch inside on the right",
+   "photos": [
+    "g12-lk-worn",
+    "g12-lk-tall"
+   ],
+   "material": "LockerDoorPaint",
+   "details": [
+    "worn edges",
+    "scratches round the pulls"
+   ]
+  },
+  {
+   "id": "louvers",
+   "shape": "Sixteen pressed louvers 196 mm long at a pitch of 52 mm: a pocket pushed out 8 mm with run-out ends, smooth slope above and a straight open lower lip with dark inside",
+   "size_mm": [
+    338,
+    8,
+    36
+   ],
+   "joins": "Pressed out of the door sheet, no joint",
+   "photos": [
+    "g12-lk-tall",
+    "g12-lk-blue"
+   ],
+   "material": "LockerDoorPaint",
+   "details": [
+    "lip rubbed to steel",
+    "dark slot below the lip"
+   ]
+  },
+  {
+   "id": "bar-pulls",
+   "shape": "Upright pull of flat bar 13 mm wide and 6 mm thick bent to a shallow C: 208 long, 29 mm deep, two flat feet with one screw each",
+   "size_mm": [
+    13,
+    29,
+    208
+   ],
+   "joins": "Two machine screws through the door from the front",
+   "photos": [
+    "g12-lk-worn"
+   ],
+   "material": "PullSteel",
+   "details": [
+    "inner side darker with hand dirt",
+    "one screw per foot"
+   ]
+  },
+  {
+   "id": "hinges",
+   "shape": "Three barrel hinges per door on the left edge, barrel 9 mm thick and 62 mm long",
+   "size_mm": [
+    9,
+    11,
+    60
+   ],
+   "joins": "Welded to frame and door edge at 180, 1090 and 2000 mm height",
+   "photos": [
+    "g12-lk-tall",
+    "g12-lk-worn"
+   ],
+   "material": "LockerPaint",
+   "details": [
+    "lines between the barrel parts",
+    "rust in the lines"
+   ]
+  },
+  {
+   "id": "floor-edge",
+   "shape": "Bottom closing sheet and the lowest 29 mm of the frame, standing flat on the floor",
+   "size_mm": [
+    1095,
+    620,
+    14
+   ],
+   "joins": "Bottom sheet welded into the frame, glides pressed into its corners",
+   "photos": [
+    "g12-lk-blue"
+   ],
+   "material": "LockerPaint",
+   "details": [
+    "rust edge along the front",
+    "shoe marks"
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "LockerPaint",
+   "scan": [
+    "PaintedMetal014",
+    "Scratches005",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    86,
+    86,
+    86
+   ],
+   "roughness": [
+    0.38,
+    0.72
+   ],
+   "uv": "Front frame, sides and rear in one 2048 sheet at 1.6 px per mm; a shared 5 px per mm paint detail tiles on top.",
+   "wear": [
+    {
+     "what": "edge chips",
+     "where": "corners of the box, frame bars beside the pulls and the lowest 200 mm",
+     "how": "paint off to grey steel with brown rim, 2 to 12 mm"
+    },
+    {
+     "what": "scrapes",
+     "where": "side walls at 300 to 1100 mm where the next locker or a cart rubbed",
+     "how": "long level scratches in lighter grey"
+    },
+    {
+     "what": "rust line",
+     "where": "lower frame bar and lap lines",
+     "how": "thin broken brown line with small runs"
+    },
+    {
+     "what": "dust",
+     "where": "top sheet and inside corners",
+     "how": "even warm grey layer with wipe tracks"
+    }
+   ]
+  },
+  {
+   "name": "LockerDoorPaint",
+   "scan": [
+    "PaintedMetal014",
+    "Scratches005",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    66,
+    66,
+    66
+   ],
+   "roughness": [
+    0.38,
+    0.72
+   ],
+   "uv": "Both doors in one 2048 sheet at 1.8 px per mm, two door variants so that a row does not repeat.",
+   "wear": [
+    {
+     "what": "hand wear",
+     "where": "round the pull and the edge above it, 250 mm high",
+     "how": "smoother and slightly browner paint with small bright scratches"
+    },
+    {
+     "what": "arc scratches",
+     "where": "below the hasp, radius 30 to 45 mm",
+     "how": "fine half-round lines from a swinging padlock"
+    },
+    {
+     "what": "rust speckle",
+     "where": "below the upper louvers and in the lower third",
+     "how": "orange dots 0.5 to 3 mm, denser at the bottom"
+    }
+   ]
+  },
+  {
+   "name": "PullSteel",
+   "scan": [
+    "Metal055A",
+    "Scratches002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    150,
+    150,
+    148
+   ],
+   "roughness": [
+    0.28,
+    0.55
+   ],
+   "uv": "Pulls, hasps and screws share a 512 sheet at 4 px per mm.",
+   "wear": [
+    {
+     "what": "polish",
+     "where": "middle of the grip",
+     "how": "bright and smooth"
+    },
+    {
+     "what": "grime",
+     "where": "bends and feet",
+     "how": "dark brown line round the feet"
+    },
+    {
+     "what": "pitting",
+     "where": "lower foot",
+     "how": "small matte grey dots"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "LockerPaint",
+   "LockerDoorPaint"
+  ],
+  "labels and print": {
+   "absent": "the same locker stands in rows, so numbers or stickers would repeat"
+  },
+  "seams and panel gaps": [
+   "doors",
+   "front-frame",
+   "case"
+  ],
+  "vents and grilles": [
+   "louvers"
+  ],
+  "hinges and latches": [
+   "hinges"
+  ],
+  "feet and casters": [
+   "floor-edge"
+  ],
+  "cables and strain relief": {
+   "absent": "the locker has no cable or electric part"
+  },
+  "welds": [
+   "front-frame",
+   "case"
+  ],
+  "screens and lights": {
+   "absent": "no lamp, display or lit part exists"
+  },
+  "back": [
+   "case"
+  ],
+  "underside": [
+   "floor-edge"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 4896,
+   "keeps": "pressed louvers, folded door edges, frame, bent pulls, hinges, screws"
+  },
+  {
+   "triangles": 1168,
+   "keeps": "louvers, doors, frame, pulls"
+  },
+  {
+   "triangles": 432,
+   "keeps": "doors, frame, pulls, louvers painted"
+  },
+  {
+   "triangles": 184,
+   "keeps": "box, two doors and pulls"
+  }
+ ],
+ "steps": [
+  "Take the outer box 1095 x 620 x 2183 from the original and bevel its edges with 2.5 mm.",
+  "Cut the front frame bars and set the two door pans 17 mm proud with 4 mm gaps and a dark lip behind.",
+  "Press the sixteen louvers from one master pocket and check the open lower lip in a raking light.",
+  "Bend the bar pulls, add feet and screws, then the hasps with rivets.",
+  "Add hinge barrels, side bolts, top lap line, rear lap and the glides.",
+  "Bow the door sheet and the side walls slightly and add the dents before baking.",
+  "Paint the wear in the order rust, chips, scratches, hand dirt, dust, and make two door variants.",
+  "Build the four levels, place all 17 copies (locker-a and locker-b) and turn the door variants between neighbors."
+ ],
+ "proof": [
+  "front view beside the original at the same angle",
+  "raking light on one louver group with dark open lips",
+  "pull, hasp and padlock close-up",
+  "side wall with bolt rows and dents",
+  "lower front corner with floor gap and rust line",
+  "three lockers in a row without repeating wear"
+ ],
+ "decisions": [
+  {
+   "question": "Original has louvers but the closest real wide locker has punched holes.",
+   "chosen": "Use pressed louvers in the original count of four",
+   "why": "The original shape wins; louver form is taken from two close photos of real lockers."
+  },
+  {
+   "question": "Open doors?",
+   "chosen": "All doors stay closed, inside is a dark sheet only",
+   "why": "The original shows no opened locker and triangles are saved for the visible front."
+  }
+ ],
+ "photo_sources": {
+  "g12-lk-tall": {
+   "object": "tall steel lockers in an office, 1973",
+   "source": "https://commons.wikimedia.org/wiki/File:ASTRONAUT_CONRAD,_CHARLES_-_SKYLAB-II_-_JSC.jpg",
+   "license": "Wikimedia Commons, see page"
+  },
+  "g12-lk-blue": {
+   "object": "steel lockers",
+   "source": "https://commons.wikimedia.org/wiki/File:BlueLockersCampusChiapas.jpg",
+   "license": "Wikimedia Commons, see page"
+  },
+  "g12-lk-worn": {
+   "object": "worn painted locker doors",
+   "source": "https://commons.wikimedia.org/wiki/File:Boys_school_in_Perth.JPG",
+   "license": "Wikimedia Commons, see page"
+  }
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "louvers",
+   "original": "louvers only painted on",
+   "real": "pressed pockets with an open lower lip",
+   "photos": [
+    "g12-lk-tall",
+    "g12-lk-blue"
+   ],
+   "build": "pressed louvers standing out of the door"
+  },
+  {
+   "feature": "doors and frame",
+   "original": "plain slabs on a plain box",
+   "real": "folded door pans in a sheet frame with a dark gap",
+   "photos": [
+    "g12-lk-tall",
+    "g12-lk-blue"
+   ],
+   "build": "folded door edges, gap and frame"
+  },
+  {
+   "feature": "pulls",
+   "original": "sharp thin bars",
+   "real": "bent pulls on two screwed feet",
+   "photos": [
+    "g12-lk-tall",
+    "g12-lk-worn"
+   ],
+   "build": "rounded bent pulls with feet and screws"
+  }
+ ],
+ "earlier": {
+  "none": "No earlier remake of this locker exists in the group list."
+ },
+ "shared": {
+  "places": [
+   "prison staff locker room, 17 lockers in rows"
+  ]
+ }
+}
