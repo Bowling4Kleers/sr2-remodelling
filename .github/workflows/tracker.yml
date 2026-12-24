@@ -25,6 +25,9 @@ jobs:
       - run: python3 tools/update.py
         env:
           GH_TOKEN: ${{ github.token }}
+      - run: python3 tools/discord_post.py
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
       - run: |
           git add data README.md
           git diff --cached --quiet && exit 0
