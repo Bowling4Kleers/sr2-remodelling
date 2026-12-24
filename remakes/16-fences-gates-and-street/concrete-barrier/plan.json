@@ -1,0 +1,576 @@
+{
+ "object": "Precast concrete road barrier, with the three-board barricade of the same set",
+ "slug": "concrete-barrier",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   4844,
+   1107,
+   1339
+  ],
+  "features": [
+   "Tall section with a narrow flat top, a steep upper face, a flatter lower face and an upright foot",
+   "Three drain holes in a row on the long side, each with a dark run below",
+   "Pinkish beige concrete that turns nearly black at the foot",
+   "Set mate: a three-board barricade with orange stripes, three black uprights on long feet and two amber lamps"
+  ],
+  "places": [
+   "One concrete section in sr2_chunk140 (object 2236) at x 1581, z -996, turned 156 degrees",
+   "Four three-board barricades in sr2_chunk151 (objects 1232 to 1235) at the coal road"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the game still shows its 2008 model with painted-on detail"
+  ],
+  "keep": [
+   "profile, length and the three holes of the concrete section",
+   "board count, post count and lamp positions of the barricade"
+  ]
+ },
+ "counterpart": {
+  "variant": "Precast safety shape barrier, tall 1.34 m version, about 16 ft long, two lifting loops, dry cast with steel forms; Type III barricade with three 9 in boards on angle uprights",
+  "why": "The profile with foot, flat slope and steep slope is the standard safety shape in both drawings, here stretched to 1339 height as tall glare versions are. The barricade matches the photographed three-board type on long feet.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Jersey_barriers",
+   "web search: precast concrete jersey barrier 10 ft lifting slots",
+   "https://www.trafficsafetystore.com/mutcd-type-iii-barricades/type-3-barricade",
+   "https://www.crowdcontrolwarehouse.com/products/angle-iron-type-iii-steel-traffic-barricade",
+   "https://patents.google.com/patent/US3980279/en",
+   "https://patents.google.com/patent/US3221300/en"
+  ],
+  "period": {
+   "introduced": "by 1976",
+   "source": "https://patents.google.com/patent/US3980279/en (US patent 3980279, Interlocking system for roadway traffic barriers, granted 1976-09-14)",
+   "note": "Precast road barrier with sloped foot in a patent of 1976. The tall height is taken from SR2; no dated sheet for this exact height was found."
+  }
+ },
+ "brand": {
+  "lookup": [
+   "library.py brand barrier",
+   "library.py brand concrete"
+  ],
+  "result": "No game brand listed for this item",
+  "chosen": "ULTOR",
+  "file": null,
+  "texture": null,
+  "shown": "ULTOR as a washed out stencil on the prison side"
+ },
+ "dimensions": [
+  {
+   "what": "section length",
+   "mm": 4825,
+   "from": "original mesh 2236, along its own axis"
+  },
+  {
+   "what": "section height",
+   "mm": 1339,
+   "from": "original mesh"
+  },
+  {
+   "what": "top width",
+   "mm": 238,
+   "from": "original mesh"
+  },
+  {
+   "what": "width at the bend, 729 above ground",
+   "mm": 427,
+   "from": "original mesh"
+  },
+  {
+   "what": "width at the foot, 0 to 149",
+   "mm": 1021,
+   "from": "original mesh"
+  },
+  {
+   "what": "drain holes",
+   "mm": 40,
+   "from": "read from the texture, three holes about 1200 apart"
+  },
+  {
+   "what": "barricade",
+   "mm": [
+    3154,
+    1200,
+    2281
+   ],
+   "from": "original mesh 1232"
+  },
+  {
+   "what": "boards",
+   "mm": [
+    3154,
+    38,
+    237
+   ],
+   "from": "original mesh; three of them"
+  },
+  {
+   "what": "board centers above ground",
+   "mm": [
+    687,
+    1265,
+    1784
+   ],
+   "from": "original mesh, up -454, 124 and 643 against -1141"
+  },
+  {
+   "what": "uprights",
+   "mm": [
+    70,
+    70,
+    2000
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "feet",
+   "mm": [
+    70,
+    1200,
+    70
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "lamp centers from the middle",
+   "mm": [
+    1251,
+    1223
+   ],
+   "from": "original mesh, left and right"
+  }
+ ],
+ "views": {
+  "front": [
+   "g16-jb-54",
+   "g16-jb-46"
+  ],
+  "back": [
+   "g16-jb-59"
+  ],
+  "side": [
+   "g16-jb-50",
+   "g16-jb-57"
+  ],
+  "top": [
+   "g16-jb-52"
+  ],
+  "underside": {
+   "none": "Lifted barriers were found, but always seen from the side; no photo shows the bottom face.",
+   "tried": [
+    "Commons category: Jersey barriers",
+    "web search: jersey barrier precast 10 ft lifting slots underside loop pin connection",
+    "web search: precast concrete wheel stop rebar pin holes underside drainage slot",
+    "web search: Type III barricade plywood boards steel telespar uprights angle iron feet"
+   ],
+   "instead": "Flat troweled face with two shallow fork channels of 200 by 60 across and rough pebbles at the edges; it only shows if the section is knocked over."
+  }
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "Solid safety shape: foot 149 upright, flat slope up to 729, steep slope up to a top of 238. All long edges are rounded by 12, the lower bend by 60.",
+   "size_mm": [
+    4825,
+    1021,
+    1339
+   ],
+   "joins": "stands flat on the road; both ends have an upright key slot for the next block",
+   "photos": [
+    "g16-jb-46",
+    "g16-jb-54",
+    "g16-jb-57"
+   ],
+   "material": "Road barrier concrete",
+   "details": [
+    "form joint line 1206 from each end",
+    "air holes 3 to 9 across on the steep face",
+    "end corner knocked off, 140 high",
+    "tire scrapes on the foot"
+   ]
+  },
+  {
+   "id": "drain-holes",
+   "shape": "Three round form tie holes with a slightly raised cement ring, 90 deep, dark inside.",
+   "size_mm": [
+    40,
+    40,
+    90
+   ],
+   "joins": "cast into the steep face 1016 above the ground, 1200 apart, on both sides",
+   "photos": [
+    "g16-jb-46",
+    "g16-jb-54",
+    "g16-jb-57"
+   ],
+   "material": "Road barrier concrete",
+   "details": [
+    "black run of 350 below each",
+    "cement ring at the mouth"
+   ],
+   "count": 6
+  },
+  {
+   "id": "key-slots",
+   "shape": "Upright key slot 92 wide, 34 deep and 1010 high in the middle of both end faces, sides tapered so the form comes off.",
+   "size_mm": [
+    34,
+    92,
+    1010
+   ],
+   "joins": "cast into both ends",
+   "photos": [
+    "g16-jb-46"
+   ],
+   "material": "Road barrier concrete",
+   "details": [
+    "dark dirt in the corners",
+    "rounded upper end"
+   ],
+   "count": 2
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Road barrier concrete",
+   "scan": [
+    "Concrete047A",
+    "Concrete034",
+    "concrete_wall_003",
+    "SurfaceImperfections010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.52,
+    0.46,
+    0.4
+   ],
+   "roughness": [
+    0.82,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "black foot",
+     "where": "lowest 250",
+     "how": "soot and tire dust fading upward"
+    },
+    {
+     "what": "runs",
+     "where": "below holes and top edge",
+     "how": "dark grey streaks"
+    },
+    {
+     "what": "white bloom",
+     "where": "under chips",
+     "how": "chalky drips"
+    },
+    {
+     "what": "tire marks",
+     "where": "flat slope",
+     "how": "black slanted scrapes"
+    }
+   ],
+   "uv": "long sides planar at 1 px per mm, two mirrored sides use different wear masks"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Road barrier concrete"
+  ],
+  "labels and print": {
+   "absent": "plain cast block, nothing of the kind"
+  },
+  "seams and panel gaps": [
+   "body"
+  ],
+  "vents and grilles": {
+   "absent": "plain cast block, nothing of the kind"
+  },
+  "hinges and latches": {
+   "absent": "plain cast block, nothing of the kind"
+  },
+  "feet and casters": {
+   "absent": "plain cast block, nothing of the kind"
+  },
+  "cables and strain relief": {
+   "absent": "plain cast block, nothing of the kind"
+  },
+  "welds": {
+   "absent": "plain cast block, nothing of the kind"
+  },
+  "screens and lights": {
+   "absent": "plain cast block, nothing of the kind"
+  },
+  "back": [
+   "body"
+  ],
+  "underside": [
+   "body"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 1812,
+   "keeps": "profile with soft bend, chips, holes, key slots"
+  },
+  {
+   "triangles": 962,
+   "keeps": "every piece, small chips only painted"
+  },
+  {
+   "triangles": 112,
+   "keeps": "profile, large corner breaks, key slots"
+  },
+  {
+   "triangles": 36,
+   "keeps": "the outline"
+  }
+ ],
+ "steps": [
+  "Draw the profile from the original end view and pull it to 4825; round the edges.",
+  "Cut holes, loop pockets and end recesses, set the bars.",
+  "Break one end corner and six edge chips by hand from the photo with chipped sections.",
+  "Build one barricade post with foot, socket and triangle plates, copy it three times and vary the turns.",
+  "Lay the three boards, mark the stripe direction and add the bolts on the front.",
+  "Put on the two lamps from traffic-barrier-arm.",
+  "Export the concrete section and the barricade as two separate models of this folder.",
+  "Paint concrete from the height: soot at the foot, runs under holes, bloom under chips; then stencil and number.",
+  "Reduce to four levels each and compare both outlines with the originals."
+ ],
+ "proof": [
+  "Concrete section from the front, end and three quarter beside the original",
+  "Top with a loop pocket from above",
+  "Hole with run at 400 mm",
+  "Barricade whole, front, beside the original 1232",
+  "Foot with socket, plates and weld",
+  "Lamp pair on in dusk light"
+ ],
+ "reuse": [
+  "lamp from traffic-barrier-arm"
+ ],
+ "decisions": [
+  {
+   "question": "Is the wooden barricade part of this model?",
+   "chosen": "No, only the concrete section",
+   "why": "The barricade is a separate object at other places in the game and needs its own model."
+  },
+  {
+   "question": "Are there lifting loops on top?",
+   "chosen": "No, the top stays plain",
+   "why": "The original has a flat top without any mark, chips from the lifting chains tell the same story."
+  },
+  {
+   "question": "Is there a number or owner name?",
+   "chosen": "No print at all",
+   "why": "The original carries none and the block is used in several places."
+  }
+ ],
+ "placements": [
+  {
+   "piece": "concrete section",
+   "area": "sr2_chunk140",
+   "object": 2236,
+   "at_m": [
+    1581.01,
+    25.79,
+    -996.34
+   ],
+   "yaw_deg": 156.0
+  },
+  {
+   "piece": "three-board barricade",
+   "area": "sr2_chunk151",
+   "object": 1232,
+   "at_m": [
+    1516.99,
+    3.49,
+    -1243.47
+   ],
+   "yaw_deg": 160.2
+  },
+  {
+   "piece": "three-board barricade",
+   "area": "sr2_chunk151",
+   "object": 1233,
+   "at_m": [
+    1520.99,
+    3.46,
+    -1241.68
+   ],
+   "yaw_deg": -27.5
+  },
+  {
+   "piece": "three-board barricade",
+   "area": "sr2_chunk151",
+   "object": 1234,
+   "at_m": [
+    1539.6,
+    1.16,
+    -1284.1
+   ],
+   "yaw_deg": -45.6
+  },
+  {
+   "piece": "three-board barricade",
+   "area": "sr2_chunk151",
+   "object": 1235,
+   "at_m": [
+    1542.09,
+    1.11,
+    -1281.15
+   ],
+   "yaw_deg": 135.9
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g16-jb-54": {
+   "object": "concrete barrier",
+   "source": "https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_110915-A-FZ921-247.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-jb-46": {
+   "object": "concrete barrier",
+   "source": "https://commons.wikimedia.org/wiki/File:BarreiraNewJersey.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g16-t3-front": {
+   "object": "concrete barrier",
+   "source": "https://www.crowdcontrolwarehouse.com/products/angle-iron-type-iii-steel-traffic-barricade",
+   "license": "unstated, reference use only"
+  },
+  "g16-t3-angle": {
+   "object": "concrete barrier",
+   "source": "https://www.crowdcontrolwarehouse.com/products/angle-iron-type-iii-steel-traffic-barricade",
+   "license": "unstated, reference use only"
+  },
+  "g16-jb-59": {
+   "object": "concrete barrier",
+   "source": "https://commons.wikimedia.org/wiki/File:Heckenstaller-trog_jersey_barriers_IMG_1010b.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g16-jb-50": {
+   "object": "concrete barrier",
+   "source": "https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_110915-A-FZ921-165.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-jb-57": {
+   "object": "concrete barrier",
+   "source": "https://commons.wikimedia.org/wiki/File:Fshape.png",
+   "license": "unstated, reference use only"
+  },
+  "g16-jb-pat76": {
+   "object": "concrete barrier",
+   "source": "https://patents.google.com/patent/US3980279/en",
+   "license": "unstated, reference use only"
+  },
+  "g16-jb-broken": {
+   "object": "concrete barrier",
+   "source": "https://en.wikipedia.org/wiki/Jersey_barrier",
+   "license": "unstated, reference use only"
+  },
+  "g16-jb-52": {
+   "object": "concrete barrier",
+   "source": "https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_110915-A-FZ921-216.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-bc-c17": {
+   "object": "traffic barrier arm",
+   "source": "https://commons.wikimedia.org/wiki/File:Canal_Street_New_Orleans_Hard_Rock_Hotel_9th_December_2019_01.png",
+   "license": "unstated, reference use only"
+  },
+  "g16-t3-plastic": {
+   "object": "concrete barrier",
+   "source": "https://www.trafficsafetystore.com/mutcd-type-iii-barricades/type-3-barricade",
+   "license": "unstated, reference use only"
+  },
+  "g16-t3-foot": {
+   "object": "concrete barrier",
+   "source": "https://www.crowdcontrolwarehouse.com/products/angle-iron-type-iii-steel-traffic-barricade",
+   "license": "unstated, reference use only"
+  },
+  "g16-wl-old-front": {
+   "object": "traffic barrier arm",
+   "source": "https://www.collectorsweekly.com/stories/308401-two-barricade-light-flashers",
+   "license": "unstated, reference use only"
+  },
+  "g16-wl-pat65": {
+   "object": "traffic barrier arm",
+   "source": "https://patents.google.com/patent/US3221300/en",
+   "license": "unstated, reference use only"
+  },
+  "g16-wl-old-close": {
+   "object": "traffic barrier arm",
+   "source": "https://www.collectorsweekly.com/stories/308401-two-barricade-light-flashers",
+   "license": "unstated, reference use only"
+  },
+  "g16-wl-old-back": {
+   "object": "traffic barrier arm",
+   "source": "https://www.collectorsweekly.com/stories/308401-two-barricade-light-flashers",
+   "license": "unstated, reference use only"
+  }
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "profile",
+   "original": "Three straight faces per side with knife edges.",
+   "real": "The bend between the slopes is soft and the long edges are rounded.",
+   "photos": [
+    "g16-jb-46",
+    "g16-jb-57"
+   ],
+   "build": "Soft bend, rounded foot and top edges."
+  },
+  {
+   "feature": "edges",
+   "original": "Edges run straight and unbroken from end to end.",
+   "real": "Edges are nicked and corners knocked off by trucks and chains.",
+   "photos": [
+    "g16-jb-46",
+    "g16-jb-54"
+   ],
+   "build": "Twelve chips of real shape in each half, clean stone inside."
+  },
+  {
+   "feature": "holes",
+   "original": "Drain holes are only dark dots in the picture.",
+   "real": "Form tie holes go deep into the block.",
+   "photos": [
+    "g16-jb-54",
+    "g16-jb-46"
+   ],
+   "build": "Three real holes on each side with a cement ring and dark runs."
+  },
+  {
+   "feature": "ends",
+   "original": "Flat end faces without any detail.",
+   "real": "An upright key joins one block to the next.",
+   "photos": [
+    "g16-jb-46"
+   ],
+   "build": "Key slot up both ends."
+  }
+ ],
+ "earlier": {
+  "none": "No earlier remake of this barrier exists in the group list."
+ },
+ "shared": {
+  "places": [
+   "prison island roads",
+   "roads and building sites of the city"
+  ]
+ },
+ "simple": true
+}
