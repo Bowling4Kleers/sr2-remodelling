@@ -1,0 +1,487 @@
+{
+ "object": "Broken concrete floor slab with exposed gravel core",
+ "slug": "ground-panel",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   4997,
+   4874,
+   249
+  ],
+  "features": [
+   "square slab of about 4 m, one corner broken off along a ragged line",
+   "corner piece shifted out and tilted upward",
+   "gravel and stones visible in the open gap and along two sides",
+   "grey concrete with fine straight broom lines"
+  ],
+  "places": [
+   "151_cr 16 at 1580.7, 4.9, -1174.1 on the ground beside the track"
+  ],
+  "frame": "origin at floor level below the middle of the large piece, z up",
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, the game shows three thin flat sheets",
+   "break edge is a straight cut without stones or steel"
+  ],
+  "keep": [
+   "outline of all three pieces, tilt, ragged break line, line direction on the surface"
+  ]
+ },
+ "counterpart": {
+  "variant": "Slab on grade 4 in thick, broom finish, one layer of welded wire mesh, on a crushed stone bed, 1950s work",
+  "why": "Photos of broken concrete show the parts that the game picture hints at: cement skin on top, stones in the break and rusty steel sticking out. The slab guide gives the usual order of concrete, mesh and stone bed.",
+  "sources": [
+   "https://foundationhandbook.ornl.gov (slab on grade: mesh and 3 to 4 in gravel bed)",
+   "https://commons.wikimedia.org/wiki/File:Lewis_River_Bridge_-_Spalling_concrete_(42223630094).jpg (broken concrete edge with stones and bars)",
+   "https://commons.wikimedia.org/wiki/File:Concrete_spalling_caused_by_oxide_jacking_at_the_Herbst_Pavilion,_Fort_Mason_Center,_San_Francisco.jpg (spall with bars)",
+   "https://commons.wikimedia.org/wiki/File:DETAIL_OF_EASTERN_ABUTMENT,_SHOWING_SPALLING_AND_EXPOSED_REINFORCING_BAR._-_Big_Conestoga_Creek_Bridge_No._12,_Spanning_Conestoga_River_at_Farmersville_Road_(State_Route_1010),_HAER_PA,36-BROTO.V,1-8.tif (old broken abutment)"
+  ],
+  "year": "about 1955 (chosen)",
+  "period": {
+   "introduced": "generic",
+   "source": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_EASTERN_ABUTMENT,_SHOWING_SPALLING_AND_EXPOSED_REINFORCING_BAR._-_Big_Conestoga_Creek_Bridge_No._12,_Spanning_Conestoga_River_at_Farmersville_Road_(State_Route_1010),_HAER_PA,36-BROTO.V,1-8.tif (survey photo of an old broken abutment)",
+   "note": "cast concrete with stone bed has not changed in form for a century"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole footprint",
+   "mm": [
+    4997,
+    4874
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "height with tilted corner",
+   "mm": 249,
+   "from": "original mesh"
+  },
+  {
+   "what": "large slab piece",
+   "mm": [
+    3997,
+    3992,
+    75
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "gravel bed piece",
+   "mm": [
+    3997,
+    3986
+   ],
+   "from": "original mesh, lying slightly tilted below"
+  },
+  {
+   "what": "broken corner piece",
+   "mm": [
+    2760,
+    2758,
+    172
+   ],
+   "from": "original mesh box with tilt"
+  },
+  {
+   "what": "visible slab edge",
+   "mm": 75,
+   "from": "original mesh"
+  },
+  {
+   "what": "wire mesh pitch",
+   "mm": 152,
+   "from": "usual 6 in mesh, from the slab guide type"
+  },
+  {
+   "what": "mesh wire",
+   "mm": 4,
+   "from": "estimate: 8 gauge wire is 4.1"
+  },
+  {
+   "what": "gap at the break",
+   "mm": [
+    60,
+    620
+   ],
+   "from": "read from the top picture at 10 per pixel, narrowest and widest"
+  }
+ ],
+ "views": {
+  "front": [
+   "g18-gp-edge",
+   "g18-gp-break"
+  ],
+  "back": [
+   "g18-gp-rebar",
+   "g18-gp-edge"
+  ],
+  "side": [
+   "g18-gp-edge"
+  ],
+  "top": {
+   "none": "No free photo looks straight down on a snapped floor slab; edge and wall spalls show the same break faces.",
+   "tried": [
+    "broken concrete slab cross section underside",
+    "Commons category Spalling"
+   ],
+   "instead": "Broom lines run across as in the original top picture, hairline cracks fork from the break, edges of the break are pale."
+  },
+  "underside": [
+   "g18-gp-under"
+  ]
+ },
+ "parts": [
+  {
+   "id": "main-slab",
+   "shape": "Square plate 75 thick with rounded tooled edge 10, one corner missing along the original jagged line of 14 points, break face rough and slanted 10 to 25 degrees.",
+   "size_mm": [
+    3997,
+    3992,
+    75
+   ],
+   "joins": "lies on the stone bed",
+   "photos": [
+    "g18-gp-edge",
+    "g18-gp-rebar"
+   ],
+   "material": "Old grey concrete",
+   "details": [
+    "two hairline cracks 900 and 1400 long",
+    "chips along the edge"
+   ]
+  },
+  {
+   "id": "corner-piece",
+   "shape": "Triangle-like piece with the matching break line, tilted so its tip stands 172 high.",
+   "size_mm": [
+    2760,
+    2758,
+    75
+   ],
+   "joins": "leans on the stone bed, wire strands reach toward the main slab",
+   "photos": [
+    "g18-gp-break",
+    "g18-gp-edge"
+   ],
+   "material": "Old grey concrete",
+   "details": [
+    "underside partly visible",
+    "corner tip broken again, 90 piece missing"
+   ]
+  },
+  {
+   "id": "stone-bed",
+   "shape": "Layer of crushed stone with a loose sloped edge, higher in the gap; single stones of 15 to 60 pressed in at the rim.",
+   "size_mm": [
+    3997,
+    3986,
+    110
+   ],
+   "joins": "fills below both slab pieces and fades into the ground",
+   "photos": [
+    "g18-gp-edge",
+    "g18-tw-rocktrack"
+   ],
+   "material": "Gravel and rubble core",
+   "details": [
+    "about 140 real stones near the gap",
+    "fine dust between"
+   ]
+  },
+  {
+   "id": "mesh-wire",
+   "shape": "Welded wires 4 thick at 152 pitch, sticking out 40 to 260 from the break faces, bent in random directions, some snapped.",
+   "size_mm": [
+    4,
+    4,
+    260
+   ],
+   "joins": "cast in the middle of the slab thickness",
+   "photos": [
+    "g18-gp-rebar",
+    "g18-gp-under"
+   ],
+   "material": "Small rusty iron",
+   "details": [
+    "weld cross on three of them",
+    "rust ring where the wire leaves the concrete"
+   ],
+   "count": 22
+  },
+  {
+   "id": "crumbs",
+   "shape": "Concrete pieces of 20 to 140 with one flat skin side and rough other sides.",
+   "size_mm": [
+    140,
+    110,
+    60
+   ],
+   "joins": "lie in the gap and at the slab foot",
+   "photos": [
+    "g18-gp-break",
+    "g18-ar-hole"
+   ],
+   "material": "Old grey concrete",
+   "details": [
+    "three shapes turned and scaled",
+    "grit around each"
+   ],
+   "count": 34
+  }
+ ],
+ "materials": [
+  {
+   "name": "Old grey concrete",
+   "scan": [
+    "Concrete042A",
+    "Concrete031",
+    "concrete_wall_006",
+    "concrete_floor_damaged_01"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.42,
+    0.41,
+    0.39
+   ],
+   "roughness": [
+    0.7,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "form board lines",
+     "where": "faces that were cast against planks",
+     "how": "ridges 1 to 2 high every 140 to 180"
+    },
+    {
+     "what": "spalls",
+     "where": "edges and corners",
+     "how": "rough pits 20 to 120 wide with stones showing"
+    },
+    {
+     "what": "damp stain",
+     "where": "lowest 300",
+     "how": "darker with a pale lime edge"
+    },
+    {
+     "what": "coal dust",
+     "where": "ledges and floor joints",
+     "how": "soft black film"
+    }
+   ],
+   "uv": "world projection at 2 px per mm close, a 256 noise tint breaks the repeat at 2 m",
+   "scan_use": "Concrete042A color and height, damaged floor scan only in the spalls"
+  },
+  {
+   "name": "Gravel and rubble core",
+   "scan": [
+    "Gravel022",
+    "concrete_debris",
+    "Gravel004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.39,
+    0.37
+   ],
+   "roughness": [
+    0.8,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "cement skin",
+     "where": "around each stone",
+     "how": "pale grey film"
+    },
+    {
+     "what": "dust",
+     "where": "hollows",
+     "how": "dark soft fill"
+    },
+    {
+     "what": "broken clean faces",
+     "where": "at the ragged edges",
+     "how": "lighter stone cuts"
+    }
+   ],
+   "uv": "world projection 3 px per mm",
+   "scan_use": "height of 12 real at the near level, flat map farther away"
+  },
+  {
+   "name": "Small rusty iron",
+   "scan": [
+    "Rust003",
+    "Rust005",
+    "Metal017"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.28,
+    0.19,
+    0.13
+   ],
+   "roughness": [
+    0.5,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "rust skin",
+     "where": "all over",
+     "how": "grainy brown coat"
+    },
+    {
+     "what": "polish",
+     "where": "where hands, wheels or tools touch",
+     "how": "dull bright steel"
+    },
+    {
+     "what": "packed dirt",
+     "where": "under heads and in corners",
+     "how": "black crumbs"
+    }
+   ],
+   "uv": "trim sheet 512 for all bolts, spikes, rivets and plates, 4 px per mm",
+   "scan_use": "height at small strength, color mixed from both rust scans"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Old grey concrete",
+   "Gravel and rubble core",
+   "Small rusty iron"
+  ],
+  "labels and print": {
+   "absent": "plain floor slab without any mark in the original"
+  },
+  "seams and panel gaps": [
+   "main-slab",
+   "corner-piece"
+  ],
+  "vents and grilles": {
+   "absent": "solid slab"
+  },
+  "hinges and latches": {
+   "absent": "nothing moves"
+  },
+  "feet and casters": [
+   "stone-bed"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable or pipe in the slab"
+  },
+  "welds": [
+   "mesh-wire"
+  ],
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "corner-piece",
+   "crumbs"
+  ],
+  "underside": [
+   "corner-piece",
+   "stone-bed"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 6070,
+   "keeps": "jagged break faces, wires, stones and crumbs as real shapes"
+  },
+  {
+   "triangles": 1924,
+   "keeps": "break faces with one inner row of points, 40 stones, 10 wires"
+  },
+  {
+   "triangles": 694,
+   "keeps": "outline and tilt, stones in the height map"
+  },
+  {
+   "triangles": 180,
+   "keeps": "three flat pieces with thick edges"
+  }
+ ],
+ "steps": [
+  "Copy outline, tilt and break line from the original points.",
+  "Cut a 75 slab along that line and roughen both break faces with the same noise so that they match.",
+  "Tilt the corner piece and lay the stone bed below.",
+  "Add wires at 152 pitch in the slab middle, bend and snap them.",
+  "Scatter stones and crumbs, denser in the gap.",
+  "Project concrete and gravel scans, turn the broom lines to the original direction.",
+  "Paint pale fresh break edges, damp and coal dust, then blend the rim into the ground.",
+  "Build four levels and compare from top and x_t."
+ ],
+ "proof": [
+  "Top view over the original",
+  "Gap with wires at 500",
+  "Slab edge at 300",
+  "Lifted corner from low",
+  "Rim blend with the ground"
+ ],
+ "reuse": [
+  "gravel scan shared with tunnel-walls-and-rock and coal-cart",
+  "crumb shapes reused at archway"
+ ],
+ "decisions": [
+  {
+   "question": "Steel mesh although none is drawn?",
+   "chosen": "Thin mesh wires, 22 ends",
+   "why": "Broken floors in the photos always show steel, and thin wires keep the outline."
+  },
+  {
+   "question": "Collision?",
+   "chosen": "Follow the original three plates",
+   "why": "Players walk over it today and must keep the same height."
+  }
+ ],
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g18-gp-edge": {
+   "object": "ground panel",
+   "source": "https://commons.wikimedia.org/wiki/File:Lewis_River_Bridge_-_Spalling_concrete_(42223630094).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-gp-break": {
+   "object": "ground panel",
+   "source": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_EASTERN_ABUTMENT,_SHOWING_SPALLING_AND_EXPOSED_REINFORCING_BAR._-_Big_Conestoga_Creek_Bridge_No._12,_Spanning_Conestoga_River_at_Farmersville_Road_(State_Route_1010),_HAER_PA,36-BROTO.V,1-8.tif",
+   "license": "unstated, reference use only"
+  },
+  "g18-gp-rebar": {
+   "object": "ground panel",
+   "source": "https://commons.wikimedia.org/wiki/File:Concrete_spalling_caused_by_oxide_jacking_at_the_Herbst_Pavilion,_Fort_Mason_Center,_San_Francisco.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-gp-under": {
+   "object": "ground panel",
+   "source": "https://commons.wikimedia.org/wiki/File:VIEW_LOOKING_ENE_OF_UNDERSIDE_SHOWING_RIBS_AND_BEAMS._NOTE_SPALLING_ON_NORTHERN_EDGE_AND_EXPOSED_REBAR._-_Morris_Run_Bridge,_Rickert_Road_(TR_417)_spanning_Morris_Run_in_Hilltown_HAER_PA-619-4.tif",
+   "license": "unstated, reference use only"
+  },
+  "g18-tw-rocktrack": {
+   "object": "tunnel walls and rock",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%85%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%B5%D0%B4%D0%BD%D1%8B%D0%B9_%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA_%D1%84%D0%BE%D1%82%D0%BE_%E2%84%961.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-ar-hole": {
+   "object": "archway",
+   "source": "https://commons.wikimedia.org/wiki/File:Hole_in_wall.jpg",
+   "license": "unstated, reference use only"
+  }
+ },
+ "remake": "18-coal-tunnel/ground-panel"
+}
