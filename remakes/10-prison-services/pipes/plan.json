@@ -1,0 +1,643 @@
+{
+ "object": "Rusty pipe kit in three sizes with couplings, bends and tees",
+ "slug": "pipes",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   7137,
+   22532,
+   5381
+  ],
+  "features": [
+   "brown and grey rusty pipe with a short raised collar at each joint and beside each bend",
+   "wide round 90 degree bends, never sharp corners",
+   "three sizes: 67 across with collar 86, 146 across with collar 187, 220 across with collar 282",
+   "thick size stands as straight black risers of 11 and 15 m"
+  ],
+  "places": [
+   "sr2_intsrmisprison: medium runs 595 746 881 886 888 1125 1312, small tee 700 and 843, risers 270 and 496 497 498 500 1127 1128 1129, thin ceiling cross 711"
+  ],
+  "frame": "each piece runs along x, origin at the center of its left end, z up",
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, only game meshes with eight-sided pipes",
+   "collars are plain rings, pipes end open in walls"
+  ],
+  "keep": [
+   "routes, three sizes, collars at the game places, wide bends"
+  ]
+ },
+ "counterpart": {
+  "variant": "US schedule 40 black steel steam and water pipe, 2-1/2 in, 5 in and 8 in, with threaded and banded couplings and long-radius bends, 1930s building plant",
+  "why": "The three widths 67, 146 and 220 stand next to the US pipe sizes 73, 141 and 219. The photos show the same raised collar joints, bolted flanges, peeling paint and rust on plant pipes.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Rusty_pipes (photographed pipes and joints)",
+   "https://www.engineeringtoolbox.com/ansi-steel-pipes-d_305.html (outside sizes and wall)",
+   "https://www.mcmaster.com/pipe-fittings (couplings and elbows)"
+  ],
+  "year": "1930s",
+  "period": {
+   "introduced": "generic",
+   "source": "https://commons.wikimedia.org/wiki/Category:Rusty_pipes (photographed pipes and joints)",
+   "note": "Black steel pipe in standard sizes with threaded couplings, bends, tees and flanges. It is made to a common standard without make or model, and the photographed pipes are from plants of the 1930s."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "small pipe and collar",
+   "mm": [
+    67,
+    86
+   ],
+   "from": "original mesh 700; 2-1/2 in pipe is 73"
+  },
+  {
+   "what": "medium pipe and collar",
+   "mm": [
+    146,
+    187
+   ],
+   "from": "original meshes 881 and 1312; 5 in pipe is 141"
+  },
+  {
+   "what": "large pipe and collar",
+   "mm": [
+    220,
+    282
+   ],
+   "from": "original meshes 270 and 496; 8 in pipe is 219"
+  },
+  {
+   "what": "medium bend center radius",
+   "mm": 470,
+   "from": "original mesh 881, measured between the ring centers"
+  },
+  {
+   "what": "collar length small, medium, large",
+   "mm": [
+    60,
+    130,
+    190
+   ],
+   "from": "about 0.9 of the pipe width, the collar proportion of original 700"
+  },
+  {
+   "what": "pipe wall shown at open ends",
+   "mm": [
+    5.2,
+    6.6,
+    8.2
+   ],
+   "from": "schedule 40 wall"
+  },
+  {
+   "what": "riser lengths",
+   "mm": [
+    11202,
+    15027
+   ],
+   "from": "original meshes"
+  },
+  {
+   "what": "small tee",
+   "mm": [
+    87,
+    473,
+    636
+   ],
+   "from": "original mesh 700"
+  },
+  {
+   "what": "ceiling cross rods",
+   "mm": [
+    10842,
+    14084,
+    33
+   ],
+   "from": "original mesh 711 long sides; thickness set to 1 in pipe, 33 across"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-pp-painted",
+   "g10-pp-manifold"
+  ],
+  "back": [
+   "g10-pp-run",
+   "g10-pp-painted"
+  ],
+  "side": [
+   "g10-pp-long",
+   "g10-pp-run"
+  ],
+  "top": [
+   "g10-pp-top",
+   "g10-pp-flange"
+  ],
+  "underside": [
+   "g10-ph-ceiling",
+   "g10-pp-elbow"
+  ]
+ },
+ "parts": [
+  {
+   "id": "P1-straight",
+   "shape": "Round tube in the three sizes, open value for length, one faint weld line along it, slight waviness of 1 in 3000.",
+   "size_mm": [
+    3000,
+    146,
+    146
+   ],
+   "joins": "ends slip 40 into couplings P2",
+   "photos": [
+    "g10-pp-long",
+    "g10-pp-top",
+    "g10-pp-ends"
+   ],
+   "material": "Rusted pipe steel",
+   "details": [
+    "roll lines",
+    "weld seam",
+    "16 sides near, texture strip turned at random"
+   ]
+  },
+  {
+   "id": "P2-coupling",
+   "shape": "Banded sleeve with a raised bead at both ends and two hex flats on the small size; collar widths 86, 187 and 282.",
+   "size_mm": [
+    130,
+    187,
+    187
+   ],
+   "joins": "hides the joint between two pieces",
+   "photos": [
+    "g10-pp-socket",
+    "g10-pp-elbow",
+    "g10-pp-painted"
+   ],
+   "material": "Rusted pipe steel",
+   "details": [
+    "bead radius 9",
+    "thread turns showing 12 on one side",
+    "rust ring",
+    "dope or tape edge"
+   ]
+  },
+  {
+   "id": "P3-bend",
+   "shape": "Long-radius 90 degree bend in the three sizes, center radius 3.2 times the pipe width, smooth round section, plus a 45 degree version.",
+   "size_mm": [
+    543,
+    543,
+    146
+   ],
+   "joins": "coupling at both ends as in the original",
+   "photos": [
+    "g10-pp-elbow",
+    "g10-pp-run",
+    "g10-pp-manifold"
+   ],
+   "material": "Rusted pipe steel",
+   "details": [
+    "slight flattening outside",
+    "heat tint",
+    "weld rings on the large size"
+   ]
+  },
+  {
+   "id": "P4-tee",
+   "shape": "Tee casting with thick rounded body, branch in the middle, banded mouths; small tee matches 700.",
+   "size_mm": [
+    260,
+    187,
+    220
+   ],
+   "joins": "three couplings are part of the casting",
+   "photos": [
+    "g10-pp-manifold",
+    "g10-pp-run",
+    "g10-pp-socket"
+   ],
+   "material": "Rusted pipe steel",
+   "details": [
+    "casting line",
+    "thick fillet 16",
+    "size bumps without letters"
+   ]
+  },
+  {
+   "id": "P5-flange-joint",
+   "shape": "Flange pair for the large risers: 343 across, 29 thick each, gasket 3 between, eight bolts.",
+   "size_mm": [
+    61,
+    343,
+    343
+   ],
+   "joins": "welded on both pipe ends in place of every second collar",
+   "photos": [
+    "g10-pp-flange",
+    "g10-pp-bolts",
+    "g10-pp-manifold"
+   ],
+   "material": "Rusted pipe steel",
+   "details": [
+    "weld bead",
+    "gasket squeezed out",
+    "one shiny new bolt"
+   ]
+  },
+  {
+   "id": "P6-wall-cover",
+   "shape": "Two-part ring plate where a pipe enters a wall, floor or ceiling: 1.5 times the pipe width, 9 high, hinged halves.",
+   "size_mm": [
+    12,
+    220,
+    220
+   ],
+   "joins": "clamps on the pipe, 1 off the wall",
+   "photos": [
+    "g10-pp-elbow",
+    "g10-ph-corridor"
+   ],
+   "material": "Old cream pipe paint",
+   "details": [
+    "hinge pin",
+    "gap line",
+    "plaster crumbs behind"
+   ]
+  },
+  {
+   "id": "P7-pipe-clamp",
+   "shape": "Split wall clamp 40 wide and 6 thick on a 60 stand-off for medium runs along walls and large risers every 3000.",
+   "size_mm": [
+    40,
+    230,
+    250
+   ],
+   "joins": "two bolts close the ears, one anchor in the wall",
+   "photos": [
+    "g10-pp-painted",
+    "g10-pp-run"
+   ],
+   "material": "Rusted pipe steel",
+   "details": [
+    "ear bolts",
+    "bent plate",
+    "rust run below"
+   ]
+  },
+  {
+   "id": "P8-insulated-length",
+   "shape": "Medium pipe wrapped in canvas insulation 210 across, 900 to 2400 long, with bands every 450 and one torn end.",
+   "size_mm": [
+    1800,
+    210,
+    210
+   ],
+   "joins": "slides over P1 between two couplings on ceiling runs",
+   "photos": [
+    "g10-ph-ceiling",
+    "g10-ph-duct"
+   ],
+   "material": "Old cream pipe paint",
+   "details": [
+    "brush-painted canvas",
+    "seam along the lower side",
+    "torn end shows grey felt",
+    "used on one run in five"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "flange-bolts",
+   "type": "hex bolt 3/4 in with nut",
+   "head": "28.6 across flats, 90 long",
+   "drive": "hex",
+   "finish": "rusty, some zinc",
+   "size_mm": [
+    29,
+    33,
+    90
+   ],
+   "count": 8,
+   "where": "292 circle on each flange pair",
+   "photos": [
+    "g10-pp-bolts",
+    "g10-pp-flange"
+   ]
+  },
+  {
+   "id": "clamp-bolts",
+   "type": "hex bolt 3/8 in",
+   "head": "14 across flats",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    14,
+    16,
+    40
+   ],
+   "count": 2,
+   "where": "ears of each wall clamp",
+   "photos": [
+    "g10-pp-painted"
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "Rusted pipe steel",
+   "scan": [
+    "Metal063",
+    "Metal026",
+    "Rust005",
+    "Rust003",
+    "PaintedMetal009"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.25,
+    0.18,
+    0.13
+   ],
+   "roughness": [
+    0.5,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "orange bloom",
+     "where": "below couplings and in thread gaps",
+     "how": "powder ring fading over 150"
+    },
+    {
+     "what": "dark scale",
+     "where": "old skin of the pipe",
+     "how": "grey-brown patches as in the original"
+    },
+    {
+     "what": "paint remains",
+     "where": "30 percent of medium runs",
+     "how": "cream and grey-green islands with curled edges"
+    },
+    {
+     "what": "water streak",
+     "where": "lower side at joints and risers",
+     "how": "vertical dark run with pale rim"
+    },
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "grey layer 90 degrees wide"
+    }
+   ],
+   "uv": "1 px per mm, tiling strip of 2048 round and 2000 long; joints 2 px per mm",
+   "scan_use": "Metal063 and Metal026 mixed; risers darker, .14 .11 .09 as in the original"
+  },
+  {
+   "name": "Old cream pipe paint",
+   "scan": [
+    "PaintedMetal014",
+    "Fabric048",
+    "Rust002",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.56,
+    0.52,
+    0.41
+   ],
+   "roughness": [
+    0.55,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "flaking",
+     "where": "near ends and bands",
+     "how": "bare canvas or steel with raised edge"
+    },
+    {
+     "what": "rust stain",
+     "where": "beside couplings",
+     "how": "brown soaked border"
+    },
+    {
+     "what": "dust and soot",
+     "where": "upper side",
+     "how": "grey film"
+    },
+    {
+     "what": "handling dirt",
+     "where": "lowest 1500",
+     "how": "dark smears"
+    }
+   ],
+   "uv": "1 px per mm; canvas weave along the pipe",
+   "scan_use": "Fabric048 weave only on the insulated length"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Rusted pipe steel",
+   "Old cream pipe paint"
+  ],
+  "labels and print": {
+   "absent": "the game pipes carry no signs and none are added"
+  },
+  "seams and panel gaps": [
+   "P2-coupling",
+   "P5-flange-joint"
+  ],
+  "vents and grilles": {
+   "absent": "closed pipes"
+  },
+  "hinges and latches": {
+   "absent": "no opening part, the wheel has its own plan valve-wheel"
+  },
+  "feet and casters": [
+   "P7-pipe-clamp"
+  ],
+  "cables and strain relief": {
+   "absent": "steam and water only"
+  },
+  "welds": [
+   "P5-flange-joint"
+  ],
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "P1-straight",
+   "P7-pipe-clamp"
+  ],
+  "underside": [
+   "P1-straight",
+   "P2-coupling"
+  ]
+ },
+ "kit_table": {
+  "pieces": {
+   "P1": "straight, any length",
+   "P2": "coupling",
+   "P3": "90 and 45 degree bend",
+   "P4": "tee",
+   "P5": "flange joint for large size",
+   "P6": "wall cover",
+   "P7": "wall clamp",
+   "P8": "insulated length"
+  },
+  "originals": {
+   "700 843": "small size: 1 P4, 2 P1, 1 P3, 5 P2",
+   "270": "large size: P1 cut at the 4 joints, 2 P2 and 2 P5 in turn, P6 at floor and ceiling, total 11202",
+   "496 497 498 500 1127 1128 1129": "large size: as 270, total 15027",
+   "595": "medium: long run with 45 degree offsets, P3 at each turn, 3 risers",
+   "746": "medium: two risers with S-turns, branch runs with P4",
+   "881": "medium: 1 long U with 3 P3 and 1 P4 branch",
+   "886": "medium: two mirrored drops, 8 P3",
+   "888": "medium: long drop with S-turns, 1 P4",
+   "1125": "medium: 6 loose pieces, 1 dark riser",
+   "1312": "medium: 13 pieces, two parallel runs with 45 degree offsets",
+   "711": "plain 33 pipe: two crossing lengths with one small tee in the middle and H5 of pipe-hangers at 880"
+  },
+  "rule": "counts are read from the game pictures; the center line of each mesh decides during building"
+ },
+ "lods": [
+  {
+   "triangles": 9940,
+   "keeps": "medium straight of 3 m with one coupling: 16 sides, bead rings; bend 700, tee 1500, flange 2600"
+  },
+  {
+   "triangles": 4738,
+   "keeps": "12 sides, coupling as two steps"
+  },
+  {
+   "triangles": 2014,
+   "keeps": "8 sides, coupling as one step"
+  },
+  {
+   "triangles": 622,
+   "keeps": "5 sides, no coupling"
+  }
+ ],
+ "steps": [
+  "Set one center line rule for all sizes: origin at the left end, x along the pipe.",
+  "Build P1 to P4 in medium size first, then scale sections by real sizes, not the whole piece.",
+  "Build P5, P6, P7 and P8 with bolts as shared small parts.",
+  "Extract center lines from the game meshes by averaging the ring points of each section.",
+  "Lay straights and bends on these lines; put couplings where the game has collars.",
+  "Close all open ends with wall covers or enter the wall by 30.",
+  "Paint two tiling pipe strips, rust and paint, and one sheet for joints; vary by world position.",
+  "Add clamps every 3000 on walls and use pipe-hangers under ceilings.",
+  "Join finished runs into parts under 15 m and reduce to four levels."
+ ],
+ "proof": [
+  "700 rebuilt beside the original",
+  "Riser 270 with flange, collar and floor cover",
+  "Run 881 laid over the game mesh",
+  "Bend, coupling and tee at 200",
+  "Insulated length with torn end",
+  "Parallel runs 1312 with clamps from below"
+ ],
+ "reuse": [
+  "valve-wheel sits on the tees at 594 and 1148",
+  "pipe-hangers carry the ceiling runs"
+ ],
+ "decisions": [
+  {
+   "question": "Keep game sizes or US sizes?",
+   "chosen": "Keep the game widths",
+   "why": "They are within 8 percent of real pipe sizes and the wall holes and hangers are made for them."
+  },
+  {
+   "question": "Add insulation where the game has none?",
+   "chosen": "Only on one run in five",
+   "why": "It is normal for steam lines and breaks up the long rust, but the rusty look must lead."
+  },
+  {
+   "question": "Collars on the large risers",
+   "chosen": "Every second collar becomes a bolted flange",
+   "why": "Large pipe is joined by flanges in the photos; the ring outline stays close to the original."
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g10-pp-painted": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord,_Hochofen_5_--_2016_--_1149.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-manifold": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-run": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto,_Pozo_Rotilio_5.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-long": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Assortment_of_rusty_pipes_4.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-top": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:GER_%E2%80%94_BY_%E2%80%93_Landkreis_Oberallg%C3%A4u_%E2%80%93_Immenstadt_%E2%80%93_N%C3%A4he_Mittagstra%C3%9Fe_(uraltes_Fallrohr_f%C3%BCr_Quellwasser)_2020.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-flange": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Rohre_--_2025_--_8549.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-ceiling": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_sprinkler_victaulic_couplings.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-elbow": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto,_La_Naya_11.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-ends": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Demir.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-socket": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Downpipe_on_old_Peugeot_garage,_Oban,_July_2020.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-bolts": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Rohre_--_2025_--_8555.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-corridor": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Layout_and_installation_of_conduits_for_power_and_control_wires_for_a_power_substation_in_Queens._(49363966572).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-duct": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Control_and_Support_Building_(5878256714).jpg",
+   "license": "unstated, reference use only"
+  }
+ },
+ "remake": "10-prison-services/pipes"
+}
