@@ -1,0 +1,644 @@
+{
+ "object": "Large broken stone outfall grate",
+ "slug": "stone-grate",
+ "file": "SR2 PI140_08_GrateStone in sr2_chunk140 (no remake file yet)",
+ "original": {
+  "size_mm": [
+   3568,
+   958,
+   4775
+  ],
+  "features": [
+   "tall oval ring of big stones, 520 mm wide in front",
+   "grid of 8 upright and 7 level round rusty bars",
+   "right side broken: stones cracked and bars bent, a gap to squeeze through",
+   "grime overlay around it"
+  ],
+  "places": [
+   "one at 1731.3, -5.6, -1075.2 in sr2_chunk140 at the foot of the rock below the tower"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, the game shows only the low SR2 mesh with small tinted textures",
+   "ring stones share flat faces without depth",
+   "bars pass through each other without joints",
+   "bent bars end in sharp cuts"
+  ],
+  "keep": [
+   "outer size, place and turn of the original"
+  ]
+ },
+ "counterpart": {
+  "variant": "19th century oval stone sewer outfall with wrought iron bar grille, broken open",
+  "why": "Tall oval storm sewer mouths with rings of wedge stones and fixed bar grids are typical of that period; the round outfall photo shows the set back grid with chipped rim, the window grille photo shows bars bent and torn exactly like the gap.",
+  "sources": [
+   "https://www.gettyimages.com/photos/grill-gates",
+   "https://citydays.com/places/toronto-sewers/",
+   "https://www.gettyimages.in/photos/broken-steel-bars"
+  ],
+  "period": {
+   "introduced": "before 1900",
+   "source": "https://citydays.com/places/toronto-sewers/ (stone sewer outfalls of the 19th century)",
+   "note": "Cut stone ring with wrought iron bars, 19th century sewer building. Nothing in it is a product with a model."
+  }
+ },
+ "fasteners": [
+  {
+   "id": "strap-rivets",
+   "type": "forged rivet 16 mm",
+   "head": "round dome",
+   "drive": "none",
+   "finish": "rusty iron",
+   "size_mm": [
+    28,
+    28,
+    10
+   ],
+   "count": 14,
+   "where": "two per strap at the crossings",
+   "photos": [
+    "g11-gr-lattice"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "reuse": [
+  "stone and iron materials from yard-drain"
+ ],
+ "open": [],
+ "dimensions": [
+  {
+   "what": "outer size",
+   "mm": [
+    3647,
+    4775
+   ],
+   "from": "original mesh in its own plane, turned 12 degrees in the world"
+  },
+  {
+   "what": "ring depth",
+   "mm": [
+    250,
+    325
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "ring width in front",
+   "mm": 520,
+   "from": "original mesh"
+  },
+  {
+   "what": "opening",
+   "mm": [
+    2610,
+    3480
+   ],
+   "from": "original mesh, bars end 60 mm in the stone"
+  },
+  {
+   "what": "bar diameter",
+   "mm": 78,
+   "from": "original mesh"
+  },
+  {
+   "what": "upright spacing",
+   "mm": 300,
+   "from": "original mesh, 8 bars"
+  },
+  {
+   "what": "level spacing",
+   "mm": [
+    380,
+    460
+   ],
+   "from": "original mesh, 7 bars"
+  },
+  {
+   "what": "stone length along the ring",
+   "mm": [
+    430,
+    760
+   ],
+   "from": "original mesh, 20 stones"
+  },
+  {
+   "what": "joint width",
+   "mm": [
+    8,
+    18
+   ],
+   "from": "g11-dr-vous scaled by stone size"
+  },
+  {
+   "what": "gap at the broken side",
+   "mm": [
+    520,
+    1150
+   ],
+   "from": "original mesh, right side"
+  },
+  {
+   "what": "bar rust thinning",
+   "mm": 10,
+   "from": "g11-dr-rustbars, percent"
+  }
+ ],
+ "views": {
+  "front": [
+   "g11-gr-bars",
+   "g11-gr-ring",
+   "g11-dr-oval"
+  ],
+  "back": [
+   "g11-gr-inside",
+   "g11-gr-lattice"
+  ],
+  "side": [
+   "g11-gr-ring2",
+   "g11-gr-steel"
+  ],
+  "top": [
+   "g11-gr-lean",
+   "g11-gr-broken"
+  ],
+  "underside": [
+   "g11-gr-arch",
+   "g11-dr-vous"
+  ]
+ },
+ "parts": [
+  {
+   "id": "ring-stones",
+   "shape": "Twenty wedge stones in a tall oval, each own size, front rough with chiselled margins 25 mm, faces uneven 6 to 20 mm, arrises broken. Two stones at the right are cracked through and shifted 40 mm outward.",
+   "size_mm": [
+    3647,
+    325,
+    4775
+   ],
+   "joins": "Lime mortar joints; rear side goes into the rock wall",
+   "photos": [
+    "g11-gr-ring",
+    "g11-gr-ring2",
+    "g11-dr-vous"
+   ],
+   "material": "OutfallStone",
+   "details": [
+    "missing corner piece 400 mm at upper right as in SR2",
+    "open joints with roots",
+    "water worn lower stones"
+   ]
+  },
+  {
+   "id": "upright-bars",
+   "shape": "Eight round bars 78 mm thick from ring to ring, scaled by rust, the seventh torn off with a bent stump 420 mm long, the eighth bent out to the right.",
+   "size_mm": [
+    78,
+    78,
+    3480
+   ],
+   "joins": "Set 60 mm into holes of the ring stones with lead",
+   "photos": [
+    "g11-gr-inside",
+    "g11-gr-bent",
+    "g11-dr-rustbars"
+   ],
+   "material": "OutfallIron",
+   "details": [
+    "torn end necked and jagged",
+    "two bars bowed 25 mm",
+    "weed hanging"
+   ]
+  },
+  {
+   "id": "level-bars",
+   "shape": "Seven bars across; four run through whole, three end at the broken side with curled ends as in the original.",
+   "size_mm": [
+    2610,
+    78,
+    78
+   ],
+   "joins": "Lie behind the uprights, joined by forged collars at every second crossing, plain weld repairs at others",
+   "photos": [
+    "g11-gr-lattice",
+    "g11-gr-lean",
+    "g11-gr-bent"
+   ],
+   "material": "OutfallIron",
+   "details": [
+    "curl radius 150 to 240 mm",
+    "ends torn with bright rust"
+   ]
+  },
+  {
+   "id": "cross-joints",
+   "shape": "Forged straps 60 mm wide around the crossings and lumpy later weld beads.",
+   "size_mm": [
+    120,
+    150,
+    60
+   ],
+   "joins": "Riveted around both bars, some lost",
+   "photos": [
+    "g11-gr-lattice",
+    "g11-gr-lean"
+   ],
+   "material": "OutfallIron",
+   "details": [
+    "one strap open",
+    "weld lump 20 mm"
+   ]
+  },
+  {
+   "id": "rubble",
+   "shape": "Six broken stones and one bar piece at the foot of the gap, 80 to 320 mm.",
+   "size_mm": [
+    1100,
+    700,
+    260
+   ],
+   "joins": "Lies on the ground below the broken side",
+   "photos": [
+    "g11-gr-ring",
+    "g11-gr-broken"
+   ],
+   "material": "OutfallStone",
+   "details": [
+    "fresh broken faces lighter",
+    "half sunk in silt"
+   ]
+  },
+  {
+   "id": "drift",
+   "shape": "Branches, dead reed and a torn rag caught on the lower level bars.",
+   "size_mm": [
+    1500,
+    260,
+    420
+   ],
+   "joins": "Hangs in the bars up to flood height",
+   "photos": [
+    "g11-gr-bent",
+    "g11-gr-broken"
+   ],
+   "material": "DriftWood",
+   "details": [
+    "flood line at 900 mm",
+    "thin twigs as flat strips"
+   ]
+  },
+  {
+   "id": "stain-sheet",
+   "shape": "Soft grime overlay around the ring and below it, dark, with white lime runs from the upper joints.",
+   "size_mm": [
+    3900,
+    1,
+    5000
+   ],
+   "joins": "1 mm in front of the rock where the original has its overlay",
+   "photos": [
+    "g11-gr-arch",
+    "g11-dr-stain"
+   ],
+   "material": "OutfallStain",
+   "details": [
+    "irregular edge",
+    "no straight border"
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "OutfallStone",
+   "scan": [
+    "Rock063",
+    "Rock064",
+    "Moss002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    134,
+    130,
+    118
+   ],
+   "roughness": [
+    0.78,
+    0.96
+   ],
+   "uv": "Every stone has its own faces cut from different places of the scan at 3 px per mm, joints separate.",
+   "wear": [
+    {
+     "what": "black water streaks",
+     "where": "below the opening and at the sides of the sill",
+     "how": "dark grey brown tongues, edges sharp above and fading below"
+    },
+    {
+     "what": "green algae",
+     "where": "sill, lowest stones and shaded inner side",
+     "how": "thin green film, thicker cushions in the joints"
+    },
+    {
+     "what": "lime runs",
+     "where": "undersides and below open joints",
+     "how": "white grey crust 5 to 20 mm wide"
+    },
+    {
+     "what": "edge chips",
+     "where": "outer arrises, more at hand height",
+     "how": "lighter broken stone 10 to 60 mm"
+    },
+    {
+     "what": "rust stain",
+     "where": "around every bar hole",
+     "how": "orange brown halo 30 to 90 mm with a run below"
+    }
+   ]
+  },
+  {
+   "name": "OutfallIron",
+   "scan": [
+    "Metal053C",
+    "Rust004",
+    "Metal063"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    102,
+    76,
+    58
+   ],
+   "roughness": [
+    0.62,
+    0.92
+   ],
+   "uv": "Each bar unrolled as a strip at 5 px per mm; ends in one shared square.",
+   "wear": [
+    {
+     "what": "thick scale",
+     "where": "whole bar, heaviest near the stone",
+     "how": "layers of brown flakes with orange below, silhouette uneven by 2 to 4 mm"
+    },
+    {
+     "what": "thinning",
+     "where": "middle of the bar on the weather side",
+     "how": "necked by 10 percent, dark pits"
+    },
+    {
+     "what": "fresh orange",
+     "where": "lower ends where water stands",
+     "how": "bright orange powder"
+    },
+    {
+     "what": "old paint",
+     "where": "two or three spots high on the bars",
+     "how": "dull grey green flakes"
+    }
+   ]
+  },
+  {
+   "name": "DriftWood",
+   "scan": [
+    "Bark012",
+    "Planks021"
+   ],
+   "finish": "textured",
+   "rgb": [
+    104,
+    90,
+    70
+   ],
+   "roughness": [
+    0.85,
+    0.97
+   ],
+   "uv": "Twigs as strips at 2 px per mm.",
+   "wear": [
+    {
+     "what": "sun bleaching",
+     "where": "upper twigs",
+     "how": "pale grey"
+    },
+    {
+     "what": "mud",
+     "where": "lower half",
+     "how": "tan crust"
+    },
+    {
+     "what": "rot",
+     "where": "ends",
+     "how": "dark brown"
+    }
+   ]
+  },
+  {
+   "name": "OutfallStain",
+   "scan": [
+    "Moss002",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    62,
+    54,
+    40
+   ],
+   "roughness": [
+    0.4,
+    0.9
+   ],
+   "uv": "One picture at 1 px per mm with soft cover mask.",
+   "wear": [
+    {
+     "what": "wet zone",
+     "where": "below the opening",
+     "how": "dark smooth"
+    },
+    {
+     "what": "algae",
+     "where": "lowest meter",
+     "how": "green black"
+    },
+    {
+     "what": "lime",
+     "where": "from the upper joints",
+     "how": "white runs 10 to 40 mm"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "OutfallStone",
+   "OutfallIron",
+   "DriftWood",
+   "OutfallStain"
+  ],
+  "labels and print": {
+   "absent": "no inscription in the original and none on the photographed outfalls"
+  },
+  "seams and panel gaps": [
+   "ring-stones"
+  ],
+  "vents and grilles": [
+   "upright-bars",
+   "level-bars"
+  ],
+  "hinges and latches": {
+   "absent": "fixed grille; the gap is broken open"
+  },
+  "feet and casters": [
+   "rubble"
+  ],
+  "cables and strain relief": {
+   "absent": "nothing electrical"
+  },
+  "welds": [
+   "cross-joints"
+  ],
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "ring-stones",
+   "level-bars"
+  ],
+  "underside": [
+   "ring-stones",
+   "upright-bars"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 10548,
+   "keeps": "twenty own stones, scaled bars 14 sides, collars, torn ends, rubble, drift"
+  },
+  {
+   "triangles": 3128,
+   "keeps": "stones with bevels, bars 8 sides, rubble, drift as cards"
+  },
+  {
+   "triangles": 1336,
+   "keeps": "stones as steps in one ring, bars 6 sides, no drift"
+  },
+  {
+   "triangles": 692,
+   "keeps": "ring with 20 parts and 4-sided bars, bent ends as in the original"
+  }
+ ],
+ "steps": [
+  "Take the original outline in its own plane and cut the ring into twenty wedge stones.",
+  "Shift, tilt and chip every stone; crack and move the two on the right and take out the missing corner.",
+  "Set the bar grid at the original places; bend and tear the same bars as the original, ends necked and jagged.",
+  "Put straps and weld lumps at the crossings, lead at the stone holes.",
+  "Add rubble and drift with a flood line at 900 mm.",
+  "Keep the gap of 520 x 1150 mm free so the path stays as in SR2.",
+  "Paint algae, lime, rust halos and wet foot; make the soft stain overlay.",
+  "Turn by 12 degrees into the world place, four levels, import again, render front, back from inside, and gap."
+ ],
+ "proof": [
+  "front view beside the original: same broken bars and missing corner",
+  "gap close-up with torn ends",
+  "low side light over the ring stones",
+  "view from inside to the light",
+  "crossing with strap and rivet",
+  "foot with rubble, drift and flood line"
+ ],
+ "decisions": [
+  {
+   "question": "Repair the ring or keep it broken?",
+   "chosen": "Keep it broken as SR2 has it",
+   "why": "The opening is part of the island story and may be a way in; the gap size stays the same."
+  },
+  {
+   "question": "Bars welded or strapped?",
+   "chosen": "Straps with later weld repairs",
+   "why": "Nineteenth century iron was strapped or passed through; later repairs explain the uneven look of the original."
+  },
+  {
+   "question": "Bar thickness of 78 mm is heavy",
+   "chosen": "Keep 78 mm with rust thinning",
+   "why": "It reads from far away and matches the scale of the 4.8 m ring."
+  }
+ ],
+ "photo_sources": {
+  "g11-gr-lattice": {
+   "object": "stone grate",
+   "source": "https://www.alamy.com/stock-photo-window-with-rusty-iron-bars-stone-wall-87067036.html",
+   "license": "unstated, reference use only"
+  },
+  "g11-gr-bars": {
+   "object": "stone grate",
+   "source": "https://www.gettyimages.com/photos/grill-gates",
+   "license": "unstated, reference use only"
+  },
+  "g11-gr-ring": {
+   "object": "stone grate",
+   "source": "https://citydays.com/places/toronto-sewers/",
+   "license": "unstated, reference use only"
+  },
+  "g11-dr-oval": {
+   "object": "yard drain",
+   "source": "https://drystonemasonry.com/crafting-nature-stone-walls-in-landscape-design/",
+   "license": "unstated, reference use only"
+  },
+  "g11-gr-inside": {
+   "object": "stone grate",
+   "source": "https://www.pinterest.com/pin/old-stone-arch-with-iron-grid-gate-royalty-free-stock-image--706783735258530954/",
+   "license": "unstated, reference use only"
+  },
+  "g11-gr-ring2": {
+   "object": "stone grate",
+   "source": "https://www.dreamstime.com/photos-images/sewer-vaults.html",
+   "license": "unstated, reference use only"
+  },
+  "g11-gr-steel": {
+   "object": "stone grate",
+   "source": "https://www.bkconsultantsltd.co.uk/",
+   "license": "unstated, reference use only"
+  },
+  "g11-gr-lean": {
+   "object": "stone grate",
+   "source": "https://www.issa.co.nz/project/motorway-stormwater-culvert-grilles/",
+   "license": "unstated, reference use only"
+  },
+  "g11-gr-broken": {
+   "object": "stone grate",
+   "source": "https://www.alamy.com/stock-photo/roadside-drain-gutter-edge-road.html",
+   "license": "unstated, reference use only"
+  },
+  "g11-gr-arch": {
+   "object": "stone grate",
+   "source": "https://www.academyg.com/services/deep-sewer-condition-assessments/",
+   "license": "unstated, reference use only"
+  },
+  "g11-dr-vous": {
+   "object": "yard drain",
+   "source": "http://www.forgottenrelics.org/glossary/",
+   "license": "unstated, reference use only"
+  },
+  "g11-gr-bent": {
+   "object": "stone grate",
+   "source": "https://www.gettyimages.in/photos/broken-steel-bars",
+   "license": "unstated, reference use only"
+  },
+  "g11-dr-rustbars": {
+   "object": "yard drain",
+   "source": "https://www.istockphoto.com/photo/old-and-rusty-gm185327034-19501944",
+   "license": "unstated, reference use only"
+  },
+  "g11-dr-stain": {
+   "object": "yard drain",
+   "source": "https://www.alamy.com/stock-photo/stone-drain.html",
+   "license": "unstated, reference use only"
+  }
+ },
+ "remake": "11-yard/stone-grate"
+}
