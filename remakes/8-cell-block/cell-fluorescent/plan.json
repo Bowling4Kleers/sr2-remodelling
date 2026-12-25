@@ -1,0 +1,581 @@
+{
+ "object": "Two-tube security fluorescent light with lens panel",
+ "slug": "cell-fluorescent",
+ "file": "none yet: no remake exists, only the original game model drawn in original/",
+ "original": {
+  "size_mm": [
+   2000,
+   438,
+   109
+  ],
+  "features": [
+   "Long trapezoid housing, wide flat face down, sides sloping in toward the ceiling",
+   "Flat raised spine on top",
+   "Two parallel lit tubes sunk in the flat lower face",
+   "Separate pale yellow lens panel 31 thick that covers the whole lower face",
+   "White steel"
+  ],
+  "places": [
+   "Prison cell block: 18 lights with the lens panel at the very same point as the housing, first at 1633.3, 36.1, -1088.4; further housings stand without a lens (sr2_intsrmisprison02)"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "counterpart": {
+  "variant": "Kenall surface detention luminaire with hinged door, 12 by 48 inch class (SDA type), two T12 lamps, sloped housing",
+  "why": "The original has a closed steel body, sloped sides, two tubes and a full-length lens, which is how detention lights for cells are made. The Kenall catalog of August 2004 shows the type from below, from the back and in section with gauges and lens thickness, and the Kenall patent application draws the hinged lens door, reflector and ballast from all sides",
+  "sources": [
+   "https://web.archive.org/web/20061031131859/http://www.kenall.com/brochures/securityBrochure.pdf (Kenall security detention catalog, 8/04)",
+   "https://patents.google.com/patent/US20070086198A1/en (lens door with prism sheet)",
+   "five Commons photos: closed tube light, dirty prism lens of a subway car, cell with ceiling light, low tube light, garage light"
+  ],
+  "period": {
+   "introduced": "by 2004",
+   "source": "https://web.archive.org/web/20061031131859/http://www.kenall.com/brochures/securityBrochure.pdf (Kenall security detention lighting catalog, copyright 2004, printed 8/04)",
+   "note": "The hinged door type is listed there as SDA; its drawings are in the Kenall patent application US 2007/0086198 of 2005, published in April 2007."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "housing length, width, height",
+   "mm": [
+    2000,
+    438,
+    109
+   ],
+   "from": "measured on the original meshes (LightFluorescentA and LightFluorescentBA)"
+  },
+  {
+   "what": "lens panel length, width, thickness",
+   "mm": [
+    2000,
+    438,
+    31
+   ],
+   "from": "measured on the original meshes (LightFluorescentA and LightFluorescentBA)"
+  },
+  {
+   "what": "spine on top",
+   "mm": [
+    1650,
+    197
+   ],
+   "from": "measured on the original meshes (LightFluorescentA and LightFluorescentBA)"
+  },
+  {
+   "what": "housing steel",
+   "mm": 1.9,
+   "from": "Kenall catalog 8/04, 14 gauge painted steel for maximum security"
+  },
+  {
+   "what": "lens sheets, inner and outer",
+   "mm": [
+    3.2,
+    9.5
+   ],
+   "from": "Kenall patent application US 2007/0086198 and catalog 8/04: 1/8 inch prismatic acrylic inside, 3/8 inch clear polycarbonate outside"
+  },
+  {
+   "what": "side slope from the back",
+   "mm": 110,
+   "from": "Kenall patent application US 2007/0086198, about 110 degrees"
+  },
+  {
+   "what": "mounting holes",
+   "mm": 14.3,
+   "from": "clearance hole for the 12.7 mounting bolts, place after the Kenall base plate drawing"
+  },
+  {
+   "what": "feed hole",
+   "mm": 57,
+   "from": "wire access hole of the Kenall base plate drawing, scaled to the 197 wide spine"
+  }
+ ],
+ "views": {
+  "front": [
+   "g8-fluor-closed",
+   "g8-fluor-low"
+  ],
+  "back": [
+   "g8-fluor-closed"
+  ],
+  "side": [
+   "g8-fluor-wall",
+   "g8-fluor-low"
+  ],
+  "top": [
+   "g8-fluor-wall"
+  ],
+  "underside": [
+   "g8-fluor-dirty",
+   "g8-fluor-cell"
+  ]
+ },
+ "parts": [
+  {
+   "id": "housing",
+   "shape": "Folded sheet steel body, 2000 by 438 at its lower edge, all four sides sloping in to a flat top 1938 by 188, corners welded and rounded by 4 to 6.",
+   "size_mm": [
+    2000,
+    438,
+    94
+   ],
+   "joins": "Stands on the door frame, its top lies on the ceiling",
+   "photos": [
+    "g8-fluor-closed",
+    "g8-fluor-low"
+   ],
+   "material": "White security enamel",
+   "details": [
+    "ground weld seams at the corners",
+    "brown leak on the rear side",
+    "listing label on the right end"
+   ]
+  },
+  {
+   "id": "spine",
+   "shape": "Flat raised back channel with rounded edges, 1875 by 125 and 15 high, along the middle of the top.",
+   "size_mm": [
+    1875,
+    125,
+    15
+   ],
+   "joins": "Welded to the body, touches the ceiling",
+   "photos": [
+    "g8-fluor-wall"
+   ],
+   "material": "White security enamel",
+   "details": [
+    "four washers with bolt holes",
+    "round feed hole 57 across"
+   ]
+  },
+  {
+   "id": "lens-frame",
+   "shape": "Folded door frame 31 deep and 41 wide all round, outer edges rounded by 3, inner lip 9 deep that holds the lens.",
+   "size_mm": [
+    2000,
+    438,
+    31
+   ],
+   "joins": "Hinged along the rear side, held by ten screws",
+   "photos": [
+    "g8-fluor-closed",
+    "g8-fluor-dirty"
+   ],
+   "material": "White security enamel",
+   "details": [
+    "mitred corners",
+    "pry marks beside two screws",
+    "dark line of the gasket above it"
+   ]
+  },
+  {
+   "id": "lens",
+   "shape": "Prism sheet 1918 by 356, bellied down by 3.6 in the middle, with square pyramids 4.8 wide.",
+   "size_mm": [
+    1918,
+    356,
+    4
+   ],
+   "joins": "Lies on the inner lip of the frame",
+   "photos": [
+    "g8-fluor-dirty",
+    "g8-fluor-cell"
+   ],
+   "material": "Prismatic lens plastic",
+   "details": [
+    "two bright bands of the tubes",
+    "brown rim and ends",
+    "flies, tide line, cigarette burn, scratched tally"
+   ]
+  },
+  {
+   "id": "gasket",
+   "shape": "Rubber strip 3.4 high that runs round the lamp between frame and body, 2.5 behind both edges.",
+   "size_mm": [
+    1995,
+    433,
+    4
+   ],
+   "joins": "Squeezed between frame and body",
+   "photos": [
+    "g8-fluor-closed"
+   ],
+   "material": "Black gasket rubber",
+   "details": [
+    "seen as a dark line"
+   ]
+  },
+  {
+   "id": "screws",
+   "shape": "Ten round-headed screws 14.8 across and 2.2 high with a six-lobe hole and a pin in its middle, eight along the front and one at each end.",
+   "size_mm": [
+    15,
+    15,
+    3
+   ],
+   "joins": "Through the frame into the body",
+   "photos": [
+    "g8-fluor-closed"
+   ],
+   "material": "Tamper-proof steel screws",
+   "details": [
+    "rust ring round each head",
+    "slips of the wrong screwdriver"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "screws",
+   "type": "tamper-proof button screw",
+   "head": "round 14.8 across",
+   "drive": "six-lobe with pin",
+   "finish": "bare steel, rusting",
+   "size_mm": [
+    8,
+    20
+   ],
+   "count": 10,
+   "where": "front side and both ends of the frame",
+   "photos": [
+    "g8-fluor-closed"
+   ]
+  }
+ ],
+ "moving": [],
+ "glow": [
+  {
+   "part": "lens",
+   "color": "warm white 246, 238, 204",
+   "where": "two soft bands above the tubes, darker between them, at the rim and at the dirty ends"
+  }
+ ],
+ "sockets": [],
+ "marks": [
+  {
+   "only_here": false,
+   "id": "listing-label",
+   "text": "ULTOR LIGHTING TYPE SD-2 120V 60HZ 1.6A LAMPS 2-40W T12 RAPID START SUITABLE FOR DAMP LOCATIONS DISCONNECT BEFORE OPENING",
+   "symbol": "frame line",
+   "source": "wording of US lamp labels; maker name of the game",
+   "size_mm": [
+    78,
+    40
+   ],
+   "place": "right end of the body",
+   "sits": "foil sticker with a torn corner"
+  }
+ ],
+ "materials": [
+  {
+   "name": "White security enamel",
+   "scan": [
+    "PaintedMetal014",
+    "Plastic010"
+   ],
+   "finish": "textured",
+   "rgb": [
+    196,
+    195,
+    186
+   ],
+   "roughness": [
+    0.35,
+    0.8
+   ],
+   "uv": "Bands round the lamp as long strips, top flat, 1.4 pixels per mm",
+   "photos": [
+    "g8-fluor-closed",
+    "g8-fluor-low"
+   ],
+   "wear": [
+    {
+     "what": "dust and smoke",
+     "where": "upper half of the slopes",
+     "how": "brown-grey film that grows toward the ceiling"
+    },
+    {
+     "what": "rust",
+     "where": "round screws, at mitres and lower edge of the body",
+     "how": "brown rings and spots"
+    },
+    {
+     "what": "scratches and pry marks",
+     "where": "front of the frame",
+     "how": "bare lines, four deep notches at two places"
+    },
+    {
+     "what": "hand dirt",
+     "where": "front of the frame",
+     "how": "grey-brown smears"
+    }
+   ]
+  },
+  {
+   "name": "Prismatic lens plastic",
+   "scan": [
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    216,
+    208,
+    176
+   ],
+   "roughness": [
+    0.25,
+    0.7
+   ],
+   "uv": "Flat from below, 2.1 pixels per mm",
+   "photos": [
+    "g8-fluor-dirty"
+   ],
+   "wear": [
+    {
+     "what": "brown dirt",
+     "where": "rim and both ends",
+     "how": "uneven, up to 190 deep at the ends"
+    },
+    {
+     "what": "tide line",
+     "where": "right third",
+     "how": "brown oval line of an old leak"
+    },
+    {
+     "what": "dead flies",
+     "where": "inside, most near the ends",
+     "how": "dark specks 2 to 5"
+    },
+    {
+     "what": "scratches",
+     "where": "outer face",
+     "how": "fine lines and a tally of five"
+    }
+   ]
+  },
+  {
+   "name": "Black gasket rubber",
+   "scan": [
+    "Rubber004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    38,
+    37,
+    35
+   ],
+   "roughness": [
+    0.75,
+    0.9
+   ],
+   "uv": "One strip round the lamp, 0.9 pixels per mm",
+   "photos": [
+    "g8-fluor-closed"
+   ],
+   "wear": [
+    {
+     "what": "greying",
+     "where": "whole strip",
+     "how": "slightly uneven tone"
+    },
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "light film"
+    },
+    {
+     "what": "hardening",
+     "where": "whole strip",
+     "how": "matt surface"
+    }
+   ]
+  },
+  {
+   "name": "Tamper-proof steel screws",
+   "scan": [
+    "Metal009"
+   ],
+   "finish": "textured",
+   "rgb": [
+    142,
+    141,
+    138
+   ],
+   "roughness": [
+    0.3,
+    0.8
+   ],
+   "uv": "Turned strip and face, shared by all ten",
+   "photos": [
+    "g8-fluor-closed"
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "rim of the head",
+     "how": "brown spots"
+    },
+    {
+     "what": "dirt",
+     "where": "in the drive hole",
+     "how": "nearly black"
+    },
+    {
+     "what": "rubbed metal",
+     "where": "top of the head",
+     "how": "brighter"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "back": [
+   "spine"
+  ],
+  "underside": [
+   "lens",
+   "lens-frame"
+  ],
+  "materials and aging": [
+   "White security enamel",
+   "Prismatic lens plastic",
+   "Black gasket rubber",
+   "Tamper-proof steel screws"
+  ],
+  "labels and print": [
+   "housing"
+  ],
+  "seams and panel gaps": [
+   "gasket",
+   "lens-frame"
+  ],
+  "vents and grilles": {
+   "absent": "not found on this lamp"
+  },
+  "hinges and latches": [
+   "lens-frame"
+  ],
+  "feet and casters": {
+   "absent": "not found on this lamp"
+  },
+  "cables and strain relief": {
+   "absent": "not found on this lamp"
+  },
+  "welds": [
+   "housing"
+  ],
+  "screens and lights": [
+   "lens"
+  ],
+  "glass and reflective parts": [
+   "lens"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 2372,
+   "keeps": "rounded frame edges, bellied lens, ten turned screws with pin"
+  },
+  {
+   "triangles": 420,
+   "keeps": "frame with one-step edges, coarser lens, simple screws"
+  },
+  {
+   "triangles": 118,
+   "keeps": "square frame edges, flat cones for screws"
+  },
+  {
+   "triangles": 62,
+   "keeps": "frame, body, back channel and flat lens"
+  }
+ ],
+ "steps": [
+  "Load both originals at the same point; the lens panel closes the lower face of the housing",
+  "Fold the trapezoid housing with rounded bends, then the spine with holes on the ceiling side",
+  "Build the lens frame 31 deep with inner lip, hinge line, gasket line and eight flush screws",
+  "Add the lens with 3 belly and real-size prism normal map; put insects and dust between lens and lamps",
+  "Build reflector, four holders and two tubes at 116 spacing for the open version and as a soft shadow behind the lens",
+  "Add hold-down strips, studs and nuts inside the frame",
+  "Save three variants: closed lit, closed dark, open housing without lens with lit tubes",
+  "Unwrap long strips, pack one 1024 sheet for steel and 512 for lens and lamps",
+  "Paint pry marks, chips, stain, dust, lens yellowing and the glow bands",
+  "Make lower levels and compare with the originals from the floor"
+ ],
+ "proof": [
+  "From below beside the original: outline, two bright bands, lens color",
+  "End view beside the Kenall section: slope, frame depth, spine",
+  "Close-up of frame corner: hinge line, gasket, security screw with pry mark",
+  "Close-up of the lens: prisms at true size, scratches, burn mark",
+  "Open variant: two tubes, holders, reflector grooves, studs",
+  "Ceiling side: spine and holes",
+  "Dark cell lit by the light, and four levels in clay"
+ ],
+ "reuse": [
+  "cell-fluorescent-b is the lens and lens-frame of this plan",
+  "tubes and lamp holders shared with ceiling-light-box",
+  "security screws can serve other detention fittings"
+ ],
+ "decisions": [
+  {
+   "question": "Body and lens panel are two meshes in the game, one or two models?",
+   "chosen": "One closed lamp",
+   "why": "The lens panel hangs at the very same point as the body at nearly every place, so both are built as one closed lamp."
+  },
+  {
+   "question": "Tubes and reflector inside?",
+   "chosen": "Only as light on the lens",
+   "why": "The prism sheet hides them; real tubes behind it would cost triangles that nobody sees."
+  }
+ ],
+ "cushions": [],
+ "open": [],
+ "current": {
+  "faults": [
+   "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
+  ],
+  "keep": "outline, proportions and colors of the original"
+ },
+ "photo_sources": {},
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "lens panel",
+   "original": "Plain pale yellow box face.",
+   "real": "Prism sheet with two tubes shining through and dirt inside.",
+   "photos": [
+    "g8-fluor-dirty"
+   ],
+   "build": "Pyramid relief, two light bands, brown rim and ends."
+  },
+  {
+   "feature": "door frame",
+   "original": "Lens panel with no frame at all.",
+   "real": "Folded steel frame with screws.",
+   "photos": [
+    "g8-fluor-closed"
+   ],
+   "build": "Frame 41 wide with lip, gasket line and ten screws."
+  },
+  {
+   "feature": "sloped body",
+   "original": "Four flat faces with a blurred texture.",
+   "real": "Painted sheet steel with weld seams.",
+   "photos": [
+    "g8-fluor-closed",
+    "g8-fluor-low"
+   ],
+   "build": "Rounded corners, weld seams, leak, label."
+  }
+ ],
+ "earlier": {
+  "none": "No earlier remake of this lamp exists in the group list."
+ },
+ "shared": {
+  "places": [
+   "18 lamps in the prison cell block with lens; a few bodies of the same lamp hang there without the lens panel"
+  ]
+ }
+}
