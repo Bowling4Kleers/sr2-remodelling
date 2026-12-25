@@ -1,0 +1,930 @@
+{
+ "object": "Smashed CCTV camera on its ceiling post",
+ "slug": "broken-security-camera",
+ "file": "none yet: no remake exists, only the original game model drawn in original/",
+ "original": {
+  "size_mm": [
+   419,
+   143,
+   418
+  ],
+  "features": [
+   "Same camera as the working one: box 302 long, lens, 45 square post",
+   "Rear end crushed on one side: 95 high left, 107 high right",
+   "Upper front corner pushed 12 in and 6 down",
+   "Lens and hood broken loose, hanging 25 degrees down instead of 8",
+   "Rear picture with the words Sec camera, three round spots and a slot"
+  ],
+  "places": [
+   "29 copies corpse_CameraSecAnimB, the state after the camera is destroyed, judged by the name corpse_ and the bent mesh; first at 1654.8, 40.2, -1094.3 (sr2_intsrmisprison02); CameraSecAnimCpseB01 at 1643.7, 43.7, -1103.0 is the same mesh"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "counterpart": {
+  "variant": "Large analog box camera on a ceiling post, smashed: housing dented, lens hanging, front glass broken",
+  "why": "It must be the same camera as the 1-office plan cctv-camera, because the game swaps one for the other in place. The sheet cover, moulded ends and screw-in lens of that product decide how it breaks: the sheet dents, the moulded bezel cracks and the lens tears at its mount",
+  "sources": [
+   "Commons photo of a ceiling surveillance camera, 2016",
+   "Commons photos of C-mount and zoom lenses, 2007 to 2012",
+   "Commons photo of an industrial camera front, 2021",
+   "group plan: box camera of the 1980s",
+   "game mesh corpse_CameraSecAnimB62 and its texture"
+  ],
+  "period": {
+   "introduced": "before 1996",
+   "source": "PrisonNext/Plans/1-office/cctv-camera/plan.json and https://labguysworld.com/Panasonic_WV-350.htm (dated museum page for the tube camera family)",
+   "note": "A camera with a vidicon pickup tube. Tube cameras of this box form were sold from the 1970s to the middle of the 1990s, when chip cameras replaced them. The exact first year of the TVC-5100 is not documented on any page found."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole camera",
+   "mm": [
+    143,
+    419,
+    419
+   ],
+   "note": "143 wide, 419 deep, 419 high",
+   "from": "game mesh"
+  },
+  {
+   "what": "housing",
+   "mm": [
+    143,
+    290,
+    104
+   ],
+   "note": "tilted 8.6 degrees down to the front",
+   "from": "game mesh"
+  },
+  {
+   "what": "crushed rear corner",
+   "mm": 11,
+   "note": "lower left pushed up",
+   "from": "game mesh"
+  },
+  {
+   "what": "pushed-in front corner",
+   "mm": [
+    12,
+    6
+   ],
+   "note": "upper right, 12 in and 6 down",
+   "from": "game mesh"
+  },
+  {
+   "what": "lens",
+   "mm": [
+    73,
+    121
+   ],
+   "note": "hangs 25 degrees down",
+   "from": "game mesh"
+  },
+  {
+   "what": "hood",
+   "mm": 117,
+   "note": "largest width",
+   "from": "game mesh"
+  },
+  {
+   "what": "post",
+   "mm": [
+    45,
+    45,
+    247
+   ],
+   "note": "square, turned 45 degrees",
+   "from": "game mesh"
+  }
+ ],
+ "views": {
+  "front": [
+   "g8-cam-ceiling",
+   "g8-cam-zoom"
+  ],
+  "side": [
+   "g8-cam-ceiling"
+  ],
+  "back": {
+   "none": "No free photo shows the rear of such a camera; the picture on the old model does.",
+   "tried": [
+    "Commons category: Video surveillance cameras",
+    "Commons category: Industrial cameras"
+   ],
+   "instead": "Rear plate as painted on the old model: label, three round parts and a slot."
+  },
+  "top": {
+   "none": "No free photo shows such a camera from above.",
+   "tried": [
+    "Commons category: Video surveillance cameras",
+    "Commons category: Industrial cameras"
+   ],
+   "instead": "Sheet cover with the eleven slots of the old picture and the foot of the post."
+  },
+  "underside": [
+   "g8-cam-ceiling"
+  ]
+ },
+ "parts": [
+  {
+   "id": "cover",
+   "shape": "Folded sheet box 143 by 104 by 290 with corner radius 5, sagging 4 on top, one round dent 9 deep in the left side, lower rear left corner pushed up 11 and upper front right corner pushed in 12.",
+   "size_mm": [
+    143,
+    290,
+    107
+   ],
+   "joins": "Holds front and rear plates 3 behind its edges",
+   "photos": [
+    "g8-cam-ceiling"
+   ],
+   "material": "Grey hammered paint",
+   "details": [
+    "sunk side fields",
+    "eleven slots across top and bottom",
+    "torn hole in the dent"
+   ]
+  },
+  {
+   "id": "front-plate",
+   "shape": "Flat moulded plate 137 by 98 with a round opening 60 across and an angular piece broken out at the lower left, 4 thick.",
+   "size_mm": [
+    137,
+    4,
+    98
+   ],
+   "joins": "Set 4 behind the front edge of the cover",
+   "photos": [
+    "g8-cam-ceiling",
+    "g8-cam-mount"
+   ],
+   "material": "Black crackle plastic",
+   "details": [
+    "cracks",
+    "pale broken edge"
+   ]
+  },
+  {
+   "id": "circuit-board",
+   "shape": "Flat board 29 behind the front plate, seen through the break.",
+   "size_mm": [
+    120,
+    2,
+    75
+   ],
+   "joins": "At the end of a dark shaft behind the opening",
+   "photos": [
+    "g8-cam-mount"
+   ],
+   "material": "Green circuit board",
+   "details": [
+    "small parts and tracks"
+   ]
+  },
+  {
+   "id": "rear-plate",
+   "shape": "Flat plate 137 by 98 with a sunk label field 104 by 21 and a slot 66 by 5.",
+   "size_mm": [
+    137,
+    2,
+    98
+   ],
+   "joins": "Four screws, 4 inside the rear edge",
+   "photos": [
+    "g8-cam-ceiling"
+   ],
+   "material": "Black crackle plastic",
+   "details": [
+    "label SEC CAMERA"
+   ]
+  },
+  {
+   "id": "lens-mount",
+   "shape": "Turned bright metal ring 55 across and 37 long with a chamfer on both edges, pulled halfway out of the housing.",
+   "size_mm": [
+    55,
+    37,
+    55
+   ],
+   "joins": "Pulled out of the front opening at an angle",
+   "photos": [
+    "g8-cam-lens",
+    "g8-cam-mount"
+   ],
+   "material": "Plated steel",
+   "details": [
+    "thread shadow"
+   ]
+  },
+  {
+   "id": "lens-barrel",
+   "shape": "Turned barrel of three rings, 73, 67 and 72 across, with ribs on the first and last one.",
+   "size_mm": [
+    73,
+    67,
+    73
+   ],
+   "joins": "On the mount ring",
+   "photos": [
+    "g8-cam-zoom",
+    "g8-cam-lens",
+    "g8-cam-ring"
+   ],
+   "material": "Black anodised lens",
+   "details": [
+    "numbers 3 5 8 15 30",
+    "ribs rubbed bright"
+   ]
+  },
+  {
+   "id": "hood",
+   "shape": "Turned cone from 73 to 117 across with a rolled lip, its lower edge knocked in by 13 percent.",
+   "size_mm": [
+    117,
+    42,
+    117
+   ],
+   "joins": "On the front ring of the lens",
+   "photos": [
+    "g8-cam-zoom"
+   ],
+   "material": "Black anodised lens",
+   "details": [
+    "steps inside",
+    "bare lip"
+   ]
+  },
+  {
+   "id": "front-glass",
+   "shape": "Flat glass ring 63 across with a star-shaped hole of seven points in the middle.",
+   "size_mm": [
+    63,
+    1,
+    63
+   ],
+   "joins": "5 behind the end of the barrel",
+   "photos": [
+    "g8-cam-ring"
+   ],
+   "material": "Broken coated glass",
+   "details": [
+    "cracks"
+   ]
+  },
+  {
+   "id": "rear-fittings",
+   "shape": "Three turned parts in a row: a socket 17 across, a cap 19 across and a lamp 15 across, and a small slider.",
+   "size_mm": [
+    89,
+    13,
+    19
+   ],
+   "joins": "On the rear plate, 36 apart",
+   "photos": [
+    "g8-cam-mount"
+   ],
+   "material": "Plated steel",
+   "details": [
+    "open socket"
+   ]
+  },
+  {
+   "id": "front-lamp",
+   "shape": "Turned metal ring 18 across and 5 high with a chamfered edge, holding a domed red lens 11 across.",
+   "size_mm": [
+    18,
+    8,
+    18
+   ],
+   "joins": "At the lower right of the front plate",
+   "photos": [
+    "g8-cam-mount"
+   ],
+   "material": "Red lamp lens",
+   "details": [
+    "dirt round the ring"
+   ]
+  },
+  {
+   "id": "post",
+   "shape": "Straight square tube 45 by 45 by 247 with corner radius 3.4, turned 45 degrees.",
+   "size_mm": [
+    64,
+    64,
+    247
+   ],
+   "joins": "In a collar on the housing, up to the ceiling",
+   "photos": [
+    "g8-cam-ceiling"
+   ],
+   "material": "Grey post paint",
+   "details": [
+    "scrape"
+   ]
+  },
+  {
+   "id": "post-foot",
+   "shape": "Flat plate 96 by 84 by 3.4 with rounded corners and a square collar 53 wide and 30 high.",
+   "size_mm": [
+    96,
+    84,
+    33
+   ],
+   "joins": "Four screws on the cover, two cross bolts through the post",
+   "photos": [
+    "g8-cam-ceiling"
+   ],
+   "material": "Grey post paint",
+   "details": [
+    "chips"
+   ]
+  },
+  {
+   "id": "wires",
+   "shape": "Two round wires 3.4 thick, bent in loose loops 60 long, one red and one black.",
+   "size_mm": [
+    33,
+    64,
+    50
+   ],
+   "joins": "Hang out of the break beside the lens",
+   "photos": [
+    "g8-cam-mount"
+   ],
+   "material": "Wire insulation",
+   "details": [
+    "bare copper ends"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cover-screws",
+   "type": "machine screw",
+   "head": "dome 8.4 across, 2.4 high",
+   "drive": "filled with paint and dirt",
+   "finish": "plated steel",
+   "size_mm": [
+    8.4,
+    8.4,
+    2.4
+   ],
+   "count": 12,
+   "where": "four on the cover, four on the rear, four on the foot",
+   "photos": [
+    "g8-cam-mount"
+   ]
+  },
+  {
+   "id": "cross-bolts",
+   "type": "hex bolt with washer",
+   "head": "11 across, 5.8 high",
+   "drive": "plain",
+   "finish": "plated steel",
+   "size_mm": [
+    15,
+    15,
+    5.8
+   ],
+   "count": 2,
+   "where": "collar of the post",
+   "photos": [
+    "g8-cam-ceiling"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "label",
+   "only_here": false,
+   "text": "SEC CAMERA",
+   "symbol": "none",
+   "source": "texture of the original",
+   "size_mm": [
+    80,
+    10
+   ],
+   "place": "label field on the rear plate",
+   "sits": "printed white in the sunk field"
+  },
+  {
+   "id": "lens-numbers",
+   "only_here": false,
+   "text": "3 5 8 15 30",
+   "symbol": "none",
+   "source": "distance ring in g8-cam-zoom",
+   "size_mm": [
+    60,
+    6
+   ],
+   "place": "plain ring of the lens",
+   "sits": "printed cream on black"
+  }
+ ],
+ "sockets": [],
+ "materials": [
+  {
+   "name": "Grey hammered paint",
+   "scan": [
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    128,
+    128,
+    124
+   ],
+   "roughness": [
+    0.35,
+    0.8
+   ],
+   "uv": "One strip round the box, 3 pixels per mm",
+   "photos": [
+    "g8-cam-ceiling"
+   ],
+   "wear": [
+    {
+     "what": "paint gone to bare steel",
+     "where": "at the dent, the crushed rear corner and the pushed-in front corner",
+     "how": "ragged patches of 3 to 20 with a pale rim"
+    },
+    {
+     "what": "rust",
+     "where": "inside the bare patches",
+     "how": "brown spots with a soft halo"
+    },
+    {
+     "what": "scrapes",
+     "where": "round the dent on the left side",
+     "how": "16 thin bright lines 16 to 60 long"
+    },
+    {
+     "what": "dust",
+     "where": "on top",
+     "how": "uneven beige film"
+    }
+   ]
+  },
+  {
+   "name": "Black crackle plastic",
+   "scan": [
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    41,
+    41,
+    42
+   ],
+   "roughness": [
+    0.45,
+    0.9
+   ],
+   "uv": "Front and rear flat, 3.6 and 4.5 pixels per mm",
+   "photos": [
+    "g8-cam-ceiling",
+    "g8-cam-mount"
+   ],
+   "wear": [
+    {
+     "what": "cracks",
+     "where": "from the break and the lens opening",
+     "how": "five black lines 12 to 44 long with a pale edge"
+    },
+    {
+     "what": "pale broken edge",
+     "where": "along the break",
+     "how": "light grey rim 3 wide"
+    },
+    {
+     "what": "worn letters",
+     "where": "label on the rear",
+     "how": "a third of the white rubbed thin"
+    }
+   ]
+  },
+  {
+   "name": "Black anodised lens",
+   "scan": [
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    33,
+    33,
+    35
+   ],
+   "roughness": [
+    0.25,
+    0.85
+   ],
+   "uv": "Strips round the lens, 3 pixels per mm",
+   "photos": [
+    "g8-cam-zoom",
+    "g8-cam-ring",
+    "g8-cam-lens"
+   ],
+   "wear": [
+    {
+     "what": "black rubbed off",
+     "where": "edges, ribs and lip of the hood",
+     "how": "warm grey metal shows"
+    },
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "beige film"
+    },
+    {
+     "what": "scratches",
+     "where": "outside of the hood",
+     "how": "thin light lines"
+    }
+   ]
+  },
+  {
+   "name": "Plated steel",
+   "scan": [
+    "Metal009",
+    "Metal055A"
+   ],
+   "finish": "textured",
+   "rgb": [
+    150,
+    148,
+    142
+   ],
+   "roughness": [
+    0.3,
+    0.8
+   ],
+   "uv": "Strips and round islands, 3 pixels per mm",
+   "photos": [
+    "g8-cam-mount",
+    "g8-cam-lens"
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "in the corners and slots",
+     "how": "brown patches"
+    },
+    {
+     "what": "dirt",
+     "where": "round the heads",
+     "how": "dark ring"
+    },
+    {
+     "what": "dull patches",
+     "where": "on the heads",
+     "how": "rougher spots"
+    }
+   ]
+  },
+  {
+   "name": "Broken coated glass",
+   "scan": [
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    30,
+    36,
+    42
+   ],
+   "roughness": [
+    0.08,
+    0.7
+   ],
+   "uv": "Flat, 4.8 pixels per mm",
+   "photos": [
+    "g8-cam-ring",
+    "g8-cam-lens"
+   ],
+   "wear": [
+    {
+     "what": "cracks",
+     "where": "from the hole to the rim",
+     "how": "17 pale lines and three broken rings"
+    },
+    {
+     "what": "glass dust",
+     "where": "between the cracks",
+     "how": "grey film"
+    },
+    {
+     "what": "coating",
+     "where": "over the whole glass",
+     "how": "purple and blue-green sheen"
+    }
+   ]
+  },
+  {
+   "name": "Green circuit board",
+   "scan": [
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    34,
+    74,
+    48
+   ],
+   "roughness": [
+    0.4,
+    0.8
+   ],
+   "uv": "Flat, 3.9 pixels per mm",
+   "photos": [
+    "g8-cam-mount"
+   ],
+   "wear": [
+    {
+     "what": "dust",
+     "where": "whole board",
+     "how": "grey-brown film"
+    },
+    {
+     "what": "shade",
+     "where": "under the edges",
+     "how": "darker"
+    },
+    {
+     "what": "dull solder",
+     "where": "at the parts",
+     "how": "small grey spots"
+    }
+   ]
+  },
+  {
+   "name": "Grey post paint",
+   "scan": [
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    104,
+    104,
+    102
+   ],
+   "roughness": [
+    0.4,
+    0.85
+   ],
+   "uv": "Strips along the post, 3 pixels per mm",
+   "photos": [
+    "g8-cam-ceiling"
+   ],
+   "wear": [
+    {
+     "what": "chips",
+     "where": "on the corners",
+     "how": "bare steel with rust"
+    },
+    {
+     "what": "fresh scrape",
+     "where": "front corner, 90 above the housing",
+     "how": "bright slanted mark 6 wide"
+    },
+    {
+     "what": "dirt runs",
+     "where": "down the faces",
+     "how": "faint brown streaks"
+    }
+   ]
+  },
+  {
+   "name": "Red lamp lens",
+   "scan": [
+    "Metal009"
+   ],
+   "finish": "textured",
+   "rgb": [
+    92,
+    18,
+    16
+   ],
+   "roughness": [
+    0.15,
+    0.6
+   ],
+   "uv": "Round islands, 3 pixels per mm",
+   "photos": [
+    "g8-cam-mount"
+   ],
+   "wear": [
+    {
+     "what": "dirt",
+     "where": "round the ring",
+     "how": "dark line"
+    },
+    {
+     "what": "rust",
+     "where": "on the ring",
+     "how": "brown spots"
+    },
+    {
+     "what": "dull lens",
+     "where": "middle",
+     "how": "slightly rough"
+    }
+   ]
+  },
+  {
+   "name": "Wire insulation",
+   "scan": [
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    142,
+    34,
+    28
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "uv": "Strips along the wire, 3.6 pixels per mm",
+   "photos": [
+    "g8-cam-mount"
+   ],
+   "wear": [
+    {
+     "what": "bare end",
+     "where": "last 7",
+     "how": "copper"
+    },
+    {
+     "what": "dust",
+     "where": "upper side",
+     "how": "pale film"
+    },
+    {
+     "what": "dull patches",
+     "where": "along the wire",
+     "how": "rougher spots"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "back": [
+   "rear-plate"
+  ],
+  "underside": [
+   "cover"
+  ],
+  "materials and aging": [
+   "Grey hammered paint",
+   "Black crackle plastic",
+   "Black anodised lens"
+  ],
+  "labels and print": [
+   "rear-plate"
+  ],
+  "seams and panel gaps": [
+   "cover"
+  ],
+  "vents and grilles": [
+   "cover"
+  ],
+  "hinges and latches": {
+   "absent": "not found on this camera"
+  },
+  "feet and casters": {
+   "absent": "not found on this camera"
+  },
+  "cables and strain relief": [
+   "wires"
+  ],
+  "welds": {
+   "absent": "not found on this camera"
+  },
+  "screens and lights": [
+   "front-lamp"
+  ],
+  "glass and reflective parts": [
+   "front-glass"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5707,
+   "keeps": "all parts, rounded sheet edges, steps on the lens, screws, wires, broken glass"
+  },
+  {
+   "triangles": 3077,
+   "keeps": "the same parts with half the sides"
+  },
+  {
+   "triangles": 1221,
+   "keeps": "plain box with break, lens, hood, post, lumps for the screws"
+  },
+  {
+   "triangles": 525,
+   "keeps": "box, front, rear, lens, hood and post"
+  }
+ ],
+ "steps": [
+  "Wait for the finished cctv-camera from 1-office and copy it, keeping origin and post exactly",
+  "Move the eight box corners to the measured original corners with a lattice, then cut the two rear folds sharp",
+  "Add dent, torn hole with petals and sprung cover edge; remove one top and one bottom screw",
+  "Break the front bezel along the drawn crack, model the 3 thick break faces and hang the lower piece",
+  "Turn the lens to 25 degrees, open the mount wedge, flatten the hood lip",
+  "Break the front glass into seven shards and put crumbs in the hood",
+  "Lead wires and ribbon through the wedge",
+  "Add the damage layer to the existing sheets and switch off the lamp material",
+  "Overlay with the original corpse mesh and swap test with the working model: post must not move by more than 0.5"
+ ],
+ "proof": [
+  "Same view of original corpse q1 and the new model",
+  "Swap picture: working and broken camera laid over each other, post equal",
+  "Close-up of lens wedge, shards and wires",
+  "Rear plate with label and crack",
+  "Underside with loose tray",
+  "Hole with inward petals",
+  "Four levels in clay"
+ ],
+ "reuse": [
+  "whole model starts from 1-office/cctv-camera with its sheets, post and lens",
+  "ceiling pan and cable: 1-office/camera-bracket",
+  "second name CameraSecAnimCpseB is the same mesh"
+ ],
+ "decisions": [
+  {
+   "question": "Six-sided hood as on the old mesh?",
+   "chosen": "Round hood with a dent",
+   "why": "Real rubber and metal lens hoods are round; the six sides of the old mesh came only from its low number of triangles."
+  },
+  {
+   "question": "Where do the loose wires come out?",
+   "chosen": "Through the break beside the lens",
+   "why": "The lens fills the opening itself, so the wires can only come out where the plate is broken."
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "open": [],
+ "current": {
+  "faults": [
+   "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
+  ],
+  "keep": "outline, proportions and colors of the original"
+ },
+ "photo_sources": {
+  "g8-cam-ceiling": {
+   "object": "cam",
+   "source": "https://commons.wikimedia.org/wiki/File:Ceiling_surveillance_camera_(Unsplash).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g8-cam-lens": {
+   "object": "cam",
+   "source": "https://commons.wikimedia.org/wiki/File:C_mount_lens_Pentax_12mm_f1.2.jpg",
+   "license": "unstated, reference use only"
+  }
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "damage",
+   "original": "A bent box, nothing is broken.",
+   "real": "Sheet dents, plastic cracks, glass breaks.",
+   "photos": [
+    "g8-cam-mount"
+   ],
+   "build": "Dent, crushed corners, broken front, star in the glass, loose wires."
+  },
+  {
+   "feature": "lens",
+   "original": "Six-sided cone.",
+   "real": "Round barrel with rings and ribs.",
+   "photos": [
+    "g8-cam-zoom",
+    "g8-cam-lens"
+   ],
+   "build": "Turned rings, ribs, hood with a rolled lip."
+  },
+  {
+   "feature": "rear",
+   "original": "Blurred picture.",
+   "real": "Label and round fittings stand out.",
+   "photos": [
+    "g8-cam-mount"
+   ],
+   "build": "Readable label, three turned parts, slider."
+  }
+ ],
+ "earlier": {
+  "none": "No earlier remake of this camera exists in the group list."
+ },
+ "shared": {
+  "places": [
+   "prison ceilings after a camera is shot, 29 copies"
+  ]
+ }
+}
