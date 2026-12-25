@@ -1,0 +1,624 @@
+{
+ "object": "Wall power box with conduits",
+ "slug": "power-box",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   765,
+   313,
+   2023
+  ],
+  "features": [
+   "pale grey box 440 x 730 x 230 with a slightly pointed raised panel on the front",
+   "thick conduit elbow from the upper right side turning into the wall",
+   "one conduit going down 1290 with a short offset toward the wall"
+  ],
+  "places": [
+   "one in sr2_intsrmisprison, object 289"
+  ],
+  "frame": "width x, front toward plus y, z up; wall at the back",
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, only the game mesh",
+   "conduits are six-sided and enter without fittings",
+   "no door, latch or warning"
+  ],
+  "keep": [
+   "box size, raised front, side elbow, long conduit with offset"
+  ]
+ },
+ "counterpart": {
+  "variant": "US surface-mounted steel cutout box, 18 by 30 by 9 in, hinged cover, rigid conduit 2 in and 3 in, about 1965",
+  "why": "Steel cutout boxes with folded edges, a hinged cover with one latch and threaded conduits at top and bottom are what the photographed panels show, and 18 by 30 is a stock size next to 440 by 730.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Electrical_conduit (conduits and couplings)",
+   "https://commons.wikimedia.org/wiki/Category:Fuse_boxes (photographed steel boxes)",
+   "https://www.mcmaster.com/electrical-enclosures (stock sizes)"
+  ],
+  "year": "about 1965",
+  "period": {
+   "introduced": "by 1965",
+   "source": "https://patents.google.com/patent/US3202881/en (US patent 3202881, Electrical panelboard enclosure, granted 1965-08-24); https://patents.google.com/patent/US2871284/en (US patent 2871284, Enclosed panelboard mounting, granted 1959-01-27)",
+   "note": "Folded steel boxes with a hinged cover and conduit knock-outs are shown in the panelboard patents of 1959 and 1965. The stock sizes come from a present catalog but are unchanged inch sizes."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "box",
+   "mm": [
+    440,
+    230,
+    730
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "raised panel",
+   "mm": [
+    270,
+    14,
+    430
+   ],
+   "from": "original mesh, pressed panel on the cover"
+  },
+  {
+   "what": "lower conduit",
+   "mm": 88.9,
+   "from": "3 in rigid conduit; original 90"
+  },
+  {
+   "what": "lower conduit length",
+   "mm": 1290,
+   "from": "original mesh below the box"
+  },
+  {
+   "what": "offset",
+   "mm": 50,
+   "from": "original mesh"
+  },
+  {
+   "what": "side conduit",
+   "mm": [
+    325,
+    113
+   ],
+   "from": "original mesh, elbow 3-1/2 in; outside 101.6"
+  },
+  {
+   "what": "sheet",
+   "mm": 1.9,
+   "from": "14 gauge steel"
+  },
+  {
+   "what": "cover overlap",
+   "mm": 12,
+   "from": "g10-pb-old, cover rim over the body"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-pb-old",
+   "g10-pb-door"
+  ],
+  "back": {
+   "none": "No photo shows the wall side of a mounted steel box, since it stays on the wall for life.",
+   "tried": [
+    "cutout box back view mounting holes",
+    "surface electrical enclosure rear",
+    "steel panel box removed from wall back",
+    "Commons category Fuse boxes"
+   ],
+   "instead": "Plain folded back with four raised mounting dimples 25 across, slots 8 by 14 and the two folded corner laps seen from the inside in g10-pb-inside."
+  },
+  "side": [
+   "g10-pb-conduits",
+   "g10-pb-outdoor"
+  ],
+  "top": [
+   "g10-pb-inside"
+  ],
+  "underside": [
+   "g10-pb-pipes",
+   "g10-pb-sub"
+  ]
+ },
+ "parts": [
+  {
+   "id": "body",
+   "shape": "Folded box of 1.9 sheet with welded corner laps, front opening with a 16 flange, ring-shaped knock-outs on all narrow sides.",
+   "size_mm": [
+    440,
+    216,
+    730
+   ],
+   "joins": "four mounting dimples on the wall",
+   "photos": [
+    "g10-pb-inside",
+    "g10-pb-sub"
+   ],
+   "material": "Grey box enamel",
+   "details": [
+    "corner lap lines",
+    "knock-outs 64 and 89 across",
+    "ground stud",
+    "drip marks under the box"
+   ]
+  },
+  {
+   "id": "cover",
+   "shape": "Hinged pan cover with 12 rim, large pressed panel 270 by 430 rising 14 to a very flat point as in the original.",
+   "size_mm": [
+    444,
+    26,
+    734
+   ],
+   "joins": "hinge on the left, latch at the right",
+   "photos": [
+    "g10-pb-old",
+    "g10-pb-door"
+   ],
+   "material": "Grey box enamel",
+   "details": [
+    "press radius 6",
+    "dent under the latch",
+    "scraped arc",
+    "two hinge knuckles"
+   ]
+  },
+  {
+   "id": "latch",
+   "shape": "Round turn latch 34 across with a slotted core and a small padlock tab 22 wide.",
+   "size_mm": [
+    34,
+    16,
+    48
+   ],
+   "joins": "cam behind the body flange",
+   "photos": [
+    "g10-pb-old"
+   ],
+   "material": "Dull steel",
+   "details": [
+    "slot worn wide",
+    "paint ring",
+    "tab hole 9"
+   ]
+  },
+  {
+   "id": "lower-conduit",
+   "shape": "Rigid conduit 88.9 across, 280 straight, offset bend of 50 over 120, then 890 straight to the floor.",
+   "size_mm": [
+    89,
+    139,
+    1290
+   ],
+   "joins": "threaded hub and lock ring in the box bottom, floor ring below",
+   "photos": [
+    "g10-pb-pipes",
+    "g10-pb-conduits",
+    "g10-pb-bends"
+   ],
+   "material": "Zinc conduit",
+   "details": [
+    "smooth bend radius 200",
+    "coupling with thread ends at 450 from the floor",
+    "paint overlap"
+   ]
+  },
+  {
+   "id": "side-elbow",
+   "shape": "Conduit 101.6 across leaving the right side 90 below the top, 150 straight, bend of 60 degrees and end in the wall.",
+   "size_mm": [
+    325,
+    230,
+    113
+   ],
+   "joins": "hub in the box side and escutcheon ring at the wall",
+   "photos": [
+    "g10-pb-conduits",
+    "g10-pb-bends"
+   ],
+   "material": "Zinc conduit",
+   "details": [
+    "bend smooth",
+    "two pipe wrench bites near the hub",
+    "dust on top"
+   ]
+  },
+  {
+   "id": "hubs-and-rings",
+   "shape": "Cast threaded hubs with eight shallow lugs, lock rings, floor ring 150 across with crumbling grout.",
+   "size_mm": [
+    125,
+    125,
+    38
+   ],
+   "joins": "between conduits and box or floor",
+   "photos": [
+    "g10-pb-inside",
+    "g10-pb-pipes"
+   ],
+   "material": "Zinc conduit",
+   "details": [
+    "three thread turns visible",
+    "set screw",
+    "grout edge"
+   ],
+   "count": 4
+  },
+  {
+   "id": "pipe-strap",
+   "shape": "Two-hole strap 32 wide and 3 thick over the lower conduit with a spacer block.",
+   "size_mm": [
+    165,
+    60,
+    32
+   ],
+   "joins": "two anchors in the wall at 520 above the floor",
+   "photos": [
+    "g10-pb-pipes"
+   ],
+   "material": "Dull steel",
+   "details": [
+    "strap ears bent",
+    "rust below the bolts"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "strap-bolts",
+   "type": "hex bolt 3/8 in with washer",
+   "head": "14 across flats, washer 25",
+   "drive": "hex",
+   "finish": "zinc with brown edge",
+   "size_mm": [
+    25,
+    25,
+    9
+   ],
+   "count": 2,
+   "where": "strap ears",
+   "photos": [
+    "g10-pb-pipes"
+   ]
+  },
+  {
+   "id": "hinge-pins",
+   "type": "loose pin 1/4 in",
+   "head": "6.4 across, rounded ends",
+   "drive": "none",
+   "finish": "painted",
+   "size_mm": [
+    7,
+    7,
+    66
+   ],
+   "count": 2,
+   "where": "left cover edge",
+   "photos": [
+    "g10-pb-old"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "cover",
+   "travel": "opens left 0 to 120 degrees on the hinge pins; kept shut in the scene",
+   "gap_mm": "1.5 between rim and body"
+  }
+ ],
+ "marks": [
+  {
+   "id": "volt-triangle",
+   "symbol": "plain warning triangle with a lightning flash, black border on yellow, drawn new after ISO 3864:1984",
+   "source": "Electricity warning of ISO 3864:1984: black border, yellow field, black flash as drawn in IEC 417 sign 5036 (https://en.wikipedia.org/wiki/ISO_3864, https://incompliancemag.com/from-iec-to-iso/)",
+   "size_mm": [
+    100,
+    88
+   ],
+   "place": "upper middle of the raised panel",
+   "sits": "flat sticker, one corner missing"
+  },
+  {
+   "id": "volts",
+   "text": "480 VOLTS",
+   "source": "plain US voltage wording in own lettering",
+   "size_mm": [
+    120,
+    22
+   ],
+   "place": "under the triangle",
+   "sits": "flat black stencil paint"
+  },
+  {
+   "id": "number",
+   "text": "P-3",
+   "source": "own circuit label, after the riveted plate in g10-pb-old",
+   "size_mm": [
+    60,
+    30
+   ],
+   "place": "upper left cover corner",
+   "sits": "thin riveted plate 0.8, engraved black"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Grey box enamel",
+   "scan": [
+    "PaintedMetal014",
+    "PaintedMetal011",
+    "Rust004",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.45,
+    0.46,
+    0.45
+   ],
+   "roughness": [
+    0.35,
+    0.62
+   ],
+   "wear": [
+    {
+     "what": "scrapes",
+     "where": "beside the latch",
+     "how": "dark steel strokes as in g10-pb-scrape"
+    },
+    {
+     "what": "rust",
+     "where": "lower rim and corner laps",
+     "how": "brown bleed"
+    },
+    {
+     "what": "hand grime",
+     "where": "latch side",
+     "how": "dull dark film"
+    },
+    {
+     "what": "dust",
+     "where": "top side",
+     "how": "grey layer"
+    },
+    {
+     "what": "old paint layer",
+     "where": "round the triangle",
+     "how": "green-grey islands"
+    }
+   ],
+   "uv": "2 px per mm on the cover, 1.2 on sides",
+   "scan_use": "PaintedMetal014 grain, PaintedMetal011 chip outlines"
+  },
+  {
+   "name": "Zinc conduit",
+   "scan": [
+    "Metal040",
+    "Metal009",
+    "SurfaceImperfections013",
+    "Rust002"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.42,
+    0.43,
+    0.43
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "white bloom",
+     "where": "bends",
+     "how": "chalky haze"
+    },
+    {
+     "what": "thread rust",
+     "where": "both ends of the coupling",
+     "how": "orange ring"
+    },
+    {
+     "what": "wall paint",
+     "where": "back side and strap",
+     "how": "cream brush edge"
+    },
+    {
+     "what": "scuffs",
+     "where": "lowest 300",
+     "how": "dark shoe and mop marks"
+    }
+   ],
+   "uv": "1.5 px per mm along the pipe",
+   "scan_use": "Metal040 fine zinc grain"
+  },
+  {
+   "name": "Dull steel",
+   "scan": [
+    "Metal009",
+    "Rust002",
+    "Scratches005"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.4,
+    0.39,
+    0.37
+   ],
+   "roughness": [
+    0.35,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "oxide",
+     "where": "all",
+     "how": "cloudy grey"
+    },
+    {
+     "what": "rust",
+     "where": "edges and holes",
+     "how": "orange line"
+    },
+    {
+     "what": "slot wear",
+     "where": "latch core",
+     "how": "bright scratches"
+    }
+   ],
+   "uv": "3 px per mm, packed small parts",
+   "scan_use": "grain only"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey box enamel",
+   "Zinc conduit",
+   "Dull steel"
+  ],
+  "labels and print": [
+   "cover"
+  ],
+  "seams and panel gaps": [
+   "body",
+   "cover"
+  ],
+  "vents and grilles": {
+   "absent": "closed box without openings"
+  },
+  "hinges and latches": [
+   "cover",
+   "latch"
+  ],
+  "feet and casters": {
+   "absent": "wall mounted, conduit stands on the floor ring"
+  },
+  "cables and strain relief": [
+   "lower-conduit",
+   "side-elbow",
+   "hubs-and-rings"
+  ],
+  "welds": [
+   "body"
+  ],
+  "screens and lights": {
+   "absent": "no lamp in the original"
+  },
+  "back": [
+   "body"
+  ],
+  "underside": [
+   "body",
+   "hubs-and-rings"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 5246,
+   "keeps": "rims, pressed panel, 16-sided conduits, threads, hubs, strap"
+  },
+  {
+   "triangles": 1979,
+   "keeps": "10-sided conduits, threads baked"
+  },
+  {
+   "triangles": 990,
+   "keeps": "box with rim, 8-sided conduits"
+  },
+  {
+   "triangles": 452,
+   "keeps": "box and 5-sided conduits"
+  }
+ ],
+ "steps": [
+  "Block body and cover over the original, wall face at the back plane.",
+  "Press the raised panel with 6 radius and a very low point.",
+  "Sweep both conduits as round tubes along the original center lines.",
+  "Add hubs, rings, coupling, strap, grout and latch.",
+  "Cut knock-out rings and mounting dimples as shallow geometry only in the first level.",
+  "Unwrap; conduit as straight strips, cover unique.",
+  "Paint enamel, scrapes, rust and dust, place the flat marks, bake one 2048 sheet.",
+  "Build four levels and check outline from the left and front.",
+  "Set it on its wall and floor; ring and grout must hide the pipe end."
+ ],
+ "proof": [
+  "Three quarter view beside original q2",
+  "Cover with latch and marks",
+  "Elbow into the wall",
+  "Offset and coupling of the lower conduit",
+  "Floor ring at 150",
+  "Side with cover rim"
+ ],
+ "decisions": [
+  {
+   "question": "Pointed front panel",
+   "chosen": "Kept as a pressed panel rising 14",
+   "why": "It is the one special form on the original box; pressed stiffening panels like this are common."
+  },
+  {
+   "question": "What does the box do?",
+   "chosen": "Closed 480 volt cutout box",
+   "why": "No switch or breaker is visible in the game, so it stays a closed box with label."
+  },
+  {
+   "question": "Which electricity warning sign fits a time before 2008?",
+   "chosen": "Yellow triangle with black flash after ISO 3864:1984",
+   "why": "The plan first named ISO 7010 W012, a later listing of the same picture. The 1984 sign has the same triangle, colors and flash, so the look of the original label stays."
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "reuse": [],
+ "open": [],
+ "photo_sources": {
+  "g10-pb-old": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:EU-EE-TLN-PT-Telliskivi-old_Soviet_fuse_box.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-door": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Dv%C3%AD%C5%99ka_elektrosk%C5%99%C3%ADn%C4%9B,_brou%C5%A1en%C3%AD.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-conduits": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Conduit_busduct.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-outdoor": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Electrical_Technician_(49060099151).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-inside": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Antarctica_electrical_panel,_wired.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-pipes": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Conduit_and_damper_penetrations.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-sub": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:Electrical_panel_and_subpanel_with_cover_removed_from_subpanel.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pb-bends": {
+   "object": "power box",
+   "source": "https://commons.wikimedia.org/wiki/File:1114131404a_01.jpg",
+   "license": "unstated, reference use only"
+  }
+ },
+ "remake": "10-prison-services/power-box"
+}
