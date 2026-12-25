@@ -1,0 +1,512 @@
+{
+ "object": "Pipe hanger kit: trapeze bars, rods and small ring frame",
+ "slug": "pipe-hangers",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   933,
+   104,
+   2444
+  ],
+  "features": [
+   "two upright rusty rods about 58 thick with an end block 147 x 104 x 56 on top of each",
+   "a wide bar 104 deep that dips in the middle and turns up at both ends, 207 high over all",
+   "row of rivets or bolts along the bar",
+   "same trapeze used at many lengths, 780 between rods, once 1450 between rods"
+  ],
+  "places": [
+   "sr2_intsrmisprison: 288 344 473-476 740-745 774-779 880 1104-1106 1121, under the ducts and pipes of the cell block and basement"
+  ],
+  "frame": "x across the pipes, y along the pipe, z up; origin at the ceiling end between the rods",
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, only game meshes with four sided rods",
+   "rods have no thread, nuts or washers"
+  ],
+  "keep": [
+   "rod spacing, drop lengths, dipped bar outline"
+  ]
+ },
+ "counterpart": {
+  "variant": "US trapeze pipe hanger, two 7/8 in threaded rods with ceiling flanges and a formed steel saddle bar, 1950s mechanical room type",
+  "why": "The original is two rods with ceiling blocks carrying one cross bar on which the pipe or duct lies, which is the trapeze type seen in the photographed corridor. The dipped bar is a formed saddle that stops pipes rolling off.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/Category:Pipe_hangers (photographed trapeze bars, rods and clamps)",
+   "https://www.mcmaster.com/products/rod-hangers (rod and nut sizes)",
+   "https://library.e.abb.com/public/c1695eaff52e45c3b7937b6d8c7b5b2e/ABB%20Kindorf_catalog_ENG_US_9AKK107046A5710.pdf (channel and trapeze parts)"
+  ],
+  "year": "1950s",
+  "period": {
+   "introduced": "by 1952",
+   "source": "https://patents.google.com/patent/US2616645/en (US patent 2616645, Pipe hanger, granted 1952-11-04); https://patents.google.com/patent/US3265340/en (US patent 3265340, Pipe hangers, granted 1966-08-09)",
+   "note": "Kindorf patented the strut mounted pipe hanger in 1952 and Unistrut followed in 1966. The trapeze is a steel bar on two threaded rods from the same system."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "trapeze across, deep, high",
+   "mm": [
+    933,
+    104,
+    2444
+   ],
+   "from": "original mesh 473"
+  },
+  {
+   "what": "rod spacing, narrow and wide",
+   "mm": [
+    780,
+    1450
+   ],
+   "from": "original meshes 473 and 1105"
+  },
+  {
+   "what": "rod diameter",
+   "mm": 28.6,
+   "from": "1-1/8 in rod; the original 58 square bar is halved but kept heavier than the real 7/8 in so it reads from the floor"
+  },
+  {
+   "what": "ceiling flange",
+   "mm": [
+    147,
+    104,
+    56
+   ],
+   "from": "original end block"
+  },
+  {
+   "what": "saddle bar height with turned ends",
+   "mm": 207,
+   "from": "original mesh"
+  },
+  {
+   "what": "saddle bar sheet",
+   "mm": 9.5,
+   "from": "3/8 in flat bar"
+  },
+  {
+   "what": "nut across flats",
+   "mm": 42.9,
+   "from": "heavy hex nut for 1-1/8 in thread, 1-11/16 in"
+  },
+  {
+   "what": "small frame",
+   "mm": [
+    252,
+    246,
+    23
+   ],
+   "from": "original mesh 880"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-ph-corridor"
+  ],
+  "back": [
+   "g10-ph-bars"
+  ],
+  "side": [
+   "g10-ph-channel",
+   "g10-ph-strut"
+  ],
+  "top": [
+   "g10-ph-bars"
+  ],
+  "underside": [
+   "g10-ph-ceiling",
+   "g10-ph-corridor"
+  ]
+ },
+ "parts": [
+  {
+   "id": "H1-rod",
+   "shape": "Round steel rod 28.6 across. The lowest 180 and the top 90 carry a real cut thread shown as a ring profile near the viewer and as a baked pattern elsewhere; the middle is plain and rusty. The length is a free value.",
+   "size_mm": [
+    28.6,
+    28.6,
+    2218
+   ],
+   "joins": "screws into the ceiling flange, passes the saddle bar eye",
+   "photos": [
+    "g10-ph-corridor",
+    "g10-ph-bolt",
+    "g10-ph-ceiling"
+   ],
+   "material": "Rusted hanger steel",
+   "details": [
+    "thread pitch 3.6",
+    "rod end cut with a burr",
+    "1.5 lean on a few rods",
+    "pipe dope smear at the flange"
+   ]
+  },
+  {
+   "id": "H2-ceiling-flange",
+   "shape": "Cast block plate: base 147 by 104 by 14 with rounded corners and a tapered boss 62 across rising to 56, threaded hole through the boss.",
+   "size_mm": [
+    147,
+    104,
+    56
+   ],
+   "joins": "two anchor bolts to slab or beam; rod enters the boss",
+   "photos": [
+    "g10-ph-channel",
+    "g10-ph-bolt"
+   ],
+   "material": "Rusted hanger steel",
+   "details": [
+    "rough casting face",
+    "two bolt ears",
+    "sprue mark",
+    "grey ceiling paint on the edge"
+   ]
+  },
+  {
+   "id": "H3-saddle-bar",
+   "shape": "Flat bar 104 wide and 9.5 thick pressed in a shallow dip of 96 over 700, with both ends turned up and folded flat into eyes for the rods. A second 6 thick strap lies under it, held by a row of seven rivets.",
+   "size_mm": [
+    933,
+    104,
+    207
+   ],
+   "joins": "rods pass 32 holes in the folded eyes, nuts below and above",
+   "photos": [
+    "g10-ph-corridor",
+    "g10-ph-bars"
+   ],
+   "material": "Rusted hanger steel",
+   "details": [
+    "bend radius 14",
+    "eyes 70 long",
+    "seven rivets at 95 spacing",
+    "bright rub line where a duct lies"
+   ]
+  },
+  {
+   "id": "H4-wide-saddle-bar",
+   "shape": "The same bar stretched to 1600 with rod holes 1450 apart, dip 96 deep over 1300 and eleven rivets.",
+   "size_mm": [
+    1600,
+    104,
+    206
+   ],
+   "joins": "rods and nuts exactly as on H3",
+   "photos": [
+    "g10-ph-corridor"
+   ],
+   "material": "Rusted hanger steel",
+   "details": [
+    "middle sags 4 more",
+    "one rivet missing with clean hole",
+    "weld repair at one eye"
+   ]
+  },
+  {
+   "id": "H5-ring-frame",
+   "shape": "Small closed frame for a sprinkler branch: strap 23 wide and 5 thick bent into a pear loop 252 by 246 with a flat top bar and two short 12.7 rods 135 long.",
+   "size_mm": [
+    252,
+    23,
+    246
+   ],
+   "joins": "hangs over the thin crossed pipes of object 711",
+   "photos": [
+    "g10-ph-strut",
+    "g10-ph-channel"
+   ],
+   "material": "Rusted hanger steel",
+   "details": [
+    "strap joint lapped 30 with one bolt",
+    "rod ends threaded 25",
+    "pipe touches at two points"
+   ]
+  },
+  {
+   "id": "H6-mid-coupling",
+   "shape": "Hex rod coupling 41 across flats and 70 long joining two rods on drops longer than 2300.",
+   "size_mm": [
+    47,
+    41,
+    70
+   ],
+   "joins": "both rod ends screwed in, 30 deep each",
+   "photos": [
+    "g10-ph-bolt"
+   ],
+   "material": "Rusted hanger steel",
+   "details": [
+    "inspection hole 6 across in the middle",
+    "rust in the thread gap"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "bar-nuts",
+   "type": "heavy hex nut 1-1/8 in with plate washer",
+   "head": "42.9 across flats, 27 high, washer 64 across",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    42.9,
+    49.5,
+    27
+   ],
+   "count": 4,
+   "where": "two at each rod, above and below the bar eye",
+   "photos": [
+    "g10-ph-bolt",
+    "g10-ph-bars"
+   ]
+  },
+  {
+   "id": "flange-anchors",
+   "type": "expansion bolt 1/2 in",
+   "head": "hex 19 across, 8 high",
+   "drive": "hex",
+   "finish": "rusty zinc",
+   "size_mm": [
+    19,
+    22,
+    8
+   ],
+   "count": 2,
+   "where": "ears of each ceiling flange, 104 apart",
+   "photos": [
+    "g10-ph-strut",
+    "g10-ph-channel"
+   ]
+  },
+  {
+   "id": "bar-rivets",
+   "type": "button head rivet 1/2 in",
+   "head": "dome 22 across, 9 high",
+   "drive": "none",
+   "finish": "rusty",
+   "size_mm": [
+    22,
+    22,
+    9
+   ],
+   "count": 7,
+   "where": "center line of the saddle bar, 95 apart, eleven on H4",
+   "photos": [
+    "g10-ph-channel"
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "Rusted hanger steel",
+   "scan": [
+    "Metal063",
+    "PaintedMetal009",
+    "Rust005",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.29,
+    0.21,
+    0.16
+   ],
+   "roughness": [
+    0.55,
+    0.88
+   ],
+   "wear": [
+    {
+     "what": "orange rust",
+     "where": "bar ends, under nuts, rod bottom 200",
+     "how": "bright powder patches with soft border"
+    },
+    {
+     "what": "old grey primer",
+     "where": "rod middle and flange tops, 25 percent",
+     "how": "thin film with ragged edge"
+    },
+    {
+     "what": "dust",
+     "where": "upper face of the saddle bar",
+     "how": "grey layer, thicker beside the rivets"
+    },
+    {
+     "what": "rub line",
+     "where": "inside of the dip where duct or pipe lies",
+     "how": "darker polished stripe 60 wide"
+    },
+    {
+     "what": "drip stains",
+     "where": "below the lower nuts",
+     "how": "brown streak on rod end"
+    }
+   ],
+   "uv": "1.5 px per mm; rods share one tiling strip of 1000 with random offset, bars and flanges have unique space",
+   "scan_use": "Metal063 supplies the base, PaintedMetal009 only primer remains, Rust005 the powder patches"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Rusted hanger steel"
+  ],
+  "labels and print": {
+   "absent": "structural hardware without print; casting marks are left off"
+  },
+  "seams and panel gaps": [
+   "H3-saddle-bar",
+   "H2-ceiling-flange"
+  ],
+  "vents and grilles": {
+   "absent": "open bar work"
+  },
+  "hinges and latches": {
+   "absent": "nothing opens"
+  },
+  "feet and casters": {
+   "absent": "hangs from the ceiling"
+  },
+  "cables and strain relief": {
+   "absent": "carries pipes only"
+  },
+  "welds": [
+   "H4-wide-saddle-bar"
+  ],
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "H2-ceiling-flange",
+   "H3-saddle-bar"
+  ],
+  "underside": [
+   "H3-saddle-bar",
+   "H1-rod"
+  ]
+ },
+ "kit_table": {
+  "pieces": {
+   "H1": "rod, length set per use",
+   "H2": "ceiling flange",
+   "H3": "saddle bar 933",
+   "H4": "saddle bar 1600",
+   "H5": "small ring frame",
+   "H6": "coupling"
+  },
+  "originals": {
+   "473 474 475 476 776 777 778 779": "2 H2, 2 H1 of 2218 with one H6 each, 1 H3, total height 2444",
+   "740 742": "2 H2, 2 H1 of 1543, 1 H3, total 1769",
+   "741": "2 H2, 2 H1 of 717, 1 H3, total 943",
+   "743": "2 H2, 2 H1 of 2087 with H6, 1 H3, total 2313",
+   "775": "2 H2, 2 H1 of 3034 with one H6 each, 1 H3, total 3260",
+   "1105": "2 H2, 2 H1 of 1516, 1 H4, total 1742, rods 1450 apart",
+   "1121": "2 H2, 2 H1 of 892, 1 H3, total 1118",
+   "880": "1 H5",
+   "1104 1106": "1 H1 of 2641 with H6, four H2 blocks as in the original: one pair at each end facing each other",
+   "288": "six single rods of 2641, each with two pairs of H2, at the positions of the game mesh",
+   "344": "five trapezes of H3 with rods of 2087, plus two pairs of lamp stems that belong to hanging-shade-lamp",
+   "745": "nine trapezes of H3, rods 2087, 2141 and 2247 as in the mesh",
+   "774": "ten trapezes of H3, rods 2015, 1788 and one short pair of 825 and 992"
+  }
+ },
+ "lods": [
+  {
+   "triangles": 1374,
+   "keeps": "one trapeze: 10-sided rods with thread rings on 60, nuts, washers, rivets, bar thickness"
+  },
+  {
+   "triangles": 554,
+   "keeps": "8-sided rods, thread baked, rivets as low domes"
+  },
+  {
+   "triangles": 302,
+   "keeps": "5-sided rods, bar as bent strip, block flanges"
+  },
+  {
+   "triangles": 102,
+   "keeps": "4-sided rods and folded bar like the original"
+  }
+ ],
+ "steps": [
+  "Set origins: H1 at its top end, H2 at the ceiling face, H3 and H4 in the middle of the bar at the pipe contact.",
+  "Model H2 and cut the boss; keep the back flat to the ceiling with 0.5 gap.",
+  "Bend H3 over the original outline 933 by 207, add the second strap and rivets; stretch a copy to H4.",
+  "Make H1 as a rod that lengthens only in its plain middle, so thread ends never stretch.",
+  "Add nuts, washers, coupling H6 and the ring frame H5.",
+  "Unwrap rods as one repeating strip, bars and flanges as unique islands; paint and bake in one 2048 sheet.",
+  "Build each original number from the table and lay it over its mesh; rods must meet the ceiling flange.",
+  "Turn nuts and rods by random angles and lean two rods in ten by up to 1.5 degrees.",
+  "Reduce to four levels and check that long groups 745 and 774 stay under 6000 triangles at the second level."
+ ],
+ "proof": [
+  "473 rebuilt beside the original from q1",
+  "1105 wide version beside 473",
+  "Bar end with nut, washer and rod thread at 150",
+  "Ceiling flange from below at 200",
+  "Group 745 with the duct lying in the dips",
+  "Row of eight copies showing no repeated rust"
+ ],
+ "reuse": [
+  "H1, H2 and H6 are used again for the duct supports and lamp stems where the game shows them"
+ ],
+ "decisions": [
+  {
+   "question": "Rod thickness",
+   "chosen": "28.6 round instead of 58 square",
+   "why": "A real rod is even thinner, but the long drops must stay visible from the floor."
+  },
+  {
+   "question": "Dipped bar or strut channel?",
+   "chosen": "Formed saddle bar as in the original",
+   "why": "Its curved outline is the mark of this hanger; strut would change the look of every ceiling view."
+  },
+  {
+   "question": "Double blocks on 1104 and 288",
+   "chosen": "Kept as two facing flanges",
+   "why": "The mesh clearly shows two blocks at each end of a single rod."
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g10-ph-corridor": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Layout_and_installation_of_conduits_for_power_and_control_wires_for_a_power_substation_in_Queens._(49363966572).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bars": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Munitions_Demilitarization_Building_(32632300925),_clamps.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-channel": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Building_technologies_(9068735082),_pipe_clamp.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-strut": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Static_Detonation_Chamber_1200_(52730006567),_pipe_clamp.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-ceiling": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_sprinkler_victaulic_couplings.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-ph-bolt": {
+   "object": "pipe hangers",
+   "source": "https://commons.wikimedia.org/wiki/File:Bolt_Nice_Light.jpg",
+   "license": "unstated, reference use only"
+  }
+ },
+ "remake": "10-prison-services/pipe-hangers"
+}
