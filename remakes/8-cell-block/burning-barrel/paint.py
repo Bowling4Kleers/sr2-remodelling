@@ -1,4 +1,4 @@
-"""Trash fire: boards charred in blocks with ash on top and scorched brown where the wood is still sound, embers in the cracks near the middle; charcoal grey burnt film, dull all over; burnt newspaper, pizza box and cans; grey ash bed with glowing coals. See guide/paint.md."""
+"""Trash fire: boards charred in blocks with ash on top and scorched brown where the wood is still sound, cold charcoal near the middle (nothing glows: the game brings its own fire); charcoal grey burnt film, dull all over; burnt newspaper, pizza box and cans; grey ash bed with dead coals. See guide/paint.md."""
 from painter import *
 ga=lambda a,b:np.exp(-(a/b)**2)
 def full(p,c):return np.broadcast_to(np.array(c,'f'),(*p.shape,3)).copy()
@@ -55,7 +55,7 @@ def wood(p,w):
  glow=np.zeros((*p.shape,3),'f')
  if not w:return c,r,m,h,s,None,glow
  p.ao=np.maximum(p.ao,.40);ash=ch*step(p.N[...,2],.25,.9)*step(.7*G2+.5*G3+.3*G4+.7*(rn-.5),.35,1.3);c=mix(c,.62*ash,(142,138,132));r=r+.12*ash;gr=ch*step(-G2+.6*G3,.8,1.7);c=mix(c,.4*gr,(104,101,98))
- E_=heat(p)*ch*step(G2+.5*G3+1.2*heat(p),.75,1.6)*np.maximum(step(d,3.2,.4),.55*step(d2,1.4,.2))*(1-.7*ash);glow=E_[...,None]*np.array([255,88,20],'f');c=mix(c,.75*E_,(150,48,16))
+ E_=heat(p)*ch*step(G2+.5*G3+1.2*heat(p),.75,1.6)*np.maximum(step(d,3.2,.4),.55*step(d2,1.4,.2))*(1-.7*ash);glow=E_[...,None]*np.array([255,88,20],'f');c=mix(c,.45*E_,(66,42,33))
  return c,sat(np.clip(r,.4,.97)),m,sat(h),s,None,glow
 def end(p,w):
  k,nm=p.key.split('/')[:2];b=BURN.get(k,(1,1,1))[0 if nm=='ea' else 2];G0,G1,G2,G3,G4=G_(p);R=np.hypot(p.u+38,p.v+55)+2.*soft(81,p.u/40,p.v/40);q=R/5.2;late=(q%1)**2.2;ray=soft(82,np.arctan2(p.v+55,p.u+38)*90,R/40)
@@ -122,15 +122,17 @@ def ash(p,w):
  c=full(p,(134,130,124))*(1+.05*fl+.05*sm+.05*G3)[...,None];co=full(p,(31,29,28))*(1+.5*(rn-.5)+.08*sm)[...,None];lump=big*step(d,.6,2.4)*step(rn,.25,.35);crumb=step(d2,.4,1.4)*(r2>.62);c=mix(c,lump,co);c=mix(c,.9*crumb*(1-lump),(46,43,41));c=mix(c,.45*lump*step(r2+.2*fl,.5,1.),(120,117,112));H=lump*(4.5*np.sqrt(np.clip(d,0,8)/8)+2*rn)+crumb*(1-lump)*1.5+.5*fl+.2*sm+3*G2;r=.95-.18*lump
  g=np.zeros((*p.shape,3),'f')
  if w:
-  p.ao=np.maximum(p.ao,.4);ho=step(R,190,40)*step(.8*G1+.8*G2+.4,.0,1.3);E_=ho*big*step(d,2.6,.3)*step(rn+.15*fl,.2,.7);E_=np.maximum(E_,.55*ho*lump*step(rn,.80,.95));g=E_[...,None]*np.array([255,90,20],'f');c=mix(c,.75*E_,(170,56,18))
+  p.ao=np.maximum(p.ao,.4);ho=step(R,190,40)*step(.8*G1+.8*G2+.4,.0,1.3);E_=ho*big*step(d,2.6,.3)*step(rn+.15*fl,.2,.7);E_=np.maximum(E_,.55*ho*lump*step(rn,.80,.95));g=E_[...,None]*np.array([255,90,20],'f');c=mix(c,.45*E_,(66,42,33))
  return c,sat(r),np.zeros(p.shape,'f'),sat(.45+.05*np.clip(H,-3,5)),folds(p,H),None,g
 def char(p,w):
  G0,G1,G2,G3,G4=G_(p);d,rn=cells(p.x+.6*p.z,p.y-.45*p.z,121,8.);ck=step(d,1.2,.15);f=soft(122,(p.x+.6*p.z)/2,(p.y-.45*p.z)/2);c=full(p,(35,33,32))*(1+.4*(rn-.5)+.08*f)[...,None];c=mix(c,.85*ck,(9,8,8));up=step(p.N[...,2],.2,.9);a=up*step(rn+.3*f,.35,1.);c=mix(c,.6*a,(138,134,128));H=-1.3*ck+.2*f;ho=step(-p.N[...,2],-.55,.25);E_=ho*np.maximum(ck,.35)*(1-a);g=E_[...,None]*np.array([255,84,18],'f')
  if w:p.ao=np.maximum(p.ao,.45)
- return mix(c,.6*E_,(160,52,18)),sat(.8-.2*rn+.1*a),np.zeros(p.shape,'f'),.5-.2*ck,folds(p,H),None,g if w else g*0
+ return mix(c,.40*E_,(66,42,33)),sat(.8-.2*rn+.1*a),np.zeros(p.shape,'f'),.5-.2*ck,folds(p,H),None,g if w else g*0
 def can(p,w):
  G0,G1,G2,G3,G4=G_(p);u,v=p.u,p.v;V_=float(v.max());c,r,m,h,s=brushed(p,w,(150,150,150),.36,3.);bd=step(v,V_*.24,V_*.27)*step(v,V_*.80,V_*.77);wv=v+7*np.sin(u/22.);lab=mix(full(p,(140,34,30)),step(wv,V_*.55,V_*.553)*step(wv,V_*.66,V_*.657),(196,190,178));a=bd*step(G3+.6*G4+.8*G2,1.0,.4);c=mix(c,a,lab);m=m*(1-a);r=r+.12*a;H=.8*G3+.5*soft(131,u/9,v/9);s=s+folds(p,H)
  if w:
   p.ao=np.maximum(p.ao,.4);e=.7*G2+.5*G3+.25*G4+.3;so=step(e,-.2,.7);c=mix(c,.86*so,(38,34,32));m=m*(1-.85*so);r=r+.35*so;b=step(e,-.7,-.1)*(1-so);c=mix(c,.5*b,(112,82,52));a2=step(p.N[...,2],.2,.9)*step(G3+.5*G4,.4,1.4);c=mix(c,.5*a2,(142,138,132));m=m*(1-.8*a2);r=r+.3*a2
  return c,sat(np.clip(r,.25,.95)),sat(m),h,s,None,np.zeros((*p.shape,3),'f')
+def _cold(f):return lambda p,w:f(p,w)[:5] # no glow
+wood,end,paper,roll,board,lid,bag,ash,char,can=[_cold(f) for f in (wood,end,paper,roll,board,lid,bag,ash,char,can)]
 if __name__=='__main__':run(globals())
