@@ -1,0 +1,577 @@
+{
+ "object": "Big old rope winch drum with two plate frames (03docksBoatWinch)",
+ "slug": "boat-winch",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   1337,
+   1848,
+   1200
+  ],
+  "features": [
+   "Thick drum fully wound with rusty wire rope in even turns",
+   "Two heavy flat end plates, wide at the base and narrower at the top, with cut corners",
+   "Raised square middle field with a hole on each plate",
+   "One angle bracket with two round holes along the narrow edge of each plate",
+   "Dirty brown grey steel with rust in every corner",
+   "Lies on the dock with the drum axis level or tipped over"
+  ],
+  "places": [
+   "5 copies in sr2_chunk140_props, world position x, height, z in metres: object 57 at 1452.6, -0.7, -1043.9; object 58 at 1466.2, -0.7, -995.1; object 59 at 1455.7, -0.7, -1002.4; object 256 at 1468.7, -2.9, -1052.8; object 269 at 1459.5, -2.9, -1039.9"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Single drum cargo or mooring winch of a small freighter (drum and plate side frames only, motor and gears removed), 1940s to 1960s",
+  "why": "The original is only the drum between two side plates with foot angles, which matches a scrapped cargo winch without its engine. Rope drums with end plates, shaft and bolt holes are photographed; the plate outline itself comes from the original.",
+  "sources": [
+   "https://patents.google.com/patent/US2263873/en (US patent 2263873, Cargo winch, granted 1941-11-25)",
+   "https://weihuacraneglobal.com/product/Wire-Rope-Reel-or-Drum.html",
+   "https://commons.wikimedia.org/wiki/File:Cable_bobbins_in_rural_Gloucestershire_-_geograph.org.uk_-_7969627.jpg"
+  ],
+  "period": {
+   "introduced": "by 1941",
+   "source": "https://patents.google.com/patent/US2263873/en (US patent 2263873, Cargo winch, granted 1941-11-25)",
+   "note": "The patent drawing shows a wound drum between two frames with bearing caps and a sloped side. The exact plate outline is from the game; no dated photo of the same winch was found."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole winch",
+   "mm": [
+    1337,
+    1848,
+    1200
+   ],
+   "from": "measured on the original mesh, object 57, drum axis is 1848 long"
+  },
+  {
+   "what": "end plate",
+   "mm": [
+    1337,
+    1198,
+    132
+   ],
+   "from": "measured on the original mesh, object 57"
+  },
+  {
+   "what": "drum with rope",
+   "mm": [
+    759,
+    754,
+    1308
+   ],
+   "from": "measured on the original mesh, object 57"
+  },
+  {
+   "what": "foot angle",
+   "mm": [
+    687,
+    143,
+    139
+   ],
+   "from": "measured on the original mesh, object 57"
+  },
+  {
+   "what": "hole bosses",
+   "mm": [
+    213,
+    91,
+    85
+   ],
+   "from": "measured on the original mesh, object 57, two per angle"
+  },
+  {
+   "what": "clear width between the plates",
+   "mm": 1305,
+   "from": "from the plate positions 139 + 132 and 1576 of the mesh"
+  },
+  {
+   "what": "wire rope",
+   "mm": 24,
+   "from": "estimate from the turn lines of the original rope texture winchwire_me over the drum length, scaled to a common deck winch rope"
+  },
+  {
+   "what": "shaft end",
+   "mm": 150,
+   "from": "estimate from photo g14-win-drum against the drum diameter"
+  }
+ ],
+ "views": {
+  "front": [
+   "g14-win-drum",
+   "g14-win-bobbin"
+  ],
+  "back": [
+   "g14-win-flange",
+   "g14-win-drum"
+  ],
+  "side": [
+   "g14-win-flange",
+   "g14-win-groove",
+   "g14-win-pat41"
+  ],
+  "top": [
+   "g14-win-groove",
+   "g14-win-bobbin",
+   "g14-win-pat41"
+  ],
+  "underside": {
+   "none": "No picture of the lower side of a loose winch frame was found; product pages only show finished drums on stands.",
+   "tried": [
+    "Commons category Winch drums",
+    "Commons category Cable drums",
+    "old rusty ship winch drum with wire rope square flange plate vertical photo salvage steel wire rope reel rusted dock",
+    "wire rope drum winch flange large old rusty industrial winch steel cable wound drum photo surplus hoist drum"
+   ],
+   "instead": "The foot angles get a flat scraped lower face with two slotted bolt holes; the rope stays visible between the plates"
+  }
+ },
+ "parts": [
+  {
+   "id": "end-plates",
+   "shape": "Two plates built as a 28 thick steel sheet with a welded rim 132 deep, six-sided outline 1337 wide at the base and 900 at the top, corners cut; rim edge is rolled, sheet slightly dished",
+   "size_mm": [
+    1337,
+    1198,
+    132
+   ],
+   "joins": "Held 1305 apart by the drum shaft and two tie rods",
+   "photos": [
+    "g14-win-drum",
+    "g14-win-flange",
+    "g14-win-pat41"
+   ],
+   "material": "rusty winch plate",
+   "details": [
+    "welded rim with bead",
+    "two pushed-in rim dents",
+    "drain hole 40 at the base"
+   ]
+  },
+  {
+   "id": "hub-fields",
+   "shape": "Raised square field 420 by 420 and 26 high with chamfered edges on the outer face, split bearing cap in the middle with four studs and the cut shaft end",
+   "size_mm": [
+    420,
+    420,
+    60
+   ],
+   "joins": "Bolted on the plate, carries the shaft",
+   "photos": [
+    "g14-win-drum",
+    "g14-win-flange",
+    "g14-win-pat41"
+   ],
+   "material": "rusty winch plate",
+   "details": [
+    "bearing split line 2",
+    "grease lump round the shaft",
+    "four studs with nuts"
+   ]
+  },
+  {
+   "id": "shaft",
+   "shape": "Round shaft 150 across that ends 45 outside the cap, cut face with torch marks and a keyway 36 wide",
+   "size_mm": [
+    150,
+    150,
+    1760
+   ],
+   "joins": "Runs through both hub fields and the drum",
+   "photos": [
+    "g14-win-drum",
+    "g14-win-flange",
+    "g14-win-pat41"
+   ],
+   "material": "rusty winch plate",
+   "details": [
+    "keyway 12 deep",
+    "torch cut face",
+    "scored ring"
+   ]
+  },
+  {
+   "id": "drum-core",
+   "shape": "Smooth drum shell seen only at one end where the outer layer is short, with end ring 60 high beside each plate",
+   "size_mm": [
+    620,
+    620,
+    1300
+   ],
+   "joins": "Welded to the shaft",
+   "photos": [
+    "g14-win-groove",
+    "g14-win-flange"
+   ],
+   "material": "rusty winch plate",
+   "details": [
+    "rope groove rows at the bare end",
+    "end ring"
+   ]
+  },
+  {
+   "id": "rope-layer",
+   "shape": "Forty-eight turns of 24 rope lying side by side in the first level as real round ridges, one crossing turn, one loose turn that stands 30 off, and a second short layer over the left third",
+   "size_mm": [
+    759,
+    754,
+    1308
+   ],
+   "joins": "Wound on the core, tight against the plates",
+   "photos": [
+    "g14-win-groove",
+    "g14-win-bobbin"
+   ],
+   "material": "rusty wire rope",
+   "details": [
+    "even turn ridges",
+    "crossing turn",
+    "loose turn",
+    "broken wires at six places"
+   ]
+  },
+  {
+   "id": "rope-end",
+   "shape": "Free rope end of 520 that hangs from the last turn, unravelled into six strands over the last 90 with a wired seizing before it",
+   "size_mm": [
+    24,
+    24,
+    520
+   ],
+   "joins": "Comes off the lowest turn, bent to the ground",
+   "photos": [
+    "g14-win-bobbin"
+   ],
+   "material": "rusty wire rope",
+   "details": [
+    "six opened strands",
+    "seizing of thin wire",
+    "kink"
+   ]
+  },
+  {
+   "id": "foot-angles",
+   "shape": "Two rolled angles 687 long with legs 143 and 139, 18 thick, with two pressed bosses round slotted holes",
+   "size_mm": [
+    687,
+    143,
+    139
+   ],
+   "joins": "Riveted along the narrow edge of each plate as in the original",
+   "photos": [
+    "g14-win-flange"
+   ],
+   "material": "rusty winch plate",
+   "details": [
+    "bosses 213 x 91",
+    "slotted hole 34 x 60",
+    "three rivet heads each"
+   ]
+  },
+  {
+   "id": "tie-rods",
+   "shape": "Two round tie rods 45 across between the plates near the base corners, threaded ends with big square nuts",
+   "size_mm": [
+    45,
+    45,
+    1580
+   ],
+   "joins": "Through both plates",
+   "photos": [
+    "g14-win-flange"
+   ],
+   "material": "rusty winch plate",
+   "details": [
+    "square nuts 80",
+    "bent by 12 in the middle"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "cap-studs",
+   "type": "stud with hex nut",
+   "head": "hex 46",
+   "drive": "wrench",
+   "finish": "rusted, greasy",
+   "size_mm": [
+    30,
+    90
+   ],
+   "count": 8,
+   "where": "bearing caps",
+   "photos": [
+    "g14-win-flange"
+   ]
+  },
+  {
+   "id": "foot-rivets",
+   "type": "round head rivet",
+   "head": "dome 34 across, 14 high",
+   "drive": "hammered",
+   "finish": "rusted",
+   "size_mm": [
+    20,
+    14
+   ],
+   "count": 6,
+   "where": "foot angles on the plates",
+   "photos": [
+    "g14-win-flange"
+   ]
+  },
+  {
+   "id": "tie-nuts",
+   "type": "square nut",
+   "head": "square 80, 36 high",
+   "drive": "wrench",
+   "finish": "rusted",
+   "size_mm": [
+    45,
+    36
+   ],
+   "count": 4,
+   "where": "ends of the tie rods",
+   "photos": [
+    "g14-win-flange"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "drum",
+   "travel": "would turn on the shaft, rusted fast in the scene",
+   "gap_mm": 8
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "cast-name",
+   "text": "ULTOR",
+   "symbol": "plain raised capitals",
+   "source": "library.py brand winch gives no game mark, so the rule leads to ULTOR",
+   "size_mm": "letter height 42, width 190",
+   "place": "upper half of the hub field on both plates",
+   "sits": "cast into the plate, raised 3, edges rounded by rust",
+   "brand": "ULTOR",
+   "brand_file": "none, plain text",
+   "brand_texture": "none"
+  }
+ ],
+ "materials": [
+  {
+   "name": "rusty winch plate",
+   "scan": [
+    "rusty_metal_02",
+    "Rust004",
+    "Metal049A",
+    "Smear005"
+   ],
+   "finish": "textured",
+   "rgb": [
+    98,
+    80,
+    66
+   ],
+   "roughness": [
+    0.6,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "layered rust with grey paint leftovers",
+     "where": "flat plate faces",
+     "how": "paint islands 20 to 150 across at 25 percent, 112,110,104"
+    },
+    {
+     "what": "black old grease and dust",
+     "where": "round shaft, cap and nuts",
+     "how": "overlay 30,27,24, roughness .35, soft edge 60 wide"
+    },
+    {
+     "what": "pits and scale",
+     "where": "rim and lower third",
+     "how": "height noise 1 to 3 deep, flakes 10 to 30"
+    },
+    {
+     "what": "scrape marks",
+     "where": "rim corners and foot angle",
+     "how": "bright brown lines 2 to 6 wide"
+    }
+   ],
+   "uv": "Plate outside and inside as separate islands at .6 px per mm; angles, caps and rods packed beside them"
+  },
+  {
+   "name": "rusty wire rope",
+   "scan": [
+    "Rope003",
+    "Rust003",
+    "Metal009"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    82,
+    62,
+    46
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "brown rust",
+     "where": "whole rope",
+     "how": "strand crests 20 percent lighter, valleys 40,28,20"
+    },
+    {
+     "what": "black grease",
+     "where": "between the turns",
+     "how": "fills the valley line"
+    },
+    {
+     "what": "worn bright patch",
+     "where": "top turns",
+     "how": "grey 128,120,110 on the crests, roughness .4"
+    }
+   ],
+   "uv": "One rope strip with real strand twist wraps along the turns; u runs along the rope"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "rusty winch plate",
+   "rusty wire rope"
+  ],
+  "labels and print": [
+   "hub-fields"
+  ],
+  "seams and panel gaps": [
+   "drum-core",
+   "end-plates"
+  ],
+  "vents and grilles": {
+   "absent": "no ventilated part"
+  },
+  "hinges and latches": [
+   "hub-fields"
+  ],
+  "feet and casters": [
+   "foot-angles"
+  ],
+  "cables and strain relief": [
+   "rope-layer",
+   "rope-end"
+  ],
+  "welds": [
+   "end-plates",
+   "foot-angles"
+  ],
+  "screens and lights": {
+   "absent": "nothing lit"
+  },
+  "back": [
+   "end-plates",
+   "hub-fields"
+  ],
+  "underside": [
+   "foot-angles"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 10912,
+   "keeps": "round rope turns as 8-sided ridges, loose end, caps, studs, bosses, tie rods"
+  },
+  {
+   "triangles": 3852,
+   "keeps": "rope turns as saw-tooth drum outline, caps and bosses without studs"
+  },
+  {
+   "triangles": 404,
+   "keeps": "drum of 14 sides, turns in the normal map, plates with field"
+  },
+  {
+   "triangles": 196,
+   "keeps": "10-sided drum and two plates like the original"
+  }
+ ],
+ "steps": [
+  "Load object 57 and stand it with the drum axis level, as most copies lie",
+  "Build one end plate with rim, dents and raised hub field from the original outline and mirror it",
+  "Add bearing cap, shaft end, studs and grease lump",
+  "Build drum core and lay the rope as a real spiral of 48 turns with one crossing and one loose turn",
+  "Add the hanging rope end with opened strands",
+  "Set foot angles, bosses and tie rods, then the rivets and nuts",
+  "Unwrap and bake; rope uses the repeating strip",
+  "Paint paint leftovers, rust, grease and scrapes; add the plate cast name",
+  "Make the simpler versions and check the tipped copy 256 as well"
+ ],
+ "proof": [
+  "Three-quarter view beside original q1",
+  "Rope turns beside g14-win-groove and the original texture",
+  "Hub field beside g14-win-drum",
+  "Lying and tipped copy on the dock boards",
+  "Lower side with foot angles",
+  "Four levels in clay"
+ ],
+ "reuse": [],
+ "decisions": [
+  {
+   "question": "Capstan or drum frame?",
+   "chosen": "Drum between two plate frames",
+   "why": "The game calls it a boat winch; its mesh is a wound drum with flat trapezoid plates, not a sailing winch"
+  },
+  {
+   "question": "Photograph of the same winch?",
+   "chosen": "Not found, the plate outline is taken from the original",
+   "why": "Only finished drums and drum heaps could be found; the bearing cap and tie rods are normal winch building practice"
+  },
+  {
+   "question": "Rope as geometry?",
+   "chosen": "Real turns only in the two nearest levels",
+   "why": "The turn ridges make the outline of the drum; five copies stand on the dock"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g14-win-drum": {
+   "object": "boat winch",
+   "source": "https://weihuacraneglobal.com/product/Wire-Rope-Reel-or-Drum.html",
+   "license": "unstated, reference use only"
+  },
+  "g14-win-bobbin": {
+   "object": "boat winch",
+   "source": "https://commons.wikimedia.org/wiki/File:Cable_bobbins_in_rural_Gloucestershire_-_geograph.org.uk_-_7969627.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g14-win-flange": {
+   "object": "boat winch",
+   "source": "https://weihuacraneglobal.com/product/Wire-Rope-Reel-or-Drum.html",
+   "license": "unstated, reference use only"
+  },
+  "g14-win-groove": {
+   "object": "boat winch",
+   "source": "https://weihuacraneglobal.com/product/Wire-Rope-Reel-or-Drum.html",
+   "license": "unstated, reference use only"
+  },
+  "g14-win-pat41": {
+   "object": "boat winch",
+   "source": "https://patentimages.storage.googleapis.com/pdfs/US2263873.pdf",
+   "license": "unstated, reference use only"
+  }
+ },
+ "remake": "14-docks/boat-winch"
+}
