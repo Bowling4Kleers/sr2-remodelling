@@ -1,0 +1,515 @@
+{
+ "object": "Barred cell door with open food slot and lock plate",
+ "slug": "cell-door",
+ "file": "none yet: no remake exists, only the original game model drawn in original/",
+ "original": {
+  "size_mm": [
+   62,
+   1340,
+   2280
+  ],
+  "features": [
+   "Thin upright frame with six widely spaced round bars and four flat crossbars",
+   "Open slot 854 wide and 170 high between the two middle crossbars where three bars are cut away",
+   "Square lock box on one edge, directly under the upper-middle crossbar",
+   "Dark rust-brown frame, crossbars and lock box against pale bare-metal round bars"
+  ],
+  "places": [
+   "One in the front of every cell: 38 copies in the prison cell block, SR2 object 100 onward (sr2_intsrmisprison02); the same mesh is used 38 times in the riot version as Slide_door"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "counterpart": {
+  "variant": "Barred steel cell door in old white paint with flat crossbars, food slot and a rusty lock box",
+  "why": "The photographed door has the same build as the original: flat edge frame, four flat crossbars with one close pair at mid height, round bars passing through them and a square lock plate hung under the pair at one edge. The Ohio door shows how the sliding version of the same build looks behind and at the corners",
+  "sources": [
+   "Commons photos of an old jail door with white chipped bars and rusty lock box, 2014",
+   "Commons photo of cell C2 with white flat crossbars and food slot, 2006",
+   "Commons photo of a barred gate in a cell, 2016",
+   "group plan: flat frame jail door of the 1920s",
+   "game mesh JailDoor03"
+  ],
+  "period": {
+   "introduced": "by 1911",
+   "source": "https://patents.google.com/patent/US1007316/en (US patent 1007316, Prison-cell-door mechanism, granted 1911-10-31)",
+   "note": "Flat bar frame, round bars and flat crossbars as in the Van Dorn cell door patent of 1911. The photographed doors are dated 1920s to 1930s by the dealers."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "whole door",
+   "mm": [
+    1340,
+    62,
+    2280
+   ],
+   "note": "1340 wide, 62 deep, 2280 high",
+   "from": "game mesh"
+  },
+  {
+   "what": "frame",
+   "mm": [
+    31,
+    62
+   ],
+   "note": "face 31, depth 62",
+   "from": "game mesh"
+  },
+  {
+   "what": "crossbars",
+   "mm": [
+    1278,
+    57,
+    30
+   ],
+   "note": "undersides 333, 1025, 1225 and 1730 above the floor",
+   "from": "game mesh"
+  },
+  {
+   "what": "round bars",
+   "mm": 23,
+   "note": "middles at -544, -323, -107, 113, 334 and 554",
+   "from": "game mesh"
+  },
+  {
+   "what": "food slot",
+   "mm": [
+    854,
+    170
+   ],
+   "note": "between the middle crossbars",
+   "from": "game mesh"
+  },
+  {
+   "what": "lock box",
+   "mm": [
+    294,
+    36,
+    284
+   ],
+   "note": "345 to 639 across, 742 to 1026 up",
+   "from": "game mesh"
+  }
+ ],
+ "views": {
+  "front": [
+   "g8-door-lockbox",
+   "g8-door-bars",
+   "g8-door-white"
+  ],
+  "side": [
+   "g8-door-bars"
+  ],
+  "back": [
+   "g8-door-gate"
+  ],
+  "top": {
+   "none": "No free photo shows a cell door from above.",
+   "tried": [
+    "Commons category: Prison doors",
+    "Commons category: Prison cell doors"
+   ],
+   "instead": "Closed flat bar ends as on the frame seen from the front."
+  },
+  "underside": {
+   "none": "No free photo shows a cell door from below.",
+   "tried": [
+    "Commons category: Prison doors",
+    "Commons category: Prison cell doors"
+   ],
+   "instead": "Closed flat bar, 0 above the floor as in the original."
+  }
+ },
+ "parts": [
+  {
+   "id": "frame",
+   "shape": "Four straight flat bars 31 by 62 with edges rounded 2.6; uprights run full height, head and foot sit between them.",
+   "size_mm": [
+    1340,
+    62,
+    2280
+   ],
+   "joins": "Welded at the four corners",
+   "photos": [
+    "g8-door-frame",
+    "g8-door-gate"
+   ],
+   "material": "White paint over rust",
+   "details": [
+    "rust along the edges",
+    "dirt near the floor"
+   ]
+  },
+  {
+   "id": "crossbars",
+   "shape": "Four straight flat bars 57 deep and 30 high with edges rounded 2.6.",
+   "size_mm": [
+    1278,
+    57,
+    30
+   ],
+   "joins": "Welded between the uprights, round bars pass through them",
+   "photos": [
+    "g8-door-lockbox",
+    "g8-door-white"
+   ],
+   "material": "White paint over rust",
+   "details": [
+    "tops worn to rust"
+   ]
+  },
+  {
+   "id": "long-bars",
+   "shape": "Two straight round bars 23 across from foot to head, with a flared weld ring 29 across at every crossing.",
+   "size_mm": [
+    23,
+    23,
+    2226
+   ],
+   "joins": "Welded in frame and crossbars",
+   "photos": [
+    "g8-door-lockbox",
+    "g8-door-bars"
+   ],
+   "material": "White paint over rust",
+   "details": [
+    "polished by hands above the slot"
+   ]
+  },
+  {
+   "id": "short-bars",
+   "shape": "Eight straight round bars 23 across: three below and three above the food slot, one below and one above the lock box.",
+   "size_mm": [
+    23,
+    23,
+    1003
+   ],
+   "joins": "Welded into crossbars, frame or lock box",
+   "photos": [
+    "g8-door-white",
+    "g8-door-bars"
+   ],
+   "material": "White paint over rust",
+   "details": [
+    "weld rings at both ends"
+   ]
+  },
+  {
+   "id": "lock-box",
+   "shape": "Flat rectangular steel box 294 by 284 by 32, corners rounded 9, edges bevelled 2.",
+   "size_mm": [
+    294,
+    32,
+    284
+   ],
+   "joins": "Welded between crossbar, bar and upright",
+   "photos": [
+    "g8-door-lockbox",
+    "g8-door-bars"
+   ],
+   "material": "Rusty lock steel",
+   "details": [
+    "flaking paint"
+   ]
+  },
+  {
+   "id": "lock-cover",
+   "shape": "Flat plate 276 by 264 by 4.8 on the box, corners rounded 13, with a keyhole that goes right through: round top 18 across and flared foot 27 long.",
+   "size_mm": [
+    276,
+    4.8,
+    264
+   ],
+   "joins": "Four bolts at the corners",
+   "photos": [
+    "g8-door-lockbox",
+    "g8-door-bars"
+   ],
+   "material": "Rusty lock steel",
+   "details": [
+    "steel rubbed smooth round the keyhole",
+    "key scratches"
+   ]
+  },
+  {
+   "id": "key-collar",
+   "shape": "Flat raised plate 34 wide, 62 high and 2.6 thick with round ends of radius 15, cut from sheet steel, same keyhole through its middle.",
+   "size_mm": [
+    34,
+    2.6,
+    62
+   ],
+   "joins": "Riveted on the cover",
+   "photos": [
+    "g8-door-bars",
+    "g8-door-lockbox"
+   ],
+   "material": "Rusty lock steel",
+   "details": [
+    "worn edge"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "plate-bolts",
+   "type": "round head bolt",
+   "head": "dome 18 across, 6.4 high",
+   "drive": "none",
+   "finish": "rust with old paint",
+   "size_mm": [
+    18,
+    18,
+    6.4
+   ],
+   "count": 8,
+   "where": "four corners of the lock box, front and back",
+   "photos": [
+    "g8-door-lockbox",
+    "g8-door-bars"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "whole door",
+   "travel": "slides 1340 sideways behind the next panel",
+   "gap_mm": "8 above the floor"
+  }
+ ],
+ "marks": [],
+ "materials": [
+  {
+   "name": "White paint over rust",
+   "scan": [
+    "PaintedMetal014",
+    "PaintedMetal009",
+    "SurfaceImperfections016"
+   ],
+   "finish": "textured",
+   "rgb": [
+    196,
+    196,
+    188
+   ],
+   "roughness": [
+    0.4,
+    0.85
+   ],
+   "uv": "Bars and flats unwrap as straight strips along their length, 1.8 pixels per mm",
+   "photos": [
+    "g8-door-lockbox",
+    "g8-door-bars",
+    "g8-door-white"
+   ],
+   "wear": [
+    {
+     "what": "paint gone down to brown rust",
+     "where": "at every weld, on edges, where hands hold the bars and near the floor",
+     "how": "patches of 4 to 34 mm with a raised paint edge"
+    },
+    {
+     "what": "fine cracks",
+     "where": "round the bare patches",
+     "how": "net of cracks 7 mm apart, dark lines"
+    },
+    {
+     "what": "yellow and brown bleeding",
+     "where": "next to bare patches",
+     "how": "soft rim 3 mm wide"
+    }
+   ]
+  },
+  {
+   "name": "Rusty lock steel",
+   "scan": [
+    "PaintedMetal014",
+    "PaintedMetal009",
+    "Scratches003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    112,
+    72,
+    48
+   ],
+   "roughness": [
+    0.5,
+    0.9
+   ],
+   "uv": "Front, back and sides flat, 2.3 pixels per mm on the cover",
+   "photos": [
+    "g8-door-lockbox",
+    "g8-door-bars"
+   ],
+   "wear": [
+    {
+     "what": "last paint curling in cracked flakes",
+     "where": "upper half of the cover and box sides",
+     "how": "large patches with cracks 13 mm apart"
+    },
+    {
+     "what": "steel rubbed smooth",
+     "where": "round the keyhole",
+     "how": "soft ring 60 wide, darker and smoother"
+    },
+    {
+     "what": "key scratches",
+     "where": "below the keyhole",
+     "how": "22 thin bright strokes"
+    },
+    {
+     "what": "rust runs",
+     "where": "below the bolts",
+     "how": "dark streaks 40 long"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "back": [
+   "lock-box"
+  ],
+  "underside": [
+   "frame"
+  ],
+  "materials and aging": [
+   "White paint over rust",
+   "Rusty lock steel"
+  ],
+  "labels and print": {
+   "absent": "not found on this barred door"
+  },
+  "seams and panel gaps": [
+   "lock-cover"
+  ],
+  "vents and grilles": {
+   "absent": "not found on this barred door"
+  },
+  "hinges and latches": [
+   "lock-box"
+  ],
+  "feet and casters": {
+   "absent": "not found on this barred door"
+  },
+  "cables and strain relief": {
+   "absent": "not found on this barred door"
+  },
+  "welds": [
+   "long-bars",
+   "crossbars"
+  ],
+  "screens and lights": {
+   "absent": "not found on this barred door"
+  }
+ },
+ "lods": [
+  {
+   "triangles": 5296,
+   "keeps": "round bars with weld collars, rounded frame edges, lock box with cover, collar, bolts and open keyhole"
+  },
+  {
+   "triangles": 2162,
+   "keeps": "the same pieces with fewer sides"
+  },
+  {
+   "triangles": 316,
+   "keeps": "frame, crossbars, six-sided bars, lock box, cover, collar and bolts"
+  },
+  {
+   "triangles": 192,
+   "keeps": "frame, crossbars, four-sided bars, lock box and cover"
+  }
+ ],
+ "steps": [
+  "Set the scene to millimeters, load the original mesh in clay beside the build and lock the origin at the floor under the middle of the leaf",
+  "Lay the frame: two uprights 62 x 31 x 2280 and top and bottom bars between them, 1.5 edge radius, then add 6 mm fillet welds inside the corners",
+  "Place the four crossbars at 333, 1025, 1225 and 1730 and model the ring of paint at each bar hole as an 8-sided torus slice 2 high",
+  "Add the round bars at the six centers, cut three of them at the food slot and one at the lock box, bow each by its own 0 to 1.5 mm",
+  "Build the lock box from 5 mm plates with the 0.8 seam, add cylinder with a 12 deep keyway, four washered hex bolts, two empty holes and the rear plate with six slotted screws",
+  "Cut the bolt slot in the outer upright and place the bolt end 14 proud",
+  "Unwrap every bar as a straight strip with the seam behind, pack paint, bare steel and lock parts in one 2048 sheet",
+  "Bake edge, cavity and height masks and paint the wear list in the order rust, chips, hand polish, scratches, grime",
+  "Make the lower detail levels from the same outline, compare silhouettes at 5 and 20 meters and reuse the finished door for Slide_door"
+ ],
+ "proof": [
+  "Front view beside original nx and the photographed jail door: bar spacing, open slot, lock box place",
+  "Rear three-quarter: blank plate with six slotted screws and crossbars flush behind it",
+  "Close-up of the lock plate beside g8-door-jail-door-lockbox: bolts, empty holes, keyway with depth, rust at the seam",
+  "Close-up of a crossbar with bar holes, paint rings and scratched tally marks",
+  "Low view of the bottom edge and floor gap with grime",
+  "Door in its place in the cell front with the header bar and next panel, showing the 2 and 5 mm gaps",
+  "All four detail levels side by side in clay"
+ ],
+ "reuse": [
+  "bar, crossbar and paint materials shared with cell-bars",
+  "tally mark scratches shared with cell-bars",
+  "finished door reused unchanged as riot-sliding-door"
+ ],
+ "decisions": [
+  {
+   "question": "Rust-brown bars as in the group plan or white ones?",
+   "chosen": "White paint over rust",
+   "why": "The texture of the original is light grey on all bars and rusty only on the lock box, just like the photographed door."
+  },
+  {
+   "question": "Padlock and chain as on the photo?",
+   "chosen": "No, only the lock box",
+   "why": "The original has none and a chain would hang in the way when the door slides."
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "open": [],
+ "current": {
+  "faults": [
+   "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
+  ],
+  "keep": "outline, proportions and colors of the original"
+ },
+ "photo_sources": {},
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "bars",
+   "original": "Round bars are square sticks that hover in the crossbars.",
+   "real": "Bars are round and welded where they pass.",
+   "photos": [
+    "g8-door-lockbox",
+    "g8-door-bars"
+   ],
+   "build": "Twelve sides and a flared weld ring at every crossing."
+  },
+  {
+   "feature": "lock box",
+   "original": "Plain box with a painted keyhole.",
+   "real": "A cover plate with bolts and a real keyhole sits on the box.",
+   "photos": [
+    "g8-door-lockbox",
+    "g8-door-bars"
+   ],
+   "build": "Cover, collar, eight bolts and a keyhole through the box."
+  },
+  {
+   "feature": "white picture",
+   "original": "One even white picture on all bars.",
+   "real": "Old paint breaks off in flakes and shows brown rust.",
+   "photos": [
+    "g8-door-lockbox",
+    "g8-door-bars"
+   ],
+   "build": "Own chips for every kind of bar, rust from the welds, cracks round the flakes."
+  }
+ ],
+ "earlier": {
+  "none": "No earlier remake of this door exists in the group list."
+ },
+ "shared": {
+  "places": [
+   "prison cells, 38 copies"
+  ]
+ }
+}
