@@ -1,0 +1,973 @@
+{
+ "object": "Round grey power transformer with two bushings, pole hung and wall hung",
+ "slug": "pole-transformer",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   600,
+   600,
+   1473
+  ],
+  "features": [
+   "Plain upright cylinder with a flat top, blue-grey streaked metal",
+   "Two porcelain bushings on the lid, each with two wide sheds and a pin",
+   "No bracket on the mesh itself: three hang on the pole brackets, three hang against building walls"
+  ],
+  "places": [
+   "Three on version B power poles in sr2_chunk140 (2303 on pole 2304, 2312 on 2309, 2315 on 2313) and three on building walls (2306, 2308, 2317); power lines end at the bushings"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the game still shows its 2008 model with painted-on detail"
+  ],
+  "keep": [
+   "tank size and bushing places, because the power lines end on them",
+   "blue-grey streaked metal"
+  ]
+ },
+ "counterpart": {
+  "variant": "Conventional 50 kVA class single phase pole transformer with two cover bushings, 7200 V, welded steel tank with hanger brackets, light grey paint, about 1970",
+  "why": "Photographed units have the same upright round can, a lid with a band and porcelain bushings on top, terminals on the side and hanger brackets behind; two lid bushings match the original pair.",
+  "sources": [
+   "https://www.maddox.com/products-and-services/polemount",
+   "GE Vernova pole transformer brochure (parts and hanger brackets)",
+   "ERMCO single phase pole transformer sheet",
+   "https://commons.wikimedia.org/wiki/Category:Pole-mounted_transformers",
+   "https://patents.google.com/patent/US3462645/en"
+  ],
+  "period": {
+   "introduced": "by 1969",
+   "source": "https://patents.google.com/patent/US3462645/en (US patent 3462645, Electrical transformer suitable for pole or vault mounting, granted 1969-08-19); https://patents.google.com/patent/US2910261/en (US patent 2910261, Transformer mounting bracket, granted 1959-10-27)",
+   "note": "Round pole tank with lid bushings in a patent of 1969 and its hanger bracket in 1959. The shop photos show newer units with the same tank form."
+  }
+ },
+ "brand": {
+  "lookup": [
+   "library.py brand transformer",
+   "library.py brand power box"
+  ],
+  "result": "transformer: nothing listed; power box: Fallman Electrics, the electrical brand of the game",
+  "chosen": "Fallman Electrics",
+  "file": "fallman-electrics.png",
+  "texture": "a01_electronics_tm",
+  "shown": "name in plain letters 10 high on the data plate; the picture logo is not needed at this size"
+ },
+ "dimensions": [
+  {
+   "what": "tank across",
+   "mm": 600,
+   "from": "original mesh 2303"
+  },
+  {
+   "what": "tank height",
+   "mm": 1200,
+   "from": "original mesh, up -736 to 464"
+  },
+  {
+   "what": "whole height",
+   "mm": 1473,
+   "from": "original mesh"
+  },
+  {
+   "what": "bushing places from the axis",
+   "mm": [
+    [
+     -120,
+     33
+    ],
+    [
+     181,
+     -16
+    ]
+   ],
+   "from": "original mesh, pin centers"
+  },
+  {
+   "what": "bushing sheds",
+   "mm": [
+    247,
+    214,
+    134
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "shed heights above the lid",
+   "mm": [
+    36,
+    131
+   ],
+   "from": "original mesh, 500 and 595 against 464"
+  },
+  {
+   "what": "pin height above the lid",
+   "mm": 272,
+   "from": "original mesh, 736 against 464"
+  },
+  {
+   "what": "distance axis to pole bracket",
+   "mm": 230,
+   "from": "measured in the placement against poles 2304, 2309, 2313"
+  },
+  {
+   "what": "distance axis to wall",
+   "mm": [
+    280,
+    300
+   ],
+   "from": "measured in the placement for 2306, 2308 and 2317"
+  },
+  {
+   "what": "tank across, wall version",
+   "mm": 560,
+   "from": "chosen so that it clears the wall, see decisions"
+  },
+  {
+   "what": "hanger spacing",
+   "mm": 286,
+   "from": "11-1/4 in between the bracket pair on such tanks; estimate from product drawings"
+  },
+  {
+   "what": "lid",
+   "mm": [
+    626,
+    40
+   ],
+   "from": "estimate from photos, band stands out 13"
+  }
+ ],
+ "views": {
+  "front": [
+   "g16-tr-whole",
+   "g16-tr-pallet",
+   "g16-tr-spades"
+  ],
+  "back": [
+   "g16-tr-back",
+   "g16-tr-hanger",
+   "g16-tr-pat69"
+  ],
+  "side": [
+   "g16-tr-pallet",
+   "g16-tr-old"
+  ],
+  "top": [
+   "g16-tr-pat69-top",
+   "g16-tr-lids",
+   "g16-tr-hvbush"
+  ],
+  "underside": {
+   "none": "No found photo shows the tank bottom; units stand on pallets, on a trailer or hang high.",
+   "tried": [
+    "Commons category: Pole-mounted transformers",
+    "Commons category: Distribution transformers",
+    "Commons search: pole transformer closeup",
+    "web search: pole mounted single phase distribution transformer parts bushing hanger bracket"
+   ],
+   "instead": "Flat disc set 25 up inside a plain skirt ring, weld line round it, one ground boss of 30 and rust at the rim; dusty and dark."
+  }
+ },
+ "parts": [
+  {
+   "id": "tank",
+   "shape": "Rolled steel can 3 thick with one upright weld at the back, a slight press bead at the upper oil line and a skirt of 25 below the floor.",
+   "size_mm": [
+    600,
+    600,
+    1200
+   ],
+   "joins": "carries lid, terminals and both hangers",
+   "photos": [
+    "g16-tr-whole",
+    "g16-tr-pallet",
+    "g16-tr-old",
+    "g16-tr-back"
+   ],
+   "material": "Grey tank enamel",
+   "details": [
+    "weld line",
+    "two shallow dents",
+    "bead at 940 height",
+    "rust at the skirt"
+   ]
+  },
+  {
+   "id": "lid",
+   "shape": "Domed lid rising 18 to the middle with a turned down border of 22.",
+   "size_mm": [
+    626,
+    626,
+    40
+   ],
+   "joins": "lies on a rubber ring and is pressed by the band",
+   "photos": [
+    "g16-tr-lids",
+    "g16-tr-hanger",
+    "g16-tr-hvbush"
+   ],
+   "material": "Grey tank enamel",
+   "details": [
+    "bird dirt",
+    "paint worn at the crown",
+    "water ring at the border"
+   ]
+  },
+  {
+   "id": "lid-band",
+   "shape": "Open ring of V section with both ends bent out to ears and one long bolt.",
+   "size_mm": [
+    640,
+    640,
+    34
+   ],
+   "joins": "clamps lid border and tank rim",
+   "photos": [
+    "g16-tr-hanger",
+    "g16-tr-lids"
+   ],
+   "material": "Bare hardware zinc",
+   "details": [
+    "ears 40 long on the street side",
+    "rust line",
+    "rubber ring squeezed out at one place"
+   ]
+  },
+  {
+   "id": "bushings",
+   "shape": "Grey porcelain insulator: foot of 110, two wide drooping sheds at 36 and 131 above the lid and three small ribs between, brass stud with clamp on top.",
+   "size_mm": [
+    247,
+    214,
+    272
+   ],
+   "joins": "clamped to the lid by a ring with three bolts at the original places",
+   "photos": [
+    "g16-tr-hvbush",
+    "g16-tr-lids",
+    "g16-tr-old",
+    "g16-tr-whole"
+   ],
+   "material": "Light bushing glaze",
+   "details": [
+    "one shed with a missing piece",
+    "drip marks",
+    "brass cap green"
+   ],
+   "count": 2
+  },
+  {
+   "id": "top-clamps",
+   "shape": "Eye clamp with a square bolt that takes the line wire, tip at 272 above the lid.",
+   "size_mm": [
+    47,
+    54,
+    60
+   ],
+   "joins": "screwed on each bushing stud; the power line ends in it",
+   "photos": [
+    "g16-tr-hvbush",
+    "g16-tr-lids"
+   ],
+   "material": "Bare hardware zinc",
+   "details": [
+    "bolt rust",
+    "one wire strand loose",
+    "squirrel guard remains"
+   ],
+   "count": 2
+  },
+  {
+   "id": "side-terminals",
+   "shape": "Three short porcelain bushings in a row with flat copper spades and two holes each.",
+   "size_mm": [
+    70,
+    95,
+    70
+   ],
+   "joins": "through the tank wall 180 below the lid, 125 apart",
+   "photos": [
+    "g16-tr-lvbush",
+    "g16-tr-spades",
+    "g16-tr-whole"
+   ],
+   "material": "Light bushing glaze",
+   "details": [
+    "X marks painted above",
+    "spades brown",
+    "green stain"
+   ],
+   "count": 3
+  },
+  {
+   "id": "relief-valve",
+   "shape": "Small turned brass valve with a six sided base of 22 and a loose wire pull ring of 26 on its end.",
+   "size_mm": [
+    34,
+    46,
+    34
+   ],
+   "joins": "screwed in the tank wall 120 below the lid",
+   "photos": [
+    "g16-tr-hanger"
+   ],
+   "material": "Bare hardware zinc",
+   "details": [
+    "paint on half of it",
+    "ring hangs down"
+   ]
+  },
+  {
+   "id": "pole-hangers",
+   "shape": "Folded steel hook plate 8 thick with a slot for a 5/8 in bolt and two weld seams.",
+   "size_mm": [
+    120,
+    70,
+    90
+   ],
+   "joins": "two on the back, 286 apart, hook over the slots of the pole bracket of utility-pole",
+   "photos": [
+    "g16-tr-hanger",
+    "g16-tr-back",
+    "g16-tr-pat69"
+   ],
+   "material": "Grey tank enamel",
+   "details": [
+    "paint cracked at the weld",
+    "polished slot"
+   ],
+   "count": 2
+  },
+  {
+   "id": "wall-frame",
+   "shape": "Wall version only: two upright channels 50 wide and 60 deep, 380 apart, standing left and right behind the round belly where there is room, with flat feet against the wall.",
+   "size_mm": [
+    430,
+    70,
+    900
+   ],
+   "joins": "eight anchor bolts to the wall; two tank lugs of the hanger kind at 190 left and right of the middle bolt to them; no cross bar, because the tank back nearly touches the wall",
+   "photos": [
+    "g16-tr-back",
+    "g16-tr-hanger",
+    "g11-pu-gimtrac"
+   ],
+   "material": "Rusty wall steel",
+   "details": [
+    "rust runs on the wall",
+    "one foot shimmed",
+    "cement rests"
+   ],
+   "count": 1
+  },
+  {
+   "id": "ground-pad",
+   "shape": "Square steel boss with a bolt and a copper lug whose wire runs down to the pole or wall.",
+   "size_mm": [
+    50,
+    30,
+    40
+   ],
+   "joins": "welded to the tank 80 above the skirt",
+   "photos": [
+    "g16-tr-spades",
+    "g16-tr-lvbush"
+   ],
+   "material": "Bare hardware zinc",
+   "details": [
+    "green copper",
+    "wire clip"
+   ]
+  },
+  {
+   "id": "plates",
+   "shape": "Etched data plate, one kVA number and a warning sticker, all on the terminal side.",
+   "size_mm": [
+    130,
+    1,
+    100
+   ],
+   "joins": "data plate on two small brackets; the others flat on the paint",
+   "photos": [
+    "g16-tr-pallet",
+    "g16-tr-old"
+   ],
+   "material": "Transformer print metal",
+   "details": [
+    "plate bent at one corner",
+    "number half gone",
+    "no square code, no maker logo and no colored web address sticker"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "band-bolt",
+   "type": "hex bolt 3/8 by 4",
+   "head": "14.3 across flats",
+   "drive": "hex",
+   "finish": "zinc, rust",
+   "size_mm": [
+    14.3,
+    14.3,
+    110
+   ],
+   "count": 1,
+   "where": "ears of the lid band",
+   "photos": [
+    "g16-tr-hanger",
+    "g16-tr-lids"
+   ]
+  },
+  {
+   "id": "bushing-clamps",
+   "type": "hex bolt 5/16 by 1",
+   "head": "12.7 across flats",
+   "drive": "hex",
+   "finish": "zinc",
+   "size_mm": [
+    12.7,
+    12.7,
+    26
+   ],
+   "count": 6,
+   "where": "three round each lid bushing",
+   "photos": [
+    "g16-tr-hvbush",
+    "g16-tr-lids"
+   ]
+  },
+  {
+   "id": "spade-bolts",
+   "type": "hex bolt 1/2-13 by 2 with nut",
+   "head": "19 across flats",
+   "drive": "hex",
+   "finish": "bronze color, dull",
+   "size_mm": [
+    19,
+    19,
+    55
+   ],
+   "count": 6,
+   "where": "two on each side terminal",
+   "photos": [
+    "g16-tr-spades",
+    "g16-tr-lvbush"
+   ]
+  },
+  {
+   "id": "hanger-bolts",
+   "type": "square head bolt 5/8 by 2 with nut",
+   "head": "24 across",
+   "drive": "square",
+   "finish": "rusty zinc",
+   "size_mm": [
+    24,
+    24,
+    60
+   ],
+   "count": 2,
+   "where": "hangers to bracket or wall frame",
+   "photos": [
+    "g16-tr-hanger"
+   ]
+  },
+  {
+   "id": "wall-anchors",
+   "type": "masonry anchor bolt 1/2 by 4",
+   "head": "19 across flats",
+   "drive": "hex",
+   "finish": "zinc, rust run",
+   "size_mm": [
+    19,
+    19,
+    100
+   ],
+   "count": 8,
+   "where": "wall frame feet, wall version only",
+   "photos": [
+    "g11-pu-gimtrac"
+   ]
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "kva",
+   "text": "50",
+   "source": "photos g16-tr-pallet and g16-tr-old show the size as a large number; 50 chosen for the tank size",
+   "size_mm": [
+    110,
+    150
+   ],
+   "place": "street side, middle of the tank",
+   "sits": "flat black paint"
+  },
+  {
+   "id": "maker",
+   "text": "Fallman Electrics",
+   "source": "library.py brand power box: Fallman Electrics; set in plain letters on the data plate",
+   "size_mm": [
+    90,
+    10
+   ],
+   "place": "head line of the data plate",
+   "sits": "etched print"
+  },
+  {
+   "id": "warning",
+   "text": "CAUTION - HIGH VOLTAGE",
+   "source": "red caution sticker position seen in photo g16-tr-spades; plain words, no picture sign",
+   "size_mm": [
+    120,
+    70
+   ],
+   "place": "below the side terminals",
+   "sits": "flat sticker"
+  },
+  {
+   "id": "terminal-names",
+   "text": "X1  X2  X3",
+   "source": "photo g16-tr-spades shows X1 and X3; X2 is the middle terminal",
+   "size_mm": [
+    30,
+    20
+   ],
+   "place": "above each side terminal",
+   "sits": "flat paint"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Grey tank enamel",
+   "scan": [
+    "PaintedMetal004",
+    "Metal046B",
+    "SurfaceImperfections010",
+    "Rust005"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.4,
+    0.44,
+    0.46
+   ],
+   "roughness": [
+    0.35,
+    0.65
+   ],
+   "wear": [
+    {
+     "what": "oil streaks",
+     "where": "below terminals and lid",
+     "how": "dark glossy runs"
+    },
+    {
+     "what": "rust",
+     "where": "skirt and weld",
+     "how": "bubbles with brown runs"
+    },
+    {
+     "what": "chalking",
+     "where": "sun side",
+     "how": "paler"
+    },
+    {
+     "what": "bird dirt",
+     "where": "lid",
+     "how": "white drops"
+    }
+   ],
+   "uv": "can unrolled to 1885 by 1200 at 1 px per mm, lid planar; six copies use three turns of the mask"
+  },
+  {
+   "name": "Light bushing glaze",
+   "scan": [
+    "Porcelain001",
+    "Porcelain003"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.57,
+    0.58,
+    0.56
+   ],
+   "roughness": [
+    0.06,
+    0.28
+   ],
+   "wear": [
+    {
+     "what": "broken piece",
+     "where": "one shed",
+     "how": "raw white"
+    },
+    {
+     "what": "soot",
+     "where": "under sheds",
+     "how": "dark ring"
+    },
+    {
+     "what": "drips",
+     "where": "foot",
+     "how": "brown"
+    }
+   ],
+   "uv": "turned strip at 2 px per mm"
+  },
+  {
+   "name": "Bare hardware zinc",
+   "scan": [
+    "Metal053C",
+    "Metal049B",
+    "Rust006"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.45,
+    0.44,
+    0.4
+   ],
+   "roughness": [
+    0.45,
+    0.78
+   ],
+   "wear": [
+    {
+     "what": "rust",
+     "where": "bolt edges",
+     "how": "orange"
+    },
+    {
+     "what": "green stain",
+     "where": "copper parts",
+     "how": "blue-green"
+    },
+    {
+     "what": "paint",
+     "where": "valve and band",
+     "how": "grey overspray"
+    }
+   ],
+   "uv": "box projection at 2 px per mm"
+  },
+  {
+   "name": "Rusty wall steel",
+   "scan": [
+    "Rust004",
+    "PaintedMetal003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    0.29,
+    0.2,
+    0.14
+   ],
+   "roughness": [
+    0.6,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "scale",
+     "where": "feet",
+     "how": "flakes"
+    },
+    {
+     "what": "old paint",
+     "where": "channels",
+     "how": "black rests"
+    },
+    {
+     "what": "rust runs",
+     "where": "wall below",
+     "how": "brown stain"
+    }
+   ],
+   "uv": "strips at 1 px per mm"
+  },
+  {
+   "name": "Transformer print metal",
+   "scan": [
+    "Metal049A",
+    "SurfaceImperfections013"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.55,
+    0.55,
+    0.52
+   ],
+   "roughness": [
+    0.3,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "scratches",
+     "where": "plate",
+     "how": "fine"
+    },
+    {
+     "what": "fading",
+     "where": "warning red",
+     "how": "pink"
+    },
+    {
+     "what": "corrosion",
+     "where": "plate corners",
+     "how": "white dots"
+    }
+   ],
+   "uv": "planar at 4 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Grey tank enamel",
+   "Light bushing glaze"
+  ],
+  "labels and print": [
+   "plates"
+  ],
+  "seams and panel gaps": [
+   "lid-band",
+   "lid"
+  ],
+  "vents and grilles": [
+   "relief-valve"
+  ],
+  "hinges and latches": {
+   "absent": "lid is clamped, not hinged"
+  },
+  "feet and casters": [
+   "wall-frame",
+   "pole-hangers"
+  ],
+  "cables and strain relief": [
+   "top-clamps",
+   "side-terminals",
+   "ground-pad"
+  ],
+  "welds": [
+   "tank",
+   "pole-hangers"
+  ],
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "pole-hangers",
+   "wall-frame",
+   "tank"
+  ],
+  "underside": [
+   "tank"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 7976,
+   "keeps": "pole version 6500, wall version 6900: 40 sided can, round sheds, clamps, terminals, valve and bolts"
+  },
+  {
+   "triangles": 3404,
+   "keeps": "24 sides, small bolts in the shading, terminals simple"
+  },
+  {
+   "triangles": 1350,
+   "keeps": "14 sides, sheds as two cones each, frame as bars"
+  },
+  {
+   "triangles": 496,
+   "keeps": "8 sides, two cones"
+  }
+ ],
+ "steps": [
+  "Set 2303 and pole 2304 as guides and mark both bushing pins as fixed points.",
+  "Turn tank, lid and band; add the upright weld toward the pole or wall.",
+  "Turn the bushings at their unequal original places and end each clamp at 272 above the lid.",
+  "Add side terminals, valve, ground boss and plates on the street side.",
+  "Weld the hanger pair and hook it into the bracket slots; for the wall copies narrow the tank to 560, move the lugs to the sides, build the frame and test it at 2306, 2308 and 2317.",
+  "Lead three service wires from the side terminals in short loops to the riser guard, or to a wall sleeve.",
+  "Export the pole version with the 600 tank and the wall version with the 560 tank as two models.",
+  "Paint oil streaks, skirt rust and bird dirt; set prints last.",
+  "Reduce to four levels and compare the top outline with both sheds against the sky."
+ ],
+ "proof": [
+  "Pole version on version B pole beside the original",
+  "Wall version on one of the three walls",
+  "Lid with both bushings and clamps",
+  "Side terminals with plate and sticker",
+  "Back with hangers hooked in the bracket",
+  "From the road below"
+ ],
+ "reuse": [
+  "bracket slots of utility-pole version B"
+ ],
+ "decisions": [
+  {
+   "question": "Two lid bushings or one?",
+   "chosen": "Two, at the original places",
+   "why": "The power lines end on both pins."
+  },
+  {
+   "question": "How do the wall copies hold?",
+   "chosen": "Two channels beside the belly, tank 560 across instead of 600",
+   "why": "The measured distance from axis to wall is 280 to 300, so a 600 tank would touch or cut the wall. With 560 and channels 190 to each side there are 74 to 94 of room for the steel, and both bushings stay on their old points."
+  },
+  {
+   "question": "Which color?",
+   "chosen": "Blue-grey as the original texture",
+   "why": "Real tanks are light grey or sky grey, both near the original tone."
+  },
+  {
+   "question": "What size is it?",
+   "chosen": "50 kVA painted number",
+   "why": "A can of 600 by 1200 fits the 37.5 to 75 class; this is an estimate for the label only."
+  },
+  {
+   "question": "Which stickers go on the tank?",
+   "chosen": "only an etched data plate, a painted size number and one plain old warning sticker",
+   "why": "The shop photos show new units with square codes and a dealer logo. These did not exist on a tank of about 1970."
+  }
+ ],
+ "placements": [
+  {
+   "piece": "PI140_3Transformer",
+   "area": "sr2_chunk140",
+   "object": 2303,
+   "at_m": [
+    1524.9,
+    13.44,
+    -1026.13
+   ],
+   "yaw_deg": -8.3
+  },
+  {
+   "piece": "PI140_3Transformer",
+   "area": "sr2_chunk140",
+   "object": 2306,
+   "at_m": [
+    1504.81,
+    13.32,
+    -1039.6
+   ],
+   "yaw_deg": 102.0
+  },
+  {
+   "piece": "PI140_3Transformer",
+   "area": "sr2_chunk140",
+   "object": 2308,
+   "at_m": [
+    1515.64,
+    15.83,
+    -1007.04
+   ],
+   "yaw_deg": -25.8
+  },
+  {
+   "piece": "PI140_3Transformer",
+   "area": "sr2_chunk140",
+   "object": 2312,
+   "at_m": [
+    1510.4,
+    13.29,
+    -1003.49
+   ],
+   "yaw_deg": 8.7
+  },
+  {
+   "piece": "PI140_3Transformer",
+   "area": "sr2_chunk140",
+   "object": 2315,
+   "at_m": [
+    1486.61,
+    13.42,
+    -979.21
+   ],
+   "yaw_deg": -3.8
+  },
+  {
+   "piece": "PI140_3Transformer",
+   "area": "sr2_chunk140",
+   "object": 2317,
+   "at_m": [
+    1503.51,
+    11.36,
+    -964.63
+   ],
+   "yaw_deg": 152.6
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g16-tr-whole": {
+   "object": "pole transformer",
+   "source": "https://maddox.com/products-and-services/polemount",
+   "license": "unstated, reference use only"
+  },
+  "g16-tr-pallet": {
+   "object": "pole transformer",
+   "source": "https://maddox.com/products-and-services/polemount",
+   "license": "unstated, reference use only"
+  },
+  "g16-tr-spades": {
+   "object": "pole transformer",
+   "source": "https://maddox.com/products-and-services/polemount",
+   "license": "unstated, reference use only"
+  },
+  "g16-tr-back": {
+   "object": "pole transformer",
+   "source": "https://maddox.com/products-and-services/polemount",
+   "license": "unstated, reference use only"
+  },
+  "g16-tr-hanger": {
+   "object": "pole transformer",
+   "source": "https://maddox.com/products-and-services/polemount",
+   "license": "unstated, reference use only"
+  },
+  "g16-tr-pat69": {
+   "object": "pole transformer",
+   "source": "https://patents.google.com/patent/US3462645/en",
+   "license": "unstated, reference use only"
+  },
+  "g16-tr-old": {
+   "object": "pole transformer",
+   "source": "https://commons.wikimedia.org/wiki/File:Electrics,_Kileen_-_geograph.org.uk_-_295806.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g16-tr-pat69-top": {
+   "object": "pole transformer",
+   "source": "https://patents.google.com/patent/US3462645/en",
+   "license": "unstated, reference use only"
+  },
+  "g16-tr-lids": {
+   "object": "pole transformer",
+   "source": "https://maddox.com/products-and-services/polemount",
+   "license": "unstated, reference use only"
+  },
+  "g16-tr-hvbush": {
+   "object": "pole transformer",
+   "source": "https://maddox.com/products-and-services/polemount",
+   "license": "unstated, reference use only"
+  },
+  "g16-tr-lvbush": {
+   "object": "pole transformer",
+   "source": "https://maddox.com/products-and-services/polemount",
+   "license": "unstated, reference use only"
+  },
+  "g11-pu-gimtrac": {
+   "object": "pull up bar",
+   "source": "https://www.gimtrac.co.za/product/wall-mounted-multi-pull-up-bar/",
+   "license": "unstated, reference use only"
+  }
+ },
+ "remake": "16-fences-gates-and-street/pole-transformer"
+}
