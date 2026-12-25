@@ -1,4 +1,4 @@
-"""Security light: old white enamel with orange peel, bare screws with rust rings, pry marks, dust and smoke toward the ceiling; yellowed prism lens lit by two tubes, brown at its rim and ends, with flies inside. See guide/paint.md."""
+"""Security light: old white enamel with orange peel, bare screws with rust rings, pry marks, dust and smoke toward the ceiling; yellowed prism lens, switched off (the game brings its own light), with two dark tubes behind it, brown at its rim and ends, with flies inside. See guide/paint.md."""
 from painter import *
 ga=lambda a,b:np.exp(-(a/b)**2)
 def full(p,c):return np.broadcast_to(np.array(c,'f'),(*p.shape,3)).copy()
@@ -88,7 +88,7 @@ def lens(p,w):
  bl=lambda b,s_:ga(y-b,s_);tb=bl(58,27)+bl(-58,27);wide=bl(58,70)+bl(-58,70);en_=step(np.abs(x),905,850);L=.40+.22*np.clip(wide,0,1.4)+.46*tb;L=.30*(1-en_)+L*en_
  for b in(-58,58):
   for q in(-1,1):L=L-.30*ga(q*x-868,26)*ga(y-b,24) # darkened tube ends
- L=np.clip(L,.14,1.12);tint=np.array([246,238,204],'f');c=full(p,(216,208,176))*(1-.03*pyr*fade+.05*rib*fade)[...,None];r=.30+.03*G4;m=np.zeros(p.shape,'f');h=.5+.10*pyr*fade;s=folds(p,(.55*pyr-.0*rib)*fade)
+ L=np.clip(L,.14,1.12);tint=np.array([246,238,204],'f');c=full(p,(206,200,176))*((1-.03*pyr*fade+.05*rib*fade)*(.80+.16*tb*en_))[...,None];r=.30+.03*G4;m=np.zeros(p.shape,'f');h=.5+.10*pyr*fade;s=folds(p,(.55*pyr-.0*rib)*fade)
  spark=1+fade*(.16*(pyr-.33)-.16*rib);g=tint*(L*spark)[...,None]
  if w:
   q=soil(p);a=np.minimum(959-np.abs(x),178-np.abs(y));dx=959-np.abs(x);rim=step(a+9*G2+6*G3+14*G1,52,2);ends=step(dx+42*G1+26*G2+9*G3,190,20);yel=.45+.35*step(G0+.6*G1,-.8,1.2)
@@ -105,10 +105,5 @@ def lens(p,w):
   kk=step(np.abs((x+794)*.86-(y+96)*.5),.9,.3)*step(np.abs(x+794),25,23);c=mix(c,.6*kk,(232,228,212));g=g*(1-.25*kk)[...,None]
   d=np.hypot(x+215,y+112);bu=step(d+.6*G4,4.2,3.);ha=ga(np.maximum(d-3.5,0),4.5);c=mix(c,.65*ha,(92,54,24));c=mix(c,bu,(22,17,13));g=g*(1-.72*ha)[...,None]*(1-.95*bu)[...,None];s=s+folds(p,-1.0*bu+.5*ga(d-4.6,1.1))
   du=.35*step(G1+.5*G2,.2,1.8);c=mix(c,.3*du,(150,140,116));r=r+.25*du;g=g*(1-.10*du)[...,None];p.ao=np.maximum(p.ao,.7)
- return c,sat(np.clip(r,.2,.9)),m,sat(h),s,None,np.clip(g,0,255)
-_w=[enamel,back,gasket,screw]
-def _g(f):
- def k(p,w):q=f(p,w);return (*q[:5],None,np.zeros((*p.shape,3),'f'))
- return k
-enamel,back,gasket,screw=[_g(f) for f in _w]
+ return c,sat(np.clip(r,.2,.9)),m,sat(h),s
 if __name__=='__main__':run(globals())
