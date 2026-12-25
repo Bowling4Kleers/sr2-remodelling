@@ -1,0 +1,774 @@
+{
+ "object": "Lagged boiler feed water tank on a braced steel stand with gooseneck fill pipe (HugeC05, HugeC06, LargeC01)",
+ "slug": "boiler-water-tank",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   2434,
+   8660,
+   2434
+  ],
+  "features": [
+   "Upright round tank with dark flat lid that stands out over the wall",
+   "upper plate band with brown yellow run stains",
+   "two bands of upright ribbed sheet with a plain brown band between",
+   "square stand of four posts with two rows of X bracing and a diamond plate deck",
+   "thin blue rusty pipe rises 9.3 metres beside it, bends over and ends in a flange above the lid"
+  ],
+  "places": [
+   "sr2_chunk140 object 531 from 1627.6, 35.4, -1085.9 on stand 532 from height 31.9; fill pipe 541 from 1628.6, 31.9, -1084.9"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet; the original is a low triangle 2008 mesh with painted-on detail"
+  ],
+  "keep": "outline, proportions, colours and position of the original"
+ },
+ "counterpart": {
+  "variant": "Insulated steel feed water tank with ribbed sheet jacket held by plain steel bands, American boiler house type of the 1940s",
+  "why": "A boiler house annex stands beside it, and the pipe ends right over the lid. Upright ribbed sheets held by flat bands are the weather jacket of an insulated tank; the silo photos give rolled plate seams, legs, hatch and rust.",
+  "sources": [
+   "https://patents.google.com/patent/US2684171",
+   "https://www.sigmaequipment.com/equipment/used/silo-1700-cf-w-legs-14814",
+   "https://commons.wikimedia.org/wiki/File:Dortmund_-_Zeche_Zollern24_-_Schrottplatz_28_ies.jpg"
+  ],
+  "period": {
+   "introduced": "before 1949",
+   "source": "https://patents.google.com/patent/US2684171 Tank insulation, filed 1948 and issued 1954 (read as a search result: overlapping sheathing sheets over tank insulation, held in vertical sections)",
+   "note": "sure for the way of building; no photo of a tank with exactly this order of bands was found"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "tank",
+   "mm": [
+    2434,
+    5092,
+    2434
+   ],
+   "from": "measured on object 531"
+  },
+  {
+   "what": "stand",
+   "mm": [
+    2569,
+    3572,
+    2586
+   ],
+   "from": "measured on object 532"
+  },
+  {
+   "what": "pipe",
+   "mm": [
+    540,
+    9262,
+    1921
+   ],
+   "from": "measured on object 541"
+  },
+  {
+   "what": "pipe end ring",
+   "mm": [
+    480,
+    168,
+    456
+   ],
+   "from": "measured on object 541"
+  },
+  {
+   "what": "lid edge height",
+   "mm": 430,
+   "from": "measured from the picture of object 531"
+  },
+  {
+   "what": "lid overhang",
+   "mm": 110,
+   "from": "measured from the picture of object 531"
+  },
+  {
+   "what": "stand post",
+   "mm": 200,
+   "from": "measured from the picture of object 532"
+  },
+  {
+   "what": "pipe outside",
+   "mm": 324,
+   "from": "12 inch pipe, picture gives about 310 to 330"
+  },
+  {
+   "what": "rib spacing",
+   "mm": 76,
+   "from": "common ribbed sheet, picture gives about 50 ribs in half a turn"
+  }
+ ],
+ "views": {
+  "front": [
+   "g19-si-side",
+   "g19-wt-rust"
+  ],
+  "back": [
+   "g18-cp-tank",
+   "g18-cp-tanktop"
+  ],
+  "side": [
+   "g19-si-side",
+   "g19-si-legs"
+  ],
+  "top": [
+   "g19-si-topc",
+   "g19-si-top"
+  ],
+  "underside": [
+   "g19-si-under",
+   "g19-wt-nyc2"
+  ]
+ },
+ "parts": [
+  {
+   "id": "lid",
+   "shape": "Flat plate lid with rolled edge 430 high, slightly sunk in the middle, water ring and patch plate",
+   "size_mm": "2434 round x 430",
+   "joins": "Bolted on an angle ring",
+   "photos": [
+    "g19-si-topc",
+    "g19-si-top"
+   ],
+   "material": "dark tank steel",
+   "details": [
+    "round hatch 500",
+    "short vent stub",
+    "patch with 12 bolts"
+   ]
+  },
+  {
+   "id": "plate-shell",
+   "shape": "Upper shell of rolled plates with one upright lap seam and a row of rivets",
+   "size_mm": "2210 round x 1360",
+   "joins": "Below the lid, runs down inside the jacket",
+   "photos": [
+    "g18-cp-tank",
+    "g19-si-side",
+    "g18-rv-torn"
+   ],
+   "material": "dark tank steel",
+   "details": [
+    "yellow brown runs from the lid",
+    "two weld patches"
+   ]
+  },
+  {
+   "id": "ribbed-jacket",
+   "shape": "Upright ribbed sheets in two bands, laps every 900, edge folded at top; one sheet bent open so grey fibre shows",
+   "size_mm": "2270 round, 620 and 1420 high",
+   "joins": "Held by the flat bands over 40 insulation",
+   "photos": [
+    "g17-sp-alcroof",
+    "g19-si-side"
+   ],
+   "material": "ribbed roof sheet",
+   "details": [
+    "bent sheet with dark gap",
+    "ribs crushed near the pipe"
+   ]
+  },
+  {
+   "id": "bands",
+   "shape": "One wide plain steel band between the ribs and three narrow tension straps with buckle bolts",
+   "size_mm": "780 and 50 high",
+   "joins": "Drawn round the jacket",
+   "photos": [
+    "g19-si-legs",
+    "g19-ch-hun"
+   ],
+   "material": "brown riveted steel",
+   "details": [
+    "bolted ears",
+    "rust line below",
+    "strap ends"
+   ]
+  },
+  {
+   "id": "stand-posts",
+   "shape": "Four square posts of joined channels with foot and head plates",
+   "size_mm": "200 x 200 x 3500",
+   "joins": "On concrete pads on the slope",
+   "photos": [
+    "g19-si-legs",
+    "g18-sb-base",
+    "g18-sb-foot"
+   ],
+   "material": "brown riveted steel",
+   "details": [
+    "foot plates 300",
+    "grout crumbs",
+    "anchor nuts"
+   ]
+  },
+  {
+   "id": "stand-braces",
+   "shape": "X bracing in two rows on each side from angle bars with centre bolt, plus level struts",
+   "size_mm": "2300 x 1500 per field",
+   "joins": "Bolted to post gussets",
+   "photos": [
+    "g18-sb-xplate",
+    "g19-si-legs",
+    "g18-sb-base"
+   ],
+   "material": "brown riveted steel",
+   "details": [
+    "one bar bent",
+    "gussets 180",
+    "bolt missing"
+   ]
+  },
+  {
+   "id": "deck",
+   "shape": "Diamond plate deck on two beams with edge angle, drain hole and tank foot ring",
+   "size_mm": "2569 x 2586 x 80",
+   "joins": "Bolted on the post heads",
+   "photos": [
+    "g10-gr-plate",
+    "g10-gr-rusty",
+    "g19-wt-nyc2"
+   ],
+   "material": "worn diamond plate",
+   "details": [
+    "rust ring below the tank",
+    "pooled dirt",
+    "beams seen from below"
+   ]
+  },
+  {
+   "id": "fill-pipe",
+   "shape": "Upright pipe with coupling rings, bend of five parts and short down end",
+   "size_mm": "324 round, 9262 high",
+   "joins": "Flanged at the wall foot, clamped to the stand",
+   "photos": [
+    "g18-cp-bends",
+    "g10-pp-elbow",
+    "g18-cp-force"
+   ],
+   "material": "blue grey pipe paint over steel",
+   "details": [
+    "clamp half way",
+    "drip line",
+    "flange with 12 bolts"
+   ]
+  },
+  {
+   "id": "end-flange",
+   "shape": "Loose ring flange over the lid hatch with a bent strainer basket",
+   "size_mm": "480 round x 168",
+   "joins": "Bolted on the pipe end",
+   "photos": [
+    "g18-cp-boltring",
+    "g18-cp-bigflange"
+   ],
+   "material": "blue grey pipe paint over steel",
+   "details": [
+    "missing bolt",
+    "lime crust",
+    "drip stain on the lid"
+   ]
+  },
+  {
+   "id": "outlet-valve",
+   "shape": "Bottom outlet below the deck with gate valve and hand wheel, pipe turns into the ground",
+   "size_mm": "168 pipe, wheel 300",
+   "joins": "Flanged to the tank bottom",
+   "photos": [
+    "g18-cp-valves",
+    "g19-si-under"
+   ],
+   "material": "blue grey pipe paint over steel",
+   "details": [
+    "wheel with five spokes",
+    "dripping gland",
+    "lime beard"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "shell-rivets",
+   "type": "round head rivet",
+   "head": "dome 24",
+   "drive": "hammered",
+   "finish": "rusted",
+   "size_mm": [
+    16,
+    30
+   ],
+   "count": 110,
+   "where": "upright lap and lid ring",
+   "photos": [
+    "g18-rv-torn",
+    "g19-riv-rows"
+   ]
+  },
+  {
+   "id": "flange-bolts",
+   "type": "hex bolt",
+   "head": "hex 30",
+   "drive": "wrench",
+   "finish": "rusted",
+   "size_mm": [
+    20,
+    90
+   ],
+   "count": 24,
+   "where": "pipe flanges",
+   "photos": [
+    "g18-cp-boltring"
+   ]
+  },
+  {
+   "id": "stand-bolts",
+   "type": "hex bolt",
+   "head": "hex 27",
+   "drive": "wrench",
+   "finish": "rusted",
+   "size_mm": [
+    18,
+    50
+   ],
+   "count": 72,
+   "where": "braces, gussets, deck",
+   "photos": [
+    "g18-sb-xplate",
+    "g18-cp-hexheads"
+   ]
+  },
+  {
+   "id": "strap-bolts",
+   "type": "hex bolt",
+   "head": "hex 19",
+   "drive": "wrench",
+   "finish": "rusted",
+   "size_mm": [
+    12,
+    120
+   ],
+   "count": 3,
+   "where": "tension straps",
+   "photos": [
+    "g19-ch-hun"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "hand wheel",
+   "travel": "fixed; four turns on the real part",
+   "gap_mm": 2
+  },
+  {
+   "part": "hatch",
+   "travel": "shut and rusted in place",
+   "gap_mm": 3
+  }
+ ],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "dark tank steel",
+   "scan": [
+    "rusty_metal_02",
+    "PaintedMetal014",
+    "rusty_painted_metal"
+   ],
+   "finish": "textured",
+   "rgb": [
+    92,
+    80,
+    68
+   ],
+   "roughness": [
+    0.55,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "yellow brown runs",
+     "where": "upper shell below the lid",
+     "how": "40 to 200 wide, 148,112,70, as the original stain picture"
+    },
+    {
+     "what": "black paint left",
+     "where": "lid edge",
+     "how": "52,50,50 in large islands"
+    },
+    {
+     "what": "scale",
+     "where": "lid top",
+     "how": "plates 10 to 60, .8 high"
+    }
+   ],
+   "uv": "Shell unwrapped as strips, 2048 at 512 px per metre with detail tile"
+  },
+  {
+   "name": "ribbed roof sheet",
+   "scan": [
+    "worn_corrugated_iron",
+    "CorrugatedSteel008A",
+    "rusty_corrugated_iron",
+    "Metal063"
+   ],
+   "finish": "textured",
+   "rgb": [
+    142,
+    142,
+    136
+   ],
+   "roughness": [
+    0.45,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "zinc gone dull grey",
+     "where": "whole sheet",
+     "how": "large soft crystal pattern 20 to 40 across at low contrast"
+    },
+    {
+     "what": "brown rust",
+     "where": "sheet ends, laps and round every nail",
+     "how": "bands 30 to 120 deep from the edge, 120,82,54"
+    },
+    {
+     "what": "dust and grit",
+     "where": "ledges and inside corners",
+     "how": "soft 118,108,94 at 30 percent, 10 to 40 deep"
+    }
+   ],
+   "uv": "Ribs run along v, one sheet = 0.9 metre of u, 1024 px per metre"
+  },
+  {
+   "name": "brown riveted steel",
+   "scan": [
+    "rusty_metal_02",
+    "Rust004",
+    "Metal049A",
+    "PaintedMetal014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    104,
+    80,
+    58
+   ],
+   "roughness": [
+    0.62,
+    0.92
+   ],
+   "wear": [
+    {
+     "what": "layered brown rust with leftover grey paint",
+     "where": "flat faces of the members",
+     "how": "paint islands 20 to 200 across at 20 percent, 128,122,112, edges lifted 0.5"
+    },
+    {
+     "what": "dark orange rust runs",
+     "where": "below each rivet row, bolt and gusset",
+     "how": "vertical streaks 8 to 25 wide, 120,66,34, fading over 300 to 900"
+    },
+    {
+     "what": "dust and grit",
+     "where": "ledges and inside corners",
+     "how": "soft 118,108,94 at 30 percent, 10 to 40 deep"
+    }
+   ],
+   "uv": "Stand and bands on the shared rust trim strip"
+  },
+  {
+   "name": "worn diamond plate",
+   "scan": [
+    "MetalWalkway014",
+    "Rust004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    96,
+    94,
+    90
+   ],
+   "roughness": [
+    0.45,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "rust ring",
+     "where": "below the tank edge",
+     "how": "112,74,48"
+    },
+    {
+     "what": "dirt",
+     "where": "corners",
+     "how": "78,70,58"
+    },
+    {
+     "what": "bright tops",
+     "where": "outer walkway",
+     "how": "160,158,152"
+    }
+   ],
+   "uv": "Pattern tile as in roof-steel-stair"
+  },
+  {
+   "name": "blue grey pipe paint over steel",
+   "scan": [
+    "PaintedMetal010",
+    "Rust003",
+    "green_metal_rust",
+    "Metal063"
+   ],
+   "finish": "textured",
+   "rgb": [
+    128,
+    136,
+    140
+   ],
+   "roughness": [
+    0.45,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "chalky blue grey paint with rust coming through",
+     "where": "whole pipe, strongest on the weather side",
+     "how": "rust islands 10 to 160 across at 25 percent, 122,92,62, thin raised paint lip"
+    },
+    {
+     "what": "dark dirt band",
+     "where": "upper face of bends and flanges",
+     "how": "soft layer 62,60,56 at 40 percent"
+    },
+    {
+     "what": "dust and grit",
+     "where": "ledges and inside corners",
+     "how": "soft 118,108,94 at 30 percent, 10 to 40 deep"
+    }
+   ],
+   "uv": "Pipe strip at 800 px per metre"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "dark tank steel",
+   "ribbed roof sheet",
+   "brown riveted steel"
+  ],
+  "labels and print": {
+   "absent": "no label seen on the original and none is needed"
+  },
+  "seams and panel gaps": [
+   "plate-shell",
+   "ribbed-jacket"
+  ],
+  "vents and grilles": [
+   "lid"
+  ],
+  "hinges and latches": [
+   "lid"
+  ],
+  "feet and casters": [
+   "stand-posts"
+  ],
+  "cables and strain relief": {
+   "absent": "no wire on this tank in the original"
+  },
+  "welds": [
+   "plate-shell"
+  ],
+  "screens and lights": {
+   "absent": "no lamp on tank or stand"
+  },
+  "back": [
+   "plate-shell",
+   "ribbed-jacket"
+  ],
+  "underside": [
+   "deck",
+   "outlet-valve"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 4836,
+   "keeps": "ribs, straps, bolts, braces with gussets, valve"
+  },
+  {
+   "triangles": 2340,
+   "keeps": "ribs as waves, braces as boxes"
+  },
+  {
+   "triangles": 1228,
+   "keeps": "shell of 16 sides with rib map, stand posts, braces as strips"
+  },
+  {
+   "triangles": 644,
+   "keeps": "round body, four posts, pipe"
+  }
+ ],
+ "steps": [
+  "Place objects 531, 532 and 541 and check that the pipe end lies over the lid",
+  "Roll the shell and lid and set band heights from the original",
+  "Bend the ribbed sheets round the jacket and open one of them",
+  "Build the stand with braces, gussets and deck beams",
+  "Run the pipe with bend, clamp and flanges",
+  "Add hatch, patch, outlet valve and foot pads",
+  "Stain pass after the original run picture",
+  "Detail levels and comparison from the slope below"
+ ],
+ "proof": [
+  "Band heights within 10 of the original",
+  "Ribs stay round without flat spots at the first level",
+  "Pipe outlet centred over the hatch",
+  "Braces meet in a bolted centre",
+  "Underside looks finished from below",
+  "Runs start at the lid edge"
+ ],
+ "reuse": [
+  "10-prison-services/pipes: P3 bend, P5 flange joint, P7 clamp",
+  "plate pattern of roof-steel-stair"
+ ],
+ "decisions": [
+  {
+   "question": "Silo or water tank?",
+   "chosen": "Feed water tank",
+   "why": "It is only 2.4 metres wide, stands on a flat deck without a cone and is filled by a pipe; dry goods need a cone below"
+  },
+  {
+   "question": "Ribbed bands",
+   "chosen": "Jacket over insulation",
+   "why": "Upright ribs carry no ring load, so they are a cover and not the tank wall"
+  },
+  {
+   "question": "Add a valve under the deck?",
+   "chosen": "One small valve",
+   "why": "A filled tank needs an outlet; it sits inside the stand outline"
+  }
+ ],
+ "open": [],
+ "photo_sources": {
+  "g19-si-side": {
+   "object": "steel silo on legs",
+   "source": "https://www.sigmaequipment.com/equipment/used/silo-1700-cf-w-legs-14814",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-tank": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Dortmund_-_Zeche_Zollern24_-_Schrottplatz_28_ies.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-tanktop": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Dortmund_-_Zeche_Zollern24_-_Schrottplatz_30_ies.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g19-si-legs": {
+   "object": "steel silo on legs",
+   "source": "https://www.sigmaequipment.com/equipment/used/silo-1700-cf-w-legs-14814",
+   "license": "unstated, reference use only"
+  },
+  "g19-si-topc": {
+   "object": "steel silo on legs",
+   "source": "https://www.sigmaequipment.com/equipment/used/silo-1700-cf-w-legs-14814",
+   "license": "unstated, reference use only"
+  },
+  "g19-si-top": {
+   "object": "steel silo on legs",
+   "source": "https://www.sigmaequipment.com/equipment/used/silo-1700-cf-w-legs-14814",
+   "license": "unstated, reference use only"
+  },
+  "g19-si-under": {
+   "object": "steel silo on legs",
+   "source": "https://www.sigmaequipment.com/equipment/used/silo-1700-cf-w-legs-14814",
+   "license": "unstated, reference use only"
+  },
+  "g18-rv-torn": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:BG_Nagle_23.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-sp-alcroof": {
+   "object": "stone tower",
+   "source": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_ROOF_-_Alcatraz,_Sally_Port,_Alcatraz_Island,_San_Francisco_Bay,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-ALCA,1-K-6_(CT).tif",
+   "license": "unstated, reference use only"
+  },
+  "g19-ch-hun": {
+   "object": "brick chimney",
+   "source": "https://commons.wikimedia.org/wiki/File:Brick_factory_chimney._-_%C3%93falu,_%C3%89rd.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-base": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:SteelBracedFrame.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-foot": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:I-Tr%C3%A4ger_feuerverzinkt_mit_H%C3%A4ngeloch.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-sb-xplate": {
+   "object": "support beams",
+   "source": "https://commons.wikimedia.org/wiki/File:Dersum_-_Mittelweg_-_H%C3%B6chstspannungsleitung_D%C3%B6rpen-West%E2%80%93Wesel_(construction)_15_ies.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-plate": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-rusty": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Tread_metal_rusty.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-bends": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord,_Hochofen_5_--_2026_--_1482.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-elbow": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto,_La_Naya_11.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-force": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Conduite_forc%C3%A9e_alimentant_la_centrale_hydro%C3%A9lectrique_situ%C3%A9e_au_Villard,_Savoie_(5).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-boltring": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-06-18_Structural_bolts.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-bigflange": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Rohr_--_2020_--_7066.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-valves": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2020_--_7803-5.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g18-cp-hexheads": {
+   "object": "coal pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Simple_Unnoticable_Everyday_Details_(60243064).jpeg",
+   "license": "unstated, reference use only"
+  }
+ },
+ "remake": "19-cell-block-building/boiler-water-tank"
+}
