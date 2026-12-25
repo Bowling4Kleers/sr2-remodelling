@@ -1,0 +1,704 @@
+{
+ "object": "roof water tank on four legs (also the cell roof tank)",
+ "frame": "Origin on the ground at the middle of the four legs, Z up. In the game mesh the ground is 3457 below the mesh origin.",
+ "covers": "Object 1 (PI151_WaterTowerD) in sr2_chunk140 and the two cell roof tanks 433 and 434 (PI140_cellRoofWaterTowerD), which are the same mesh.",
+ "original": {
+  "size_mm": [
+   4438,
+   4438,
+   6913
+  ],
+  "features": [
+   "eight-sided tank with upright narrow ribs in blue-grey steel",
+   "white shallow roof with sloped rim",
+   "level ribbed band around the lower third that carries four slanted legs",
+   "white shallow bottom that narrows into one thick central pipe down to the roof",
+   "legs of dark ribbed steel leaning outward"
+  ],
+  "places": [
+   "prison roof in sr2_chunk140",
+   "two on the cell block roof (433, 434)"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet",
+   "game mesh: ribs only painted on, legs end without feet, central pipe has no flange"
+  ],
+  "keep": [
+   "eight-sided outline, all heights, white top and bottom"
+  ]
+ },
+ "counterpart": {
+  "period": {
+   "introduced": "before 1910",
+   "source": "Transactions of the American Society of Civil Engineers, Vol. LXX, Dec. 1910, https://www.gutenberg.org/ebooks/18748.html.images (elevated steel tank on columns with bowl bottom and cone roof as the ordinary type), seen as a search result",
+   "note": "Sure for the tank type with raised steel drum, narrowing bottom, central pipe and four legs. The build year of the one photographed tank g17-wt-rust was not found; its riveted ring and leg form is the old type."
+  },
+  "variant": "Hopper bottom steel water tank on four tube legs with central outlet, with corrugated wall sheets as on farm and roof tanks",
+  "why": "The photographed rusty tank has the same drum with rings, shallow cone, thick central outlet and four outward leaning legs fixed at a collar on the drum, which is exactly how the original is built.",
+  "sources": [
+   "Commons photo g17-wt-rust (Water Tank, 174755031)",
+   "Commons photos g17-wt-rim (seams), g17-wt-nyc and g17-wt-nyc2 (roof tanks with cone roofs, ladder and steel legs; the drums there are wood)"
+  ]
+ },
+ "dimensions": [
+  {
+   "what": "whole height",
+   "mm": 6913,
+   "from": "original mesh"
+  },
+  {
+   "what": "whole width over the band and legs",
+   "mm": 4438,
+   "from": "original mesh"
+  },
+  {
+   "what": "tank between flats",
+   "mm": 3813,
+   "from": "original mesh, smallest rectangle around the octagon"
+  },
+  {
+   "what": "tank body with roof and bottom, height",
+   "mm": 4431,
+   "from": "original mesh"
+  },
+  {
+   "what": "band between flats and band height",
+   "mm": [
+    4101,
+    542
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "band lower edge above ground",
+   "mm": 4188,
+   "from": "original mesh, 731 plus 3457"
+  },
+  {
+   "what": "one leg: slant spread, height, width",
+   "mm": [
+    879,
+    4442,
+    200
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "bottom pipe with cone: widest and height",
+   "mm": [
+    1708,
+    2716
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "rib pitch of the wall sheet",
+   "mm": 76,
+   "from": "estimate, common corrugated tank sheet; the original draws about 20 ribs per side"
+  },
+  {
+   "what": "sheet thickness at open edges",
+   "mm": 3,
+   "from": "estimate"
+  }
+ ],
+ "views": {
+  "front": [
+   "g17-wt-rust"
+  ],
+  "back": [
+   "g17-wt-nyc"
+  ],
+  "side": [
+   "g17-wt-rim",
+   "g17-wt-wards"
+  ],
+  "top": {
+   "none": "The photographs found of roof tanks are all taken from the side or below, none looks straight down on a steel tank roof; g17-wt-nyc shows sheet cones only from the side at a distance.",
+   "tried": [
+    "water tank roof top view",
+    "water tower from above",
+    "Alcatraz water tower",
+    "corrugated steel tank close"
+   ],
+   "instead": "Eight flat roof plates that rise 6 degrees from a sloped rim 542 wide to a flat middle, seams with 60 mm laps, one round hatch 600 across with a hinge and handle, one bent vent pipe 100 across, dirt collected along the seams."
+  },
+  "underside": [
+   "g17-wt-rust",
+   "g17-wt-nyc2"
+  ]
+ },
+ "parts": [
+  {
+   "id": "W1-tank-wall",
+   "count": 1,
+   "shape": "Octagonal drum of corrugated steel sheets, ribs upright, 76 pitch and 18 deep, three sheet rows with 80 mm laps, corner posts of bent angle under the sheet joints.",
+   "size_mm": [
+    3813,
+    3813,
+    3400
+   ],
+   "joins": "lower edge riveted to the bottom rim, upper edge folded under the roof rim",
+   "photos": [
+    "g17-wt-rust",
+    "g17-wt-rim",
+    "g17-wt-side"
+   ],
+   "material": "Blue-grey ribbed tank steel",
+   "details": [
+    "lap lines at two heights as in the original",
+    "bolt rows at the corners",
+    "two small patch plates",
+    "rust tears from the lap"
+   ]
+  },
+  {
+   "id": "W2-roof",
+   "count": 1,
+   "shape": "White painted roof of eight plates with sloped rim and flat middle, folded edge 40 down over the wall, round hatch and vent pipe.",
+   "size_mm": [
+    3900,
+    3900,
+    480
+   ],
+   "joins": "folded over the wall and bolted every 300",
+   "photos": [
+    "g17-wt-rim",
+    "g17-wt-nyc"
+   ],
+   "material": "White painted tank steel",
+   "details": [
+    "hatch 600 with strap hinge and pull",
+    "vent bow 100",
+    "standing water line",
+    "bird dirt"
+   ]
+  },
+  {
+   "id": "W3-band",
+   "count": 1,
+   "shape": "Level ribbed collar of rolled steel, four lines deep, 542 high, wrapped around the drum with corner joints in line with the octagon.",
+   "size_mm": [
+    4101,
+    4101,
+    542
+   ],
+   "joins": "bolted through to the drum corners, legs end behind it",
+   "photos": [
+    "g17-wt-rust"
+   ],
+   "material": "Blue-grey ribbed tank steel",
+   "details": [
+    "corner fish plates with four bolts",
+    "dirt ledge on the upper edge",
+    "rust tears below"
+   ]
+  },
+  {
+   "id": "W4-leg",
+   "count": 4,
+   "shape": "Leg of ribbed box steel, 200 wide and 130 deep, leaning outward in line with the diagonal, open U on the inner side with three tie plates.",
+   "size_mm": [
+    879,
+    200,
+    4442
+   ],
+   "joins": "upper end in a gusset shoe behind the band, lower end on foot plate W5",
+   "photos": [
+    "g17-wt-rust",
+    "g17-wt-nyc2",
+    "g17-wt-wards"
+   ],
+   "material": "Dark leg steel",
+   "details": [
+    "weld at the shoe",
+    "one dent",
+    "paint lost at shin height",
+    "tie plates every 1100"
+   ]
+  },
+  {
+   "id": "W5-foot",
+   "count": 4,
+   "shape": "Square foot plate 320 x 320 x 16 on a bitumen pad, cut level under the slanted leg, two ribs and four anchor bolts.",
+   "size_mm": [
+    320,
+    320,
+    60
+   ],
+   "joins": "anchored in the roof slab, pad 10 mm around the plate",
+   "photos": [
+    "g17-wt-nyc2",
+    "g11-pf-basecr"
+   ],
+   "material": "Dark leg steel",
+   "details": [
+    "grout edge",
+    "rust ring on the slab",
+    "washers square",
+    "stays inside the 4438 outline"
+   ]
+  },
+  {
+   "id": "W6-bottom",
+   "count": 1,
+   "shape": "White eight-sided shallow bottom with a drip rim that runs into a steep neck; the flat part slopes 10 degrees.",
+   "size_mm": [
+    3900,
+    3900,
+    700
+   ],
+   "joins": "riveted to the lower wall edge with an angle ring",
+   "photos": [
+    "g17-wt-rust"
+   ],
+   "material": "White painted tank steel",
+   "details": [
+    "rust burst around the neck",
+    "drain stub 60 across",
+    "flake edges hanging down",
+    "seam per side"
+   ]
+  },
+  {
+   "id": "W7-riser",
+   "count": 1,
+   "shape": "Thick central pipe, 850 across at the top narrowing to about 560 at the roof, eight-sided in the game and round here from 16 sides, with one flanged joint.",
+   "size_mm": [
+    850,
+    850,
+    2000
+   ],
+   "joins": "flange with 16 bolts below the neck, sleeve and rain collar at the roof",
+   "photos": [
+    "g17-wt-rust",
+    "g10-pp-flange",
+    "g10-pp-bolts"
+   ],
+   "material": "White painted tank steel",
+   "details": [
+    "flange pair 25 thick each",
+    "valve wheel 200 at 900 height on the inner side",
+    "rust line at the collar"
+   ]
+  },
+  {
+   "id": "W8-ladder",
+   "count": 1,
+   "shape": "Narrow steel ladder with rungs 20 round every 300 from the band to the roof rim, flat side rails.",
+   "size_mm": [
+    400,
+    120,
+    2900
+   ],
+   "joins": "four brackets bolted into the ribs",
+   "photos": [
+    "g17-wt-nyc2",
+    "g17-wt-nyc"
+   ],
+   "material": "Dark leg steel",
+   "details": [
+    "rungs worn",
+    "top ends bent over the rim",
+    "one rung missing"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "band-bolts",
+   "type": "hex bolt M20 with washer",
+   "head": "30 across flats, 13 high",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    30,
+    30,
+    13
+   ],
+   "count": 64,
+   "where": "four at every corner joint and two per side on the band",
+   "photos": [
+    "g17-wt-rust",
+    "g17-riv-tank"
+   ]
+  },
+  {
+   "id": "lap-bolts",
+   "type": "domed bolt M10",
+   "head": "20 across, 6 high",
+   "drive": "none",
+   "finish": "rusty paint",
+   "size_mm": [
+    20,
+    20,
+    6
+   ],
+   "count": 160,
+   "where": "both sheet laps, 150 apart; real geometry on level 0 only",
+   "photos": [
+    "g17-wt-rim"
+   ]
+  },
+  {
+   "id": "flange-bolts",
+   "type": "hex bolt M20 with nut",
+   "head": "30 across flats, 13 high",
+   "drive": "hex",
+   "finish": "rust scale",
+   "size_mm": [
+    30,
+    30,
+    60
+   ],
+   "count": 16,
+   "where": "riser flange",
+   "photos": [
+    "g10-pp-bolts"
+   ]
+  },
+  {
+   "id": "anchors",
+   "type": "M16 stud with nut",
+   "head": "24 across flats, 13 high",
+   "drive": "hex",
+   "finish": "rusty",
+   "size_mm": [
+    24,
+    24,
+    40
+   ],
+   "count": 16,
+   "where": "four at each foot plate",
+   "photos": [
+    "g11-pf-basecr"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "W2-roof hatch",
+   "travel": "closed in the game",
+   "gap_mm": "3"
+  },
+  {
+   "part": "W7-riser valve wheel",
+   "travel": "fixed, half open",
+   "gap_mm": "8 to the bracket"
+  }
+ ],
+ "marks": [
+  {
+   "id": "name-stencil",
+   "text": "STILWATER CORRECTIONAL",
+   "source": "Library/brands/cut/stilwater-correctional-stencil.png, game texture pi_intsignage_co, the artwork lists its own size limit of 7.9 cm",
+   "size_mm": [
+    1500,
+    130,
+    0
+   ],
+   "place": "wall on two opposite sides between the band and the upper lap, in faded black capital letters",
+   "sits": "paint, flat, follows the ribs",
+   "brand": "Stilwater Correctional",
+   "file": "Library/brands/cut/stilwater-correctional-stencil.png",
+   "texture": "pi_intsignage_co",
+   "use": "letters set as plain text because the artwork is too small for 1.5 m"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Blue-grey ribbed tank steel",
+   "scan": [
+    "corrugated_iron_02",
+    "worn_corrugated_iron",
+    "rusty_metal_02"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.36,
+    0.39,
+    0.4
+   ],
+   "roughness": [
+    0.4,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "rust tears",
+     "where": "below laps, bolts and the band",
+     "how": "brown lines 100 to 700 long"
+    },
+    {
+     "what": "chalky zinc",
+     "where": "south side",
+     "how": "pale cloudy patches"
+    },
+    {
+     "what": "paint remains",
+     "where": "rib valleys",
+     "how": "yellowish and blue streaks as in the original B28_roofmetal2_me"
+    },
+    {
+     "what": "dents",
+     "where": "lower third",
+     "how": "two shallow dents over four ribs"
+    }
+   ],
+   "uv": "Eight flat sides repeat one 1.6 m strip of the scan at 1 px per mm, detail picture at 4 px per mm above it, dirt from vertex color masks",
+   "scan_use": "rib shape as geometry, scan only for color and grain"
+  },
+  {
+   "name": "White painted tank steel",
+   "scan": [
+    "PaintedMetal012",
+    "PaintedMetal013",
+    "Rust004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.74,
+    0.73,
+    0.69
+   ],
+   "roughness": [
+    0.45,
+    0.8
+   ],
+   "wear": [
+    {
+     "what": "rust burst",
+     "where": "around neck, seams and rim",
+     "how": "brown scabs with lifted paint"
+    },
+    {
+     "what": "dirt fans",
+     "where": "roof seams and drip rim",
+     "how": "grey-brown"
+    },
+    {
+     "what": "bird dirt",
+     "where": "roof middle",
+     "how": "white and dark spots"
+    },
+    {
+     "what": "flakes",
+     "where": "bottom cone",
+     "how": "hanging paint edges up to 60"
+    }
+   ],
+   "uv": "Eight flat sides repeat one 1.6 m strip of the scan at 1 px per mm, detail picture at 4 px per mm above it, dirt from vertex color masks",
+   "scan_use": ""
+  },
+  {
+   "name": "Dark leg steel",
+   "scan": [
+    "Metal027",
+    "rusty_metal_04",
+    "Rust002"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.2,
+    0.2,
+    0.2
+   ],
+   "roughness": [
+    0.45,
+    0.85
+   ],
+   "wear": [
+    {
+     "what": "chips",
+     "where": "outer edges",
+     "how": "bare rusty steel"
+    },
+    {
+     "what": "rust",
+     "where": "foot and shoe",
+     "how": "thick scale"
+    },
+    {
+     "what": "dust",
+     "where": "inside the open U",
+     "how": "grey layer"
+    }
+   ],
+   "uv": "Strip along the leg at 1 px per mm",
+   "scan_use": ""
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Blue-grey ribbed tank steel",
+   "White painted tank steel",
+   "Dark leg steel"
+  ],
+  "labels and print": [
+   "W1-tank-wall"
+  ],
+  "seams and panel gaps": [
+   "W1-tank-wall",
+   "W2-roof"
+  ],
+  "vents and grilles": [
+   "W2-roof"
+  ],
+  "hinges and latches": [
+   "W2-roof"
+  ],
+  "feet and casters": [
+   "W5-foot"
+  ],
+  "cables and strain relief": {
+   "absent": "no cable runs to the tank in the original"
+  },
+  "welds": [
+   "W4-leg",
+   "W7-riser"
+  ],
+  "screens and lights": {
+   "absent": "the original tank is unlit"
+  },
+  "back": [
+   "W1-tank-wall",
+   "W8-ladder"
+  ],
+  "underside": [
+   "W6-bottom",
+   "W7-riser"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 11772,
+   "keeps": "ribs as geometry, bolts at band and flange, hatch, vent, ladder, 16-sided riser"
+  },
+  {
+   "triangles": 3612,
+   "keeps": "ribs as surface relief with cut top and bottom edge, no bolts, ladder rails with flat rungs"
+  },
+  {
+   "triangles": 1740,
+   "keeps": "octagon drum, roof, band, legs as boxes, riser 8-sided"
+  },
+  {
+   "triangles": 700,
+   "keeps": "octagon with roof and bottom, band, four legs, riser 6-sided"
+  }
+ ],
+ "lod_check": "outline difference at most 1, 2 and 4 percent of the height",
+ "steps": [
+  "Set the octagon guide from the original: 3813 between flats, band 4101, total height 6913.",
+  "Build one wall side with real ribs and two laps, bend the end ribs around the corner angle, repeat eight times.",
+  "Build roof with rim, seams, hatch and vent and fold it over the wall top.",
+  "Build the band with corner plates and bolts and place it with its lower edge 4188 above ground.",
+  "Build one leg with shoe, tie plates and foot, lean it as measured and repeat four times on the diagonals.",
+  "Build bottom, neck and round riser with flange, valve wheel and rain collar.",
+  "Add ladder and stencil letters on two opposite sides.",
+  "Paint masks: tears below every lap, rust burst at the neck, scale at the feet; make levels 1 to 3 and compare outlines."
+ ],
+ "proof": [
+  "Whole tank beside the original from q1 and nx",
+  "From below: cone, neck, riser and leg shoes",
+  "Band corner with bolts at 0.5 m",
+  "Foot plate on the roof",
+  "Roof with hatch and vent from above",
+  "Levels 0 to 3 side by side"
+ ],
+ "reuse": [
+  "cell-roof-water-tower uses this model unchanged",
+  "rib sheet shared with the crane machinery house"
+ ],
+ "decisions": [
+  {
+   "question": "Eight-sided or round drum?",
+   "chosen": "Keep eight sides",
+   "why": "The original is clearly eight-sided from every view and its band and legs line up with the corners."
+  },
+  {
+   "question": "Ladder, which the original does not have?",
+   "chosen": "Add a thin one between band and roof",
+   "why": "A tank needs a way to its hatch; it lies flat on the wall and does not change the outline."
+  },
+  {
+   "question": "Choice of leg ribs",
+   "chosen": "Rolled box steel with two deep grooves",
+   "why": "The original draws ribs along the legs, which reads as rolled steel, not wood."
+  },
+  {
+   "question": "Large mark",
+   "chosen": "Prison name in plain stencil letters",
+   "why": "The lookup lists the prison stencil for the tank; its artwork is too small for a tank wall, so only the wording is used."
+  }
+ ],
+ "file": "none yet",
+ "slug": "water-tower",
+ "open": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "photo_sources": {
+  "g17-wt-rust": {
+   "object": "water tower",
+   "source": "https://commons.wikimedia.org/wiki/File:Water_Tank_(174755031).jpeg",
+   "license": "unstated, reference use only"
+  },
+  "g17-wt-nyc": {
+   "object": "water tower",
+   "source": "https://commons.wikimedia.org/wiki/File:Water_tanks_in_NYC.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-wt-rim": {
+   "object": "water tower",
+   "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9servoir_Coursay,_Faye_sur_Ardin_(79).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-wt-wards": {
+   "object": "water tower",
+   "source": "https://commons.wikimedia.org/wiki/File:Randall%27s_Island_td_(2021-06-07)_42_-_Wards_Island_Water_Tower.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-wt-nyc2": {
+   "object": "water tower",
+   "source": "https://commons.wikimedia.org/wiki/File:Water-Tower-in-NYC-1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-wt-side": {
+   "object": "water tower",
+   "source": "https://commons.wikimedia.org/wiki/File:Rusty_water_tank.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-basecr": {
+   "object": "yard park fence",
+   "source": "https://www.simplifiedbuilding.com/projects/attaching-railing-to-a-concrete-base-or-wall",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-flange": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Rohre_--_2025_--_8549.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-pp-bolts": {
+   "object": "pipes",
+   "source": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Rohre_--_2025_--_8555.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-riv-tank": {
+   "object": "water tower",
+   "source": "https://commons.wikimedia.org/wiki/File:Water_tower_(125171750)_(2).jpg",
+   "license": "unstated, reference use only"
+  },
+  "3": {
+   "object": "skylight",
+   "source": "https://solarinnovations.com/our-products/aluminum-structures/canopies",
+   "license": "unstated, reference use only"
+  }
+ },
+ "remake": "17-cranes-towers-and-roofs/water-tower"
+}
