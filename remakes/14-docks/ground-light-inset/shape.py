@@ -1,4 +1,4 @@
-"""Ground light of the prison dock: round light metal casting with a lit glass dome. Millimetres, ground at z 0. Outer sizes are the old model's."""
+"""Ground light of the prison dock: round light metal casting with a glass dome. Millimetres, ground at z 0. Outer sizes are the old model's."""
 UP=Fr((0,0,0),(1,0,0),(0,1,0))
 BODY=[(108.,4.6),(113.6,4.6),(115.8,7.),(115.8,73.5),(114.6,76.4),(85.,93.6),(82.4,94.6),(80.2,93.8),(78.6,91.),(78.,83.)]
 def model():

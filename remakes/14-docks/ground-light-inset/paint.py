@@ -1,4 +1,4 @@
-"""Weathered light metal casting, black rubber and a lit frosted glass dome. See guide/paint.md."""
+"""Weathered light metal casting, black rubber and a frosted glass dome that is switched off: the game brings its own light. See guide/paint.md."""
 from painter import *
 ga=lambda a,b:np.exp(-(a/b)**2)
 def full(p,c):return np.broadcast_to(np.array(c,'f'),(*p.shape,3)).copy()
@@ -58,5 +58,5 @@ def glass(p,w):
   G1,G2,G3=grain(p,5,34),grain(p,6,11),grain(p,7,4.);k=step(G1+.5*G2,.2,1.7);c=mix(c,.25*k,(176,166,154));L=L*(1-.14*k)[...,None];r=r+.22*k-.10+.38*step(R+5*G2,28,60)
   e=step(R+2.5*G2,55,65);c=mix(c,.55*e,(142,128,110));L=L*(1-.45*e)[...,None];r=r+.14*e
   sc=np.maximum(0,cv.remap(noise(71),np.float32((p.x*.8-p.y*.6+300)%510),np.float32((p.y*.05+p.x*.04+90)%510),cv.INTER_LINEAR)-1.8);c=mix(c,sat(.8*sc),(238,234,232));r=r+.2*sat(sc);h=h-.05*sat(sc)
- return c,sat(r),m,h,s,np.ones(p.shape,'f'),L
+ return c,sat(r),m,h,s
 if __name__=='__main__':run(globals())
