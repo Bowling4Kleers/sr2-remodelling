@@ -1,0 +1,653 @@
+{
+ "object": "concrete sewer pipe ends with a broken bar grille, two sizes",
+ "frame": "Origin at the middle of the open end, pipe runs along minus Y into the ground, Z up.",
+ "covers": "Large pipes 760 and 761 in sr2_chunk140, small pipes 572, 574 and 663 in sr2_chunk151.",
+ "original": {
+  "size_mm": [
+   1740,
+   1740,
+   1924
+  ],
+  "features": [
+   "round pale concrete pipe with even ring grooves along its length",
+   "rusty grille set back inside the open end",
+   "some bars missing or bent aside",
+   "one small anchor nub on the outer wall of the large kind"
+  ],
+  "places": [
+   "outfalls at the shore in sr2_chunk140",
+   "yard drains in sr2_chunk151"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake yet",
+   "game mesh: 16-sided pipe, grille bars are flat strips without a fixing in the wall"
+  ],
+  "keep": [
+   "two sizes, ring grooves, pale color, the broken grille and its place inside"
+  ]
+ },
+ "counterpart": {
+  "period": {
+   "introduced": 1905,
+   "source": "American Concrete Pipe Association timeline, reinforced concrete pipe introduced in America in 1905: https://blog.concretepipe.org/hubfs/Images/ACPA/Infographics/ACPA_Infographic-Concrete-Pipe-Innovations-Timeline-CPIGNA003-1-1.pdf, seen as a search result",
+   "note": "Good for the product type; it is a trade association source. Pipe of this kind for larger sewers around 1930 is also named in the city history of Minneapolis: https://www2.minneapolismn.gov/government/departments/public-works/surface-water-sewers/stormwater-wastewater-history"
+  },
+  "variant": "Reinforced precast concrete storm sewer pipe with a welded round bar grille at the outfall",
+  "why": "Photographed outfalls show the same thick round concrete lip with a rusty bar gate just inside; ring marks come from the steel form.",
+  "sources": [
+   "Library photos g11-gr-inside, g11-gr-bars, g11-gr-bent, g11-gr-broken, g11-gr-rust",
+   "Commons photos g17-sp-stack, g17-sp-bump, g17-sp-grate, g17-tn-lagoon"
+  ]
+ },
+ "dimensions": [
+  {
+   "what": "large pipe outer diameter and length",
+   "mm": [
+    1740,
+    1924
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "small pipe outer diameter and length",
+   "mm": [
+    1274,
+    1800
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "large grille ring diameter and depth",
+   "mm": [
+    1524,
+    308
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "small grille ring diameter",
+   "mm": 1116,
+   "from": "original mesh"
+  },
+  {
+   "what": "large pipe wall",
+   "mm": 108,
+   "from": "original mesh, from outer and ring diameter"
+  },
+  {
+   "what": "small pipe wall",
+   "mm": 79,
+   "from": "original mesh, from outer and ring diameter"
+  },
+  {
+   "what": "upright bars, three",
+   "mm": [
+    [
+     103,
+     37
+    ],
+    [
+     125,
+     37
+    ],
+    [
+     140,
+     37
+    ]
+   ],
+   "from": "original mesh, width by depth, the middle one estimated between the other two"
+  },
+  {
+   "what": "level bars",
+   "mm": [
+    [
+     45,
+     37
+    ],
+    [
+     96,
+     37
+    ]
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "ring groove spacing",
+   "mm": 195,
+   "from": "original side picture, nine bands on 1924"
+  },
+  {
+   "what": "ring groove depth",
+   "mm": 8,
+   "from": "estimate from photo g17-sp-stack"
+  },
+  {
+   "what": "real bar diameter",
+   "mm": 32,
+   "from": "estimate against the lip in photo g11-gr-bars"
+  }
+ ],
+ "views": {
+  "front": [
+   "g11-gr-inside",
+   "g11-gr-bars"
+  ],
+  "back": [
+   "g17-sp-stack"
+  ],
+  "side": [
+   "g17-sp-bump",
+   "g17-sp-stack"
+  ],
+  "top": [
+   "g17-sp-stack"
+  ],
+  "underside": [
+   "g17-sp-bump",
+   "g17-tn-lagoon"
+  ]
+ },
+ "parts": [
+  {
+   "id": "P1-large-shell",
+   "count": 2,
+   "shape": "Round concrete pipe with 72 facets at level 0, nine shallow ring bands, lip edge rounded 12 with broken places, inner face smooth and worn at the bottom.",
+   "size_mm": [
+    1740,
+    1740,
+    1924
+   ],
+   "joins": "rear end sunk in the bank by 400",
+   "photos": [
+    "g17-sp-stack",
+    "g17-sp-bump",
+    "g11-gr-bars"
+   ],
+   "material": "Weathered sewer concrete",
+   "details": [
+    "band grooves 8 deep",
+    "longitudinal form seam on both sides",
+    "three lip chips with gravel",
+    "one bar end showing in a chip"
+   ]
+  },
+  {
+   "id": "P2-small-shell",
+   "count": 3,
+   "shape": "Small pipe of 1274 with a 79 wall and nine finer bands, own lip profile and own chips.",
+   "size_mm": [
+    1274,
+    1274,
+    1800
+   ],
+   "joins": "rear end sunk in the ground by 300",
+   "photos": [
+    "g17-sp-stack",
+    "g11-gr-inside"
+   ],
+   "material": "Weathered sewer concrete",
+   "details": [
+    "groove 6 deep",
+    "form seams",
+    "tongue end visible where the pipe stands free",
+    "hair crack from the lip"
+   ]
+  },
+  {
+   "id": "P3-joint-end",
+   "count": 5,
+   "shape": "Rear end with stepped tongue so that the end looks right where the bank is open.",
+   "size_mm": [
+    1640,
+    1640,
+    90
+   ],
+   "joins": "one piece with the shell",
+   "photos": [
+    "g17-sp-stack"
+   ],
+   "material": "Weathered sewer concrete",
+   "details": [
+    "step 45",
+    "broken mortar remains",
+    "dark damp ring"
+   ]
+  },
+  {
+   "id": "P4-grille-ring",
+   "count": 5,
+   "shape": "Rusty flat steel ring against the inner wall, 40 wide and 12 thick, with eight short anchor lugs into the concrete.",
+   "size_mm": [
+    1524,
+    1524,
+    40
+   ],
+   "joins": "lugs grouted in the pipe wall, 260 behind the lip",
+   "photos": [
+    "g11-gr-inside",
+    "g11-gr-bars"
+   ],
+   "material": "Heavily rusted bar steel",
+   "details": [
+    "lug ends with mortar collars",
+    "one lug pulled out",
+    "small type 1116 diameter",
+    "layered rust below"
+   ]
+  },
+  {
+   "id": "P5-upright-bars",
+   "count": 30,
+   "shape": "Three groups of upright round bars 32 in the places of the original wide strips; two bars per strip so the open picture stays the same.",
+   "size_mm": [
+    140,
+    32,
+    1500
+   ],
+   "joins": "welded to P4 and to the level bars",
+   "photos": [
+    "g11-gr-bars",
+    "g11-gr-rust"
+   ],
+   "material": "Heavily rusted bar steel",
+   "details": [
+    "weld lumps",
+    "thin necks at the water line",
+    "plant remains",
+    "small type 1090 long"
+   ]
+  },
+  {
+   "id": "P6-level-bars",
+   "count": 15,
+   "shape": "Level bars through the grille in the original heights, single round 32 and one double pair.",
+   "size_mm": [
+    1500,
+    96,
+    32
+   ],
+   "joins": "welded across P5 and into P4",
+   "photos": [
+    "g11-gr-inside",
+    "g11-gr-broken"
+   ],
+   "material": "Heavily rusted bar steel",
+   "details": [
+    "crossing welds",
+    "rust lace at joints",
+    "debris line above the lowest bar"
+   ]
+  },
+  {
+   "id": "P7-broken-bar",
+   "count": 5,
+   "shape": "One bar torn at its upper weld and bent outward by 25 degrees, plus one short stub left at the ring.",
+   "size_mm": [
+    60,
+    260,
+    700
+   ],
+   "joins": "still welded below",
+   "photos": [
+    "g11-gr-bent",
+    "g11-gr-broken"
+   ],
+   "material": "Heavily rusted bar steel",
+   "details": [
+    "thin pointed break",
+    "twist of 20 degrees",
+    "stub 60 long",
+    "clear opening beside it"
+   ]
+  },
+  {
+   "id": "P8-anchor-nub",
+   "count": 2,
+   "shape": "Lifting anchor in a round pit on the outer wall of the large pipe, a short steel pin with a round head.",
+   "size_mm": [
+    130,
+    130,
+    120
+   ],
+   "joins": "cast into the shell",
+   "photos": [
+    "g17-sp-stack",
+    "g11-pf-hoop"
+   ],
+   "material": "Heavily rusted bar steel",
+   "details": [
+    "pit 130 across and 25 deep",
+    "pin 30 with head 60",
+    "rust fan below",
+    "form read from the original nub"
+   ]
+  },
+  {
+   "id": "P9-silt",
+   "count": 5,
+   "shape": "Low bank of dried mud with leaves along the pipe bottom, 60 high in the middle.",
+   "size_mm": [
+    700,
+    1500,
+    60
+   ],
+   "joins": "lies on the inner bottom, reaches through the grille",
+   "photos": [
+    "g11-gr-bars",
+    "g17-tn-growth"
+   ],
+   "material": "Weathered sewer concrete",
+   "details": [
+    "water channel in the middle",
+    "twigs as cards",
+    "a switchable piece per copy"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "welds",
+   "type": "fillet weld bead",
+   "head": "8 wide",
+   "drive": "none",
+   "finish": "rust scale",
+   "size_mm": [
+    8,
+    8,
+    30
+   ],
+   "count": 64,
+   "where": "every crossing of the grille",
+   "photos": [
+    "g11-gr-inside"
+   ]
+  },
+  {
+   "id": "lugs",
+   "type": "flat anchor lug",
+   "head": "40 x 12 with split end",
+   "drive": "none",
+   "finish": "rust scale",
+   "size_mm": [
+    40,
+    12,
+    90
+   ],
+   "count": 40,
+   "where": "eight per grille ring",
+   "photos": [
+    "g11-gr-bars"
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "id": "maker",
+   "text": "ULTOR",
+   "source": "plain pressed letters, no artwork needed",
+   "size_mm": [
+    260,
+    45,
+    3
+   ],
+   "place": "outer wall near the lip, 40 degrees above the side",
+   "sits": "letters pressed into the wet concrete, edges worn round, partly under dirt",
+   "brand": "ULTOR"
+  }
+ ],
+ "materials": [
+  {
+   "name": "Weathered sewer concrete",
+   "scan": [
+    "Concrete036",
+    "concrete_wall_009",
+    "concrete_moss"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.6,
+    0.6,
+    0.55
+   ],
+   "roughness": [
+    0.7,
+    0.97
+   ],
+   "wear": [
+    {
+     "what": "dark water line",
+     "where": "lower third inside, full length",
+     "how": "brown black film with a level upper edge"
+    },
+    {
+     "what": "green growth",
+     "where": "shaded lip and lower outside",
+     "how": "moss pads up to 8 thick"
+    },
+    {
+     "what": "lime runs",
+     "where": "joints and lip",
+     "how": "white hard streaks"
+    },
+    {
+     "what": "washed gravel",
+     "where": "inside bottom",
+     "how": "rough open surface with stones showing"
+    },
+    {
+     "what": "rust fan",
+     "where": "below the bars at the lip",
+     "how": "orange streaks"
+    }
+   ],
+   "uv": "Outer skin unrolled once per 2 m at 1 px per mm and turned for each copy, inside on its own half sheet, detail picture at 4 px per mm",
+   "scan_use": "tone kept from the original pale ribbed concrete"
+  },
+  {
+   "name": "Heavily rusted bar steel",
+   "scan": [
+    "rusty_metal_02",
+    "Rust009",
+    "rusty_metal_04"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.36,
+    0.27,
+    0.2
+   ],
+   "roughness": [
+    0.6,
+    0.96
+   ],
+   "wear": [
+    {
+     "what": "thick rust scale",
+     "where": "bars at the water line",
+     "how": "layers up to 3 deep, bar thinner behind"
+    },
+    {
+     "what": "grey steel remains",
+     "where": "upper bars",
+     "how": "blue grey patches as in the original picture"
+    },
+    {
+     "what": "trapped plants",
+     "where": "lower crossings",
+     "how": "dry stalks and leaf mats as cards"
+    },
+    {
+     "what": "bright scratch",
+     "where": "one broken end",
+     "how": "older break, brown again"
+    }
+   ],
+   "uv": "Repeating strips from the scan at 0.5 px per mm along the member, second detail picture at 4 px per mm repeated for close views, dirt and rust edges in vertex color masks; no member has a picture of its own",
+   "scan_use": ""
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Weathered sewer concrete",
+   "Heavily rusted bar steel"
+  ],
+  "labels and print": [
+   "P1-large-shell"
+  ],
+  "seams and panel gaps": [
+   "P1-large-shell",
+   "P3-joint-end"
+  ],
+  "vents and grilles": [
+   "P4-grille-ring",
+   "P5-upright-bars"
+  ],
+  "hinges and latches": {
+   "absent": "the grille is fixed in the wall"
+  },
+  "feet and casters": {
+   "absent": "the pipe lies in the bank"
+  },
+  "cables and strain relief": {
+   "absent": "no cable in the original"
+  },
+  "welds": [
+   "P5-upright-bars",
+   "P6-level-bars"
+  ],
+  "screens and lights": {
+   "absent": "the original is unlit"
+  },
+  "back": [
+   "P3-joint-end"
+  ],
+  "underside": [
+   "P1-large-shell",
+   "P9-silt"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 7852,
+   "keeps": "72 sides, bands on the outline, lip chips, round bars 10 sides, bent bar, silt"
+  },
+  {
+   "triangles": 3028,
+   "keeps": "40 sides, bands on the outline of the upper side only, bars 6 sides"
+  },
+  {
+   "triangles": 1116,
+   "keeps": "24 sides, no bands, bars 4 sides"
+  },
+  {
+   "triangles": 480,
+   "keeps": "14 sides, grille as cut-out picture on one disc"
+  }
+ ],
+ "lod_check": "outline difference at most 1, 2 and 4 percent of the length",
+ "steps": [
+  "Import a large and a small original and mark ring plane, bar places and the nub.",
+  "Turn the large shell from a profile with bands, lip, inner wall and tongue end; cut lip chips by hand.",
+  "Turn the small shell from its own profile with the 79 wall.",
+  "Build grille ring with lugs, then upright and level bars in the original places, two thin bars for each wide strip.",
+  "Bend and tear one bar per grille; give 760, 761, 572, 574 and 663 a different torn bar and turn the shell texture.",
+  "Add anchor nub, pressed name and silt with twigs.",
+  "Unroll outside and inside, paint water line, moss, lime and rust fans; darken the pipe depth with a normal dark texture, not a flat black disc.",
+  "Make levels 1 to 3, checking the round outline at each step."
+ ],
+ "proof": [
+  "Large pipe front beside the original",
+  "Small pipe front beside the original",
+  "Grille crossing and lug at 0.3 m beside g11-gr-inside",
+  "Lip chip and water line at 0.4 m",
+  "Side view with bands and form seam",
+  "Look into the pipe from eye height, no hole behind the grille",
+  "Levels 0 to 3"
+ ],
+ "reuse": [
+  "bar grille kit from the yard drains of group 11 where sizes match",
+  "concrete sheet from steel-platform-and-stairs"
+ ],
+ "decisions": [
+  {
+   "question": "Wide flat strips or round bars?",
+   "chosen": "Pairs of round bars 32",
+   "why": "The strips are 103 to 140 wide, far too wide for a real bar; two thin bars keep the same places and look like the photographed grilles."
+  },
+  {
+   "question": "One plan for both sizes?",
+   "chosen": "One plan with two shells",
+   "why": "Same product and same grille; wall and band sizes differ and are listed."
+  },
+  {
+   "question": "What is the nub?",
+   "chosen": "Lifting anchor in a pit",
+   "why": "Only a small pointed shape in the original; a cast-in lifting anchor is the usual thing at this place. Reading of the shape, not proven."
+  }
+ ],
+ "file": "none yet",
+ "slug": "sewer-pipe",
+ "open": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "photo_sources": {
+  "g11-gr-inside": {
+   "object": "stone grate",
+   "source": "https://www.pinterest.com/pin/old-stone-arch-with-iron-grid-gate-royalty-free-stock-image--706783735258530954/",
+   "license": "unstated, reference use only"
+  },
+  "g11-gr-bars": {
+   "object": "stone grate",
+   "source": "https://www.gettyimages.com/photos/grill-gates",
+   "license": "unstated, reference use only"
+  },
+  "g17-sp-stack": {
+   "object": "sewer pipe",
+   "source": "https://commons.wikimedia.org/wiki/File:Betongr%C3%B8r_stablet.JPG",
+   "license": "unstated, reference use only"
+  },
+  "g17-sp-bump": {
+   "object": "sewer pipe",
+   "source": "https://commons.wikimedia.org/wiki/File:Water_outfall_pipe_of_Bumpstead_Brook_at_Steeple_Bumpstead,_Essex,_England.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g17-tn-lagoon": {
+   "object": "road tunnel",
+   "source": "https://commons.wikimedia.org/wiki/File:Lagoon_Drain_-_Brisbane_-_Dark_Days_(16419817739).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g11-gr-rust": {
+   "object": "stone grate",
+   "source": "https://www.dreamstime.com/rusty-grate-storm-sewers-rain-city-gutter-water-flow-close-up-image227957854",
+   "license": "unstated, reference use only"
+  },
+  "g11-gr-broken": {
+   "object": "stone grate",
+   "source": "https://www.alamy.com/stock-photo/roadside-drain-gutter-edge-road.html",
+   "license": "unstated, reference use only"
+  },
+  "g11-gr-bent": {
+   "object": "stone grate",
+   "source": "https://www.gettyimages.in/photos/broken-steel-bars",
+   "license": "unstated, reference use only"
+  },
+  "g11-pf-hoop": {
+   "object": "yard park fence",
+   "source": "https://cityscapedirect.com/collections/railings-for-transport",
+   "license": "unstated, reference use only"
+  },
+  "g17-tn-growth": {
+   "object": "road tunnel",
+   "source": "https://commons.wikimedia.org/wiki/File:Drain_Growth_(16550815719).jpg",
+   "license": "unstated, reference use only"
+  }
+ },
+ "remake": "17-cranes-towers-and-roofs/sewer-pipe"
+}
