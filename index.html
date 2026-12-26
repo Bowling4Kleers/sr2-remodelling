@@ -105,7 +105,7 @@ details{border-top:1px solid var(--line);padding:11px 0}details:last-of-type{bor
 <script>
 const REPO='genesisdone/sr2-remodelling',LIVE=location.hostname.endsWith('github.io')?`https://raw.githubusercontent.com/${REPO}/main/data/`:'data/';
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),nf=n=>n.toLocaleString('en-US'),sr=n=>'SR2-'+String(n).padStart(5,'0');
-const KIND={prop:'Props',building:'Buildings and rooms',ground:'Ground, roads and rock',mark:'Marks, stains and light pools',plant:'Plants',weapon:'Weapons',vehicle:'Vehicles',person:'People',clothing:'Clothes, hair and tattoos',far:'Far-away copy',helper:'Invisible helper'};
+const KIND={prop:'Props',building:'Buildings and rooms',ground:'Ground, roads and rock',mark:'Marks, stains and light pools',plant:'Plants',weapon:'Weapons',vehicle:'Vehicles',person:'People',clothing:'Clothes, hair and tattoos',far:'Far-away copy',helper:'Invisible helper',copy:'Same shape again'};
 const ST={finished:['Finished','--enamel'],fixes:['Built, fixes open','--fixes'],older:['Earlier remake','--older'],claimed:['Claimed','--claimed'],planned:['Planned','--planned'],none:['No plan yet','--none']},ORDER=Object.keys(ST);
 const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 let M,P,C={},S={},N={},rows=[],byId=new Map,byModel=new Map,skip,wall=[],cols=1,pitch=3,shownP=48,shownM=100,PL=[],ML=[];
@@ -222,10 +222,10 @@ function openPlan(k){
 }
 function openModel(id){
  const r=byId.get(id);if(!r)return close();const ks=byModel.get(id)||[],k=sr(id),h=holder(k,id),s=S[k]||{};$('dt').textContent=r.n;$('ds').innerHTML=badge(r.st)+' · '+k;
- $('dbody').innerHTML=(s.note?`<div class="note">Open: ${esc(s.note)}</div>`:'')+(skip.has(r.k)?'<p>Not counted: this is '+(r.k==='far'?'a coarse copy shown from far away.':'an invisible helper.')+'</p>':ks.length?'':claimBox(k,r.st,h))+
+ $('dbody').innerHTML=(s.note?`<div class="note">Open: ${esc(s.note)}</div>`:'')+(skip.has(r.k)?'<p>Not counted: this is '+(r.k==='far'?'a coarse copy shown from far away.':r.k==='copy'?`the same shape as <button data-m="${M.copies[id][0]}">${sr(M.copies[id][0])} ${esc(byId.get(M.copies[id][0]).n)}</button>${M.copies[id][1]==='colors'?', only in other colors or materials':''}. Remake that one, then this only needs its own paint.`:'an invisible helper.')+'</p>':ks.length?'':claimBox(k,r.st,h))+
  (s.folder?viewer(shots(s).sets,VN,shots(s).lods):(VS=null,''))+noteBox(k)+proofBox(k,s)+
  (ks.length?`<section><h3>${ks.length>1?'Plans for it':'Plan for it'}</h3><div class="grid">${ks.map(q=>`<button class="card" data-p="${esc(q)}">${P[q].pic?`<span class="im"><img src="${esc(P[q].pic)}" alt="" loading="lazy"></span>`:''}<b>${esc(P[q].name)}</b><span class="st">${badge(planStatus(q))}</span></button>`).join('')}</div></section>`:'')+
- sec('About it',dl({kind:KIND[r.k],'size in mm':r.s,triangles:r.t?nf(r.t):'','placed in the game':nf(r.u)+(r.u===1?' time':' times')+(r.o?', only online':''),'parts of the map':r.a.map(a=>M.areas[a]).join(', '),'also called':r.x.join(', ')}));show();draw()}
+ sec('About it',dl({kind:KIND[r.k],'size in mm':r.s,triangles:r.t?nf(r.t):'','placed in the game':nf(r.u)+(r.u===1?' time':' times')+(r.o?', only online':''),'same shape again':Object.entries(M.copies||{}).filter(c=>c[1][0]===id).map(c=>sr(+c[0])+' '+byId.get(+c[0]).n).slice(0,12).join(', '),'parts of the map':r.a.map(a=>M.areas[a]).join(', '),'also called':r.x.join(', ')}));show();draw()}
 const show=()=>{$('dbody').parentElement.open||$('dlg').showModal();$('dlg').scrollTop=0},close=()=>$('dlg').open&&$('dlg').close();
 const TABS=['plans','models','kinds','claims','notes','join'];let tab='plans';$('dx').onclick=()=>$('dlg').close();$('dlg').onclose=()=>{if(/^#(plan|model)\//.test(location.hash))history.replaceState(null,'','#'+tab)};$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
 function route(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('plan/'))return openPlan(h.slice(5));if(h.startsWith('model/'))return openModel(+h.slice(6));close();if(TABS.includes(h))tab=h;for(const t of TABS)$('v-'+t).hidden=t!==tab;document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
@@ -235,7 +235,7 @@ fetch('prompt.txt').then(r=>r.text()).then(t=>$('prompt').textContent=t.trim());
 (async()=>{try{
  [M,P]=await Promise.all([json('data/models.json'),json('data/plans.json')]);skip=new Set(M.not_counted);
  rows=M.models.map(r=>({id:r[0],n:r[1],k:M.kinds[r[2]],a:r[3],s:r[4],t:r[5],u:r[6],o:r[7],x:r[8],low:(r[1]+' '+r[8].join(' ')).toLowerCase()}));for(const r of rows)byId.set(r.id,r);
- for(const[k,p]of Object.entries(P))for(const m of p.models)byModel.has(m)?byModel.get(m).push(k):byModel.set(m,[k]);
+ for(const[k,p]of Object.entries(P))for(const m of new Set(p.models.flatMap(m=>[m,M.copies?.[m]?.[0]??m])))byModel.has(m)?byModel.get(m).push(k):byModel.set(m,[k]);
  const opt=(v,t)=>`<option value="${esc(v)}">${esc(t)}</option>`,so=opt('','Any status')+ORDER.map(s=>opt(s,ST[s][0])).join('');$('ps').innerHTML=$('ms').innerHTML=so;$('mk').innerHTML=opt('','Any kind')+M.kinds.map(k=>opt(k,KIND[k])).join('');$('ma').innerHTML=opt('','Anywhere')+M.areas.map((a,i)=>[a,i]).filter(a=>!a[0].endsWith('_al')).map(([a,i])=>opt(i,a)).join('');
  $('pg').innerHTML=opt('','All places')+[...new Set(Object.keys(P).map(k=>k.split('/')[0]))].sort((a,b)=>parseInt(a)-parseInt(b)).map(g=>opt(g,g.split('-')[0]+'  '+groupName(g))).join('');
  await refresh();route();setInterval(()=>document.hidden||refresh(),12e4)

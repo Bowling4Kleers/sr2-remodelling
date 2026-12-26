@@ -22,6 +22,8 @@ Groups 1 to 6 are held by genesisdone and Claude.
 - `different`: same size, but another thing. Write why.
 - `undecided`: exists twice or nobody has looked yet. No new work before it is settled.
 
+Models with the same shape have one main number. The others are listed under `copies` in `data/models.json`, do not count and cannot be claimed: remake the main one, the rest is only another paint.
+
 A new plan with the size of an old one is refused until both originals were opened side by side and the answer is written there. If a plan contains an object that is remade already, place that one instead of building it again; `start.py` names it.
 
 ## No part check, no pass

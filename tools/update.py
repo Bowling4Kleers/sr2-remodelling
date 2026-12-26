@@ -53,7 +53,7 @@ def settle(issues,plans,ids,P,today):
     """Oldest claim first. Returns the claims and what to answer to each issue."""
     of={}
     for k,q in plans.items():
-        for m in q['models']:of.setdefault(m,[]).append(k)
+        for m in {x for m in q['models'] for x in(m,repeats.main_of(m) if DOUBLE else m)}:of.setdefault(m,[]).append(k)
     C={k:dict(by=OWNER,since='2026-12-21') for k,q in plans.items() if q.get('ours')};A=[]
     for i in sorted(issues,key=lambda i:i['number']):
         ok,bad=targets(i['title']+'\n'+(i['body'] or ''),plans,ids);old=(today-dt.date.fromisoformat(i['updated_at'][:10])).days
@@ -65,12 +65,12 @@ def settle(issues,plans,ids,P,today):
         for k in ok:C[k]=dict(by=i['user']['login'],issue=i['number'],since=i['created_at'][:10])
         A.append((i,'claimed','Reserved for @'+i['user']['login']+': '+', '.join(f'`{k}`' for k in ok)+f'. Write a comment here at least every three weeks to keep it. When it is ready, open a pull request with `Closes #{i["number"]}` in it. To give it back, close this issue.'))
     return C,A
-def count(rows,skip,plans,P,C):
-    s={}
+def count(rows,skip,plans,P,C,copies={}):
+    s={};main=lambda m:copies.get(m,m) # what is done for a copy is done for the shape it is a copy of
     rank={'finished':4,'fixes':3,'older':2,'planned':1};st={r[0]:0 for r in rows};cl=set()
     for k,q in plans.items():
         v=rank[P.get(k,{}).get('status') or ('planned' if q['plan']!='none' else 'older')]
-        for m in q['models']:
+        for m in map(main,q['models']):
             if m in st:st[m]=max(st[m],v)
             if k in C:cl.add(m)
     for k,q in P.items():
@@ -130,7 +130,7 @@ def main():
         if what in('taken','stale'):api(f'issues/{n}',{'state':'closed','state_reason':'not_planned'},'PATCH')
         print(n,what)
     if N is not None:save('notes.json',N)
-    s=count(rows,skip,plans,P,C);save('claims.json',C);save('state.json',P);save('summary.json',s)
+    s=count(rows,skip,plans,P,C,{int(a):v[0] for a,v in M.get('copies',{}).items()});save('claims.json',C);save('state.json',P);save('summary.json',s)
     f=R/'README.md'
     if f.is_file():
         t=f.read_text(encoding='utf8');line=f'**{s["percent"]:.3f} % finished:** {s["finished"]:,} of {s["models"]:,} models. {s["planned"]:,} have a plan, {s["claimed"]:,} are claimed.'

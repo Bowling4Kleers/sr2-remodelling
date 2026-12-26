@@ -8,6 +8,11 @@ from pathlib import Path
 R=Path(__file__).resolve().parent.parent
 def load(n):return json.loads((R/'data'/n).read_text(encoding='utf8'))
 ROWS={}
+COPY={}
+def main_of(m):
+    "The number that counts for this one: models of the same shape have one main number (data/models.json, copies)."
+    if not COPY:COPY.update({int(a):v[0] for a,v in load('models.json').get('copies',{}).items()} or {0:0})
+    return COPY.get(m,m)
 def size(k):
     if k.startswith('SR2-'):
         if not ROWS:ROWS.update({r[0]:r for r in load('models.json')['models']})
@@ -31,7 +36,9 @@ def refuse(k,plans=None,J=None,built=(),S=None):
     plans=load('plans.json') if plans is None else plans;J=load('repeats.json') if J is None else J
     if k in J.get('repeat',{}):a,w=J['repeat'][k];return f'`{k}` exists already as `{a}`: {w}'
     if re.fullmatch(r'SR2-\d{5}',k):
-        q=[p for p,v in plans.items() if int(k[4:]) in v.get('models',[])];return f'`{k}` belongs to the plan `{q[0]}`: use that one' if q else same(k,plans,J,S)
+        m=main_of(int(k[4:]))
+        if m!=int(k[4:]):return f'`{k}` is the same shape as `SR2-{m:05d}` and does not count by itself: take that one, other colors are only a new paint'
+        q=[p for p,v in plans.items() if m in {main_of(x) for x in v.get('models',[])}];return f'`{k}` belongs to the plan `{q[0]}`: use that one' if q else same(k,plans,J,S)
     if k in built:return None
     for a,b,w in J.get('undecided',[]):
         if k in(a,b):return f'`{k}` may be the same as `{b if k==a else a}`: {w}. It has to be settled in data/repeats.json first'
@@ -43,10 +50,10 @@ def reuse(k,J=None):
     J=load('repeats.json') if J is None else J;v=J.get('other_look',{}).get(k);return f'{k} has the same shape as {v[0]} ({v[1]}): take its shape.py, only the paint is new' if v else None
 def contains(k,plans=None):
     """Objects inside this plan that are remade already under another name: they are placed, not built again."""
-    plans=load('plans.json') if plans is None else plans;S=load('state.json');M={r[0]:r for r in load('models.json')['models']};mine=set(plans.get(k,{}).get('models',[]));out=[]
+    plans=load('plans.json') if plans is None else plans;S=load('state.json');M={r[0]:r for r in load('models.json')['models']};mine={main_of(m) for m in plans.get(k,{}).get('models',[])};out=[]
     for q,v in plans.items():
-        if q==k or S.get(q,{}).get('status') not in('finished','fixes','older') or not mine&set(v['models']):continue
-        z=size(q);out+=[(q,M[m][1]) for m in mine&set(v['models']) if m in M and alike(sorted(float(x) for x in M[m][4]),z)]
+        if q==k or S.get(q,{}).get('status') not in('finished','fixes','older') or not mine&{main_of(m) for m in v['models']}:continue
+        z=size(q);out+=[(q,M[m][1]) for m in mine&{main_of(m) for m in v['models']} if m in M and alike(sorted(float(x) for x in M[m][4]),z)]
     return out
 def every(plans=None,J=None):
     plans=load('plans.json') if plans is None else plans;J=load('repeats.json') if J is None else J;S={k:size(k) for k in plans};bad=[]

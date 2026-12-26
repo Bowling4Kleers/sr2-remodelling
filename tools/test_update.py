@@ -18,6 +18,7 @@ C,A=run([I(1,'Claim: 8-a/bed')],{'8-a/bed':dict(status='finished')});assert A[1]
 assert targets('x; $(rm) `8-a/lamp` SR2-7',plans,ids)==(['8-a/lamp','SR2-00007'],[])
 rows=[[i,'n',0] for i in range(1,9)]+[[9,'far',1]];s=count(rows,{1},plans,{'8-a/lamp':dict(status='finished'),'SR2-00009':dict(status='finished')},{'8-a/bed':{}})
 assert s==dict(models=8,finished=2,built=2,planned=4,claimed=1,percent=25.0),s
+s=count(rows,{1},plans,{'8-a/lamp':dict(status='finished')},{},{2:7});assert s['finished']==2 and s['planned']==4,s # 2 is a copy of 7: 7 counts as finished
 def note(n,t,b,u='amy',state='open',why=None):return dict(I(n,t,u,b=b),state=state,state_reason=why)
 B='### Which model?\r\n\r\n8-a/lamp\r\n\r\n### What should be changed?\r\n\r\nThe switch is\nupside down <b>\r\n\r\n### Seen in\r\n\r\n_No response_'
 N,A=notes([note(1,'Note: 8-a/lamp',B),note(2,'Note: SR2-3','too dark','bob'),note(3,'Note: 8-a/lamp',B,state='closed',why='completed'),note(4,'Note: 8-a/lamp','spam',state='closed',why='not_planned'),note(5,'Note: that lamp','x')],plans,ids,'bob')
@@ -27,5 +28,5 @@ assert {i['number']:w for i,w,_ in A}=={1:'note',2:'note',5:'unclear'}
 import update,repeats;repeats.test();update.DOUBLE=True
 C,A=run([I(1,'Claim: 8-cell-block/alarm-speaker')]);assert A[1]=='taken' and not C.get('8-cell-block/alarm-speaker'),'a repeat cannot be claimed'
 update.DOUBLE=False;assert not repeats.every(),repeats.every()
-import proof;proof.test()
+assert 'same shape' in repeats.refuse('SR2-'+next(iter(repeats.load('models.json')['copies'])).zfill(5));import proof;proof.test()
 print('all claim and note tests pass')
