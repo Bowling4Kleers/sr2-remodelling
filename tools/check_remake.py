@@ -4,6 +4,7 @@ import json,re,struct,sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from proof import read,faults,stamp
+import repeats
 R=Path(__file__).resolve().parent.parent;TOP=dict(sheet=(500,160,50,12),simple=(1500,800,350,120),furniture=(8000,4000,1600,500),device=(12000,5000,2200,700),complex=(35000,15000,6000,2000))
 def triangles(p):
     with open(p,'rb') as f:
@@ -15,6 +16,8 @@ def look(d,by=None):
     except Exception as e:return [f'status.json: {e}']
     k=str(s.get('what'));plans=json.loads((R/'data/plans.json').read_text(encoding='utf8'));C=json.loads((R/'data/claims.json').read_text(encoding='utf8'))
     if k not in plans and not re.fullmatch(r'SR2-\d{5}',k):bad.append('"what" must be a plan name or a number like SR2-00123')
+    w=repeats.refuse(k,plans,built=json.loads((R/'data/state.json').read_text(encoding='utf8')))
+    if w:bad.append(w)
     if d.relative_to(R/'remakes').as_posix()!=k:bad.append(f'the folder must be remakes/{k}')
     if by and C.get(k,{}).get('by','').lower()!=by.lower():bad.append(f'{k} is not claimed by {by}')
     if s.get('status') not in('finished','fixes'):bad.append('"status" must be finished or fixes')
@@ -50,4 +53,5 @@ if __name__=='__main__':
     a=sys.argv[1:];by=a[a.index('--by')+1] if '--by' in a else None;L=[x for x in a if x not in('--by',by)];n=0
     for x in L:
         b=look(Path(x).resolve(),by);n+=len(b);print(x,'OK' if not b else '');[print('  -',q) for q in b]
+    b=repeats.every();n+=len(b);[print('repeat:',q) for q in b]
     sys.exit(bool(n))

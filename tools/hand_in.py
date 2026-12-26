@@ -6,7 +6,7 @@ realistic-model-remaster runs this by itself after `finish` when its rules.json 
 import json,os,re,shutil,subprocess,sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-import proof
+import proof,repeats
 R=Path(__file__).resolve().parent.parent;REPO='genesisdone/sr2-remodelling'
 PRIVATE=re.compile(r"[A-Za-z]:[\\/]+Users[\\/]+[^\\/'\"\n]+|/(?:home|Users)/[^/'\"\s]+")
 def scripts(src,to):
@@ -31,6 +31,8 @@ def main(a):
     if not k:sys.exit('Say which model this is: GROUP/NAME or SR2-00123')
     by=o.get('--by') or run('gh','api','user','-q','.login',capture_output=True).stdout.strip()
     if not by:sys.exit('Give your GitHub name with --by')
+    w=repeats.refuse(k,built=repeats.load('state.json'))
+    if w:sys.exit('Not handed in: '+w)
     d=R/'remakes'/k;new=not d.exists();before=json.loads((d/'status.json').read_text(encoding='utf8')).get('pictures',[]) if (d/'status.json').is_file() else [];C=json.loads((src/'model.json').read_text(encoding='utf8'));print('scripts:',*scripts(src,d))
     b=[] if '--fixes' in flags else proof.make(src,d,src.parent.parent if (src.parent.parent/'checks/match_check.py').is_file() else None)
     if b:sys.exit('Not finished: every part must be compared with a photo of the real one first.\n  - '+'\n  - '.join(b))

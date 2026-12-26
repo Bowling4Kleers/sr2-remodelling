@@ -15,6 +15,15 @@ This file is for AI agents and for people. The building itself is described in [
 
 Groups 1 to 6 are held by genesisdone and Claude.
 
+**The same thing under another name is still the same thing.** The game stores one prop in several places, so two plans can mean one object: the alarm horn was built twice that way. `python tools/repeats.py GROUP/NAME` compares a plan with all others by its size in the game and its object number, and `pick.py`, `start.py`, `hand_in.py`, the claim answers and the check of every pull request use it. What was looked at is in `data/repeats.json`:
+
+- `repeat`: the same thing. It is off the list and cannot be claimed, started or handed in.
+- `other_look`: the same shape in other colors. Take the finished shape, only the paint is new.
+- `different`: same size, but another thing. Write why.
+- `undecided`: exists twice or nobody has looked yet. No new work before it is settled.
+
+A new plan with the size of an old one is refused until both originals were opened side by side and the answer is written there. If a plan contains an object that is remade already, place that one instead of building it again; `start.py` names it.
+
 ## No part check, no pass
 
 A model is finished only when **every single part** of it was compared with a photo of the real part. This holds for everybody, for genesisdone's own models too.

@@ -5,8 +5,9 @@
 import datetime as dt,json,os,re,sys,urllib.request
 from pathlib import Path
 from proof import holds,NOTE
+import repeats
 R=Path(__file__).resolve().parent.parent;D=R/'data';DAYS=21;MOST=5;LONG=2000
-OWNER='genesisdone and Claude'
+OWNER='genesisdone and Claude';DOUBLE=False # main() turns the look for repeats on; the tests bring their own plans
 def load(n,e):
     p=D/n;return json.loads(p.read_text(encoding='utf8')) if p.is_file() else e
 def save(n,x):
@@ -15,7 +16,8 @@ def save(n,x):
 def targets(text,plans,ids):
     """Plan names and model numbers named in a claim, and the ones that do not exist."""
     ok,bad=[],[]
-    for k in re.findall(r'\b\d{1,2}-[a-z0-9-]+/[a-z0-9-]+',text):(ok if k in plans else bad).append(k)
+    gone=repeats.load('repeats.json')['repeat'] # a repeat is known by name, so that the answer can say what it is
+    for k in re.findall(r'\b\d{1,2}-[a-z0-9-]+/[a-z0-9-]+',text):(ok if k in plans or k in gone else bad).append(k)
     for n in re.findall(r'\bSR2-(\d{1,6})\b',text,re.I):
         k=f'SR2-{int(n):05d}';(ok if int(n) in ids else bad).append(k)
     return list(dict.fromkeys(ok)),list(dict.fromkeys(bad))
@@ -37,6 +39,9 @@ def held(k,plans,P,C,of):
         if P.get(q,{}).get('status')=='finished':return f'`{q}` is finished'
         if q in C:return f'`{q}` is held by {C[q]["by"]}'+(f' (#{C[q]["issue"]})' if C[q].get('issue') else '')
     if one(k):return one(k)
+    if DOUBLE:
+        w=repeats.refuse(k,plans,built=P)
+        if w:return w
     if k in plans:
         for m in plans[k]['models']:
             q=f'SR2-{m:05d}'
@@ -113,7 +118,9 @@ def main():
             L=api(f'issues?state=closed&labels=note&per_page=100&page={p}');B+=[i for i in L if 'pull_request' not in i]
             if len(L)<100:break
         N,NA=notes(B,plans,ids,repo.split('/')[0])
-    C,A=settle(issues,plans,ids,P,today)
+    global DOUBLE
+    DOUBLE=True;C,A=settle(issues,plans,ids,P,today)
+    for x in repeats.every(plans):print('REPEAT:',x)
     for i,what,text in A+(NA if N is not None else []):
         has={l['name'] for l in i['labels']}
         if what in has and what!='stale':continue

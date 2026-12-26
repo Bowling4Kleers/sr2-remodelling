@@ -24,5 +24,8 @@ N,A=notes([note(1,'Note: 8-a/lamp',B),note(2,'Note: SR2-3','too dark','bob'),not
 assert [q['issue'] for q in N['8-a/lamp']]==[3,1] and [q['open'] for q in N['8-a/lamp']]==[False,True] and N['8-a/lamp'][1]['text']=='The switch is\nupside down <b>' and 'seen' not in N['8-a/lamp'][1]
 assert N['SR2-00003'][0]['owner'] and N['SR2-00003'][0]['text']=='too dark' and 'owner' not in N['8-a/lamp'][0] and len(N)==2
 assert {i['number']:w for i,w,_ in A}=={1:'note',2:'note',5:'unclear'}
+import update,repeats;repeats.test();update.DOUBLE=True
+C,A=run([I(1,'Claim: 8-cell-block/alarm-speaker')]);assert A[1]=='taken' and not C.get('8-cell-block/alarm-speaker'),'a repeat cannot be claimed'
+update.DOUBLE=False;assert not repeats.every(),repeats.every()
 import proof;proof.test()
 print('all claim and note tests pass')
