@@ -55,7 +55,7 @@ def vinyl(p,w):
  q.dust=q.dust*.5;return under(p,*dirt(p,q,c,sat(r),m,h,s))
 def under(p,c,r,m,h,s):
  "What lies on the skin near by, sweep strip and clamp strips, is only its colour far away."
- k=step(p.x-SHIFT,-1166.,-1168.);c=mix(c,k,(196,197,195));r=r*(1-k)+.4*k;k=step(p.z,2350.,2352.5);return mix(c,k,(44,44,42)),r*(1-k)+.68*k,m,h,s
+ k=step(p.x-SHIFT,-1187.,-1189.);c=mix(c,k,(196,197,195));r=r*(1-k)+.4*k;k=step(p.z,2350.,2352.5);return mix(c,k,(44,44,42)),r*(1-k)+.68*k,m,h,s
 def inside(p,w):
  "Dark hollow between the skins; the lowest hinge row and rods show faintly."
  c=full(p,(38,37,35));u=(p.x-SHIFT)/123.;k=step(np.abs((u%1)-.5),.40,.36)*step(np.abs(p.y),30,26);c=mix(c,.55*k,(92,91,87));e=np.hypot(((u%1)-.5)*123,p.y);c=mix(c,.7*step(e,6,4.5),(24,23,22));c=mix(c,.5*sat(.3+.6*far(p,2.,3)),(70,65,57));m=.4*k;return c,np.full(p.shape,.8,'f'),m,np.full(p.shape,.5,'f')+.05*k,p.slope('Metal041A',4,2.,3)
@@ -69,9 +69,9 @@ def alu(p,w):
  "Satin aluminium, lines along the length; handled near the pull, knocked at bed height."
  c,r,m,h,s=metal(p,w,(198,199,197),'Metal041A',4.,2.0,.36,.03,.12,.0,.8);k0=p.key.split('/')[0]
  if k0=='lead':
-  for i in range(8):d=np.hypot(p.x-X0-19,p.z-1880-60*i)*(np.abs(p.N[...,1])>.7)+99*(np.abs(p.N[...,1])<=.7);k=step(d,4.9,4.1);c=mix(c,.92*k,(18,18,18));m=m*(1-k);h=h-.12*k;r=r+.3*k # air holes
+  for i in range(8):d=np.hypot(p.x-X0-12.5,p.z-1880-60*i)*(np.abs(p.N[...,1])>.7)+99*(np.abs(p.N[...,1])<=.7);k=step(d,4.9,4.1);c=mix(c,.92*k,(18,18,18));m=m*(1-k);h=h-.12*k;r=r+.3*k # air holes
  if not w:return c,r,m,h,s
- q=soil(p);f=far(p,.5,8);g=np.random.default_rng(71+BAY);k=np.exp(-((p.z-1200)/190)**2)*sat(.35+.5*q.hand+.3*f)*(p.x<X0+60);r=r+.16*k;c=mix(c,.16*k,(120,112,98))
+ q=soil(p);f=far(p,.5,8);g=np.random.default_rng(71+BAY);k=np.exp(-((p.z-1200)/190)**2)*sat(.35+.5*q.hand+.3*f)*(p.x<X0+30);r=r+.16*k;c=mix(c,.16*k,(120,112,98))
  side=(p.N[...,1]*np.sign(p.y+.01)>.7)|(p.N[...,0]<-.7)
  for _ in range(26):x,z,L=g.uniform(-22,22),g.uniform(20,1900)**1.0,g.uniform(25,220);t=np.where(np.abs(p.N[...,1])>.7,p.x-X0-19,p.y);k=ga(t-x-.004*(p.z-z),.55)*step(np.abs(p.z-z),L*.5,L*.2)*side*sat(.4+.6*q.cloud);c=mix(c,.6*k,(206,206,202));r=r-.05*k;h=h-.05*k
  for z in(560,610,688,744):z=z+g.normal(0,14);k=np.exp(-((p.z-z)/7)**2)*sat(p.crest*2);h=h-.35*k;c=mix(c,.5*k,(98,95,90)) # dents at bed height
@@ -91,10 +91,10 @@ def nylon(p,w):
  c=full(p,(196,194,184));R=np.hypot(p.x-np.round((p.x-X0-9)/24)*24-X0-9,p.z-2413.4);c=mix(c,step(R,4.2,3.4),(60,59,57));return mix(c,.3*np.ones(p.shape,'f')*(1 if w else 0),(120,112,98)),np.full(p.shape,.5,'f'),np.zeros(p.shape,'f'),np.full(p.shape,.5,'f'),p.slope('Plastic010',4,2.,4)
 def foil(p,w):
  "Maker's foil: grey letters on silver, reading upward."
- k=30;W,H=62.,20.;im=Image.new('RGB',(int(W*k),int(H*k)),(172,172,168));d=ImageDraw.Draw(im);ink=(44,46,50);a=Image.open(BR/'wordmark.png').getchannel('A');a=a.crop(a.getbbox());hh=int(8.2*k);a=a.resize((int(a.width*hh/a.height),hh),Image.LANCZOS)
- F_=ImageFont.truetype(FONT+'arialbd.ttf',int(8.4*k));tw=d.textlength('800M',font=F_);x0=int((W*k-a.width-tw-4*k)/2);im.paste(Image.new('RGB',a.size,ink),(x0,int(3.4*k)),a);d.text((x0+a.width+4*k,7.6*k),'800M',font=F_,fill=ink,anchor='lm')
- d.text((W*k/2,15.6*k),'FOLDING PARTITION',font=ImageFont.truetype(FONT+'arial.ttf',int(3.2*k)),fill=ink,anchor='mm');d.rectangle((k*.7,k*.7,(W-.7)*k,(H-.7)*k),outline=ink,width=10)
- u=p.z-(1650-W/2);v=(X0+18+H/2)-p.x;face=p.N[...,1]<-.6;t=stamp(p,im,W,H,np.float32(u),np.float32(H-(H-v)));g=(1-t.mean(-1)/172.);c,r,m,h,s=metal(p,w,(172,172,168),'Metal009',6.,1.,.34,.05,.3,.0,.6);c=mix(c,.92*sat(g*1.35)*face,ink);m=m*(1-.7*sat(g)*face)
- if w:q=soil(p);e=np.minimum(np.minimum(u,W-u),np.minimum(v,H-v));k_=ga(np.maximum(e,0),1.4)*sat(.4+q.film);c=mix(c,.6*k_,(64,56,44));k_=sat(q.scr*1.3)*sat(.4+.5*q.cloud);c=mix(c,.45*k_,(208,206,198));t_=step(np.hypot(u-W,v-H),5.5,4.);c=mix(c,.7*t_,(120,116,106));h=h+.05*t_;c=mix(c,.25*sat(q.film),(106,98,82))
+ k=30;W,H=40.,16.;im=Image.new('RGB',(int(W*k),int(H*k)),(172,172,168));d=ImageDraw.Draw(im);ink=(44,46,50);a=Image.open(BR/'wordmark.png').getchannel('A');a=a.crop(a.getbbox());hh=int(6.4*k);a=a.resize((int(a.width*hh/a.height),hh),Image.LANCZOS)
+ F_=ImageFont.truetype(FONT+'arialbd.ttf',int(5.2*k));tw=d.textlength('800M',font=F_);x0=int((W*k-a.width-tw-2.4*k)/2);im.paste(Image.new('RGB',a.size,ink),(x0,int(2.6*k)),a);d.text((x0+a.width+2.4*k,5.9*k),'800M',font=F_,fill=ink,anchor='lm')
+ d.text((W*k/2,12.4*k),'FOLDING PARTITION',font=ImageFont.truetype(FONT+'arial.ttf',int(2.7*k)),fill=ink,anchor='mm');d.rectangle((k*.7,k*.7,(W-.7)*k,(H-.7)*k),outline=ink,width=10)
+ u=p.z-(1650-W/2);v=(X0+13.4+H/2)-p.x;face=p.N[...,1]<-.6;t=stamp(p,im,W,H,np.float32(u),np.float32(H-(H-v)));g=(1-t.mean(-1)/172.);c,r,m,h,s=metal(p,w,(172,172,168),'Metal009',6.,1.,.34,.05,.3,.0,.6);c=mix(c,.92*sat(g*1.35)*face,ink);m=m*(1-.7*sat(g)*face)
+ if w:q=soil(p);e=np.minimum(np.minimum(u,W-u),np.minimum(v,H-v));k_=ga(np.maximum(e,0),1.4)*sat(.4+q.film);c=mix(c,.6*k_,(64,56,44));k_=sat(q.scr*1.3)*sat(.4+.5*q.cloud);c=mix(c,.45*k_,(208,206,198));t_=step(np.hypot(u-W,v-H),4.,2.8);c=mix(c,.7*t_,(120,116,106));h=h+.05*t_;c=mix(c,.25*sat(q.film),(106,98,82))
  return c,sat(r),m,h,s
 run(globals())
