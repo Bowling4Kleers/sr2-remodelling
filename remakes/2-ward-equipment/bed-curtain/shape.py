@@ -17,7 +17,7 @@ def _on(f):
  return g
 along,plate=_on(along),_on(plate)
 VI='vinyl';AL='alu';CH='chrome';ZN='zinc';SW='sweep';SE='seal'
-XW=931.;X0=-1217.+SHIFT;XS=X0+38;Z0,Z1=12.,2392.
+XW=931.;X0=-1217.+SHIFT;XS=X0+27.4;Z0,Z1=12.,2392.
 def soften(P,r,n):
  "Round the folds of an open zigzag."
  P=np.array(P,float);o=[P[0]]
@@ -33,7 +33,7 @@ def flats(Q):
   la,lc=np.linalg.norm(a-b),np.linalg.norm(c-b);w=17.;o+=[b+(a-b)/la*min(w,.2*la)*[1,.0],b+(c-b)/lc*min(w,.2*lc)*[1,.0]]
  return np.array(o+[Q[-1]])
 def fold(side):
- s=-1 if side<1 else 1;F=[(x+SHIFT,y) for x,y in (FA if side<1 else FB)];F=[q for q in F if q[0]<XW-32];return np.array([(XS-4,s*39.2),(XS+76,s*40.2)]+F[1:]+[(XW+2,s*37.5)])
+ s=-1 if side<1 else 1;F=[(x+SHIFT,y) for x,y in (FA if side<1 else FB)];F=[q for q in F if q[0]<XW-32];return np.array([(XS,s*39.2),(X0+114,s*40.2)]+F[1:]+[(XW+2,s*37.5)])
 def skin(side,bend=2):
  s=-1 if side<1 else 1;F=fold(side);g=np.random.default_rng(int(abs(SHIFT))+side);Z=np.array([Z0,Z0+34,1150,2300,Z1]);L=[]
  jx=g.normal(0,2.2,(len(Z),len(F)));jy=g.normal(0,1.5,(len(Z),len(F)));jx[-1]=jx[-2];jy[-1]=jy[-2];jx[1]=jx[0]*.8;jy[1]=jy[0]*.8
@@ -68,21 +68,18 @@ def thin_row(P):
   if np.abs(d[:,0]*e[1]-d[:,1]*e[0]).max()>(.5,1.2,4.5,7.)[lod]:k.append(i)
  return P[k+[len(P)-1]]
 def post():
- h=[(38,0),(38,37.5),(35,39.),(3.5,39.),(0,35.5),(0,28),(3,26.5),(3,16),(0,14.6),(-4,13.6),(-4,8),(8,7),(8,0)]
+ h=[(62,0),(62,36.8),(60,38.2),(27.4,38.2),(27.4,39.9),(26.4,40.9),(24.6,40.9),(23.6,39.),(3.5,39.),(0,35.5),(0,28),(3,26.5),(3,16),(0,14.6),(-4,13.6),(-4,8),(8,7),(8,0)]
  L=np.array(h[1:-1]+[(a,-b) for a,b in h[1:-1]][::-1]);L=np.vstack([L,L[:1]])
  L=L+[X0,0]
- with part('lead'):run('p',AL,L[::-1],8.,Z1+2,(.3,.3,.6,.9)[lod])
+ with part('lead'):run('p',AL,L[::-1],8.,Z1+2,(.3,.3,.35,.9)[lod])
  if lod<3:
-  for k,(a,b) in enumerate(((12,1040),(1200,2388))): # grey nose seal, open for the latch
+  for k,(a,b) in enumerate(((12,1126),(1204,2388))): # grey nose seal, open for the latch
    with part(f'seal{k}',1):run('s',SE,ring(20.4,12,5.99,2)+[X0-1.9,0],a,b,.6)
  W_=[(31,39),(31,-39),(0,-39),(0,-30),(4,-28),(4,28),(0,30),(0,39)];M=rounded(W_,[1.2]*8,1)
  with part('wallpost',3):run('w',AL,M+[XW,0],8.,Z1,(.3,.3,.3,.9)[lod])
  if lod>2 and SHIFT<0:return # far away the skin wears their colour: see under() in paint.py; the longest bay has no triangles to spare
- for s in(-1,1): # clamp strips over the ends of the covering
-  f=Fr((XS+3,s*40.4,(Z0+Z1)/2),(1,0,0),(0,0,1)) if s<0 else Fr((XS+3,s*40.4,(Z0+Z1)/2),(-1,0,0),(0,0,1))
-  with part(f'clamp{s}',3):plate('c',AL,box(15,2350),1.6,f,.3)
-  if lod>2:continue
-  for i in range(8):screw(f'clamp_screw{s}{i}',f.at(0,-1050+300*i,1.6,g_turn(i+9*s)),3.5,2.1)
+ if lod>2:return
+ for s in(-1,1):
   g=Fr((XW+15,s*39.,0),(1,0,0),(0,0,1)) if s<0 else Fr((XW+15,s*39.,0),(-1,0,0),(0,0,1))
   if s<0:
    for i,z in enumerate((200,900,1600,2250)):screw(f'wall_screw{i}',g.at(0,z,0,g_turn(i)),4.4,1.6)
@@ -92,7 +89,7 @@ def run(name,kind,sec,a,b,tol=.3):
  n_=max(1,int((b-a)//300));P=np.array([(0,0,a+(b-a)*i/n_) for i in range(n_+1)],float);along(name,kind,sec,P,(1,0,0),caps=True,tol=tol,least=(2,4),dens=1.)
 def pulls():
  for s in(-1,1):
-  f=Fr((XS+39,s*39.7,1209),(1,0,0),(0,0,1)) if s<0 else Fr((XS+39,s*39.7,1209),(-1,0,0),(0,0,1))
+  f=Fr((X0+47,s*39.7,1209),(1,0,0),(0,0,1)) if s<0 else Fr((X0+47,s*39.7,1209),(-1,0,0),(0,0,1))
   # one die cast body (cutaways pages 5 and 7, photo page 4): back as wide as the grip, sloped top with the release bar, half-round foot with the lock
   with part(f'pull_base{s}',2):plate('b',CH,rounded([(-13,-101),(13,-101),(13,103),(-13,103)],[3]*4,2),10.,f,1.6,tol=.6)
   P=[f(0,96,3),f(0,92.5,15),f(0,84,26),f(0,69,34.5),f(0,44,41.5),f(0,14,44),f(0,-15,42.5),f(0,-36,37),f(0,-49,27.5),f(0,-54.5,15),f(0,-55.5,3)]
@@ -109,12 +106,12 @@ def pulls():
   with part(f'lock_plug{s}',0):plate('p',CH,circle(6.4,0,0,16)[:-1],1.5,h.at(0,0,.4),.5,holes=[rr(1.5,6.6,.5,1)],tol=.6)
   for i,a in enumerate((-5.,5.)):screw(f'pull_screw{s}{i}',Fr(f(a,103,6.),f.z,f.x),2.6,.9)
  if lod<3:
-  f=Fr((X0+8,0,1120),(0,-1,0),(0,0,1))
-  with part('latch_plate',0):plate('p',ZN,rr(12.6,150,3,2),2.,f,.3)
-  with part('latch_hook',0):plate('h',ZN,rounded([(-3,-16),(3,-16),(3,16),(-3,16)],[1]*4,1),7,f.at(0,8,1.),.7)
-  for i,y in enumerate((-64,64)):screw(f'latch_screw{i}',f.at(0,y,2.,g_turn(i+3)),3.4,1.8)
-  # maker's foil on the side of the lead post
-  with part('foil',0):plate('m','foil',rr(20,62,1,1),.3,Fr((X0+18,-39.1,1650),(1,0,0),(0,0,1)),0)
+  f=Fr((X0+8,0,1165),(0,-1,0),(0,0,1))
+  with part('latch_plate',0):plate('p',ZN,rr(12.6,76,3,2),2.,f,.3)
+  with part('latch_hook',0):plate('h',ZN,rounded([(-3,-12),(3,-12),(3,12),(-3,12)],[1]*4,1),7,f.at(0,5,1.),.7)
+  for i,y in enumerate((-30,30)):screw(f'latch_screw{i}',f.at(0,y,2.,g_turn(i+3)),3.4,1.8)
+  # brand mark of the game's maker, not on the real one
+  with part('foil',0):plate('m','foil',rr(16,40,1,1),.3,Fr((X0+13.4,-39.1,1650),(1,0,0),(0,0,1)),0)
 def trolley():
  if lod>2:return
  with part('truck',0):plate('t',ZN,rr(34,24,2,1),2.5,Fr((X0+21,0,Z1+2),(1,0,0),(0,1,0)),.4)
