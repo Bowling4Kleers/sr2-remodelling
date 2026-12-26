@@ -42,23 +42,23 @@ def drops(p,seed,n_,R,z,size=(1.5,4.)):
  for _ in range(n_):
   t,h,s=g.uniform(-pi,pi),g.uniform(*z),g.uniform(*size)*.5;u=((a-t+pi)%(2*pi)-pi)*R;v=(p.z-h)*(.8 if g.random()<.6 else .5);d=np.hypot(u,v)/s+.10*patches(p,seed+3,3.);k=np.maximum(k,np.exp(-((d-1)/.17)**2)*(.75-.35*sat(v/s))+.22*(d<1))
  return k
-def glassy(p,w,pr=None,level=None,liquid=(74,43,25),film=None,lime=(),rim=None,fill_seed=5,tone=(150,162,156)):
+def glassy(p,w,pr=None,level=None,liquid=(74,43,25),film=None,lime=(),rim=None,fill_seed=5,tone=(98,110,104)):
  """Clear glass: a seventh as solid as a wall, thicker looking at rim, foot and floor. What stands inside is painted on the inner face.
  Returns color, roughness, metal, height, slope and how solid each point is."""
  p.ao=np.maximum(p.ao,.9) # light goes through glass, so its corners do not darken as those of a solid thing
  z=p.z;out=outside(p);a_,R=polar(p);top=PROF[:,1].max();c=full(p,tone);r=np.full(p.shape,.05,'f');m=np.zeros(p.shape,'f');h=np.full(p.shape,.5,'f');s=.25*p.slope('Plastic010',1.2,3.,64)
- a=np.full(p.shape,.07,'f')+.30*step(z,top-5.5,top-1.5)+.10*step(z,16,4)*(R>.55*PROF[:,0].max())+.05*(p.key.endswith('floor'));c=mix(c,.35*step(z,top-5,top-1),(176,196,188))
+ a=np.full(p.shape,.07,'f')+.30*step(z,top-5.5,top-1.5)+.10*step(z,16,4)*(R>.55*PROF[:,0].max())+.05*(p.key.endswith('floor'));c=mix(c,.5*step(z,top-5,top-1),(112,140,128))
  wave=p.S('SurfaceImperfections008',k=.8,i=31);a=a+.015*n(wave)
  if w:
   q=soil(p);cl=patches(p,41,16);hand=sat(p.S('Fingerprints002',k=9,i=33)*1.4-.15)*step(cl,.1,.9)*out;haze=sat(.35+.35*cl)*(.6+.4*q.film);dr=drops(p,51,16,R.mean(),(.25*top,.92*top))*(~out)+.6*drops(p,57,7,R.mean(),(.1*top,.8*top))*out
-  a=a+.03*haze+.17*hand+.42*dr+.12*q.scr*step(cl,.4,1.2);c=mix(c,sat(.5*haze+.6*dr),(206,205,194));r=r+.16*haze+.22*hand+.3*dr
-  for z0,ww,k in lime:e=ga(z-z0-.9*patches(p,61,9),ww)*(~out)*sat(.45+.5*patches(p,63,6));a=a+k*e;c=mix(c,.8*e,(202,196,178));r=r+.4*e
+  a=a+.03*haze+.17*hand+.42*dr+.12*q.scr*step(cl,.4,1.2);c=mix(c,sat(.5*haze+.6*dr),(164,162,152));r=r+.16*haze+.22*hand+.3*dr
+  for z0,ww,k in lime:e=ga(z-z0-.9*patches(p,61,9),ww)*(~out)*sat(.45+.5*patches(p,63,6));a=a+.6*k*e;c=mix(c,.8*e,(190,184,166));r=r+.4*e
   low=step(z,3.2,.4)*out;a=a+.25*low*sat(.6+.3*cl);c=mix(c,.7*low,(150,144,130));r=r+.35*low
  if level is not None:
   li=np.array(liquid,'f');e=.0 if not w else .35*patches(p,71,7);k=step(z,level+.35+e*.4,level-.35+e*.4)*(~out);thin=step(z,PROF[-1,1]+5,PROF[-1,1])*.25;v=li*(1+.05*n(p.S('SurfaceImperfections008',k=2,i=72)))[...,None]
   up=ga(z-level-1.1,.8)*(~out);col=mix(v,.8*ga(z-level,1.6),li*1.6+8);c=c*(1-k[...,None])+col*k[...,None];a=a*(1-k)+(.95-thin*.2)*k;a=np.maximum(a,.55*up);c=mix(c,.6*up*(1-k),li*1.3+10);r=r*(1-k)+.10*k
   if w and film: # brown film left on the wall where it was swirled, broken edge, runs down
-   f0,zt,wd=film;t=np.abs((a_-f0+180)%360-180)/wd;edge=level+(zt-level)*np.sqrt(np.clip(1-t*t,0,1))+2.6*patches(p,81,9);fm=step(z,edge+1.2,edge-.6)*(z>level-.5)*(~out)*(t<1.02);rr=sat(.55+.20*patches(p,83,5));e2=np.exp(-((z-edge+.6)/1.1)**2)*(~out)*(t<1)*(z>level);a=np.maximum(a,fm*rr);c=mix(c,sat(fm*.9),li*1.5+12);a=a+.35*e2;c=mix(c,.7*e2,li*1.2);r=r+.15*fm
+   f0,zt,wd=film;t=np.abs((a_-f0+180)%360-180)/wd;edge=level+(zt-level)*np.sqrt(np.clip(1-t*t,0,1))+2.6*patches(p,81,9);fm=step(z,edge+1.2,edge-.6)*(z>level-.5)*(~out)*(t<1.02);rr=sat(.30+.16*patches(p,83,5)+.22*np.exp(-np.maximum(edge-z,0)/7.)+.18*np.exp(-np.maximum(z-level,0)/9.));e2=np.exp(-((z-edge+.6)/1.1)**2)*(~out)*(t<1)*(z>level);a=np.maximum(a,fm*rr);c=mix(c,fm,li*(2.1,2.15,1.9));a=a+.35*e2;c=mix(c,.7*e2,li*1.65);r=r+.15*fm
  if level is not None: # the wall in front of the liquid shows the liquid, not a pale veil
   k=step(z,level+1.5,level-.5)*out;c=mix(c,.72*k,np.array(liquid,'f')*1.5+10);a=a*(1-.45*k)
  if pr is not None:
@@ -70,7 +70,7 @@ def glassy(p,w,pr=None,level=None,liquid=(74,43,25),film=None,lime=(),rim=None,f
  return c,sat(r),m,h,s,sat(a)
 def fluid(p,w,base,R,seed=5,bubbles=14,grains=0):
  "Level surface of a dark liquid: amber where it climbs at the wall, a ring of bubbles, some dust floating."
- d=np.hypot(p.x,p.y);li=np.array(base,'f');c=li*(1+.05*n(p.S('SurfaceImperfections008',k=1.4,i=seed)))[...,None];e=step(d,R-6.5,R-.8);c=mix(c,.75*e,li*1.9+14);r=np.full(p.shape,.06,'f');a=.96-.16*e;h=np.full(p.shape,.5,'f')
+ d=np.hypot(p.x,p.y);li=np.array(base,'f');c=li*1.3*(1+.05*n(p.S('SurfaceImperfections008',k=1.4,i=seed)))[...,None];e=step(d,R-6.5,R-.8);c=mix(c,.75*e,li*1.9+14);r=np.full(p.shape,.06,'f');a=.96-.16*e;h=np.full(p.shape,.5,'f')
  g=np.random.default_rng(seed)
  for i in range(bubbles*(w>0)):
   t=g.normal(.9,.5);q=R-g.uniform(1.6,3.6) if i%4 else g.uniform(.2,.9)*R;s_=g.uniform(.5,1.5);k=np.hypot(p.x-q*np.cos(t),p.y-q*np.sin(t))/s_;b=np.exp(-((k-1)/.22)**2);c=mix(c,.6*b,li*2.6+30);h=h+.05*b;r=r+.1*b
