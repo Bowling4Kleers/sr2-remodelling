@@ -32,7 +32,7 @@
    "Casters without fork and brake"
   ],
   "keep": "General form with two shelves and two handles",
-  "picture": "utility-cart.jpg"
+  "picture": "Plans/2-ward-equipment/current/utility-cart.jpg"
  },
  "counterpart": {
   "variant": "Pedigo CDS-145 utility cart with two-end grips, rails as on a double-rail hospital instrument trolley",
@@ -189,6 +189,13 @@
     "cut-out rims",
     "wheel dirt along the edge",
     "dull boot marks"
+   ],
+   "made_from": [
+    {
+     "model": "2-ward-equipment/four-shelf-cart",
+     "part": "shelves",
+     "change": "other size, turned-down edge"
+    }
    ]
   },
   {
@@ -209,6 +216,18 @@
     "weld beads 3 mm",
     "socket for the caster stem",
     "chips at bed height"
+   ],
+   "made_from": [
+    {
+     "model": "2-ward-equipment/four-shelf-cart",
+     "part": "posts",
+     "change": "other length"
+    },
+    {
+     "model": "2-ward-equipment/bedside-monitor",
+     "part": "leg-frames",
+     "change": "round tube in place of square"
+    }
    ]
   },
   {
@@ -308,6 +327,16 @@
     "two bearing plates",
     "axle nut",
     "hair at the axle"
+   ],
+   "shared_part": [
+    "caster-plate-5in"
+   ],
+   "made_from": [
+    {
+     "model": "2-ward-equipment/bedside-monitor",
+     "part": "casters",
+     "change": "other wheel color"
+    }
    ]
   },
   {
@@ -347,7 +376,11 @@
    "photos": [
     "g2-utility-cart-corner",
     "g2-utility-cart-caster"
-   ]
+   ],
+   "standard": "pan-m6",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 6: 1 | 12 | 4.6 | 3 | 6.8 | 6.7"
   },
   {
    "id": "rail-screw",
@@ -356,14 +389,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    8,
-    8,
-    3
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 8,
    "where": "rail post feet",
    "photos": [
     "g2-utility-cart-double-rail"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    8,
+    8,
+    3
    ]
   },
   {
@@ -381,7 +423,12 @@
    "where": "lower rail tabs",
    "photos": [
     "g2-utility-cart-rails-open"
-   ]
+   ],
+   "standard": "hex-bolt-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 4: 0.7 | 7 | 2.92 | 2.68 | 3 | 2.8",
+   "size_note": "9 is the washer face, the hexagon takes a 7 mm wrench"
   },
   {
    "id": "handle-screw",
@@ -390,14 +437,23 @@
    "drive": "Phillips",
    "finish": "black",
    "size_mm": [
-    9,
-    9,
-    1
+    9.2,
+    9.2,
+    2.5
    ],
    "count": 4,
    "where": "below the grip bars",
    "photos": [
     "g2-utility-cart-handle"
+   ],
+   "standard": "flat-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_965",
+   "says": "M 5: 0.8 | 2.5 | 9.2 | 2 | 4.6 | 4.4",
+   "measured": [
+    9,
+    9,
+    1
    ]
   },
   {
@@ -407,14 +463,23 @@
    "drive": "13 mm wrench",
    "finish": "zinc",
    "size_mm": [
-    13,
-    60,
-    13
+    13.0,
+    13.0,
+    5.45
    ],
    "count": 4,
    "where": "casters",
    "photos": [
     "g2-utility-cart-caster2"
+   ],
+   "standard": "hex-bolt-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 8: 1.25 | 13 | 5.45 | 5.15 | 5.54 | 5.06",
+   "measured": [
+    13,
+    60,
+    13
    ]
   }
  ],
@@ -792,7 +857,14 @@
   "Caster beside g2-utility-cart-caster"
  ],
  "reuse": [
-  "caster and steel sheet shared with four-shelf-cart"
+  "caster and steel sheet shared with four-shelf-cart",
+  "Can become instrument-tray pan: top-shelf",
+  "Can be made from four-shelf-cart shelves: lower-shelf (other size, turned-down edge)",
+  "Can be made from four-shelf-cart posts: legs (other length)",
+  "Can be made from bedside-monitor leg-frames: legs (round tube in place of square)",
+  "Shared part caster-plate-5in (Swivel caster, plate mount): casters",
+  "Can be made from bedside-monitor casters: casters (other wheel color)",
+  "Can become roll-cart casters: casters"
  ],
  "decisions": [
   {
@@ -870,6 +942,66 @@
  "shared": {
   "places": [
    "prison riot and infirmary rooms (sr2_intsrmisprison02), three carts"
+  ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "top-shelf",
+   "lower-shelf",
+   "legs",
+   "top-rails",
+   "lower-rail",
+   "handles",
+   "handle-arms"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "shelf sizes: the dealers give 41-1/2 x 22 x 38-1/4 in overall and 5 in casters only; Pedigo sheet still needed",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "caster-plate-5in",
+    "name": "Swivel caster, plate mount",
+    "parts": [
+     "casters"
+    ],
+    "how": "one build, wheel size and brake change",
+    "also_in": [
+     "bedside-monitor",
+     "four-shelf-cart",
+     "gurney",
+     "roll-cart"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "legs",
+    "made_from": "four-shelf-cart posts",
+    "change": "other length"
+   },
+   {
+    "part": "lower-shelf",
+    "made_from": "four-shelf-cart shelves",
+    "change": "other size, turned-down edge"
+   },
+   {
+    "part": "casters",
+    "made_from": "bedside-monitor casters",
+    "change": "other wheel color"
+   },
+   {
+    "part": "legs",
+    "made_from": "bedside-monitor leg-frames",
+    "change": "round tube in place of square"
+   }
   ]
  },
  "photo_sources": {

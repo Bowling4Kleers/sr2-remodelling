@@ -168,6 +168,13 @@
     "rib tops polished",
     "brown line in the ribs",
     "pointer print worn at the outside"
+   ],
+   "made_from": [
+    {
+     "model": "2-ward-equipment/centrifuge",
+     "part": "timer-knob",
+     "change": "other pointer and size"
+    }
    ]
   },
   {
@@ -189,7 +196,10 @@
     "film cracked round 3",
     "grease around the column"
    ],
-   "count": 12
+   "count": 12,
+   "shared_part": [
+    "metal-keypad"
+   ]
   },
   {
    "id": "stop-start",
@@ -312,7 +322,10 @@
     "one pad pressed flat",
     "dust ring"
    ],
-   "count": 4
+   "count": 4,
+   "shared_part": [
+    "rubber-foot"
+   ]
   },
   {
    "id": "cord",
@@ -332,6 +345,9 @@
     "kinks of the packing folds",
     "grease and dust",
     "paper tag rest"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   },
   {
@@ -352,6 +368,9 @@
     "relief rings",
     "rating letters molded",
     "scuffs"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   }
  ],
@@ -363,14 +382,23 @@
    "drive": "Torx T15, one with pin",
    "finish": "zinc blackened",
    "size_mm": [
-    8.4,
-    8.4,
+    7.98,
+    7.98,
     12
    ],
    "count": 10,
    "where": "four original places and six at the hood edge",
    "photos": [
     "g4-mwbackscrews"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    8.4,
+    8.4,
+    12
    ]
   },
   {
@@ -380,14 +408,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    8,
-    8,
+    7.98,
+    7.98,
     10
    ],
    "count": 8,
    "where": "four corners of each side as in the original",
    "photos": [
     "g4-mw1590panel"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    8,
+    8,
+    10
    ]
   },
   {
@@ -397,14 +434,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    8,
-    8,
+    7.26,
+    7.26,
     14
    ],
    "count": 4,
    "where": "feet centers",
    "photos": [
     "g4-mwbottom"
+   ],
+   "standard": "flat-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FLAT 8: A 0.287/0.285, H 0.1/None in",
+   "measured": [
+    8,
+    8,
+    14
    ]
   }
  ],
@@ -983,7 +1029,13 @@
  ],
  "reuse": [
   "plug and outlet slots of the outlet plan",
-  "digit form of the seven-bar clock can serve other office clocks"
+  "digit form of the seven-bar clock can serve other office clocks",
+  "Can be made from centrifuge timer-knob: dial (other pointer and size)",
+  "Shared part metal-keypad (Keypads): keys",
+  "Shared part rubber-foot (Screw-on rubber foot): feet",
+  "Shared part power-cord (Power cord and plug): cord",
+  "Can become coffee-maker cord: cord",
+  "Shared part power-cord (Power cord and plug): plug"
  ],
  "open": [],
  "original": {
@@ -1062,20 +1114,24 @@
  },
  "lods": [
   {
-   "triangles": 15000,
-   "keeps": "dial ribs, louvres, mesh layer, plate and cord"
+   "triangles": 12000,
+   "keeps": "dial ribs, louvres, mesh layer, plate and cord",
+   "level": "LOD0"
   },
   {
-   "triangles": 5500,
-   "keeps": "louvres and holes in the normal map, cavity simple"
+   "triangles": 5000,
+   "keeps": "louvres and holes in the normal map, cavity simple",
+   "level": "LOD1"
   },
   {
    "triangles": 1700,
-   "keeps": "bow handle, dial, lit display, straight cord"
+   "keeps": "bow handle, dial, lit display, straight cord",
+   "level": "LOD2"
   },
   {
    "triangles": 260,
-   "keeps": "original build with lit display"
+   "keeps": "original build with lit display",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -1165,6 +1221,130 @@
    "union hall, homes and a restaurant, 8 in 6 parts of the game"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "wrap",
+   "side-vents",
+   "door",
+   "window",
+   "handle",
+   "control-strip",
+   "display",
+   "dial",
+   "keys",
+   "stop-start",
+   "door-latches",
+   "cavity",
+   "back-plate",
+   "bottom-plate",
+   "feet",
+   "cord"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Sears PartsDirect, GE JE1590WC01",
+    "source": "https://searspartsdirect.com/model/5joi47ytg1-000432/ge-je1590wc01-countertop-microwave-parts",
+    "page": "page 1",
+    "shows": "parts by diagram with numbers"
+   },
+   {
+    "kind": "parts list",
+    "title": "AppliancePartsPros, GE JE1590WH02",
+    "source": "https://www.appliancepartspros.com/microwave-parts-for-ge-je1590wh02.html",
+    "page": "page 1",
+    "shows": "parts with numbers"
+   }
+  ],
+  "parts": [
+   {
+    "part": "door-latches",
+    "real_name": "door latch with its interlock switch",
+    "number": "WB02X11096 and WB24X10047"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "cord",
+     "plug"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "dvd-player",
+     "coffee-maker",
+     "floor-fan",
+     "floor-fan-with-cord",
+     "fridge",
+     "water-cooler",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "bench-scale",
+     "hotplate",
+     "x-ray-illuminator",
+     "power-strip"
+    ]
+   },
+   {
+    "kit": "rubber-foot",
+    "name": "Screw-on rubber foot",
+    "parts": [
+     "feet"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "compact-scale",
+     "hotplate",
+     "dvd-player",
+     "coffee-maker",
+     "desk-phone",
+     "broken-tv",
+     "bench-scale",
+     "computer",
+     "printer"
+    ]
+   },
+   {
+    "kit": "metal-keypad",
+    "name": "Keypads",
+    "parts": [
+     "keys"
+    ],
+    "how": "keys differ, one layout",
+    "also_in": [
+     "alarm-keypad",
+     "door-keypad",
+     "inmate-pay-phone",
+     "dispatch-console",
+     "snack-machine"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "dial",
+    "made_from": "centrifuge timer-knob",
+    "change": "other pointer and size"
+   }
+  ]
+ },
  "photo_sources": {
   "g4-mwdaewoo": {
    "object": "microwave",
@@ -1219,6 +1399,21 @@
   "g4-mwwarning": {
    "object": "microwave",
    "source": "https://www.edn.com/dissecting-a-malcontent-and-moist-microwave-oven/",
+   "license": "unstated, reference use only"
+  },
+  "g4-mw1590panel": {
+   "object": "microwave",
+   "source": "https://web.archive.org/web/20010610175442/http://www.geappliances.com:80/specsheet/je1590wc/003677322.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-mw1590": {
+   "object": "microwave",
+   "source": "https://web.archive.org/web/20010610175442/http://www.geappliances.com:80/specsheet/je1590wc/003677322.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-mw740": {
+   "object": "microwave",
+   "source": "https://web.archive.org/web/20020302045837/http://geappliances.com:80/specsheet/je740wy/972130094.jpg",
    "license": "unstated, reference use only"
   }
  }

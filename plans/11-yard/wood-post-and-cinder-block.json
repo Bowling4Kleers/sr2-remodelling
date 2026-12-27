@@ -58,7 +58,8 @@
    "where": "in the post, bent",
    "photos": [
     "g11-wp-rot"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -68,7 +69,12 @@
  "marks": [],
  "reuse": [
   "block for other junk corners",
-  "post strips from tower-door planks"
+  "post strips from tower-door planks",
+  "Shared part weathered-lumber (Sawn weathered lumber): post",
+  "Can become picket-fence post: post",
+  "Can become dock-railing posts: post",
+  "Can become burning-barrel standing-post: post",
+  "Shared part weathered-lumber (Sawn weathered lumber): nails"
  ],
  "open": [],
  "simple": true,
@@ -205,6 +211,9 @@
     "upper end cut slightly slanted with star crack",
     "lower end rotten and rounded 60 mm",
     "old bolt hole 14 mm through at 420 mm"
+   ],
+   "shared_part": [
+    "weathered-lumber"
    ]
   },
   {
@@ -224,6 +233,9 @@
    "details": [
     "one bent flat",
     "rust streak below each"
+   ],
+   "shared_part": [
+    "weathered-lumber"
    ]
   }
  ],
@@ -386,20 +398,24 @@
  },
  "lods": [
   {
-   "triangles": 2600,
-   "keeps": "block 1500 with rounded cores, ears, broken corner; post 1100 with real checks, knots and nails"
+   "triangles": 1500,
+   "keeps": "block 1500 with rounded cores, ears, broken corner; post 1100 with real checks, knots and nails",
+   "level": "LOD0"
   },
   {
-   "triangles": 900,
-   "keeps": "block with tapered cores and ears, post with twist and one check"
+   "triangles": 800,
+   "keeps": "block with tapered cores and ears, post with twist and one check",
+   "level": "LOD1"
   },
   {
    "triangles": 320,
-   "keeps": "block with square cores and ears, post 8 sides"
+   "keeps": "block with square cores and ears, post 8 sides",
+   "level": "LOD2"
   },
   {
    "triangles": 90,
-   "keeps": "the original boxes"
+   "keeps": "the original boxes",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -430,6 +446,80 @@
    "why": "They stand at different places in SR2 and can be reused singly."
   }
  ],
+ "needs": {},
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "block openings",
+   "original": "Two holes with straight walls",
+   "real": "Tapered cores with rounded corners",
+   "photos": [
+    "g11-cb-stretch"
+   ],
+   "build": "Two tapered cores, thick webs and rough faces"
+  },
+  {
+   "feature": "post",
+   "original": "A straight clean bar",
+   "real": "Checked and rotten wood with bent nails",
+   "photos": [
+    "g11-wp-rot"
+   ],
+   "build": "Checks along the grain, soft rotten end, three nails"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison yard corner",
+   "docks",
+   "any building site"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US727427",
+    "source": "https://patents.google.com/patent/US727427A/en",
+    "page": "page 1",
+    "shows": "machine and mould that shape the hollow block"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "the patent shows the machine, not the block: ASTM C90 or a maker's block sheet is still needed",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "weathered-lumber",
+    "name": "Sawn weathered lumber",
+    "parts": [
+     "post",
+     "nails"
+    ],
+    "how": "one finish and end-grain set",
+    "also_in": [
+     "plywood-and-post",
+     "dock-railing",
+     "propane-shelf",
+     "picket-fence",
+     "tower-door",
+     "police-bench",
+     "transverse-beam",
+     "park-bench",
+     "burning-barrel"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g11-wp-rot": {
    "object": "wood post and cinder block",

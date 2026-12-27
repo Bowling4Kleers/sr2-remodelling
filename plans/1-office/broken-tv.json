@@ -259,6 +259,13 @@
     "radial cracks open 0.3 to 1.2 wide",
     "three missing chips",
     "whole glass left at the upper left that still mirrors"
+   ],
+   "made_from": [
+    {
+     "model": "1-office/small-tv",
+     "part": "tube",
+     "change": "smash the front, show the neck behind"
+    }
    ]
   },
   {
@@ -485,6 +492,9 @@
     "clamped flat lead",
     "loose strand",
     "print worn"
+   ],
+   "shared_part": [
+    "tv-rear"
    ]
   },
   {
@@ -505,6 +515,9 @@
     "four rivets",
     "bent corner",
     "scratched print"
+   ],
+   "shared_part": [
+    "tv-rear"
    ]
   },
   {
@@ -525,6 +538,9 @@
     "swivel sockets",
     "rust round the screws",
     "rub marks beside the balls"
+   ],
+   "shared_part": [
+    "tv-rear"
    ]
   },
   {
@@ -546,6 +562,16 @@
     "flattened kink with wrinkle",
     "ball tips, left one loose and tilted",
     "tarnish in streaks"
+   ],
+   "shared_part": [
+    "tv-rear"
+   ],
+   "made_from": [
+    {
+     "model": "1-office/small-tv",
+     "part": "aerial",
+     "change": "bend one rod, snap the other"
+    }
    ]
   },
   {
@@ -567,6 +593,9 @@
     "staples",
     "splayed feet",
     "missing pad with bare screw"
+   ],
+   "shared_part": [
+    "rubber-foot"
    ]
   },
   {
@@ -587,6 +616,9 @@
     "strain relief",
     "flat plug with two blades",
     "cracks in the outer skin"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   }
  ],
@@ -598,15 +630,24 @@
    "drive": "Phillips no. 1",
    "finish": "nickel, rusty in the cross",
    "size_mm": [
-    5.1,
-    5.1,
-    1.8
+    5.6,
+    5.6,
+    1.65
    ],
    "count": 4,
    "where": "corners of the control panel",
    "photos": [
     "pc-screws",
     "g1-bktv-front"
+   ],
+   "standard": "flat-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_965",
+   "says": "M 3: 0.5 | 1.65 | 5.6 | 1 | 2.9 | 2.8",
+   "measured": [
+    5.1,
+    5.1,
+    1.8
    ]
   },
   {
@@ -616,15 +657,24 @@
    "drive": "Phillips no. 2",
    "finish": "black oxide",
    "size_mm": [
-    8.2,
-    8.2,
-    3
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 8,
    "where": "four on the rear shell and four on the hood plate",
    "photos": [
     "g1-bktv-back",
     "g1-bktv-hood"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    8.2,
+    8.2,
+    3
    ]
   },
   {
@@ -634,14 +684,23 @@
    "drive": "slot",
    "finish": "dull nickel",
    "size_mm": [
-    9.9,
-    9.9,
-    3
+    9.2,
+    9.2,
+    2.5
    ],
    "count": 2,
    "where": "aerial foot",
    "photos": [
     "g1-bktv-aerial"
+   ],
+   "standard": "flat-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_965",
+   "says": "M 5: 0.8 | 2.5 | 9.2 | 2 | 4.6 | 4.4",
+   "measured": [
+    9.9,
+    9.9,
+    3
    ]
   },
   {
@@ -651,14 +710,23 @@
    "drive": "no drive",
    "finish": "aluminum",
    "size_mm": [
-    4.5,
-    4.5,
-    1.2
+    4.4,
+    4.4,
+    1.5
    ],
    "count": 4,
    "where": "corners of the rating plate",
    "photos": [
     "g1-bktv-back"
+   ],
+   "standard": "round-rivet-m2.5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "2.5: 4.4 | 2.37 | 1.5 | 1.25",
+   "measured": [
+    4.5,
+    4.5,
+    1.2
    ]
   }
  ],
@@ -1330,20 +1398,24 @@
  },
  "lods": [
   {
-   "triangles": 29500,
-   "keeps": "26 shards, crack ribbons, ripple rings, slats, open slots, knob ribs, tube steps, screws"
+   "triangles": 12000,
+   "keeps": "26 shards, crack ribbons, ripple rings, slats, open slots, knob ribs, tube steps, screws",
+   "level": "LOD0"
   },
   {
-   "triangles": 8400,
-   "keeps": "12 shards, main crack ribbons, slats, slots 1 deep, knob 20 sided; outline within 1 percent"
+   "triangles": 5000,
+   "keeps": "12 shards, main crack ribbons, slats, slots 1 deep, knob 20 sided; outline within 1 percent",
+   "level": "LOD1"
   },
   {
    "triangles": 1700,
-   "keeps": "one glass face with hole, slat block, hood, rods 5 sided; outline within 2 percent"
+   "keeps": "one glass face with hole, slat block, hood, rods 5 sided; outline within 2 percent",
+   "level": "LOD2"
   },
   {
    "triangles": 380,
-   "keeps": "box with hood, painted front, rods as thin strips; outline within 4 percent"
+   "keeps": "box with hood, painted front, rods as thin strips; outline within 4 percent",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -1370,7 +1442,15 @@
  "reuse": [
   "two blade plug from the ward cord photos",
   "screw heads from the shared screw set",
-  "flat aerial lead also fits small-tv"
+  "flat aerial lead also fits small-tv",
+  "Can be made from small-tv tube: tube-glass (smash the front, show the neck behind)",
+  "Shared part tv-rear (Small television parts): terminal-block",
+  "Shared part tv-rear (Small television parts): rating-plate",
+  "Shared part tv-rear (Small television parts): aerial-foot",
+  "Shared part tv-rear (Small television parts): aerial-rods",
+  "Can be made from small-tv aerial: aerial-rods (bend one rod, snap the other)",
+  "Shared part rubber-foot (Screw-on rubber foot): base-feet",
+  "Shared part power-cord (Power cord and plug): mains-cord"
  ],
  "decisions": [
   {
@@ -1465,6 +1545,117 @@
  ],
  "shared": {
   "single": "Its own prop without a fixed place in SR2; one broken set is placed by hand, and the crack pattern would look copied if it stood twice in a room."
+ },
+ "needs": {
+  "photo of the part alone": [
+   "front-frame",
+   "tube-bezel",
+   "tube-glass",
+   "crack-web",
+   "tube-inside",
+   "control-panel",
+   "channel-dial",
+   "channel-knob",
+   "speaker-slats",
+   "speaker-cloth",
+   "rear-shell",
+   "tube-hood",
+   "terminal-block",
+   "rating-plate",
+   "aerial-foot"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Sanyo 91C40N Sams Photofact folder with cabinet parts list; none found free so far",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "tv-rear",
+    "name": "Small television parts",
+    "parts": [
+     "aerial-rods",
+     "aerial-foot",
+     "terminal-block",
+     "rating-plate"
+    ],
+    "how": "same small parts, own cases",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "stereo",
+     "dvd-player"
+    ]
+   },
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "mains-cord"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "stereo",
+     "dvd-player",
+     "coffee-maker",
+     "floor-fan",
+     "floor-fan-with-cord",
+     "fridge",
+     "microwave",
+     "water-cooler",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "bench-scale",
+     "hotplate",
+     "x-ray-illuminator",
+     "power-strip"
+    ]
+   },
+   {
+    "kit": "rubber-foot",
+    "name": "Screw-on rubber foot",
+    "parts": [
+     "base-feet"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "compact-scale",
+     "hotplate",
+     "dvd-player",
+     "coffee-maker",
+     "desk-phone",
+     "microwave",
+     "bench-scale",
+     "computer",
+     "printer"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "aerial-rods",
+    "made_from": "small-tv aerial",
+    "change": "bend one rod, snap the other"
+   },
+   {
+    "part": "tube-glass",
+    "made_from": "small-tv tube",
+    "change": "smash the front, show the neck behind"
+   }
+  ]
  },
  "photo_sources": {
   "g1-bktv-front": {

@@ -51,14 +51,23 @@
    "drive": "Phillips no. 2",
    "finish": "zinc",
    "size_mm": [
-    8,
-    8,
-    2.6
+    7.98,
+    7.98,
+    2.3
    ],
    "count": 2,
    "where": "end tabs of the outlet strip",
    "photos": [
     "g12-rc-wrap"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    8,
+    8,
+    2.6
    ]
   },
   {
@@ -68,14 +77,23 @@
    "drive": "Phillips no. 2",
    "finish": "stainless",
    "size_mm": [
-    9.5,
-    9.5,
-    3
+    9.27,
+    9.27,
+    2.65
    ],
    "count": 4,
    "where": "base plates of the cord hooks",
    "photos": [
     "g12-rc-worn"
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in",
+   "measured": [
+    9.5,
+    9.5,
+    3
    ]
   },
   {
@@ -93,7 +111,8 @@
    "where": "one on the inner side of each leg socket",
    "photos": [
     "g12-rc-gusset"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "axle-nuts",
@@ -102,15 +121,24 @@
    "drive": "9/16 inch wrench",
    "finish": "bright zinc",
    "size_mm": [
-    14.3,
-    14.3,
-    9
+    14.27,
+    14.27,
+    8.34
    ],
    "count": 8,
    "where": "both ends of the four wheel axles",
    "photos": [
     "g12-rc-castr2",
     "g12-rc-wheel"
+   ],
+   "standard": "hex-nut-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.2_table_4",
+   "says": "3/8: 16 | 24 | 0.628 | 0.650 | 0.551 | 0.562 | 0.320 | 0.337 | 0.210 | 0.227",
+   "measured": [
+    14.3,
+    14.3,
+    9
    ]
   }
  ],
@@ -144,7 +172,8 @@
    "brand": "Anderson & Sons",
    "brand_file": "Library/brands/logos/anderson-sons.png",
    "brand_texture": "b24_signbig2_wo",
-   "brand_use": "the cut artwork itself, sharp up to 32 mm"
+   "brand_use": "the cut artwork itself, sharp up to 32 mm",
+   "only_here": false
   },
   {
    "id": "cart-plate",
@@ -155,7 +184,8 @@
     6
    ],
    "place": "directly below the logo plate",
-   "sits": "stamped"
+   "sits": "stamped",
+   "only_here": false
   },
   {
    "id": "strip-label",
@@ -169,7 +199,8 @@
    "sits": "flat print",
    "brand": "ULTOR",
    "brand_file": "none, plain text in the letters of Models/Office/Brand/wordmark.png",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   },
   {
    "id": "prison-stencil",
@@ -180,11 +211,12 @@
     14
    ],
    "place": "middle of the closed rear, between hooks and outlet strip",
-   "sits": "thin worn paint",
+   "sits": "thin worn paint; separate removable layer, left off where the prop stands elsewhere",
    "brand": "Stilwater Correctional (stencil)",
    "brand_file": "Library/brands/cut/stilwater-correctional-stencil.png",
    "brand_texture": "pi_intsignage_co",
-   "brand_use": "the cut artwork itself, sharp up to 79 mm"
+   "brand_use": "the cut artwork itself, sharp up to 79 mm",
+   "only_here": true
   },
   {
    "id": "asset-sticker",
@@ -195,16 +227,20 @@
     20
    ],
    "place": "rear upper left corner",
-   "sits": "flat silver sticker, one edge torn",
+   "sits": "flat silver sticker, one edge torn; separate removable layer, left off where the prop stands elsewhere",
    "brand": "Stilwater Correctional (stencil)",
    "brand_file": "Library/brands/cut/stilwater-correctional-stencil.png",
    "brand_texture": "pi_intsignage_co",
-   "brand_use": "name in plain text only, the artwork would be too small or too soft here (sharp up to 79 mm)"
+   "brand_use": "name in plain text only, the artwork would be too small or too soft here (sharp up to 79 mm)",
+   "only_here": true
   }
  ],
  "reuse": [
   "plug and cord section from 1-office plans",
-  "caster parts can serve other carts of the prison"
+  "caster parts can serve other carts of the prison",
+  "Shared part caster-plate-5in (Swivel caster, plate mount): casters",
+  "Can be made from utility-cart casters: casters (larger wheel, rubber tread)",
+  "Shared part wire-pull (Wire pull 4 in centers): handles"
  ],
  "open": [],
  "dimensions": [
@@ -384,6 +420,16 @@
     "tread flat worn and grey",
     "hair and thread at two axles",
     "one brake pedal on two of them"
+   ],
+   "shared_part": [
+    "caster-plate-5in"
+   ],
+   "made_from": [
+    {
+     "model": "2-ward-equipment/utility-cart",
+     "part": "casters",
+     "change": "larger wheel, rubber tread"
+    }
    ]
   },
   {
@@ -403,6 +449,9 @@
    "details": [
     "middle polished by hands",
     "heat color round the welds"
+   ],
+   "shared_part": [
+    "wire-pull"
    ]
   },
   {
@@ -617,19 +666,23 @@
  "lods": [
   {
    "triangles": 4900,
-   "keeps": "flanges, handles, wound cord with 6 sides, hooks, outlets, forks and nuts"
+   "keeps": "flanges, handles, wound cord with 6 sides, hooks, outlets, forks and nuts",
+   "level": "LOD0"
   },
   {
    "triangles": 1800,
-   "keeps": "cord as three bundles, wheels 14 sides, outlets in the map"
+   "keeps": "cord as three bundles, wheels 14 sides, outlets in the map",
+   "level": "LOD1"
   },
   {
    "triangles": 520,
-   "keeps": "case with open side, shelf, legs, wheels 8 sides"
+   "keeps": "case with open side, shelf, legs, wheels 8 sides",
+   "level": "LOD2"
   },
   {
    "triangles": 190,
-   "keeps": "original shape"
+   "keeps": "original shape",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -662,6 +715,154 @@
    "why": "The original shape wins and photographed carts have such half shelves too."
   }
  ],
+ "needs": {},
+ "class": "device",
+ "limits": [
+  {
+   "feature": "case",
+   "original": "Thin box with a steel photo",
+   "real": "Folded sheet with returned edges and spot welds",
+   "photos": [
+    "g12-rc-worn"
+   ],
+   "build": "Folds, hems and weld marks, dents on the top"
+  },
+  {
+   "feature": "casters",
+   "original": "Black discs on sticks",
+   "real": "Fork, ball race, cover, axle and tyre",
+   "photos": [
+    "g12-rc-wheel"
+   ],
+   "build": "Full caster with brake, each turned differently"
+  },
+  {
+   "feature": "outlet strip",
+   "original": "Printed picture of outlets",
+   "real": "Steel strip with real sockets, switch and cord",
+   "photos": [
+    "g12-rc-black"
+   ],
+   "build": "Real openings, switch, clips and cord on the hooks"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison infirmary",
+   "corridor"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US4550956",
+    "source": "https://patents.google.com/patent/US4550956/en",
+    "page": "page 1",
+    "shows": "case cart, walls, door, handle and casters"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US3059204",
+    "source": "https://patents.google.com/patent/US3059204/en",
+    "page": "page 1",
+    "shows": "multi outlet strip with contacts and cover"
+   },
+   {
+    "kind": "parts drawing",
+    "title": "Colson 2 series casters",
+    "source": "https://www.accesscasters.com/content/PDF/colson-2-series-top-plate.pdf",
+    "page": "page 20-21",
+    "shows": "caster with plate, wheel, tread and height by size"
+   }
+  ],
+  "parts": [
+   {
+    "part": "case",
+    "real_name": "top, base, side and back wall",
+    "number": "ref 12, 14, 28 and 16"
+   },
+   {
+    "part": "handles",
+    "real_name": "handle",
+    "number": "ref 60"
+   },
+   {
+    "part": "outlet-strip",
+    "real_name": "cover with receptacles",
+    "number": "ref 14 and 25"
+   },
+   {
+    "part": "casters",
+    "real_name": "4 in swivel caster with top plate",
+    "number": "2.04256.445",
+    "sizes": [
+     {
+      "on": "casters",
+      "span": "round",
+      "mm": 101.6,
+      "source": "https://www.accesscasters.com/content/PDF/colson-2-series-top-plate.pdf",
+      "says": "4 in wheel"
+     },
+     {
+      "on": "casters",
+      "span": "high",
+      "mm": 130.2,
+      "source": "https://www.accesscasters.com/content/PDF/colson-2-series-top-plate.pdf",
+      "says": "load height 5-1/8 in"
+     }
+    ]
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "caster-plate-5in",
+    "name": "Swivel caster, plate mount",
+    "parts": [
+     "casters"
+    ],
+    "how": "one build, wheel size and brake change",
+    "also_in": [
+     "bedside-monitor",
+     "four-shelf-cart",
+     "utility-cart",
+     "gurney"
+    ]
+   },
+   {
+    "kit": "wire-pull",
+    "name": "Wire pull 4 in centers",
+    "parts": [
+     "handles"
+    ],
+    "how": "one build",
+    "also_in": [
+     "base-cabinet",
+     "wall-cabinet",
+     "two-door-cabinet",
+     "glass-door-cabinet",
+     "lab-desk",
+     "visitor-counter-with-glass"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "casters",
+    "made_from": "utility-cart casters",
+    "change": "larger wheel, rubber tread"
+   }
+  ]
+ },
  "photo_sources": {
   "g12-rc-wrap": {
    "object": "roll cart",

@@ -250,6 +250,13 @@
     "Centers 24 mm left of the middle and 244 mm right of it, as on the real unit",
     "Left knob at OFF, right knob 30 degrees toward HI",
     "White numerals round the face edge, half worn"
+   ],
+   "made_from": [
+    {
+     "model": "2-ward-equipment/air-supply",
+     "part": "knob",
+     "change": "larger, black, white pointer"
+    }
    ]
   },
   {
@@ -289,6 +296,9 @@
    "details": [
     "Front right disc pressed 1 mm flatter",
     "Counter dirt on the lower 2 mm"
+   ],
+   "shared_part": [
+    "rubber-foot"
    ]
   },
   {
@@ -309,6 +319,9 @@
     "Two bends of 40 mm radius, one flat kink",
     "Molded grip ribs on the plug",
     "Grease film on the first 200 mm"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   }
  ],
@@ -320,14 +333,23 @@
    "drive": "Phillips no. 2",
    "finish": "zinc, light rust",
    "size_mm": [
-    7,
-    2.4,
+    6.68,
+    6.68,
     9.5
    ],
    "count": 4,
    "where": "pan floor, 30 mm in from each corner, up into the shell",
    "photos": [
     "screw-632-hex"
+   ],
+   "standard": "pan-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 6: A 0.27/0.256, H 0.082/0.072 in",
+   "measured": [
+    7,
+    2.4,
+    9.5
    ]
   },
   {
@@ -337,14 +359,23 @@
    "drive": "Phillips no. 2",
    "finish": "zinc",
    "size_mm": [
-    8,
-    2.5,
+    7.98,
+    7.98,
     12
    ],
    "count": 4,
    "where": "sunk in the middle of each foot",
    "photos": [
     "screw-632-hex"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    8,
+    2.5,
+    12
    ]
   },
   {
@@ -362,7 +393,11 @@
    "where": "on the centre stud under each plate, seen through the pan slots",
    "photos": [
     "g3-hot-plate-under"
-   ]
+   ],
+   "standard": "hex-nut-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_934",
+   "says": "M 8: 1.25 | 1 | / | 6.5 | 6.14 | 13 | 14.38"
   }
  ],
  "moving": [
@@ -749,20 +784,24 @@
  },
  "lods": [
   {
-   "triangles": 14500,
-   "keeps": "every part with fluted knobs, rings and cord"
+   "triangles": 12000,
+   "keeps": "every part with fluted knobs, rings and cord",
+   "level": "LOD0"
   },
   {
-   "triangles": 5200,
-   "keeps": "flutes and bead in the normal map, 32-sided plates, cord 6-sided"
+   "triangles": 5000,
+   "keeps": "flutes and bead in the normal map, 32-sided plates, cord 6-sided",
+   "level": "LOD1"
   },
   {
    "triangles": 1500,
-   "keeps": "case, plates, knobs, four feet, short cord"
+   "keeps": "case, plates, knobs, four feet, short cord",
+   "level": "LOD2"
   },
   {
    "triangles": 260,
-   "keeps": "case box and two 16-sided plates"
+   "keeps": "case box and two 16-sided plates",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -785,7 +824,11 @@
   "Underside with pan slots, label and feet"
  ],
  "reuse": [
-  "NEMA 5-15 plug and black cord: same part as the ward devices use"
+  "NEMA 5-15 plug and black cord: same part as the ward devices use",
+  "Can be made from air-supply knob: knobs (larger, black, white pointer)",
+  "Can become centrifuge timer-knob: knobs",
+  "Shared part rubber-foot (Screw-on rubber foot): feet",
+  "Shared part power-cord (Power cord and plug): cord"
  ],
  "decisions": [
   {
@@ -887,6 +930,154 @@
    "multiplayer copy of the prison"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "housing",
+   "bottom-pan",
+   "plates",
+   "spill-rings",
+   "knobs",
+   "lamps",
+   "feet"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "catalogue",
+    "title": "Cadco commercial catalogue, October 2006, DKR-S2 double portable range",
+    "source": "https://web.archive.org/web/20061025014629/http://www.cadco-ltd.com/Cadco2006_Oct_Catalog_RV01.pdf",
+    "page": "page 15",
+    "shows": "width, height, depth without carton, both plate sizes, signal lights, controls, power"
+   }
+  ],
+  "parts": [
+   {
+    "part": "plates",
+    "real_name": "cast iron elements",
+    "number": "DKR-S2",
+    "sizes": [
+     {
+      "on": "plates",
+      "span": "larger plate",
+      "mm": 181.0,
+      "source": "https://web.archive.org/web/20061025014629/http://www.cadco-ltd.com/Cadco2006_Oct_Catalog_RV01.pdf",
+      "says": "7-1/8\" dia."
+     },
+     {
+      "on": "plates",
+      "span": "smaller plate",
+      "mm": 152.4,
+      "source": "https://web.archive.org/web/20061025014629/http://www.cadco-ltd.com/Cadco2006_Oct_Catalog_RV01.pdf",
+      "says": "6\" dia."
+     }
+    ]
+   },
+   {
+    "part": "housing",
+    "real_name": "stainless housing, black enamel on the KR-1",
+    "number": "DKR-S2",
+    "sizes": [
+     {
+      "on": "housing",
+      "span": "x",
+      "mm": 489.0,
+      "source": "https://web.archive.org/web/20061025014629/http://www.cadco-ltd.com/Cadco2006_Oct_Catalog_RV01.pdf",
+      "says": "19 1/4\""
+     },
+     {
+      "on": "housing",
+      "span": "y",
+      "mm": 279.4,
+      "source": "https://web.archive.org/web/20061025014629/http://www.cadco-ltd.com/Cadco2006_Oct_Catalog_RV01.pdf",
+      "says": "11\""
+     },
+     {
+      "on": "housing",
+      "span": "z with feet",
+      "mm": 63.5,
+      "source": "https://web.archive.org/web/20061025014629/http://www.cadco-ltd.com/Cadco2006_Oct_Catalog_RV01.pdf",
+      "says": "2 1/2\""
+     }
+    ]
+   },
+   {
+    "part": "lamps",
+    "real_name": "signal light, one a burner",
+    "number": "none: named in the catalogue"
+   },
+   {
+    "part": "knobs",
+    "real_name": "infinite heat control, one a burner",
+    "number": "none: named in the catalogue"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "cord"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "dvd-player",
+     "coffee-maker",
+     "floor-fan",
+     "floor-fan-with-cord",
+     "fridge",
+     "microwave",
+     "water-cooler",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "bench-scale",
+     "x-ray-illuminator",
+     "power-strip"
+    ]
+   },
+   {
+    "kit": "rubber-foot",
+    "name": "Screw-on rubber foot",
+    "parts": [
+     "feet"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "compact-scale",
+     "dvd-player",
+     "coffee-maker",
+     "desk-phone",
+     "microwave",
+     "broken-tv",
+     "bench-scale",
+     "computer",
+     "printer"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "knobs",
+    "made_from": "air-supply knob",
+    "change": "larger, black, white pointer"
+   }
+  ]
+ },
  "photo_sources": {
   "g3-hot-plate-top": {
    "object": "hotplate",
@@ -912,6 +1103,21 @@
    "object": "6-32 hex washer head Phillips case screw",
    "source": "https://commons.wikimedia.org/wiki/File:6-32_computer_screw_with_hexagonal_head_and_Phillips_drive.png",
    "license": "Public domain"
+  },
+  "g3-hot-kr1": {
+   "object": "hotplate",
+   "source": "https://web.archive.org/web/20061025014629/http://www.cadco-ltd.com/Cadco2006_Oct_Catalog_RV01.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g3-hot-pcr2": {
+   "object": "hotplate",
+   "source": "https://web.archive.org/web/20071228040257/http://www.broilking.com:80/model_pcr-2s.html",
+   "license": "unstated, reference use only"
+  },
+  "g3-hot-dkr-close": {
+   "object": "hotplate",
+   "source": "https://web.archive.org/web/20061025014629/http://www.cadco-ltd.com/Cadco2006_Oct_Catalog_RV01.pdf",
+   "license": "unstated, reference use only"
   }
  }
 }

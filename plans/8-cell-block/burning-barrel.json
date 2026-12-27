@@ -163,6 +163,13 @@
     "block-cracked char",
     "clean brown wood on the upper back side",
     "two bent nails 60 long at the top"
+   ],
+   "made_from": [
+    {
+     "model": "11-yard/wood-post-and-cinder-block",
+     "part": "post",
+     "change": "char instead of grey wood, burnt end"
+    }
    ]
   },
   {
@@ -183,6 +190,9 @@
     "burnt tips",
     "one split 160 long opened 6 wide",
     "nail holes 4 across"
+   ],
+   "shared_part": [
+    "weathered-lumber"
    ]
   },
   {
@@ -202,6 +212,9 @@
    "details": [
     "clean saw-cut end with char rim 9 thick",
     "orange-brown scorched band 50 wide"
+   ],
+   "shared_part": [
+    "weathered-lumber"
    ]
   },
   {
@@ -282,6 +295,9 @@
     "radial folds to the neck",
     "melted lip with drops 4 to 12",
     "three holes with shrunken rims"
+   ],
+   "shared_part": [
+    "zip-bag"
    ]
   },
   {
@@ -319,7 +335,11 @@
    "where": "post top and wide board end",
    "photos": [
     "g8-heap-char-frame"
-   ]
+   ],
+   "standard": "nail-8d",
+   "known": "standard",
+   "source": "https://us.misumi-ec.com/blog/nail-size-chart-and-nail-diameter-table/",
+   "says": "8d: length 64mm, shank 0.131 in, head 5/16″"
   }
  ],
  "glow": [
@@ -340,7 +360,8 @@
     90
    ],
    "place": "middle of the lid, border 12 from the edge",
-   "sits": "printed into the cardboard, burnt away with it"
+   "sits": "printed into the cardboard, burnt away with it",
+   "only_here": false
   }
  ],
  "materials": [
@@ -568,20 +589,24 @@
  },
  "lods": [
   {
-   "triangles": 6200,
-   "keeps": "Boards 10 sides with burnt tips, paper turns, box edge and flaps, sculpted bag folds, lumps, cans, nails"
+   "triangles": 1500,
+   "keeps": "Boards 10 sides with burnt tips, paper turns, box edge and flaps, sculpted bag folds, lumps, cans, nails",
+   "level": "LOD0"
   },
   {
-   "triangles": 2400,
-   "keeps": "Boards 8 sides, bag folds halved, no nails, lumps as one relief"
+   "triangles": 800,
+   "keeps": "Boards 8 sides, bag folds halved, no nails, lumps as one relief",
+   "level": "LOD1"
   },
   {
-   "triangles": 700,
-   "keeps": "Boards 5 sides, bag 60 triangles, box and roll simple"
+   "triangles": 350,
+   "keeps": "Boards 5 sides, bag 60 triangles, box and roll simple",
+   "level": "LOD2"
   },
   {
-   "triangles": 190,
-   "keeps": "Original outline: boards as boxes, bag skirt of 12 corners"
+   "triangles": 120,
+   "keeps": "Original outline: boards as boxes, bag skirt of 12 corners",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -607,7 +632,11 @@
  ],
  "reuse": [
   "char and ash sheet shared with junk-mattress",
-  "charred lumber also fits the plank tripods Object42 and Object43 (779 by 1501 by 1632) of the riot rooms"
+  "charred lumber also fits the plank tripods Object42 and Object43 (779 by 1501 by 1632) of the riot rooms",
+  "Can be made from wood-post-and-cinder-block post: standing-post (char instead of grey wood, burnt end)",
+  "Shared part weathered-lumber (Sawn weathered lumber): long-boards",
+  "Shared part weathered-lumber (Sawn weathered lumber): wide-board",
+  "Shared part zip-bag (Plastic film and bags): bag"
  ],
  "decisions": [
   {
@@ -640,6 +669,100 @@
    "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
   ],
   "keep": "outline, proportions and colors of the original"
+ },
+ "needs": {
+  "photo of the part alone": [
+   "standing-post",
+   "long-boards",
+   "wide-board",
+   "leaning-board",
+   "newspaper-roll",
+   "pizza-box"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "char",
+   "original": "Black picture on straight boxes",
+   "real": "Cracked char in squares, thin burnt ends",
+   "photos": [
+    "g8-heap-char-close"
+   ],
+   "build": "Square char cracks in relief, burnt ends pointed"
+  },
+  {
+   "feature": "rubbish bag",
+   "original": "Flat skirt",
+   "real": "Thin film, melted edge and folds",
+   "photos": [
+    "g8-bag-plastic-bag"
+   ],
+   "build": "Film with folds and melted holes"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison riot rooms",
+   "alleys",
+   "beach"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "nothing to list: lumber sizes (ALSC PS 20) and a pizza box blank size",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "weathered-lumber",
+    "name": "Sawn weathered lumber",
+    "parts": [
+     "long-boards",
+     "wide-board"
+    ],
+    "how": "one finish and end-grain set",
+    "also_in": [
+     "wood-post-and-cinder-block",
+     "plywood-and-post",
+     "dock-railing",
+     "propane-shelf",
+     "picket-fence",
+     "tower-door",
+     "police-bench",
+     "transverse-beam",
+     "park-bench"
+    ]
+   },
+   {
+    "kit": "zip-bag",
+    "name": "Plastic film and bags",
+    "parts": [
+     "bag"
+    ],
+    "how": "one film finish",
+    "also_in": [
+     "drug-bag",
+     "round-trash-can-and-lid",
+     "loose-trash"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "standing-post",
+    "made_from": "wood-post-and-cinder-block post",
+    "change": "char instead of grey wood, burnt end"
+   }
+  ]
  },
  "photo_sources": {
   "g8-heap-burnt-heap": {

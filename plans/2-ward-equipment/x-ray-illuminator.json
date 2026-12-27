@@ -30,7 +30,7 @@
    "No tube light pattern behind the sheet"
   ],
   "keep": "The place on the wall and the overall width",
-  "picture": "x-ray-illuminator.jpg"
+  "picture": "Plans/2-ward-equipment/current/x-ray-illuminator.jpg"
  },
  "counterpart": {
   "variant": "Two Maxant Techline two-film wall viewers side by side, grips and switches as on the Wolf Trimline of 1997",
@@ -271,6 +271,9 @@
     "one box warmer at the left film",
     "darker ends",
     "flicker starter shadow"
+   ],
+   "shared_part": [
+    "fluorescent"
    ]
   },
   {
@@ -412,6 +415,9 @@
     "grommet nut",
     "two wall clips",
     "paint touch from the wall"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   },
   {
@@ -441,15 +447,24 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    8,
-    8,
-    2.8
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 8,
    "where": "sides, two at top and two at bottom",
    "photos": [
     "g2-x-ray-illuminator-edge",
     "g2-x-ray-illuminator-rating"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    8,
+    8,
+    2.8
    ]
   },
   {
@@ -459,15 +474,24 @@
    "drive": "Phillips",
    "finish": "nickel",
    "size_mm": [
-    6,
-    6,
-    2
+    6.0,
+    6.0,
+    2.4
    ],
    "count": 12,
    "where": "grip rails",
    "photos": [
     "g2-x-ray-illuminator-half-lit",
     "g2-x-ray-illuminator-off"
+   ],
+   "standard": "pan-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3: 0.5 | 6 | 2.4 | 1 | 3.1 | 3",
+   "measured": [
+    6,
+    6,
+    2
    ]
   },
   {
@@ -486,7 +510,11 @@
    "photos": [
     "g2-x-ray-illuminator-exploded",
     "g2-x-ray-illuminator-mounting"
-   ]
+   ],
+   "standard": "flat-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FLAT 8: A 0.287/0.285, H 0.1/None in"
   },
   {
    "id": "rear-screw",
@@ -495,14 +523,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    6,
-    6,
-    2
+    6.0,
+    6.0,
+    2.4
    ],
    "count": 12,
    "where": "rear sheet edge",
    "photos": [
     "g2-x-ray-illuminator-exploded"
+   ],
+   "standard": "pan-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3: 0.5 | 6 | 2.4 | 1 | 3.1 | 3",
+   "measured": [
+    6,
+    6,
+    2
    ]
   }
  ],
@@ -951,7 +988,9 @@
  ],
  "reuse": [
   "rocker switch from the shared switches",
-  "outlet and plug from the shared cables"
+  "outlet and plug from the shared cables",
+  "Shared part fluorescent (Fluorescent tube, lampholder, ballast cover): tubes",
+  "Shared part power-cord (Power cord and plug): cord"
  ],
  "decisions": [
   {
@@ -1034,6 +1073,158 @@
  "shared": {
   "single": "One pair of viewers in the prison infirmary beside the operating place; the four films belong to this wall."
  },
+ "needs": {
+  "photo of the part alone": [
+   "opal-sheets",
+   "lower-rail",
+   "switches",
+   "film-elbow",
+   "film-spine",
+   "film-hand",
+   "film-pelvis",
+   "rear-shell",
+   "wall-screws",
+   "cord",
+   "rating-plate"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Maxant Techline manual TP1000, rev. 1/15/2005",
+    "source": "https://web.archive.org/web/20060117035423/http://www.maxant.com:80/admin/main_copy/images/TechlineManual1.pdf",
+    "page": "page 18",
+    "shows": "housing pulled apart: plexiglass, wireway covers with screws, lamps, one ballast a panel, switches, serial plate"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Maxant Techline manual TP1000, drawing TS466",
+    "source": "https://web.archive.org/web/20060117035423/http://www.maxant.com:80/admin/main_copy/images/TechlineManual1.pdf",
+    "page": "page 10",
+    "shows": "outer sizes, keyhole slots, film retainer, lamp type, cord place"
+   }
+  ],
+  "parts": [
+   {
+    "part": "housing",
+    "real_name": "body, 18 gauge welded steel",
+    "number": "TS466 drawing",
+    "sizes": [
+     {
+      "on": "housing",
+      "span": "height of one row",
+      "mm": 533.4,
+      "source": "https://web.archive.org/web/20060117035423/http://www.maxant.com:80/admin/main_copy/images/TechlineManual1.pdf",
+      "says": "21."
+     },
+     {
+      "on": "housing",
+      "span": "depth",
+      "mm": 76.2,
+      "source": "https://web.archive.org/web/20060117035423/http://www.maxant.com:80/admin/main_copy/images/TechlineManual1.pdf",
+      "says": "3."
+     }
+    ]
+   },
+   {
+    "part": "opal-sheets",
+    "real_name": "plexiglass, lift up then out",
+    "number": "none: named in the drawing"
+   },
+   {
+    "part": "grip-rail",
+    "real_name": "roller gravity film retainer",
+    "number": "none: named in the drawing"
+   },
+   {
+    "part": "lower-rail",
+    "real_name": "wireway cover, two slotted hex head screws",
+    "number": "none: named in the drawing"
+   },
+   {
+    "part": "switches",
+    "real_name": "on/off switching module",
+    "number": "none: named in the drawing"
+   },
+   {
+    "part": "tubes",
+    "real_name": "fluorescent lamp",
+    "number": "F15T8D as printed on the drawing"
+   },
+   {
+    "part": "rating-plate",
+    "real_name": "product serial number plate",
+    "number": "none: named in the drawing"
+   },
+   {
+    "part": "cord",
+    "real_name": "line cord, 8 ft, NEMA 5-15P, 3 wire",
+    "number": "none: named in the drawing"
+   },
+   {
+    "part": "wall-screws",
+    "sizes": [
+     {
+      "on": "wall-screws",
+      "span": "largest head",
+      "mm": 9.5,
+      "source": "https://web.archive.org/web/20060117035423/http://www.maxant.com:80/admin/main_copy/images/TechlineManual1.pdf",
+      "says": "3/8 MAX HD. DIA."
+     }
+    ]
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "cord"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "dvd-player",
+     "coffee-maker",
+     "floor-fan",
+     "floor-fan-with-cord",
+     "fridge",
+     "microwave",
+     "water-cooler",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "bench-scale",
+     "hotplate",
+     "power-strip"
+    ]
+   },
+   {
+    "kit": "fluorescent",
+    "name": "Fluorescent tube, lampholder, ballast cover",
+    "parts": [
+     "tubes"
+    ],
+    "how": "one build at three lengths",
+    "also_in": [
+     "fluorescent",
+     "cell-fluorescent",
+     "reading-light",
+     "snack-machine"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g2-x-ray-illuminator-four": {
    "object": "x ray illuminator",
@@ -1088,6 +1279,16 @@
   "g2-x-ray-illuminator-film-spine": {
    "object": "x ray illuminator",
    "source": "https://pxhere.com/en/photo/1196482",
+   "license": "unstated, reference use only"
+  },
+  "g2-x-ray-illuminator-exploded": {
+   "object": "Maxant Techline exploded drawing, manual of January 2005",
+   "source": "https://web.archive.org/web/20060117035423/http://www.maxant.com:80/admin/main_copy/images/TechlineManual1.pdf (Techline manual TP1000 REV 1/15/2005, page 18)",
+   "license": "unstated, reference use only"
+  },
+  "g2-x-ray-illuminator-mounting": {
+   "object": "Maxant Techline surface mount drawing, manual of January 2005",
+   "source": "https://web.archive.org/web/20060117035423/http://www.maxant.com:80/admin/main_copy/images/TechlineManual1.pdf (Techline manual TP1000 REV 1/15/2005, page 10)",
    "license": "unstated, reference use only"
   }
  }

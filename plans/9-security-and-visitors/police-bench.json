@@ -248,6 +248,9 @@
    "details": [
     "kick marks",
     "open joint 2 at the floor"
+   ],
+   "shared_part": [
+    "weathered-lumber"
    ]
   },
   {
@@ -296,14 +299,23 @@
    "drive": "not visible in the photo, dark hole only",
    "finish": "dark",
    "size_mm": [
-    9,
-    9,
-    6
+    8.83,
+    8.83,
+    2.95
    ],
    "count": 10,
    "where": "five on the outer face of each end upright: three in a line at seat height, two close together below the cap, as on the photographed end",
    "photos": [
     "g9-pew-end"
+   ],
+   "standard": "flat-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FLAT 10: A 0.362/0.333, H 0.116/None in",
+   "measured": [
+    9,
+    9,
+    6
    ]
   }
  ],
@@ -471,19 +483,23 @@
  "lods": [
   {
    "triangles": 3600,
-   "keeps": "rounded seat nose, hollowed seats, separate boards and cap, foot mouldings"
+   "keeps": "rounded seat nose, hollowed seats, separate boards and cap, foot mouldings",
+   "level": "LOD0"
   },
   {
    "triangles": 1300,
-   "keeps": "hollow and joints in the normal map"
+   "keeps": "hollow and joints in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 420,
-   "keeps": "boxes with one bevel on seat nose"
+   "keeps": "boxes with one bevel on seat nose",
+   "level": "LOD2"
   },
   {
    "triangles": 110,
-   "keeps": "outline of uprights, seat and back"
+   "keeps": "outline of uprights, seat and back",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -505,7 +521,8 @@
   "In the hall with its wall"
  ],
  "reuse": [
-  "oak wood set is shared with prison-bar-stool in a lighter tint"
+  "oak wood set is shared with prison-bar-stool in a lighter tint",
+  "Shared part weathered-lumber (Sawn weathered lumber): risers"
  ],
  "decisions": [
   {
@@ -520,6 +537,82 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "uprights",
+   "seats",
+   "backs",
+   "cap-rails",
+   "rear-panels",
+   "risers",
+   "seat-blocks",
+   "foot-mouldings"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "boards",
+   "original": "Flat brown slabs",
+   "real": "Bent and glued boards with joints and pegs",
+   "photos": [
+    "g9-pew-front"
+   ],
+   "build": "Seat hollow, board joints, worn front edge"
+  },
+  {
+   "feature": "ends",
+   "original": "Straight blocks",
+   "real": "Shaped end panels let into the seat",
+   "photos": [
+    "g9-pew-end"
+   ],
+   "build": "End panels with cap, seat let in"
+  }
+ ],
+ "shared": {
+  "places": [
+   "visitor hall",
+   "courthouse",
+   "church"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "church pew maker's sheet with end, seat and back sizes",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "weathered-lumber",
+    "name": "Sawn weathered lumber",
+    "parts": [
+     "risers"
+    ],
+    "how": "one finish and end-grain set",
+    "also_in": [
+     "wood-post-and-cinder-block",
+     "plywood-and-post",
+     "dock-railing",
+     "propane-shelf",
+     "picket-fence",
+     "tower-door",
+     "transverse-beam",
+     "park-bench",
+     "burning-barrel"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g9-pew-front": {
    "object": "police bench",

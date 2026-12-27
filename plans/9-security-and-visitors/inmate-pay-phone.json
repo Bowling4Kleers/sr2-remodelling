@@ -342,6 +342,9 @@
    "details": [
     "keys 2, 5, 8 and 0 most polished",
     "stamps filled black"
+   ],
+   "shared_part": [
+    "metal-keypad"
    ]
   },
   {
@@ -361,6 +364,9 @@
    "details": [
     "shadow gap of 2 at the moving hook",
     "scratches from the handset neck"
+   ],
+   "shared_part": [
+    "phone-handset"
    ]
   },
   {
@@ -380,6 +386,16 @@
    "details": [
     "seam line round the grip",
     "caps glued, no thread gap"
+   ],
+   "shared_part": [
+    "phone-handset"
+   ],
+   "made_from": [
+    {
+     "model": "1-office/desk-phone",
+     "part": "handset",
+     "change": "black, screwless caps, armored cord"
+    }
    ]
   },
   {
@@ -449,15 +465,24 @@
    "drive": "Phillips no. 3",
    "finish": "zinc, dull",
    "size_mm": [
-    15,
-    15,
-    3
+    14.21,
+    14.21,
+    3.59
    ],
    "count": 4,
    "where": "floor of the shell, 260 x 180 apart",
    "photos": [
     "g9-phone-shell-sign",
     "g9-phone-shell-inside"
+   ],
+   "standard": "truss-1-4",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "TRUSS 1/4: A 0.573/0.546, H 0.15/0.133 in",
+   "measured": [
+    15,
+    15,
+    3
    ]
   },
   {
@@ -467,14 +492,23 @@
    "drive": "Phillips no. 2",
    "finish": "zinc",
    "size_mm": [
-    8,
-    8,
-    2.5
+    7.57,
+    7.57,
+    2.88
    ],
    "count": 2,
    "where": "ends of the sign channel",
    "photos": [
     "g9-phone-shell-side"
+   ],
+   "standard": "round-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 8: A 0.309/0.287, H 0.12/0.107 in",
+   "measured": [
+    8,
+    8,
+    2.5
    ]
   },
   {
@@ -484,15 +518,24 @@
    "drive": "two curved notches",
    "finish": "steel",
    "size_mm": [
-    13,
-    13,
-    2
+    11.62,
+    11.62,
+    4.25
    ],
    "count": 1,
    "where": "right edge of the faceplate, 118 above its lower end",
    "photos": [
     "g9-phone-1c-top",
     "g9-phone-1c"
+   ],
+   "standard": "round-1-4",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 1/4: A 0.472/0.443, H 0.175/0.16 in",
+   "measured": [
+    13,
+    13,
+    2
    ]
   }
  ],
@@ -516,7 +559,8 @@
     60
    ],
    "place": "head sign, centered, blue .10 .42 .70, heavy plain letters",
-   "sits": "printed flat on the sign"
+   "sits": "printed flat on the sign",
+   "only_here": false
   },
   {
    "id": "steps",
@@ -527,7 +571,8 @@
     34
    ],
    "place": "upper left of the coin panel, with coin hand, ear and finger pictures",
-   "sits": "printed plate set flush in the panel"
+   "sits": "printed plate set flush in the panel",
+   "only_here": false
   },
   {
    "id": "coins",
@@ -538,7 +583,8 @@
     34
    ],
    "place": "right of the coin slot",
-   "sits": "stamped and filled black"
+   "sits": "stamped and filled black",
+   "only_here": false
   },
   {
    "id": "release",
@@ -549,7 +595,8 @@
     5
    ],
    "place": "below the release lever",
-   "sits": "stamped and filled black"
+   "sits": "stamped and filled black",
+   "only_here": false
   },
   {
    "id": "upper-card",
@@ -560,7 +607,8 @@
     62
    ],
    "place": "card window above the cradle, blue head band, black and red text",
-   "sits": "under a clear window, flat"
+   "sits": "under a clear window, flat",
+   "only_here": false
   },
   {
    "id": "lower-card",
@@ -571,7 +619,8 @@
     66
    ],
    "place": "lower card window",
-   "sits": "under a clear window, flat"
+   "sits": "under a clear window, flat",
+   "only_here": false
   },
   {
    "id": "return",
@@ -582,7 +631,8 @@
     18
    ],
    "place": "coin return flap",
-   "sits": "stamped"
+   "sits": "stamped",
+   "only_here": false
   }
  ],
  "materials": [
@@ -894,20 +944,24 @@
  },
  "lods": [
   {
-   "triangles": 15500,
-   "keeps": "real holes in the inner sides, all keys, cord as turned strip, cup and slot depth"
+   "triangles": 12000,
+   "keeps": "real holes in the inner sides, all keys, cord as turned strip, cup and slot depth",
+   "level": "LOD0"
   },
   {
-   "triangles": 5200,
-   "keeps": "holes in the opacity mask, cord as 8-sided tube with normal map, keys as boxes"
+   "triangles": 5000,
+   "keeps": "holes in the opacity mask, cord as 8-sided tube with normal map, keys as boxes",
+   "level": "LOD1"
   },
   {
    "triangles": 1450,
-   "keeps": "faceplate parts in the normal map, handset 60 triangles, cord 5-sided"
+   "keeps": "faceplate parts in the normal map, handset 60 triangles, cord 5-sided",
+   "level": "LOD2"
   },
   {
    "triangles": 320,
-   "keeps": "shell, sign, phone block and one bent cord strip"
+   "keeps": "shell, sign, phone block and one bent cord strip",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -932,7 +986,12 @@
  ],
  "reuse": [
   "armored cord strip can serve ward-phone and any other wall phone",
-  "key block shape shared with alarm-keypad"
+  "key block shape shared with alarm-keypad",
+  "Shared part metal-keypad (Keypads): keypad",
+  "Can become desk-phone keypad: keypad",
+  "Shared part phone-handset (Telephone handset, coil cord, hook): cradle",
+  "Shared part phone-handset (Telephone handset, coil cord, hook): handset",
+  "Can be made from desk-phone handset: handset (black, screwless caps, armored cord)"
  ],
  "decisions": [
   {
@@ -957,6 +1016,143 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "punched-sides",
+   "back-board",
+   "shelf-lip",
+   "head-sign",
+   "housing",
+   "faceplate",
+   "coin-parts",
+   "keypad",
+   "cradle",
+   "handset",
+   "cord",
+   "vault",
+   "coin-return"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "phone",
+   "original": "A flat picture",
+   "real": "Cast housing with keys, slot, cradle and cord",
+   "photos": [
+    "g9-phone-1c"
+   ],
+   "build": "Every key, slot, hook and cord built"
+  },
+  {
+   "feature": "punched sides",
+   "original": "Dots in a picture",
+   "real": "Real round holes through the sheet",
+   "photos": [
+    "g9-phone-shell-inside"
+   ],
+   "build": "Holes through the sheet near, map later"
+  }
+ ],
+ "shared": {
+  "places": [
+   "visitor hall",
+   "streets",
+   "police station"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "assembly plan",
+    "title": "Mounting the L31 enclosure",
+    "source": "https://payphone.com/files/attachments/17469/Instructions%20for%20Mounting%20L31%20to%20Pedestal%20and%20Wall%20Mount.pdf",
+    "page": "page 1",
+    "shows": "shell, header, lower mounting bar, top hex bolts, lower hex nuts"
+   },
+   {
+    "kind": "assembly plan",
+    "title": "Mounting the phone housing",
+    "source": "https://payphone.com/files/attachments/17469/Installation%20Instructions%20for%20Personal%20Payphone%20Lighted%20Booth%20Bundle.pdf",
+    "page": "page 1",
+    "shows": "lower housing from both sides, security studs, 1/4-20 mounting screws, line wire hole, phone mount plate"
+   }
+  ],
+  "parts": [
+   {
+    "part": "shell",
+    "real_name": "L31 enclosure",
+    "number": "L31"
+   },
+   {
+    "part": "head-sign",
+    "real_name": "phone lens or metal header",
+    "number": "none: named in the plan"
+   },
+   {
+    "part": "shelf-lip",
+    "real_name": "L31 lower mounting bar",
+    "number": "none: named in the plan"
+   },
+   {
+    "part": "housing",
+    "real_name": "lower housing",
+    "number": "none: named in the plan"
+   },
+   {
+    "part": "back-board",
+    "real_name": "phone mount plate",
+    "number": "none: named in the plan"
+   }
+  ],
+  "still_needed": [
+   "Western Electric coin telephone parts by code: faceplate, vault door, handset, cradle; the 1977 station manual has no coin set pages",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "phone-handset",
+    "name": "Telephone handset, coil cord, hook",
+    "parts": [
+     "handset",
+     "cradle"
+    ],
+    "how": "one build at desk and wall phone; armored version for the pay phone",
+    "also_in": [
+     "desk-phone",
+     "ward-phone"
+    ]
+   },
+   {
+    "kit": "metal-keypad",
+    "name": "Keypads",
+    "parts": [
+     "keypad"
+    ],
+    "how": "keys differ, one layout",
+    "also_in": [
+     "alarm-keypad",
+     "door-keypad",
+     "dispatch-console",
+     "snack-machine",
+     "microwave"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "handset",
+    "made_from": "desk-phone handset",
+    "change": "black, screwless caps, armored cord"
+   }
+  ]
+ },
  "photo_sources": {
   "g9-phone-shell-sign": {
    "object": "inmate pay phone",

@@ -153,6 +153,9 @@
    "details": [
     "glaze gathers at the well edge",
     "one chip 5 x 2 mm at the edge"
+   ],
+   "shared_part": [
+    "crockery"
    ]
   },
   {
@@ -172,6 +175,9 @@
    "details": [
     "brown worn contact face",
     "glaze edge uneven"
+   ],
+   "shared_part": [
+    "crockery"
    ]
   }
  ],
@@ -317,20 +323,24 @@
  },
  "lods": [
   {
-   "triangles": 2200,
-   "keeps": "round well, rim, rolled edge, foot ring"
+   "triangles": 1500,
+   "keeps": "round well, rim, rolled edge, foot ring",
+   "level": "LOD0"
   },
   {
    "triangles": 760,
-   "keeps": "well, rim, foot ring"
+   "keeps": "well, rim, foot ring",
+   "level": "LOD1"
   },
   {
    "triangles": 240,
-   "keeps": "well and rim"
+   "keeps": "well and rim",
+   "level": "LOD2"
   },
   {
    "triangles": 48,
-   "keeps": "flat dish of twelve sides"
+   "keeps": "flat dish of twelve sides",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -350,7 +360,10 @@
   "raking light on the knife marks"
  ],
  "reuse": [
-  "white glaze can serve other tableware"
+  "white glaze can serve other tableware",
+  "Shared part crockery (Glazed china): plate",
+  "Can become coaster board: plate",
+  "Shared part crockery (Glazed china): foot-ring"
  ],
  "decisions": [
   {
@@ -421,6 +434,34 @@
    "prison dining corner",
    "court, riot version and other rooms, 105 in 5 parts of the game"
   ]
+ },
+ "needs": {},
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Buffalo China size sheet for the rim plate",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "crockery",
+    "name": "Glazed china",
+    "parts": [
+     "plate",
+     "foot-ring"
+    ],
+    "how": "glaze, foot ring",
+    "also_in": [
+     "mug",
+     "ashtray"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g5-plate-rim": {

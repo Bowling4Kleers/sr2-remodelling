@@ -161,6 +161,16 @@
    "details": [
     "star crack in the top",
     "one long check 5 mm wide"
+   ],
+   "shared_part": [
+    "weathered-lumber"
+   ],
+   "made_from": [
+    {
+     "model": "11-yard/wood-post-and-cinder-block",
+     "part": "post",
+     "change": "cut to length, white paint, pointed top"
+    }
    ]
   },
   {
@@ -182,6 +192,9 @@
     "one split point",
     "one replaced picket in slightly whiter paint",
     "soft worn edges"
+   ],
+   "shared_part": [
+    "weathered-lumber"
    ]
   },
   {
@@ -201,6 +214,9 @@
    "details": [
     "dirt along the top edge",
     "one knot hole"
+   ],
+   "shared_part": [
+    "weathered-lumber"
    ]
   },
   {
@@ -221,6 +237,21 @@
    "details": [
     "2 mm shrink gap around the wood",
     "small stones visible in broken sides"
+   ],
+   "shared_part": [
+    "post-footing"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/fence",
+     "part": "foot",
+     "change": "other post hole, square post"
+    },
+    {
+     "model": "17-cranes-towers-and-roofs/sewer-pipe",
+     "part": "P1-large-shellx2",
+     "change": "small solid drum of the same concrete"
+    }
    ]
   },
   {
@@ -240,6 +271,9 @@
    "details": [
     "wedge splinters 20 to 90 mm",
     "painted skin on four sides"
+   ],
+   "shared_part": [
+    "post-footing"
    ]
   }
  ],
@@ -260,7 +294,11 @@
    "photos": [
     "g15-picket-bare",
     "g15-picket-paint"
-   ]
+   ],
+   "standard": "nail-8d",
+   "known": "standard",
+   "source": "https://us.misumi-ec.com/blog/nail-size-chart-and-nail-diameter-table/",
+   "says": "8d: length 64mm, shank 0.131 in, head 5/16″"
   },
   {
    "id": "rail-nails",
@@ -278,7 +316,11 @@
    "photos": [
     "g15-picket-back",
     "g15-picket-rail"
-   ]
+   ],
+   "standard": "nail-16d",
+   "known": "standard",
+   "source": "https://us.misumi-ec.com/blog/nail-size-chart-and-nail-diameter-table/",
+   "says": "16d: length 89mm, shank 0.162 in, head 7/16″"
   }
  ],
  "moving": [],
@@ -480,20 +522,24 @@
  },
  "lods": [
   {
-   "triangles": 2600,
-   "keeps": "cut points, worn edges, split picket, nail heads, footing lump"
+   "triangles": 1500,
+   "keeps": "cut points, worn edges, split picket, nail heads, footing lump",
+   "level": "LOD0"
   },
   {
-   "triangles": 900,
-   "keeps": "pickets as simple boards with points, nails in the normal map"
+   "triangles": 800,
+   "keeps": "pickets as simple boards with points, nails in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 300,
-   "keeps": "ten thin boxes, two rails, post"
+   "keeps": "ten thin boxes, two rails, post",
+   "level": "LOD2"
   },
   {
    "triangles": 60,
-   "keeps": "one cut-out card with post"
+   "keeps": "one cut-out card with post",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -515,7 +561,16 @@
  "reuse": [
   "PierConcrete from gazebo",
   "post checks after 11-yard/wood-post-and-cinder-block",
-  "splinters as in broken-gazebo"
+  "splinters as in broken-gazebo",
+  "Shared part weathered-lumber (Sawn weathered lumber): post",
+  "Can be made from wood-post-and-cinder-block post: post (cut to length, white paint, pointed top)",
+  "Shared part weathered-lumber (Sawn weathered lumber): pickets",
+  "Can become park-bench seat-boardsx3: pickets",
+  "Shared part weathered-lumber (Sawn weathered lumber): rails",
+  "Shared part post-footing (Concrete post footing): footing",
+  "Can be made from fence foot: footing (other post hole, square post)",
+  "Can be made from sewer-pipe P1-large-shellx2: footing (small solid drum of the same concrete)",
+  "Shared part post-footing (Concrete post footing): stub"
  ],
  "decisions": [
   {
@@ -530,6 +585,141 @@
   }
  ],
  "open": [],
+ "needs": {
+  "larger photo of the part": [
+   "footing"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "pickets",
+   "original": "Ten equal cut-outs",
+   "real": "Sawn boards, each split and leaning",
+   "photos": [
+    "g15-picket-row"
+   ],
+   "build": "Each board own tilt, split point and nail pair"
+  },
+  {
+   "feature": "paint",
+   "original": "White with yellow clouds",
+   "real": "Paint peeling along the grain",
+   "photos": [
+    "g15-picket-back"
+   ],
+   "build": "Peeling along the grain, bare wood at the feet"
+  }
+ ],
+ "shared": {
+  "places": [
+   "warden garden",
+   "suburbs"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US1956767",
+    "source": "https://patents.google.com/patent/US1956767/en",
+    "page": "page 1",
+    "shows": "pickets, rails, posts and footing"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US2573239",
+    "source": "https://patents.google.com/patent/US2573239/en",
+    "page": "page 1",
+    "shows": "pickets, stringers and posts"
+   }
+  ],
+  "parts": [
+   {
+    "part": "pickets",
+    "real_name": "picket",
+    "number": "ref 18"
+   },
+   {
+    "part": "rails",
+    "real_name": "rail",
+    "number": "ref 14"
+   },
+   {
+    "part": "post",
+    "real_name": "corner post",
+    "number": "ref 24"
+   },
+   {
+    "part": "footing",
+    "real_name": "concrete footing",
+    "number": "ref 19"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "post-footing",
+    "name": "Concrete post footing",
+    "parts": [
+     "footing",
+     "stub"
+    ],
+    "how": "one build",
+    "also_in": [
+     "fence",
+     "yard-park-fence",
+     "chain-gate-d"
+    ]
+   },
+   {
+    "kit": "weathered-lumber",
+    "name": "Sawn weathered lumber",
+    "parts": [
+     "post",
+     "pickets",
+     "rails"
+    ],
+    "how": "one finish and end-grain set",
+    "also_in": [
+     "wood-post-and-cinder-block",
+     "plywood-and-post",
+     "dock-railing",
+     "propane-shelf",
+     "tower-door",
+     "police-bench",
+     "transverse-beam",
+     "park-bench",
+     "burning-barrel"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "footing",
+    "made_from": "fence foot",
+    "change": "other post hole, square post"
+   },
+   {
+    "part": "post",
+    "made_from": "wood-post-and-cinder-block post",
+    "change": "cut to length, white paint, pointed top"
+   },
+   {
+    "part": "footing",
+    "made_from": "sewer-pipe P1-large-shell",
+    "change": "small solid drum of the same concrete"
+   }
+  ]
+ },
  "photo_sources": {
   "g15-picket-row": {
    "object": "picket fence",

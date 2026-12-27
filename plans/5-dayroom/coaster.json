@@ -121,6 +121,13 @@
     "layer split 14 mm long and 1 mm wide at the edge",
     "two edge nicks 2 to 4 mm wide",
     "shallow ring dent 0.15 mm deep and 78 mm wide from a glass"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/plate",
+     "part": "plate",
+     "change": "flat board disc, printed; only the round outline is saved"
+    }
    ]
   }
  ],
@@ -259,19 +266,23 @@
  "lods": [
   {
    "triangles": 480,
-   "keeps": "round disc of 48 points with warp and rounded edge"
+   "keeps": "round disc of 48 points with warp and rounded edge",
+   "level": "LOD0"
   },
   {
    "triangles": 160,
-   "keeps": "round disc of 32 points"
+   "keeps": "round disc of 32 points",
+   "level": "LOD1"
   },
   {
    "triangles": 48,
-   "keeps": "disc of 12 points"
+   "keeps": "disc of 12 points",
+   "level": "LOD2"
   },
   {
    "triangles": 12,
-   "keeps": "small flat disc"
+   "keeps": "small flat disc",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -289,7 +300,9 @@
   "low side light: warp, glass dent and fiber texture visible",
   "beside the mug to check that the drink ring fits its foot"
  ],
- "reuse": [],
+ "reuse": [
+  "Can be made from plate plate: board (flat board disc, printed; only the round outline is saved)"
+ ],
  "decisions": [
   {
    "question": "What do the letters say?",
@@ -346,6 +359,27 @@
   "places": [
    "prison office building",
    "bars and other rooms, 14 in 6 parts of the game"
+  ]
+ },
+ "needs": {},
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "nothing to list: one board; thickness and size from a coaster maker",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "board",
+    "made_from": "plate plate",
+    "change": "flat board disc, printed; only the round outline is saved",
+    "weak": true
+   }
   ]
  },
  "photo_sources": {

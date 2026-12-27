@@ -257,6 +257,16 @@
     "thin necks at the water line",
     "plant remains",
     "small type 1090 long"
+   ],
+   "shared_part": [
+    "flat-grille"
+   ],
+   "made_from": [
+    {
+     "model": "8-cell-block/cell-bars",
+     "part": "round-bars",
+     "change": "shorter, heavy rust, some broken"
+    }
    ]
   },
   {
@@ -278,6 +288,9 @@
     "crossing welds",
     "rust lace at joints",
     "debris line above the lowest bar"
+   ],
+   "shared_part": [
+    "flat-grille"
    ]
   },
   {
@@ -362,7 +375,8 @@
    "where": "every crossing of the grille",
    "photos": [
     "g11-gr-inside"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "lugs",
@@ -379,7 +393,8 @@
    "where": "eight per grille ring",
    "photos": [
     "g11-gr-bars"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "marks": [
@@ -394,7 +409,8 @@
    ],
    "place": "outer wall near the lip, 40 degrees above the side",
    "sits": "letters pressed into the wet concrete, edges worn round, partly under dirt",
-   "brand": "ULTOR"
+   "brand": "ULTOR",
+   "only_here": false
   }
  ],
  "materials": [
@@ -531,19 +547,23 @@
  "lods": [
   {
    "triangles": 6800,
-   "keeps": "72 sides, bands on the outline, lip chips, round bars 10 sides, bent bar, silt"
+   "keeps": "72 sides, bands on the outline, lip chips, round bars 10 sides, bent bar, silt",
+   "level": "LOD0"
   },
   {
    "triangles": 2300,
-   "keeps": "40 sides, bands on the outline of the upper side only, bars 6 sides"
+   "keeps": "40 sides, bands on the outline of the upper side only, bars 6 sides",
+   "level": "LOD1"
   },
   {
    "triangles": 760,
-   "keeps": "24 sides, no bands, bars 4 sides"
+   "keeps": "24 sides, no bands, bars 4 sides",
+   "level": "LOD2"
   },
   {
    "triangles": 200,
-   "keeps": "14 sides, grille as cut-out picture on one disc"
+   "keeps": "14 sides, grille as cut-out picture on one disc",
+   "level": "LOD3"
   }
  ],
  "lod_check": "outline difference at most 1, 2 and 4 percent of the length",
@@ -568,7 +588,12 @@
  ],
  "reuse": [
   "bar grille kit from the yard drains of group 11 where sizes match",
-  "concrete sheet from steel-platform-and-stairs"
+  "concrete sheet from steel-platform-and-stairs",
+  "Can become picket-fence footing: P1-large-shell",
+  "Can become floor-grating G1-grille-ring: P4-grille-ring",
+  "Shared part flat-grille (Riveted flat bar grille): P5-upright-bars",
+  "Can be made from cell-bars round-bars: P5-upright-bars (shorter, heavy rust, some broken)",
+  "Shared part flat-grille (Riveted flat bar grille): P6-level-bars"
  ],
  "decisions": [
   {
@@ -594,6 +619,96 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
+ "needs": {
+  "photo of the part alone": [
+   "P2-small-shell",
+   "P3-joint-end",
+   "P4-grille-ring",
+   "P6-level-bars"
+  ],
+  "larger photo of the part": [
+   "P7-broken-bar"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "shell",
+   "original": "Eight-sided rings",
+   "real": "Smooth cast pipe with shallow bands",
+   "photos": [
+    "g17-sp-bump"
+   ],
+   "build": "72 sides near, bands with air holes"
+  },
+  {
+   "feature": "grille",
+   "original": "Flat cards",
+   "real": "Round bars welded on a ring",
+   "photos": [
+    "g11-gr-bars"
+   ],
+   "build": "Round bars, welds, one torn bar"
+  }
+ ],
+ "shared": {
+  "places": [
+   "shore",
+   "prison yard"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "standard",
+    "title": "American Concrete Pipe Association, pipe joint and wall guide",
+    "source": "https://blog.concretepipe.org/hubfs/Images/ACPA/Infographics/ACPA_Infographic-Concrete-Pipe-Innovations-Timeline-CPIGNA003-1-1.pdf",
+    "page": "page 1",
+    "shows": "joint shapes and wall types of round pipe"
+   }
+  ],
+  "parts": [
+   {
+    "part": "P3-joint-end",
+    "real_name": "joint end",
+    "number": "none: standard ASTM C76 pipe"
+   }
+  ],
+  "still_needed": [
+   "ASTM C76 wall thickness table for the plan's pipe sizes",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "flat-grille",
+    "name": "Riveted flat bar grille",
+    "parts": [
+     "P5-upright-bars",
+     "P6-level-bars"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "tunnel-gate",
+     "stone-grate",
+     "yard-drain",
+     "floor-grating"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "P5-upright-bars",
+    "made_from": "cell-bars round-bars",
+    "change": "shorter, heavy rust, some broken"
+   }
+  ]
+ },
  "photo_sources": {
   "g11-gr-inside": {
    "object": "stone grate",

@@ -149,6 +149,16 @@
     "two unused knock-outs",
     "back panel with stamped ribs",
     "wall paint line"
+   ],
+   "shared_part": [
+    "switchgear-box"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/fire-cabinet",
+     "part": "box",
+     "change": "larger and deeper, no trim"
+    }
    ]
   },
   {
@@ -170,6 +180,16 @@
     "rim corners notched",
     "dent 90 across below the words",
     "edge worn to primer near the handle"
+   ],
+   "shared_part": [
+    "switchgear-box"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/two-door-cabinet",
+     "part": "doors",
+     "change": "wider sheet, other pull, red paint"
+    }
    ]
   },
   {
@@ -293,6 +313,16 @@
     "lugs",
     "wheel paint chipped",
     "pipe thread and dope"
+   ],
+   "shared_part": [
+    "handwheel-valve"
+   ],
+   "made_from": [
+    {
+     "model": "10-prison-services/valve-wheel",
+     "part": "wheel",
+     "change": "wheel at a quarter of the size, red"
+    }
    ]
   },
   {
@@ -314,6 +344,16 @@
     "escutcheon ring at the wall",
     "paint drips",
     "thread end"
+   ],
+   "shared_part": [
+    "steel-pipe"
+   ],
+   "made_from": [
+    {
+     "model": "10-prison-services/pipes",
+     "part": "P1-straight",
+     "change": "1-1/2 in, red"
+    }
    ]
   }
  ],
@@ -325,14 +365,23 @@
    "drive": "none",
    "finish": "black, polished tops",
    "size_mm": [
-    11,
-    11,
-    4
+    11.3,
+    11.3,
+    4.78
    ],
    "count": 2,
    "where": "handle feet",
    "photos": [
     "g10-fh-handle"
+   ],
+   "standard": "button-rivet-1-4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.1.1_table_3",
+   "says": "1/4: 0.250 | 0.253 | 0.244 | 0.46 | 0.43 | 0.196 | 0.18 | 0.221",
+   "measured": [
+    11,
+    11,
+    4
    ]
   },
   {
@@ -351,7 +400,11 @@
    "photos": [
     "g10-fh-rust",
     "g10-fh-inside"
-   ]
+   ],
+   "standard": "hex-bolt-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/8: 16 | 24 | - | 0.25 | 0.360 | 1 | 1.25 | 0.620 | 0.563"
   },
   {
    "id": "strip-screws",
@@ -360,14 +413,23 @@
    "drive": "slot",
    "finish": "zinc",
    "size_mm": [
-    8,
-    8,
-    3
+    7.98,
+    7.98,
+    2.3
    ],
    "count": 2,
    "where": "rack instruction strip",
    "photos": [
     "g10-fh-rack"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    8,
+    8,
+    3
    ]
   }
  ],
@@ -393,7 +455,8 @@
     58
    ],
    "place": "door, center 60 right of the middle at half height",
-   "sits": "flat white screen paint, scraped and thinned as in the original"
+   "sits": "flat white screen paint, scraped and thinned as in the original",
+   "only_here": false
   },
   {
    "id": "rack-strip",
@@ -404,7 +467,8 @@
     26
    ],
    "place": "front of the hose rack arm",
-   "sits": "flat yellow printed strip under two screws"
+   "sits": "flat yellow printed strip under two screws",
+   "only_here": false
   },
   {
    "id": "tag",
@@ -415,7 +479,8 @@
     130
    ],
    "place": "tied to the valve with string",
-   "sits": "paper card with twelve small month boxes and pen strokes"
+   "sits": "paper card with twelve small month boxes and pen strokes; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   }
  ],
  "materials": [
@@ -662,19 +727,23 @@
  "lods": [
   {
    "triangles": 6200,
-   "keeps": "cabinet, hinges, handle, lock, rack, 14 hose folds, valve; 2300 of it is inside and may be left out where the door stays shut"
+   "keeps": "cabinet, hinges, handle, lock, rack, 14 hose folds, valve; 2300 of it is inside and may be left out where the door stays shut",
+   "level": "LOD0"
   },
   {
    "triangles": 1500,
-   "keeps": "closed cabinet without inside, handle 6 segments"
+   "keeps": "closed cabinet without inside, handle 6 segments",
+   "level": "LOD1"
   },
   {
    "triangles": 420,
-   "keeps": "flat door with gap lines baked"
+   "keeps": "flat door with gap lines baked",
+   "level": "LOD2"
   },
   {
    "triangles": 110,
-   "keeps": "box with bent handle"
+   "keeps": "box with bent handle",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -716,8 +785,194 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
- "reuse": [],
+ "reuse": [
+  "Shared part switchgear-box (Steel wall box with hinged cover): box",
+  "Can be made from fire-cabinet box: box (larger and deeper, no trim)",
+  "Shared part switchgear-box (Steel wall box with hinged cover): door",
+  "Can be made from two-door-cabinet doors: door (wider sheet, other pull, red paint)",
+  "Shared part handwheel-valve (Handwheel, stem, bonnet): valve-and-nozzle",
+  "Can be made from valve-wheel wheel: valve-and-nozzle (wheel at a quarter of the size, red)",
+  "Shared part steel-pipe (Steel pipe, flange, elbow, tee, coupling): supply-pipe",
+  "Can be made from pipes P1-straight: supply-pipe (1-1/2 in, red)"
+ ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "box",
+   "door",
+   "hinges",
+   "pull-handle",
+   "lock",
+   "hose-rack",
+   "hose",
+   "valve-and-nozzle"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "door",
+   "original": "Painted line on a closed block",
+   "real": "Pan door with folded rim on two loose-pin hinges",
+   "photos": [
+    "g10-fh-door"
+   ],
+   "build": "Separate door with 3 mm gap, rim and hinges"
+  },
+  {
+   "feature": "inside",
+   "original": "Nothing, the box is solid",
+   "real": "Rack with pleated linen hose, valve and nozzle",
+   "photos": [
+    "g10-fh-rack"
+   ],
+   "build": "Rack, 14 hose folds, valve and nozzle inside"
+  },
+  {
+   "feature": "handle",
+   "original": "A dark bent strip",
+   "real": "Flat strap bent to a bow with screw feet",
+   "photos": [
+    "g10-fh-handle"
+   ],
+   "build": "Strap bent with real thickness and two screws"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison corridors",
+   "warehouses"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US2719752",
+    "source": "https://patents.google.com/patent/US2719752/en",
+    "page": "page 1",
+    "shows": "hose rack with hood, base, links and lock bar"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US1556123",
+    "source": "https://patents.google.com/patent/US1556123/en",
+    "page": "page 1",
+    "shows": "combined hose back and cabinet"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US3091251",
+    "source": "https://patents.google.com/patent/US3091251/en",
+    "page": "page 1",
+    "shows": "hose cabinet with door, frame and pan"
+   }
+  ],
+  "parts": [
+   {
+    "part": "box",
+    "real_name": "pan with rear and side walls",
+    "number": "ref 16, 18 and 24"
+   },
+   {
+    "part": "door",
+    "real_name": "door",
+    "number": "ref 28"
+   },
+   {
+    "part": "hose-rack",
+    "real_name": "hood, rod, links and base",
+    "number": "ref 11, 31, 29 and 19"
+   },
+   {
+    "part": "hose",
+    "real_name": "hose",
+    "number": "ref 18"
+   },
+   {
+    "part": "valve-and-nozzle",
+    "real_name": "valve and play pipe",
+    "number": "ref 13 and 17"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "switchgear-box",
+    "name": "Steel wall box with hinged cover",
+    "parts": [
+     "box",
+     "door"
+    ],
+    "how": "one build at five sizes",
+    "also_in": [
+     "breaker-box",
+     "power-box",
+     "outdoor-power-box",
+     "fire-cabinet"
+    ]
+   },
+   {
+    "kit": "steel-pipe",
+    "name": "Steel pipe, flange, elbow, tee, coupling",
+    "parts": [
+     "supply-pipe"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "pipes",
+     "main-power-door",
+     "cast-iron-radiator",
+     "fuel-dispenser",
+     "boiler-water-tank"
+    ]
+   },
+   {
+    "kit": "handwheel-valve",
+    "name": "Handwheel, stem, bonnet",
+    "parts": [
+     "valve-and-nozzle"
+    ],
+    "how": "one build at three sizes",
+    "also_in": [
+     "valve-wheel",
+     "cast-iron-radiator",
+     "boiler-water-tank",
+     "fuel-dispenser"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "door",
+    "made_from": "two-door-cabinet doors",
+    "change": "wider sheet, other pull, red paint"
+   },
+   {
+    "part": "box",
+    "made_from": "fire-cabinet box",
+    "change": "larger and deeper, no trim"
+   },
+   {
+    "part": "supply-pipe",
+    "made_from": "pipes P1-straight",
+    "change": "1-1/2 in, red"
+   },
+   {
+    "part": "valve-and-nozzle",
+    "made_from": "valve-wheel wheel",
+    "change": "wheel at a quarter of the size, red"
+   }
+  ]
+ },
  "photo_sources": {
   "g10-fh-door": {
    "object": "fire hose box",

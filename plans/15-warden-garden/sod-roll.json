@@ -334,20 +334,24 @@
  },
  "lods": [
   {
-   "triangles": 1700,
-   "keeps": "spiral edge with real steps, loose end, blade cards, lumps"
+   "triangles": 1500,
+   "keeps": "spiral edge with real steps, loose end, blade cards, lumps",
+   "level": "LOD0"
   },
   {
    "triangles": 650,
-   "keeps": "roll 20 sides, blades halved, loose end"
+   "keeps": "roll 20 sides, blades halved, loose end",
+   "level": "LOD1"
   },
   {
    "triangles": 230,
-   "keeps": "roll 12 sides, original outline"
+   "keeps": "roll 12 sides, original outline",
+   "level": "LOD2"
   },
   {
    "triangles": 60,
-   "keeps": "roll 8 sides"
+   "keeps": "roll 8 sides",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -382,6 +386,66 @@
  ],
  "open": [],
  "simple": true,
+ "needs": {
+  "photo of the part alone": [
+   "soil-skin",
+   "spiral-ends",
+   "loose-end",
+   "blades",
+   "crumbs"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "spiral",
+   "original": "Brown disc",
+   "real": "Grass and soil layers wound in a spiral",
+   "photos": [
+    "g15-sod-close"
+   ],
+   "build": "Spiral line in relief, blades at the rim"
+  },
+  {
+   "feature": "outside",
+   "original": "Smooth brown tube",
+   "real": "Soil held by a root net",
+   "photos": [
+    "g15-sod-soil"
+   ],
+   "build": "Soil skin with roots and crumbs"
+  }
+ ],
+ "shared": {
+  "places": [
+   "warden garden",
+   "building sites"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US3164211",
+    "source": "https://patents.google.com/patent/US3164211/en",
+    "page": "page 1",
+    "shows": "machine that rolls the sod"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "the patents show the machine; the roll itself needs a grower's size sheet",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g15-sod-stack": {
    "object": "sod roll",

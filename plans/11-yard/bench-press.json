@@ -51,14 +51,23 @@
    "drive": "outer hexagon",
    "finish": "zinc, rusted",
    "size_mm": [
-    13,
-    13,
-    5.5
+    13.0,
+    13.0,
+    5.45
    ],
    "count": 9,
    "where": "below the pads, two per steel strip, one missing",
    "photos": [
     "g11-wb-under"
+   ],
+   "standard": "hex-bolt-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 8: 1.25 | 13 | 5.45 | 5.15 | 5.54 | 5.06",
+   "measured": [
+    13,
+    13,
+    5.5
    ]
   },
   {
@@ -76,7 +85,8 @@
    "where": "pressed into the plywood, only the hole rim is visible",
    "photos": [
     "g11-wb-tnut"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -108,12 +118,23 @@
     34
    ],
    "place": "left side of the center tube, 300 mm from the leg",
-   "sits": "flat screen print, half gone under rust"
+   "sits": "flat screen print, half gone under rust",
+   "only_here": false
   }
  ],
  "reuse": [
   "tee nut, M8 bolt and tube end cap shared with sit-up-bench",
-  "hook strip shape shared with barbell-rack"
+  "hook strip shape shared with barbell-rack",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): uprights",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): bar-hooks",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): cross-tube",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): center-tube",
+  "Can be made from weight-bench center-tube: center-tube (other length, holes for the uprights)",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): leg-and-foot",
+  "Shared part gym-pad (Vinyl gym pad): pad-head",
+  "Shared part gym-pad (Vinyl gym pad): pad-body",
+  "Can be made from weight-bench pad: pad-body (other length)",
+  "Shared part gym-pad (Vinyl gym pad): pad-boards"
  ],
  "open": [],
  "dimensions": [
@@ -246,6 +267,9 @@
     "right upright leans out by 0.6 degrees",
     "holes with rust runs, 90 mm apart from 560 mm up",
     "hand polish at 800 to 1000 mm"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -267,6 +291,9 @@
     "cradle polished bright by the bar",
     "top edges mushroomed by 1 mm",
     "ground corners radius 8 mm"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -286,6 +313,9 @@
    "details": [
     "weld ripples on the lower side only",
     "shoe scuffs on the front edge"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -305,6 +335,16 @@
    "details": [
     "four holes with pad screws visible from below",
     "open head end with rusty inner wall and torn plastic cap"
+   ],
+   "shared_part": [
+    "gym-tube"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/weight-bench",
+     "part": "center-tube",
+     "change": "other length, holes for the uprights"
+    }
    ]
   },
   {
@@ -324,6 +364,9 @@
    "details": [
     "swollen rust with layers at the leg base",
     "one plastic cap left, the other end open"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -345,6 +388,9 @@
     "split 160 mm long and up to 11 mm wide with thick rolled edges",
     "stapled hem 25 mm wide below",
     "head dent 5 mm deep"
+   ],
+   "shared_part": [
+    "gym-pad"
    ]
   },
   {
@@ -366,6 +412,16 @@
     "burst corner 70 mm wide with brown crumbled foam at the foot end",
     "fold lines across the seat hollow",
     "gap edge dented by bars laid down"
+   ],
+   "shared_part": [
+    "gym-pad"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/weight-bench",
+     "part": "pad",
+     "change": "other length"
+    }
    ]
   },
   {
@@ -385,6 +441,9 @@
    "details": [
     "staples every 25 to 35 mm",
     "one missing bolt with empty hole"
+   ],
+   "shared_part": [
+    "gym-pad"
    ]
   }
  ],
@@ -597,19 +656,23 @@
  "lods": [
   {
    "triangles": 5200,
-   "keeps": "pads with crown, hollows, split and burst corner, hooks with cradle, welds, screws below"
+   "keeps": "pads with crown, hollows, split and burst corner, hooks with cradle, welds, screws below",
+   "level": "LOD0"
   },
   {
    "triangles": 1900,
-   "keeps": "pads with crown and hollows, tubes with one bevel, screws gone, split in the normal map"
+   "keeps": "pads with crown and hollows, tubes with one bevel, screws gone, split in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 640,
-   "keeps": "pads as rounded boxes with crown, square tubes, hooks as two strips"
+   "keeps": "pads as rounded boxes with crown, square tubes, hooks as two strips",
+   "level": "LOD2"
   },
   {
    "triangles": 190,
-   "keeps": "boxes with the same outline as the original"
+   "keeps": "boxes with the same outline as the original",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -642,6 +705,142 @@
    "why": "The outline stays the same at ground and top while the tube has a real size."
   }
  ],
+ "needs": {
+  "photo of the part alone": [
+   "uprights",
+   "center-tube",
+   "pad-boards"
+  ],
+  "larger photo of the part": [
+   "cross-tube"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "pads",
+   "original": "Flat boards",
+   "real": "Foam under vinyl with crown, split seams and tape",
+   "photos": [
+    "g11-vn-split"
+   ],
+   "build": "Crowned pads with creases, staples and torn corner"
+  },
+  {
+   "feature": "bar forks",
+   "original": "Two spikes",
+   "real": "Bent flat steel hooks welded on",
+   "photos": [
+    "g11-wb-yard4"
+   ],
+   "build": "Two strips with a round seat and weld"
+  },
+  {
+   "feature": "under side",
+   "original": "Nothing under the pad",
+   "real": "Plywood with bolts and tee nuts",
+   "photos": [
+    "g11-wb-under"
+   ],
+   "build": "Plywood board, brackets, bolts"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison yard",
+   "any gym"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US4411425",
+    "source": "https://patents.google.com/patent/US4411425/en",
+    "page": "page 1",
+    "shows": "bench with uprights, cross member and slotted brackets"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US3235255",
+    "source": "https://patents.google.com/patent/US3235255/en",
+    "page": "page 1",
+    "shows": "press bench with bar carriage"
+   }
+  ],
+  "parts": [
+   {
+    "part": "uprights",
+    "real_name": "supporting member",
+    "number": "ref 1"
+   },
+   {
+    "part": "cross-tube",
+    "real_name": "horizontal member",
+    "number": "ref 3"
+   },
+   {
+    "part": "bar-hooks",
+    "real_name": "slotted bracket",
+    "number": "ref 5"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "gym-tube",
+    "name": "Gym frame tube, end cap, bolted plate",
+    "parts": [
+     "uprights",
+     "cross-tube",
+     "center-tube",
+     "leg-and-foot",
+     "bar-hooks"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "weight-bench",
+     "sit-up-bench",
+     "barbell-rack",
+     "dumbbell-rack"
+    ]
+   },
+   {
+    "kit": "gym-pad",
+    "name": "Vinyl gym pad",
+    "parts": [
+     "pad-head",
+     "pad-body",
+     "pad-boards"
+    ],
+    "how": "one build at four sizes",
+    "also_in": [
+     "weight-bench",
+     "sit-up-bench"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "pad-body",
+    "made_from": "weight-bench pad",
+    "change": "other length"
+   },
+   {
+    "part": "center-tube",
+    "made_from": "weight-bench center-tube",
+    "change": "other length, holes for the uprights"
+   }
+  ]
+ },
  "photo_sources": {
   "g11-wb-under": {
    "object": "sit up bench",

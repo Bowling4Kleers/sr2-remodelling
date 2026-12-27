@@ -254,7 +254,8 @@
    "sits": "flat paint, 65 percent flaked away with the cover",
    "brand": "ULTOR",
    "brand_file": "none, plain text",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   }
  ],
  "materials": [
@@ -450,20 +451,24 @@
  },
  "lods": [
   {
-   "triangles": 1900,
-   "keeps": "round section of 14 sides with lumps, seam, folded bands, twisted rope, fibres"
+   "triangles": 1500,
+   "keeps": "round section of 14 sides with lumps, seam, folded bands, twisted rope, fibres",
+   "level": "LOD0"
   },
   {
    "triangles": 760,
-   "keeps": "section of 8 sides, bands 3 proud, round rope"
+   "keeps": "section of 8 sides, bands 3 proud, round rope",
+   "level": "LOD1"
   },
   {
    "triangles": 240,
-   "keeps": "section of 6 sides, bands in the picture, rope of 3 sides"
+   "keeps": "section of 6 sides, bands in the picture, rope of 3 sides",
+   "level": "LOD2"
   },
   {
    "triangles": 56,
-   "keeps": "flat faceted ring of 10 parts, rope in the cut-out picture"
+   "keeps": "flat faceted ring of 10 parts, rope in the cut-out picture",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -508,6 +513,100 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "body",
+   "rope",
+   "cork-core"
+  ],
+  "larger photo of the part": [
+   "cover-seam"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "ring",
+   "original": "Eight flat pieces",
+   "real": "Soft round ring covered in cloth",
+   "photos": [
+    "g14-ring-white"
+   ],
+   "build": "Round section with cloth folds and sewn seam"
+  },
+  {
+   "feature": "rope",
+   "original": "A printed line",
+   "real": "Three-strand rope held by bands",
+   "photos": [
+    "g14-ring-tyrone"
+   ],
+   "build": "Real rope hanging free between the bands"
+  }
+ ],
+ "shared": {
+  "places": [
+   "docks",
+   "ships",
+   "piers"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US1297665",
+    "source": "https://patents.google.com/patent/US1297665/en",
+    "page": "page 1",
+    "shows": "life buoy, canvas, seam, straps and grab line"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US913617",
+    "source": "https://patents.google.com/patent/US913617/en",
+    "page": "page 1",
+    "shows": "ring buoy, wood sections, hoop and bands"
+   }
+  ],
+  "parts": [
+   {
+    "part": "body",
+    "real_name": "life buoy under canvas",
+    "number": "ref 1 and 7"
+   },
+   {
+    "part": "cover-seam",
+    "real_name": "seam",
+    "number": "ref 6"
+   },
+   {
+    "part": "bands",
+    "real_name": "strap",
+    "number": "ref 5"
+   },
+   {
+    "part": "rope",
+    "real_name": "grab line",
+    "number": "ref 4"
+   },
+   {
+    "part": "cork-core",
+    "real_name": "section and block",
+    "number": "ref 2 and 10"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g14-ring-front": {
    "object": "life preserver",

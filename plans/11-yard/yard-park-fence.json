@@ -53,7 +53,12 @@
  "marks": [],
  "reuse": [
   "one section mesh for all 32 fences",
-  "footing also for yard-backboard post"
+  "footing also for yard-backboard post",
+  "Can be made from fence end-post: hoop (thinner tube, bent at both corners)",
+  "Can be made from prison-picnic-table leg-loops: hoop (straight legs, no crossing loops)",
+  "Can become scaffolding S3-railx2: bars",
+  "Shared part post-footing (Concrete post footing): base",
+  "Shared part post-footing (Concrete post footing): grout-ring"
  ],
  "open": [],
  "dimensions": [
@@ -172,6 +177,18 @@
     "rail sags 4 mm in the middle",
     "one 60 mm dent at sitting height on variant B",
     "seam line on the inside"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/fence",
+     "part": "end-post",
+     "change": "thinner tube, bent at both corners"
+    },
+    {
+     "model": "8-cell-block/prison-picnic-table",
+     "part": "leg-loops",
+     "change": "straight legs, no crossing loops"
+    }
    ]
   },
   {
@@ -252,6 +269,9 @@
     "grout ring 12 mm wide around the leg, cracked and partly lifted",
     "second variant with a broken corner and visible rusty sleeve",
     "form line every 90 mm"
+   ],
+   "shared_part": [
+    "post-footing"
    ]
   },
   {
@@ -271,6 +291,9 @@
    "details": [
     "open gap 2 mm on the sea side",
     "rust brown"
+   ],
+   "shared_part": [
+    "post-footing"
    ]
   }
  ],
@@ -405,20 +428,24 @@
  },
  "lods": [
   {
-   "triangles": 3100,
-   "keeps": "16-sided hoop with bends, coped joints with beads, holes, chipped round bases"
+   "triangles": 1500,
+   "keeps": "16-sided hoop with bends, coped joints with beads, holes, chipped round bases",
+   "level": "LOD0"
   },
   {
-   "triangles": 1150,
-   "keeps": "10-sided hoop, 8-sided bars, bases with 12 sides"
+   "triangles": 800,
+   "keeps": "10-sided hoop, 8-sided bars, bases with 12 sides",
+   "level": "LOD1"
   },
   {
-   "triangles": 420,
-   "keeps": "8-sided hoop with three segments per bend, 5-sided bars"
+   "triangles": 350,
+   "keeps": "8-sided hoop with three segments per bend, 5-sided bars",
+   "level": "LOD2"
   },
   {
-   "triangles": 170,
-   "keeps": "square tubes and six sided bases in the original outline"
+   "triangles": 120,
+   "keeps": "square tubes and six sided bases in the original outline",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -955,6 +982,110 @@
      284,
      286
     ]
+   }
+  ]
+ },
+ "needs": {
+  "larger photo of the part": [
+   "hoop",
+   "bottom-rail"
+  ],
+  "photo of the part alone": [
+   "weld-beads",
+   "base",
+   "grout-ring"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "corner",
+   "original": "Three straight pieces",
+   "real": "One smooth tube bend",
+   "photos": [
+    "g11-pf-hoop"
+   ],
+   "build": "Real bend radius with even steps"
+  },
+  {
+   "feature": "joints",
+   "original": "Bars end at the rail",
+   "real": "Weld beads with zinc drips",
+   "photos": [
+    "g11-pf-weldhole"
+   ],
+   "build": "Beads and drips at every joint"
+  },
+  {
+   "feature": "foot",
+   "original": "A rough lump",
+   "real": "Footing cast in a tube form with trowelled top",
+   "photos": [
+    "g11-pf-base"
+   ],
+   "build": "Round footing with form line, grout ring and broken lower edge"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison wall walk",
+   "yard",
+   "ledges"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "Alpha Rail R2 guardrail, drawing R2/001",
+    "source": "https://alpharail.co.uk/r2-pedestrian-guardrail/",
+    "page": "page 1",
+    "shows": "a related welded barrier: infill bars, legs set in concrete, fixings; its frame is flat-sided tube, ours is round pipe"
+   }
+  ],
+  "parts": [
+   {
+    "part": "bars",
+    "real_name": "vertical infill, round bar welded in-line",
+    "number": "R2/001"
+   }
+  ],
+  "still_needed": [
+   "sheet for a round pipe hoop barrier; the game bar is 33 mm, so the 16 mm bar of this maker is not a match",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "post-footing",
+    "name": "Concrete post footing",
+    "parts": [
+     "base",
+     "grout-ring"
+    ],
+    "how": "one build",
+    "also_in": [
+     "fence",
+     "picket-fence",
+     "chain-gate-d"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "hoop",
+    "made_from": "fence end-post",
+    "change": "thinner tube, bent at both corners"
+   },
+   {
+    "part": "hoop",
+    "made_from": "prison-picnic-table leg-loops",
+    "change": "straight legs, no crossing loops"
    }
   ]
  },

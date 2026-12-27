@@ -446,6 +446,16 @@
     "fork joint and pin",
     "slight bend in the thinnest tube",
     "dull patches"
+   ],
+   "shared_part": [
+    "tv-rear"
+   ],
+   "made_from": [
+    {
+     "model": "1-office/small-tv",
+     "part": "aerial",
+     "change": "one rod, other foot"
+    }
    ]
   },
   {
@@ -508,6 +518,9 @@
     "plug body with grip ribs",
     "groove along the cord",
     "natural twist"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   },
   {
@@ -539,14 +552,23 @@
    "drive": "Phillips no. 2",
    "finish": "black oxide",
    "size_mm": [
-    8,
-    8,
-    3
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 10,
    "where": "at the bottom of the deep rear wells",
    "photos": [
     "g1-stereo-inputs"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    8,
+    8,
+    3
    ]
   },
   {
@@ -556,14 +578,23 @@
    "drive": "Phillips no. 1",
    "finish": "nickel",
    "size_mm": [
-    5,
-    5,
-    1.6
+    5.0,
+    5.0,
+    2.0
    ],
    "count": 8,
    "where": "four on each speaker ring",
    "photos": [
     "g1-stereo-speaker"
+   ],
+   "standard": "pan-m2.5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 2.5: 0.45 | 5 | 2 | 1 | 2.7 | 2.6",
+   "measured": [
+    5,
+    5,
+    1.6
    ]
   },
   {
@@ -573,14 +604,23 @@
    "drive": "Phillips no. 2",
    "finish": "nickel",
    "size_mm": [
-    6.5,
-    6.5,
-    2
+    6.0,
+    6.0,
+    2.4
    ],
    "count": 4,
    "where": "rear of the handle ends",
    "photos": [
     "g1-stereo-back"
+   ],
+   "standard": "pan-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3: 0.5 | 6 | 2.4 | 1 | 3.1 | 3",
+   "measured": [
+    6.5,
+    6.5,
+    2
    ]
   }
  ],
@@ -1169,20 +1209,24 @@
  },
  "lods": [
   {
-   "triangles": 29800,
-   "keeps": "keys, caps, knob ribs, cassette hubs, deep wells, slots, aerial steps; speaker holes by relief map with modelled rim holes"
+   "triangles": 12000,
+   "keeps": "keys, caps, knob ribs, cassette hubs, deep wells, slots, aerial steps; speaker holes by relief map with modelled rim holes",
+   "level": "LOD0"
   },
   {
-   "triangles": 8600,
-   "keeps": "knobs 16 sided, slots shallow, hubs simple, cones kept; outline within 1 percent"
+   "triangles": 5000,
+   "keeps": "knobs 16 sided, slots shallow, hubs simple, cones kept; outline within 1 percent",
+   "level": "LOD1"
   },
   {
    "triangles": 1900,
-   "keeps": "panels, doors, key rows as blocks, handle and aerial 5 sided; outline within 2 percent"
+   "keeps": "panels, doors, key rows as blocks, handle and aerial 5 sided; outline within 2 percent",
+   "level": "LOD2"
   },
   {
    "triangles": 420,
-   "keeps": "box with raised panels, handle and aerial strip; outline within 4 percent"
+   "keeps": "box with raised panels, handle and aerial strip; outline within 4 percent",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -1209,7 +1253,10 @@
  "reuse": [
   "phono jacks from the DVD player plan",
   "flat cord from the DVD player plan with a figure eight plug",
-  "Volition Audio artwork: Library/brands/logos/volition-audio.png (brand on the game's own stereo)"
+  "Volition Audio artwork: Library/brands/logos/volition-audio.png (brand on the game's own stereo)",
+  "Shared part tv-rear (Small television parts): aerial",
+  "Can be made from small-tv aerial: aerial (one rod, other foot)",
+  "Shared part power-cord (Power cord and plug): power-cord"
  ],
  "decisions": [
   {
@@ -1313,6 +1360,90 @@
    "cribs and businesses",
    "pawn shop",
    "museum activity, 8 radios in 5 parts of the game"
+  ]
+ },
+ "needs": {
+  "larger photo of the part": [
+   "front-shell",
+   "underside"
+  ],
+  "photo of the part alone": [
+   "rear-shell",
+   "bright-strips",
+   "speaker-panels",
+   "speaker-cones",
+   "cassette-doors",
+   "piano-keys",
+   "slider-bank",
+   "knobs",
+   "tuner-scale",
+   "handle",
+   "top-recess",
+   "battery-door",
+   "jack-field",
+   "power-cord"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Panasonic RX-5350 service manual, cabinet parts location page; none found free so far",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "tv-rear",
+    "name": "Small television parts",
+    "parts": [
+     "aerial"
+    ],
+    "how": "same small parts, own cases",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "dvd-player"
+    ]
+   },
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "power-cord"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "dvd-player",
+     "coffee-maker",
+     "floor-fan",
+     "floor-fan-with-cord",
+     "fridge",
+     "microwave",
+     "water-cooler",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "bench-scale",
+     "hotplate",
+     "x-ray-illuminator",
+     "power-strip"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "aerial",
+    "made_from": "small-tv aerial",
+    "change": "one rod, other foot"
+   }
   ]
  },
  "photo_sources": {

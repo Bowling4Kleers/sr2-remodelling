@@ -145,6 +145,13 @@
     "Butt weld ring under the rear sled bar",
     "Open tube ends closed by black caps",
     "Sled rear bar worn to grey steel"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/dining-chair-a",
+     "part": "sled-sides",
+     "change": "flat steel, open cantilever bend; only the finish is saved"
+    }
    ]
   },
   {
@@ -185,6 +192,9 @@
     "Channel seams pulled in 5 mm at the edge and 2 mm in the sag",
     "Each channel has its own height, 1 to 3 mm different",
     "Split seam 45 mm long at the front right with yellow foam showing"
+   ],
+   "shared_part": [
+    "upholstered-chair"
    ]
   },
   {
@@ -206,6 +216,9 @@
     "Middle six channels flattened 3 mm",
     "Seams pulled in 4 mm",
     "Top edge vinyl rubbed to grey cloth"
+   ],
+   "shared_part": [
+    "upholstered-chair"
    ]
   },
   {
@@ -244,6 +257,9 @@
    "details": [
     "Joint at the rear, overlapped 12 mm",
     "Cord visible in one 15 mm rub spot"
+   ],
+   "shared_part": [
+    "upholstered-chair"
    ]
   },
   {
@@ -282,6 +298,9 @@
    "details": [
     "One replaced by a paler one",
     "Sole worn flat by 1.5 mm"
+   ],
+   "shared_part": [
+    "nail-glide"
    ]
   },
   {
@@ -311,14 +330,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    9.5,
-    3,
+    9.27,
+    9.27,
     28
    ],
    "count": 4,
    "where": "through the rails from below",
    "photos": [
     "g3-chair-glides"
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in",
+   "measured": [
+    9.5,
+    3,
+    28
    ]
   },
   {
@@ -328,14 +356,23 @@
    "drive": "Phillips",
    "finish": "nickel",
    "size_mm": [
-    9,
-    2.6,
+    9.21,
+    9.21,
     16
    ],
    "count": 4,
    "where": "rear pan, two on each tab",
    "photos": [
     "g3-chair-back"
+   ],
+   "standard": "oval-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "OVAL 10: A 0.385/0.34, H 0.176/0.148 in",
+   "measured": [
+    9,
+    2.6,
+    16
    ]
   },
   {
@@ -353,7 +390,8 @@
    "where": "center groove of both bands, every 60 mm",
    "photos": [
     "g3-chair-black-side"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "cushions": [
@@ -655,20 +693,24 @@
  },
  "lods": [
   {
-   "triangles": 15000,
-   "keeps": "crowned channel pads, band, welt, bent frame, posts, board, glides, screws"
+   "triangles": 8000,
+   "keeps": "crowned channel pads, band, welt, bent frame, posts, board, glides, screws",
+   "level": "LOD0"
   },
   {
-   "triangles": 5000,
-   "keeps": "channels at half density, stitches in the normal map"
+   "triangles": 4000,
+   "keeps": "channels at half density, stitches in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 1400,
-   "keeps": "crowned pads with channels in the normal map, square tubes"
+   "keeps": "crowned pads with channels in the normal map, square tubes",
+   "level": "LOD2"
   },
   {
    "triangles": 320,
-   "keeps": "two crowned blocks and tube outline"
+   "keeps": "two crowned blocks and tube outline",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -711,7 +753,15 @@
  ],
  "glow": [],
  "sockets": [],
- "reuse": [],
+ "reuse": [
+  "Can be made from dining-chair-a sled-sides: frame (flat steel, open cantilever bend; only the finish is saved)",
+  "Shared part upholstered-chair (Foam cushion with welt, wood back and arms): seat-pad",
+  "Can become dining-chair-a seat-cushion: seat-pad",
+  "Can become office-chair seat-cushion: seat-pad",
+  "Shared part upholstered-chair (Foam cushion with welt, wood back and arms): back-pad",
+  "Shared part upholstered-chair (Foam cushion with welt, wood back and arms): welt",
+  "Shared part nail-glide (Nail-on glide): glides"
+ ],
  "open": [],
  "class": "furniture",
  "limits": [
@@ -782,6 +832,67 @@
   "places": [
    "prison infirmary, two chairs",
    "multiplayer copy of the prison"
+  ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "frame",
+   "back-posts",
+   "seat-pad",
+   "edge-band",
+   "welt",
+   "underside-board",
+   "glides"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Royal Metal catalogue page of the No. 1200 family with sizes",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "nail-glide",
+    "name": "Nail-on glide",
+    "parts": [
+     "glides"
+    ],
+    "how": "one build",
+    "also_in": [
+     "coffee-table",
+     "dining-chair-a",
+     "tv-shelf"
+    ]
+   },
+   {
+    "kit": "upholstered-chair",
+    "name": "Foam cushion with welt, wood back and arms",
+    "parts": [
+     "seat-pad",
+     "back-pad",
+     "welt"
+    ],
+    "how": "welt, vinyl and cloth finish",
+    "also_in": [
+     "sofa",
+     "dining-chair-a",
+     "patio-chair",
+     "office-chair"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "frame",
+    "made_from": "dining-chair-a sled-sides",
+    "change": "flat steel, open cantilever bend; only the finish is saved",
+    "weak": true
+   }
   ]
  },
  "photo_sources": {

@@ -169,7 +169,8 @@
    "photos": [
     "g4-sprdims",
     "g4-sprwhite"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -556,20 +557,24 @@
  },
  "lods": [
   {
-   "triangles": 2400,
-   "keeps": "round plate and cup, two arms, bulb, cap, disc with real teeth, screw"
+   "triangles": 1500,
+   "keeps": "round plate and cup, two arms, bulb, cap, disc with real teeth, screw",
+   "level": "LOD0"
   },
   {
    "triangles": 800,
-   "keeps": "plate, cup, arms, bulb, disc with cut out picture"
+   "keeps": "plate, cup, arms, bulb, disc with cut out picture",
+   "level": "LOD1"
   },
   {
    "triangles": 250,
-   "keeps": "plate, cup, arms, disc"
+   "keeps": "plate, cup, arms, disc",
+   "level": "LOD2"
   },
   {
    "triangles": 70,
-   "keeps": "cup and disc"
+   "keeps": "cup and disc",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -644,6 +649,79 @@
    "prison office building, 15",
    "two hospitals, 167 in 4 parts of the game"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "escutcheon",
+   "mounting-ring",
+   "frame",
+   "bulb",
+   "button"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts drawing",
+    "title": "Tyco TFP171, series TY-FRB, December 2022",
+    "source": "https://24hr.supply/content/TFP171_12_2022.pdf",
+    "page": "page 2-3",
+    "shows": "upright, pendent and recessed pendent with sizes; section with parts 1 to 7; what each part is made of"
+   }
+  ],
+  "parts": [
+   {
+    "part": "frame",
+    "real_name": "1 frame, bronze, with wrench flats and 1/2 in NPT",
+    "number": "TY3231",
+    "sizes": [
+     {
+      "on": "frame",
+      "span": "overall height",
+      "mm": 55.6,
+      "source": "https://24hr.supply/content/TFP171_12_2022.pdf",
+      "says": "2-3/16 in 55,6 mm"
+     }
+    ]
+   },
+   {
+    "part": "button",
+    "real_name": "2 button, brass and copper, with 3 sealing assembly",
+    "number": "none: item 2 of the section"
+   },
+   {
+    "part": "bulb",
+    "real_name": "4 glass bulb",
+    "number": "none: item 4 of the section"
+   },
+   {
+    "part": "deflector",
+    "real_name": "6 deflector, copper or bronze, on 5 compression screw",
+    "number": "none: item 6 of the section"
+   },
+   {
+    "part": "escutcheon",
+    "real_name": "recessed escutcheon, two piece",
+    "number": "Style 10",
+    "sizes": [
+     {
+      "on": "escutcheon",
+      "span": "round",
+      "mm": 73.0,
+      "source": "https://24hr.supply/content/TFP171_12_2022.pdf",
+      "says": "2-7/8 in 73,0 mm"
+     }
+    ]
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
  },
  "photo_sources": {
   "g4-sprwhite": {

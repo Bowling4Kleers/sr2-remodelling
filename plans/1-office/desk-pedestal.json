@@ -154,6 +154,9 @@
     "cup ring near one corner",
     "chip 6 by 3 at the seam with brown core",
     "clean outline where the radio stands"
+   ],
+   "shared_part": [
+    "laminate-edge-top"
    ]
   },
   {
@@ -175,6 +178,9 @@
     "joint of the strip ends at the rear",
     "shiny rub on the front edge",
     "one cut 20 long"
+   ],
+   "shared_part": [
+    "laminate-edge-top"
    ]
   },
   {
@@ -195,6 +201,9 @@
     "pencil mark",
     "glue smear along the moulding",
     "dust threads at the rear"
+   ],
+   "shared_part": [
+    "laminate-edge-top"
    ]
   },
   {
@@ -217,6 +226,13 @@
     "rear lap seam",
     "spot welds every 100",
     "bright scrape 180 long on the side"
+   ],
+   "made_from": [
+    {
+     "model": "1-office/file-cabinet",
+     "part": "case",
+     "change": "half the height, two drawers in place of four"
+    }
    ]
   },
   {
@@ -260,6 +276,13 @@
     "grease around the pull",
     "diagonal scratches",
     "small dent at the lower right"
+   ],
+   "made_from": [
+    {
+     "model": "1-office/file-cabinet",
+     "part": "drawer-fronts",
+     "change": "same front, other paint"
+    }
    ]
   },
   {
@@ -301,6 +324,9 @@
     "ridge",
     "top slot",
     "dark corner dirt"
+   ],
+   "shared_part": [
+    "file-drawer-hardware"
    ]
   },
   {
@@ -320,6 +346,9 @@
     "typed line",
     "thumb smudge",
     "brown rim"
+   ],
+   "shared_part": [
+    "file-drawer-hardware"
    ]
   },
   {
@@ -341,6 +370,9 @@
     "grain along the strap",
     "bright middle",
     "dirt at the feet"
+   ],
+   "shared_part": [
+    "file-drawer-hardware"
    ]
   },
   {
@@ -362,6 +394,9 @@
     "slot shadow",
     "polished lip",
     "slide trace"
+   ],
+   "shared_part": [
+    "file-drawer-hardware"
    ]
   },
   {
@@ -383,6 +418,9 @@
     "open keyway",
     "number stamp",
     "scratches near the key slot"
+   ],
+   "shared_part": [
+    "file-drawer-hardware"
    ]
   },
   {
@@ -403,6 +441,9 @@
     "rust at the rim",
     "overspray",
     "glide discs with dirt ring"
+   ],
+   "shared_part": [
+    "leveling-glide"
    ]
   }
  ],
@@ -414,14 +455,23 @@
    "drive": "Phillips no. 2",
    "finish": "zinc",
    "size_mm": [
-    9.5,
-    9.5,
-    3
+    9.27,
+    9.27,
+    2.65
    ],
    "count": 4,
    "where": "through the cap into the board from inside, two seen at the open lower edge of the cap",
    "photos": [
     "g1-file-frame"
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in",
+   "measured": [
+    9.5,
+    9.5,
+    3
    ]
   },
   {
@@ -431,14 +481,23 @@
    "drive": "Phillips no. 2",
    "finish": "painted",
    "size_mm": [
-    8.5,
-    8.5,
-    2.4
+    7.98,
+    7.98,
+    2.3
    ],
    "count": 4,
    "where": "upper side corners below the board",
    "photos": [
     "g1-file-rear"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    8.5,
+    8.5,
+    2.4
    ]
   },
   {
@@ -448,14 +507,23 @@
    "drive": "none, set by a press",
    "finish": "painted",
    "size_mm": [
-    5,
-    5,
-    0.8
+    5.2,
+    5.2,
+    1.8
    ],
    "count": 4,
    "where": "ends of the base rail",
    "photos": [
     "g1-ped-steel"
+   ],
+   "standard": "round-rivet-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "3: 5.2 | 2.87 | 1.8 | 1.5",
+   "measured": [
+    5,
+    5,
+    0.8
    ]
   }
  ],
@@ -902,19 +970,23 @@
  "lods": [
   {
    "triangles": 7800,
-   "keeps": "curved pulls, latch slots, keyway, moulding profile with 4 segments, pressed lines, gaps with inner parts"
+   "keeps": "curved pulls, latch slots, keyway, moulding profile with 4 segments, pressed lines, gaps with inner parts",
+   "level": "LOD0"
   },
   {
    "triangles": 2900,
-   "keeps": "pulls 6 segments, moulding 2 segments, lock ring 20 sided; outline within 1 percent"
+   "keeps": "pulls 6 segments, moulding 2 segments, lock ring 20 sided; outline within 1 percent",
+   "level": "LOD1"
   },
   {
    "triangles": 820,
-   "keeps": "fronts with chamfer, simple pulls and frames, sloped board edge; outline within 2 percent"
+   "keeps": "fronts with chamfer, simple pulls and frames, sloped board edge; outline within 2 percent",
+   "level": "LOD2"
   },
   {
    "triangles": 210,
-   "keeps": "box, sloped board, two fronts within 1 mm of the case; outline within 4 percent"
+   "keeps": "box, sloped board, two fronts within 1 mm of the case; outline within 4 percent",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -940,7 +1012,18 @@
  "reuse": [
   "label holder, strap pull, latch tab, lock and glides are described in full in the file-cabinet plan and are the same meshes",
   "8-32 case screws from the shared set",
-  "ULTOR wordmark"
+  "ULTOR wordmark",
+  "Shared part laminate-edge-top (Laminate top with vinyl edge): wood-top",
+  "Shared part laminate-edge-top (Laminate top with vinyl edge): edge-moulding",
+  "Shared part laminate-edge-top (Laminate top with vinyl edge): board-underside",
+  "Can be made from file-cabinet case: case-shell (half the height, two drawers in place of four)",
+  "Can be made from file-cabinet drawer-fronts: drawer-pair (same front, other paint)",
+  "Shared part file-drawer-hardware (File drawer pull, label holder, latch): label-frames",
+  "Shared part file-drawer-hardware (File drawer pull, label holder, latch): label-cards",
+  "Shared part file-drawer-hardware (File drawer pull, label holder, latch): pulls",
+  "Shared part file-drawer-hardware (File drawer pull, label holder, latch): latch-tabs",
+  "Shared part file-drawer-hardware (File drawer pull, label holder, latch): top-lock",
+  "Shared part leveling-glide (Leveling glide): pan-and-glides"
  ],
  "decisions": [
   {
@@ -1025,6 +1108,98 @@
  ],
  "shared": {
   "single": "One stand in the Midshift office; the only second copy is the same room in the multiplayer map, so it can carry its own words and wear."
+ },
+ "needs": {
+  "photo of the part alone": [
+   "wood-top",
+   "edge-moulding",
+   "board-underside",
+   "drawer-pair",
+   "gap-backing",
+   "label-frames",
+   "label-cards",
+   "pan-and-glides"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "HON price book, West Virginia contract, H510 series",
+    "source": "https://www.state.wv.us/admin/purchase/SWC/SYSFURN23_HON2022.pdf",
+    "page": "page 673",
+    "shows": "model H512C, overall sizes, lock and pull options"
+   }
+  ],
+  "parts": [],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "leveling-glide",
+    "name": "Leveling glide",
+    "parts": [
+     "pan-and-glides"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "base-cabinet",
+     "lab-desk",
+     "file-cabinet",
+     "cubicle-desks",
+     "dispatch-console",
+     "visitor-counter-with-glass"
+    ]
+   },
+   {
+    "kit": "file-drawer-hardware",
+    "name": "File drawer pull, label holder, latch",
+    "parts": [
+     "label-frames",
+     "label-cards",
+     "pulls",
+     "latch-tabs",
+     "top-lock"
+    ],
+    "how": "one build",
+    "also_in": [
+     "file-cabinet"
+    ]
+   },
+   {
+    "kit": "laminate-edge-top",
+    "name": "Laminate top with vinyl edge",
+    "parts": [
+     "wood-top",
+     "edge-moulding",
+     "board-underside"
+    ],
+    "how": "one finish set, own size each",
+    "also_in": [
+     "cubicle-desks",
+     "wooden-desk",
+     "folding-table-a",
+     "folding-table-b",
+     "coffee-table",
+     "visitor-counter-with-glass",
+     "two-door-cabinet"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "case-shell",
+    "made_from": "file-cabinet case",
+    "change": "half the height, two drawers in place of four"
+   },
+   {
+    "part": "drawer-pair",
+    "made_from": "file-cabinet drawer-fronts",
+    "change": "same front, other paint"
+   }
+  ]
  },
  "photo_sources": {
   "g1-ped-two": {

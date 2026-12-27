@@ -22,6 +22,9 @@
     "one lower corner chipped 9 by 4 with sugar-like grain",
     "saw waviness 0.15 on two sides",
     "edge polish worn"
+   ],
+   "shared_part": [
+    "crockery"
    ]
   },
   {
@@ -105,7 +108,10 @@
     "cork-pattern tip paper on one, white on two",
     "crushed ends"
    ],
-   "count": 3
+   "count": 3,
+   "shared_part": [
+    "cigarettes"
+   ]
   },
   {
    "id": "underside",
@@ -347,7 +353,10 @@
    "why": "The original well is stained; used contents explain the stains and can be turned off."
   }
  ],
- "reuse": [],
+ "reuse": [
+  "Shared part crockery (Glazed china): block",
+  "Shared part cigarettes (Cigarette pack and stubs): stubs"
+ ],
  "open": [],
  "original": {
   "size_mm": [
@@ -413,20 +422,24 @@
  },
  "lods": [
   {
-   "triangles": 2500,
-   "keeps": "eight sided block with bevels, round bowl, notches, ash and three stubs"
+   "triangles": 1500,
+   "keeps": "eight sided block with bevels, round bowl, notches, ash and three stubs",
+   "level": "LOD0"
   },
   {
    "triangles": 800,
-   "keeps": "block, bowl, notches, stubs"
+   "keeps": "block, bowl, notches, stubs",
+   "level": "LOD1"
   },
   {
    "triangles": 250,
-   "keeps": "block with bowl"
+   "keeps": "block with bowl",
+   "level": "LOD2"
   },
   {
    "triangles": 80,
-   "keeps": "eight sided block with shallow bowl"
+   "keeps": "eight sided block with shallow bowl",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -491,6 +504,51 @@
    "prison office building",
    "hotel, police and other rooms, 37 in 7 parts of the game"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "notches",
+   "ash-layer",
+   "stubs"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "no list exists for a hand-cut piece; dealer's sizes and own photos of well and notches are still to be collected",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "crockery",
+    "name": "Glazed china",
+    "parts": [
+     "block"
+    ],
+    "how": "glaze, foot ring",
+    "also_in": [
+     "mug",
+     "plate"
+    ]
+   },
+   {
+    "kit": "cigarettes",
+    "name": "Cigarette pack and stubs",
+    "parts": [
+     "stubs"
+    ],
+    "how": "same pack",
+    "also_in": [
+     "cigarette-pack",
+     "loose-trash"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g4-ashocta": {

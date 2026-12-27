@@ -246,6 +246,9 @@
     "ridge catches light",
     "slot at the top",
     "dirt line around the frame"
+   ],
+   "shared_part": [
+    "file-drawer-hardware"
    ]
   },
   {
@@ -266,6 +269,9 @@
     "typed text a little crooked",
     "brown edges",
     "a pencil note on one card"
+   ],
+   "shared_part": [
+    "file-drawer-hardware"
    ]
   },
   {
@@ -289,6 +295,9 @@
     "finger bright grip centre",
     "dirt at the feet",
     "slightly bent on the lowest drawer"
+   ],
+   "shared_part": [
+    "file-drawer-hardware"
    ]
   },
   {
@@ -311,6 +320,9 @@
     "slot dark behind the tab",
     "polished outer edge",
     "rub trace on the paint where it slides"
+   ],
+   "shared_part": [
+    "file-drawer-hardware"
    ]
   },
   {
@@ -332,6 +344,9 @@
     "keyway cut open with warding",
     "stamped number",
     "key scratches around the slot"
+   ],
+   "shared_part": [
+    "file-drawer-hardware"
    ]
   },
   {
@@ -372,6 +387,9 @@
     "scuffed face",
     "dust ring",
     "one turned 2 mm lower"
+   ],
+   "shared_part": [
+    "leveling-glide"
    ]
   }
  ],
@@ -383,15 +401,24 @@
    "drive": "Phillips no. 2",
    "finish": "painted with the case",
    "size_mm": [
-    8.5,
-    8.5,
-    2.4
+    7.98,
+    7.98,
+    2.3
    ],
    "count": 4,
    "where": "upper side corners, front and rear",
    "photos": [
     "g1-file-rear",
     "g1-file-frame"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    8.5,
+    8.5,
+    2.4
    ]
   },
   {
@@ -409,7 +436,8 @@
    "where": "along the rear edges and base",
    "photos": [
     "g1-file-rear"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "pull-nuts",
@@ -426,7 +454,8 @@
    "where": "inside the drawer fronts, seen from the gap only in the near level",
    "photos": [
     "g1-file-cards"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -824,20 +853,24 @@
  },
  "lods": [
   {
-   "triangles": 8500,
-   "keeps": "curved pulls with 10 segments, latch slots, open keyway, frames with ridge, gaps with inner rails, screws"
+   "triangles": 8000,
+   "keeps": "curved pulls with 10 segments, latch slots, open keyway, frames with ridge, gaps with inner rails, screws",
+   "level": "LOD0"
   },
   {
    "triangles": 3000,
-   "keeps": "pulls with 6 segments, lock ring 20 sided, frames bevelled, fronts with folded edge; outline within 1 percent"
+   "keeps": "pulls with 6 segments, lock ring 20 sided, frames bevelled, fronts with folded edge; outline within 1 percent",
+   "level": "LOD1"
   },
   {
    "triangles": 900,
-   "keeps": "fronts inset with chamfers, simple pulls and frames, latch blocks; outline within 2 percent"
+   "keeps": "fronts inset with chamfers, simple pulls and frames, latch blocks; outline within 2 percent",
+   "level": "LOD2"
   },
   {
    "triangles": 230,
-   "keeps": "box with four fronts sharing its face plane within 1 mm, pull and frame in texture; outline within 4 percent"
+   "keeps": "box with four fronts sharing its face plane within 1 mm, pull and frame in texture; outline within 4 percent",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -865,7 +898,17 @@
   "label holder, strap pull, latch tab and lock are the shared file hardware also used on the desk pedestal",
   "case screws from the shared set",
   "round glide from the cubicle pedestals",
-  "ULTOR wordmark"
+  "ULTOR wordmark",
+  "Can become desk-pedestal case-shell: case",
+  "Can become desk-pedestal drawer-pair: drawer-fronts",
+  "Can become wooden-desk drawer-fronts: drawer-fronts",
+  "Shared part file-drawer-hardware (File drawer pull, label holder, latch): label-holders",
+  "Shared part file-drawer-hardware (File drawer pull, label holder, latch): cards",
+  "Shared part file-drawer-hardware (File drawer pull, label holder, latch): strap-pulls",
+  "Shared part file-drawer-hardware (File drawer pull, label holder, latch): thumb-latches",
+  "Shared part file-drawer-hardware (File drawer pull, label holder, latch): lock",
+  "Can become tall-locker padlock-hasp: lock",
+  "Shared part leveling-glide (Leveling glide): glides"
  ],
  "decisions": [
   {
@@ -977,6 +1020,73 @@
    "the multiplayer copy of the prison (sr2_mp_gb_prison)",
    "any prison or police office"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "inner-frame",
+   "label-holders",
+   "cards",
+   "bottom-pan",
+   "glides"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "HON price book, West Virginia contract, H510 series",
+    "source": "https://www.state.wv.us/admin/purchase/SWC/SYSFURN23_HON2022.pdf",
+    "page": "page 673",
+    "shows": "models H512 and H514, overall sizes, lock and pull options"
+   }
+  ],
+  "parts": [
+   {
+    "part": "lock",
+    "real_name": "lock core kit, HON core removable",
+    "number": "not found yet, not on the pages read"
+   }
+  ],
+  "still_needed": [
+   "the price book gives whole cabinets only; HON prints no parts drawing for the H510"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "leveling-glide",
+    "name": "Leveling glide",
+    "parts": [
+     "glides"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "base-cabinet",
+     "lab-desk",
+     "desk-pedestal",
+     "cubicle-desks",
+     "dispatch-console",
+     "visitor-counter-with-glass"
+    ]
+   },
+   {
+    "kit": "file-drawer-hardware",
+    "name": "File drawer pull, label holder, latch",
+    "parts": [
+     "label-holders",
+     "cards",
+     "strap-pulls",
+     "thumb-latches",
+     "lock"
+    ],
+    "how": "one build",
+    "also_in": [
+     "desk-pedestal"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g1-file-front": {

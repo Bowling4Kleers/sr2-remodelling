@@ -434,7 +434,11 @@
    "photos": [
     "g14-toi-side",
     "g14-toi-corner"
-   ]
+   ],
+   "standard": "pan-m6",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 6: 1 | 12 | 4.6 | 3 | 6.8 | 6.7"
   },
   {
    "id": "hinge-screws",
@@ -443,13 +447,22 @@
    "drive": "cross recess",
    "finish": "grey",
    "size_mm": [
-    5,
+    10.0,
+    3.8,
     30
    ],
    "count": 24,
    "where": "hinges and latch plate",
    "photos": [
     "g14-toi-corner"
+   ],
+   "standard": "pan-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 5: 0.8 | 10 | 3.8 | 2 | 5.3 | 5",
+   "measured": [
+    5,
+    30
    ]
   },
   {
@@ -459,13 +472,22 @@
    "drive": "none outside",
    "finish": "rusted",
    "size_mm": [
-    10,
+    24.0,
+    4.62,
     120
    ],
    "count": 8,
    "where": "floor tray to skids",
    "photos": [
     "g14-toi-parts"
+   ],
+   "standard": "carriage-bolt-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_603",
+   "says": "M 10: 1.5 | 26 | 32 | 45 | 24 | 5.4 | 6.6",
+   "measured": [
+    10,
+    120
    ]
   }
  ],
@@ -500,7 +522,8 @@
    "sits": "moulded, raised 5, soft edges",
    "brand": "Porta-Dump",
    "brand_file": "logos/porta-dump.png gives wording and layout; written as plain raised text because 760 is far wider than 1.9 cm",
-   "brand_texture": "portapotty_01_pl"
+   "brand_texture": "portapotty_01_pl",
+   "only_here": false
   },
   {
    "id": "company-sign",
@@ -512,7 +535,8 @@
    "sits": "printed on a thin plastic plate 9 thick with four screws, print flat",
    "brand": "Smith & Son (print of the original)",
    "brand_file": "plain text from the original sticker",
-   "brand_texture": "portapotty_01_pl"
+   "brand_texture": "portapotty_01_pl",
+   "only_here": false
   },
   {
    "id": "latch-words",
@@ -524,7 +548,8 @@
    "sits": "printed flat, half worn",
    "brand": "none",
    "brand_file": "none",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   }
  ],
  "materials": [
@@ -800,19 +825,23 @@
  "lods": [
   {
    "triangles": 4200,
-   "keeps": "all recesses and ridges, louvre slats, screws, dial, seat, rolls, roof ribs"
+   "keeps": "all recesses and ridges, louvre slats, screws, dial, seat, rolls, roof ribs",
+   "level": "LOD0"
   },
   {
    "triangles": 1500,
-   "keeps": "flat walls with arch and main recess, door ridges in the normal map, seat, roof lip"
+   "keeps": "flat walls with arch and main recess, door ridges in the normal map, seat, roof lip",
+   "level": "LOD1"
   },
   {
    "triangles": 420,
-   "keeps": "arched box with door gap, roof dome, stack"
+   "keeps": "arched box with door gap, roof dome, stack",
+   "level": "LOD2"
   },
   {
    "triangles": 80,
-   "keeps": "box with arched roof"
+   "keeps": "box with arched roof",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -855,6 +884,153 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "side-walls",
+   "door-frame",
+   "door",
+   "hinges",
+   "latch",
+   "roof",
+   "vent-stack",
+   "tank-and-seat",
+   "paper-holder",
+   "floor",
+   "skids"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "walls",
+   "original": "Flat with a printed frame",
+   "real": "Vacuum formed twin sheet with soft ribs",
+   "photos": [
+    "g14-toi-side"
+   ],
+   "build": "Raised frame with soft radius, screws along the edge"
+  },
+  {
+   "feature": "door latch",
+   "original": "A small disc",
+   "real": "Dial with red and green half circle",
+   "photos": [
+    "g14-toi-corner"
+   ],
+   "build": "Dial plate, pull recess and hinge screws"
+  },
+  {
+   "feature": "louvres",
+   "original": "Dark painted field",
+   "real": "Formed slots open to the inside",
+   "photos": [
+    "g14-toi-back"
+   ],
+   "build": "Real slots with sloped blades"
+  }
+ ],
+ "shared": {
+  "places": [
+   "docks",
+   "building sites"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "PolyJohn PJN3-1000 parts diagram",
+    "source": "https://argo.webstaurantstore.com/documents/pdf/pjn3-1000_parts4.pdf",
+    "page": "page 1-2",
+    "shows": "exploded cabin with every part number and rivet count"
+   },
+   {
+    "kind": "assembly plan",
+    "title": "PolyJohn PJN3-1000 assembly guide",
+    "source": "https://www.webstaurantstore.com/documents/pdf/diagram/pjn3-1000_assembly.pdf",
+    "page": "page 1-12",
+    "shows": "order of assembly"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US4446585",
+    "source": "https://patents.google.com/patent/US4446585/en",
+    "page": "page 1",
+    "shows": "cabana wall layers, corner posts, tank and lid"
+   }
+  ],
+  "parts": [
+   {
+    "part": "side-walls",
+    "real_name": "side panel, three with the rear",
+    "number": "PJ03-0002"
+   },
+   {
+    "part": "rear-wall",
+    "real_name": "side panel, same part",
+    "number": "PJ03-0002"
+   },
+   {
+    "part": "door-frame",
+    "real_name": "front wall panel and door jamb",
+    "number": "PJN3-0004 and PJN3-0006"
+   },
+   {
+    "part": "door",
+    "real_name": "door",
+    "number": "PJN3-0005"
+   },
+   {
+    "part": "hinges",
+    "real_name": "3 in hinge, four",
+    "number": "PC-000170"
+   },
+   {
+    "part": "latch",
+    "real_name": "slide latch with decal",
+    "number": "PJN3-0038"
+   },
+   {
+    "part": "roof",
+    "real_name": "roof",
+    "number": "PJ03-0007"
+   },
+   {
+    "part": "vent-stack",
+    "real_name": "vent stack",
+    "number": "PC-000531"
+   },
+   {
+    "part": "tank-and-seat",
+    "real_name": "waste tank and toilet seat",
+    "number": "PJN3-0008 and PC-000204"
+   },
+   {
+    "part": "paper-holder",
+    "real_name": "T.P. dispenser",
+    "number": "PC-000490"
+   },
+   {
+    "part": "floor",
+    "real_name": "floor",
+    "number": "PJN3-0001T"
+   },
+   {
+    "part": "skids",
+    "real_name": "complete base",
+    "number": "PJN3-0001"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g14-toi-row": {
    "object": "portable toilet",

@@ -62,7 +62,8 @@
    "photos": [
     "g12-bk-staple",
     "g12-bk-staple2"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -79,7 +80,8 @@
     120
    ],
    "place": "front of the red book, white serif letters",
-   "sits": "flat print, partly rubbed"
+   "sits": "flat print, partly rubbed",
+   "only_here": false
   },
   {
    "id": "extreme",
@@ -94,7 +96,8 @@
    "brand": "Extreme Court Cases book",
    "brand_file": "Library/brands/logos/extreme-court-cases-book.png",
    "brand_texture": "book_b04_1_wo",
-   "brand_use": "name in plain text only, the artwork would be too small or too soft here (sharp up to 32 mm)"
+   "brand_use": "name in plain text only, the artwork would be too small or too soft here (sharp up to 32 mm)",
+   "only_here": false
   },
   {
    "id": "law-practice",
@@ -105,7 +108,8 @@
     80
    ],
    "place": "front and spine of the dark green book",
-   "sits": "white print"
+   "sits": "white print",
+   "only_here": false
   },
   {
    "id": "encyclopedia",
@@ -116,7 +120,8 @@
     150
    ],
    "place": "brown spine",
-   "sits": "gold print"
+   "sits": "gold print",
+   "only_here": false
   },
   {
    "id": "publisher",
@@ -130,7 +135,8 @@
    "sits": "small gold print",
    "brand": "ULTOR",
    "brand_file": "none, plain text in the letters of Models/Office/Brand/wordmark.png",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   },
   {
    "id": "journal-title",
@@ -141,7 +147,8 @@
     70
    ],
    "place": "upper part of the front between two rules",
-   "sits": "white print"
+   "sits": "white print",
+   "only_here": false
   },
   {
    "id": "journal-volume",
@@ -152,7 +159,8 @@
     28
    ],
    "place": "lower left",
-   "sits": "white print"
+   "sits": "white print",
+   "only_here": false
   },
   {
    "id": "journal-corner",
@@ -166,11 +174,13 @@
    "sits": "white print",
    "brand": "ULTOR",
    "brand_file": "none, plain text in the letters of Models/Office/Brand/wordmark.png",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   }
  ],
  "reuse": [
-  "stands in 12-staff-and-kitchen/book-shelf"
+  "stands in 12-staff-and-kitchen/book-shelf",
+  "Can be made from ward-log page-block: page-block (thicker, trimmed even)"
  ],
  "open": [],
  "dimensions": [
@@ -294,6 +304,13 @@
     "folded page corner",
     "library stamp on the front edge",
     "two paper slips stand out"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/ward-log",
+     "part": "page-block",
+     "change": "thicker, trimmed even"
+    }
    ]
   },
   {
@@ -521,20 +538,24 @@
  },
  "lods": [
   {
-   "triangles": 17600,
-   "keeps": "row of 44 books at 360, two single books at 480, journal 700"
+   "triangles": 12000,
+   "keeps": "row of 44 books at 360, two single books at 480, journal 700",
+   "level": "LOD0"
   },
   {
-   "triangles": 6200,
-   "keeps": "books 120 each with joint groove, journal 260"
+   "triangles": 5000,
+   "keeps": "books 120 each with joint groove, journal 260",
+   "level": "LOD1"
   },
   {
-   "triangles": 2400,
-   "keeps": "books 44 each with overhang"
+   "triangles": 2200,
+   "keeps": "books 44 each with overhang",
+   "level": "LOD2"
   },
   {
-   "triangles": 900,
-   "keeps": "books as boxes with maps, journal as box"
+   "triangles": 700,
+   "keeps": "books as boxes with maps, journal as box",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -573,6 +594,63 @@
    "why": "The row is one object and stands in a dark case, page lines come from the maps."
   }
  ],
+ "needs": {
+  "photo of the part alone": [
+   "page-block",
+   "journal-rear"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "book row",
+   "original": "One block with printed spines",
+   "real": "Single books with boards, joints and hollow page edges",
+   "photos": [
+    "g12-bk-row"
+   ],
+   "build": "Each book with boards, page block and its own lean"
+  },
+  {
+   "feature": "magazine",
+   "original": "A flat box",
+   "real": "Folded sheets with staples and a spread edge",
+   "photos": [
+    "g12-bk-staple"
+   ],
+   "build": "Bulged spine, two staples, curled corner"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison office",
+   "cells",
+   "warden house",
+   "library"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "trim sizes and spine thickness of the named volumes from a library or dealer record",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "page-block",
+    "made_from": "ward-log page-block",
+    "change": "thicker, trimmed even"
+   }
+  ]
+ },
  "photo_sources": {
   "g12-bk-staple": {
    "object": "books and magazines",

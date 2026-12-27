@@ -293,14 +293,23 @@
    "drive": "Phillips",
    "finish": "stainless, dull",
    "size_mm": [
-    8,
-    8,
-    2.5
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 220,
    "where": "every 600 mm along the channels",
    "photos": [
     "g15-tub-pat97"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    8,
+    8,
+    2.5
    ]
   }
  ],
@@ -521,20 +530,24 @@
  },
  "lods": [
   {
-   "triangles": 4300,
-   "keeps": "row of nine: 480 per stone with slope, hollow and chips; strips 24 each"
-  },
-  {
    "triangles": 1500,
-   "keeps": "160 per stone, slope kept"
+   "keeps": "row of nine: 480 per stone with slope, hollow and chips; strips 24 each",
+   "level": "LOD0"
   },
   {
-   "triangles": 480,
-   "keeps": "50 per stone, original outline"
+   "triangles": 800,
+   "keeps": "160 per stone, slope kept",
+   "level": "LOD1"
   },
   {
-   "triangles": 130,
-   "keeps": "flat six-sided plates"
+   "triangles": 350,
+   "keeps": "50 per stone, original outline",
+   "level": "LOD2"
+  },
+  {
+   "triangles": 120,
+   "keeps": "flat six-sided plates",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -556,7 +569,8 @@
  ],
  "reuse": [
   "EdgeGrass with sod-roll GrassEdge",
-  "strips are used by the hot-tub stairs"
+  "strips are used by the hot-tub stairs",
+  "Can become ground-panel corner-piece: slab"
  ],
  "decisions": [
   {
@@ -576,6 +590,80 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "cracked-slab",
+   "strip-cable"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "edges",
+   "original": "Sharp slopes",
+   "real": "Rough cast edges sunk in the grass",
+   "photos": [
+    "g15-step-hex-edge"
+   ],
+   "build": "Uneven edge, soil line and grass over it"
+  },
+  {
+   "feature": "light strip",
+   "original": "A glowing line",
+   "real": "Plastic channel with clear lens and small lamps",
+   "photos": [
+    "g15-strip-pat90-cut"
+   ],
+   "build": "Channel, lens, clips and cable"
+  }
+ ],
+ "shared": {
+  "places": [
+   "warden garden",
+   "parks"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US4908743",
+    "source": "https://patents.google.com/patent/US4908743/en",
+    "page": "page 1",
+    "shows": "strip light with base, conductors and bulbs"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US391785",
+    "source": "https://patents.google.com/patent/US391785A/en",
+    "page": "page 1",
+    "shows": "cast slab"
+   }
+  ],
+  "parts": [
+   {
+    "part": "light-strip",
+    "real_name": "base with grooves and lamp bulbs",
+    "number": "ref 5, 12 and 7"
+   },
+   {
+    "part": "strip-cable",
+    "real_name": "flat conductor",
+    "number": "ref 4"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g15-step-path": {
    "object": "stepping stones",

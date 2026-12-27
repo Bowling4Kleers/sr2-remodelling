@@ -140,6 +140,9 @@
     "bent corner",
     "dent",
     "chipped rim showing grey metal"
+   ],
+   "shared_part": [
+    "sign-blank"
    ]
   },
   {
@@ -275,7 +278,11 @@
    "photos": [
     "g14-sign-kit",
     "g14-sign-post"
-   ]
+   ],
+   "standard": "hex-bolt-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 8: 1.25 | 13 | 5.45 | 5.15 | 5.54 | 5.06"
   }
  ],
  "moving": [],
@@ -293,7 +300,8 @@
    "sits": "printed flat, 0.1",
    "brand": "public road sign",
    "brand_file": "none",
-   "brand_texture": "sign sheet texture of the original, tile with the black arrow"
+   "brand_texture": "sign sheet texture of the original, tile with the black arrow",
+   "only_here": false
   },
   {
    "id": "back-stamp",
@@ -305,7 +313,8 @@
    "sits": "printed flat, half worn",
    "brand": "ULTOR",
    "brand_file": "none, plain text",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   }
  ],
  "materials": [
@@ -429,20 +438,24 @@
  },
  "lods": [
   {
-   "triangles": 980,
-   "keeps": "open post holes, bolts, spacers, bent corner and dent"
+   "triangles": 500,
+   "keeps": "open post holes, bolts, spacers, bent corner and dent",
+   "level": "LOD0"
   },
   {
-   "triangles": 320,
-   "keeps": "post as hat section with hole picture, bolt heads"
+   "triangles": 160,
+   "keeps": "post as hat section with hole picture, bolt heads",
+   "level": "LOD1"
   },
   {
-   "triangles": 110,
-   "keeps": "post as three faces, plate with rounded corners"
+   "triangles": 50,
+   "keeps": "post as three faces, plate with rounded corners",
+   "level": "LOD2"
   },
   {
-   "triangles": 20,
-   "keeps": "plate and post strip"
+   "triangles": 12,
+   "keeps": "plate and post strip",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -463,7 +476,12 @@
   "Night test: sheeting shines back softly",
   "Four levels in clay"
  ],
- "reuse": [],
+ "reuse": [
+  "Shared part sign-blank (Aluminum or steel sign plate): plate",
+  "Can become cell-sign plate: plate",
+  "Can become warning-sign sign-plate: plate",
+  "Can become hanging-sign board: plate"
+ ],
  "decisions": [
   {
    "question": "Is this a traffic signal?",
@@ -487,6 +505,109 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "plate",
+   "chevron-print",
+   "plate-back",
+   "post",
+   "bolts"
+  ]
+ },
+ "class": "sheet",
+ "limits": [
+  {
+   "feature": "post",
+   "original": "Bar with dots",
+   "real": "Hat-shaped rail with punched holes",
+   "photos": [
+    "g14-sign-kit"
+   ],
+   "build": "Hat section with real holes at the outline, others in the map"
+  },
+  {
+   "feature": "fixing",
+   "original": "Plate glued to the post",
+   "real": "Two bolts with washers and spacers",
+   "photos": [
+    "g14-sign-post"
+   ],
+   "build": "Bolts, washers, spacers and nuts"
+  }
+ ],
+ "shared": {
+  "places": [
+   "dock road",
+   "any road"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "assembly plan",
+    "title": "Iowa DOT standard road plan SI-175, chevron W1-8",
+    "source": "https://ia.iowadot.gov/erl/current/RS/content_eng/si175.pdf",
+    "page": "page 1",
+    "shows": "sign, post, brackets, heights"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US4126403",
+    "source": "https://patents.google.com/patent/US4126403/en",
+    "page": "page 1",
+    "shows": "breakaway post joint"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US5957425",
+    "source": "https://patents.google.com/patent/US5957425/en",
+    "page": "page 1",
+    "shows": "sign post with ground post and bolts"
+   }
+  ],
+  "parts": [
+   {
+    "part": "plate",
+    "real_name": "chevron sign panel W1-8",
+    "number": "W1-8"
+   },
+   {
+    "part": "post",
+    "real_name": "post section",
+    "number": "ref 12"
+   },
+   {
+    "part": "ground-end",
+    "real_name": "ground post",
+    "number": "ref 11"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "sign-blank",
+    "name": "Aluminum or steel sign plate",
+    "parts": [
+     "plate"
+    ],
+    "how": "one build at four sizes",
+    "also_in": [
+     "cell-sign",
+     "warning-sign",
+     "hanging-sign"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g14-sign-face": {
    "object": "traffic signal",

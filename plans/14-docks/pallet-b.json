@@ -168,6 +168,9 @@
     "standing bent nails",
     "pale print of the lost board",
     "torn fibres round the nails"
+   ],
+   "shared_part": [
+    "pallet"
    ]
   },
   {
@@ -188,6 +191,9 @@
     "split free end",
     "empty nail holes 7 across",
     "scrape where it slid on the bottom boards"
+   ],
+   "shared_part": [
+    "pallet"
    ]
   },
   {
@@ -208,6 +214,9 @@
     "crushed corner",
     "three standing nails at the front",
     "fork bruise"
+   ],
+   "shared_part": [
+    "pallet"
    ]
   },
   {
@@ -229,6 +238,16 @@
     "crack along 900",
     "one nail pulled out and left in the board",
     "torn grain"
+   ],
+   "shared_part": [
+    "pallet"
+   ],
+   "made_from": [
+    {
+     "model": "14-docks/wood-pallet",
+     "part": "top-boards",
+     "change": "break and shift boards, pull nails"
+    }
    ]
   },
   {
@@ -249,6 +268,9 @@
     "stepped break",
     "raw pale fibre",
     "gravel pressed into the lower face"
+   ],
+   "shared_part": [
+    "pallet"
    ]
   },
   {
@@ -268,6 +290,9 @@
     "bent 10 to 60 degrees",
     "twisted shank in the normal map",
     "rust ring in the wood"
+   ],
+   "shared_part": [
+    "pallet"
    ]
   }
  ],
@@ -288,7 +313,11 @@
     "g14-pal-rotten",
     "g14-pal-twoway",
     "g14-pal-broken"
-   ]
+   ],
+   "standard": "nail-20d",
+   "known": "standard",
+   "source": "https://us.misumi-ec.com/blog/nail-size-chart-and-nail-diameter-table/",
+   "says": "20d: length 102mm, shank 0.192 in, head 1/2″"
   }
  ],
  "moving": [],
@@ -421,19 +450,23 @@
  "lods": [
   {
    "triangles": 1150,
-   "keeps": "breaks with 10 to 14 fibre points each, nine standing nails, warped boards"
+   "keeps": "breaks with 10 to 14 fibre points each, nine standing nails, warped boards",
+   "level": "LOD0"
   },
   {
    "triangles": 380,
-   "keeps": "ten bars with coarse breaks and no nails"
+   "keeps": "ten bars with coarse breaks and no nails",
+   "level": "LOD1"
   },
   {
    "triangles": 120,
-   "keeps": "ten plain boxes as in the original"
+   "keeps": "ten plain boxes as in the original",
+   "level": "LOD2"
   },
   {
    "triangles": 40,
-   "keeps": "two stringers, loose bar and boards without side faces"
+   "keeps": "two stringers, loose bar and boards without side faces",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -455,7 +488,14 @@
   "Four levels in clay"
  ],
  "reuse": [
-  "wood-pallet: boards, sheet, nails and end grain"
+  "wood-pallet: boards, sheet, nails and end grain",
+  "Shared part pallet (Pallet boards, stringers, nails): stringer-left",
+  "Shared part pallet (Pallet boards, stringers, nails): stringer-loose",
+  "Shared part pallet (Pallet boards, stringers, nails): stringer-right",
+  "Shared part pallet (Pallet boards, stringers, nails): top-boards",
+  "Can be made from wood-pallet top-boards: top-boards (break and shift boards, pull nails)",
+  "Shared part pallet (Pallet boards, stringers, nails): bottom-boards",
+  "Shared part pallet (Pallet boards, stringers, nails): nails"
  ],
  "decisions": [
   {
@@ -480,6 +520,165 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "stringer-left",
+   "stringer-loose",
+   "stringer-right",
+   "top-boards",
+   "nails"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "breaks",
+   "original": "Straight cuts",
+   "real": "Long splinters along the grain",
+   "photos": [
+    "g14-pal-rotten"
+   ],
+   "build": "Stepped splinters with pale wood greyed by weather"
+  },
+  {
+   "feature": "nails",
+   "original": "None on the original mesh",
+   "real": "Pulled and bent nails",
+   "photos": [
+    "g14-pal-broken"
+   ],
+   "build": "Nine standing nails and their holes"
+  }
+ ],
+ "shared": {
+  "places": [
+   "docks",
+   "warehouses"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Pallet Design System sheet, 48 x 40 GMA",
+    "source": "https://www.qimarox.com/wp-content/uploads/2020/12/GMA-Stringer.pdf",
+    "page": "page 1-2",
+    "shows": "every board and stringer with count and size, nails"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US2651486",
+    "source": "https://patents.google.com/patent/US2651486/en",
+    "page": "page 1",
+    "shows": "pallet boards, stringers and nails"
+   }
+  ],
+  "parts": [
+   {
+    "part": "top-boards",
+    "real_name": "deck board, five of 3.5 in and two of 5.5 in",
+    "number": "none: listed by size",
+    "sizes": [
+     {
+      "on": "top-boards",
+      "span": "long",
+      "mm": 1016.0,
+      "source": "https://www.qimarox.com/wp-content/uploads/2020/12/GMA-Stringer.pdf",
+      "says": "40.00 in"
+     },
+     {
+      "on": "top-boards",
+      "span": "short",
+      "mm": 16.0,
+      "source": "https://www.qimarox.com/wp-content/uploads/2020/12/GMA-Stringer.pdf",
+      "says": "0.630 in thick"
+     },
+     {
+      "on": "top-boards",
+      "span": "middle",
+      "mm": 88.9,
+      "source": "https://www.qimarox.com/wp-content/uploads/2020/12/GMA-Stringer.pdf",
+      "says": "3.500 in wide, two of 5.500 in"
+     }
+    ]
+   },
+   {
+    "part": "bottom-boards",
+    "real_name": "deck board, three of 3.5 in and two of 5.5 in",
+    "number": "none: listed by size"
+   },
+   {
+    "part": "stringer-left",
+    "real_name": "stringer",
+    "number": "none: listed by size",
+    "sizes": [
+     {
+      "on": "stringer-left",
+      "span": "x",
+      "mm": 1219.2,
+      "source": "https://www.qimarox.com/wp-content/uploads/2020/12/GMA-Stringer.pdf",
+      "says": "48.00 in"
+     },
+     {
+      "on": "stringer-left",
+      "span": "short",
+      "mm": 35.1,
+      "source": "https://www.qimarox.com/wp-content/uploads/2020/12/GMA-Stringer.pdf",
+      "says": "1.380 in"
+     },
+     {
+      "on": "stringer-left",
+      "span": "middle",
+      "mm": 88.9,
+      "source": "https://www.qimarox.com/wp-content/uploads/2020/12/GMA-Stringer.pdf",
+      "says": "3.500 in"
+     }
+    ]
+   },
+   {
+    "part": "stringer-right",
+    "real_name": "stringer",
+    "number": "none: listed by size"
+   },
+   {
+    "part": "stringer-loose",
+    "real_name": "stringer",
+    "number": "none: listed by size"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "pallet",
+    "name": "Pallet boards, stringers, nails",
+    "parts": [
+     "stringer-left",
+     "stringer-loose",
+     "stringer-right",
+     "top-boards",
+     "bottom-boards",
+     "nails"
+    ],
+    "how": "one kit, the broken pallet is the sound one broken",
+    "also_in": [
+     "wood-pallet"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "top-boards",
+    "made_from": "wood-pallet top-boards",
+    "change": "break and shift boards, pull nails"
+   }
+  ]
+ },
  "photo_sources": {
   "g14-pal-heap": {
    "object": "wood pallet",

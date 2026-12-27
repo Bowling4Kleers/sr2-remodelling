@@ -139,6 +139,9 @@
     "Mitre lower right open 0.5 mm",
     "Grain turns with every bar",
     "Dent 6 mm on the lower edge"
+   ],
+   "shared_part": [
+    "framed-picture"
    ]
   },
   {
@@ -157,6 +160,9 @@
    "details": [
     "Dust line in the lower rebate",
     "Wipe arcs"
+   ],
+   "shared_part": [
+    "framed-picture"
    ]
   },
   {
@@ -193,6 +199,9 @@
    "details": [
     "Water stain at the lower left",
     "Points 10 x 5 mm every 150 mm"
+   ],
+   "shared_part": [
+    "framed-picture"
    ]
   },
   {
@@ -211,6 +220,9 @@
    "details": [
     "Glue line shines through",
     "Flap at the tear lifts 8 mm"
+   ],
+   "shared_part": [
+    "framed-picture"
    ]
   },
   {
@@ -230,6 +242,9 @@
    "details": [
     "Wire wound back 8 turns on each side",
     "Ring stands off 3 mm"
+   ],
+   "shared_part": [
+    "framed-picture"
    ]
   },
   {
@@ -247,6 +262,9 @@
    "material": "Felt",
    "details": [
     "Left one squeezed to 2 mm"
+   ],
+   "shared_part": [
+    "framed-picture"
    ]
   }
  ],
@@ -258,14 +276,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    7,
-    2,
+    6.68,
+    6.68,
     12
    ],
    "count": 2,
    "where": "one in each D-ring",
    "photos": [
     "g3-frame-hangers"
+   ],
+   "standard": "pan-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 6: A 0.27/0.256, H 0.082/0.072 in",
+   "measured": [
+    7,
+    2,
+    12
    ]
   }
  ],
@@ -589,19 +616,23 @@
  "lods": [
   {
    "triangles": 1500,
-   "keeps": "shaped frame with mitres and lip, glass, print, rear with rings and wire"
+   "keeps": "shaped frame with mitres and lip, glass, print, rear with rings and wire",
+   "level": "LOD0"
   },
   {
    "triangles": 500,
-   "keeps": "shaped frame, print, plain rear"
+   "keeps": "shaped frame, print, plain rear",
+   "level": "LOD1"
   },
   {
    "triangles": 140,
-   "keeps": "flat frame and print"
+   "keeps": "flat frame and print",
+   "level": "LOD2"
   },
   {
    "triangles": 28,
-   "keeps": "box with the picture"
+   "keeps": "box with the picture",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -644,7 +675,14 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
- "reuse": [],
+ "reuse": [
+  "Shared part framed-picture (Framed picture): frame",
+  "Shared part framed-picture (Framed picture): glass",
+  "Shared part framed-picture (Framed picture): backing-board",
+  "Shared part framed-picture (Framed picture): dust-cover",
+  "Shared part framed-picture (Framed picture): hanger",
+  "Shared part framed-picture (Framed picture): bumpers"
+ ],
  "open": [],
  "class": "simple",
  "limits": [
@@ -691,6 +729,75 @@
    "prison infirmary wall",
    "other rooms with the same picture"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "frame",
+   "glass",
+   "print",
+   "backing-board",
+   "dust-cover",
+   "bumpers"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "assembly plan",
+    "title": "Woodsmith: how a picture frame is closed and hung",
+    "source": "https://www.woodsmith.com/article/how-to-hang-a-picture-or-mirror-frame/",
+    "page": "page 1",
+    "shows": "glass, print, foam core, turn buttons, kraft paper, rubber bumpers, D-rings and wire"
+   }
+  ],
+  "parts": [
+   {
+    "part": "backing-board",
+    "real_name": "foam core held by turn buttons",
+    "number": "none: named in the drawing"
+   },
+   {
+    "part": "dust-cover",
+    "real_name": "kraft paper dust cover on double-sided tape",
+    "number": "none: named in the drawing"
+   },
+   {
+    "part": "hanger",
+    "real_name": "D-rings and picture wire",
+    "number": "none: named in the drawing"
+   },
+   {
+    "part": "bumpers",
+    "real_name": "rubber bumper",
+    "number": "none: named in the drawing"
+   }
+  ],
+  "still_needed": [
+   "molding section and D-ring size from a frame maker's sheet",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "framed-picture",
+    "name": "Framed picture",
+    "parts": [
+     "frame",
+     "glass",
+     "backing-board",
+     "dust-cover",
+     "hanger",
+     "bumpers"
+    ],
+    "how": "same thing, other prints",
+    "also_in": [
+     "picture-frames"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g3-frame-wood": {

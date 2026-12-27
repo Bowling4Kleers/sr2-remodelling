@@ -466,7 +466,8 @@
    "drive": "none, hammered",
    "finish": "grey, dark ring",
    "size_mm": [
-    14,
+    22.0,
+    9.0,
     4
    ],
    "count": "about 24 per seam row, two rows per post, 5 posts per side, in the normal map",
@@ -475,6 +476,14 @@
     "g14-con-alu",
     "g14-con-patch",
     "g14-con-hard"
+   ],
+   "standard": "round-rivet-m14",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_124",
+   "says": "14: 22 | 13.2 | 7 | 9 | 11 | 14.21",
+   "measured": [
+    14,
+    4
    ]
   },
   {
@@ -492,7 +501,11 @@
    "photos": [
     "g14-con-hard",
     "g14-con-gear"
-   ]
+   ],
+   "standard": "hex-bolt-m12",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 12: 1.75 | 19 | 7.68 | 7.32 | 7.79 | 7.21"
   },
   {
    "id": "hinge-bolts",
@@ -501,7 +514,8 @@
    "drive": "none outside, tamper proof",
    "finish": "rusted",
    "size_mm": [
-    12,
+    19.0,
+    7.68,
     45
    ],
    "count": "2 per hinge blade, 32 in all",
@@ -509,6 +523,14 @@
    "photos": [
     "g14-con-dooras",
     "g14-con-corner"
+   ],
+   "standard": "hex-bolt-m12",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 12: 1.75 | 19 | 7.68 | 7.32 | 7.79 | 7.21",
+   "measured": [
+    12,
+    45
    ]
   },
   {
@@ -525,7 +547,8 @@
    "where": "hinge lugs",
    "photos": [
     "g14-con-hinge2"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -559,7 +582,8 @@
    "sits": "flat paint, 35 percent worn away",
    "brand": "print of the original container",
    "brand_file": "fcontainerdr_me.tga of the original, redrawn as plain text because 256 px over 3 m is too soft",
-   "brand_texture": "fcontainerdr_me"
+   "brand_texture": "fcontainerdr_me",
+   "only_here": false
   },
   {
    "id": "weights",
@@ -571,7 +595,8 @@
    "sits": "flat paint, faded to 40 percent",
    "brand": "print of the original container",
    "brand_file": "fcontainerdr_me.tga of the original, redrawn as plain text",
-   "brand_texture": "fcontainerdr_me"
+   "brand_texture": "fcontainerdr_me",
+   "only_here": false
   },
   {
    "id": "owner",
@@ -583,7 +608,8 @@
    "sits": "flat paint, 60 percent worn away along seams and scratches",
    "brand": "ULTOR",
    "brand_file": "none, plain text",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   }
  ],
  "materials": [
@@ -805,19 +831,23 @@
  "lods": [
   {
    "triangles": 2600,
-   "keeps": "cams, brackets, hinge blades, casting holes, rib slopes, dents, hat posts, C beams"
+   "keeps": "cams, brackets, hinge blades, casting holes, rib slopes, dents, hat posts, C beams",
+   "level": "LOD0"
   },
   {
    "triangles": 900,
-   "keeps": "rods, handles and hinges as simple bars, ribs, posts and rails, no C beams, holes as dark picture"
+   "keeps": "rods, handles and hinges as simple bars, ribs, posts and rails, no C beams, holes as dark picture",
+   "level": "LOD1"
   },
   {
    "triangles": 300,
-   "keeps": "box with recessed doors, rub rail, rods as three-sided bars, fork notches"
+   "keeps": "box with recessed doors, rub rail, rods as three-sided bars, fork notches",
+   "level": "LOD2"
   },
   {
    "triangles": 70,
-   "keeps": "box with sloped roof edge and notches, all else in the picture"
+   "keeps": "box with sloped roof edge and notches, all else in the picture",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -841,7 +871,10 @@
   "Door print close-up, readable, beside the enlarged original texture",
   "Four levels in clay"
  ],
- "reuse": [],
+ "reuse": [
+  "Can become concrete-and-construction-dumpster side-bars: lock-rods",
+  "Can become concrete-and-construction-dumpster walls: side-panels"
+ ],
  "decisions": [
   {
    "question": "Why darker than the plain texture?",
@@ -885,6 +918,157 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "end-frames",
+   "door-leaves",
+   "door-seals",
+   "lock-rods",
+   "rod-brackets",
+   "handles-and-hasps",
+   "centre-lock-plate",
+   "side-rails",
+   "side-clips",
+   "roof",
+   "underframe"
+  ],
+  "larger photo of the part": [
+   "side-panels"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "corner castings",
+   "original": "Printed holes",
+   "real": "Cast blocks with oval holes",
+   "photos": [
+    "g14-con-castings"
+   ],
+   "build": "Cast blocks with real openings"
+  },
+  {
+   "feature": "lock rods",
+   "original": "Thin sticks",
+   "real": "Tubes with cams, brackets and handles",
+   "photos": [
+    "g14-con-gear"
+   ],
+   "build": "Tube, cams, keepers, brackets, handle and hasp"
+  },
+  {
+   "feature": "rivets",
+   "original": "Dots in the picture",
+   "real": "Rivet rows that hold the sheets",
+   "photos": [
+    "g14-con-alu"
+   ],
+   "build": "Rivet heads in the first level, rust runs below"
+  }
+ ],
+ "shared": {
+  "places": [
+   "docks",
+   "ships",
+   "building sites"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Shipping container guide D06-006",
+    "source": "https://www.cedengineering.com/userfiles/D06-006%20-%20Shipping%20Containers%20-%20US.pdf",
+    "page": "page 17-32",
+    "shows": "every part of frame, walls, doors and door gear named and drawn"
+   },
+   {
+    "kind": "standard",
+    "title": "ISO R 1161 corner fittings",
+    "source": "https://cdn.standards.iteh.ai/samples/442/64aec92364de49e9b314706cbe907445/ISO-R-1161-1970.pdf",
+    "page": "page 1",
+    "shows": "top and bottom corner castings with all sizes"
+   },
+   {
+    "kind": "parts drawing",
+    "title": "I-Cast container corner castings",
+    "source": "https://www.icastllp.com/downloads/container-corner-castings.pdf",
+    "page": "page 1",
+    "shows": "corner castings with sizes"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US3456829",
+    "source": "https://patents.google.com/patent/US3456829/en",
+    "page": "page 1",
+    "shows": "container frame, corner posts, sills and rods"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US3464734",
+    "source": "https://patents.google.com/patent/US3464734/en",
+    "page": "page 1",
+    "shows": "door and corner post in section"
+   }
+  ],
+  "parts": [
+   {
+    "part": "corner-fittings",
+    "real_name": "corner fitting ISO 1161",
+    "number": "none: made to standard ISO 1161",
+    "sizes": [
+     {
+      "on": "corner-fittings",
+      "span": "x",
+      "mm": 178.0,
+      "source": "https://www.icastllp.com/downloads/container-corner-castings.pdf",
+      "says": "7.01 in 178 mm"
+     },
+     {
+      "on": "corner-fittings",
+      "span": "y",
+      "mm": 162.0,
+      "source": "https://www.icastllp.com/downloads/container-corner-castings.pdf",
+      "says": "6.38 in 162 mm"
+     }
+    ]
+   },
+   {
+    "part": "end-frames",
+    "real_name": "corner post, header and sill",
+    "number": "ref 16, 13 and 14"
+   },
+   {
+    "part": "lock-rods",
+    "real_name": "locking bar",
+    "number": "none: named in the guide, page 26"
+   },
+   {
+    "part": "rod-brackets",
+    "real_name": "locking bar mounting bracket, cam and cam retainer",
+    "number": "none: named in the guide, page 26"
+   },
+   {
+    "part": "hinges",
+    "real_name": "hinge pin and hinge",
+    "number": "none: named in the guide, page 26"
+   },
+   {
+    "part": "handles-and-hasps",
+    "real_name": "cam lock handle",
+    "number": "none: named in the guide, page 32"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g14-con-doors": {
    "object": "shipping container",

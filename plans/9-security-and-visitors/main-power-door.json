@@ -262,6 +262,16 @@
    "details": [
     "16 sides near, smooth shading",
     "collar 12 thick at the body"
+   ],
+   "shared_part": [
+    "steel-pipe"
+   ],
+   "made_from": [
+    {
+     "model": "10-prison-services/pipes",
+     "part": "P3-bend",
+     "change": "3 in, bend radius from the exhaust pipe, painted"
+    }
    ]
   },
   {
@@ -280,6 +290,16 @@
    "details": [
     "one bolt missing its nut",
     "rust stain ring on the floor"
+   ],
+   "shared_part": [
+    "steel-pipe"
+   ],
+   "made_from": [
+    {
+     "model": "10-prison-services/pipes",
+     "part": "P5-flange-joint",
+     "change": "one flange, other size"
+    }
    ]
   },
   {
@@ -298,6 +318,13 @@
    "details": [
     "dust on the cover",
     "needle at one third"
+   ],
+   "made_from": [
+    {
+     "model": "9-security-and-visitors/emergency-switch",
+     "part": "big-meter",
+     "change": "smaller, one scale"
+    }
    ]
   },
   {
@@ -335,6 +362,9 @@
    "details": [
     "threaded coupling at the joints",
     "rust scale at the straps"
+   ],
+   "shared_part": [
+    "conduit"
    ]
   },
   {
@@ -354,6 +384,9 @@
    "details": [
     "lid screws in two corners",
     "paint rests"
+   ],
+   "shared_part": [
+    "conduit"
    ]
   }
  ],
@@ -365,14 +398,23 @@
    "drive": "hexagon",
    "finish": "rusty",
    "size_mm": [
-    19,
-    19,
-    9
+    19.0,
+    19.0,
+    7.68
    ],
    "count": 40,
    "where": "ten on each flange, 24 from its edge",
    "photos": [
     "g9-wall-boxes"
+   ],
+   "standard": "hex-bolt-m12",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 12: 1.75 | 19 | 7.68 | 7.32 | 7.79 | 7.21",
+   "measured": [
+    19,
+    19,
+    9
    ]
   },
   {
@@ -382,14 +424,23 @@
    "drive": "slotted",
    "finish": "painted over",
    "size_mm": [
-    9,
-    9,
-    3
+    8.8,
+    8.8,
+    3.3
    ],
    "count": 8,
    "where": "grille border, 20 from the corners and in the middles",
    "photos": [
     "g9-hood-side"
+   ],
+   "standard": "round-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 10: A 0.359/0.334, H 0.137/0.123 in",
+   "measured": [
+    9,
+    9,
+    3
    ]
   },
   {
@@ -399,14 +450,23 @@
    "drive": "slotted",
    "finish": "rusty",
    "size_mm": [
-    8,
-    8,
-    3
+    7.57,
+    7.57,
+    2.88
    ],
    "count": 4,
    "where": "corners of the conduit box lid",
    "photos": [
     "g9-wall-boxes"
+   ],
+   "standard": "round-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 8: A 0.309/0.287, H 0.12/0.107 in",
+   "measured": [
+    8,
+    8,
+    3
    ]
   },
   {
@@ -416,14 +476,23 @@
    "drive": "slotted",
    "finish": "rusty",
    "size_mm": [
-    9,
-    9,
-    3
+    8.8,
+    8.8,
+    3.3
    ],
    "count": 10,
    "where": "two in each conduit strap",
    "photos": [
     "g9-wall-boxes"
+   ],
+   "standard": "round-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 10: A 0.359/0.334, H 0.137/0.123 in",
+   "measured": [
+    9,
+    9,
+    3
    ]
   }
  ],
@@ -441,7 +510,8 @@
     150
    ],
    "place": "top, beside the meter",
-   "sits": "flat sticker .1, edges worn"
+   "sits": "flat sticker .1, edges worn",
+   "only_here": false
   },
   {
    "id": "notice",
@@ -452,7 +522,8 @@
     350
    ],
    "place": "top, right half",
-   "sits": "printed on the metal plate"
+   "sits": "printed on the metal plate; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   }
  ],
  "materials": [
@@ -624,19 +695,23 @@
  "lods": [
   {
    "triangles": 7800,
-   "keeps": "smooth pipe bends, louvers with depth, flange bolts, meter rim"
+   "keeps": "smooth pipe bends, louvers with depth, flange bolts, meter rim",
+   "level": "LOD0"
   },
   {
    "triangles": 2700,
-   "keeps": "pipes with 10 sides, louvers in the normal map"
+   "keeps": "pipes with 10 sides, louvers in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 850,
-   "keeps": "pipes with 8 sides, no bolts"
+   "keeps": "pipes with 8 sides, no bolts",
+   "level": "LOD2"
   },
   {
    "triangles": 210,
-   "keeps": "body box with one fold, pipes with 5 sides"
+   "keeps": "body box with one fold, pipes with 5 sides",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -661,7 +736,14 @@
  ],
  "reuse": [
   "lamp b492: 8-cell-block/cell-fluorescent",
-  "block 558: PI_vkp_cinderBlockA in group 13"
+  "block 558: PI_vkp_cinderBlockA in group 13",
+  "Shared part steel-pipe (Steel pipe, flange, elbow, tee, coupling): pipe-bends",
+  "Can be made from pipes P3-bend: pipe-bends (3 in, bend radius from the exhaust pipe, painted)",
+  "Shared part steel-pipe (Steel pipe, flange, elbow, tee, coupling): flanges",
+  "Can be made from pipes P5-flange-joint: flanges (one flange, other size)",
+  "Can be made from emergency-switch big-meter: meter (smaller, one scale)",
+  "Shared part conduit (Conduit and fittings): conduit",
+  "Shared part conduit (Conduit and fittings): conduit-box"
  ],
  "decisions": [
   {
@@ -686,6 +768,113 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "body",
+   "base-rail",
+   "grille",
+   "end-panels",
+   "pipe-bends",
+   "flanges",
+   "meter",
+   "notice-plate",
+   "conduit",
+   "conduit-box"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "housing",
+   "original": "Rounded block with a grille picture",
+   "real": "Folded hood with pressed louvers",
+   "photos": [
+    "g9-hood-side"
+   ],
+   "build": "Folded sheet, real louvers, screws"
+  },
+  {
+   "feature": "pipes",
+   "original": "Rusty tubes that end in the floor",
+   "real": "Bent pipe with flanges and bolts",
+   "photos": [
+    "g9-wall-boxes"
+   ],
+   "build": "Smooth bends, flange, bolts, floor dirt"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison main door",
+   "plants"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Lincoln SA-200 parts pages for the hood, doors and base; and a pipe bend and flange table for the four legs",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "conduit",
+    "name": "Conduit and fittings",
+    "parts": [
+     "conduit",
+     "conduit-box"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "alarm",
+     "backup-lighting",
+     "breaker-box",
+     "power-box",
+     "outdoor-power-box",
+     "fire-alarm-pull-station"
+    ]
+   },
+   {
+    "kit": "steel-pipe",
+    "name": "Steel pipe, flange, elbow, tee, coupling",
+    "parts": [
+     "pipe-bends",
+     "flanges"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "pipes",
+     "cast-iron-radiator",
+     "fire-hose-box",
+     "fuel-dispenser",
+     "boiler-water-tank"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "meter",
+    "made_from": "emergency-switch big-meter",
+    "change": "smaller, one scale"
+   },
+   {
+    "part": "pipe-bends",
+    "made_from": "pipes P3-bend",
+    "change": "3 in, bend radius from the exhaust pipe, painted"
+   },
+   {
+    "part": "flanges",
+    "made_from": "pipes P5-flange-joint",
+    "change": "one flange, other size"
+   }
+  ]
+ },
  "photo_sources": {
   "g9-hood-side": {
    "object": "main power door",

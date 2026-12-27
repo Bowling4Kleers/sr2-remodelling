@@ -139,6 +139,18 @@
    "details": [
     "Shallow panel line 30 mm inside the floor edge",
     "Floor warped 1 mm across one corner"
+   ],
+   "made_from": [
+    {
+     "model": "2-ward-equipment/utility-cart",
+     "part": "top-shelf",
+     "change": "loose tray, white enamel, chips"
+    },
+    {
+     "model": "3-ward-fittings/kidney-dish",
+     "part": "bowl",
+     "change": "same enamel and chips only, the shape is new"
+    }
    ]
   },
   {
@@ -364,20 +376,24 @@
  },
  "lods": [
   {
-   "triangles": 2000,
-   "keeps": "floor with crown, rounded border, rolled rim, chips in the maps"
+   "triangles": 1500,
+   "keeps": "floor with crown, rounded border, rolled rim, chips in the maps",
+   "level": "LOD0"
   },
   {
    "triangles": 700,
-   "keeps": "floor, border, rim"
+   "keeps": "floor, border, rim",
+   "level": "LOD1"
   },
   {
    "triangles": 220,
-   "keeps": "floor and border with rounded corners"
+   "keeps": "floor and border with rounded corners",
+   "level": "LOD2"
   },
   {
    "triangles": 44,
-   "keeps": "flat floor with a sloped border"
+   "keeps": "flat floor with a sloped border",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -414,7 +430,10 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
- "reuse": [],
+ "reuse": [
+  "Can be made from utility-cart top-shelf: pan (loose tray, white enamel, chips)",
+  "Can be made from kidney-dish bowl: pan (same enamel and chips only, the shape is new)"
+ ],
  "open": [],
  "class": "simple",
  "limits": [
@@ -469,6 +488,47 @@
  "shared": {
   "places": [
    "prison riot and infirmary rooms (sr2_intsrmisprison02), two trays"
+  ]
+ },
+ "needs": {
+  "larger photo of the part": [
+   "pan",
+   "chips"
+  ],
+  "photo of the part alone": [
+   "roll"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "TableCraft 80012 enamelware sheet",
+    "source": "https://cdn.shopify.com/s/files/1/2304/9095/files/11_8a9202da-20da-4220-8e6c-4996856abcec.pdf",
+    "page": "page 1",
+    "shows": "tray with rolled rim, sizes"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "the large hospital size of the game tray has no sheet; keep the game's outer size",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "pan",
+    "made_from": "utility-cart top-shelf",
+    "change": "loose tray, white enamel, chips"
+   },
+   {
+    "part": "pan",
+    "made_from": "kidney-dish bowl",
+    "change": "same enamel and chips only, the shape is new"
+   }
   ]
  },
  "photo_sources": {

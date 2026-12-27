@@ -147,6 +147,13 @@
     "long air holes on the bevel",
     "form line at the middle of both ends",
     "ends chipped"
+   ],
+   "made_from": [
+    {
+     "model": "16-fences-gates-and-street/concrete-barrier",
+     "part": "body",
+     "change": "small low section, yellow paint"
+    }
    ]
   },
   {
@@ -227,6 +234,13 @@
     "stones 10 to 20 in lighter sand",
     "rust round the bar",
     "crack running 400 into the bar"
+   ],
+   "made_from": [
+    {
+     "model": "18-coal-tunnel/ground-panel",
+     "part": "crumbsx34",
+     "change": "same broken stone set"
+    }
    ]
   }
  ],
@@ -247,7 +261,8 @@
    "photos": [
     "g16-ws-draw",
     "g16-ws-underslot"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -410,20 +425,24 @@
  },
  "lods": [
   {
-   "triangles": 2200,
-   "keeps": "rounded edges, holes, gaps, one broken end with stones"
+   "triangles": 1500,
+   "keeps": "rounded edges, holes, gaps, one broken end with stones",
+   "level": "LOD0"
   },
   {
    "triangles": 700,
-   "keeps": "holes as flat dark discs, gaps kept, break simplified"
+   "keeps": "holes as flat dark discs, gaps kept, break simplified",
+   "level": "LOD1"
   },
   {
    "triangles": 180,
-   "keeps": "beveled bar with rain gaps as dark planes"
+   "keeps": "beveled bar with rain gaps as dark planes",
+   "level": "LOD2"
   },
   {
    "triangles": 44,
-   "keeps": "beveled bar only"
+   "keeps": "beveled bar only",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -442,7 +461,10 @@
   "Pin hole from above",
   "Rain gap from ground level"
  ],
- "reuse": [],
+ "reuse": [
+  "Can be made from concrete-barrier body: bar (small low section, yellow paint)",
+  "Can be made from ground-panel crumbsx34: broken-corner (same broken stone set)"
+ ],
  "decisions": [
   {
    "question": "Yellow or white?",
@@ -540,6 +562,147 @@
   }
  ],
  "open": [],
+ "needs": {
+  "larger photo of the part": [
+   "bar"
+  ],
+  "photo of the part alone": [
+   "pin-holes",
+   "pins",
+   "rain-gaps"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "underside",
+   "original": "Flat block",
+   "real": "Two rain gaps and pin holes",
+   "photos": [
+    "g16-ws-underslot"
+   ],
+   "build": "Arched gaps, holes with bar heads"
+  },
+  {
+   "feature": "paint",
+   "original": "Ragged painted border",
+   "real": "Paint worn by tyres on the front edge",
+   "photos": [
+    "g16-ws-a"
+   ],
+   "build": "Paint gone on the hit edge, fresh in the hollows"
+  }
+ ],
+ "shared": {
+  "places": [
+   "parking lots",
+   "car parks"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "North Dakota DOT D-748-3, precast concrete wheel stop",
+    "source": "https://www.dot.nd.gov/sites/www/files/documents/Standard%20Drawings/D-748-03.pdf",
+    "page": "page 1",
+    "shows": "side view, section, drain slots, pin holes, pins and bars with sizes"
+   }
+  ],
+  "parts": [
+   {
+    "part": "bar",
+    "real_name": "precast concrete wheel stop",
+    "number": "D-748-3",
+    "sizes": [
+     {
+      "on": "bar",
+      "span": "x",
+      "mm": 1828.8,
+      "source": "https://www.dot.nd.gov/sites/www/files/documents/Standard%20Drawings/D-748-03.pdf",
+      "says": "72 in at least"
+     },
+     {
+      "on": "bar",
+      "span": "y",
+      "mm": 228.6,
+      "source": "https://www.dot.nd.gov/sites/www/files/documents/Standard%20Drawings/D-748-03.pdf",
+      "says": "9 in at least"
+     },
+     {
+      "on": "bar",
+      "span": "z",
+      "mm": 127.0,
+      "source": "https://www.dot.nd.gov/sites/www/files/documents/Standard%20Drawings/D-748-03.pdf",
+      "says": "5 in at least"
+     }
+    ]
+   },
+   {
+    "part": "pin-holes",
+    "real_name": "hole, 1 in",
+    "number": "none: drawn on D-748-3",
+    "sizes": [
+     {
+      "on": "pin-holes",
+      "span": "round",
+      "mm": 25.4,
+      "source": "https://www.dot.nd.gov/sites/www/files/documents/Standard%20Drawings/D-748-03.pdf",
+      "says": "1 in holes"
+     }
+    ]
+   },
+   {
+    "part": "pins",
+    "real_name": "#7 x 18 in iron pin",
+    "number": "none: drawn on D-748-3",
+    "sizes": [
+     {
+      "on": "pins",
+      "span": "round",
+      "mm": 22.2,
+      "source": "https://www.dot.nd.gov/sites/www/files/documents/Standard%20Drawings/D-748-03.pdf",
+      "says": "#7 bar"
+     },
+     {
+      "on": "pins",
+      "span": "z",
+      "mm": 457.2,
+      "source": "https://www.dot.nd.gov/sites/www/files/documents/Standard%20Drawings/D-748-03.pdf",
+      "says": "18 in"
+     }
+    ]
+   },
+   {
+    "part": "rain-gaps",
+    "real_name": "slot for drainage and fork lift",
+    "number": "none: drawn on D-748-3"
+   }
+  ],
+  "still_needed": [
+   "the sheet gives least sizes for a 6 ft stop; the plan's 7 ft class stop must keep this section and place the two slots and the holes as drawn",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "bar",
+    "made_from": "concrete-barrier body",
+    "change": "small low section, yellow paint"
+   },
+   {
+    "part": "broken-corner",
+    "made_from": "ground-panel crumbs",
+    "change": "same broken stone set"
+   }
+  ]
+ },
  "photo_sources": {
   "g16-ws-draw": {
    "object": "parking block",

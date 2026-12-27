@@ -227,6 +227,21 @@
     "end knuckle seam",
     "dent",
     "lifting eyes 4"
+   ],
+   "shared_part": [
+    "tension-tank"
+   ],
+   "made_from": [
+    {
+     "model": "14-docks/steel-barrel",
+     "part": "wall",
+     "change": "large and lying, ring seams in place of hoops"
+    },
+    {
+     "model": "14-docks/propane-shelf",
+     "part": "cylinder-bodies",
+     "change": "domed ends only"
+    }
    ]
   },
   {
@@ -247,6 +262,9 @@
     "12 bolts",
     "gasket line 6",
     "hinge arm"
+   ],
+   "shared_part": [
+    "tension-tank"
    ]
   },
   {
@@ -286,6 +304,9 @@
     "flange gap 5",
     "two cam arms",
     "drip stain"
+   ],
+   "shared_part": [
+    "handwheel-valve"
    ]
   },
   {
@@ -364,7 +385,17 @@
     "introduced": "before 1990",
     "source": "https://www.sigmaequipment.com/equipment/used/sly-36-144-64828 (used scrubber column)",
     "note": "Used plant from a dealer page without a year. The first year was not found; welded steel drums, sheet duct and motor blower are old plain forms."
-   }
+   },
+   "shared_part": [
+    "sheet-duct"
+   ],
+   "made_from": [
+    {
+     "model": "19-cell-block-building/wall-vent-ducts",
+     "part": "bent-head",
+     "change": "other cross section, painted"
+    }
+   ]
   },
   {
    "id": "green-pipes",
@@ -386,6 +417,9 @@
     "elbow welds",
     "valve wheel",
     "leak stain"
+   ],
+   "shared_part": [
+    "steel-pipe"
    ]
   },
   {
@@ -466,7 +500,8 @@
    "drive": "wrench",
    "finish": "rusted",
    "size_mm": [
-    16,
+    24.0,
+    10.18,
     70
    ],
    "count": 96,
@@ -474,6 +509,14 @@
    "photos": [
     "g14-scr-column",
     "g14-scr-nozzle"
+   ],
+   "standard": "hex-bolt-m16",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 16: 2 | 24 | 10.18 | 9.82 | 10.29 | 9.71",
+   "measured": [
+    16,
+    70
    ]
   },
   {
@@ -483,7 +526,8 @@
    "drive": "wrench",
    "finish": "rusted, one missing",
    "size_mm": [
-    20,
+    30.0,
+    12.72,
     60
    ],
    "count": 23,
@@ -491,6 +535,14 @@
    "photos": [
     "g14-tank-top",
     "g14-scr-column"
+   ],
+   "standard": "hex-bolt-m20",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 20: 2.5 | 30 | 12.72 | 12.28 | 12.85 | 12.15",
+   "measured": [
+    20,
+    60
    ]
   },
   {
@@ -500,13 +552,22 @@
    "drive": "wrench",
    "finish": "rusted",
    "size_mm": [
-    20,
+    30.0,
+    16.0,
     80
    ],
    "count": 16,
    "where": "column foot rings on the blocks",
    "photos": [
     "g14-scr-yard"
+   ],
+   "standard": "hex-nut-m20",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_934",
+   "says": "M 20: 2.5 | 2 | 1.5 | 16 | 14.9 | 30 | 33.53",
+   "measured": [
+    20,
+    80
    ]
   },
   {
@@ -516,13 +577,22 @@
    "drive": "cross recess",
    "finish": "dirty zinc",
    "size_mm": [
-    6,
+    12.0,
+    4.6,
     16
    ],
    "count": 14,
    "where": "control box panel and rear grille",
    "photos": [
     "g14-scr-front"
+   ],
+   "standard": "pan-m6",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 6: 1 | 12 | 4.6 | 3 | 6.8 | 6.7",
+   "measured": [
+    6,
+    16
    ]
   }
  ],
@@ -552,7 +622,8 @@
    "sits": "thin film flat on the shell",
    "brand": "public hazard sign",
    "brand_file": "none",
-   "brand_texture": "I27_WDecals_co"
+   "brand_texture": "I27_WDecals_co",
+   "only_here": false
   },
   {
    "id": "hazard-diamond",
@@ -564,7 +635,8 @@
    "sits": "thin film flat on the plate",
    "brand": "public hazard sign",
    "brand_file": "none",
-   "brand_texture": "I27_WDecals_co"
+   "brand_texture": "I27_WDecals_co",
+   "only_here": false
   },
   {
    "id": "panel-words",
@@ -576,7 +648,8 @@
    "sits": "printed flat, scratched",
    "brand": "none",
    "brand_file": "none",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   },
   {
    "id": "owner",
@@ -588,7 +661,8 @@
    "sits": "sprayed flat, soot washed over it",
    "brand": "ULTOR",
    "brand_file": "none, plain text",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   }
  ],
  "materials": [
@@ -841,19 +915,23 @@
  "lods": [
   {
    "triangles": 9800,
-   "keeps": "32-sided tank, all flanges with bolts, hand wheels, panel keys, blower fins, open duct hood"
+   "keeps": "32-sided tank, all flanges with bolts, hand wheels, panel keys, blower fins, open duct hood",
+   "level": "LOD0"
   },
   {
    "triangles": 3600,
-   "keeps": "20-sided tank with band relief in the normal map, flanges without bolts, valves with wheel"
+   "keeps": "20-sided tank with band relief in the normal map, flanges without bolts, valves with wheel",
+   "level": "LOD1"
   },
   {
    "triangles": 1100,
-   "keeps": "12-sided tank as the original, 10-sided columns, 8-sided pipes"
+   "keeps": "12-sided tank as the original, 10-sided columns, 8-sided pipes",
+   "level": "LOD2"
   },
   {
    "triangles": 220,
-   "keeps": "8-sided tank, columns and duct as 6-sided pipes"
+   "keeps": "8-sided tank, columns and duct as 6-sided pipes",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -877,7 +955,16 @@
   "Ground contact of tank, blocks and pipes",
   "Four levels in clay"
  ],
- "reuse": [],
+ "reuse": [
+  "Shared part tension-tank (Riveted and ribbed tank shells): tank-shell",
+  "Can be made from steel-barrel wall: tank-shell (large and lying, ring seams in place of hoops)",
+  "Can be made from propane-shelf cylinder-bodies: tank-shell (domed ends only)",
+  "Shared part tension-tank (Riveted and ribbed tank shells): manholes",
+  "Shared part handwheel-valve (Handwheel, stem, bonnet): end-valves",
+  "Shared part sheet-duct (Galvanized duct): duct",
+  "Can be made from wall-vent-ducts bent-head: duct (other cross section, painted)",
+  "Shared part steel-pipe (Steel pipe, flange, elbow, tee, coupling): green-pipes"
+ ],
  "decisions": [
   {
    "question": "Is this a fuel dispenser?",
@@ -896,6 +983,147 @@
   }
  ],
  "open": [],
+ "needs": {
+  "larger photo of the part": [
+   "tank-shell"
+  ],
+  "photo of the part alone": [
+   "manholes",
+   "vents",
+   "end-valves",
+   "columns",
+   "blocks",
+   "duct",
+   "green-pipes",
+   "control-box",
+   "blower",
+   "silencer"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "bands",
+   "original": "Nine painted lines",
+   "real": "Weld seams and plate rings",
+   "photos": [
+    "g14-tank-long"
+   ],
+   "build": "Flat weld bands with a slight step between rings"
+  },
+  {
+   "feature": "manholes",
+   "original": "Two short tubes",
+   "real": "Neck, flange, bolts and hinged lid",
+   "photos": [
+    "g14-tank-top"
+   ],
+   "build": "Flange with 12 bolts, lid, hinge and gasket"
+  },
+  {
+   "feature": "columns",
+   "original": "Tubes with a blur",
+   "real": "Riveted or welded drums with collars and ladder",
+   "photos": [
+    "g14-scr-front"
+   ],
+   "build": "Weld rings, collar, bolts and base plate"
+  }
+ ],
+ "shared": {
+  "places": [
+   "docks",
+   "airfield"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "no maker's sheet for the tank yet; the EPA paper in the sources covers tank failures, not parts",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "steel-pipe",
+    "name": "Steel pipe, flange, elbow, tee, coupling",
+    "parts": [
+     "green-pipes"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "pipes",
+     "main-power-door",
+     "cast-iron-radiator",
+     "fire-hose-box",
+     "boiler-water-tank"
+    ]
+   },
+   {
+    "kit": "handwheel-valve",
+    "name": "Handwheel, stem, bonnet",
+    "parts": [
+     "end-valves"
+    ],
+    "how": "one build at three sizes",
+    "also_in": [
+     "valve-wheel",
+     "cast-iron-radiator",
+     "fire-hose-box",
+     "boiler-water-tank"
+    ]
+   },
+   {
+    "kit": "sheet-duct",
+    "name": "Galvanized duct",
+    "parts": [
+     "duct"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "coal-air-duct",
+     "wall-vent-ducts",
+     "roof-air-unit"
+    ]
+   },
+   {
+    "kit": "tension-tank",
+    "name": "Riveted and ribbed tank shells",
+    "parts": [
+     "tank-shell",
+     "manholes"
+    ],
+    "how": "shell and band finish shared",
+    "also_in": [
+     "boiler-water-tank",
+     "water-tower"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "duct",
+    "made_from": "wall-vent-ducts bent-head",
+    "change": "other cross section, painted"
+   },
+   {
+    "part": "tank-shell",
+    "made_from": "steel-barrel wall",
+    "change": "large and lying, ring seams in place of hoops"
+   },
+   {
+    "part": "tank-shell",
+    "made_from": "propane-shelf cylinder-bodies",
+    "change": "domed ends only"
+   }
+  ]
+ },
  "photo_sources": {
   "g14-tank-long": {
    "object": "fuel dispenser",

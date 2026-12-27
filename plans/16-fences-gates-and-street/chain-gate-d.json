@@ -179,7 +179,10 @@
     "scratches from the chain between 950 and 1100",
     "free upright bent 3 mm outward at the height of a bumper"
    ],
-   "count": 2
+   "count": 2,
+   "shared_part": [
+    "chain-link"
+   ]
   },
   {
    "id": "leaf-caps",
@@ -200,7 +203,10 @@
     "one cap turned and sitting 4 higher",
     "hammer dents on the crown"
    ],
-   "count": 2
+   "count": 2,
+   "shared_part": [
+    "chain-link"
+   ]
   },
   {
    "id": "leaf-rails",
@@ -222,7 +228,10 @@
     "top pipe sags 4 in the middle",
     "shoe marks on the bottom pipe"
    ],
-   "count": 3
+   "count": 3,
+   "shared_part": [
+    "chain-link"
+   ]
   },
   {
    "id": "inner-bars",
@@ -264,6 +273,9 @@
     "belly of 12 toward the road in the lower half",
     "one opening pulled wide at 700 height",
     "wire twists catch light"
+   ],
+   "shared_part": [
+    "chain-link"
    ]
   },
   {
@@ -286,7 +298,10 @@
     "grease and black dust round the eye",
     "lower eye worn oval by 2"
    ],
-   "count": 2
+   "count": 2,
+   "shared_part": [
+    "chain-link"
+   ]
   },
   {
    "id": "drop-rod",
@@ -307,6 +322,9 @@
     "bright ring where the collar rubs",
     "handle bent down by 5 degrees",
     "flat scraped side near the tip"
+   ],
+   "shared_part": [
+    "chain-link"
    ]
   },
   {
@@ -350,6 +368,9 @@
     "rust to 150 above the road",
     "tan drip lines below each strap",
     "paint overspray spot of 60 on the road side"
+   ],
+   "shared_part": [
+    "chain-link"
    ]
   },
   {
@@ -370,6 +391,9 @@
     "casting line half filed away",
     "flat spot on the ball",
     "dirt ring in the neck"
+   ],
+   "shared_part": [
+    "chain-link"
    ]
   },
   {
@@ -392,7 +416,10 @@
     "zinc runs at the bend",
     "strap slid 3 leaving a clean stripe"
    ],
-   "count": 2
+   "count": 2,
+   "shared_part": [
+    "chain-link"
+   ]
   },
   {
    "id": "stub",
@@ -412,6 +439,9 @@
     "rust stain tongue on the low side",
     "hairline crack from hole to rim",
     "pebbles showing at two broken places"
+   ],
+   "shared_part": [
+    "post-footing"
    ]
   }
  ],
@@ -423,8 +453,8 @@
    "drive": "nut 14.3 across flats",
    "finish": "galvanized with rust round the nut",
    "size_mm": [
-    21,
-    21,
+    20.65,
+    20.65,
     55
    ],
    "count": 6,
@@ -433,6 +463,15 @@
     "g16-cl-carriage",
     "g16-cl-hinge2002",
     "g16-cl-clamp"
+   ],
+   "standard": "carriage-bolt-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.5_table_2",
+   "says": "3/8 (0.3750): 0.388 | 0.360 | 0.844 | 0.782 | 0.208 | 0.188 | 0.219 | 0.188 | 0.388 | 0.368",
+   "measured": [
+    21,
+    21,
+    55
    ]
   },
   {
@@ -442,8 +481,8 @@
    "drive": "nut 12.7 across flats",
    "finish": "galvanized",
    "size_mm": [
-    18,
-    18,
+    17.87,
+    17.87,
     38
    ],
    "count": 10,
@@ -451,6 +490,15 @@
    "photos": [
     "g4-braceband",
     "g16-cl-walkgate"
+   ],
+   "standard": "carriage-bolt-5-16",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.5_table_2",
+   "says": "5/16 (0.3125): 0.324 | 0.298 | 0.719 | 0.688 | 0.176 | 0.156 | 0.187 | 0.156 | 0.324 | 0.307",
+   "measured": [
+    18,
+    18,
+    38
    ]
   },
   {
@@ -468,7 +516,8 @@
    "where": "neck side of the ball top",
    "photos": [
     "g4-barbarm2"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -720,20 +769,24 @@
  },
  "lods": [
   {
-   "triangles": 9800,
-   "keeps": "leaf 7600: 16-sided pipes, folded straps, round bolts, real knuckle wires along the net edge, net itself as two alpha sheets; post 1700; stub 500"
+   "triangles": 8000,
+   "keeps": "leaf 7600: 16-sided pipes, folded straps, round bolts, real knuckle wires along the net edge, net itself as two alpha sheets; post 1700; stub 500",
+   "level": "LOD0"
   },
   {
    "triangles": 3400,
-   "keeps": "10-sided pipes, straps as boxes with round ends, bolts as domes of 12 triangles, net edge flat"
+   "keeps": "10-sided pipes, straps as boxes with round ends, bolts as domes of 12 triangles, net edge flat",
+   "level": "LOD1"
   },
   {
    "triangles": 900,
-   "keeps": "6-sided pipes, one alpha sheet, caps as cones, rod kept because it shapes the outline"
+   "keeps": "6-sided pipes, one alpha sheet, caps as cones, rod kept because it shapes the outline",
+   "level": "LOD2"
   },
   {
    "triangles": 160,
-   "keeps": "two crossed pipes frames as thin boxes, one alpha sheet, post and ball as a 5-sided stick"
+   "keeps": "two crossed pipes frames as thin boxes, one alpha sheet, post and ball as a 5-sided stick",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -757,7 +810,17 @@
  ],
  "reuse": [
   "net tile, bands and tension bar from 4-building/fence",
-  "hinge strap, rod collar, ball top and stub are also used by chain-gate-e-f"
+  "hinge strap, rod collar, ball top and stub are also used by chain-gate-e-f",
+  "Shared part chain-link (Chain link fence fittings): leaf-uprights",
+  "Shared part chain-link (Chain link fence fittings): leaf-caps",
+  "Shared part chain-link (Chain link fence fittings): leaf-rails",
+  "Shared part chain-link (Chain link fence fittings): net",
+  "Shared part chain-link (Chain link fence fittings): leaf-hinges",
+  "Shared part chain-link (Chain link fence fittings): drop-rod",
+  "Shared part chain-link (Chain link fence fittings): post",
+  "Shared part chain-link (Chain link fence fittings): ball-top",
+  "Shared part chain-link (Chain link fence fittings): post-hinge-straps",
+  "Shared part post-footing (Concrete post footing): stub"
  ],
  "decisions": [
   {
@@ -960,6 +1023,139 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "leaf-uprights",
+   "leaf-caps",
+   "inner-bars",
+   "ball-top"
+  ],
+  "larger photo of the part": [
+   "leaf-hinges",
+   "post-hinge-straps"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "wire net",
+   "original": "Flat picture with holes",
+   "real": "Two crossing zigzag wires",
+   "photos": [
+    "g16-cf-weave"
+   ],
+   "build": "Woven wire in the first level, card later"
+  },
+  {
+   "feature": "fittings",
+   "original": "Post and leaf overlap",
+   "real": "Hinges, bands, caps, rod and guides",
+   "photos": [
+    "g16-cl-malehinge"
+   ],
+   "build": "Every fitting with its bolt"
+  }
+ ],
+ "shared": {
+  "places": [
+   "harbor road fences",
+   "yards"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts drawing",
+    "title": "Merchants Metals fence fittings",
+    "source": "https://www.merchantsmetals.com/wp-content/uploads/2021/05/Merchants-Metals-Spec-Tech-Fence-Fittings.pdf",
+    "page": "page 1",
+    "shows": "caps, bands, rail ends, hinges and ties with sizes"
+   },
+   {
+    "kind": "parts drawing",
+    "title": "Yard Gard chain link catalogue",
+    "source": "https://bfgsupply.com/media/7116/yard-gard-chain-link-fencing-catalog.pdf",
+    "page": "page 1",
+    "shows": "gate parts with order numbers"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US4790578",
+    "source": "https://patents.google.com/patent/US4790578/en",
+    "page": "page 1",
+    "shows": "drop rod latch with guides"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US3674243",
+    "source": "https://patents.google.com/patent/US3674243/en",
+    "page": "page 1",
+    "shows": "rail and brace end"
+   }
+  ],
+  "parts": [
+   {
+    "part": "drop-rod",
+    "real_name": "latching rod",
+    "number": "ref 4"
+   },
+   {
+    "part": "rod-collar",
+    "real_name": "guide fitting",
+    "number": "ref 6"
+   },
+   {
+    "part": "leaf-caps",
+    "real_name": "rail and brace end",
+    "number": "ref 10"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "chain-link",
+    "name": "Chain link fence fittings",
+    "parts": [
+     "leaf-uprights",
+     "leaf-caps",
+     "leaf-rails",
+     "net",
+     "leaf-hinges",
+     "post",
+     "ball-top",
+     "post-hinge-straps",
+     "drop-rod"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "fence",
+     "fence-with-gate-end"
+    ]
+   },
+   {
+    "kit": "post-footing",
+    "name": "Concrete post footing",
+    "parts": [
+     "stub"
+    ],
+    "how": "one build",
+    "also_in": [
+     "fence",
+     "picket-fence",
+     "yard-park-fence"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g16-cl-doublegate": {
    "object": "chain gate d",

@@ -196,6 +196,9 @@
    "details": [
     "joint 1 wide at three places",
     "slight dent low on the visitor side"
+   ],
+   "shared_part": [
+    "steel-case-shell"
    ]
   },
   {
@@ -215,6 +218,9 @@
    "details": [
     "added, the original sheet runs to the floor",
     "dust and scuffs"
+   ],
+   "shared_part": [
+    "steel-case-shell"
    ]
   },
   {
@@ -234,6 +240,9 @@
    "details": [
     "length and overhang as the original",
     "joint 1 at the middle of 605"
+   ],
+   "shared_part": [
+    "laminate-edge-top"
    ]
   },
   {
@@ -251,6 +260,9 @@
    "material": "Brown laminate top",
    "details": [
     "one end lifts by .5"
+   ],
+   "shared_part": [
+    "laminate-edge-top"
    ]
   },
   {
@@ -270,6 +282,9 @@
    "details": [
     "3 different heights from one design",
     "inner side painted"
+   ],
+   "shared_part": [
+    "steel-door-front"
    ]
   },
   {
@@ -288,6 +303,9 @@
    "material": "Brushed steel doors",
    "details": [
     "on the side away from the pull"
+   ],
+   "shared_part": [
+    "five-knuckle-hinge"
    ]
   },
   {
@@ -306,6 +324,9 @@
    "material": "Brushed steel doors",
    "details": [
     "shiny on the outer face"
+   ],
+   "shared_part": [
+    "wire-pull"
    ]
   },
   {
@@ -323,6 +344,9 @@
    "material": "Grey-green enamel on steel",
    "details": [
     "small finger recess in the free edge, no pull as in the original"
+   ],
+   "shared_part": [
+    "framed-glass-door"
    ]
   },
   {
@@ -340,6 +364,9 @@
    "material": "Cabinet glass",
    "details": [
     "separate surface with own reflections"
+   ],
+   "shared_part": [
+    "framed-glass-door"
    ]
   },
   {
@@ -375,6 +402,9 @@
    "material": "Brushed steel doors",
    "details": [
     "only in the closest version"
+   ],
+   "shared_part": [
+    "leveling-glide"
    ]
   }
  ],
@@ -386,14 +416,23 @@
    "drive": "Phillips",
    "finish": "steel",
    "size_mm": [
-    7,
-    7,
-    2
+    7.26,
+    7.26,
+    2.54
    ],
    "count": 32,
    "where": "two on each hinge leaf",
    "photos": [
     "g9-casework-open"
+   ],
+   "standard": "flat-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FLAT 8: A 0.287/0.285, H 0.1/None in",
+   "measured": [
+    7,
+    7,
+    2
    ]
   },
   {
@@ -403,14 +442,23 @@
    "drive": "slotted",
    "finish": "painted",
    "size_mm": [
-    9,
-    9,
-    3
+    8.8,
+    8.8,
+    3.3
    ],
    "count": 12,
    "where": "closed ends, 30 from the edges",
    "photos": [
     "g9-lab-side"
+   ],
+   "standard": "round-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 10: A 0.359/0.334, H 0.137/0.123 in",
+   "measured": [
+    9,
+    9,
+    3
    ]
   },
   {
@@ -428,7 +476,8 @@
    "where": "four below each shelf",
    "photos": [
     "g9-casework-open"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -648,19 +697,23 @@
  "lods": [
   {
    "triangles": 6400,
-   "keeps": "all three pieces: hinges, pulls round, gaskets, clips, shelves"
+   "keeps": "all three pieces: hinges, pulls round, gaskets, clips, shelves",
+   "level": "LOD0"
   },
   {
    "triangles": 2400,
-   "keeps": "no clips or feet, pulls with 6 sides"
+   "keeps": "no clips or feet, pulls with 6 sides",
+   "level": "LOD1"
   },
   {
    "triangles": 760,
-   "keeps": "doors as sheets, frames kept"
+   "keeps": "doors as sheets, frames kept",
+   "level": "LOD2"
   },
   {
    "triangles": 170,
-   "keeps": "boxes with tops, one glass sheet per bay"
+   "keeps": "boxes with tops, one glass sheet per bay",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -683,7 +736,18 @@
   "End view with overhang",
   "Doors open 110 degrees without touching"
  ],
- "reuse": [],
+ "reuse": [
+  "Shared part steel-case-shell (Steel casework shell with face frame): bodies",
+  "Shared part steel-case-shell (Steel casework shell with face frame): toe-line",
+  "Shared part laminate-edge-top (Laminate top with vinyl edge): tops",
+  "Shared part laminate-edge-top (Laminate top with vinyl edge): edge-strips",
+  "Shared part steel-door-front (Pressed steel casework door): steel-doors",
+  "Shared part five-knuckle-hinge (Five-knuckle institutional hinge 2-1/2 in): hinges",
+  "Shared part wire-pull (Wire pull 4 in centers): pulls",
+  "Shared part framed-glass-door (Framed glass casework door): glass-leaves",
+  "Shared part framed-glass-door (Framed glass casework door): panes",
+  "Shared part leveling-glide (Leveling glide): feet"
+ ],
  "decisions": [
   {
    "question": "Where do the loose panes belong?",
@@ -702,6 +766,177 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "bodies",
+   "toe-line",
+   "edge-strips",
+   "steel-doors",
+   "hinges",
+   "pulls",
+   "glass-leaves",
+   "panes",
+   "shelves"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "doors",
+   "original": "Lines in the picture",
+   "real": "Pan doors with hinge knuckles and pulls",
+   "photos": [
+    "g9-lab-run"
+   ],
+   "build": "Doors with gaps, hinges and pulls"
+  },
+  {
+   "feature": "glass",
+   "original": "Blue-grey plates",
+   "real": "Framed sliding or hinged glass with putty line",
+   "photos": [
+    "g9-case-old-top"
+   ],
+   "build": "Steel frame, rubber line, glass 4 thick"
+  }
+ ],
+ "shared": {
+  "places": [
+   "visitor hall",
+   "laboratories",
+   "shops"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "assembly plan",
+    "title": "Kewaunee installation instructions IM-1107",
+    "source": "https://kewaunee.com/wp-content/uploads/2022/04/installation-manual-1107.pdf",
+    "page": "page 6-8",
+    "shows": "joining cabinets and fixing the top"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "sheet for the framed glass door with frame section and glass size",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "steel-door-front",
+    "name": "Pressed steel casework door",
+    "parts": [
+     "steel-doors"
+    ],
+    "how": "one build at three sizes",
+    "also_in": [
+     "base-cabinet",
+     "wall-cabinet",
+     "two-door-cabinet"
+    ]
+   },
+   {
+    "kit": "steel-case-shell",
+    "name": "Steel casework shell with face frame",
+    "parts": [
+     "bodies",
+     "toe-line"
+    ],
+    "how": "one build at five sizes",
+    "also_in": [
+     "base-cabinet",
+     "wall-cabinet",
+     "two-door-cabinet",
+     "glass-door-cabinet"
+    ]
+   },
+   {
+    "kit": "wire-pull",
+    "name": "Wire pull 4 in centers",
+    "parts": [
+     "pulls"
+    ],
+    "how": "one build",
+    "also_in": [
+     "base-cabinet",
+     "wall-cabinet",
+     "two-door-cabinet",
+     "glass-door-cabinet",
+     "lab-desk",
+     "roll-cart"
+    ]
+   },
+   {
+    "kit": "five-knuckle-hinge",
+    "name": "Five-knuckle institutional hinge 2-1/2 in",
+    "parts": [
+     "hinges"
+    ],
+    "how": "one build",
+    "also_in": [
+     "base-cabinet",
+     "wall-cabinet",
+     "two-door-cabinet",
+     "glass-door-cabinet",
+     "tall-locker"
+    ]
+   },
+   {
+    "kit": "framed-glass-door",
+    "name": "Framed glass casework door",
+    "parts": [
+     "glass-leaves",
+     "panes"
+    ],
+    "how": "one build",
+    "also_in": [
+     "glass-door-cabinet"
+    ]
+   },
+   {
+    "kit": "leveling-glide",
+    "name": "Leveling glide",
+    "parts": [
+     "feet"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "base-cabinet",
+     "lab-desk",
+     "file-cabinet",
+     "desk-pedestal",
+     "cubicle-desks",
+     "dispatch-console"
+    ]
+   },
+   {
+    "kit": "laminate-edge-top",
+    "name": "Laminate top with vinyl edge",
+    "parts": [
+     "tops",
+     "edge-strips"
+    ],
+    "how": "one finish set, own size each",
+    "also_in": [
+     "cubicle-desks",
+     "desk-pedestal",
+     "wooden-desk",
+     "folding-table-a",
+     "folding-table-b",
+     "coffee-table",
+     "two-door-cabinet"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g9-lab-run": {
    "object": "visitor counter with glass",

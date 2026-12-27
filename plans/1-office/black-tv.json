@@ -350,6 +350,9 @@
     "open slots",
     "dust fans above",
     "ribs with softened edges"
+   ],
+   "shared_part": [
+    "tv-rear"
    ]
   },
   {
@@ -392,6 +395,9 @@
     "sleeves with two slots",
     "aerial thread with nut",
     "oxide film"
+   ],
+   "shared_part": [
+    "tv-rear"
    ]
   },
   {
@@ -450,6 +456,9 @@
     "lifted corner",
     "scratches over the print",
     "grey glue edge"
+   ],
+   "shared_part": [
+    "tv-rear"
    ]
   },
   {
@@ -490,6 +499,9 @@
     "strain relief rings",
     "groove along the cord",
     "plug seated in the socket"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   },
   {
@@ -522,15 +534,24 @@
    "drive": "Phillips no. 2",
    "finish": "black oxide",
    "size_mm": [
-    8.5,
-    8.5,
-    3
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 6,
    "where": "at the bottom of the rear wells",
    "photos": [
     "g1-btv-back",
     "g1-btv-side"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    8.5,
+    8.5,
+    3
    ]
   },
   {
@@ -540,14 +561,23 @@
    "drive": "Phillips no. 2",
    "finish": "black",
    "size_mm": [
-    6,
-    6,
-    2.2
+    6.0,
+    6.0,
+    2.4
    ],
    "count": 1,
    "where": "between the red and white jack, 16 above",
    "photos": [
     "g1-btv-jacks"
+   ],
+   "standard": "pan-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3: 0.5 | 6 | 2.4 | 1 | 3.1 | 3",
+   "measured": [
+    6,
+    6,
+    2.2
    ]
   },
   {
@@ -565,7 +595,8 @@
    "where": "on the aerial connector",
    "photos": [
     "g1-btv-plugged"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -1002,20 +1033,24 @@
  },
  "lods": [
   {
-   "triangles": 24500,
-   "keeps": "open slots with wall depth, grip lips, wells, jacks and plugs, button gaps, bowed glass"
+   "triangles": 12000,
+   "keeps": "open slots with wall depth, grip lips, wells, jacks and plugs, button gaps, bowed glass",
+   "level": "LOD0"
   },
   {
-   "triangles": 7200,
-   "keeps": "slots as 1 deep recesses, jacks 12 sided, wells shallow; outline within 1 percent"
+   "triangles": 5000,
+   "keeps": "slots as 1 deep recesses, jacks 12 sided, wells shallow; outline within 1 percent",
+   "level": "LOD1"
   },
   {
    "triangles": 1300,
-   "keeps": "body, frame step, grips, bay and knob; slots in the normal map; outline within 2 percent"
+   "keeps": "body, frame step, grips, bay and knob; slots in the normal map; outline within 2 percent",
+   "level": "LOD2"
   },
   {
    "triangles": 260,
-   "keeps": "box, sloped rear block, glass face; outline within 4 percent"
+   "keeps": "box, sloped rear block, glass face; outline within 4 percent",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -1040,7 +1075,12 @@
  ],
  "reuse": [
   "phono plug and jack also used by dvd-player",
-  "rating label method shared with small-tv"
+  "rating label method shared with small-tv",
+  "Can become small-tv front-frame: front-shell",
+  "Shared part tv-rear (Small television parts): rear-slots",
+  "Shared part tv-rear (Small television parts): jacks",
+  "Shared part tv-rear (Small television parts): rating-label",
+  "Shared part power-cord (Power cord and plug): power-cord"
  ],
  "decisions": [
   {
@@ -1145,6 +1185,83 @@
    "mission hospital",
    "33 sets in 9 parts of the game"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "front-shell",
+   "rear-shell",
+   "glass",
+   "buttons",
+   "power-knob",
+   "sensor",
+   "side-grips",
+   "side-slots",
+   "rear-slots",
+   "jack-bay",
+   "jacks",
+   "phono-plugs",
+   "speaker-switch",
+   "rating-label",
+   "warning-panel"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Samsung TX-C2716 service manual with exploded cabinet view (chassis and cabinet part numbers); none found free so far",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "tv-rear",
+    "name": "Small television parts",
+    "parts": [
+     "jacks",
+     "rating-label",
+     "rear-slots"
+    ],
+    "how": "same small parts, own cases",
+    "also_in": [
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "dvd-player"
+    ]
+   },
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "power-cord"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "dvd-player",
+     "coffee-maker",
+     "floor-fan",
+     "floor-fan-with-cord",
+     "fridge",
+     "microwave",
+     "water-cooler",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "bench-scale",
+     "hotplate",
+     "x-ray-illuminator",
+     "power-strip"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g1-btv-front": {

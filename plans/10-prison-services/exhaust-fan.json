@@ -147,6 +147,9 @@
     "rim roll",
     "set screw boss",
     "gap shadow at the ceiling"
+   ],
+   "shared_part": [
+    "ceiling-fan"
    ]
   },
   {
@@ -166,6 +169,9 @@
     "rubber roller 32 across",
     "cotter pin loop",
     "two wire nuts"
+   ],
+   "shared_part": [
+    "ceiling-fan"
    ]
   },
   {
@@ -186,6 +192,16 @@
     "lap seam at the back",
     "cross pin 8 at the lower end",
     "small paint runs"
+   ],
+   "shared_part": [
+    "ceiling-fan"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/ceiling-fan",
+     "part": "rod",
+     "change": "other length"
+    }
    ]
   },
   {
@@ -207,6 +223,16 @@
     "four vent slots 40 by 5 in the upper shell",
     "dust ring",
     "lower cap with small bright screw"
+   ],
+   "shared_part": [
+    "ceiling-fan"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/floor-fan",
+     "part": "motor",
+     "change": "upright, canopy on top"
+    }
    ]
   },
   {
@@ -248,7 +274,10 @@
     "oval slots",
     "rust at the holes"
    ],
-   "count": 3
+   "count": 3,
+   "shared_part": [
+    "ceiling-fan"
+   ]
   },
   {
    "id": "blades",
@@ -271,7 +300,19 @@
     "edge fold line",
     "dust roll on the leading edge"
    ],
-   "count": 3
+   "count": 3,
+   "made_from": [
+    {
+     "model": "4-building/floor-fan",
+     "part": "blades",
+     "change": "longer flat paddles, no twist at the root; only the finish is saved"
+    },
+    {
+     "model": "4-building/ceiling-fan",
+     "part": "bladesx4",
+     "change": "steel in place of wood, three in place of four"
+    }
+   ]
   }
  ],
  "fasteners": [
@@ -291,7 +332,11 @@
    "photos": [
     "g10-cf-screws",
     "g10-cf-three"
-   ]
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in"
   },
   {
    "id": "iron-screws",
@@ -300,14 +345,23 @@
    "drive": "hex",
    "finish": "zinc, brown edges",
    "size_mm": [
-    11,
-    13,
-    5
+    11.13,
+    11.13,
+    4.37
    ],
    "count": 6,
    "where": "two per iron on the hub pads",
    "photos": [
     "g10-cf-screws"
+   ],
+   "standard": "hex-bolt-1-4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/4: 20 | 28 | - | 0.172 | 0.237 | 0.75 | 1 | 0.484 | 0.438",
+   "measured": [
+    11,
+    13,
+    5
    ]
   },
   {
@@ -325,7 +379,8 @@
    "where": "canopy collar",
    "photos": [
     "g10-cf-hub"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -503,19 +558,23 @@
  "lods": [
   {
    "triangles": 3400,
-   "keeps": "24-sided domes, rolled rims, ribs, irons, folded blades with rib, screws"
+   "keeps": "24-sided domes, rolled rims, ribs, irons, folded blades with rib, screws",
+   "level": "LOD0"
   },
   {
    "triangles": 1400,
-   "keeps": "16 sides, blade rib baked, screws gone"
+   "keeps": "16 sides, blade rib baked, screws gone",
+   "level": "LOD1"
   },
   {
    "triangles": 480,
-   "keeps": "10 sides, flat irons"
+   "keeps": "10 sides, flat irons",
+   "level": "LOD2"
   },
   {
    "triangles": 120,
-   "keeps": "six-sided canopy, box hub and three plates"
+   "keeps": "six-sided canopy, box hub and three plates",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -558,8 +617,166 @@
  "glow": [],
  "sockets": [],
  "marks": [],
- "reuse": [],
+ "reuse": [
+  "Shared part ceiling-fan (Three and four blade ceiling fan): canopy",
+  "Shared part ceiling-fan (Three and four blade ceiling fan): hook-and-shackle",
+  "Shared part ceiling-fan (Three and four blade ceiling fan): rod",
+  "Can be made from ceiling-fan rod: rod (other length)",
+  "Shared part ceiling-fan (Three and four blade ceiling fan): motor-shells",
+  "Can be made from floor-fan motor: motor-shells (upright, canopy on top)",
+  "Shared part ceiling-fan (Three and four blade ceiling fan): blade-irons",
+  "Can be made from floor-fan blades: blades (longer flat paddles, no twist at the root; only the finish is saved)",
+  "Can be made from ceiling-fan bladesx4: blades (steel in place of wood, three in place of four)"
+ ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "canopy",
+   "hook-and-shackle",
+   "rod",
+   "motor-shells",
+   "hub-ring",
+   "blades"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "blades",
+   "original": "Flat boards with clipped corners",
+   "real": "Pressed sheet with a long rib and a slight twist",
+   "photos": [
+    "g10-cf-black"
+   ],
+   "build": "Thin sheet with pressed rib, twist and folded tip"
+  },
+  {
+   "feature": "canopy",
+   "original": "Six flat sides",
+   "real": "Round spun bowl with rolled lip",
+   "photos": [
+    "g10-cf-hub"
+   ],
+   "build": "Round bowl of the same width, rolled lip and gap to the ceiling"
+  },
+  {
+   "feature": "blade fixing",
+   "original": "Blades grow out of the hub",
+   "real": "Pressed irons with screws and washers",
+   "photos": [
+    "g10-cf-screws"
+   ],
+   "build": "Three irons with their screws on the turning ring"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison cell block ceiling",
+   "mess hall"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Marley ceiling fan instructions 5200-2398-007",
+    "source": "https://www.marleymep.com/wp-content/uploads/5200-2398-007.pdf",
+    "page": "page 4",
+    "shows": "exploded fan and replacement parts by number"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US4073598",
+    "source": "https://patents.google.com/patent/US4073598/en",
+    "page": "page 1",
+    "shows": "section through a ceiling fan motor and switch"
+   }
+  ],
+  "parts": [
+   {
+    "part": "hook-and-shackle",
+    "real_name": "J hook kit, upper shackle, rubber roller, clevis pin",
+    "number": "9F2900-01, 9F2900-03A, 9F2900-04A, 9F2900-05A"
+   },
+   {
+    "part": "canopy",
+    "real_name": "7 upper canopy and 8 lower canopy",
+    "number": "9F2900-07A and 9F2900-08A"
+   },
+   {
+    "part": "rod",
+    "real_name": "5 downrod 24 in or 6 downrod 8 in",
+    "number": "9D24BW or 9D08"
+   },
+   {
+    "part": "hub-ring",
+    "real_name": "9 steel yoke",
+    "number": "9F2900-10A"
+   },
+   {
+    "part": "motor-shells",
+    "real_name": "14 motor assembly",
+    "number": "9M4820-1C"
+   },
+   {
+    "part": "blades",
+    "real_name": "11 blade, set of three, with 12 pads and 13 screws",
+    "number": "9B4820-1C, 9F2900-19A, 9F2900-20A"
+   },
+   {
+    "part": "blade-irons",
+    "real_name": "part of the blade on this fan, riveted on",
+    "number": "none: part of 9B4820-1C"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "ceiling-fan",
+    "name": "Three and four blade ceiling fan",
+    "parts": [
+     "canopy",
+     "rod",
+     "motor-shells",
+     "blade-irons",
+     "hook-and-shackle"
+    ],
+    "how": "canopy, rod and hanger shared, blades and motor differ",
+    "also_in": [
+     "ceiling-fan"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "blades",
+    "made_from": "floor-fan blades",
+    "change": "longer flat paddles, no twist at the root; only the finish is saved",
+    "weak": true
+   },
+   {
+    "part": "motor-shells",
+    "made_from": "floor-fan motor",
+    "change": "upright, canopy on top"
+   },
+   {
+    "part": "blades",
+    "made_from": "ceiling-fan blades",
+    "change": "steel in place of wood, three in place of four"
+   },
+   {
+    "part": "rod",
+    "made_from": "ceiling-fan rod",
+    "change": "other length"
+   }
+  ]
+ },
  "photo_sources": {
   "g10-cf-hall": {
    "object": "exhaust fan",
@@ -589,6 +806,16 @@
   "g10-cf-old": {
    "object": "exhaust fan",
    "source": "https://commons.wikimedia.org/wiki/File:Ceiling_fan_in_india_(1962).JPG",
+   "license": "unstated, reference use only"
+  },
+  "g10-cf-screws": {
+   "object": "exhaust-fan",
+   "source": "https://www.schneordesign.com/diy/diy-misc/westinghouse-fan/",
+   "license": "unstated, reference use only"
+  },
+  "g10-cf-dust": {
+   "object": "exhaust-fan",
+   "source": "https://www.istockphoto.com/photos/dusty-ceiling-fan",
    "license": "unstated, reference use only"
   }
  }

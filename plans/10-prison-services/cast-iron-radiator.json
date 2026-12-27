@@ -264,6 +264,16 @@
     "wheel is black fiber with eight lobes",
     "old paint on the body half",
     "green tint at the packing nut"
+   ],
+   "shared_part": [
+    "handwheel-valve"
+   ],
+   "made_from": [
+    {
+     "model": "10-prison-services/valve-wheel",
+     "part": "wheel",
+     "change": "wheel at a third of the size, wood or black finish"
+    }
    ]
   },
   {
@@ -284,6 +294,9 @@
     "three thread turns bare at the elbow",
     "pipe dope ring",
     "beaded elbow mouth"
+   ],
+   "shared_part": [
+    "steel-pipe"
    ]
   },
   {
@@ -342,7 +355,11 @@
    "where": "both ends of each tie rod",
    "photos": [
     "g10-rad-refurb"
-   ]
+   ],
+   "standard": "square-nut-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.2_table_2",
+   "says": "3/8: 9.53 | 16 | 24 | 0.625 | 0.802 | 0.884 | 0.310 | 0.346"
   },
   {
    "id": "wheel-screw",
@@ -351,14 +368,23 @@
    "drive": "slot",
    "finish": "bare brass",
    "size_mm": [
-    9,
-    9,
-    3
+    8.8,
+    8.8,
+    3.3
    ],
    "count": 1,
    "where": "center of the valve wheel",
    "photos": [
     "g10-rad-onepipe"
+   ],
+   "standard": "round-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 10: A 0.359/0.334, H 0.137/0.123 in",
+   "measured": [
+    9,
+    9,
+    3
    ]
   }
  ],
@@ -536,19 +562,23 @@
  "lods": [
   {
    "triangles": 9800,
-   "keeps": "seven tubes per section as eight-sided ovals on outer tubes and six-sided inside, real slots, hubs, valve, vent, tie rods"
+   "keeps": "seven tubes per section as eight-sided ovals on outer tubes and six-sided inside, real slots, hubs, valve, vent, tie rods",
+   "level": "LOD0"
   },
   {
    "triangles": 4200,
-   "keeps": "outer tubes six-sided, inner tubes four-sided, simple valve wheel, no tie rods"
+   "keeps": "outer tubes six-sided, inner tubes four-sided, simple valve wheel, no tie rods",
+   "level": "LOD1"
   },
   {
    "triangles": 1300,
-   "keeps": "closed sections with slots in the normal and opacity bake, hubs six-sided"
+   "keeps": "closed sections with slots in the normal and opacity bake, hubs six-sided",
+   "level": "LOD2"
   },
   {
    "triangles": 300,
-   "keeps": "ten chamfered slabs like the original, valve as two boxes"
+   "keeps": "ten chamfered slabs like the original, valve as two boxes",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -597,8 +627,126 @@
  "glow": [],
  "sockets": [],
  "marks": [],
- "reuse": [],
+ "reuse": [
+  "Shared part handwheel-valve (Handwheel, stem, bonnet): steam-valve",
+  "Can be made from valve-wheel wheel: steam-valve (wheel at a third of the size, wood or black finish)",
+  "Shared part steel-pipe (Steel pipe, flange, elbow, tee, coupling): riser-pipe"
+ ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "middle-section",
+   "end-section",
+   "end-plugs",
+   "air-vent",
+   "steam-valve",
+   "floor-plate",
+   "tie-rods"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "section shape",
+   "original": "Flat eight-sided plates with slanted corners",
+   "real": "Seven round tubes joined by soft cast bends at top and bottom",
+   "photos": [
+    "g10-rad-cityhall"
+   ],
+   "build": "Round tubes with gaps between them, soft cast joints, same outline"
+  },
+  {
+   "feature": "hubs",
+   "original": "Plain round pegs between plates",
+   "real": "Swollen necks with a joint groove and iron cement",
+   "photos": [
+    "g10-rad-refurb"
+   ],
+   "build": "Necks that melt into the casting with a 3 mm groove"
+  },
+  {
+   "feature": "valve",
+   "original": "A bent pipe with a block",
+   "real": "Bronze angle valve with union nut, stem and wood wheel",
+   "photos": [
+    "g10-rad-columns"
+   ],
+   "build": "Every valve piece built with flats, stem and wheel"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison corridors",
+   "warden rooms",
+   "any old building"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US989989",
+    "source": "https://patents.google.com/patent/US989989A/en",
+    "page": "page 1",
+    "shows": "steam radiator section, walls and couplings"
+   },
+   {
+    "kind": "standard",
+    "title": "Columbia Heating radiator guide",
+    "source": "https://images.greenbuildingadvisor.com/app/uploads/2019/08/13144448/Sizing-Cast-Iron-Radiator-Heating-Capacity-Guide-.pdf",
+    "page": "page 1",
+    "shows": "section heights, widths and number of tubes by type"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "steel-pipe",
+    "name": "Steel pipe, flange, elbow, tee, coupling",
+    "parts": [
+     "riser-pipe"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "pipes",
+     "main-power-door",
+     "fire-hose-box",
+     "fuel-dispenser",
+     "boiler-water-tank"
+    ]
+   },
+   {
+    "kit": "handwheel-valve",
+    "name": "Handwheel, stem, bonnet",
+    "parts": [
+     "steam-valve"
+    ],
+    "how": "one build at three sizes",
+    "also_in": [
+     "valve-wheel",
+     "fire-hose-box",
+     "boiler-water-tank",
+     "fuel-dispenser"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "steam-valve",
+    "made_from": "valve-wheel wheel",
+    "change": "wheel at a third of the size, wood or black finish"
+   }
+  ]
+ },
  "photo_sources": {
   "g10-rad-cityhall": {
    "object": "cast iron radiator",

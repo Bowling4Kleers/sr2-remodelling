@@ -31,7 +31,7 @@
    "Casters have no guards or brake pedals of the right form"
   ],
   "keep": "Overall pose, maroon pad idea and the raised pair of rails",
-  "picture": "gurney.jpg"
+  "picture": "Plans/2-ward-equipment/current/gurney.jpg"
  },
  "counterpart": {
   "variant": "Stryker Power-PRO 6500 powered ambulance cot, first version of 2006",
@@ -242,6 +242,9 @@
     "two flat hinge seams across",
     "zip 420 mm at the head end",
     "four vent eyelets 8 mm on the side band"
+   ],
+   "shared_part": [
+    "mattress"
    ]
   },
   {
@@ -435,6 +438,13 @@
     "two cable ties",
     "printed line of lot letters unreadable from wear",
     "chafed spot at the X"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/extinguisher",
+     "part": "hose",
+     "change": "thinner, longer"
+    }
    ]
   },
   {
@@ -544,6 +554,9 @@
     "axle bolt head 17 mm",
     "hair and thread round the axle",
     "red pedal 60 mm on two casters"
+   ],
+   "shared_part": [
+    "caster-plate-5in"
    ]
   }
  ],
@@ -564,7 +577,8 @@
    "photos": [
     "g2-gurney-drawing-views",
     "g2-gurney-drawing-rail"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "clamp-screw",
@@ -582,7 +596,8 @@
    "photos": [
     "g2-gurney-drawing-views",
     "g2-gurney-foot-box"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "plate-rivet",
@@ -591,15 +606,24 @@
    "drive": "none",
    "finish": "aluminium, dull",
    "size_mm": [
-    9,
-    9,
-    1.8
+    9.0,
+    9.0,
+    1.1
    ],
    "count": 46,
    "where": "litter plates",
    "photos": [
     "g2-gurney-drawing-views",
     "g2-gurney-drawing-deck"
+   ],
+   "standard": "blind-rivet-m4.8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7337",
+   "says": "&Oslash; 4.8: 8.5 | 9.5 | 1.10 | 2.75 | 27",
+   "measured": [
+    9,
+    9,
+    1.8
    ]
   },
   {
@@ -609,14 +633,23 @@
    "drive": "13 mm wrench",
    "finish": "zinc",
    "size_mm": [
-    13,
-    13,
-    8
+    13.0,
+    13.0,
+    8.0
    ],
    "count": 8,
    "where": "pivots of rails and X",
    "photos": [
     "g2-gurney-drawing-views"
+   ],
+   "standard": "lock-nut-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_985",
+   "says": "M 8: 1/1.25 | 14.38 | 13 | 4.7 | 8 | 7.64 | 5.1",
+   "measured": [
+    13,
+    13,
+    8
    ]
   },
   {
@@ -626,14 +659,23 @@
    "drive": "17 mm wrench",
    "finish": "zinc, rust in the corners",
    "size_mm": [
-    17,
-    17,
-    6.4
+    17.0,
+    17.0,
+    6.56
    ],
    "count": 4,
    "where": "caster axles",
    "photos": [
     "g2-gurney-drawing-caster"
+   ],
+   "standard": "hex-bolt-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 10: 1.5 | 17 | 6.56 | 6.22 | 6.69 | 6.11",
+   "measured": [
+    17,
+    17,
+    6.4
    ]
   },
   {
@@ -643,14 +685,23 @@
    "drive": "hex socket 5 mm",
    "finish": "black zinc",
    "size_mm": [
-    10,
-    10,
-    6
+    10.0,
+    10.0,
+    5.85
    ],
    "count": 4,
    "where": "control box uprights",
    "photos": [
     "g2-gurney-foot-box"
+   ],
+   "standard": "socket-cap-m6",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_912",
+   "says": "M 6 din 912: 1 | 10.22 | 9.78 | 6 | 5.7 | 5 | 3",
+   "measured": [
+    10,
+    10,
+    6
    ]
   }
  ],
@@ -1107,12 +1158,12 @@
  "lods": [
   {
    "level": "LOD0",
-   "triangles": 48000,
+   "triangles": 35000,
    "keeps": "all parts, holes in the plates, screws, tread blocks"
   },
   {
    "level": "LOD1",
-   "triangles": 17000,
+   "triangles": 15000,
    "keeps": "holes as texture, screws merged, tread as normal map"
   },
   {
@@ -1151,7 +1202,11 @@
  "reuse": [
   "six inch caster with hood, not shared with other ward parts",
   "M6 and M8 button head screws",
-  "black webbing strap with buckle"
+  "black webbing strap with buckle",
+  "Shared part mattress (Mattress, sheet, pillow): mattress",
+  "Can become cell-bunk-bed mattresses: mattress",
+  "Can be made from extinguisher hose: hoses-cable (thinner, longer)",
+  "Shared part caster-plate-5in (Swivel caster, plate mount): casters"
  ],
  "decisions": [
   {
@@ -1261,6 +1316,145 @@
  "shared": {
   "places": [
    "prison riot and infirmary rooms (sr2_intsrmisprison02), two units"
+  ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "outer-rails",
+   "litter-frame",
+   "mattress",
+   "straps",
+   "side-rails-up",
+   "side-rails-down",
+   "pods",
+   "x-frame",
+   "inner-tubes",
+   "pump-unit",
+   "lift-cylinder",
+   "hoses-cable",
+   "foot-handle",
+   "control-box",
+   "switches",
+   "casters"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Stryker Power-PRO 6500 maintenance manual 6500-009-001 rev A, 2006",
+    "source": "https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0609/6500-009-001A.pdf",
+    "page": "page 73-128",
+    "shows": "every assembly drawn exploded with part number and count"
+   },
+   {
+    "kind": "service manual",
+    "title": "Stryker Power-PRO 6500 maintenance manual, maker's copy",
+    "source": "https://techweb.stryker.com/EMS/Ambulance_Cots/6500/0609/6500-009-001A.pdf",
+    "page": "page 1",
+    "shows": "same manual"
+   }
+  ],
+  "parts": [
+   {
+    "part": "casters",
+    "real_name": "caster assembly and molded wheel assembly",
+    "number": "6082-002-012 and 6060-002-010"
+   },
+   {
+    "part": "base",
+    "real_name": "base assembly",
+    "number": "6500-001-012"
+   },
+   {
+    "part": "x-frame",
+    "real_name": "cot assembly, x-frame",
+    "number": "6500-001-010"
+   },
+   {
+    "part": "outer-rails",
+    "real_name": "outer rail, patient right and left",
+    "number": "6500-001-032 and 6500-001-033"
+   },
+   {
+    "part": "inner-tubes",
+    "real_name": "inner and outer lift tube assembly",
+    "number": "6500-001-022 and 6500-001-021"
+   },
+   {
+    "part": "side-rails-up",
+    "real_name": "siderail assembly",
+    "number": "6082-026-010"
+   },
+   {
+    "part": "side-rails-down",
+    "real_name": "siderail assembly",
+    "number": "6082-026-010"
+   },
+   {
+    "part": "pump-unit",
+    "real_name": "powerplant assembly",
+    "number": "6500-001-031"
+   },
+   {
+    "part": "lift-cylinder",
+    "real_name": "hydraulic sub-assembly",
+    "number": "6500-001-030"
+   },
+   {
+    "part": "foot-handle",
+    "real_name": "foot end assembly",
+    "number": "6500-001-015"
+   },
+   {
+    "part": "switches",
+    "real_name": "switch assembly",
+    "number": "6500-001-016"
+   },
+   {
+    "part": "litter-plates",
+    "real_name": "fowler and head section assembly",
+    "number": "6500-001-018 and 6500-001-020"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "caster-plate-5in",
+    "name": "Swivel caster, plate mount",
+    "parts": [
+     "casters"
+    ],
+    "how": "one build, wheel size and brake change",
+    "also_in": [
+     "bedside-monitor",
+     "four-shelf-cart",
+     "utility-cart",
+     "roll-cart"
+    ]
+   },
+   {
+    "kit": "mattress",
+    "name": "Mattress, sheet, pillow",
+    "parts": [
+     "mattress"
+    ],
+    "how": "mattress and ticking",
+    "also_in": [
+     "cell-bunk-bed",
+     "junk-mattress"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "hoses-cable",
+    "made_from": "extinguisher hose",
+    "change": "thinner, longer"
+   }
   ]
  },
  "photo_sources": {

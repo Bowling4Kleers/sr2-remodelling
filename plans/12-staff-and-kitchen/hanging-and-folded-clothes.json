@@ -59,7 +59,8 @@
    "photos": [
     "g12-cl-collar2",
     "g12-cl-collar"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "jeans-rivets",
@@ -76,7 +77,8 @@
    "where": "upper pocket corners",
    "photos": [
     "g12-cl-jpocket3"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -97,7 +99,8 @@
    "brand": "Stilwater Correctional (uniform print)",
    "brand_file": "Library/brands/cut/stilwater-correctional-uniform-print.png",
    "brand_texture": "log_256x256_stilcorrect",
-   "brand_use": "name in plain text only, the artwork would be too small or too soft here (sharp up to 52 mm)"
+   "brand_use": "name in plain text only, the artwork would be too small or too soft here (sharp up to 52 mm)",
+   "only_here": false
   },
   {
    "id": "tee-sleeve",
@@ -112,7 +115,8 @@
    "brand": "Stilwater Correctional (uniform print)",
    "brand_file": "Library/brands/cut/stilwater-correctional-uniform-print.png",
    "brand_texture": "log_256x256_stilcorrect",
-   "brand_use": "the cut artwork itself, sharp up to 52 mm"
+   "brand_use": "the cut artwork itself, sharp up to 52 mm",
+   "only_here": false
   },
   {
    "id": "shirt-label",
@@ -127,7 +131,8 @@
    "brand": "Branded",
    "brand_file": "Library/brands/logos/branded.png",
    "brand_texture": "branded_co",
-   "brand_use": "the cut artwork itself, sharp up to 108 mm"
+   "brand_use": "the cut artwork itself, sharp up to 108 mm",
+   "only_here": false
   },
   {
    "id": "shirt-size",
@@ -138,7 +143,8 @@
     10
    ],
    "place": "below the brand label",
-   "sits": "woven, small letters"
+   "sits": "woven, small letters",
+   "only_here": false
   },
   {
    "id": "jeans-label",
@@ -153,7 +159,8 @@
    "brand": "Stalker",
    "brand_file": "Library/brands/logos/stalker.png",
    "brand_texture": "stalker_pl",
-   "brand_use": "the cut artwork itself, sharp up to 32 mm"
+   "brand_use": "the cut artwork itself, sharp up to 32 mm",
+   "only_here": false
   },
   {
    "id": "jeans-size",
@@ -164,7 +171,8 @@
     7
    ],
    "place": "leather patch, below the label",
-   "sits": "pressed 0.3"
+   "sits": "pressed 0.3",
+   "only_here": false
   }
  ],
  "reuse": [],
@@ -559,19 +567,23 @@
  "lods": [
   {
    "triangles": 8200,
-   "keeps": "dress shirt 2600, t-shirt 3200, jeans 2400 with real layers and folds"
+   "keeps": "dress shirt 2600, t-shirt 3200, jeans 2400 with real layers and folds",
+   "level": "LOD0"
   },
   {
    "triangles": 3100,
-   "keeps": "larger folds only, collar with two layers, jeans with three layers"
+   "keeps": "larger folds only, collar with two layers, jeans with three layers",
+   "level": "LOD1"
   },
   {
    "triangles": 900,
-   "keeps": "main folds, collar as ring, jeans layers in the maps"
+   "keeps": "main folds, collar as ring, jeans layers in the maps",
+   "level": "LOD2"
   },
   {
    "triangles": 300,
-   "keeps": "original outlines"
+   "keeps": "original outlines",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -604,6 +616,60 @@
    "why": "The original size wins; wide relaxed legs with loose folds fill it."
   }
  ],
+ "needs": {},
+ "class": "device",
+ "limits": [
+  {
+   "feature": "cloth",
+   "original": "Box with a printed fold",
+   "real": "Soft layers with round fold ends",
+   "photos": [
+    "g12-cl-fold"
+   ],
+   "build": "Layers with real gaps and round folds"
+  },
+  {
+   "feature": "collar",
+   "original": "A bent strip",
+   "real": "Band, leaf and points with stitch line",
+   "photos": [
+    "g12-cl-collar"
+   ],
+   "build": "Band, folded leaf, two points and button"
+  },
+  {
+   "feature": "jeans",
+   "original": "One flat slab",
+   "real": "Thick folds, double seams, rivets",
+   "photos": [
+    "g12-cl-jstack"
+   ],
+   "build": "Fold radius 40, seams and rivets in relief"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison staff rooms",
+   "cells",
+   "shops"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "garment size charts and pattern pieces (collar, placket, yoke, sleeve, pocket) from a maker or pattern sheet",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g12-cl-collar2": {
    "object": "hanging and folded clothes",

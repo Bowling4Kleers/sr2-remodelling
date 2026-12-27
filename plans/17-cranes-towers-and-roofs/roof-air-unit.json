@@ -346,6 +346,16 @@
     "stub collars 604 and 603 high",
     "sealant ring",
     "rust in the lower seam"
+   ],
+   "shared_part": [
+    "sheet-duct"
+   ],
+   "made_from": [
+    {
+     "model": "18-coal-tunnel/coal-air-duct",
+     "part": "up-hoodx2",
+     "change": "other cross section"
+    }
    ]
   },
   {
@@ -367,6 +377,9 @@
     "two latches",
     "hinge leaf",
     "rust at lower corners"
+   ],
+   "shared_part": [
+    "louver-grille"
    ]
   },
   {
@@ -388,6 +401,13 @@
     "flexible conduit loop",
     "pipe on two wood blocks",
     "stays below the hood line"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/return-vent",
+     "part": "finsx14",
+     "change": "larger grille, bars both ways"
+    }
    ]
   }
  ],
@@ -407,7 +427,11 @@
    "where": "panel edges and hood flange every 250",
    "photos": [
     "g17-ah-pack"
-   ]
+   ],
+   "standard": "hex-1-4",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "HEX 1/4: A 0.375/0.367, H 0.19/0.172 in"
   },
   {
    "id": "lid-hinges",
@@ -424,7 +448,8 @@
    "where": "lid A6",
    "photos": [
     "g17-ah-pack"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "band-bolt",
@@ -433,14 +458,23 @@
    "drive": "hex",
    "finish": "zinc",
    "size_mm": [
-    13,
-    40,
-    13
+    13.0,
+    13.0,
+    5.45
    ],
    "count": 2,
    "where": "elbow band clamps",
    "photos": [
     "g10-du-corner"
+   ],
+   "standard": "hex-bolt-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 8: 1.25 | 13 | 5.45 | 5.15 | 5.54 | 5.06",
+   "measured": [
+    13,
+    40,
+    13
    ]
   }
  ],
@@ -470,7 +504,8 @@
    "sits": "screwed plate with two rivets, slightly faded",
    "brand": "Green Eye Natural Future Technology",
    "file": "Library/brands/logos/green-eye-natural-future-technology.png",
-   "texture": "c45_adv3_pl"
+   "texture": "c45_adv3_pl",
+   "only_here": false
   },
   {
    "id": "warning",
@@ -482,7 +517,8 @@
     0
    ],
    "place": "middle of each access door as in the original",
-   "sits": "flat vinyl sticker, one lifted corner"
+   "sits": "flat vinyl sticker, one lifted corner",
+   "only_here": false
   }
  ],
  "materials": [
@@ -758,19 +794,23 @@
  "lods": [
   {
    "triangles": 9600,
-   "keeps": "all panels, screws, louvers, guard bars, gored elbow, mesh under the hood as cut-out picture"
+   "keeps": "all panels, screws, louvers, guard bars, gored elbow, mesh under the hood as cut-out picture",
+   "level": "LOD0"
   },
   {
    "triangles": 3100,
-   "keeps": "no screws, elbow 16 sides, guard bars flat, louvers as recessed pictures"
+   "keeps": "no screws, elbow 16 sides, guard bars flat, louvers as recessed pictures",
+   "level": "LOD1"
   },
   {
    "triangles": 980,
-   "keeps": "boxes with hood slope, lid, elbow 8 sides, doors in the picture"
+   "keeps": "boxes with hood slope, lid, elbow 8 sides, doors in the picture",
+   "level": "LOD2"
   },
   {
    "triangles": 260,
-   "keeps": "L body, curb, hood, end box, elbow 6 sides"
+   "keeps": "L body, curb, hood, end box, elbow 6 sides",
+   "level": "LOD3"
   }
  ],
  "lod_check": "outline difference at most 1, 2 and 4 percent of the length",
@@ -794,7 +834,11 @@
  ],
  "reuse": [
   "sheet panels, base rail, louver and screws shared with roof-hatch",
-  "zinc sheet shared with the ducts of group 10"
+  "zinc sheet shared with the ducts of group 10",
+  "Shared part sheet-duct (Galvanized duct): A8-elbow",
+  "Can be made from coal-air-duct up-hoodx2: A8-elbow (other cross section)",
+  "Shared part louver-grille (Pressed louvers and return grille): A9-door",
+  "Can be made from return-vent finsx14: A10-service (larger grille, bars both ways)"
  ],
  "decisions": [
   {
@@ -824,6 +868,119 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
+ "needs": {
+  "photo of the part alone": [
+   "A1-curb",
+   "A2-base-rail",
+   "A3-body",
+   "A4-hood",
+   "A5-roof-field",
+   "A6-lid",
+   "A7-end-box",
+   "A9-door",
+   "A10-service"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "grilles",
+   "original": "Black field with lines",
+   "real": "Coil behind a wire or bar guard",
+   "photos": [
+    "g17-ah-pack"
+   ],
+   "build": "Fin block, guard and fans below"
+  },
+  {
+   "feature": "panels",
+   "original": "One white skin",
+   "real": "Screwed sheet panels with gasket gaps",
+   "photos": [
+    "g17-ah-fl1"
+   ],
+   "build": "Panel gaps, screws, handles, lifting holes"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison roof",
+   "any large building"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent d039",
+    "source": "https://patents.google.com/patent/AU525841B2/en",
+    "page": "page 1",
+    "shows": "walls, partitions, dampers and panels of a rooftop unit"
+   }
+  ],
+  "parts": [
+   {
+    "part": "A3-body",
+    "real_name": "side, top and bottom wall",
+    "number": "ref 36, 32 and 30"
+   },
+   {
+    "part": "A9-door",
+    "real_name": "detachable panel",
+    "number": "ref 50"
+   }
+  ],
+  "still_needed": [
+   "Carrier or Trane packaged unit sheet with curb, hood and panel sizes",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "sheet-duct",
+    "name": "Galvanized duct",
+    "parts": [
+     "A8-elbow"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "coal-air-duct",
+     "wall-vent-ducts",
+     "fuel-dispenser"
+    ]
+   },
+   {
+    "kit": "louver-grille",
+    "name": "Pressed louvers and return grille",
+    "parts": [
+     "A9-door"
+    ],
+    "how": "one build",
+    "also_in": [
+     "return-vent",
+     "tall-locker",
+     "lab-desk"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "A10-service",
+    "made_from": "return-vent fins",
+    "change": "larger grille, bars both ways"
+   },
+   {
+    "part": "A8-elbow",
+    "made_from": "coal-air-duct up-hood",
+    "change": "other cross section"
+   }
+  ]
+ },
  "photo_sources": {
   "g17-ah-pack": {
    "object": "roof air unit",

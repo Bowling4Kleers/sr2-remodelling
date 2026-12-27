@@ -277,7 +277,10 @@
     "introduced": "generic",
     "source": "plan 11-yard/wood-post-and-cinder-block",
     "note": "Plain sawn square wood post, a timber form without make or model; see the yard plan."
-   }
+   },
+   "shared_part": [
+    "weathered-lumber"
+   ]
   }
  ],
  "fasteners": [
@@ -297,7 +300,11 @@
    "photos": [
     "g13-ply-patched",
     "g13-ply-grey"
-   ]
+   ],
+   "standard": "nail-8d",
+   "known": "standard",
+   "source": "https://us.misumi-ec.com/blog/nail-size-chart-and-nail-diameter-table/",
+   "says": "8d: length 64mm, shank 0.131 in, head 5/16″"
   }
  ],
  "moving": [
@@ -320,7 +327,8 @@
    "sits": "black ink broken by the raised grain, 60 percent gone",
    "brand": "ULTOR",
    "file": "plain text",
-   "texture": "none: no game brand is listed for this prop"
+   "texture": "none: no game brand is listed for this prop",
+   "only_here": false
   },
   {
    "id": "pencil",
@@ -331,7 +339,8 @@
     2
    ],
    "place": "back face near the middle row",
-   "sits": "grey graphite, partly washed out"
+   "sits": "grey graphite, partly washed out",
+   "only_here": false
   }
  ],
  "materials": [
@@ -524,7 +533,7 @@
  "lods": [
   {
    "level": "LOD0",
-   "triangles": 2200,
+   "triangles": 1500,
    "keeps": "sheet with layer gaps, broken corner, flaps, nails; post not counted"
   },
   {
@@ -563,7 +572,10 @@
   "Whole group from the yard side with both posts"
  ],
  "reuse": [
-  "11-yard/wood-post-and-cinder-block for the post, identical game mesh"
+  "11-yard/wood-post-and-cinder-block for the post, identical game mesh",
+  "Can become propane-shelf dividers: sheet",
+  "Can become basketball-hoop board: sheet",
+  "Shared part weathered-lumber (Sawn weathered lumber): post"
  ],
  "decisions": [
   {
@@ -602,6 +614,91 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
+ "needs": {
+  "photo of the part alone": [
+   "peeled-spot",
+   "swollen-foot",
+   "knots",
+   "nails-holes"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "edges",
+   "original": "Same picture as the face",
+   "real": "Seven layers with voids",
+   "photos": [
+    "g13-ply-corner"
+   ],
+   "build": "Layers on all four edges, two voids"
+  },
+  {
+   "feature": "surface",
+   "original": "Smooth sheet",
+   "real": "Grey, checked, peeled face veneer",
+   "photos": [
+    "g13-ply-torn-edge"
+   ],
+   "build": "Two torn places 1.8 deep with splinters"
+  }
+ ],
+ "shared": {
+  "places": [
+   "tunnel site",
+   "docks",
+   "any building site"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "standard",
+    "title": "APA standard Y510 for plywood",
+    "source": "https://law.resource.org/pub/us/cfr/ibr/inc/ansi/apa.y510.1997.pdf",
+    "page": "page 1",
+    "shows": "panel makeup, ply count and grades"
+   }
+  ],
+  "parts": [
+   {
+    "part": "sheet",
+    "real_name": "exterior panel, C and D faces",
+    "number": "none: made to standard Y510"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "weathered-lumber",
+    "name": "Sawn weathered lumber",
+    "parts": [
+     "post"
+    ],
+    "how": "one finish and end-grain set",
+    "also_in": [
+     "wood-post-and-cinder-block",
+     "dock-railing",
+     "propane-shelf",
+     "picket-fence",
+     "tower-door",
+     "police-bench",
+     "transverse-beam",
+     "park-bench",
+     "burning-barrel"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g13-ply-face-worn": {
    "object": "ply",

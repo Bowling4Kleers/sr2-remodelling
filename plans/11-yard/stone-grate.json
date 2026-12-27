@@ -51,14 +51,23 @@
    "drive": "none",
    "finish": "rusty iron",
    "size_mm": [
-    28,
-    28,
-    10
+    28.0,
+    28.0,
+    11.5
    ],
    "count": 14,
    "where": "two per strap at the crossings",
    "photos": [
     "g11-gr-lattice"
+   ],
+   "standard": "round-rivet-m18",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_124",
+   "says": "18: 28 | 17.1 | 9 | 11.5 | 14.5 | 18.27",
+   "measured": [
+    28,
+    28,
+    10
    ]
   }
  ],
@@ -68,7 +77,12 @@
  "sockets": [],
  "marks": [],
  "reuse": [
-  "stone and iron materials from yard-drain"
+  "stone and iron materials from yard-drain",
+  "Can become yard-drain arch-stones: ring-stones",
+  "Shared part flat-grille (Riveted flat bar grille): upright-bars",
+  "Can be made from tunnel-gate uprightx6: upright-bars (square bar in place of flat, broken ends)",
+  "Shared part flat-grille (Riveted flat bar grille): level-bars",
+  "Shared part flat-grille (Riveted flat bar grille): cross-joints"
  ],
  "open": [],
  "dimensions": [
@@ -213,6 +227,16 @@
     "torn end necked and jagged",
     "two bars bowed 25 mm",
     "weed hanging"
+   ],
+   "shared_part": [
+    "flat-grille"
+   ],
+   "made_from": [
+    {
+     "model": "18-coal-tunnel/tunnel-gate",
+     "part": "uprightx6",
+     "change": "square bar in place of flat, broken ends"
+    }
    ]
   },
   {
@@ -233,6 +257,9 @@
    "details": [
     "curl radius 150 to 240 mm",
     "ends torn with bright rust"
+   ],
+   "shared_part": [
+    "flat-grille"
    ]
   },
   {
@@ -252,6 +279,9 @@
    "details": [
     "one strap open",
     "weld lump 20 mm"
+   ],
+   "shared_part": [
+    "flat-grille"
    ]
   },
   {
@@ -514,20 +544,24 @@
  },
  "lods": [
   {
-   "triangles": 9200,
-   "keeps": "twenty own stones, scaled bars 14 sides, collars, torn ends, rubble, drift"
+   "triangles": 8000,
+   "keeps": "twenty own stones, scaled bars 14 sides, collars, torn ends, rubble, drift",
+   "level": "LOD0"
   },
   {
    "triangles": 3200,
-   "keeps": "stones with bevels, bars 8 sides, rubble, drift as cards"
+   "keeps": "stones with bevels, bars 8 sides, rubble, drift as cards",
+   "level": "LOD1"
   },
   {
    "triangles": 1100,
-   "keeps": "stones as steps in one ring, bars 6 sides, no drift"
+   "keeps": "stones as steps in one ring, bars 6 sides, no drift",
+   "level": "LOD2"
   },
   {
    "triangles": 420,
-   "keeps": "ring with 20 parts and 4-sided bars, bent ends as in the original"
+   "keeps": "ring with 20 parts and 4-sided bars, bent ends as in the original",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -565,6 +599,89 @@
    "why": "It reads from far away and matches the scale of the 4.8 m ring."
   }
  ],
+ "needs": {
+  "photo of the part alone": [
+   "level-bars",
+   "cross-joints",
+   "rubble",
+   "drift"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "stones",
+   "original": "One smooth ring with a stone photo",
+   "real": "Separate cut stones, each with its own face and joint",
+   "photos": [
+    "g11-gr-ring2"
+   ],
+   "build": "Twenty stones with joints, tool marks and chips"
+  },
+  {
+   "feature": "bars",
+   "original": "Even brown rods",
+   "real": "Swollen, scaled and thinned iron",
+   "photos": [
+    "g11-gr-bent"
+   ],
+   "build": "Changing thickness, scale layers, bent and torn ends"
+  },
+  {
+   "feature": "crossings",
+   "original": "Rods cut through each other",
+   "real": "Forged straps and weld lumps",
+   "photos": [
+    "g11-gr-lattice"
+   ],
+   "build": "Straps and lumps at each crossing"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison cliff outlets",
+   "old drains"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "built on site: needs a survey drawing of a stone outfall and a bar size, no maker's list exists for it",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "flat-grille",
+    "name": "Riveted flat bar grille",
+    "parts": [
+     "upright-bars",
+     "level-bars",
+     "cross-joints"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "tunnel-gate",
+     "sewer-pipe",
+     "yard-drain",
+     "floor-grating"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "upright-bars",
+    "made_from": "tunnel-gate upright",
+    "change": "square bar in place of flat, broken ends"
+   }
+  ]
+ },
  "photo_sources": {
   "g11-gr-lattice": {
    "object": "stone grate",

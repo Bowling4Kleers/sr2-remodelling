@@ -272,7 +272,8 @@
    "photos": [
     "g15-garg-crack",
     "g15-garg-under"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -443,20 +444,24 @@
  },
  "lods": [
   {
-   "triangles": 9000,
-   "keeps": "face, fangs, feather lobes, claws, tail; outline better than the 4128 of SR2"
+   "triangles": 8000,
+   "keeps": "face, fangs, feather lobes, claws, tail; outline better than the 4128 of SR2",
+   "level": "LOD0"
   },
   {
    "triangles": 3600,
-   "keeps": "feathers kept in the outline, toes merged"
+   "keeps": "feathers kept in the outline, toes merged",
+   "level": "LOD1"
   },
   {
    "triangles": 1100,
-   "keeps": "body, head, two wings, block"
+   "keeps": "body, head, two wings, block",
+   "level": "LOD2"
   },
   {
    "triangles": 280,
-   "keeps": "outline for the view from the ground"
+   "keeps": "outline for the view from the ground",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -493,6 +498,55 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "body"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "muscles",
+   "original": "Coarse folded faces",
+   "real": "Carved forms with soft undercuts",
+   "photos": [
+    "g15-garg-side"
+   ],
+   "build": "Sculpted body with even curves and tool marks"
+  },
+  {
+   "feature": "wear",
+   "original": "One stone picture",
+   "real": "Lime runs under ledges, moss on top",
+   "photos": [
+    "g15-garg-moss"
+   ],
+   "build": "Runs below ledges, moss only on upper faces"
+  }
+ ],
+ "shared": {
+  "places": [
+   "warden garden",
+   "churches",
+   "old houses"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "one-off cast; photos of the same statue from all sides are to be collected, since no list or drawing exists",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g15-garg-front": {
    "object": "stone gargoyle",

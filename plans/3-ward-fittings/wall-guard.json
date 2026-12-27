@@ -275,14 +275,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    9.5,
-    3,
+    8.83,
+    8.83,
     32
    ],
    "count": 3,
    "where": "from below through the retainer lip, every 600 mm",
    "photos": [
     "screw-632-hex"
+   ],
+   "standard": "flat-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FLAT 10: A 0.362/0.333, H 0.116/None in",
+   "measured": [
+    9.5,
+    3,
+    32
    ]
   },
   {
@@ -292,14 +301,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    9.5,
-    3,
+    9.27,
+    9.27,
     50
    ],
    "count": 6,
    "where": "behind the rails in the brackets",
    "photos": [
     "g3-guard-corridor"
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in",
+   "measured": [
+    9.5,
+    3,
+    50
    ]
   }
  ],
@@ -463,20 +481,24 @@
  },
  "lods": [
   {
-   "triangles": 1900,
-   "keeps": "milled wood section, two rounded bumpers, caps, brackets"
+   "triangles": 1500,
+   "keeps": "milled wood section, two rounded bumpers, caps, brackets",
+   "level": "LOD0"
   },
   {
    "triangles": 700,
-   "keeps": "sections with fewer points, caps"
+   "keeps": "sections with fewer points, caps",
+   "level": "LOD1"
   },
   {
    "triangles": 220,
-   "keeps": "simple sections"
+   "keeps": "simple sections",
+   "level": "LOD2"
   },
   {
    "triangles": 60,
-   "keeps": "three boxes one over another"
+   "keeps": "three boxes one over another",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -519,7 +541,9 @@
  "glow": [],
  "sockets": [],
  "marks": [],
- "reuse": [],
+ "reuse": [
+  "Can become transverse-beam face-boardsx4: wood-rail"
+ ],
  "open": [],
  "class": "simple",
  "limits": [
@@ -576,6 +600,68 @@
    "prison infirmary walls, nine pieces in two lengths"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "wood-rail",
+   "retainer",
+   "upper-bumper",
+   "lower-bumper",
+   "bumper-cap"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts drawing",
+    "title": "InPro CR2 installation instructions IPC.313 rev 6",
+    "source": "https://www.thecornerguardstore.com/content/submittals/inpro/cr2_g2-cr2-wood-chair-rail-stock-length_installation-instructions.pdf",
+    "page": "page 2",
+    "shows": "rail, retainer, cover, corners, end cap and screws by number"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "InPro CR1 sheet IPC.309 rev 7",
+    "source": "https://www.thecornerguardstore.com/content/submittals/inpro/cr1_spec_309_rev_7.pdf",
+    "page": "page 1",
+    "shows": "sibling rail with sizes and screw"
+   }
+  ],
+  "parts": [
+   {
+    "part": "wood-rail",
+    "real_name": "CR2 northern hardwood chair rail",
+    "number": "CR2"
+   },
+   {
+    "part": "retainer",
+    "real_name": "continuous aluminum retainer",
+    "number": "200"
+   },
+   {
+    "part": "upper-bumper",
+    "real_name": "continuous vinyl cover",
+    "number": "200V"
+   },
+   {
+    "part": "lower-bumper",
+    "real_name": "continuous vinyl cover",
+    "number": "200V"
+   },
+   {
+    "part": "bumper-cap",
+    "real_name": "end cap",
+    "number": "201"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g3-guard-corridor": {
    "object": "wall guard",
@@ -586,6 +672,26 @@
    "object": "6-32 hex washer head Phillips case screw",
    "source": "https://commons.wikimedia.org/wiki/File:6-32_computer_screw_with_hexagonal_head_and_Phillips_drive.png",
    "license": "Public domain"
+  },
+  "g3-guard-2004-cr2": {
+   "object": "wall-guard",
+   "source": "https://web.archive.org/web/20041030023307/http://www.inprocorp.com:80/specs/IPCspecifications/NorthernHardwoods_pdf/CR2.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g3-guard-2002-cr1": {
+   "object": "wall-guard",
+   "source": "https://web.archive.org/web/20030324025635/http://www.inprocorp.com:80/specs/IPCspecifications/NorthernHardwoods_pdf/CR1_s.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g3-guard-hospital": {
+   "object": "wall-guard",
+   "source": "https://web.archive.org/web/20040106133207/http://www.pawling.com:80/architectural/wall/graphics/woody.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-guard-br5500": {
+   "object": "wall-guard",
+   "source": "https://web.archive.org/web/20060322091053/http://www.pawling.com/architectural/tbpdf/BR-5500.pdf",
+   "license": "unstated, reference use only"
   }
  }
 }

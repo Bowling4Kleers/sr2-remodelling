@@ -139,6 +139,9 @@
    "details": [
     "Slight wave 0.3 mm in the wall",
     "Seed bubble near the foot"
+   ],
+   "shared_part": [
+    "lab-glass"
    ]
   },
   {
@@ -158,6 +161,9 @@
    "details": [
     "Chip 4 x 2 mm opposite the spout",
     "Dried run 40 mm long under the spout"
+   ],
+   "shared_part": [
+    "lab-glass"
    ]
   },
   {
@@ -176,6 +182,9 @@
    "details": [
     "Numbers 6 mm high",
     "Field scribbled with pencil and half wiped"
+   ],
+   "shared_part": [
+    "lab-glass"
    ]
   },
   {
@@ -373,20 +382,24 @@
  },
  "lods": [
   {
-   "triangles": 2500,
-   "keeps": "round double wall, rim bead, spout, liquid with raised edge"
+   "triangles": 1500,
+   "keeps": "round double wall, rim bead, spout, liquid with raised edge",
+   "level": "LOD0"
   },
   {
    "triangles": 800,
-   "keeps": "double wall of 24 sides, spout, liquid"
+   "keeps": "double wall of 24 sides, spout, liquid",
+   "level": "LOD1"
   },
   {
    "triangles": 250,
-   "keeps": "single wall of 12 sides, liquid"
+   "keeps": "single wall of 12 sides, liquid",
+   "level": "LOD2"
   },
   {
    "triangles": 80,
-   "keeps": "one closed cup of 8 sides"
+   "keeps": "one closed cup of 8 sides",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -406,7 +419,12 @@
   "Row with flask, cylinder and beaker C"
  ],
  "reuse": [
-  "Clear glass and White print are shared with graduated-cylinder and flask"
+  "Clear glass and White print are shared with graduated-cylinder and flask",
+  "Shared part lab-glass (Laboratory glass): glass",
+  "Can become graduated-cylinder tube: glass",
+  "Shared part lab-glass (Laboratory glass): rim",
+  "Can become flask rim: rim",
+  "Shared part lab-glass (Laboratory glass): print"
  ],
  "decisions": [
   {
@@ -481,6 +499,40 @@
    "bamboo mission hospital and warehouse where the drug kitchen set stands"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "glass",
+   "print"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "already built and passing; only the maker's sheet for the 2000 ml Duran beaker needs to be added",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "lab-glass",
+    "name": "Laboratory glass",
+    "parts": [
+     "glass",
+     "rim",
+     "print"
+    ],
+    "how": "rim, print and glass finish shared",
+    "also_in": [
+     "flask",
+     "graduated-cylinder"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g3-beaker-150": {
    "object": "beaker b",
@@ -500,6 +552,11 @@
   "g3-flask-liquid": {
    "object": "flask",
    "source": "https://commons.wikimedia.org/wiki/File:Black_Liquor.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-beaker-kimble": {
+   "object": "beaker-b",
+   "source": "https://web.archive.org/web/20021002200730/http://kimble-kontes.com:80/prod-art/14000.jpg",
    "license": "unstated, reference use only"
   }
  }

@@ -52,7 +52,11 @@
  "marks": [],
  "reuse": [
   "stones and bars materials for stone-grate",
-  "streak sheets for other walls"
+  "streak sheets for other walls",
+  "Can be made from stone-grate ring-stones: arch-stones (half ring with thicker stones)",
+  "Shared part flat-grille (Riveted flat bar grille): bars",
+  "Can be made from tunnel-gate uprightx6: bars (shorter, square bar in lead)",
+  "Shared part flat-grille (Riveted flat bar grille): lead-collars"
  ],
  "open": [],
  "dimensions": [
@@ -189,6 +193,13 @@
     "one stone with a broken lower corner",
     "joint open 6 mm at one side",
     "tool marks along the edges"
+   ],
+   "made_from": [
+    {
+     "model": "11-yard/stone-grate",
+     "part": "ring-stones",
+     "change": "half ring with thicker stones"
+    }
    ]
   },
   {
@@ -230,6 +241,16 @@
     "middle bar bent out 9 mm",
     "lead collar around each foot",
     "flakes stand off 2 mm"
+   ],
+   "shared_part": [
+    "flat-grille"
+   ],
+   "made_from": [
+    {
+     "model": "18-coal-tunnel/tunnel-gate",
+     "part": "uprightx6",
+     "change": "shorter, square bar in lead"
+    }
    ]
   },
   {
@@ -249,6 +270,9 @@
    "details": [
     "rust ring",
     "two with a crack"
+   ],
+   "shared_part": [
+    "flat-grille"
    ]
   },
   {
@@ -493,20 +517,24 @@
  },
  "lods": [
   {
-   "triangles": 2400,
-   "keeps": "nine own stones with joints, trough sill, scaled bars, collars, silt"
+   "triangles": 1500,
+   "keeps": "nine own stones with joints, trough sill, scaled bars, collars, silt",
+   "level": "LOD0"
   },
   {
-   "triangles": 820,
-   "keeps": "stones with grooves, round bars 8 sides, channel"
+   "triangles": 800,
+   "keeps": "stones with grooves, round bars 8 sides, channel",
+   "level": "LOD1"
   },
   {
    "triangles": 300,
-   "keeps": "ring as one strip with steps, bars 5 sides"
+   "keeps": "ring as one strip with steps, bars 5 sides",
+   "level": "LOD2"
   },
   {
-   "triangles": 130,
-   "keeps": "the original bent frame and square bars"
+   "triangles": 120,
+   "keeps": "the original bent frame and square bars",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -543,6 +571,85 @@
    "why": "It has no thickness in reality; the original also uses an overlay at 1 mm."
   }
  ],
+ "needs": {
+  "larger photo of the part": [
+   "arch-stones"
+  ],
+  "photo of the part alone": [
+   "sill",
+   "lead-collars"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "arch",
+   "original": "One flat half ring",
+   "real": "Separate wedge stones with open joints",
+   "photos": [
+    "g11-dr-vous"
+   ],
+   "build": "Nine stones, worn lower edges and lime"
+  },
+  {
+   "feature": "bars",
+   "original": "Three square strips",
+   "real": "Round bars leaded in, thinned by rust",
+   "photos": [
+    "g11-dr-stuck"
+   ],
+   "build": "Round, waisted bars in lead collars"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison outer wall",
+   "inner yard"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "built on site: needs a survey drawing (HABS sheets of a coastal fort) with a scupper opening",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "flat-grille",
+    "name": "Riveted flat bar grille",
+    "parts": [
+     "bars",
+     "lead-collars"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "tunnel-gate",
+     "stone-grate",
+     "sewer-pipe",
+     "floor-grating"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "bars",
+    "made_from": "tunnel-gate upright",
+    "change": "shorter, square bar in lead"
+   },
+   {
+    "part": "arch-stones",
+    "made_from": "stone-grate ring-stones",
+    "change": "half ring with thicker stones"
+   }
+  ]
+ },
  "photo_sources": {
   "g11-dr-vous": {
    "object": "yard drain",

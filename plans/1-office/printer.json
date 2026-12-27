@@ -1,0 +1,1283 @@
+{
+ "object": "Small inkjet printer with paper",
+ "file": "PrisonNext/Review/game/LOD0/1243.glb",
+ "class": "device",
+ "original": {
+  "size_mm": [
+   382,
+   206,
+   242
+  ],
+  "features": [
+   "low long white box with cut front corners and a sloped front lid",
+   "sheets of white paper leaning back out of the top between two pale guides",
+   "one large round dark button at the right end of the front",
+   "two small dark lamps at the left end of the front",
+   "dark sockets and a wide recessed label field on the back"
+  ],
+  "places": [
+   "SR2 object 1243, 16 pieces in offices, a hospital, a television studio and the prison office"
+  ]
+ },
+ "current": {
+  "faults": [
+   "housing is 382 wide, the published width is 429: game size was kept on purpose",
+   "side vents follow the parts drawing while photo ref41 shows long dashed columns, not settled",
+   "no photo of the underside, it was made from the drawing only",
+   "switch frame is wider and the rocker deeper than in the photo",
+   "port has wire latches where the photographed part shows threaded sleeves"
+  ],
+  "keep": [
+   "white plastic, a choice of the user",
+   "outline, lid, guides, tray and paper",
+   "panel signs and Ultor label"
+  ]
+ },
+ "counterpart": {
+  "variant": "Epson Stylus Color 440 inkjet printer, 1998",
+  "why": "Long low box with cut corners, sloped lid, paper standing up between two guides and controls at both ends of the front match the game mesh, and the full service manual with exploded diagrams and parts list is public.",
+  "sources": [
+   "https://archive.org/details/printermanual-epson-stylus-color-440---640--740-service-manual (service manual with exploded diagrams and parts list)",
+   "https://www.manualslib.com/manual/48277/Epson-440.html (user manual pages)",
+   "https://www.farnell.com/datasheets/320015.pdf (36 way port drawing)",
+   "https://commons.wikimedia.org/wiki/File:Centronics-36F.jpg (port photo)"
+  ],
+  "period": {
+   "introduced": 1998,
+   "source": "https://archive.org/details/printermanual-epson-stylus-color-440---640--740-service-manual (service manual of the 440, 640 and 740, document number 4009667)"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "game size, width depth height with paper",
+   "mm": [
+    382,
+    206,
+    242
+   ],
+   "from": "measured on SR2 mesh 1243"
+  },
+  {
+   "what": "finished model with paper",
+   "mm": [
+    382,
+    207,
+    245
+   ],
+   "from": "measured on Printer_LOD0.glb"
+  },
+  {
+   "what": "real housing, width",
+   "mm": 429,
+   "from": "service manual, product description: 429 mm (W) for Stylus Color 440"
+  },
+  {
+   "what": "real housing, depth",
+   "mm": 231,
+   "from": "same line: 231 mm (D)"
+  },
+  {
+   "what": "real housing, height",
+   "mm": 155,
+   "from": "same line: 155 mm (H)"
+  },
+  {
+   "what": "housing of the model",
+   "mm": [
+    382,
+    191,
+    108
+   ],
+   "from": "measured on Printer_LOD0.glb"
+  },
+  {
+   "what": "letter paper, width",
+   "mm": 216,
+   "from": "service manual, cut sheet: Letter 216 mm x 279 mm"
+  },
+  {
+   "what": "lid width of the model",
+   "mm": 241,
+   "from": "measured on Printer_LOD0.glb"
+  },
+  {
+   "what": "scale of the housing",
+   "mm": [
+    0.89,
+    0.83,
+    0.7
+   ],
+   "from": "model size divided by the published size; paper and port stay at real size"
+  }
+ ],
+ "views": {
+  "front": [
+   "ref40",
+   "ref41"
+  ],
+  "side": [
+   "printer-440-open"
+  ],
+  "back": [
+   "ref43"
+  ],
+  "top": [
+   "printer-440-open"
+  ],
+  "underside": {
+   "none": "Shop and auction pictures show the printer only standing on a table, never from below.",
+   "tried": [
+    "Epson Stylus Color 440 bottom underside rubber feet",
+    "Epson Stylus 440 for parts bottom label",
+    "service manual exploded diagrams for the lower housing"
+   ],
+   "instead": "Flat floor with a rim, four rubber feet named Foot in the parts list, four screw wells and rows of air slots from the exploded diagram."
+  }
+ },
+ "parts": [
+  {
+   "id": "housing",
+   "shape": "One piece upper housing with cut front corners, sloping shoulders at both ends and short upright side slots; soft edges of 3 to 5",
+   "size_mm": [
+    382,
+    191,
+    108
+   ],
+   "joins": "sits over the printer mechanism, screwed from the front and rear",
+   "photos": [
+    "ref40",
+    "ref43",
+    "printer-parts-1"
+   ],
+   "material": "White",
+   "details": [
+    "parting line above the base",
+    "side slots open to dark",
+    "smudges at the lid edges"
+   ]
+  },
+  {
+   "id": "printer-cover",
+   "shape": "Hinged lid with a stepped rear edge and a shallow grip at the front, wall 2.5 thick, lies in a recess of the housing",
+   "size_mm": [
+    241,
+    113,
+    46
+   ],
+   "joins": "two pins at the rear corners, 0.7 gap all round",
+   "photos": [
+    "ref40",
+    "printer-parts-1"
+   ],
+   "material": "White",
+   "details": [
+    "hinge pins",
+    "grip edge polished",
+    "inner ribs seen when open"
+   ]
+  },
+  {
+   "id": "stacker",
+   "shape": "Paper tray that folds down: bowed lower edge, finger scoop, two catch notches at the top, hinge pins at both lower corners",
+   "size_mm": [
+    241,
+    4,
+    36
+   ],
+   "joins": "pins in the front of the housing",
+   "photos": [
+    "ref40",
+    "printer-440-open",
+    "printer-parts-1"
+   ],
+   "material": "White",
+   "details": [
+    "finger scoop",
+    "two notches",
+    "dark gap round it"
+   ]
+  },
+  {
+   "id": "paper-support",
+   "shape": "Tall leaning plate with a drawn-in waist, rounded upper corners and a finger notch",
+   "size_mm": [
+    192,
+    68,
+    177
+   ],
+   "joins": "feet stand in two pockets behind the feeder",
+   "photos": [
+    "ref41",
+    "printer-440-open",
+    "printer-parts-2"
+   ],
+   "material": "White",
+   "details": [
+    "finger notch",
+    "two feet",
+    "dust on the upper edge"
+   ]
+  },
+  {
+   "id": "edge-guides",
+   "shape": "Left guide dark blue, right guide beige: cheek with a rounded lobe, an arrow with five moulded lines, a sleeve round the paper shaft",
+   "size_mm": [
+    29,
+    49,
+    34
+   ],
+   "joins": "slide on the shaft behind the paper, 1 gap to the sheets",
+   "photos": [
+    "ref43",
+    "ref41",
+    "printer-parts-2"
+   ],
+   "material": "GuideBlue",
+   "details": [
+    "arrow lines raised",
+    "lock lever",
+    "sleeve round the shaft"
+   ],
+   "count": 2
+  },
+  {
+   "id": "paper-stack",
+   "shape": "Three loose groups of letter sheets, slightly fanned, top edges browned; thickness of about 25 sheets",
+   "size_mm": [
+    216,
+    78,
+    210
+   ],
+   "joins": "stands between the guides on the feeder rollers",
+   "photos": [
+    "ref41"
+   ],
+   "material": "Paper",
+   "details": [
+    "separate sheet edges",
+    "one bent corner"
+   ]
+  },
+  {
+   "id": "panel-right",
+   "shape": "Panel with a large round power button as in the game and two small oval buttons, each in an open slot, with small lamps",
+   "size_mm": [
+    41,
+    3,
+    46
+   ],
+   "joins": "flush in the housing with a 0.5 seam",
+   "photos": [
+    "printer-panel",
+    "ref40",
+    "printer-symbols"
+   ],
+   "material": "White",
+   "details": [
+    "open slot round each button",
+    "printed signs",
+    "lamp windows set back"
+   ]
+  },
+  {
+   "id": "panel-left",
+   "shape": "Matching left panel with two dark lamp windows and ink drop signs",
+   "size_mm": [
+    41,
+    3,
+    46
+   ],
+   "joins": "flush in the housing with a 0.5 seam",
+   "photos": [
+    "printer-panel",
+    "printer-symbols"
+   ],
+   "material": "White",
+   "details": [
+    "window recess",
+    "black and colored drops"
+   ]
+  },
+  {
+   "id": "logo-plate",
+   "shape": "Small recessed plate in the lid with sun, ULTOR and Color Inkjet",
+   "size_mm": [
+    45,
+    2,
+    12
+   ],
+   "joins": "glued in a shallow pocket",
+   "photos": [
+    "ref40",
+    "printer-parts-1"
+   ],
+   "material": "Label",
+   "details": [
+    "pocket edge",
+    "fine scratches"
+   ]
+  },
+  {
+   "id": "parallel-port",
+   "shape": "36 way receptacle: D shaped metal shell round a long slot, contacts on both walls, flange with one screw at each end, wire latches",
+   "size_mm": [
+    62,
+    12,
+    16
+   ],
+   "joins": "behind the shield plate on the main board",
+   "photos": [
+    "ref43"
+   ],
+   "material": "Bright",
+   "details": [
+    "18 contacts on each wall",
+    "pin numbers at the corners",
+    "latch wires with bent ends"
+   ]
+  },
+  {
+   "id": "power-inlet",
+   "shape": "Two eared C14 inlet with cut corners at the earth side and three blades",
+   "size_mm": [
+    50,
+    4,
+    22
+   ],
+   "joins": "two countersunk screws in the inlet cover",
+   "photos": [
+    "ref43",
+    "qcpsu2"
+   ],
+   "material": "DarkPlastic",
+   "details": [
+    "ears lower than the frame",
+    "voltage moulded inside"
+   ]
+  },
+  {
+   "id": "mains-switch",
+   "shape": "Black rocker with a moulded line above and a ring below, dished face, set in a raised rectangular frame with rounded corners",
+   "size_mm": [
+    15,
+    12,
+    21
+   ],
+   "joins": "snapped into the back at the left",
+   "photos": [
+    "ref43"
+   ],
+   "material": "DarkPlastic",
+   "details": [
+    "rocker pressed at the line",
+    "dust in the frame"
+   ]
+  },
+  {
+   "id": "rear-labels",
+   "shape": "Wide rating label with approval signs and barcode, a serial strip, and the moulded caution text over the port",
+   "size_mm": [
+    152,
+    0.2,
+    46
+   ],
+   "joins": "glued in a rounded recess of the back",
+   "photos": [
+    "ref43"
+   ],
+   "material": "Label",
+   "details": [
+    "worn corner",
+    "serial strip slightly crooked"
+   ]
+  },
+  {
+   "id": "shield-plate",
+   "shape": "Folded zinc plated strip behind the port and along the lower back edge",
+   "size_mm": [
+    79,
+    5,
+    33
+   ],
+   "joins": "three screws, shows through the port opening",
+   "photos": [
+    "ref43",
+    "printer-parts-1"
+   ],
+   "material": "Zinc",
+   "details": [
+    "folded edge",
+    "rust at the cut edge"
+   ]
+  },
+  {
+   "id": "feet",
+   "shape": "Four round black rubber feet with a slightly hollow face, standing 4 out of moulded rings below the base",
+   "size_mm": [
+    12,
+    12,
+    4
+   ],
+   "joins": "pressed into the base",
+   "photos": [
+    "printer-parts-1"
+   ],
+   "material": "Rubber",
+   "details": [
+    "dust ring",
+    "one foot worn slanted"
+   ],
+   "count": 4
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "inlet-screws",
+   "type": "M3 screw",
+   "head": "countersunk",
+   "drive": "phillips",
+   "finish": "black zinc",
+   "size_mm": [
+    5.5,
+    5.5,
+    1.7
+   ],
+   "count": 2,
+   "where": "ears of the power inlet",
+   "photos": [
+    "ref43",
+    "qcpsu2"
+   ]
+  },
+  {
+   "id": "port-screws",
+   "type": "CP screw M3 x 6",
+   "head": "pan",
+   "drive": "phillips",
+   "finish": "zinc",
+   "size_mm": [
+    6,
+    6,
+    2.4
+   ],
+   "count": 2,
+   "where": "ends of the parallel port",
+   "photos": [
+    "ref43"
+   ]
+  },
+  {
+   "id": "shield-screws",
+   "type": "CBS-Tite screw M3 x 6",
+   "head": "cup washer pan",
+   "drive": "phillips",
+   "finish": "zinc",
+   "size_mm": [
+    7,
+    7,
+    2.6
+   ],
+   "count": 3,
+   "where": "shield plate along the lower back edge",
+   "photos": [
+    "ref43",
+    "printer-parts-1"
+   ]
+  },
+  {
+   "id": "housing-screws",
+   "type": "CBP-Tite screw M3 x 10",
+   "head": "pan",
+   "drive": "phillips",
+   "finish": "zinc",
+   "size_mm": [
+    6,
+    6,
+    2.4
+   ],
+   "count": 4,
+   "where": "wells in the base",
+   "photos": [
+    "printer-parts-1"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "printer-cover",
+   "travel": "opens 100 degrees round its rear pins",
+   "gap_mm": "0.7"
+  },
+  {
+   "part": "stacker",
+   "travel": "folds down 95 degrees",
+   "gap_mm": "0.7"
+  },
+  {
+   "part": "edge-guides",
+   "travel": "slide 110 along the shaft",
+   "gap_mm": "1 to the paper"
+  },
+  {
+   "part": "panel-right",
+   "travel": "buttons 1 inward",
+   "gap_mm": "0.5"
+  }
+ ],
+ "glow": [
+  {
+   "part": "panel-right",
+   "color": "green power lamp, red paper lamp unlit",
+   "where": "beside their buttons"
+  },
+  {
+   "part": "panel-left",
+   "color": "dark red windows, unlit",
+   "where": "under the ink drops"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "parallel-port",
+   "standard": "IEEE 1284-B, 36 way ribbon contact receptacle",
+   "depth_mm": 11
+  },
+  {
+   "part": "power-inlet",
+   "standard": "IEC 60320 C14",
+   "depth_mm": 17
+  }
+ ],
+ "marks": [
+  {
+   "id": "lid-name",
+   "text": "ULTOR Color Inkjet",
+   "source": "place of the maker plate on ref40, art from Models/Office/Brand",
+   "size_mm": [
+    44,
+    12
+   ],
+   "place": "logo plate in the lid",
+   "sits": "printed flat",
+   "only_here": false
+  },
+  {
+   "id": "panel-signs",
+   "symbol": "power, cleaning drop, load and eject, paper out, ink out black, ink out color",
+   "source": "printer-symbols, traced",
+   "size_mm": [
+    5,
+    5
+   ],
+   "place": "beside the buttons and lamps",
+   "sits": "printed flat",
+   "only_here": false
+  },
+  {
+   "id": "caution",
+   "text": "caution text over the port, wording of ref43",
+   "source": "ref43",
+   "size_mm": [
+    60,
+    14
+   ],
+   "place": "above the port",
+   "sits": "raised 0.3 in the plastic",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "scan": [
+    "Plastic013A",
+    "Fingerprints002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    226,
+    225,
+    219
+   ],
+   "roughness": [
+    0.38,
+    0.58
+   ],
+   "wear": [
+    {
+     "what": "smudges",
+     "where": "around the lid grip and buttons",
+     "how": "faint matte finger marks"
+    },
+    {
+     "what": "scuffs",
+     "where": "front corners and rear edge",
+     "how": "small grey rubs"
+    },
+    {
+     "what": "dust",
+     "where": "flat top and seams",
+     "how": "thin grey film, wiped in the middle"
+    }
+   ],
+   "name": "White",
+   "uv": "flat islands along the main direction at 4 px per mm, 8 px per mm for print"
+  },
+  {
+   "scan": [
+    "Plastic012A",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    44,
+    52,
+    92
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "polish",
+     "where": "where fingers or plugs touch",
+     "how": "smoother and slightly darker spots"
+    },
+    {
+     "what": "dust",
+     "where": "corners and slots",
+     "how": "grey specks and lint"
+    },
+    {
+     "what": "scratches",
+     "where": "outer edges",
+     "how": "short pale lines"
+    }
+   ],
+   "name": "GuideBlue",
+   "uv": "flat islands along the main direction at 4 px per mm, 8 px per mm for print"
+  },
+  {
+   "scan": [
+    "Plastic012A",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    52,
+    52,
+    54
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "polish",
+     "where": "where fingers or plugs touch",
+     "how": "smoother and slightly darker spots"
+    },
+    {
+     "what": "dust",
+     "where": "corners and slots",
+     "how": "grey specks and lint"
+    },
+    {
+     "what": "scratches",
+     "where": "outer edges",
+     "how": "short pale lines"
+    }
+   ],
+   "name": "DarkPlastic",
+   "uv": "flat islands along the main direction at 4 px per mm, 8 px per mm for print"
+  },
+  {
+   "scan": [
+    "Metal053C",
+    "SurfaceImperfections013"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    176,
+    178,
+    176
+   ],
+   "roughness": [
+    0.28,
+    0.55
+   ],
+   "wear": [
+    {
+     "what": "dulling",
+     "where": "flat faces",
+     "how": "cloudy patches in the crystal grain"
+    },
+    {
+     "what": "rust",
+     "where": "cut edges and screw holes",
+     "how": "orange brown pinpoints"
+    },
+    {
+     "what": "scratches",
+     "where": "round screws and slots",
+     "how": "bright lines left by cards and drivers"
+    }
+   ],
+   "name": "Zinc",
+   "uv": "flat islands along the main direction at 4 px per mm, 8 px per mm for print"
+  },
+  {
+   "scan": [
+    "Metal009",
+    "Scratches003"
+   ],
+   "finish": "bare metal",
+   "rgb": [
+    198,
+    198,
+    194
+   ],
+   "roughness": [
+    0.16,
+    0.4
+   ],
+   "wear": [
+    {
+     "what": "driver marks",
+     "where": "recess and slots",
+     "how": "bright nicks"
+    },
+    {
+     "what": "tarnish",
+     "where": "inner corners",
+     "how": "grey brown film"
+    },
+    {
+     "what": "scratches",
+     "where": "sliding faces",
+     "how": "fine lines along the direction of the plug"
+    }
+   ],
+   "name": "Bright",
+   "uv": "flat islands along the main direction at 4 px per mm, 8 px per mm for print"
+  },
+  {
+   "scan": [
+    "Paper001",
+    "Scratches005"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    222,
+    220,
+    210
+   ],
+   "roughness": [
+    0.4,
+    0.6
+   ],
+   "wear": [
+    {
+     "what": "lifted corner",
+     "where": "one lower corner",
+     "how": "small curl with dirt under it"
+    },
+    {
+     "what": "rubbed print",
+     "where": "left edge",
+     "how": "letters worn through in places"
+    },
+    {
+     "what": "stain",
+     "where": "edge all round",
+     "how": "brown line of old glue"
+    }
+   ],
+   "name": "Label",
+   "uv": "flat islands along the main direction at 4 px per mm, 8 px per mm for print"
+  },
+  {
+   "scan": [
+    "Rubber004",
+    "SurfaceImperfections014"
+   ],
+   "finish": "textured",
+   "rgb": [
+    44,
+    43,
+    42
+   ],
+   "roughness": [
+    0.68,
+    0.9
+   ],
+   "wear": [
+    {
+     "what": "grime",
+     "where": "ribs and edges",
+     "how": "pressed in dust and hair"
+    },
+    {
+     "what": "polish",
+     "where": "contact face",
+     "how": "smooth dark spot"
+    },
+    {
+     "what": "cuts",
+     "where": "rim",
+     "how": "two short nicks"
+    }
+   ],
+   "name": "Rubber",
+   "uv": "flat islands along the main direction at 4 px per mm, 8 px per mm for print"
+  },
+  {
+   "scan": [
+    "Paper001",
+    "Paper004"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    232,
+    230,
+    222
+   ],
+   "roughness": [
+    0.8,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "browning",
+     "where": "top edge",
+     "how": "warm line 6 wide"
+    },
+    {
+     "what": "bend",
+     "where": "one upper corner",
+     "how": "soft fold"
+    },
+    {
+     "what": "dust",
+     "where": "front sheet, upper part",
+     "how": "faint grey"
+    }
+   ],
+   "name": "Paper",
+   "uv": "flat islands along the main direction at 4 px per mm, 8 px per mm for print"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "White",
+   "GuideBlue"
+  ],
+  "labels and print": [
+   "rear-labels",
+   "logo-plate"
+  ],
+  "seams and panel gaps": [
+   "printer-cover",
+   "stacker",
+   "panel-left"
+  ],
+  "vents and grilles": [
+   "housing"
+  ],
+  "hinges and latches": [
+   "printer-cover",
+   "stacker"
+  ],
+  "feet and casters": [
+   "feet"
+  ],
+  "cables and strain relief": [
+   "parallel-port",
+   "power-inlet"
+  ],
+  "welds": {
+   "absent": "moulded plastic and folded sheet, nothing is welded"
+  },
+  "screens and lights": [
+   "panel-right",
+   "panel-left"
+  ],
+  "back": [
+   "parallel-port",
+   "rear-labels",
+   "mains-switch"
+  ],
+  "underside": [
+   "feet",
+   "housing"
+  ]
+ },
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 12000,
+   "keeps": "lid, tray, guides, port with contacts and open button slots"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 5000,
+   "keeps": "port and buttons kept, contacts as picture, sheets as two blocks"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 2200,
+   "keeps": "box with lid line, guides, paper and round button"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 700,
+   "keeps": "cut box, one paper sheet and pictures for front and back"
+  }
+ ],
+ "limits": [
+  {
+   "feature": "front",
+   "original": "Lid and tray are painted lines on a slope",
+   "real": "Two separate moving parts with grips and pins",
+   "photos": [
+    "ref40",
+    "printer-440-open"
+   ],
+   "build": "Lid and tray as own bodies with a 0.7 gap and hinge pins"
+  },
+  {
+   "feature": "round button",
+   "original": "A dark blurred spot in the picture",
+   "real": "Real panel has buttons in open slots with lamps and signs",
+   "photos": [
+    "printer-panel",
+    "ref40"
+   ],
+   "build": "Round button kept from the game, with open slot, rim and two small oval buttons above"
+  },
+  {
+   "feature": "sockets on the back",
+   "original": "Blurred dark shapes in the picture",
+   "real": "Receptacle with 36 contacts, inlet with three blades and a rocker",
+   "photos": [
+    "ref43",
+    "qcpsu2"
+   ],
+   "build": "Open sockets at real depth with contacts and dark inside"
+  },
+  {
+   "feature": "paper",
+   "original": "One thin flat sheet",
+   "real": "A loose stack between guides leaning on a support",
+   "photos": [
+    "ref41",
+    "printer-440-open"
+   ],
+   "build": "Three groups of sheets with visible edges and a support behind them"
+  }
+ ],
+ "earlier": [
+  {
+   "better": "Printer R1 already took its tray, support and signs from the service manual",
+   "kept": "These parts stay as they are after the comparison"
+  },
+  {
+   "better": "The user accepted its white plastic",
+   "kept": "White with light wear stays"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison office",
+   "hospital",
+   "television studio",
+   "other offices, 16 pieces"
+  ]
+ },
+ "steps": [
+  "Open the exploded diagram pages of the service manual and match every visible part with its list number",
+  "Save own photos for port, switch, guides and feet; the switch photo in the library is only 116 pixels wide",
+  "Compare each part of the present model with drawing and photo and write down the differences",
+  "Settle side slots and port ends from a sharp side and rear photo, then correct them",
+  "Rebuild the rocker with a narrower frame and the port with the right ends",
+  "Paint changed parts by themselves, keep the approved white",
+  "Make four levels, check open slots and socket depth, then run the part comparison"
+ ],
+ "proof": [
+  "Front beside ref40",
+  "Open lid and tray beside printer-440-open",
+  "Back beside ref43",
+  "Panel signs beside printer-symbols",
+  "Port and inlet close up beside their photos"
+ ],
+ "reuse": [
+  "C14 inlet and C13 cord shared with computer, computer-monitor and power-strip",
+  "M3 screws from the shared fastener list",
+  "ULTOR wordmark",
+  "edge guides and paper stack can become a fax or copier tray: new width",
+  "parallel port shell shares its contacts block idea with the D connectors of computer"
+ ],
+ "decisions": [
+  {
+   "question": "Published size or game size?",
+   "chosen": "Game size for the housing, real size for paper, port and inlet",
+   "why": "Sheet width 216 then fits the guides, and the desk in the game leaves room for 382 only"
+  },
+  {
+   "question": "Round button or the real rounded rectangle?",
+   "chosen": "Large round button of the game",
+   "why": "It is the one detail everybody sees in the original picture"
+  }
+ ],
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "EPSON Stylus Color 440/640/740 service manual, part list for Stylus Color 440/640",
+    "source": "https://archive.org/details/printermanual-epson-stylus-color-440---640--740-service-manual",
+    "page": "tables A-36 to A-39, exploded diagrams before them",
+    "shows": "names and list numbers of every part, screws included"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Multicomp 36 way receptacle",
+    "source": "https://www.farnell.com/datasheets/320015.pdf",
+    "page": "page 1",
+    "shows": "shell, contact spacing and screw places"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "IEC 60320 C14 inlet KC-300198",
+    "source": "https://www.mouser.com/catalog/specsheets/KC-300198.pdf",
+    "page": "page 1",
+    "shows": "inlet body and blades"
+   }
+  ],
+  "parts": [
+   {
+    "part": "housing",
+    "real_name": "Housing",
+    "number": "list 100 (number read in the 740 table, same drawing key)",
+    "sizes": [
+     {
+      "span": "width",
+      "mm": 429,
+      "source": "https://archive.org/details/printermanual-epson-stylus-color-440---640--740-service-manual",
+      "says": "429mm (W) x 231 mm (D) x 155mm (H) (for Stylus Color 440)"
+     },
+     {
+      "span": "depth",
+      "mm": 231,
+      "source": "https://archive.org/details/printermanual-epson-stylus-color-440---640--740-service-manual",
+      "says": "231 mm (D)"
+     },
+     {
+      "span": "height",
+      "mm": 155,
+      "source": "https://archive.org/details/printermanual-epson-stylus-color-440---640--740-service-manual",
+      "says": "155mm (H)"
+     }
+    ]
+   },
+   {
+    "part": "printer-cover",
+    "real_name": "Cover, Printer",
+    "number": "list 101 (number read in the 740 table, same drawing key)",
+    "sizes": []
+   },
+   {
+    "part": "paper-support",
+    "real_name": "Paper Support;B",
+    "number": "list 102",
+    "sizes": []
+   },
+   {
+    "part": "stacker",
+    "real_name": "Stacker Assembly;B",
+    "number": "list 103",
+    "sizes": []
+   },
+   {
+    "part": "panel-right",
+    "real_name": "Panel Assembly, Right;B",
+    "number": "list 104, with button P/S;B list 107 and shield plate list 105",
+    "sizes": []
+   },
+   {
+    "part": "panel-left",
+    "real_name": "Housing, Panel, Left;B",
+    "number": "list 106",
+    "sizes": []
+   },
+   {
+    "part": "logo-plate",
+    "real_name": "Logo Plate",
+    "number": "list 115",
+    "sizes": []
+   },
+   {
+    "part": "edge-guides",
+    "real_name": "Edge Guide",
+    "number": "list 709, slider 711, holder right 719, holder left 728, fixing lever 736",
+    "sizes": []
+   },
+   {
+    "part": "power-inlet",
+    "real_name": "Cover, Inlet, Upper;B and Lower;B",
+    "number": "list 112 and 113, cable assembly 400",
+    "sizes": []
+   },
+   {
+    "part": "shield-plate",
+    "real_name": "Shield Plate, M/B;C",
+    "number": "list 114, covers 109 and 110",
+    "sizes": []
+   },
+   {
+    "part": "feet",
+    "real_name": "Foot",
+    "number": "list 119",
+    "sizes": []
+   },
+   {
+    "part": "paper-stack",
+    "real_name": "Letter cut sheet",
+    "number": "none: paper is not a printer part, size from the paper table",
+    "sizes": [
+     {
+      "span": "width",
+      "mm": 216,
+      "source": "https://archive.org/details/printermanual-epson-stylus-color-440---640--740-service-manual",
+      "says": "Letter: Width 216mm (8.5\")"
+     },
+     {
+      "span": "length",
+      "mm": 279,
+      "source": "https://archive.org/details/printermanual-epson-stylus-color-440---640--740-service-manual",
+      "says": "Length 279mm (11.0\")"
+     }
+    ]
+   },
+   {
+    "part": "rear-labels",
+    "real_name": "Label, Caution 1;B",
+    "number": "list 180",
+    "sizes": []
+   }
+  ],
+  "still_needed": [
+   "photo of the underside; the exploded diagram gives the feet only",
+   "sharp own photos of the mains switch, side slots and port ends",
+   "own photo of each guide by itself"
+  ]
+ },
+ "slug": "printer",
+ "cushions": [],
+ "open": [],
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "rubber-foot",
+    "name": "Screw-on rubber foot",
+    "parts": [
+     "feet"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "compact-scale",
+     "hotplate",
+     "dvd-player",
+     "coffee-maker",
+     "desk-phone",
+     "microwave",
+     "broken-tv",
+     "bench-scale",
+     "computer"
+    ]
+   },
+   {
+    "kit": "pc-connectors",
+    "name": "Computer plugs and sockets",
+    "parts": [
+     "power-inlet",
+     "parallel-port"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "computer",
+     "computer-monitor",
+     "mouse",
+     "keyboard",
+     "power-strip"
+    ]
+   },
+   {
+    "kit": "pc-badge",
+    "name": "Ultor badge on computer goods",
+    "parts": [
+     "logo-plate"
+    ],
+    "how": "one print, own size",
+    "also_in": [
+     "computer",
+     "computer-monitor",
+     "keyboard",
+     "mouse"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
+ "photo_sources": {
+  "printer-symbols": {
+   "object": "Epson Stylus Color 440 control panel symbols",
+   "source": "https://archive.org/details/printermanual-epson-stylus-color-440---640--740-service-manual",
+   "license": "unstated, reference use only"
+  },
+  "ref41": {
+   "object": "Epson Stylus Color 440 printer, paper support up",
+   "source": "https://www.inkcartridges.com/media/catalog/category/186.Epson_Stylus_Color_440_1.jpg",
+   "license": "unstated, reference use only"
+  },
+  "printer-440-open": {
+   "object": "Epson Stylus Color 440 printer, printing",
+   "source": "https://epson.com/p/C255001",
+   "license": "unstated, reference use only"
+  },
+  "ref40": {
+   "object": "Epson Stylus Color 440 printer, closed",
+   "source": "https://static-data2.manualslib.com/product-images/b9c/48277/epson-440-printer.jpg",
+   "license": "unstated, reference use only"
+  },
+  "printer-parts-1": {
+   "object": "Epson Stylus Color 440 exploded parts, housing",
+   "source": "https://archive.org/details/printermanual-epson-stylus-color-440---640--740-service-manual",
+   "license": "unstated, reference use only"
+  },
+  "printer-panel": {
+   "object": "Epson Stylus Color 440 control panel drawing",
+   "source": "https://archive.org/details/printermanual-epson-stylus-color-440---640--740-service-manual",
+   "license": "unstated, reference use only"
+  },
+  "qcpsu2": {
+   "object": "IEC 60320 C13 outlet and C14 inlet",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/ATX_PC_back_connectors.jpg",
+   "license": "Wikimedia Commons, see source page"
+  },
+  "ref43": {
+   "object": "Epson Stylus Color 440 printer rear",
+   "source": "https://i.ebayimg.com/images/g/UQcAAeSwDGNn-WA8/s-l1200.jpg",
+   "license": "unstated, reference use only"
+  },
+  "printer-parts-2": {
+   "object": "Epson Stylus Color 440 exploded parts, feeder",
+   "source": "https://archive.org/details/printermanual-epson-stylus-color-440---640--740-service-manual",
+   "license": "unstated, reference use only"
+  }
+ }
+}

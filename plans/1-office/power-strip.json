@@ -1,0 +1,987 @@
+{
+ "object": "Power strip with plugs and cords",
+ "file": "PrisonNext/Review/game/LOD0/1009.glb",
+ "class": "complex",
+ "original": {
+  "size_mm": [
+   723,
+   583,
+   61
+  ],
+  "features": [
+   "long white strip with a lit orange red switch at one end",
+   "three large brown plugs standing on it and one free outlet",
+   "thin black cords in loose loops on the floor",
+   "one cord leaves the switch end"
+  ],
+  "places": [
+   "SR2 object 1009, 89 pieces on the floor of offices, shops and hospitals"
+  ]
+ },
+ "current": {
+  "faults": [
+   "strip is about 435 long, the maker gives 298",
+   "cords are cream and grey where the game shows black ones and brown plugs; slim plugs were a choice of the user",
+   "underside has no photo and is therefore not proven",
+   "slope in front of the switch end is narrower than on the photo"
+  ],
+  "keep": [
+   "outlets with real blade slots",
+   "red lit switch with its text",
+   "routes of the cords at the four desks"
+  ]
+ },
+ "counterpart": {
+  "variant": "Wiremold PR610N plug-in outlet center unit, 6 outlets, lighted switch",
+  "why": "White strip with one row of outlets, red lighted rocker at one end and the cord leaving beside it, as in the game picture. The maker page gives size, cord and switch.",
+  "sources": [
+   "https://www.legrand.us/wiring-devices/outlets-and-receptacles/power-strips/plug-in-outlet-center-unit-120v-15a-6-o-l-lighted-switch-6-cord-value-grade-surge/p/pr610n (photos, size, cord)",
+   "https://www.farnell.com/datasheets/1971920.pdf (Wiremold plug-in outlet center catalogue)",
+   "https://www.legrand.ca/p/print/R610.pdf (sister unit R610)",
+   "https://www.volex.com/media/gl5eqba5/volex-nema-5-15p-straight-and-angled-plug.pdf (plug drawing)"
+  ],
+  "period": {
+   "introduced": "by 2003",
+   "source": "https://www.farnell.com/datasheets/1971920.pdf (catalogue ED603R2, copyright 2003 The Wiremold Company, lists model PR610: 6 foot cord, 11 3/4 x 2 1/4 x 1 1/2, lighted switch)"
+  }
+ },
+ "dimensions": [
+  {
+   "what": "game size with cords, width depth height",
+   "mm": [
+    723,
+    583,
+    61
+   ],
+   "from": "measured on SR2 mesh 1009"
+  },
+  {
+   "what": "strip, length",
+   "mm": 298,
+   "from": "Legrand product page: 11 3/4\" x 2 1/4\" x 1 1/2 (298mm x 57mm x 38mm)"
+  },
+  {
+   "what": "strip, width",
+   "mm": 57,
+   "from": "same line"
+  },
+  {
+   "what": "strip, height",
+   "mm": 38,
+   "from": "same line"
+  },
+  {
+   "what": "strip of the finished model, length",
+   "mm": 435,
+   "from": "worked out from the turned box of Leads4_LOD0.glb"
+  },
+  {
+   "what": "cord length",
+   "mm": 1829,
+   "from": "Legrand product page: 6 foot cord"
+  },
+  {
+   "what": "wall plug of the model",
+   "mm": [
+    34,
+    66,
+    37
+   ],
+   "from": "measured on Leads4_LOD0.glb"
+  },
+  {
+   "what": "C13 plug of the model",
+   "mm": [
+    47,
+    72,
+    23
+   ],
+   "from": "measured on Leads4_LOD0.glb"
+  },
+  {
+   "what": "mini-DIN plug of the model",
+   "mm": [
+    59,
+    20,
+    20
+   ],
+   "from": "measured on Leads4_LOD0.glb"
+  }
+ ],
+ "views": {
+  "top": [
+   "strip-pr610n"
+  ],
+  "front": [
+   "strip-pr610n"
+  ],
+  "side": [
+   "strip-pr610-side"
+  ],
+  "back": [
+   "strip-pr610-side"
+  ],
+  "underside": {
+   "none": "Maker and shop pages show the strip only from above and from the side.",
+   "tried": [
+    "Wiremold PR610N bottom keyhole mounting photo",
+    "Wiremold R610 underside",
+    "power strip back keyholes screws label white 6 outlet"
+   ],
+   "instead": "Flat floor with two keyholes (the maker page says keyhole mounting), four corner screws in wells and a printed text block."
+  }
+ },
+ "parts": [
+  {
+   "id": "strip-top",
+   "shape": "White moulded top with large rounded shoulders, a raised switch end and a deep bowed scoop in front of it",
+   "size_mm": [
+    298,
+    57,
+    30
+   ],
+   "joins": "laps over the base with a seam of 0.5",
+   "photos": [
+    "strip-pr610n",
+    "strip-pr610-side"
+   ],
+   "material": "White",
+   "details": [
+    "bowed scoop",
+    "grime along the seam",
+    "yellowed upper face"
+   ]
+  },
+  {
+   "id": "strip-base",
+   "shape": "Flat base with two keyholes, four screw wells and raised rating text",
+   "size_mm": [
+    296,
+    55,
+    10
+   ],
+   "joins": "four screws into the top",
+   "photos": [
+    "strip-pr610-side"
+   ],
+   "material": "White",
+   "details": [
+    "two keyholes",
+    "screw wells",
+    "floor scratches"
+   ]
+  },
+  {
+   "id": "outlets",
+   "shape": "Six outlets with a wide and a narrow slot and a D shaped earth hole, chamfered openings with brass contacts behind",
+   "size_mm": [
+    24,
+    34,
+    19
+   ],
+   "joins": "moulded in the top, contacts 5 below the face",
+   "photos": [
+    "strip-pr610n",
+    "ward-socket0"
+   ],
+   "material": "White",
+   "details": [
+    "wide and narrow slot",
+    "dark depth with a glint of brass",
+    "burn mark on one"
+   ],
+   "count": 6
+  },
+  {
+   "id": "rocker-switch",
+   "shape": "Red clear rocker in a stepped recess, lit from inside, with a small lamp and printed words beside it",
+   "size_mm": [
+    29,
+    17.5,
+    9
+   ],
+   "joins": "pivots in its frame, 0.5 gap",
+   "photos": [
+    "strip-pr610n"
+   ],
+   "material": "RockerRed",
+   "details": [
+    "frame step",
+    "lamp glow uneven",
+    "rubbed words"
+   ]
+  },
+  {
+   "id": "strip-cord",
+   "shape": "White round cord of 9 with a ribbed collar at the switch end",
+   "size_mm": [
+    9,
+    1829,
+    9
+   ],
+   "joins": "collar snaps in the end wall",
+   "photos": [
+    "strip-pr610n",
+    "strip-pr610-side"
+   ],
+   "material": "White",
+   "details": [
+    "collar ribs",
+    "soft kinks",
+    "printed type line"
+   ]
+  },
+  {
+   "id": "wall-plugs",
+   "shape": "Slim moulded plugs with two blades and a longer round earth pin, grip dents and a slotted strain relief",
+   "size_mm": [
+    37,
+    66,
+    34
+   ],
+   "joins": "blades sit in the outlets, faces touch",
+   "photos": [
+    "ward-cord0",
+    "ward-cord1",
+    "plug-us-c13"
+   ],
+   "material": "DarkPlastic",
+   "details": [
+    "bevelled blade tips",
+    "parting line",
+    "grip dents"
+   ],
+   "count": 3
+  },
+  {
+   "id": "c13-plugs",
+   "shape": "Appliance plugs with two cut corners on the earth side, grip ribs and slotted strain relief",
+   "size_mm": [
+    47,
+    72,
+    23
+   ],
+   "joins": "pushed into the inlets up to the shoulder",
+   "photos": [
+    "plug-us-c13",
+    "plug-c13-side"
+   ],
+   "material": "DarkPlastic",
+   "details": [
+    "cut corners",
+    "moulded rating",
+    "ribs"
+   ],
+   "count": 2
+  },
+  {
+   "id": "video-plug",
+   "shape": "Blue hood with grip ribs, two ribbed thumb screws, steel shell and three rows of five pins",
+   "size_mm": [
+    34,
+    46,
+    16
+   ],
+   "joins": "screwed to the hex posts of the card",
+   "photos": [
+    "crt-m780-12",
+    "crt-m780-17"
+   ],
+   "material": "PlugBlue",
+   "details": [
+    "thumb screw slot",
+    "bent steel shell edge",
+    "fifteen pins"
+   ]
+  },
+  {
+   "id": "ps2-plugs",
+   "shape": "Two mini-DIN plugs, green and violet, with sunken oval and end rings",
+   "size_mm": [
+    20,
+    59,
+    20
+   ],
+   "joins": "pushed into the two round sockets of the computer",
+   "photos": [
+    "ps2-plug-ms69-dell",
+    "ps2-plug-ms69"
+   ],
+   "material": "PlugGreen",
+   "details": [
+    "key notches",
+    "grime in the rings"
+   ],
+   "count": 2
+  },
+  {
+   "id": "device-cords",
+   "shape": "Round cords of 5 to 8 in loose loops: two black mains cords, cream video cable with a moulded core, two thin input cords",
+   "size_mm": [
+    8,
+    1500,
+    8
+   ],
+   "joins": "run from the desk to strip and wall, lie on the floor",
+   "photos": [
+    "crt-m780-08",
+    "crt-m780-12"
+   ],
+   "material": "DarkPlastic",
+   "details": [
+    "type line on the jacket",
+    "moulded core with necks",
+    "dust side below"
+   ],
+   "count": 5
+  },
+  {
+   "id": "wall-plate",
+   "shape": "Rounded wall plate with a bevelled rim and a rectangular insert that carries two outlets one above the other",
+   "size_mm": [
+    70,
+    6,
+    114
+   ],
+   "joins": "two screws in the wall box, only at the guard desk",
+   "photos": [
+    "ward-socket0"
+   ],
+   "material": "White",
+   "details": [
+    "paint line round the rim",
+    "slotted screws"
+   ]
+  }
+ ],
+ "fasteners": [
+  {
+   "id": "base-screws",
+   "type": "thread forming screw for plastic",
+   "head": "pan",
+   "drive": "phillips",
+   "finish": "zinc",
+   "size_mm": [
+    6,
+    6,
+    2.3
+   ],
+   "count": 4,
+   "where": "corner wells of the base",
+   "photos": [
+    "strip-pr610-side"
+   ]
+  },
+  {
+   "id": "video-screws",
+   "type": "no. 4-40 thumbscrew",
+   "head": "ribbed round",
+   "drive": "slotted",
+   "finish": "blue plastic on steel",
+   "size_mm": [
+    7,
+    7,
+    14
+   ],
+   "count": 2,
+   "where": "both sides of the video plug",
+   "photos": [
+    "crt-m780-12"
+   ]
+  },
+  {
+   "id": "plate-screws",
+   "type": "no. 6-32 plate screw",
+   "head": "oval",
+   "drive": "slotted",
+   "finish": "white paint",
+   "size_mm": [
+    7,
+    7,
+    1.7
+   ],
+   "count": 2,
+   "where": "insert of the wall plate",
+   "photos": [
+    "ward-socket0"
+   ]
+  }
+ ],
+ "moving": [
+  {
+   "part": "rocker-switch",
+   "travel": "tips 12 degrees round its middle; the angle is our choice",
+   "gap_mm": "0.5"
+  }
+ ],
+ "glow": [
+  {
+   "part": "rocker-switch",
+   "color": "orange red from inside, 1.0 .25 .08",
+   "where": "rocker and small lamp beside it"
+  }
+ ],
+ "sockets": [
+  {
+   "part": "outlets",
+   "standard": "NEMA 5-15R",
+   "depth_mm": 19
+  },
+  {
+   "part": "wall-plate",
+   "standard": "NEMA 5-15R duplex",
+   "depth_mm": 19
+  }
+ ],
+ "marks": [
+  {
+   "id": "switch-words",
+   "text": "OFF, ON/RESET, Protection Working",
+   "source": "strip-pr610n",
+   "size_mm": [
+    24,
+    8
+   ],
+   "place": "beside the rocker",
+   "sits": "printed flat in grey",
+   "only_here": false
+  },
+  {
+   "id": "strip-name",
+   "text": "ULTOR",
+   "source": "place of the maker word on strip-pr610n, art from Models/Office/Brand",
+   "size_mm": [
+    26,
+    6
+   ],
+   "place": "raised switch end",
+   "sits": "printed flat",
+   "only_here": false
+  },
+  {
+   "id": "jacket-line",
+   "text": "SVT 60C 18AWG (0.824mm2) 300V VW-1",
+   "source": "crt-m780-08 and plug-us-c13",
+   "size_mm": [
+    90,
+    2
+   ],
+   "place": "along the cords, repeated",
+   "sits": "printed flat, partly rubbed",
+   "only_here": false
+  }
+ ],
+ "materials": [
+  {
+   "scan": [
+    "Plastic013A",
+    "Fingerprints002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    226,
+    225,
+    219
+   ],
+   "roughness": [
+    0.38,
+    0.58
+   ],
+   "wear": [
+    {
+     "what": "smudges",
+     "where": "around the lid grip and buttons",
+     "how": "faint matte finger marks"
+    },
+    {
+     "what": "scuffs",
+     "where": "front corners and rear edge",
+     "how": "small grey rubs"
+    },
+    {
+     "what": "dust",
+     "where": "flat top and seams",
+     "how": "thin grey film, wiped in the middle"
+    }
+   ],
+   "name": "White",
+   "uv": "flat islands along the main direction at 4 px per mm, 8 px per mm for print"
+  },
+  {
+   "scan": [
+    "Plastic012A",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    52,
+    52,
+    54
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "polish",
+     "where": "where fingers or plugs touch",
+     "how": "smoother and slightly darker spots"
+    },
+    {
+     "what": "dust",
+     "where": "corners and slots",
+     "how": "grey specks and lint"
+    },
+    {
+     "what": "scratches",
+     "where": "outer edges",
+     "how": "short pale lines"
+    }
+   ],
+   "name": "DarkPlastic",
+   "uv": "flat islands along the main direction at 4 px per mm, 8 px per mm for print"
+  },
+  {
+   "scan": [
+    "Plastic012A",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    48,
+    80,
+    150
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "polish",
+     "where": "where fingers or plugs touch",
+     "how": "smoother and slightly darker spots"
+    },
+    {
+     "what": "dust",
+     "where": "corners and slots",
+     "how": "grey specks and lint"
+    },
+    {
+     "what": "scratches",
+     "where": "outer edges",
+     "how": "short pale lines"
+    }
+   ],
+   "name": "PlugBlue",
+   "uv": "flat islands along the main direction at 4 px per mm, 8 px per mm for print"
+  },
+  {
+   "scan": [
+    "Plastic012A",
+    "Scratches002"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    70,
+    140,
+    104
+   ],
+   "roughness": [
+    0.38,
+    0.66
+   ],
+   "wear": [
+    {
+     "what": "polish",
+     "where": "where fingers or plugs touch",
+     "how": "smoother and slightly darker spots"
+    },
+    {
+     "what": "dust",
+     "where": "corners and slots",
+     "how": "grey specks and lint"
+    },
+    {
+     "what": "scratches",
+     "where": "outer edges",
+     "how": "short pale lines"
+    }
+   ],
+   "name": "PlugGreen",
+   "uv": "flat islands along the main direction at 4 px per mm, 8 px per mm for print"
+  },
+  {
+   "scan": [
+    "Plastic012A",
+    "Scratches002"
+   ],
+   "finish": "clear",
+   "rgb": [
+    214,
+    60,
+    30
+   ],
+   "roughness": [
+    0.12,
+    0.35
+   ],
+   "wear": [
+    {
+     "what": "polish",
+     "where": "where fingers or plugs touch",
+     "how": "smoother and slightly darker spots"
+    },
+    {
+     "what": "dust",
+     "where": "corners and slots",
+     "how": "grey specks and lint"
+    },
+    {
+     "what": "scratches",
+     "where": "outer edges",
+     "how": "short pale lines"
+    }
+   ],
+   "name": "RockerRed",
+   "uv": "flat islands along the main direction at 4 px per mm, 8 px per mm for print"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "White",
+   "DarkPlastic"
+  ],
+  "labels and print": [
+   "strip-base",
+   "rocker-switch"
+  ],
+  "seams and panel gaps": [
+   "strip-top",
+   "strip-base"
+  ],
+  "vents and grilles": {
+   "absent": "closed strip, only outlet slots"
+  },
+  "hinges and latches": [
+   "rocker-switch"
+  ],
+  "feet and casters": {
+   "absent": "lies flat on its base"
+  },
+  "cables and strain relief": [
+   "strip-cord",
+   "device-cords",
+   "wall-plugs"
+  ],
+  "welds": {
+   "absent": "moulded parts and screws"
+  },
+  "screens and lights": [
+   "rocker-switch"
+  ],
+  "back": [
+   "strip-cord"
+  ],
+  "underside": [
+   "strip-base"
+  ]
+ },
+ "budget_why": "Six open outlets, eight plugs with blades and strain relief and seven round cords in long bends need many short pieces; the finished set uses 19,754 triangles.",
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 20000,
+   "keeps": "open outlets, plugs with blades, round cords with eight sides"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 7700,
+   "keeps": "outlets as sunken boxes, cords with six sides"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 2500,
+   "keeps": "slots as picture, cords with four sides and fewer bends"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 900,
+   "keeps": "strip as box, cords as three sided lines"
+  }
+ ],
+ "limits": [
+  {
+   "feature": "outlets",
+   "original": "A faint picture on the strip",
+   "real": "Three openings each, with depth and contacts",
+   "photos": [
+    "strip-pr610n",
+    "ward-socket0"
+   ],
+   "build": "Open slots 19 deep with brass contacts and dark walls"
+  },
+  {
+   "feature": "plugs",
+   "original": "Large eight sided brown lumps",
+   "real": "Slim moulded plugs with blades, grips and strain relief",
+   "photos": [
+    "ward-cord0",
+    "plug-us-c13"
+   ],
+   "build": "Three slim plugs seated in the outlets with a visible strain relief"
+  },
+  {
+   "feature": "cords",
+   "original": "Six sided lines with hard corners",
+   "real": "Round heavy cords in soft bends",
+   "photos": [
+    "crt-m780-08"
+   ],
+   "build": "Round cords with bend radius above 20 and a flat resting side"
+  },
+  {
+   "feature": "switch",
+   "original": "A bright picture spot",
+   "real": "Clear red rocker in a stepped frame, lit from inside",
+   "photos": [
+    "strip-pr610n"
+   ],
+   "build": "Own rocker body in a frame with a 0.5 gap and glow"
+  }
+ ],
+ "earlier": {
+  "none": "the first remake is the present model Leads R1, no earlier version of this object existed"
+ },
+ "shared": {
+  "places": [
+   "office floors",
+   "shops",
+   "hospital",
+   "89 pieces"
+  ]
+ },
+ "steps": [
+  "Set the strip to the published 298 by 57 by 38 and move outlets and scoop with it",
+  "Find a photo of the underside with its keyholes and label, by the model number PR610",
+  "Save own photos of outlet, rocker, collar, plug and C13 end",
+  "Compare each part of the present set with its photo",
+  "Keep the cord routes, shorten them only where the shorter strip leaves a gap",
+  "Check that every plug face touches its socket and no cord cuts another",
+  "Paint changed parts by themselves, make four levels and run the part comparison"
+ ],
+ "proof": [
+  "Strip from above beside strip-pr610n",
+  "Strip from the side beside strip-pr610-side",
+  "Plug and C13 end beside plug-us-c13",
+  "Lit switch in a dark room",
+  "Cords at the desk with all plugs seated"
+ ],
+ "reuse": [
+  "plugs, C13 ends and cords serve computer, computer-monitor, printer, stereo, small-tv and ward lamps",
+  "mini-DIN and VGA plugs shared with keyboard, mouse and computer",
+  "wall plate and outlets are the shared duplex receptacle family",
+  "rocker switch can become other lit rockers: new frame and color"
+ ],
+ "decisions": [
+  {
+   "question": "Published length 298 or the present 435?",
+   "chosen": "Published 298 by 57 by 38 at the next rebuild",
+   "why": "The maker gives the size, and the cords around it define the outline in the game"
+  },
+  {
+   "question": "Brown block plugs or slim plugs?",
+   "chosen": "Slim plugs stay",
+   "why": "The user chose them; brown blocks were a low polygon stand in"
+  }
+ ],
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "Legrand Wiremold PR610N product page",
+    "source": "https://www.legrand.us/wiring-devices/outlets-and-receptacles/power-strips/plug-in-outlet-center-unit-120v-15a-6-o-l-lighted-switch-6-cord-value-grade-surge/p/pr610n",
+    "page": "specification lines",
+    "shows": "outer size, cord length, keyhole mounting"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Wiremold catalogue ED603R2, 2003",
+    "source": "https://www.farnell.com/datasheets/1971920.pdf",
+    "page": "surge unit table",
+    "shows": "model PR610: cord 6 foot, 11 3/4 x 2 1/4 x 1 1/2 in, lighted switch"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Volex NEMA 5-15P straight and angled plug",
+    "source": "https://www.volex.com/media/gl5eqba5/volex-nema-5-15p-straight-and-angled-plug.pdf",
+    "page": "page 1",
+    "shows": "plug body and blades"
+   }
+  ],
+  "parts": [
+   {
+    "part": "strip-top",
+    "real_name": "Plug-in outlet center unit",
+    "number": "PR610N (PR610 in the 2003 catalogue)",
+    "sizes": [
+     {
+      "span": "length",
+      "mm": 298,
+      "source": "https://www.legrand.us/wiring-devices/outlets-and-receptacles/power-strips/plug-in-outlet-center-unit-120v-15a-6-o-l-lighted-switch-6-cord-value-grade-surge/p/pr610n",
+      "says": "11 3/4\" x 2 1/4\" x 1 1/2 (298mm x 57mm x 38mm)"
+     },
+     {
+      "span": "width",
+      "mm": 57,
+      "source": "https://www.legrand.us/wiring-devices/outlets-and-receptacles/power-strips/plug-in-outlet-center-unit-120v-15a-6-o-l-lighted-switch-6-cord-value-grade-surge/p/pr610n",
+      "says": "57mm"
+     },
+     {
+      "span": "height",
+      "mm": 38,
+      "source": "https://www.legrand.us/wiring-devices/outlets-and-receptacles/power-strips/plug-in-outlet-center-unit-120v-15a-6-o-l-lighted-switch-6-cord-value-grade-surge/p/pr610n",
+      "says": "38mm, with the base"
+     }
+    ]
+   },
+   {
+    "part": "strip-cord",
+    "real_name": "6 foot cord",
+    "number": "none: part of the PR610N, named on the maker page",
+    "sizes": [
+     {
+      "span": "length",
+      "mm": 1829,
+      "source": "https://www.legrand.us/wiring-devices/outlets-and-receptacles/power-strips/plug-in-outlet-center-unit-120v-15a-6-o-l-lighted-switch-6-cord-value-grade-surge/p/pr610n",
+      "says": "6' cord"
+     }
+    ]
+   }
+  ],
+  "still_needed": [
+   "photo of the underside with keyholes",
+   "own photos of rocker, collar and outlet",
+   "drawing of the NEMA 5-15R opening for exact slot sizes"
+  ]
+ },
+ "slug": "power-strip",
+ "cushions": [],
+ "open": [],
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "strip-cord",
+     "wall-plugs",
+     "device-cords"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "dvd-player",
+     "coffee-maker",
+     "floor-fan",
+     "floor-fan-with-cord",
+     "fridge",
+     "microwave",
+     "water-cooler",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "bench-scale",
+     "hotplate",
+     "x-ray-illuminator"
+    ]
+   },
+   {
+    "kit": "pc-connectors",
+    "name": "Computer plugs and sockets",
+    "parts": [
+     "c13-plugs",
+     "video-plug",
+     "ps2-plugs"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "computer",
+     "computer-monitor",
+     "printer",
+     "mouse",
+     "keyboard"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
+ "photo_sources": {
+  "ward-cord1": {
+   "object": "NEMA 5-15 power cord plug",
+   "source": "https://compucableplususa.com/products/compucableplususa-com-nema-5-15p-to-5-15r-extension-power-cord-heavy-duty-14-awg-3-conductor-sjt-15a-125v-ul-listed-black-1-foot",
+   "license": "unstated, reference use only"
+  },
+  "crt-m780-08": {
+   "object": "Dell M780 17 inch CRT monitor, 1999",
+   "source": "https://woo.gordogato.com/wp-content/uploads/2026/06/monitor_CRT_Dell_M780_1999_08.jpg",
+   "license": "unstated, reference use only"
+  },
+  "strip-pr610-side": {
+   "object": "Wiremold PR610 6-outlet surge strip, older body",
+   "source": "https://www.farnell.com/datasheets/1971920.pdf",
+   "license": "unstated, reference use only"
+  },
+  "strip-pr610n": {
+   "object": "Wiremold PR610N 6-outlet surge strip",
+   "source": "https://www.legrand.us/wiring-devices/outlets-and-receptacles/power-strips/plug-in-outlet-center-unit-120v-15a-6-o-l-lighted-switch-6-cord-value-grade-surge/p/pr610n",
+   "license": "unstated, reference use only"
+  },
+  "ward-socket0": {
+   "object": "Decora duplex receptacle",
+   "source": "https://store.leviton.com/products/15a-decora-duplex-receptacle-with-matching-wallplate-5675",
+   "license": "unstated, reference use only"
+  },
+  "ps2-plug-ms69": {
+   "object": "Green PS/2 plug of Logitech M-S69",
+   "source": "https://woo.gordogato.com/product/gateway-logitech-ps2-ps-2-2-button-black-ball-type-roller-scroll-mouse-m-s69/",
+   "license": "unstated, reference use only"
+  },
+  "ps2-plug-ms69-dell": {
+   "object": "Green PS/2 plug of Dell M-S69",
+   "source": "https://woo.gordogato.com/product/dell-logitech-ps2-ps-2-2-button-black-ball-type-roller-scroll-mouse-m-s69-6u220/",
+   "license": "unstated, reference use only"
+  },
+  "ward-cord0": {
+   "object": "NEMA 5-15 power cord plug",
+   "source": "https://a-linecable.en.made-in-china.com/product/DCPJdenOAchr/China-UL-Approved-Us-3-Prong-Plug-AC-Power-Cord.html",
+   "license": "unstated, reference use only"
+  },
+  "crt-m780-17": {
+   "object": "Dell M780 17 inch CRT monitor, 1999",
+   "source": "https://woo.gordogato.com/wp-content/uploads/2026/06/monitor_CRT_Dell_M780_1999_17.jpg",
+   "license": "unstated, reference use only"
+  },
+  "crt-m780-12": {
+   "object": "Dell M780 17 inch CRT monitor, 1999",
+   "source": "https://woo.gordogato.com/wp-content/uploads/2026/06/monitor_CRT_Dell_M780_1999_12.jpg",
+   "license": "unstated, reference use only"
+  },
+  "plug-us-c13": {
+   "object": "US power cord, NEMA 5-15 plug and IEC C13 connector",
+   "source": "https://commons.wikimedia.org/wiki/File:U.S._power_cord_IEC_320.agr.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "plug-c13-side": {
+   "object": "IEC C13 connector side view",
+   "source": "https://commons.wikimedia.org/wiki/Category:IEC_60320_C13",
+   "license": "CC0"
+  }
+ }
+}

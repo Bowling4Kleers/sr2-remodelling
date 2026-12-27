@@ -325,7 +325,8 @@
    "photos": [
     "g9-cooler-steel",
     "g9-cooler-vinyl"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -348,7 +349,8 @@
     14
    ],
    "place": "center of every push bar",
-   "sits": "raised .6, same color"
+   "sits": "raised .6, same color",
+   "only_here": false
   },
   {
    "id": "plate",
@@ -359,7 +361,8 @@
     20
    ],
    "place": "lower right corner of the sloped panel",
-   "sits": "flat silver label .4 thick with black letters"
+   "sits": "flat silver label .4 thick with black letters",
+   "only_here": false
   }
  ],
  "materials": [
@@ -599,19 +602,23 @@
  "lods": [
   {
    "triangles": 6200,
-   "keeps": "pressed louvers, sunk basin, push bar frames, bubbler leaf"
+   "keeps": "pressed louvers, sunk basin, push bar frames, bubbler leaf",
+   "level": "LOD0"
   },
   {
    "triangles": 2100,
-   "keeps": "louvers in the normal map, basin 80 triangles"
+   "keeps": "louvers in the normal map, basin 80 triangles",
+   "level": "LOD1"
   },
   {
    "triangles": 620,
-   "keeps": "push bars in the normal map, bubbler 24 triangles"
+   "keeps": "push bars in the normal map, bubbler 24 triangles",
+   "level": "LOD2"
   },
   {
    "triangles": 120,
-   "keeps": "cabinet box with slope, flat top, bubbler as two boxes"
+   "keeps": "cabinet box with slope, flat top, bubbler as two boxes",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -652,6 +659,101 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "basin-top",
+   "drain",
+   "bubbler",
+   "apron",
+   "push-bars",
+   "lower-panel",
+   "side-panels",
+   "wall-frame"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "basin",
+   "original": "A sunk picture",
+   "real": "Stamped basin with drain and splash ridge",
+   "photos": [
+    "g9-cooler-2007"
+   ],
+   "build": "Smooth stamped basin, strainer, bubbler"
+  },
+  {
+   "feature": "bars",
+   "original": "Grey plates",
+   "real": "Push bars in dark frames with travel",
+   "photos": [
+    "g9-cooler-steel"
+   ],
+   "build": "Bars with 3 gap, sloped ends, dark frame"
+  },
+  {
+   "feature": "louvers",
+   "original": "Dark lines",
+   "real": "Pressed louvers, as in the photo",
+   "photos": [
+    "g9-cooler-drawing"
+   ],
+   "build": "Two rows of pressed openings"
+  }
+ ],
+ "shared": {
+  "places": [
+   "visitor hall",
+   "schools",
+   "hospital"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Halsey Taylor 97218C, kit 92776C",
+    "source": "https://www.kullysupply.com/pdf/dfd/halsey-taylor/spec/92776C.pdf",
+    "page": "page 1",
+    "shows": "exploded valve and push bar bracket, bubbler, strainer by number"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Halsey Taylor HAC8 sheet",
+    "source": "https://www.drinkingfountaindoctor.com/pdf/dfd/HAC8FS-Q-CHILD.pdf",
+    "page": "page 1-2",
+    "shows": "front and side view, wall frame, sizes"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US4520960",
+    "source": "https://patents.google.com/patent/US4520960A/en",
+    "page": "page 1",
+    "shows": "cooler with push bars, bracket and cabinet"
+   }
+  ],
+  "parts": [
+   {
+    "part": "bubbler",
+    "real_name": "bubbler",
+    "number": "51544C"
+   },
+   {
+    "part": "push-bars",
+    "real_name": "bracket, valve and push bar",
+    "number": "51576C"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g9-cooler-vinyl": {
    "object": "drinking fountain",

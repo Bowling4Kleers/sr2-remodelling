@@ -335,6 +335,9 @@
     "thin collar wall with bright rim",
     "slits in the collar",
     "dust inside unused ones"
+   ],
+   "shared_part": [
+    "tv-rear"
    ]
   },
   {
@@ -376,6 +379,9 @@
     "plug grips with ribs",
     "leads part unevenly",
     "gentle sag behind the shelf"
+   ],
+   "shared_part": [
+    "tv-rear"
    ]
   },
   {
@@ -398,6 +404,9 @@
     "centre groove along the cord",
     "white line",
     "two pin polarized plug"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   },
   {
@@ -439,6 +448,9 @@
     "tapered rim",
     "rubbed standing face",
     "lint at the edge"
+   ],
+   "shared_part": [
+    "rubber-foot"
    ]
   }
  ],
@@ -459,7 +471,10 @@
    "photos": [
     "g1-dvp-rear",
     "g1-dvp-quarter"
-   ]
+   ],
+   "standard": "pan-m3",
+   "known": "photo",
+   "check": "Published head for M3 is 6.0 mm across; this plan says 7.4. Look at the photo: a washer or wider head belongs to it, or the published size is right."
   },
   {
    "id": "jack-screws",
@@ -477,7 +492,10 @@
    "photos": [
     "g1-dvp-jacks",
     "g1-dvp-rear"
-   ]
+   ],
+   "standard": "pan-m3",
+   "known": "photo",
+   "check": "Published head for M3 is 6.0 mm across; this plan says 7.4. Look at the photo: a washer or wider head belongs to it, or the published size is right."
   }
  ],
  "moving": [
@@ -1011,20 +1029,24 @@
  },
  "lods": [
   {
-   "triangles": 14800,
-   "keeps": "jacks with cores and slits, plugs, key gaps, tray gap, screws with recesses, stamped pan"
+   "triangles": 12000,
+   "keeps": "jacks with cores and slits, plugs, key gaps, tray gap, screws with recesses, stamped pan",
+   "level": "LOD0"
   },
   {
    "triangles": 4700,
-   "keeps": "jacks 16 sided, pan field lower, keys with walls; outline within 1 percent"
+   "keeps": "jacks 16 sided, pan field lower, keys with walls; outline within 1 percent",
+   "level": "LOD1"
   },
   {
    "triangles": 980,
-   "keeps": "sunk centre field, door line, block jacks, cords 5 sided; outline within 2 percent"
+   "keeps": "sunk centre field, door line, block jacks, cords 5 sided; outline within 2 percent",
+   "level": "LOD2"
   },
   {
    "triangles": 200,
-   "keeps": "box with sloped front edge, print and jacks in the texture, cord as flat tube; outline within 4 percent"
+   "keeps": "box with sloped front edge, print and jacks in the texture, cord as flat tube; outline within 4 percent",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -1052,7 +1074,11 @@
   "phono jack and plug for the stereo and TV plans",
   "two pin power cord and plug shared with stereo and small TV",
   "eject, play, stop, skip and power symbols from the library",
-  "ULTOR wordmark"
+  "ULTOR wordmark",
+  "Shared part tv-rear (Small television parts): phono-jacks",
+  "Shared part tv-rear (Small television parts): av-cable",
+  "Shared part power-cord (Power cord and plug): power-cord",
+  "Shared part rubber-foot (Screw-on rubber foot): feet"
  ],
  "decisions": [
   {
@@ -1143,6 +1169,106 @@
    "the multiplayer copy of the prison"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "cover",
+   "front-moulding",
+   "window",
+   "power-key",
+   "small-key",
+   "rear-panel",
+   "phono-jacks",
+   "round-jack-and-switch",
+   "feet"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "service manual",
+    "title": "Samsung DVD-P230 service manual, cabinet assembly page",
+    "source": "https://manualshive.com/en/manual/samsung/dvd-p230/343656?page=4",
+    "page": "page 4",
+    "shows": "exploded cabinet and deck with AK numbers"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "the file first fetched under this name was the manual of another player (DVD-L200) and is not used",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "tv-rear",
+    "name": "Small television parts",
+    "parts": [
+     "phono-jacks",
+     "av-cable"
+    ],
+    "how": "same small parts, own cases",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "stereo"
+    ]
+   },
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "power-cord"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "coffee-maker",
+     "floor-fan",
+     "floor-fan-with-cord",
+     "fridge",
+     "microwave",
+     "water-cooler",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "bench-scale",
+     "hotplate",
+     "x-ray-illuminator",
+     "power-strip"
+    ]
+   },
+   {
+    "kit": "rubber-foot",
+    "name": "Screw-on rubber foot",
+    "parts": [
+     "feet"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "compact-scale",
+     "hotplate",
+     "coffee-maker",
+     "desk-phone",
+     "microwave",
+     "broken-tv",
+     "bench-scale",
+     "computer",
+     "printer"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g1-btv-plugged": {
    "object": "black tv",
@@ -1152,6 +1278,56 @@
   "g1-dvd-plug": {
    "object": "dvd player",
    "source": "https://www.ifixit.com/Teardown/Samsung+DVD-P231/106243",
+   "license": "unstated, reference use only"
+  },
+  "g1-dvp-under": {
+   "object": "dvd-player",
+   "source": "https://www.ifixit.com/Guide/Cleaning+Samsung+DVD-P230+Laser+Lens/4923",
+   "license": "unstated, reference use only"
+  },
+  "g1-dvp-faceplate": {
+   "object": "dvd-player",
+   "source": "https://www.ifixit.com/Guide/Cleaning+Samsung+DVD-P230+Laser+Lens/4923",
+   "license": "unstated, reference use only"
+  },
+  "g1-dvp-keys": {
+   "object": "dvd-player",
+   "source": "https://www.ifixit.com/Guide/Cleaning+Samsung+DVD-P230+Laser+Lens/4923",
+   "license": "unstated, reference use only"
+  },
+  "g1-dvp-tray": {
+   "object": "dvd-player",
+   "source": "https://www.ifixit.com/Guide/Cleaning+Samsung+DVD-P230+Laser+Lens/4923",
+   "license": "unstated, reference use only"
+  },
+  "g1-dvp-quarter": {
+   "object": "dvd-player",
+   "source": "https://www.ifixit.com/Guide/Cleaning+Samsung+DVD-P230+Laser+Lens/4923",
+   "license": "unstated, reference use only"
+  },
+  "g1-dvp-end": {
+   "object": "dvd-player",
+   "source": "https://www.ifixit.com/Guide/Cleaning+Samsung+DVD-P230+Laser+Lens/4923",
+   "license": "unstated, reference use only"
+  },
+  "g1-dvp-bushing": {
+   "object": "dvd-player",
+   "source": "https://www.ifixit.com/Guide/Cleaning+Samsung+DVD-P230+Laser+Lens/4923",
+   "license": "unstated, reference use only"
+  },
+  "g1-dvp-rear": {
+   "object": "dvd-player",
+   "source": "https://web.archive.org/web/20031210021416/http://www.samsungusa.com:80/SamsungUSA/PRODUCT/20030428/dvd-p230_1.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g1-dvp-jacks": {
+   "object": "dvd-player",
+   "source": "https://www.ifixit.com/Guide/Samsung+DVD-P230+LCD+Screen+Replacement/4921",
+   "license": "unstated, reference use only"
+  },
+  "g1-dvp-front": {
+   "object": "dvd-player",
+   "source": "https://web.archive.org/web/20031210021416/http://www.samsungusa.com:80/SamsungUSA/PRODUCT/20030428/dvd-p230_1.pdf",
    "license": "unstated, reference use only"
   }
  }

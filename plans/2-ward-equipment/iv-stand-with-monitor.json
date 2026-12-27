@@ -31,7 +31,7 @@
    "Pole is two-stage with height marks, the game pole is one piece"
   ],
   "keep": "Overall height and hook spread",
-  "picture": "iv-stand-with-monitor.jpg"
+  "picture": "Plans/2-ward-equipment/current/iv-stand-with-monitor.jpg"
  },
  "counterpart": {
   "variant": "BCI Capnocheck II hand-held capnograph and oximeter, model 8400 (1999), in its rubber boot 8412 on pole mount bracket 8409, on a plain 4-leg IV stand",
@@ -267,6 +267,9 @@
     "hood seam",
     "swivel plate",
     "flat worn spot"
+   ],
+   "shared_part": [
+    "caster-stem-3in"
    ]
   },
   {
@@ -306,6 +309,16 @@
     "weld line at the back",
     "clamp marks above and below the block",
     "cap with two cuts"
+   ],
+   "shared_part": [
+    "iv-pole-top"
+   ],
+   "made_from": [
+    {
+     "model": "2-ward-equipment/iv-stand",
+     "part": "lower-tube",
+     "change": "chrome, other length"
+    }
    ]
   },
   {
@@ -325,6 +338,16 @@
     "rubber tips 11 mm",
     "weld dots",
     "one hook bent open by 6 mm"
+   ],
+   "shared_part": [
+    "iv-pole-top"
+   ],
+   "made_from": [
+    {
+     "model": "2-ward-equipment/iv-stand",
+     "part": "hooks",
+     "change": "four in place of two"
+    }
    ]
   },
   {
@@ -343,6 +366,9 @@
    "details": [
     "wrench marks",
     "white bloom"
+   ],
+   "shared_part": [
+    "caster-stem-3in"
    ]
   },
   {
@@ -406,6 +432,9 @@
     "parting line round the middle",
     "bright thread with old grease",
     "swivel pad 14 mm"
+   ],
+   "shared_part": [
+    "iv-pole-top"
    ]
   },
   {
@@ -677,14 +706,23 @@
    "drive": "13 mm wrench",
    "finish": "zinc, dull",
    "size_mm": [
-    13,
-    13,
-    14
+    13.0,
+    13.0,
+    15.0
    ],
    "count": 4,
    "where": "bar ends",
    "photos": [
     "g2-iv-stand-stepped-base"
+   ],
+   "standard": "cap-nut-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_1587",
+   "says": "M 8: 1.25 | 12.5 | 15 | 8.5 | 2.5 | - | 13",
+   "measured": [
+    13,
+    13,
+    14
    ]
   },
   {
@@ -702,7 +740,11 @@
    "where": "below the crossing",
    "photos": [
     "g2-iv-stand-parts-drawing"
-   ]
+   ],
+   "standard": "hex-bolt-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 10: 1.5 | 17 | 6.56 | 6.22 | 6.69 | 6.11"
   },
   {
    "id": "sleeve-screw",
@@ -719,7 +761,8 @@
    "where": "foot sleeve",
    "photos": [
     "g2-iv-stand-old-clamp"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "plate-screw",
@@ -730,12 +773,21 @@
    "size_mm": [
     8.5,
     8.5,
-    5
+    4.91
    ],
    "count": 2,
    "where": "top of the plate into the block, left and right of the pole",
    "photos": [
     "g2-iv-monitor-bracket-other"
+   ],
+   "standard": "socket-cap-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_912",
+   "says": "M 5 din 912: 0.8 | 8.72 | 8.28 | 5 | 4.82 | 4 | 2.5",
+   "measured": [
+    8.5,
+    8.5,
+    5
    ]
   },
   {
@@ -753,7 +805,8 @@
    "where": "plate tab into the brass insert below the grille",
    "photos": [
     "g2-iv-monitor-back"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "case-screw",
@@ -762,15 +815,24 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    5.6,
-    5.6,
-    2.2
+    6.0,
+    6.0,
+    2.4
    ],
    "count": 2,
    "where": "low on the hump in 8 mm deep round holes",
    "photos": [
     "g2-iv-monitor-back",
     "g2-iv-monitor-battery-open"
+   ],
+   "standard": "pan-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3: 0.5 | 6 | 2.4 | 1 | 3.1 | 3",
+   "measured": [
+    5.6,
+    5.6,
+    2.2
    ]
   }
  ],
@@ -1432,12 +1494,12 @@
  "lods": [
   {
    "level": "LOD0",
-   "triangles": 22000,
+   "triangles": 12000,
    "keeps": "all parts, grille holes, thread, keys"
   },
   {
    "level": "LOD1",
-   "triangles": 8000,
+   "triangles": 5000,
    "keeps": "grille and thread as texture, cable 6 sided"
   },
   {
@@ -1478,7 +1540,14 @@
  "reuse": [
   "hook top form of iv-stand (separate mesh, other hook directions)",
   "library socket outline de9",
-  "acorn nut M8"
+  "acorn nut M8",
+  "Shared part caster-stem-3in (Swivel caster, stem mount): casters",
+  "Shared part iv-pole-top (Drip stand pole and hook head): pole",
+  "Can be made from iv-stand lower-tube: pole (chrome, other length)",
+  "Shared part iv-pole-top (Drip stand pole and hook head): hooks",
+  "Can be made from iv-stand hooks: hooks (four in place of two)",
+  "Shared part caster-stem-3in (Swivel caster, stem mount): caster-nuts",
+  "Shared part iv-pole-top (Drip stand pole and hook head): clamp-knob"
  ],
  "decisions": [
   {
@@ -1588,6 +1657,126 @@
    "multiplayer copy of the prison"
   ]
  },
+ "needs": {
+  "larger photo of the part": [
+   "leg-bars",
+   "probe-cable"
+  ],
+  "photo of the part alone": [
+   "foot-sleeve",
+   "caster-nuts",
+   "clamp-block",
+   "clamp-plate",
+   "clamp-knob",
+   "front-plate",
+   "screen-frame",
+   "keys",
+   "grille",
+   "power-jack",
+   "sampling-tube"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US4892279",
+    "source": "https://patents.google.com/patent/US4892279",
+    "page": "page 1",
+    "shows": "stand base, legs, casters, mast, knob"
+   },
+   {
+    "kind": "service manual",
+    "title": "BCI Capnocheck II brochure",
+    "source": "https://cdn.shopify.com/s/files/1/0505/8432/2207/files/BCI-Capnocheck-II-Brochure-2.pdf",
+    "page": "page 1",
+    "shows": "front, keys, ports, sizes"
+   }
+  ],
+  "parts": [
+   {
+    "part": "casters",
+    "real_name": "wheel caster",
+    "number": "ref 29"
+   },
+   {
+    "part": "leg-bars",
+    "real_name": "leg support",
+    "number": "ref 27"
+   },
+   {
+    "part": "pole",
+    "real_name": "mast section",
+    "number": "ref 15"
+   },
+   {
+    "part": "hooks",
+    "real_name": "hanger rod",
+    "number": "ref 30"
+   },
+   {
+    "part": "clamp-knob",
+    "real_name": "control knob",
+    "number": "ref 32"
+   },
+   {
+    "part": "case",
+    "real_name": "Capnocheck II, model 8400",
+    "number": "8400"
+   },
+   {
+    "part": "boot",
+    "real_name": "rubber boot",
+    "number": "8412"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "caster-stem-3in",
+    "name": "Swivel caster, stem mount",
+    "parts": [
+     "casters",
+     "caster-nuts"
+    ],
+    "how": "one build, wheel size changes",
+    "also_in": [
+     "privacy-screen",
+     "office-chair"
+    ]
+   },
+   {
+    "kit": "iv-pole-top",
+    "name": "Drip stand pole and hook head",
+    "parts": [
+     "pole",
+     "hooks",
+     "clamp-knob"
+    ],
+    "how": "one build",
+    "also_in": [
+     "iv-stand"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "pole",
+    "made_from": "iv-stand lower-tube",
+    "change": "chrome, other length"
+   },
+   {
+    "part": "hooks",
+    "made_from": "iv-stand hooks",
+    "change": "four in place of two"
+   }
+  ]
+ },
  "photo_sources": {
   "g2-iv-stand-blue": {
    "object": "iv stand",
@@ -1617,6 +1806,106 @@
   "g2-iv-stand-old-clamp": {
    "object": "iv stand",
    "source": "https://bid.mcsherryauction.com/Vintage-Medical-IV-Stand_i54192965",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-sensor-plug": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://ultimatebiomedical.com/product/spo2-sensor-adult-finger-clip-smiths-medical-bci-3044/",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-in-use": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://www.usedvetequipment.com/sold-equipment/s146-smiths-medical-bci-capnocheck-ii-8400-capnograph-etco2-pulse-oximiter-spo2-700",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-bracket-other": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://www.respiratorycarestore.com/smiths-medical-asd-8409-pole-mount-bracket-3303-3402-8200-8400-8401/",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-top-worn": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://instock901.com/smiths-medical-capnocheck-ii-8400-capnograph",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-battery-door": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://www.usedvetequipment.com/sold-equipment/s146-smiths-medical-bci-capnocheck-ii-8400-capnograph-etco2-pulse-oximiter-spo2-700",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-bracket": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://www.tri-anim.com/ths/medication-delivery/nebulizer-accessories/bracket-pole-mount-aerogen/p/203-R100P64",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-front-lit": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://www.envihs.com/products/smiths-medical-bci-capnocheck-ii-hand-held-capnograph-w-oximetry-new",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-side-window": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://www.envihs.com/products/smiths-medical-bci-capnocheck-ii-hand-held-capnograph-w-oximetry-new",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-battery-open": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://www.envihs.com/products/smiths-medical-bci-capnocheck-ii-hand-held-capnograph-w-oximetry-new",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-side-label": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://www.envihs.com/products/smiths-medical-bci-capnocheck-ii-hand-held-capnograph-new",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-front-used": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://instock901.com/smiths-medical-capnocheck-ii-8400-capnograph",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-back-worn": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://instock901.com/smiths-medical-capnocheck-ii-8400-capnograph-as-isno-batterybattery-cover",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-front-cables": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://www.usedvetequipment.com/sold-equipment/s146-smiths-medical-bci-capnocheck-ii-8400-capnograph-etco2-pulse-oximiter-spo2-700",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-front-straight": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://avantehs.com/p/bci-capnocheck-ii-hand-held-capnography-monitor/395",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-top-labels": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://www.envihs.com/products/smiths-medical-bci-capnocheck-ii-hand-held-capnograph-w-oximetry-new",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-brochure": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://cdn.shopify.com/s/files/1/0505/8432/2207/files/BCI-Capnocheck-II-Brochure-2.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-side-worn": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://instock901.com/smiths-medical-capnocheck-ii-8400-capnograph",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-chamber": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://instock901.com/smiths-medical-capnocheck-ii-8400-capnograph-as-isno-batterybattery-cover",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-inverse-lcd": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://www.medwrench.com/equipment/10245/nellcor-npb-75",
+   "license": "unstated, reference use only"
+  },
+  "g2-iv-monitor-back": {
+   "object": "iv-stand-with-monitor",
+   "source": "https://www.envihs.com/products/smiths-medical-bci-capnocheck-ii-hand-held-capnograph-w-oximetry-new",
    "license": "unstated, reference use only"
   }
  }

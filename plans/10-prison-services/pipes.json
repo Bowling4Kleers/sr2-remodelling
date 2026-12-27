@@ -160,6 +160,9 @@
     "roll lines",
     "weld seam",
     "16 sides near, texture strip turned at random"
+   ],
+   "shared_part": [
+    "steel-pipe"
    ]
   },
   {
@@ -182,6 +185,9 @@
     "thread turns showing 12 on one side",
     "rust ring",
     "dope or tape edge"
+   ],
+   "shared_part": [
+    "steel-pipe"
    ]
   },
   {
@@ -203,6 +209,9 @@
     "slight flattening outside",
     "heat tint",
     "weld rings on the large size"
+   ],
+   "shared_part": [
+    "steel-pipe"
    ]
   },
   {
@@ -224,6 +233,9 @@
     "casting line",
     "thick fillet 16",
     "size bumps without letters"
+   ],
+   "shared_part": [
+    "steel-pipe"
    ]
   },
   {
@@ -245,6 +257,9 @@
     "weld bead",
     "gasket squeezed out",
     "one shiny new bolt"
+   ],
+   "shared_part": [
+    "steel-pipe"
    ]
   },
   {
@@ -285,6 +300,9 @@
     "ear bolts",
     "bent plate",
     "rust run below"
+   ],
+   "shared_part": [
+    "threaded-rod-hanger"
    ]
   },
   {
@@ -317,8 +335,8 @@
    "drive": "hex",
    "finish": "rusty, some zinc",
    "size_mm": [
-    29,
-    33,
+    28.57,
+    28.57,
     90
    ],
    "count": 8,
@@ -326,6 +344,15 @@
    "photos": [
     "g10-pp-bolts",
     "g10-pp-flange"
+   ],
+   "standard": "hex-bolt-3-4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/4: 10 | 16 | - | 0.5 | 0.729 | 1.75 | 2 | 1.240 | 1.125",
+   "measured": [
+    29,
+    33,
+    90
    ]
   },
   {
@@ -335,14 +362,23 @@
    "drive": "hex",
    "finish": "rusty",
    "size_mm": [
-    14,
-    16,
+    14.3,
+    14.3,
     40
    ],
    "count": 2,
    "where": "ears of each wall clamp",
    "photos": [
     "g10-pp-painted"
+   ],
+   "standard": "hex-bolt-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/8: 16 | 24 | - | 0.25 | 0.360 | 1 | 1.25 | 0.620 | 0.563",
+   "measured": [
+    14,
+    16,
+    40
    ]
   }
  ],
@@ -508,19 +544,23 @@
  "lods": [
   {
    "triangles": 640,
-   "keeps": "medium straight of 3 m with one coupling: 16 sides, bead rings; bend 700, tee 1500, flange 2600"
+   "keeps": "medium straight of 3 m with one coupling: 16 sides, bead rings; bend 700, tee 1500, flange 2600",
+   "level": "LOD0"
   },
   {
    "triangles": 260,
-   "keeps": "12 sides, coupling as two steps"
+   "keeps": "12 sides, coupling as two steps",
+   "level": "LOD1"
   },
   {
    "triangles": 90,
-   "keeps": "8 sides, coupling as one step"
+   "keeps": "8 sides, coupling as one step",
+   "level": "LOD2"
   },
   {
    "triangles": 24,
-   "keeps": "5 sides, no coupling"
+   "keeps": "5 sides, no coupling",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -544,7 +584,18 @@
  ],
  "reuse": [
   "valve-wheel sits on the tees at 594 and 1148",
-  "pipe-hangers carry the ceiling runs"
+  "pipe-hangers carry the ceiling runs",
+  "Shared part steel-pipe (Steel pipe, flange, elbow, tee, coupling): P1-straight",
+  "Can become barrier-pole pipe: P1-straight",
+  "Can become fire-hose-box supply-pipe: P1-straight",
+  "Shared part steel-pipe (Steel pipe, flange, elbow, tee, coupling): P2-coupling",
+  "Shared part steel-pipe (Steel pipe, flange, elbow, tee, coupling): P3-bend",
+  "Can become main-power-door pipe-bends: P3-bend",
+  "Shared part steel-pipe (Steel pipe, flange, elbow, tee, coupling): P4-tee",
+  "Shared part steel-pipe (Steel pipe, flange, elbow, tee, coupling): P5-flange-joint",
+  "Can become boiler-water-tank end-flange: P5-flange-joint",
+  "Can become main-power-door flanges: P5-flange-joint",
+  "Shared part threaded-rod-hanger (Threaded rod, ceiling flange, pipe clamp): P7-pipe-clamp"
  ],
  "decisions": [
   {
@@ -569,6 +620,143 @@
  "sockets": [],
  "marks": [],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "P2-coupling",
+   "P3-bend",
+   "P4-tee",
+   "P7-pipe-clamp"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "joints",
+   "original": "A short wider ring",
+   "real": "Banded fittings with bead and visible thread",
+   "photos": [
+    "g10-pp-socket"
+   ],
+   "build": "Fittings with bead, flats and two turns of thread showing"
+  },
+  {
+   "feature": "bends",
+   "original": "Eight sides with hard steps",
+   "real": "Smooth cast or bent elbow",
+   "photos": [
+    "g10-pp-elbow"
+   ],
+   "build": "Round bend with even steps, no kinks"
+  },
+  {
+   "feature": "large pipe",
+   "original": "A black tube",
+   "real": "Flange pairs with bolts and gasket",
+   "photos": [
+    "g10-pp-flange"
+   ],
+   "build": "Flange pairs with eight bolts, nuts and gasket line"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison cell block",
+   "tunnels",
+   "plant rooms",
+   "roofs"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "standard",
+    "title": "Texas Flange table, ASME B16.5 class 150",
+    "source": "https://www.texasflange.com/products/flange-dims-weights/ansi-b16-5-forged-flanges/class-150/",
+    "page": "page 1",
+    "shows": "flange, bolt circle, holes and thickness for all pipe sizes"
+   }
+  ],
+  "parts": [
+   {
+    "part": "P5-flange-joint",
+    "real_name": "class 150 flange pair",
+    "number": "none: standard flange ASME B16.5",
+    "sizes": [
+     {
+      "on": "P5-flange-joint",
+      "span": "round",
+      "mm": 254.0,
+      "source": "https://www.texasflange.com/products/flange-dims-weights/ansi-b16-5-forged-flanges/class-150/",
+      "says": "5 in pipe: 10.00 in outside"
+     },
+     {
+      "on": "P5-flange-joint",
+      "span": "bolt circle",
+      "mm": 215.9,
+      "source": "https://www.texasflange.com/products/flange-dims-weights/ansi-b16-5-forged-flanges/class-150/",
+      "says": "5 in pipe: 8.50 in, 8 holes of 0.88 in"
+     }
+    ]
+   },
+   {
+    "part": "P1-straight",
+    "sizes": [
+     {
+      "on": "P1-straight",
+      "span": "round",
+      "mm": 141.3,
+      "source": "https://www.texasflange.com/products/flange-dims-weights/ansi-b16-5-forged-flanges/class-150/",
+      "says": "5 in pipe is 5.563 in outside"
+     }
+    ]
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "steel-pipe",
+    "name": "Steel pipe, flange, elbow, tee, coupling",
+    "parts": [
+     "P1-straight",
+     "P2-coupling",
+     "P3-bend",
+     "P4-tee",
+     "P5-flange-joint"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "main-power-door",
+     "cast-iron-radiator",
+     "fire-hose-box",
+     "fuel-dispenser",
+     "boiler-water-tank"
+    ]
+   },
+   {
+    "kit": "threaded-rod-hanger",
+    "name": "Threaded rod, ceiling flange, pipe clamp",
+    "parts": [
+     "P7-pipe-clamp"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "pipe-hangers",
+     "coal-air-duct",
+     "hanging-sign",
+     "wall-vent-ducts"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g10-pp-painted": {
    "object": "pipes",

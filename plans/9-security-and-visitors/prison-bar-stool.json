@@ -189,6 +189,13 @@
    "details": [
     "small bevel at the foot",
     "kick marks"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/coffee-table",
+     "part": "legs",
+     "change": "thinner, pine"
+    }
    ]
   },
   {
@@ -285,7 +292,8 @@
    "photos": [
     "g9-plankchair-side",
     "g9-plankchair-angle"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -419,19 +427,23 @@
  "lods": [
   {
    "triangles": 1900,
-   "keeps": "rounded edges, seat boards, curved slats of 10 steps, pegs"
+   "keeps": "rounded edges, seat boards, curved slats of 10 steps, pegs",
+   "level": "LOD0"
   },
   {
    "triangles": 720,
-   "keeps": "one bevel on each stick, slats 6 steps"
+   "keeps": "one bevel on each stick, slats 6 steps",
+   "level": "LOD1"
   },
   {
    "triangles": 260,
-   "keeps": "plain sticks"
+   "keeps": "plain sticks",
+   "level": "LOD2"
   },
   {
    "triangles": 70,
-   "keeps": "seat, two posts, flat back card, four legs"
+   "keeps": "seat, two posts, flat back card, four legs",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -452,7 +464,9 @@
   "Underside",
   "All three copies together"
  ],
- "reuse": [],
+ "reuse": [
+  "Can be made from coffee-table legs: front-legs (thinner, pine)"
+ ],
  "decisions": [
   {
    "question": "Is it a bar stool or a chair?",
@@ -466,6 +480,68 @@
   }
  ],
  "open": [],
+ "needs": {
+  "larger photo of the part": [
+   "seat"
+  ],
+  "photo of the part alone": [
+   "rear-posts",
+   "front-legs",
+   "apron",
+   "stretchers",
+   "slats"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "legs",
+   "original": "Straight sticks",
+   "real": "Tapered legs with tenons and pegs",
+   "photos": [
+    "g9-plankchair-side"
+   ],
+   "build": "Taper on two faces, peg heads, worn stretcher"
+  },
+  {
+   "feature": "seat",
+   "original": "One square plate",
+   "real": "Glued boards with worn hollow",
+   "photos": [
+    "g9-plankchair-top"
+   ],
+   "build": "Three boards, hollow, rounded front"
+  }
+ ],
+ "shared": {
+  "places": [
+   "visitor hall",
+   "bars",
+   "farm houses"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "no list exists; dealer's sizes and own photos of joints are still to be collected",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "front-legs",
+    "made_from": "coffee-table legs",
+    "change": "thinner, pine"
+   }
+  ]
+ },
  "photo_sources": {
   "g9-plankchair-front": {
    "object": "prison bar stool",

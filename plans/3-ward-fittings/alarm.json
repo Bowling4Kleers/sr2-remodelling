@@ -265,6 +265,9 @@
     "Connector 28 mm wide with one set screw",
     "Strap with one hole",
     "Wall paint brushed over its lower half"
+   ],
+   "shared_part": [
+    "conduit"
    ]
   },
   {
@@ -295,14 +298,23 @@
    "drive": "slotted",
    "finish": "nickel, tarnished",
    "size_mm": [
-    7,
-    3,
-    10
+    6.6,
+    6.6,
+    3.67
    ],
    "count": 2,
    "where": "front cover plate, left and right",
    "photos": [
     "g3-horn-double"
+   ],
+   "standard": "fillister-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FILLISTER 8: A 0.27/0.25, H 0.156/0.133 in",
+   "measured": [
+    7,
+    3,
+    10
    ]
   },
   {
@@ -312,14 +324,23 @@
    "drive": "slotted",
    "finish": "zinc",
    "size_mm": [
-    8,
-    2.6,
+    7.98,
+    7.98,
     16
    ],
    "count": 1,
    "where": "notch in the top edge of the housing",
    "photos": [
     "g3-horn-single"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    8,
+    2.6,
+    16
    ]
   },
   {
@@ -329,14 +350,23 @@
    "drive": "slotted",
    "finish": "zinc, rust spots",
    "size_mm": [
-    9,
-    3.5,
+    8.8,
+    8.8,
     38
    ],
    "count": 4,
    "where": "corners of the wall plate",
    "photos": [
     "g3-horn-drawing"
+   ],
+   "standard": "round-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 10: A 0.359/0.334, H 0.137/0.123 in",
+   "measured": [
+    9,
+    3.5,
+    38
    ]
   }
  ],
@@ -558,19 +588,23 @@
  "lods": [
   {
    "triangles": 9800,
-   "keeps": "cast flares with thickness, plugs, slotted grilles, plate, tube"
+   "keeps": "cast flares with thickness, plugs, slotted grilles, plate, tube",
+   "level": "LOD0"
   },
   {
    "triangles": 3400,
-   "keeps": "grille slots in the normal map, spider arms removed"
+   "keeps": "grille slots in the normal map, spider arms removed",
+   "level": "LOD1"
   },
   {
    "triangles": 900,
-   "keeps": "flares, plugs, box, tube 6-sided"
+   "keeps": "flares, plugs, box, tube 6-sided",
+   "level": "LOD2"
   },
   {
    "triangles": 200,
-   "keeps": "two pyramids and one box"
+   "keeps": "two pyramids and one box",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -612,7 +646,10 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
- "reuse": [],
+ "reuse": [
+  "Shared part conduit (Conduit and fittings): conduit",
+  "Can become fire-alarm-pull-station conduit-stub: conduit"
+ ],
  "open": [],
  "class": "device",
  "limits": [
@@ -673,6 +710,78 @@
    "prison infirmary wall",
    "multiplayer copy of the prison"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "horns",
+   "plugs",
+   "grille",
+   "driver-box",
+   "wall-plate"
+  ],
+  "larger photo of the part": [
+   "conduit"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts drawing",
+    "title": "Edwards 872, 872DPO, 873 installation sheet",
+    "source": "https://firealarm.com/wp-content/uploads/2026/01/Edwards-872-872dpo-And-873-873dpo-Catalog-Page-1.pdf",
+    "page": "page 1",
+    "shows": "horn, projectors, grille, plate, mounting holes"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Edwards signalling catalogue pages 4-57 and 4-58",
+    "source": "https://firealarm.com/wp-content/uploads/2026/01/Edwards-872-872dpo-And-873-873dpo-Catalog-Page-1.pdf",
+    "page": "page 1-2",
+    "shows": "sizes, voltage list, accessories"
+   }
+  ],
+  "parts": [
+   {
+    "part": "horns",
+    "real_name": "double projector",
+    "number": "872DPO"
+   },
+   {
+    "part": "driver-box",
+    "real_name": "die-cast housing",
+    "number": "872 series"
+   },
+   {
+    "part": "wall-plate",
+    "real_name": "mounting plate",
+    "number": "none: named on page 4-57"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "conduit",
+    "name": "Conduit and fittings",
+    "parts": [
+     "conduit"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "backup-lighting",
+     "breaker-box",
+     "power-box",
+     "outdoor-power-box",
+     "main-power-door",
+     "fire-alarm-pull-station"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g3-horn-double": {

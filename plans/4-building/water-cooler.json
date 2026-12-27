@@ -289,6 +289,16 @@
     "fluff between wires",
     "three wires bent",
     "rust at the clip feet"
+   ],
+   "shared_part": [
+    "compressor"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/fridge",
+     "part": "condenser",
+     "change": "half the size"
+    }
    ]
   },
   {
@@ -309,6 +319,16 @@
     "oil dust",
     "relay clip wire",
     "copper brown with green joints"
+   ],
+   "shared_part": [
+    "compressor"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/fridge",
+     "part": "compressor",
+     "change": "smaller, same feet and tubes"
+    }
    ]
   },
   {
@@ -349,6 +369,9 @@
     "dust on floor side",
     "old zip tie",
     "bend held by shape memory"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   },
   {
@@ -369,6 +392,9 @@
     "rating letters molded",
     "five relief rings",
     "grey scuffs"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   }
  ],
@@ -380,8 +406,8 @@
    "drive": "Phillips No. 2",
    "finish": "zinc, two rusty",
    "size_mm": [
-    8,
-    8,
+    7.98,
+    7.98,
     13
    ],
    "count": 14,
@@ -389,6 +415,15 @@
    "photos": [
     "g4-coolerswitch",
     "g4-coolerrear"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    8,
+    8,
+    13
    ]
   },
   {
@@ -406,7 +441,11 @@
    "where": "condenser clips",
    "photos": [
     "g4-coolerrear"
-   ]
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in"
   },
   {
    "id": "compressor-nuts",
@@ -423,7 +462,12 @@
    "where": "compressor feet",
    "photos": [
     "g4-fridgecomp"
-   ]
+   ],
+   "standard": "hex-nut-m6",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_934",
+   "says": "M 6: 1 | / | / | 5.2 | 4.9 | 10 | 11.05",
+   "size_note": "13 is the flange, 10 across flats"
   }
  ],
  "moving": [
@@ -1044,7 +1088,13 @@
  "reuse": [
   "plug and cord proportions of the power strip in Midshift/Models/Office/Leads/R1",
   "outlet slots of the outlet plan",
-  "compressor form shared with the fridge plan, own size here"
+  "compressor form shared with the fridge plan, own size here",
+  "Shared part compressor (Refrigeration compressor, condenser, thermostat): condenser",
+  "Can be made from fridge condenser: condenser (half the size)",
+  "Shared part compressor (Refrigeration compressor, condenser, thermostat): compressor",
+  "Can be made from fridge compressor: compressor (smaller, same feet and tubes)",
+  "Shared part power-cord (Power cord and plug): cord",
+  "Shared part power-cord (Power cord and plug): plug"
  ],
  "open": [],
  "original": {
@@ -1135,20 +1185,24 @@
  },
  "lods": [
   {
-   "triangles": 18000,
-   "keeps": "condenser wires, tray slots, water and bottle walls, cord"
+   "triangles": 12000,
+   "keeps": "condenser wires, tray slots, water and bottle walls, cord",
+   "level": "LOD0"
   },
   {
-   "triangles": 7000,
-   "keeps": "condenser as alpha card, louvres in the normal map"
+   "triangles": 5000,
+   "keeps": "condenser as alpha card, louvres in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 2200,
-   "keeps": "cabinet, module, round bottle, straight cord"
+   "keeps": "cabinet, module, round bottle, straight cord",
+   "level": "LOD2"
   },
   {
    "triangles": 500,
-   "keeps": "original build"
+   "keeps": "original build",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -1238,6 +1292,186 @@
    "prison corridor"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "side-recesses",
+   "top-cap",
+   "bottle-seat",
+   "front-frame",
+   "lower-panel",
+   "button-panel",
+   "spout",
+   "water",
+   "back-sheet",
+   "switches",
+   "base-and-feet",
+   "cord"
+  ],
+  "larger photo of the part": [
+   "drip-tray"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "Elkay Signature 21 EBL-AK and EBL-AR specification sheet, June 1999",
+    "source": "https://web.archive.org/web/20001021184829/http://www.elkay.com:80/TechData/PDF/Bottled_Water/EBLAK.PDF",
+    "page": "page 1-2",
+    "shows": "cabinet, controls, drip tray, condenser, compressor, tanks; front and side view with sizes"
+   },
+   {
+    "kind": "size sheet",
+    "title": "Five gallon polycarbonate bottle with handle",
+    "source": "https://briowater.com/products/5-gallon-poly-carbonate-bottle-w-handle-screw-top-48mm-neck-retail-sku-bt530pc",
+    "page": "page 1",
+    "shows": "height and width of the bottle"
+   }
+  ],
+  "parts": [
+   {
+    "part": "cabinet",
+    "real_name": "molded thermoplastic body and side panels",
+    "number": "EBL-AR",
+    "sizes": [
+     {
+      "on": "cabinet",
+      "span": "width",
+      "mm": 324.0,
+      "source": "https://web.archive.org/web/20001021184829/http://www.elkay.com:80/TechData/PDF/Bottled_Water/EBLAK.PDF",
+      "says": "12-3/4\" (324 mm)"
+     },
+     {
+      "on": "cabinet",
+      "span": "depth",
+      "mm": 356.0,
+      "source": "https://web.archive.org/web/20001021184829/http://www.elkay.com:80/TechData/PDF/Bottled_Water/EBLAK.PDF",
+      "says": "14\" (356 mm)"
+     },
+     {
+      "on": "cabinet",
+      "span": "height without bottle",
+      "mm": 978.0,
+      "source": "https://web.archive.org/web/20001021184829/http://www.elkay.com:80/TechData/PDF/Bottled_Water/EBLAK.PDF",
+      "says": "38-1/2\" (978 mm)"
+     }
+    ]
+   },
+   {
+    "part": "drip-tray",
+    "real_name": "two-piece removable drip tray with louvered grid",
+    "number": "none: named in the sheet"
+   },
+   {
+    "part": "button-panel",
+    "real_name": "push buttons, child-resistant hot button",
+    "number": "none: named in the sheet"
+   },
+   {
+    "part": "condenser",
+    "real_name": "air cooled static condenser",
+    "number": "none: named in the sheet"
+   },
+   {
+    "part": "compressor",
+    "real_name": "sealed compressor",
+    "number": "none: named in the sheet"
+   },
+   {
+    "part": "base-and-feet",
+    "real_name": "rust-free base and frame",
+    "number": "none: named in the sheet"
+   },
+   {
+    "part": "cord",
+    "real_name": "3-prong 6-foot power cord",
+    "number": "none: named in the sheet"
+   },
+   {
+    "part": "bottle",
+    "real_name": "five gallon polycarbonate bottle",
+    "number": "BT530PC",
+    "sizes": [
+     {
+      "on": "bottle",
+      "span": "height",
+      "mm": 495.3,
+      "source": "https://briowater.com/products/5-gallon-poly-carbonate-bottle-w-handle-screw-top-48mm-neck-retail-sku-bt530pc",
+      "says": "19.5\""
+     },
+     {
+      "on": "bottle",
+      "span": "across",
+      "mm": 273.0,
+      "source": "https://briowater.com/products/5-gallon-poly-carbonate-bottle-w-handle-screw-top-48mm-neck-retail-sku-bt530pc",
+      "says": "10.75\""
+     }
+    ]
+   }
+  ],
+  "still_needed": [
+   "the game cooler is wider than the real one: keep the game outer size, take the proportions of each part from the sheet",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "cord",
+     "plug"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "dvd-player",
+     "coffee-maker",
+     "floor-fan",
+     "floor-fan-with-cord",
+     "fridge",
+     "microwave",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "bench-scale",
+     "hotplate",
+     "x-ray-illuminator",
+     "power-strip"
+    ]
+   },
+   {
+    "kit": "compressor",
+    "name": "Refrigeration compressor, condenser, thermostat",
+    "parts": [
+     "compressor",
+     "condenser"
+    ],
+    "how": "one build",
+    "also_in": [
+     "fridge"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "compressor",
+    "made_from": "fridge compressor",
+    "change": "smaller, same feet and tubes"
+   },
+   {
+    "part": "condenser",
+    "made_from": "fridge condenser",
+    "change": "half the size"
+   }
+  ]
+ },
  "photo_sources": {
   "g4-coolercordley": {
    "object": "water cooler",
@@ -1312,6 +1546,16 @@
   "ward-cord1": {
    "object": "NEMA 5-15 power cord plug",
    "source": "https://compucableplususa.com/products/compucableplususa-com-nema-5-15p-to-5-15r-extension-power-cord-heavy-duty-14-awg-3-conductor-sjt-15a-125v-ul-listed-black-1-foot",
+   "license": "unstated, reference use only"
+  },
+  "g4-cooler1999dims": {
+   "object": "water-cooler",
+   "source": "https://web.archive.org/web/20001021184829/http://www.elkay.com:80/TechData/PDF/Bottled_Water/EBLAK.PDF",
+   "license": "unstated, reference use only"
+  },
+  "g4-cooler1999": {
+   "object": "water-cooler",
+   "source": "https://web.archive.org/web/20001021184829/http://www.elkay.com:80/TechData/PDF/Bottled_Water/EBLAK.PDF",
    "license": "unstated, reference use only"
   }
  }

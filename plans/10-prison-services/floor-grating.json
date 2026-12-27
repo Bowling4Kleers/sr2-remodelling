@@ -226,6 +226,16 @@
     "paint drips",
     "two weld scars",
     "wall side open edge 20"
+   ],
+   "shared_part": [
+    "flat-grille"
+   ],
+   "made_from": [
+    {
+     "model": "17-cranes-towers-and-roofs/sewer-pipe",
+     "part": "P4-grille-ringx5",
+     "change": "oval in place of round, painted"
+    }
    ]
   },
   {
@@ -248,6 +258,9 @@
     "hammered faces",
     "one bar bent out 25",
     "bolt cut mark"
+   ],
+   "shared_part": [
+    "flat-grille"
    ]
   },
   {
@@ -268,6 +281,13 @@
     "slight dish 9",
     "run marks from the bolts",
     "hand print dirt"
+   ],
+   "made_from": [
+    {
+     "model": "16-fences-gates-and-street/manhole-cover",
+     "part": "cover-plate",
+     "change": "oval plate, no lettering"
+    }
    ]
   },
   {
@@ -290,6 +310,9 @@
     "bolt heads",
     "riveted corner plates 120",
     "layers of paint in corners"
+   ],
+   "shared_part": [
+    "iron-gate"
    ]
   },
   {
@@ -309,6 +332,16 @@
    "details": [
     "grip wear at 1100 to 1500 high",
     "paint collars at the holes"
+   ],
+   "shared_part": [
+    "iron-gate"
+   ],
+   "made_from": [
+    {
+     "model": "8-cell-block/cell-bars",
+     "part": "round-bars",
+     "change": "1 in bar, spear or plain end"
+    }
    ]
   },
   {
@@ -352,7 +385,14 @@
     "middle rail at 480",
     "section ends 60 apart"
    ],
-   "count": 20
+   "count": 20,
+   "made_from": [
+    {
+     "model": "15-warden-garden/estate-iron-gate",
+     "part": "bars",
+     "change": "straight, cut to length"
+    }
+   ]
   },
   {
    "id": "R2-foot-plates",
@@ -527,20 +567,25 @@
  "fasteners": [
   {
    "id": "deck-bolts",
-   "type": "flat countersunk screw 1/2 in",
-   "head": "24 across",
-   "drive": "slot",
-   "finish": "worn bare",
+   "type": "hex bolt 1/2 in",
+   "head": "hexagon standing on the plate",
+   "drive": "wrench 3/4 in",
+   "finish": "brown rust over bare steel",
    "size_mm": [
-    24,
-    24,
-    3
+    19.05,
+    19.05,
+    8.74
    ],
    "count": 120,
    "where": "plate edges every 300",
    "photos": [
     "g10-gr-plate"
-   ]
+   ],
+   "known": "standard",
+   "standard": "hex-bolt-1-2",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/2: 13 | 20 | - | 0.344 | 0.482 | 1.25 | 1.5 | 0.826 | 3/4",
+   "size_note": "the photo shows raised rusty hexagon heads, not flush slotted screws; thread size is our choice, no sheet names it"
   },
   {
    "id": "foot-bolts",
@@ -557,7 +602,12 @@
    "where": "four per foot plate",
    "photos": [
     "g10-st-rust"
-   ]
+   ],
+   "standard": "hex-bolt-1-2",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/2: 13 | 20 | - | 0.344 | 0.482 | 1.25 | 1.5 | 0.826 | 3/4",
+   "size_note": "32 is the washer, the hexagon is 19 across flats"
   },
   {
    "id": "door-rivets",
@@ -566,14 +616,23 @@
    "drive": "square",
    "finish": "rusty",
    "size_mm": [
-    28,
-    28,
-    9
+    28.19,
+    28.19,
+    12.31
    ],
    "count": 31,
    "where": "edge rows of the door, spacing 180 as in the original",
    "photos": [
     "g10-rd-closed"
+   ],
+   "standard": "button-rivet-5-8",
+   "known": "standard",
+   "source": "https://www.globalfastener.com/standards/detail.php?sid=OTEy",
+   "says": "5/8 in: head 1.157/1.063, height 0.5/0.469 in, ANSI B18.1.2 table 1",
+   "measured": [
+    28,
+    28,
+    9
    ]
   },
   {
@@ -583,14 +642,23 @@
    "drive": "square",
    "finish": "rusty",
    "size_mm": [
-    20,
-    20,
-    9
+    19.05,
+    19.05,
+    8.33
    ],
    "count": 8,
    "where": "four per strap",
    "photos": [
     "g10-rd-rail"
+   ],
+   "standard": "square-bolt-1-2",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_1",
+   "says": "1/2: 13 | 20 | 21/64 | 0.482 | 1.25 | 1.5 | 3/4 | 0.995",
+   "measured": [
+    20,
+    20,
+    9
    ]
   }
  ],
@@ -838,19 +906,23 @@
  "lods": [
   {
    "triangles": 4200,
-   "keeps": "counted per piece: small grille 2600, gate front 4200, railing 900, rolling door 3800, deck 1600"
+   "keeps": "counted per piece: small grille 2600, gate front 4200, railing 900, rolling door 3800, deck 1600",
+   "level": "LOD0"
   },
   {
    "triangles": 1700,
-   "keeps": "per piece: bars 8 to 6 sides, seams baked, bolts gone"
+   "keeps": "per piece: bars 8 to 6 sides, seams baked, bolts gone",
+   "level": "LOD1"
   },
   {
    "triangles": 520,
-   "keeps": "per piece: bars 4 sides, ring 18 sides"
+   "keeps": "per piece: bars 4 sides, ring 18 sides",
+   "level": "LOD2"
   },
   {
    "triangles": 130,
-   "keeps": "per piece: original outline"
+   "keeps": "per piece: original outline",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -878,7 +950,15 @@
  "reuse": [
   "steel-stairs shares plate material and pipe rail",
   "ventilation-fan wheels turn behind the grilles",
-  "roof-skylight takes the roof frames in 698"
+  "roof-skylight takes the roof frames in 698",
+  "Shared part flat-grille (Riveted flat bar grille): G1-grille-ring",
+  "Can be made from sewer-pipe P4-grille-ringx5: G1-grille-ring (oval in place of round, painted)",
+  "Shared part flat-grille (Riveted flat bar grille): G2-grille-bars",
+  "Can be made from manhole-cover cover-plate: G3-blank-plate (oval plate, no lettering)",
+  "Shared part iron-gate (Wrought iron gate parts): A1-gate-frame",
+  "Shared part iron-gate (Wrought iron gate parts): A2-gate-bars",
+  "Can be made from cell-bars round-bars: A2-gate-bars (1 in bar, spear or plain end)",
+  "Can be made from estate-iron-gate bars: R1-railing (straight, cut to length)"
  ],
  "decisions": [
   {
@@ -907,6 +987,150 @@
  "sockets": [],
  "marks": [],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "A1-gate-frame",
+   "A2-gate-bars",
+   "D1-door-leaf",
+   "D2-door-hanger",
+   "D3-door-rail",
+   "P1-framed-panel",
+   "W1-window-frame"
+  ]
+ },
+ "class": "complex",
+ "limits": [
+  {
+   "feature": "bar crossings",
+   "original": "Bars cut through each other",
+   "real": "Smith's work: bars threaded, lapped or riveted at each crossing",
+   "photos": [
+    "g10-gr-forged"
+   ],
+   "build": "Level bars pass through swollen eyes or are riveted, as in the photo"
+  },
+  {
+   "feature": "ring",
+   "original": "Flat polygon ring",
+   "real": "Smooth oval ring with rounded edges",
+   "photos": [
+    "g10-gr-oval"
+   ],
+   "build": "Smooth oval of the same size with rounded section"
+  },
+  {
+   "feature": "walkway",
+   "original": "Printed diamond pattern",
+   "real": "Raised lozenge plate with a worn middle",
+   "photos": [
+    "g10-st-rails"
+   ],
+   "build": "Raised pattern in the relief map, real plate edge and bolts"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison cell block",
+   "fan walls",
+   "walkways"
+  ]
+ },
+ "budget_why": "Fifteen pieces of five different objects of the same ironwork stand in one file, each with its own bars, frames and doors",
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US1007316",
+    "source": "https://patents.google.com/patent/US1007316/en",
+    "page": "page 1",
+    "shows": "cell door track, gear rack, guard bars and brackets"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US1332111",
+    "source": "https://patents.google.com/patent/US1332111/en",
+    "page": "page 1",
+    "shows": "sliding fire door, track, hangers, bracket and latch"
+   }
+  ],
+  "parts": [
+   {
+    "part": "D2-door-hanger",
+    "real_name": "wheeled hanger with stud",
+    "number": "ref 8 and 20"
+   },
+   {
+    "part": "D3-door-rail",
+    "real_name": "track with stop and brackets",
+    "number": "ref 9, 18 and 17"
+   },
+   {
+    "part": "A2-gate-bars",
+    "real_name": "guard bar",
+    "number": "ref 17"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "flat-grille",
+    "name": "Riveted flat bar grille",
+    "parts": [
+     "G1-grille-ring",
+     "G2-grille-bars"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "tunnel-gate",
+     "stone-grate",
+     "sewer-pipe",
+     "yard-drain"
+    ]
+   },
+   {
+    "kit": "iron-gate",
+    "name": "Wrought iron gate parts",
+    "parts": [
+     "A1-gate-frame",
+     "A2-gate-bars"
+    ],
+    "how": "frame, bars and hinge shared",
+    "also_in": [
+     "estate-iron-gate"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "A2-gate-bars",
+    "made_from": "cell-bars round-bars",
+    "change": "1 in bar, spear or plain end"
+   },
+   {
+    "part": "G1-grille-ring",
+    "made_from": "sewer-pipe P4-grille-ring",
+    "change": "oval in place of round, painted"
+   },
+   {
+    "part": "R1-railing",
+    "made_from": "estate-iron-gate bars",
+    "change": "straight, cut to length"
+   },
+   {
+    "part": "G3-blank-plate",
+    "made_from": "manhole-cover cover-plate",
+    "change": "oval plate, no lettering"
+   }
+  ]
+ },
  "photo_sources": {
   "g10-gr-oval": {
    "object": "floor grating",

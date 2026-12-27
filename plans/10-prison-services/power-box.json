@@ -143,6 +143,16 @@
     "knock-outs 64 and 89 across",
     "ground stud",
     "drip marks under the box"
+   ],
+   "shared_part": [
+    "switchgear-box"
+   ],
+   "made_from": [
+    {
+     "model": "12-staff-and-kitchen/tall-locker",
+     "part": "case",
+     "change": "smaller and shallower box, no legs, knockouts added"
+    }
    ]
   },
   {
@@ -164,6 +174,9 @@
     "dent under the latch",
     "scraped arc",
     "two hinge knuckles"
+   ],
+   "shared_part": [
+    "switchgear-box"
    ]
   },
   {
@@ -183,6 +196,9 @@
     "slot worn wide",
     "paint ring",
     "tab hole 9"
+   ],
+   "shared_part": [
+    "switchgear-box"
    ]
   },
   {
@@ -204,6 +220,9 @@
     "smooth bend radius 200",
     "coupling with thread ends at 450 from the floor",
     "paint overlap"
+   ],
+   "shared_part": [
+    "conduit"
    ]
   },
   {
@@ -224,6 +243,9 @@
     "bend smooth",
     "two pipe wrench bites near the hub",
     "dust on top"
+   ],
+   "shared_part": [
+    "conduit"
    ]
   },
   {
@@ -245,7 +267,10 @@
     "set screw",
     "grout edge"
    ],
-   "count": 4
+   "count": 4,
+   "shared_part": [
+    "conduit"
+   ]
   },
   {
    "id": "pipe-strap",
@@ -263,6 +288,9 @@
    "details": [
     "strap ears bent",
     "rust below the bolts"
+   ],
+   "shared_part": [
+    "conduit"
    ]
   }
  ],
@@ -282,7 +310,11 @@
    "where": "strap ears",
    "photos": [
     "g10-pb-pipes"
-   ]
+   ],
+   "standard": "hex-bolt-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/8: 16 | 24 | - | 0.25 | 0.360 | 1 | 1.25 | 0.620 | 0.563"
   },
   {
    "id": "hinge-pins",
@@ -299,7 +331,8 @@
    "where": "left cover edge",
    "photos": [
     "g10-pb-old"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -319,7 +352,8 @@
     88
    ],
    "place": "upper middle of the raised panel",
-   "sits": "flat sticker, one corner missing"
+   "sits": "flat sticker, one corner missing",
+   "only_here": false
   },
   {
    "id": "volts",
@@ -330,7 +364,8 @@
     22
    ],
    "place": "under the triangle",
-   "sits": "flat black stencil paint"
+   "sits": "flat black stencil paint",
+   "only_here": false
   },
   {
    "id": "number",
@@ -341,7 +376,8 @@
     30
    ],
    "place": "upper left cover corner",
-   "sits": "thin riveted plate 0.8, engraved black"
+   "sits": "thin riveted plate 0.8, engraved black; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   }
  ],
  "materials": [
@@ -518,20 +554,24 @@
  },
  "lods": [
   {
-   "triangles": 2900,
-   "keeps": "rims, pressed panel, 16-sided conduits, threads, hubs, strap"
+   "triangles": 1500,
+   "keeps": "rims, pressed panel, 16-sided conduits, threads, hubs, strap",
+   "level": "LOD0"
   },
   {
-   "triangles": 1200,
-   "keeps": "10-sided conduits, threads baked"
+   "triangles": 800,
+   "keeps": "10-sided conduits, threads baked",
+   "level": "LOD1"
   },
   {
-   "triangles": 420,
-   "keeps": "box with rim, 8-sided conduits"
+   "triangles": 350,
+   "keeps": "box with rim, 8-sided conduits",
+   "level": "LOD2"
   },
   {
    "triangles": 110,
-   "keeps": "box and 5-sided conduits"
+   "keeps": "box and 5-sided conduits",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -573,8 +613,147 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
- "reuse": [],
+ "reuse": [
+  "Shared part switchgear-box (Steel wall box with hinged cover): body",
+  "Can be made from tall-locker case: body (smaller and shallower box, no legs, knockouts added)",
+  "Can become outdoor-power-box cabinet-b: body",
+  "Shared part switchgear-box (Steel wall box with hinged cover): cover",
+  "Can become breaker-box cover: cover",
+  "Shared part switchgear-box (Steel wall box with hinged cover): latch",
+  "Shared part conduit (Conduit and fittings): lower-conduit",
+  "Shared part conduit (Conduit and fittings): side-elbow",
+  "Shared part conduit (Conduit and fittings): hubs-and-rings",
+  "Shared part conduit (Conduit and fittings): pipe-strap"
+ ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "latch",
+   "lower-conduit",
+   "side-elbow",
+   "hubs-and-rings",
+   "pipe-strap"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "cover",
+   "original": "Pointed raised field on a closed block",
+   "real": "Hinged pan cover with pressed panel and turn latch",
+   "photos": [
+    "g10-pb-old"
+   ],
+   "build": "Separate cover with rim, gap, hinge and latch"
+  },
+  {
+   "feature": "pipes",
+   "original": "Tubes that touch the box",
+   "real": "Threaded hubs with lock rings and a strap",
+   "photos": [
+    "g10-pb-pipes"
+   ],
+   "build": "Hubs, rings, strap and offset bends"
+  },
+  {
+   "feature": "wear",
+   "original": "One grey cloud picture",
+   "real": "Chipped paint at the edges, dust on top",
+   "photos": [
+    "g10-pb-sub"
+   ],
+   "build": "Chips at edges and latch, dust on the upper face only"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison corridors",
+   "outdoor walls"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US3202881",
+    "source": "https://patents.google.com/patent/US3202881/en",
+    "page": "page 1",
+    "shows": "numbered drawing of case, trim and door"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US2871284",
+    "source": "https://patents.google.com/patent/US2871284/en",
+    "page": "page 1",
+    "shows": "enclosed panelboard with hinged front"
+   }
+  ],
+  "parts": [
+   {
+    "part": "body",
+    "real_name": "enclosure with rear wall",
+    "number": "ref 10 and 14"
+   },
+   {
+    "part": "cover",
+    "real_name": "front closure with front door",
+    "number": "ref 26 and 28"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "conduit",
+    "name": "Conduit and fittings",
+    "parts": [
+     "lower-conduit",
+     "side-elbow",
+     "hubs-and-rings",
+     "pipe-strap"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "alarm",
+     "backup-lighting",
+     "breaker-box",
+     "outdoor-power-box",
+     "main-power-door",
+     "fire-alarm-pull-station"
+    ]
+   },
+   {
+    "kit": "switchgear-box",
+    "name": "Steel wall box with hinged cover",
+    "parts": [
+     "body",
+     "cover",
+     "latch"
+    ],
+    "how": "one build at five sizes",
+    "also_in": [
+     "breaker-box",
+     "outdoor-power-box",
+     "fire-hose-box",
+     "fire-cabinet"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "body",
+    "made_from": "tall-locker case",
+    "change": "smaller and shallower box, no legs, knockouts added"
+   }
+  ]
+ },
  "photo_sources": {
   "g10-pb-old": {
    "object": "power box",

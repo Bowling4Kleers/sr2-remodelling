@@ -32,7 +32,7 @@
    "Vents missing on some faces, no hose or cord"
   ],
   "keep": "Box size",
-  "picture": "air-supply.jpg"
+  "picture": "Plans/2-ward-equipment/current/air-supply.jpg"
  },
  "counterpart": {
   "variant": "Hokanson AG101 cuff inflator air source with E20 controls, gauge as on the ACI VenaPulse VP-25",
@@ -279,7 +279,7 @@
   },
   {
    "id": "hose-port",
-   "shape": "Hex steel fitting 14 mm across flats on a flat washer, with a crimped steel ferrule 11 mm across; the hose sits 11 mm deep in it, comes out straight and bends only after that.",
+   "shape": "Hex steel fitting 14 mm across flats, 12 mm long with 1/8 inch thread and a barbed nipple 6 mm.",
    "size_mm": [
     14,
     26,
@@ -336,6 +336,9 @@
     "grommet ribs",
     "cord bends down over the counter edge",
     "dusty top"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   },
   {
@@ -354,6 +357,9 @@
    "details": [
     "flat worn",
     "glue ring brown"
+   ],
+   "shared_part": [
+    "rubber-foot"
    ]
   },
   {
@@ -385,15 +391,24 @@
    "drive": "Phillips",
    "finish": "black, edge bright",
    "size_mm": [
-    6,
-    6,
-    2.2
+    6.0,
+    6.0,
+    2.4
    ],
    "count": 8,
    "where": "front and back plate corners",
    "photos": [
     "g2-air-supply-front",
     "g2-air-supply-back"
+   ],
+   "standard": "pan-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3: 0.5 | 6 | 2.4 | 1 | 3.1 | 3",
+   "measured": [
+    6,
+    6,
+    2.2
    ]
   },
   {
@@ -403,15 +418,24 @@
    "drive": "Phillips",
    "finish": "black",
    "size_mm": [
-    6,
-    6,
-    2.2
+    6.0,
+    6.0,
+    2.4
    ],
    "count": 12,
    "where": "corners of sides, top and bottom as in the game",
    "photos": [
     "g2-air-supply-vented",
     "g2-air-supply-slots"
+   ],
+   "standard": "pan-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3: 0.5 | 6 | 2.4 | 1 | 3.1 | 3",
+   "measured": [
+    6,
+    6,
+    2.2
    ]
   },
   {
@@ -429,7 +453,8 @@
    "where": "knob side",
    "photos": [
     "g2-air-supply-front-off"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -510,7 +535,7 @@
     12
    ],
    "place": "back plate",
-   "sits": "pale print, scratched, clear of every nut, screw and hole",
+   "sits": "pale print, scratched",
    "only_here": false
   }
  ],
@@ -848,7 +873,12 @@
  ],
  "reuse": [
   "wall plug and black cord from the shared cables",
-  "small foot shared with centrifuge"
+  "small foot shared with centrifuge",
+  "Can become emergency-switch big-meter: gauge",
+  "Can become hotplate knobs: knob",
+  "Can become extinguisher hose: hose",
+  "Shared part power-cord (Power cord and plug): cord",
+  "Shared part rubber-foot (Screw-on rubber foot): feet"
  ],
  "decisions": [
   {
@@ -941,6 +971,83 @@
    "tattoo shop (sr2_chunk082_tt)",
    "television studio (sr2_chunk094_cstv)"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "cover",
+   "gauge",
+   "hose-port",
+   "hose",
+   "cord",
+   "inner-tray"
+  ],
+  "larger photo of the part": [
+   "vent-fields"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Hokanson AG101 manual with front and rear view; the maker's page has been read for looks only",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "cord"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "dvd-player",
+     "coffee-maker",
+     "floor-fan",
+     "floor-fan-with-cord",
+     "fridge",
+     "microwave",
+     "water-cooler",
+     "snack-machine",
+     "bedside-monitor",
+     "centrifuge",
+     "bench-scale",
+     "hotplate",
+     "x-ray-illuminator",
+     "power-strip"
+    ]
+   },
+   {
+    "kit": "rubber-foot",
+    "name": "Screw-on rubber foot",
+    "parts": [
+     "feet"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "bedside-monitor",
+     "centrifuge",
+     "compact-scale",
+     "hotplate",
+     "dvd-player",
+     "coffee-maker",
+     "desk-phone",
+     "microwave",
+     "broken-tv",
+     "bench-scale",
+     "computer",
+     "printer"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g2-air-supply-front": {

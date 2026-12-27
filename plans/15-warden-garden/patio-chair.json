@@ -218,6 +218,13 @@
    "details": [
     "wood plug 14 mm",
     "worn front edge"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/sofa",
+     "part": "arms",
+     "change": "other bend, outdoor wood"
+    }
    ]
   },
   {
@@ -283,7 +290,17 @@
     "introduced": "by 1966",
     "source": "https://patents.google.com/patent/US3266066/en (US patent 3266066, Upholstery cushion construction, granted 1966-08-16)",
     "note": "Tufted seat and back cushion with buttons; loose tied seat pads are older plain sewing work."
-   }
+   },
+   "shared_part": [
+    "upholstered-chair"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/sofa",
+     "part": "seat-cushions",
+     "change": "thin, green or grey canvas"
+    }
+   ]
   },
   {
    "id": "tag",
@@ -322,7 +339,9 @@
    "photos": [
     "g15-chair-bolt",
     "g15-chair-corner"
-   ]
+   ],
+   "known": "special",
+   "says": "dimensioned shop drawing: M6, 45 mm thread, 47 mm overall, 4 mm hexagon socket; head width read from the drawing"
   },
   {
    "id": "barrel-nuts",
@@ -339,7 +358,9 @@
    "where": "inside the seat rails",
    "photos": [
     "g15-chair-bolt"
-   ]
+   ],
+   "known": "special",
+   "says": "dimensioned shop drawing: 9.5 mm across, 13 mm long, M6"
   },
   {
    "id": "slat-screws",
@@ -348,15 +369,24 @@
    "drive": "Phillips",
    "finish": "brown rust",
    "size_mm": [
-    8,
-    8,
-    2
+    7.5,
+    7.5,
+    2.2
    ],
    "count": 14,
    "where": "two per seat slat",
    "photos": [
     "g15-chair-corner",
     "g15-chair-old"
+   ],
+   "standard": "flat-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_965",
+   "says": "M 4: 0.7 | 2.2 | 7.5 | 2 | 4.4 | 4",
+   "measured": [
+    8,
+    8,
+    2
    ]
   }
  ],
@@ -385,8 +415,9 @@
    "sits": "printed on the sewn tag, faded",
    "brand": "Nico's Furniture",
    "text": "NICO'S FURNITURE",
-   "file": "nicos-furniture.png",
-   "texture": "advert1_wo"
+   "file": "Library/brands/logos/nicos-furniture.png",
+   "texture": "advert1_wo",
+   "only_here": false
   }
  ],
  "materials": [
@@ -553,19 +584,23 @@
  "lods": [
   {
    "triangles": 4800,
-   "keeps": "curved slats, seat slats, corner blocks, cushion with folds, buttons and piping"
+   "keeps": "curved slats, seat slats, corner blocks, cushion with folds, buttons and piping",
+   "level": "LOD0"
   },
   {
    "triangles": 1700,
-   "keeps": "cushion shape kept, piping and buttons in the normal map, seat slats merged"
+   "keeps": "cushion shape kept, piping and buttons in the normal map, seat slats merged",
+   "level": "LOD1"
   },
   {
    "triangles": 550,
-   "keeps": "frame, three slats, soft cushion block"
+   "keeps": "frame, three slats, soft cushion block",
+   "level": "LOD2"
   },
   {
    "triangles": 150,
-   "keeps": "outline of frame and cushion"
+   "keeps": "outline of frame and cushion",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -587,7 +622,10 @@
  ],
  "reuse": [
   "same chair for all four places",
-  "OliveCanvas pattern can serve other garden cushions"
+  "OliveCanvas pattern can serve other garden cushions",
+  "Can be made from sofa arms: arms (other bend, outdoor wood)",
+  "Shared part upholstered-chair (Foam cushion with welt, wood back and arms): cushion",
+  "Can be made from sofa seat-cushions: cushion (thin, green or grey canvas)"
  ],
  "decisions": [
   {
@@ -607,6 +645,95 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "seat-frame",
+   "tag"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "back",
+   "original": "Three flat strips",
+   "real": "Curved slats let into a shaped rail",
+   "photos": [
+    "g15-chair-06"
+   ],
+   "build": "Slats with thickness, curve and mortise joints"
+  },
+  {
+   "feature": "cushion",
+   "original": "Flat green lid",
+   "real": "Foam cushion with piping, buttons and sag",
+   "photos": [
+    "g15-cushion-green"
+   ],
+   "build": "Crown, sag where one sits, piping and four buttons"
+  }
+ ],
+ "shared": {
+  "places": [
+   "warden garden",
+   "villas",
+   "hotel"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US3266066",
+    "source": "https://patents.google.com/patent/US3266066/en",
+    "page": "page 1",
+    "shows": "cushion in section, board, foam, cover and buttons"
+   }
+  ],
+  "parts": [
+   {
+    "part": "cushion",
+    "real_name": "foam and cover",
+    "number": "ref 30 and 34"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "upholstered-chair",
+    "name": "Foam cushion with welt, wood back and arms",
+    "parts": [
+     "cushion"
+    ],
+    "how": "welt, vinyl and cloth finish",
+    "also_in": [
+     "visitor-chair",
+     "sofa",
+     "dining-chair-a",
+     "office-chair"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "cushion",
+    "made_from": "sofa seat-cushions",
+    "change": "thin, green or grey canvas"
+   },
+   {
+    "part": "arms",
+    "made_from": "sofa arms",
+    "change": "other bend, outdoor wood"
+   }
+  ]
+ },
  "photo_sources": {
   "g15-chair-06": {
    "object": "patio chair",

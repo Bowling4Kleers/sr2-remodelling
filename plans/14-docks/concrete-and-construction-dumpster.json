@@ -144,6 +144,21 @@
     "rib ends cut at 45 degrees",
     "bucket dents",
     "bulge"
+   ],
+   "shared_part": [
+    "dumpster"
+   ],
+   "made_from": [
+    {
+     "model": "14-docks/rusty-dumpster",
+     "part": "box",
+     "change": "low open box, ribs outside"
+    },
+    {
+     "model": "14-docks/shipping-container",
+     "part": "side-panels",
+     "change": "ribbed sheet cut to size"
+    }
    ]
   },
   {
@@ -164,6 +179,9 @@
     "welded corner miters",
     "crushed places",
     "tarp hooks 14 per side"
+   ],
+   "shared_part": [
+    "dumpster"
    ]
   },
   {
@@ -203,6 +221,16 @@
    "details": [
     "weld spot on every rib",
     "one bar bent out 40"
+   ],
+   "shared_part": [
+    "dumpster"
+   ],
+   "made_from": [
+    {
+     "model": "14-docks/shipping-container",
+     "part": "lock-rods",
+     "change": "plain bar"
+    }
    ]
   },
   {
@@ -302,7 +330,8 @@
    "sits": "sprayed flat over the ribs, half rubbed off",
    "brand": "City of Stilwater Waste Services",
    "brand_file": "logos/city-of-stilwater-waste-services.png gives the wording; plain text because the stencil is wider than 6.4 cm",
-   "brand_texture": "dcl_wasteserv"
+   "brand_texture": "dcl_wasteserv",
+   "only_here": false
   },
   {
    "id": "box-number",
@@ -311,10 +340,11 @@
    "source": "own number, as roll-off boxes carry size and box number",
    "size_mm": "letter height 180",
    "place": "patch end, right of the plate",
-   "sits": "sprayed flat",
+   "sits": "sprayed flat; separate removable layer, left off where the prop stands elsewhere",
    "brand": "none",
    "brand_file": "none",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": true
   }
  ],
  "materials": [
@@ -446,19 +476,23 @@
  "lods": [
   {
    "triangles": 3800,
-   "keeps": "pressed ribs, dents, tarp hooks, pocket with hook bar, cement crust, rollers"
+   "keeps": "pressed ribs, dents, tarp hooks, pocket with hook bar, cement crust, rollers",
+   "level": "LOD0"
   },
   {
    "triangles": 1300,
-   "keeps": "ribs as simple boxes, pocket, bars, flat floor with crust"
+   "keeps": "ribs as simple boxes, pocket, bars, flat floor with crust",
+   "level": "LOD1"
   },
   {
    "triangles": 380,
-   "keeps": "flat walls with rib picture, rim, notch and pocket"
+   "keeps": "flat walls with rib picture, rim, notch and pocket",
+   "level": "LOD2"
   },
   {
    "triangles": 70,
-   "keeps": "open box with rim"
+   "keeps": "open box with rim",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -480,7 +514,14 @@
   "Lower side beside g14-roll-lift",
   "Four levels in clay"
  ],
- "reuse": [],
+ "reuse": [
+  "Shared part dumpster (Steel refuse container): walls",
+  "Can be made from rusty-dumpster box: walls (low open box, ribs outside)",
+  "Can be made from shipping-container side-panels: walls (ribbed sheet cut to size)",
+  "Shared part dumpster (Steel refuse container): top-rim",
+  "Shared part dumpster (Steel refuse container): side-bars",
+  "Can be made from shipping-container lock-rods: side-bars (plain bar)"
+ ],
  "decisions": [
   {
    "question": "Swinging end door as on the real box?",
@@ -499,6 +540,123 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "walls",
+   "top-rim",
+   "corner-posts",
+   "side-bars",
+   "end-pocket",
+   "patch-plate",
+   "floor",
+   "under-frame"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "walls",
+   "original": "Printed ribs",
+   "real": "Pressed sheet ribs with dents between",
+   "photos": [
+    "g14-roll-door"
+   ],
+   "build": "Ribs 40 high with dents and bent places"
+  },
+  {
+   "feature": "upper rim",
+   "original": "A box edge",
+   "real": "Tube bent down where buckets hit it",
+   "photos": [
+    "g14-roll-red"
+   ],
+   "build": "Tube with two bends and bare steel"
+  },
+  {
+   "feature": "inside",
+   "original": "Clean copy of the outside",
+   "real": "Dried cement and rubble",
+   "photos": [
+    "g14-roll-truck"
+   ],
+   "build": "Cement cover, broken lumps, water line"
+  }
+ ],
+ "shared": {
+  "places": [
+   "docks",
+   "building sites"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US3841505",
+    "source": "https://patents.google.com/patent/US3841505/en",
+    "page": "page 1",
+    "shows": "roll-off box, base, end wall, door and latch"
+   }
+  ],
+  "parts": [
+   {
+    "part": "walls",
+    "real_name": "container",
+    "number": "ref 2"
+   },
+   {
+    "part": "under-frame",
+    "real_name": "base",
+    "number": "ref 6"
+   },
+   {
+    "part": "end-pocket",
+    "real_name": "hook",
+    "number": "ref 7"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "dumpster",
+    "name": "Steel refuse container",
+    "parts": [
+     "walls",
+     "top-rim",
+     "side-bars"
+    ],
+    "how": "rim, stiffener, paint shared",
+    "also_in": [
+     "rusty-dumpster"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "walls",
+    "made_from": "rusty-dumpster box",
+    "change": "low open box, ribs outside"
+   },
+   {
+    "part": "walls",
+    "made_from": "shipping-container side-panels",
+    "change": "ribbed sheet cut to size"
+   },
+   {
+    "part": "side-bars",
+    "made_from": "shipping-container lock-rods",
+    "change": "plain bar"
+   }
+  ]
+ },
  "photo_sources": {
   "g14-roll-door": {
    "object": "concrete and construction dumpster",

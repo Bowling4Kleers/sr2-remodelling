@@ -331,6 +331,13 @@
     "plate 2 mm thick",
     "wing turned by 3 to 8 degrees each",
     "cam disc rubbed bright"
+   ],
+   "made_from": [
+    {
+     "model": "13-operating-room-and-evidence/gun-case",
+     "part": "latches",
+     "change": "wider butterfly latch; only the plate and rivets are saved"
+    }
    ]
   },
   {
@@ -371,6 +378,13 @@
     "grip rounding",
     "palm shine",
     "one arm chipped"
+   ],
+   "made_from": [
+    {
+     "model": "13-operating-room-and-evidence/gun-case",
+     "part": "handle",
+     "change": "folding side handle; only the grip is saved"
+    }
    ]
   },
   {
@@ -401,15 +415,24 @@
    "drive": "no drive",
    "finish": "steel, dull, brown rim",
    "size_mm": [
-    9,
-    9,
-    1.6
+    9.0,
+    9.0,
+    1.1
    ],
    "count": 16,
    "where": "two in every strike, two in every latch base",
    "photos": [
     "g13-crate-latch",
     "g13-crate-olive-front"
+   ],
+   "standard": "blind-rivet-m4.8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7337",
+   "says": "&Oslash; 4.8: 8.5 | 9.5 | 1.10 | 2.75 | 27",
+   "measured": [
+    9,
+    9,
+    1.6
    ]
   },
   {
@@ -419,15 +442,24 @@
    "drive": "no drive",
    "finish": "steel, dull",
    "size_mm": [
-    9,
-    9,
-    1.6
+    9.0,
+    9.0,
+    1.1
    ],
    "count": 8,
    "where": "two in every hinge leaf",
    "photos": [
     "g13-crate-hinge",
     "g13-crate-back"
+   ],
+   "standard": "blind-rivet-m4.8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7337",
+   "says": "&Oslash; 4.8: 8.5 | 9.5 | 1.10 | 2.75 | 27",
+   "measured": [
+    9,
+    9,
+    1.6
    ]
   },
   {
@@ -445,7 +477,8 @@
    "where": "centre of every latch",
    "photos": [
     "g13-crate-latch"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -475,7 +508,8 @@
     60
    ],
    "place": "lid half at the back, reading from the front",
-   "sits": "black stencil paint, 0.7 worn at the ribs"
+   "sits": "black stencil paint, 0.7 worn at the ribs; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   },
   {
    "id": "lid-danger",
@@ -486,7 +520,8 @@
     86
    ],
    "place": "lid half at the front",
-   "sits": "black stencil paint, thin letters with uneven ink"
+   "sits": "black stencil paint, thin letters with uneven ink",
+   "only_here": false
   },
   {
    "id": "end-number",
@@ -497,7 +532,8 @@
     220
    ],
    "place": "left end, beside the pocket",
-   "sits": "black stencil paint, lower digits under dirt"
+   "sits": "black stencil paint, lower digits under dirt; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   },
   {
    "id": "maker",
@@ -513,7 +549,8 @@
    "file": "Library/brands/logos/clayton-and-veil-wharf.png",
    "texture": "b24_signbig_wo",
    "sharp_up_to_cm": 12.8,
-   "artwork": "the cut sign at 96 x 12 mm as an owner label"
+   "artwork": "the cut sign at 96 x 12 mm as an owner label",
+   "only_here": false
   }
  ],
  "materials": [
@@ -713,7 +750,9 @@
   "End view with dirt film, number and handles"
  ],
  "reuse": [
-  "latch, hinge and black handle can serve other cases"
+  "latch, hinge and black handle can serve other cases",
+  "Can be made from gun-case latches: latches (wider butterfly latch; only the plate and rivets are saved)",
+  "Can be made from gun-case handle: handles (folding side handle; only the grip is saved)"
  ],
  "decisions": [
   {
@@ -752,6 +791,123 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
+ "needs": {
+  "photo of the part alone": [
+   "body",
+   "joint-band",
+   "long-ribs",
+   "flutes",
+   "end-panels",
+   "end-ribs",
+   "latches",
+   "handles"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "body",
+   "original": "Hard cut corners",
+   "real": "Rotation moulded shell with soft corners",
+   "photos": [
+    "g13-crate-front"
+   ],
+   "build": "Corner radius 40, wavy flats"
+  },
+  {
+   "feature": "latches",
+   "original": "Painted squares",
+   "real": "Twist latches in sunk pockets",
+   "photos": [
+    "g13-crate-worn-lid"
+   ],
+   "build": "Recessed butterfly latch with plate and rivets"
+  },
+  {
+   "feature": "handles",
+   "original": "Shallow panels",
+   "real": "Spring handles in recessed cups",
+   "photos": [
+    "g13-crate-handle"
+   ],
+   "build": "Handle on a plate, folds flat"
+  }
+ ],
+ "shared": {
+  "places": [
+   "evidence room",
+   "docks",
+   "warehouse"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Pelican Hardigg single lid catalogue",
+    "source": "https://media.pelican.com/docs/catalogs/0030-001-901-Single-Lid-Catalog-MR24.pdf",
+    "page": "page 1",
+    "shows": "AL2221-1205 inside and outside sizes, latch and hinge types"
+   }
+  ],
+  "parts": [
+   {
+    "part": "body",
+    "real_name": "base half, 12.06 in deep inside",
+    "number": "AL2221-1205",
+    "sizes": [
+     {
+      "on": "body",
+      "span": "x",
+      "mm": 648.0,
+      "source": "https://media.pelican.com/docs/catalogs/0030-001-901-Single-Lid-Catalog-MR24.pdf",
+      "says": "outside 25.50 in 648 mm"
+     },
+     {
+      "on": "body",
+      "span": "y",
+      "mm": 611.0,
+      "source": "https://media.pelican.com/docs/catalogs/0030-001-901-Single-Lid-Catalog-MR24.pdf",
+      "says": "outside 24.06 in 611 mm"
+     },
+     {
+      "on": "body",
+      "span": "z",
+      "mm": 476.0,
+      "source": "https://media.pelican.com/docs/catalogs/0030-001-901-Single-Lid-Catalog-MR24.pdf",
+      "says": "closed 18.75 in 476 mm"
+     }
+    ]
+   },
+   {
+    "part": "lid",
+    "real_name": "lid half, 5.00 in deep inside",
+    "number": "AL2221-1205"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "latches",
+    "made_from": "gun-case latches",
+    "change": "wider butterfly latch; only the plate and rivets are saved",
+    "weak": true
+   },
+   {
+    "part": "handles",
+    "made_from": "gun-case handle",
+    "change": "folding side handle; only the grip is saved",
+    "weak": true
+   }
+  ]
+ },
  "photo_sources": {
   "g13-crate-front": {
    "object": "crate",

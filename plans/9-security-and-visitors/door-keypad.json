@@ -271,6 +271,9 @@
    "details": [
     "black digits",
     "each key tilted up to .5 degree"
+   ],
+   "shared_part": [
+    "metal-keypad"
    ]
   },
   {
@@ -409,14 +412,23 @@
    "drive": "Phillips no. 2",
    "finish": "zinc",
    "size_mm": [
-    7,
-    7,
-    2.2
+    6.35,
+    6.35,
+    2.46
    ],
    "count": 2,
    "where": "post head into the base from behind",
    "photos": [
     "g9-d1255-inside"
+   ],
+   "standard": "round-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 6: A 0.26/0.24, H 0.103/0.091 in",
+   "measured": [
+    7,
+    7,
+    2.2
    ]
   },
   {
@@ -426,14 +438,23 @@
    "drive": "Phillips no. 2",
    "finish": "painted over white",
    "size_mm": [
-    6.5,
-    6.5,
-    2
+    6.35,
+    6.35,
+    2.46
    ],
    "count": 1,
    "where": "rear side of the foot cover, holds it to the base plate",
    "photos": [
     "g9-post-foot"
+   ],
+   "standard": "round-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 6: A 0.26/0.24, H 0.103/0.091 in",
+   "measured": [
+    6.5,
+    6.5,
+    2
    ]
   }
  ],
@@ -462,7 +483,8 @@
     6
    ],
    "place": "center of each key",
-   "sits": "printed flat"
+   "sits": "printed flat",
+   "only_here": false
   },
   {
    "id": "over-words",
@@ -473,7 +495,8 @@
     2
    ],
    "place": "above keys 1, 2, 3, 4, 6, 7, 8, 9, 0 in this order",
-   "sits": "printed flat on the field"
+   "sits": "printed flat on the field",
+   "only_here": false
   },
   {
    "id": "command",
@@ -484,7 +507,8 @@
     5
    ],
    "place": "wide key",
-   "sits": "printed flat"
+   "sits": "printed flat",
+   "only_here": false
   },
   {
    "id": "menu",
@@ -495,7 +519,8 @@
     4
    ],
    "place": "lower key row",
-   "sits": "printed flat"
+   "sits": "printed flat",
+   "only_here": false
   },
   {
    "id": "brand",
@@ -506,7 +531,8 @@
     4
    ],
    "place": "lower right border of the cover",
-   "sits": "printed flat, grey"
+   "sits": "printed flat, grey",
+   "only_here": false
   }
  ],
  "materials": [
@@ -707,19 +733,23 @@
  "lods": [
   {
    "triangles": 5200,
-   "keeps": "real slots, all keys, tube with rounded edges, base ribs"
+   "keeps": "real slots, all keys, tube with rounded edges, base ribs",
+   "level": "LOD0"
   },
   {
    "triangles": 1900,
-   "keeps": "slots in the normal map, keys as boxes, tube with one bevel"
+   "keeps": "slots in the normal map, keys as boxes, tube with one bevel",
+   "level": "LOD1"
   },
   {
    "triangles": 560,
-   "keeps": "keys flat, square tube"
+   "keeps": "keys flat, square tube",
+   "level": "LOD2"
   },
   {
    "triangles": 110,
-   "keeps": "box and 4-sided post"
+   "keeps": "box and 4-sided post",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -742,7 +772,9 @@
   "Wall copy"
  ],
  "reuse": [
-  "post, foot and cable can carry alarm-keypad or a card reader in other rooms"
+  "post, foot and cable can carry alarm-keypad or a card reader in other rooms",
+  "Can become alarm-keypad cover: cover",
+  "Shared part metal-keypad (Keypads): digit-keys"
  ],
  "decisions": [
   {
@@ -762,6 +794,148 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "base",
+   "window",
+   "display",
+   "key-field",
+   "digit-keys",
+   "command-key",
+   "menu-keys",
+   "post",
+   "post-foot",
+   "post-head",
+   "cable"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "keys",
+   "original": "A key picture",
+   "real": "Rubber keys through a window",
+   "photos": [
+    "g9-d1255-photo"
+   ],
+   "build": "Rubber keys in slots with a gap, lit display"
+  },
+  {
+   "feature": "case",
+   "original": "Block with a step",
+   "real": "Two moulded halves with joint and screws",
+   "photos": [
+    "g9-d1255-inside"
+   ],
+   "build": "Cover, base, joint, sounder slots"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison doors",
+   "banks"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "service manual",
+    "title": "Bosch D1255 and D1255B installation instructions 74-06819-000-F",
+    "source": "https://archive.org/download/manualsonline-id-5230f5ca-1d5f-4485-acac-3c1559699fe7/5230f5ca-1d5f-4485-acac-3c1559699fe7.pdf",
+    "page": "page 2-7",
+    "shows": "front with display, speaker, keys and command bar; cover and base snaps"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Bosch D1255 family brochure",
+    "source": "https://files.d-tools.com/Visualizations/Approved/Bosch/Documents/Bosch_D1255B_Brochure1.pdf",
+    "page": "page 1-4",
+    "shows": "outer sizes"
+   },
+   {
+    "kind": "parts drawing",
+    "title": "DoorKing mounting posts sheet",
+    "source": "https://www.doorking.com/wp-content/uploads/2023/02/Mounting-Posts-Rev-2-23.pdf",
+    "page": "page 1",
+    "shows": "post, foot plate, head"
+   }
+  ],
+  "parts": [
+   {
+    "part": "display",
+    "real_name": "1 alphanumeric display",
+    "number": "none: item 1 of figure 1"
+   },
+   {
+    "part": "digit-keys",
+    "real_name": "5 digital keypad",
+    "number": "none: item 5 of figure 1"
+   },
+   {
+    "part": "command-key",
+    "real_name": "4 command bar",
+    "number": "none: item 4 of figure 1"
+   },
+   {
+    "part": "menu-keys",
+    "real_name": "3 function keys",
+    "number": "none: item 3 of figure 1"
+   },
+   {
+    "part": "cover",
+    "sizes": [
+     {
+      "on": "cover",
+      "span": "z",
+      "mm": 116.8,
+      "source": "https://files.d-tools.com/Visualizations/Approved/Bosch/Documents/Bosch_D1255B_Brochure1.pdf",
+      "says": "4.6 in"
+     },
+     {
+      "on": "cover",
+      "span": "x",
+      "mm": 208.3,
+      "source": "https://files.d-tools.com/Visualizations/Approved/Bosch/Documents/Bosch_D1255B_Brochure1.pdf",
+      "says": "8.2 in"
+     },
+     {
+      "on": "cover",
+      "span": "y",
+      "mm": 20.3,
+      "source": "https://files.d-tools.com/Visualizations/Approved/Bosch/Documents/Bosch_D1255B_Brochure1.pdf",
+      "says": "0.8 in"
+     }
+    ]
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "metal-keypad",
+    "name": "Keypads",
+    "parts": [
+     "digit-keys"
+    ],
+    "how": "keys differ, one layout",
+    "also_in": [
+     "alarm-keypad",
+     "inmate-pay-phone",
+     "dispatch-console",
+     "snack-machine",
+     "microwave"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g9-d1255-photo": {
    "object": "door keypad",

@@ -159,6 +159,16 @@
    "details": [
     "chips down to dark steel at screws and corners",
     "enamel wave along the edge"
+   ],
+   "shared_part": [
+    "sign-blank"
+   ],
+   "made_from": [
+    {
+     "model": "14-docks/traffic-signal",
+     "part": "plate",
+     "change": "triangle and square cut from one plate, rust"
+    }
    ]
   },
   {
@@ -245,14 +255,23 @@
    "drive": "slot",
    "finish": "rusty steel",
    "size_mm": [
-    11,
-    11,
-    5
+    10.03,
+    10.03,
+    3.71
    ],
    "count": 4,
    "where": "two in the black strip beside the triangle foot, two in the lower corners, 22 from the edges",
    "photos": [
     "g18-ws-enamel"
+   ],
+   "standard": "round-12",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 12: A 0.408/0.382, H 0.153/0.139 in",
+   "measured": [
+    11,
+    11,
+    5
    ]
   }
  ],
@@ -266,7 +285,8 @@
     120
    ],
    "place": "yellow panel, middle",
-   "sits": "part of the enamel, flat, worn with it"
+   "sits": "part of the enamel, flat, worn with it",
+   "only_here": false
   },
   {
    "id": "lightning",
@@ -277,7 +297,8 @@
     394
    ],
    "place": "triangle, middle",
-   "sits": "part of the enamel, flat"
+   "sits": "part of the enamel, flat",
+   "only_here": false
   },
   {
    "id": "maker-line",
@@ -288,7 +309,8 @@
     6
    ],
    "place": "lower edge of the panel, right end",
-   "sits": "tiny black enamel line, half chipped"
+   "sits": "tiny black enamel line, half chipped",
+   "only_here": false
   }
  ],
  "materials": [
@@ -413,20 +435,24 @@
  },
  "lods": [
   {
-   "triangles": 1150,
-   "keeps": "domed face, rounded corners, screws with slots, washers, spacers, chipped outline"
+   "triangles": 500,
+   "keeps": "domed face, rounded corners, screws with slots, washers, spacers, chipped outline",
+   "level": "LOD0"
   },
   {
-   "triangles": 360,
-   "keeps": "flat face, thick plates, screws as eight sided heads"
+   "triangles": 160,
+   "keeps": "flat face, thick plates, screws as eight sided heads",
+   "level": "LOD1"
   },
   {
-   "triangles": 76,
-   "keeps": "two plates with real edges"
+   "triangles": 50,
+   "keeps": "two plates with real edges",
+   "level": "LOD2"
   },
   {
-   "triangles": 18,
-   "keeps": "one plate with the outline"
+   "triangles": 12,
+   "keeps": "one plate with the outline",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -446,7 +472,9 @@
   "On the wall at 10 m"
  ],
  "reuse": [
-  "backing steel shares the sheet of tunnel-gate"
+  "backing steel shares the sheet of tunnel-gate",
+  "Shared part sign-blank (Aluminum or steel sign plate): sign-plate",
+  "Can be made from traffic-signal plate: sign-plate (triangle and square cut from one plate, rust)"
  ],
  "decisions": [
   {
@@ -470,6 +498,85 @@
  "glow": [],
  "sockets": [],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "sign-plate",
+   "washer",
+   "chips"
+  ]
+ },
+ "class": "sheet",
+ "limits": [
+  {
+   "feature": "plate",
+   "original": "A flat card",
+   "real": "Enameled plate with domed face and chips",
+   "photos": [
+    "g18-ws-enamel"
+   ],
+   "build": "Slight dome, thick enamel edge, chips to black iron"
+  },
+  {
+   "feature": "fixing",
+   "original": "Glued on the wall",
+   "real": "Screws with cup washers and spacers",
+   "photos": [
+    "g18-ws-old"
+   ],
+   "build": "Screws, washers and pipe spacers"
+  }
+ ],
+ "shared": {
+  "places": [
+   "coal tunnel",
+   "power boxes",
+   "fences"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "standard",
+    "title": "BSI page for the safety sign standard",
+    "source": "https://knowledge.bsigroup.com/products/safety-signs-and-colours-specification-for-colour-and-design",
+    "page": "page 1",
+    "shows": "title and scope only"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "maker's sheet for an enamelled plate with its hole sizes",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "sign-blank",
+    "name": "Aluminum or steel sign plate",
+    "parts": [
+     "sign-plate"
+    ],
+    "how": "one build at four sizes",
+    "also_in": [
+     "traffic-signal",
+     "cell-sign",
+     "hanging-sign"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "sign-plate",
+    "made_from": "traffic-signal plate",
+    "change": "triangle and square cut from one plate, rust"
+   }
+  ]
+ },
  "photo_sources": {
   "g18-ws-enamel": {
    "object": "warning sign",

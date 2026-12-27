@@ -63,7 +63,8 @@
    "sits": "raised 0.3",
    "brand": "ULTOR",
    "brand_file": "none, plain text in the letters of Models/Office/Brand/wordmark.png",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   },
   {
    "id": "price",
@@ -74,7 +75,8 @@
     11
    ],
    "place": "rim of the tree pot",
-   "sits": "flat worn sticker, half torn"
+   "sits": "flat worn sticker, half torn",
+   "only_here": false
   }
  ],
  "reuse": [],
@@ -609,19 +611,23 @@
  "lods": [
   {
    "triangles": 4600,
-   "keeps": "plant 3000: thick leaves with 14 rows; tree 1600: thick twigs, folded leaves, pot feet"
+   "keeps": "plant 3000: thick leaves with 14 rows; tree 1600: thick twigs, folded leaves, pot feet",
+   "level": "LOD0"
   },
   {
    "triangles": 1700,
-   "keeps": "leaf rows halved, soil bumps in the map, leaves as folded planes"
+   "keeps": "leaf rows halved, soil bumps in the map, leaves as folded planes",
+   "level": "LOD1"
   },
   {
    "triangles": 520,
-   "keeps": "plain V leaves, pot with 14 sides, trunk with 4 sides"
+   "keeps": "plain V leaves, pot with 14 sides, trunk with 4 sides",
+   "level": "LOD2"
   },
   {
    "triangles": 150,
-   "keeps": "original leaf cards with new maps"
+   "keeps": "original leaf cards with new maps",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -659,6 +665,95 @@
    "why": "The game only names it TreePot; the small single leaves and thin kinked stem fit a sparse ficus best."
   }
  ],
+ "needs": {
+  "photo of the part alone": [
+   "tree-leaves",
+   "tree-soil"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "leaves",
+   "original": "Flat crossed cards",
+   "real": "Thick leaves with a channel and turned edge",
+   "photos": [
+    "g12-pl-leaf"
+   ],
+   "build": "V-shaped leaves 3.5 thick, each its own twist"
+  },
+  {
+   "feature": "plant pot",
+   "original": "Twelve flat sides",
+   "real": "Turned stoneware with rolled rim",
+   "photos": [
+    "g12-pl-vase4"
+   ],
+   "build": "Round body with rim, foot ring and glaze runs"
+  },
+  {
+   "feature": "soil",
+   "original": "A brown disc",
+   "real": "Sunken dry soil with cracks",
+   "photos": [
+    "g12-pt-moss"
+   ],
+   "build": "Soil 42 below the rim, domed to the stems"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison staff area",
+   "offices",
+   "hotel"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "size sheet",
+    "title": "53 inch ficus in a terracotta planter",
+    "source": "https://www.nearlynatural.com/products/53-ficus-artificial-tree-in-terra-cotta-planter",
+    "page": "page 1",
+    "shows": "tree and pot sizes"
+   }
+  ],
+  "parts": [
+   {
+    "part": "tree-pot",
+    "real_name": "fluted terracotta planter",
+    "number": "none: sold with the tree",
+    "sizes": [
+     {
+      "on": "tree-pot",
+      "span": "height",
+      "mm": 254.0,
+      "source": "https://www.nearlynatural.com/products/53-ficus-artificial-tree-in-terra-cotta-planter",
+      "says": "10\""
+     },
+     {
+      "on": "tree-pot",
+      "span": "across",
+      "mm": 279.4,
+      "source": "https://www.nearlynatural.com/products/53-ficus-artificial-tree-in-terra-cotta-planter",
+      "says": "11\""
+     }
+    ]
+   }
+  ],
+  "still_needed": [
+   "size sheet for the snake plant and its vase",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g12-pl-pot": {
    "object": "large plant",

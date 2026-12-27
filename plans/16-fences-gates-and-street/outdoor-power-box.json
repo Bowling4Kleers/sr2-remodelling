@@ -50,7 +50,7 @@
   ],
   "result": "power box: Fallman Electrics; electrical: nothing further",
   "chosen": "Fallman Electrics",
-  "file": "fallman-electrics.png",
+  "file": "Library\\brands\\logos\\fallman-electrics.png",
   "texture": "a01_electronics_tm",
   "shown": "logo 15 mm wide with the name in plain letters beside it"
  },
@@ -217,6 +217,9 @@
     "thread shows 5 beside the coupling",
     "paint splashes",
     "scratches from a ladder"
+   ],
+   "shared_part": [
+    "conduit"
    ]
   },
   {
@@ -238,6 +241,9 @@
     "cover not quite shut, gap 3",
     "hasp with a rusty lock",
     "dent in the lower corner"
+   ],
+   "shared_part": [
+    "switchgear-box"
    ]
   },
   {
@@ -259,6 +265,17 @@
     "latch with a wire seal",
     "rust along the lower fold",
     "old sticker glue"
+   ],
+   "shared_part": [
+    "switchgear-box",
+    "padlock"
+   ],
+   "made_from": [
+    {
+     "model": "10-prison-services/power-box",
+     "part": "body",
+     "change": "new height and width, rain lip on top"
+    }
    ]
   },
   {
@@ -280,6 +297,9 @@
     "one cover screw missing",
     "rust tear from the hole",
     "knock-out disc in the side"
+   ],
+   "shared_part": [
+    "switchgear-box"
    ]
   },
   {
@@ -300,7 +320,10 @@
     "upper pipe newer and shinier",
     "wasp mud between them"
    ],
-   "count": 2
+   "count": 2,
+   "shared_part": [
+    "conduit"
+   ]
   },
   {
    "id": "end-box",
@@ -319,6 +342,9 @@
    "details": [
     "plugged hole of 44",
     "paint edge of a removed pipe on the wall"
+   ],
+   "shared_part": [
+    "switchgear-box"
    ]
   },
   {
@@ -358,6 +384,9 @@
    "details": [
     "thread rust",
     "spider web"
+   ],
+   "shared_part": [
+    "conduit"
    ]
   },
   {
@@ -379,7 +408,10 @@
     "one loose by 1",
     "white bloom"
    ],
-   "count": 7
+   "count": 7,
+   "shared_part": [
+    "conduit"
+   ]
   },
   {
    "id": "straps",
@@ -400,7 +432,10 @@
     "one foot bent off by 6",
     "rust round the screw"
    ],
-   "count": 4
+   "count": 4,
+   "shared_part": [
+    "conduit"
+   ]
   },
   {
    "id": "wires-inside",
@@ -430,8 +465,8 @@
    "drive": "slot",
    "finish": "zinc, rusty slot",
    "size_mm": [
-    9,
-    9,
+    8.8,
+    8.8,
     14
    ],
    "count": 8,
@@ -439,6 +474,15 @@
    "photos": [
     "g16-pb-emt",
     "g16-pb-box"
+   ],
+   "standard": "round-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 10: A 0.359/0.334, H 0.137/0.123 in",
+   "measured": [
+    9,
+    9,
+    14
    ]
   },
   {
@@ -457,7 +501,10 @@
    "photos": [
     "g9-wall-boxes",
     "g10-pb-conduits"
-   ]
+   ],
+   "standard": "hex-bolt-1-4",
+   "known": "photo",
+   "check": "Published head for 1/4 is 11.13 mm across; this plan says 9.5. Look at the photo: a washer or wider head belongs to it, or the published size is right."
   },
   {
    "id": "lock",
@@ -474,7 +521,8 @@
    "where": "hasp of box A",
    "photos": [
     "g16-cg-rustlock"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -496,13 +544,14 @@
   {
    "id": "maker",
    "symbol": "Fallman Electrics logo",
-   "source": "fallman-electrics.png from game texture a01_electronics_tm",
+   "source": "Library\\brands\\logos\\fallman-electrics.png from game texture a01_electronics_tm",
    "size_mm": [
     15,
     15
    ],
    "place": "upper left of the cabinet door and of cover A",
-   "sits": "flat printed plate, not larger than the 1.5 cm at which the artwork stays sharp"
+   "sits": "flat printed plate, not larger than the 1.5 cm at which the artwork stays sharp",
+   "only_here": false
   },
   {
    "id": "maker-name",
@@ -513,7 +562,8 @@
     9
    ],
    "place": "right of the logo",
-   "sits": "flat print on the same plate"
+   "sits": "flat print on the same plate",
+   "only_here": false
   },
   {
    "id": "warning",
@@ -524,7 +574,8 @@
     90
    ],
    "place": "middle of cabinet door B, eye height",
-   "sits": "flat sticker, sun bleached"
+   "sits": "flat sticker, sun bleached",
+   "only_here": false
   },
   {
    "id": "circuit",
@@ -535,7 +586,8 @@
     22
    ],
    "place": "cover of box A",
-   "sits": "black marker"
+   "sits": "black marker; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   }
  ],
  "materials": [
@@ -738,19 +790,23 @@
  "lods": [
   {
    "triangles": 6400,
-   "keeps": "version B 6400, version A 5600: 20 sided pipes with bends of 10 steps, folded box edges, hubs, straps, screws"
+   "keeps": "version B 6400, version A 5600: 20 sided pipes with bends of 10 steps, folded box edges, hubs, straps, screws",
+   "level": "LOD0"
   },
   {
    "triangles": 2100,
-   "keeps": "12 sided pipes, screws in the shading, hubs simple"
+   "keeps": "12 sided pipes, screws in the shading, hubs simple",
+   "level": "LOD1"
   },
   {
    "triangles": 520,
-   "keeps": "8 sided pipes, boxes with door gap painted"
+   "keeps": "8 sided pipes, boxes with door gap painted",
+   "level": "LOD2"
   },
   {
    "triangles": 110,
-   "keeps": "4 sided pipe line and four boxes"
+   "keeps": "4 sided pipe line and four boxes",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -772,7 +828,19 @@
   "Hub, locknut and strap at 250 mm",
   "Round box on the stub"
  ],
- "reuse": [],
+ "reuse": [
+  "Shared part conduit (Conduit and fittings): main-pipe",
+  "Shared part switchgear-box (Steel wall box with hinged cover): low-box-a",
+  "Shared part switchgear-box (Steel wall box with hinged cover): cabinet-b",
+  "Shared part padlock (Padlock): cabinet-b",
+  "Can be made from power-box body: cabinet-b (new height and width, rain lip on top)",
+  "Shared part switchgear-box (Steel wall box with hinged cover): upper-box",
+  "Shared part conduit (Conduit and fittings): short-pipes",
+  "Shared part switchgear-box (Steel wall box with hinged cover): end-box",
+  "Shared part conduit (Conduit and fittings): floor-stub",
+  "Shared part conduit (Conduit and fittings): hubs",
+  "Shared part conduit (Conduit and fittings): straps"
+ ],
  "decisions": [
   {
    "question": "What is the round end on the stub?",
@@ -836,6 +904,134 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "main-pipe",
+   "low-box-a",
+   "cabinet-b",
+   "upper-box",
+   "short-pipes",
+   "end-box",
+   "round-box",
+   "floor-stub",
+   "hubs",
+   "straps",
+   "wires-inside"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "pipe",
+   "original": "Six flat sides, square bends",
+   "real": "Bent threaded pipe with couplings and straps",
+   "photos": [
+    "g9-wall-boxes"
+   ],
+   "build": "Smooth bends, couplings, straps with screws"
+  },
+  {
+   "feature": "boxes",
+   "original": "Closed blocks",
+   "real": "Folded boxes with covers, hubs and lock rings",
+   "photos": [
+    "g16-pb-box"
+   ],
+   "build": "Cover gap, screws, hubs and ring nuts"
+  }
+ ],
+ "shared": {
+  "places": [
+   "harbor walls",
+   "prison walls",
+   "back yards"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US3202881",
+    "source": "https://patents.google.com/patent/US3202881/en",
+    "page": "page 1",
+    "shows": "numbered drawing of case, trim and door"
+   },
+   {
+    "kind": "parts drawing",
+    "title": "Thomas & Betts rigid conduit fittings catalogue",
+    "source": "https://tnb.ca.abb.com/en/pdf-catalogues/fittings-and-conduit-systems/industrial-fittings/rigid-and-intermediate-metal-conduit-fittings.pdf",
+    "page": "page 1",
+    "shows": "hubs, straps, elbows and bushings with order numbers and sizes"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "conduit",
+    "name": "Conduit and fittings",
+    "parts": [
+     "main-pipe",
+     "short-pipes",
+     "hubs",
+     "straps",
+     "floor-stub"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "alarm",
+     "backup-lighting",
+     "breaker-box",
+     "power-box",
+     "main-power-door",
+     "fire-alarm-pull-station"
+    ]
+   },
+   {
+    "kit": "switchgear-box",
+    "name": "Steel wall box with hinged cover",
+    "parts": [
+     "low-box-a",
+     "cabinet-b",
+     "upper-box",
+     "end-box"
+    ],
+    "how": "one build at five sizes",
+    "also_in": [
+     "breaker-box",
+     "power-box",
+     "fire-hose-box",
+     "fire-cabinet"
+    ]
+   },
+   {
+    "kit": "padlock",
+    "name": "Padlock",
+    "parts": [
+     "cabinet-b"
+    ],
+    "how": "one build",
+    "also_in": [
+     "steel-exterior-door"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "cabinet-b",
+    "made_from": "power-box body",
+    "change": "new height and width, rain lip on top"
+   }
+  ]
+ },
  "photo_sources": {
   "g9-wall-boxes": {
    "object": "main power door",

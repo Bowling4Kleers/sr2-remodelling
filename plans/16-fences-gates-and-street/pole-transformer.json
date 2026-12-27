@@ -49,7 +49,7 @@
   ],
   "result": "transformer: nothing listed; power box: Fallman Electrics, the electrical brand of the game",
   "chosen": "Fallman Electrics",
-  "file": "fallman-electrics.png",
+  "file": "Library\\brands\\logos\\fallman-electrics.png",
   "texture": "a01_electronics_tm",
   "shown": "name in plain letters 10 high on the data plate; the picture logo is not needed at this size"
  },
@@ -254,7 +254,14 @@
     "drip marks",
     "brass cap green"
    ],
-   "count": 2
+   "count": 2,
+   "made_from": [
+    {
+     "model": "16-fences-gates-and-street/utility-pole",
+     "part": "insulatorsx8",
+     "change": "taller, more sheds, grey glaze"
+    }
+   ]
   },
   {
    "id": "top-clamps",
@@ -417,6 +424,15 @@
    "photos": [
     "g16-tr-hanger",
     "g16-tr-lids"
+   ],
+   "standard": "hex-bolt-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/8: 16 | 24 | - | 0.25 | 0.360 | 1 | 1.25 | 0.620 | 0.563",
+   "measured": [
+    14.3,
+    14.3,
+    110
    ]
   },
   {
@@ -435,6 +451,15 @@
    "photos": [
     "g16-tr-hvbush",
     "g16-tr-lids"
+   ],
+   "standard": "hex-bolt-5-16",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "5/16: 18 | 24 | - | 0.219 | 0.298 | 0.875 | 1.125 | 0.552 | 0.5",
+   "measured": [
+    12.7,
+    12.7,
+    26
    ]
   },
   {
@@ -444,8 +469,8 @@
    "drive": "hex",
    "finish": "bronze color, dull",
    "size_mm": [
-    19,
-    19,
+    19.05,
+    19.05,
     55
    ],
    "count": 6,
@@ -453,6 +478,15 @@
    "photos": [
     "g16-tr-spades",
     "g16-tr-lvbush"
+   ],
+   "standard": "hex-bolt-1-2",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/2: 13 | 20 | - | 0.344 | 0.482 | 1.25 | 1.5 | 0.826 | 3/4",
+   "measured": [
+    19,
+    19,
+    55
    ]
   },
   {
@@ -462,14 +496,23 @@
    "drive": "square",
    "finish": "rusty zinc",
    "size_mm": [
-    24,
-    24,
+    23.81,
+    23.81,
     60
    ],
    "count": 2,
    "where": "hangers to bracket or wall frame",
    "photos": [
     "g16-tr-hanger"
+   ],
+   "standard": "square-bolt-5-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_1",
+   "says": "5/8: 11 | 18 | 27/64 | 0.605 | 1.5 | 1.75 | 15/16 | 1.244",
+   "measured": [
+    24,
+    24,
+    60
    ]
   },
   {
@@ -479,14 +522,23 @@
    "drive": "hex",
    "finish": "zinc, rust run",
    "size_mm": [
-    19,
-    19,
+    19.05,
+    19.05,
     100
    ],
    "count": 8,
    "where": "wall frame feet, wall version only",
    "photos": [
     "g11-pu-gimtrac"
+   ],
+   "standard": "hex-bolt-1-2",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/2: 13 | 20 | - | 0.344 | 0.482 | 1.25 | 1.5 | 0.826 | 3/4",
+   "measured": [
+    19,
+    19,
+    100
    ]
   }
  ],
@@ -504,7 +556,8 @@
     150
    ],
    "place": "street side, middle of the tank",
-   "sits": "flat black paint"
+   "sits": "flat black paint",
+   "only_here": false
   },
   {
    "id": "maker",
@@ -515,7 +568,8 @@
     10
    ],
    "place": "head line of the data plate",
-   "sits": "etched print"
+   "sits": "etched print",
+   "only_here": false
   },
   {
    "id": "warning",
@@ -526,7 +580,8 @@
     70
    ],
    "place": "below the side terminals",
-   "sits": "flat sticker"
+   "sits": "flat sticker",
+   "only_here": false
   },
   {
    "id": "terminal-names",
@@ -537,7 +592,8 @@
     20
    ],
    "place": "above each side terminal",
-   "sits": "flat paint"
+   "sits": "flat paint",
+   "only_here": false
   }
  ],
  "materials": [
@@ -771,19 +827,23 @@
  "lods": [
   {
    "triangles": 6900,
-   "keeps": "pole version 6500, wall version 6900: 40 sided can, round sheds, clamps, terminals, valve and bolts"
+   "keeps": "pole version 6500, wall version 6900: 40 sided can, round sheds, clamps, terminals, valve and bolts",
+   "level": "LOD0"
   },
   {
    "triangles": 2300,
-   "keeps": "24 sides, small bolts in the shading, terminals simple"
+   "keeps": "24 sides, small bolts in the shading, terminals simple",
+   "level": "LOD1"
   },
   {
    "triangles": 560,
-   "keeps": "14 sides, sheds as two cones each, frame as bars"
+   "keeps": "14 sides, sheds as two cones each, frame as bars",
+   "level": "LOD2"
   },
   {
    "triangles": 96,
-   "keeps": "8 sides, two cones"
+   "keeps": "8 sides, two cones",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -806,7 +866,8 @@
   "From the road below"
  ],
  "reuse": [
-  "bracket slots of utility-pole version B"
+  "bracket slots of utility-pole version B",
+  "Can be made from utility-pole insulatorsx8: bushings (taller, more sheds, grey glaze)"
  ],
  "decisions": [
   {
@@ -904,6 +965,113 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "tank",
+   "lid",
+   "lid-band",
+   "bushings",
+   "top-clamps",
+   "side-terminals",
+   "relief-valve",
+   "ground-pad",
+   "plates"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "bushings",
+   "original": "Two stacked cones",
+   "real": "Glazed porcelain with drooping sheds",
+   "photos": [
+    "g16-tr-hvbush"
+   ],
+   "build": "Turned sheds with undercut and glaze"
+  },
+  {
+   "feature": "tank",
+   "original": "Plain cylinder",
+   "real": "Rolled can with weld, band, lid and brackets",
+   "photos": [
+    "g16-tr-hanger"
+   ],
+   "build": "Lid band with bolt, weld seam, hanger brackets"
+  }
+ ],
+ "shared": {
+  "places": [
+   "road poles",
+   "building walls"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US3462645",
+    "source": "https://patents.google.com/patent/US3462645/en",
+    "page": "page 1",
+    "shows": "tank, cover, bushings, hanger lugs and terminals"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US2910261",
+    "source": "https://patents.google.com/patent/US2910261/en",
+    "page": "page 1",
+    "shows": "mounting bracket with bands and bolts"
+   }
+  ],
+  "parts": [
+   {
+    "part": "tank",
+    "real_name": "transformer tank",
+    "number": "ref 10"
+   },
+   {
+    "part": "lid",
+    "real_name": "cover",
+    "number": "ref 18"
+   },
+   {
+    "part": "bushings",
+    "real_name": "bushing assembly",
+    "number": "ref 20 and 30"
+   },
+   {
+    "part": "pole-hangers",
+    "real_name": "hanger lug",
+    "number": "ref 40"
+   },
+   {
+    "part": "side-terminals",
+    "real_name": "terminal",
+    "number": "ref 36"
+   },
+   {
+    "part": "wall-frame",
+    "real_name": "bridging member and side members",
+    "number": "ref 6 and 4"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "bushings",
+    "made_from": "utility-pole insulators",
+    "change": "taller, more sheds, grey glaze"
+   }
+  ]
+ },
  "photo_sources": {
   "g16-tr-whole": {
    "object": "pole transformer",

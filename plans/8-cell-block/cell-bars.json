@@ -183,6 +183,9 @@
     "lock bolt slot 20 deep",
     "bright rubbed edge beside the door",
     "old filled bolt holes"
+   ],
+   "shared_part": [
+    "jail-bar"
    ]
   },
   {
@@ -201,6 +204,9 @@
    "details": [
     "rust line at the floor",
     "mop dirt in the inner corner"
+   ],
+   "shared_part": [
+    "jail-bar"
    ]
   },
   {
@@ -241,6 +247,9 @@
     "rust line along the lower front edge",
     "bare worn upper face where hands rest",
     "scratched tally marks"
+   ],
+   "shared_part": [
+    "jail-bar"
    ]
   },
   {
@@ -281,6 +290,9 @@
     "grey metal on the flanks where paint is rubbed off",
     "chips to black iron 5 to 40 long",
     "one bar bent 14 in one of the variants"
+   ],
+   "shared_part": [
+    "jail-bar"
    ]
   },
   {
@@ -300,6 +312,9 @@
    "details": [
     "dust on the header between them",
     "unworn paint, brush marks"
+   ],
+   "shared_part": [
+    "jail-bar"
    ]
   }
  ],
@@ -311,13 +326,22 @@
    "drive": "slotted, filled with paint",
    "finish": "painted",
    "size_mm": [
-    12,
+    19.0,
+    7.68,
     90
    ],
    "count": 8,
    "where": "two through the floor bar at each post, 50 apart in depth",
    "photos": [
     "g8-riot-esp-gate"
+   ],
+   "standard": "hex-bolt-m12",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 12: 1.75 | 19 | 7.68 | 7.32 | 7.79 | 7.21",
+   "measured": [
+    12,
+    90
    ]
   }
  ],
@@ -339,7 +363,8 @@
     14
    ],
    "place": "upper face of the 1340 crossbar, cell side, in one of three variants",
-   "sits": "cut 0.2 into the paint"
+   "sits": "cut 0.2 into the paint",
+   "only_here": false
   }
  ],
  "materials": [
@@ -436,19 +461,23 @@
  "lods": [
   {
    "triangles": 5600,
-   "keeps": "One cell: 14-side bars, punched rings, header groove, stop blocks, bolts, bent bar variant"
+   "keeps": "One cell: 14-side bars, punched rings, header groove, stop blocks, bolts, bent bar variant",
+   "level": "LOD0"
   },
   {
    "triangles": 1900,
-   "keeps": "8-side bars without rings, crossbars with one bevel"
+   "keeps": "8-side bars without rings, crossbars with one bevel",
+   "level": "LOD1"
   },
   {
    "triangles": 560,
-   "keeps": "4-side bars, flat crossbars, posts and header"
+   "keeps": "4-side bars, flat crossbars, posts and header",
+   "level": "LOD2"
   },
   {
    "triangles": 120,
-   "keeps": "Posts, header and crossbars as boxes, round bars as one alpha picture plane per field, used from 30 m"
+   "keeps": "Posts, header and crossbars as boxes, round bars as one alpha picture plane per field, used from 30 m",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -474,7 +503,16 @@
  ],
  "reuse": [
   "cell-door fits this opening and shares spacing and bar build",
-  "cell-sign hangs beside each door"
+  "cell-sign hangs beside each door",
+  "Shared part jail-bar (Jail bars through flat crossbars): posts",
+  "Shared part jail-bar (Jail bars through flat crossbars): floor-bar",
+  "Shared part jail-bar (Jail bars through flat crossbars): crossbars",
+  "Can become cell-door crossbars: crossbars",
+  "Shared part jail-bar (Jail bars through flat crossbars): round-bars",
+  "Can become cell-door long-bars: round-bars",
+  "Can become floor-grating A2-gate-bars: round-bars",
+  "Can become sewer-pipe P5-upright-barsx30: round-bars",
+  "Shared part jail-bar (Jail bars through flat crossbars): short-bars"
  ],
  "decisions": [
   {
@@ -502,6 +540,106 @@
    "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
   ],
   "keep": "outline, proportions and colors of the original"
+ },
+ "needs": {
+  "photo of the part alone": [
+   "posts",
+   "floor-bar",
+   "top-plate",
+   "crossbars",
+   "header",
+   "round-bars",
+   "short-bars"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "bars",
+   "original": "Thin four-sided sticks",
+   "real": "Round 7/8 inch bars through punched crossbars",
+   "photos": [
+    "g8-bunk-white-bars"
+   ],
+   "build": "Round bars through real holes, small gap"
+  },
+  {
+   "feature": "joints",
+   "original": "Bars cut through the flat bar",
+   "real": "Welded and ground posts with lap plates",
+   "photos": [
+    "g8-bunk-cell-row"
+   ],
+   "build": "Welds, bolts at the floor and top plates"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison cell block",
+   "police cells"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US1007316",
+    "source": "https://patents.google.com/patent/US1007316/en",
+    "page": "page 1",
+    "shows": "cell front, bars, gear rack, brackets"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US1855756",
+    "source": "https://patents.google.com/patent/US1855756/en",
+    "page": "page 1",
+    "shows": "bar joint: arms, hooks, web and bracket"
+   }
+  ],
+  "parts": [
+   {
+    "part": "round-bars",
+    "real_name": "guard bar",
+    "number": "ref 17"
+   },
+   {
+    "part": "crossbars",
+    "real_name": "bar with openings",
+    "number": "ref 8"
+   },
+   {
+    "part": "header",
+    "real_name": "box casing with rack",
+    "number": "ref 13 and 7"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "jail-bar",
+    "name": "Jail bars through flat crossbars",
+    "parts": [
+     "round-bars",
+     "short-bars",
+     "crossbars",
+     "posts",
+     "floor-bar"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "cell-door"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g8-bunk-cell-row": {

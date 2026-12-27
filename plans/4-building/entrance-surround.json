@@ -179,14 +179,23 @@
    "drive": "cross recess worn round",
    "finish": "steel, polished",
    "size_mm": [
-    12.7,
-    12.7,
+    11.42,
+    11.42,
     25
    ],
    "count": 18,
    "where": "six in each sill piece",
    "photos": [
     "g4-pintorx-flat"
+   ],
+   "standard": "flat-1-4",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FLAT 1/4: A 0.477/0.422, H 0.153/None in",
+   "measured": [
+    12.7,
+    12.7,
+    25
    ]
   },
   {
@@ -196,8 +205,8 @@
    "drive": "six-lobe with center pin",
    "finish": "dull zinc",
    "size_mm": [
-    17.5,
-    17.5,
+    18.49,
+    18.49,
     60
    ],
    "count": 14,
@@ -205,6 +214,15 @@
    "photos": [
     "g4-pintorx-button",
     "g4-headdetail"
+   ],
+   "standard": "pan-3-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 3/8: A 0.74/0.716, H 0.212/0.195 in",
+   "measured": [
+    17.5,
+    17.5,
+    60
    ]
   },
   {
@@ -222,7 +240,8 @@
    "where": "blind arch, both faces, at x 1910 and 2710, z 2900 and 3260",
    "photos": [
     "g4-lintelspall"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -640,7 +659,7 @@
   "sources": [
    "https://www.traditionalbuilding.com/product-report/entryway-to-the-past",
    "https://www.clarkpacific.com/resource_group/prefabricated-precast-facade-design-details-specs/",
-   "README.md",
+   "Portal/README.md",
    "https://forum.nachi.org/t/brown-streaks-on-basement-walls/122816",
    "https://sah-archipedia.org/buildings/TN-01-037-0026"
   ],
@@ -679,20 +698,24 @@
  },
  "lods": [
   {
-   "triangles": 9000,
-   "keeps": "wall block with grooves, base, both arch panels, trims, steel stop, sill, smooth arch rim, chipped corners"
+   "triangles": 8000,
+   "keeps": "wall block with grooves, base, both arch panels, trims, steel stop, sill, smooth arch rim, chipped corners",
+   "level": "LOD0"
   },
   {
    "triangles": 3500,
-   "keeps": "grooves as geometry, chips in the normal map"
+   "keeps": "grooves as geometry, chips in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 1100,
-   "keeps": "smooth arches in 16 steps, grooves in the normal map"
+   "keeps": "smooth arches in 16 steps, grooves in the normal map",
+   "level": "LOD2"
   },
   {
    "triangles": 300,
-   "keeps": "block, trims, blind arch and band as in the original"
+   "keeps": "block, trims, blind arch and band as in the original",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -777,6 +800,38 @@
  ],
  "shared": {
   "single": "One portal between hall and infirmary of the prison and its copy in the online version of the building."
+ },
+ "needs": {
+  "photo of the part alone": [
+   "grooves",
+   "base-course",
+   "door-trim"
+  ],
+  "larger photo of the part": [
+   "blind-arch",
+   "arch-band"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "Clark Pacific precast facade guide",
+    "source": "https://www.clarkpacific.com/resource_group/prefabricated-precast-facade-design-details-specs/",
+    "page": "page 1",
+    "shows": "reveal and joint sizes, corner shapes"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "original drawing of a 1930s concrete portal (HABS sheet)",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
  },
  "photo_sources": {
   "g4-bronzeentry": {

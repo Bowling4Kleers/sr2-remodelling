@@ -121,6 +121,9 @@
    "details": [
     "Edge lines 0.28 mm apart in the normal map",
     "Block shifted 2 mm to the right at the lower end"
+   ],
+   "shared_part": [
+    "papers"
    ]
   },
   {
@@ -139,6 +142,9 @@
    "details": [
     "Old folded corner 28 mm at the upper left of the third sheet",
     "Soft wave 2 mm over the width"
+   ],
+   "shared_part": [
+    "papers"
    ]
   },
   {
@@ -213,7 +219,8 @@
    "where": "in the band, 60 mm from each side",
    "photos": [
     "g3-pad-worn"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "marks": [
@@ -422,19 +429,23 @@
  "lods": [
   {
    "triangles": 1200,
-   "keeps": "stepped block, three curved sheets, torn remains, band, board"
+   "keeps": "stepped block, three curved sheets, torn remains, band, board",
+   "level": "LOD0"
   },
   {
    "triangles": 420,
-   "keeps": "block, one curved sheet, band, board"
+   "keeps": "block, one curved sheet, band, board",
+   "level": "LOD1"
   },
   {
    "triangles": 120,
-   "keeps": "block with band and board"
+   "keeps": "block with band and board",
+   "level": "LOD2"
   },
   {
    "triangles": 24,
-   "keeps": "two flat boxes"
+   "keeps": "two flat boxes",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -478,7 +489,14 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
- "reuse": [],
+ "reuse": [
+  "Shared part papers (Printed letters and paper stacks): page-block",
+  "Can become books-and-magazines page-block: page-block",
+  "Can become wall-calendar month-pad: page-block",
+  "Shared part papers (Printed letters and paper stacks): loose-sheets",
+  "Can become filing-rack paper-stack: loose-sheets",
+  "Can become guard-booth-radio-and-mini-tv board: board"
+ ],
  "open": [],
  "class": "simple",
  "limits": [
@@ -522,6 +540,58 @@
    "prison infirmary desk",
    "the same note pad stands in ten parts of the game"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "page-block",
+   "loose-sheets",
+   "stubs",
+   "band"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "form",
+    "title": "Oklahoma Department of Corrections form DOC 140117B, sick call log, revision 11/03",
+    "source": "https://web.archive.org/web/20031212233946/http://www.doc.state.ok.us:80/Offtech/140117b.pdf",
+    "page": "page 1",
+    "shows": "every column head and the printed line pattern of a real prison sick call log"
+   }
+  ],
+  "parts": [
+   {
+    "part": "loose-sheets",
+    "real_name": "sick call log form",
+    "number": "DOC 140117B"
+   }
+  ],
+  "still_needed": [
+   "maker's sheet of a legal pad: sheet size, perforation, board; text on the form is rewritten for Ultor",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "papers",
+    "name": "Printed letters and paper stacks",
+    "parts": [
+     "page-block",
+     "loose-sheets"
+    ],
+    "how": "one print set",
+    "also_in": [
+     "envelope",
+     "trash-bin",
+     "loose-trash",
+     "filing-rack",
+     "guard-booth-radio-and-mini-tv"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g3-pad-worn": {

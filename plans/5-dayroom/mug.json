@@ -133,6 +133,9 @@
     "not perfectly round, 0.6 mm",
     "soft turning rings inside 0.1 mm deep",
     "glaze thicker in the step"
+   ],
+   "shared_part": [
+    "crockery"
    ]
   },
   {
@@ -171,6 +174,9 @@
    "details": [
     "ragged glaze edge line",
     "two chips of 2 mm"
+   ],
+   "shared_part": [
+    "crockery"
    ]
   }
  ],
@@ -303,20 +309,24 @@
  },
  "lods": [
   {
-   "triangles": 2300,
-   "keeps": "round cup in and out, lip, oval handle with blends, foot ring"
+   "triangles": 1500,
+   "keeps": "round cup in and out, lip, oval handle with blends, foot ring",
+   "level": "LOD0"
   },
   {
    "triangles": 800,
-   "keeps": "cup, handle, foot"
+   "keeps": "cup, handle, foot",
+   "level": "LOD1"
   },
   {
    "triangles": 250,
-   "keeps": "cup and handle"
+   "keeps": "cup and handle",
+   "level": "LOD2"
   },
   {
    "triangles": 80,
-   "keeps": "simple cup and handle"
+   "keeps": "simple cup and handle",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -336,7 +346,9 @@
   "close-up of the handle joint"
  ],
  "reuse": [
-  "nothing shared"
+  "nothing shared",
+  "Shared part crockery (Glazed china): body",
+  "Shared part crockery (Glazed china): foot-ring"
  ],
  "decisions": [
   {
@@ -391,6 +403,38 @@
  ],
  "shared": {
   "single": "Stands on the coffee table of the prison dayroom, and as a copy in the riot version of the same room."
+ },
+ "needs": {
+  "larger photo of the part": [
+   "handle"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "no list exists; one stoneware mug with handle and foot, own photos are still to be collected",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "crockery",
+    "name": "Glazed china",
+    "parts": [
+     "body",
+     "foot-ring"
+    ],
+    "how": "glaze, foot ring",
+    "also_in": [
+     "plate",
+     "ashtray"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g5-mug-group": {

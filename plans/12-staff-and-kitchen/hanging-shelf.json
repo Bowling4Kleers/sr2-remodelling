@@ -58,7 +58,8 @@
    "photos": [
     "g12-sh-loop2",
     "g12-sh-loop4"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "board-screws",
@@ -67,15 +68,24 @@
    "drive": "Phillips no. 2",
    "finish": "zinc, dull",
    "size_mm": [
-    8.5,
-    8.5,
-    2.8
+    9.27,
+    9.27,
+    2.65
    ],
    "count": 4,
    "where": "top run of each bracket, 90 and 380 mm from the wall, seen from below",
    "photos": [
     "g12-sh-below3",
     "g12-sh-below"
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in",
+   "measured": [
+    8.5,
+    8.5,
+    2.8
    ]
   }
  ],
@@ -424,19 +434,23 @@
  "lods": [
   {
    "triangles": 900,
-   "keeps": "sagging board, both breaks with core, loop brackets with round bends, screws below"
+   "keeps": "sagging board, both breaks with core, loop brackets with round bends, screws below",
+   "level": "LOD0"
   },
   {
    "triangles": 340,
-   "keeps": "board with sag, one corner break, brackets with single bends"
+   "keeps": "board with sag, one corner break, brackets with single bends",
+   "level": "LOD1"
   },
   {
    "triangles": 110,
-   "keeps": "board and brackets as thin flat strips"
+   "keeps": "board and brackets as thin flat strips",
+   "level": "LOD2"
   },
   {
    "triangles": 36,
-   "keeps": "board and two slopes in the original outline"
+   "keeps": "board and two slopes in the original outline",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -462,6 +476,67 @@
    "why": "The original texture is the grey cubicle plastic and the block is solid and 52 mm thick, which is too heavy for a folded steel shelf."
   }
  ],
+ "needs": {
+  "larger photo of the part": [
+   "underside-sheet"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "board",
+   "original": "Grey block",
+   "real": "Chipboard under laminate, chipped at the front",
+   "photos": [
+    "g12-sh-chip"
+   ],
+   "build": "Laminate edge line, two real breaks showing chips"
+  },
+  {
+   "feature": "bracket",
+   "original": "Four-sided frame of straight strips",
+   "real": "One bent flat bar with a weld",
+   "photos": [
+    "g12-sh-loop1"
+   ],
+   "build": "Bent bar with radius, holes, screws and washers"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison staff lockers",
+   "stores"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US1083763",
+    "source": "https://patents.google.com/patent/US1083763/en",
+    "page": "page 1",
+    "shows": "one piece shelf bracket with slot and holes"
+   }
+  ],
+  "parts": [
+   {
+    "part": "bracket-loop",
+    "real_name": "bracket arm",
+    "number": "ref 14"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g12-sh-loop2": {
    "object": "hanging shelf",

@@ -319,14 +319,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    9.5,
-    3,
+    9.27,
+    9.27,
     38
    ],
    "count": 2,
    "where": "slots of the rear strip, 180 mm apart",
    "photos": [
     "ward-sharp2"
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in",
+   "measured": [
+    9.5,
+    3,
+    38
    ]
   },
   {
@@ -344,7 +353,8 @@
    "where": "behind the lock box",
    "photos": [
     "ward-sharp0"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -651,20 +661,24 @@
  },
  "lods": [
   {
-   "triangles": 14800,
-   "keeps": "double walls, tray, contents, wire bends, lock"
+   "triangles": 12000,
+   "keeps": "double walls, tray, contents, wire bends, lock",
+   "level": "LOD0"
   },
   {
    "triangles": 4800,
-   "keeps": "contents simplified, wires 8-sided"
+   "keeps": "contents simplified, wires 8-sided",
+   "level": "LOD1"
   },
   {
    "triangles": 1200,
-   "keeps": "single walls, flat label"
+   "keeps": "single walls, flat label",
+   "level": "LOD2"
   },
   {
    "triangles": 170,
-   "keeps": "bin, hood, wire cards"
+   "keeps": "bin, hood, wire cards",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -719,6 +733,42 @@
  ],
  "shared": {
   "single": "One bin on the exam wall of the infirmary, with its own start date written on the label."
+ },
+ "needs": {
+  "photo of the part alone": [
+   "bin",
+   "hood",
+   "drop-tray",
+   "flap",
+   "contents",
+   "holder",
+   "lock-box",
+   "labels"
+  ],
+  "larger photo of the part": [
+   "rim-lid"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Sharps container with counterbalanced door, US 5,076,429",
+    "source": "https://patents.google.com/patent/US5076429",
+    "page": "page 1",
+    "shows": "bin, lid, tray and flap with numbers"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "already built with its own full list; only notes, look and publishing are left",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
  },
  "photo_sources": {
   "ward-sharp0": {

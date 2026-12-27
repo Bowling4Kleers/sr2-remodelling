@@ -195,6 +195,9 @@
    "material": "White paper",
    "details": [
     "Top sheets shifted 3 mm"
+   ],
+   "shared_part": [
+    "papers"
    ]
   }
  ],
@@ -366,19 +369,23 @@
  "lods": [
   {
    "triangles": 480,
-   "keeps": "swollen body, flap with lifted end, seam and pale paper line"
+   "keeps": "swollen body, flap with lifted end, seam and pale paper line",
+   "level": "LOD0"
   },
   {
    "triangles": 150,
-   "keeps": "body and flap"
+   "keeps": "body and flap",
+   "level": "LOD1"
   },
   {
    "triangles": 40,
-   "keeps": "flat box with soft middle"
+   "keeps": "flat box with soft middle",
+   "level": "LOD2"
   },
   {
    "triangles": 12,
-   "keeps": "one flat closed box"
+   "keeps": "one flat closed box",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -413,7 +420,10 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
- "reuse": [],
+ "reuse": [
+  "Can become drug-bag film: body",
+  "Shared part papers (Printed letters and paper stacks): contents"
+ ],
  "open": [],
  "class": "sheet",
  "limits": [
@@ -457,6 +467,46 @@
    "prison infirmary desk",
    "multiplayer copy of the prison"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "body",
+   "flap",
+   "seam",
+   "lower-fold"
+  ],
+  "larger photo of the part": [
+   "contents"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "maker's sheet for a 10 x 13 in catalogue envelope with flap, seam and gum sizes",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "papers",
+    "name": "Printed letters and paper stacks",
+    "parts": [
+     "contents"
+    ],
+    "how": "one print set",
+    "also_in": [
+     "ward-log",
+     "trash-bin",
+     "loose-trash",
+     "filing-rack",
+     "guard-booth-radio-and-mini-tv"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g3-envelope": {

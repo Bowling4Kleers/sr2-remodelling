@@ -141,6 +141,16 @@
     "shallow dished ring 52 mm wide around the handle on the inner face",
     "ground casting stub on one side, 12 mm wide",
     "small sand pits 0.5 to 2 mm"
+   ],
+   "shared_part": [
+    "dumbbell"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/dumbbell-45",
+     "part": "heads",
+     "change": "smaller, new number"
+    }
    ]
   },
   {
@@ -161,6 +171,9 @@
     "numbers with 1 mm rounded edges and sloped walls",
     "paint pooled in the corners",
     "on the left head the number reads turned by 180 degrees"
+   ],
+   "shared_part": [
+    "dumbbell"
    ]
   },
   {
@@ -180,6 +193,9 @@
    "details": [
     "knurl flattened in the grip middle",
     "dark rust and paint overlap at the collars"
+   ],
+   "shared_part": [
+    "dumbbell"
    ]
   }
  ],
@@ -341,20 +357,24 @@
  },
  "lods": [
   {
-   "triangles": 2400,
-   "keeps": "two rounded heads, sunk fields with raised numbers, grip and collars"
+   "triangles": 1500,
+   "keeps": "two rounded heads, sunk fields with raised numbers, grip and collars",
+   "level": "LOD0"
   },
   {
    "triangles": 800,
-   "keeps": "heads with one bevel, fields, grip"
+   "keeps": "heads with one bevel, fields, grip",
+   "level": "LOD1"
   },
   {
    "triangles": 240,
-   "keeps": "heads and grip"
+   "keeps": "heads and grip",
+   "level": "LOD2"
   },
   {
    "triangles": 72,
-   "keeps": "two plain heads and bar"
+   "keeps": "two plain heads and bar",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -374,7 +394,12 @@
   "lying on the floor beside the 45 lb one: same family, different size and wear"
  ],
  "reuse": [
-  "handle and numeral set shared by dumbbell-20, dumbbell-45 and the dumbbells on dumbbell-rack"
+  "handle and numeral set shared by dumbbell-20, dumbbell-45 and the dumbbells on dumbbell-rack",
+  "Shared part dumbbell (Rubber or iron hexagon dumbbell): heads",
+  "Can be made from dumbbell-45 heads: heads (smaller, new number)",
+  "Can become dumbbell-rack dumbbells-small: heads",
+  "Shared part dumbbell (Rubber or iron hexagon dumbbell): number-fields",
+  "Shared part dumbbell (Rubber or iron hexagon dumbbell): handle"
  ],
  "decisions": [
   {
@@ -436,6 +461,49 @@
  "shared": {
   "single": "One loose piece in the weight area of the prison yard; the rack beside it holds others of the same form."
  },
+ "needs": {
+  "larger photo of the part": [
+   "heads"
+  ],
+  "photo of the part alone": [
+   "number-fields",
+   "handle"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Body-Solid hex dumbbell table with head and handle sizes for 20 lb",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "dumbbell",
+    "name": "Rubber or iron hexagon dumbbell",
+    "parts": [
+     "heads",
+     "handle",
+     "number-fields"
+    ],
+    "how": "the rack uses the two models",
+    "also_in": [
+     "dumbbell-45",
+     "dumbbell-rack"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "heads",
+    "made_from": "dumbbell-45 heads",
+    "change": "smaller, new number"
+   }
+  ]
+ },
  "photo_sources": {
   "g5-db-sdx20": {
    "object": "dumbbell 20",
@@ -445,6 +513,11 @@
   "g5-db-sdx35": {
    "object": "dumbbell 20",
    "source": "https://www.fitnessfactory.com/item/body-solid-cast-iron-hex-dumbbell-sets",
+   "license": "unstated, reference use only"
+  },
+  "g5-db-2002": {
+   "object": "Cast iron hex dumbbells, 20 lb, Fitness Factory shop picture of February 2002",
+   "source": "https://web.archive.org/web/20020226165539/http://fitnessfactory.com:80/FitnessFactory31/itm_img/hexdumbells.jpg",
    "license": "unstated, reference use only"
   }
  }

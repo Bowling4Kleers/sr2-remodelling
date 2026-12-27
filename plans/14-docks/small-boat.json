@@ -253,7 +253,8 @@
    "sits": "cast, raised 6, half eaten by rust",
    "brand": "ULTOR",
    "brand_file": "none, plain text",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   }
  ],
  "materials": [
@@ -413,19 +414,23 @@
  "lods": [
   {
    "triangles": 3600,
-   "keeps": "thick blades with hollow face, bite, cap pockets, shell meshes"
+   "keeps": "thick blades with hollow face, bite, cap pockets, shell meshes",
+   "level": "LOD0"
   },
   {
    "triangles": 1300,
-   "keeps": "blades with 40 faces per side, plain cap, shells as cards"
+   "keeps": "blades with 40 faces per side, plain cap, shells as cards",
+   "level": "LOD1"
   },
   {
    "triangles": 420,
-   "keeps": "blades and hub near the original"
+   "keeps": "blades and hub near the original",
+   "level": "LOD2"
   },
   {
    "triangles": 96,
-   "keeps": "three flat blades and a cone"
+   "keeps": "three flat blades and a cone",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -466,6 +471,57 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "hub-drum",
+   "bore",
+   "shell-growth",
+   "sand-drift"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "blades",
+   "original": "Straight plates",
+   "real": "Twisted blades thick at the root",
+   "photos": [
+    "g14-prop-old"
+   ],
+   "build": "Real twist, thick root fillet, thin worn edge"
+  },
+  {
+   "feature": "growth",
+   "original": "A brown picture",
+   "real": "Barnacles and worm tubes",
+   "photos": [
+    "g14-prop-old"
+   ],
+   "build": "Clusters in the corners, bare on the edges"
+  }
+ ],
+ "shared": {
+  "places": [
+   "sea floor",
+   "shipyards"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "propeller drawing with pitch, blade outline and boss sizes; a propeller maker's sheet",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g14-prop-front": {
    "object": "small boat",

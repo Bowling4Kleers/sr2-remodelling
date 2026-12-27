@@ -196,6 +196,9 @@
     "spot weld dimples 6 mm wide along the inner folds",
     "unit joints 1 mm",
     "slight oil-canning of 1.5 mm in the end panels"
+   ],
+   "shared_part": [
+    "steel-case-shell"
    ]
   },
   {
@@ -217,6 +220,9 @@
     "inner pan seam 1 mm",
     "two rubber bumper dots inside",
     "one door sags 2 mm at the free side"
+   ],
+   "shared_part": [
+    "framed-glass-door"
    ]
   },
   {
@@ -236,6 +242,9 @@
    "details": [
     "bend slightly flattened on the inside",
     "one pull loose and turned by 3 degrees"
+   ],
+   "shared_part": [
+    "wire-pull"
    ]
   },
   {
@@ -256,6 +265,9 @@
     "0.5 mm dark gaps between knuckles",
     "leaf thickness 1.8 mm",
     "paint overlaps the leaf edge"
+   ],
+   "shared_part": [
+    "five-knuckle-hinge"
    ]
   },
   {
@@ -277,6 +289,9 @@
     "flange corners with small gaps",
     "shallow dents",
     "chalk number of the installer"
+   ],
+   "shared_part": [
+    "steel-case-shell"
    ]
   },
   {
@@ -298,6 +313,16 @@
     "double groove 6 mm wide, 5 mm deep in the bottom track",
     "mitre seams at the corners",
     "felt strip at the ends"
+   ],
+   "shared_part": [
+    "framed-glass-door"
+   ],
+   "made_from": [
+    {
+     "model": "9-security-and-visitors/picture-frames",
+     "part": "frame",
+     "change": "longer sides, steel paint"
+    }
    ]
   },
   {
@@ -319,6 +344,9 @@
     "greenish polished edge",
     "finger dimple 2 mm deep",
     "one pane has a corner crack 140 mm long covered with clear yellowed tape"
+   ],
+   "shared_part": [
+    "framed-glass-door"
    ]
   },
   {
@@ -377,6 +405,9 @@
    "details": [
     "bend radius 2 mm",
     "oblong holes every 400 mm"
+   ],
+   "shared_part": [
+    "steel-section"
    ]
   }
  ],
@@ -388,14 +419,23 @@
    "drive": "Phillips #2",
    "finish": "stainless",
    "size_mm": [
-    7,
-    7,
-    2
+    7.0,
+    7.0,
+    2.7
    ],
    "count": 32,
    "where": "four in each hinge, flush in the leaves",
    "photos": [
     "g5-case-hinge"
+   ],
+   "standard": "pan-m3.5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3.5: 0.6 | 7 | 2.7 | 2 | 4.2 | 4",
+   "measured": [
+    7,
+    7,
+    2
    ]
   },
   {
@@ -405,15 +445,24 @@
    "drive": "Phillips #2",
    "finish": "zinc",
    "size_mm": [
-    8,
-    8,
-    2.5
+    7.92,
+    7.92,
+    2.03
    ],
    "count": 8,
    "where": "inside of the doors behind each pull",
    "photos": [
     "g5-case-fh-wall",
     "g5-case-kew-inset"
+   ],
+   "standard": "truss-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "TRUSS 6: A 0.321/0.303, H 0.086/0.074 in",
+   "measured": [
+    8,
+    8,
+    2.5
    ]
   },
   {
@@ -423,14 +472,23 @@
    "drive": "Phillips #2",
    "finish": "zinc, dull",
    "size_mm": [
-    8,
-    8,
-    3
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 20,
    "where": "around the back sheets every 350 to 450 mm",
    "photos": [
     "g5-case-fh-wall"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    8,
+    8,
+    3
    ]
   },
   {
@@ -449,7 +507,8 @@
    "photos": [
     "g5-case-fh-mount",
     "g5-case-fh-wall"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -794,20 +853,24 @@
  },
  "lods": [
   {
-   "triangles": 13000,
-   "keeps": "hinges, screws, tracks, glass edges, slots, clips"
+   "triangles": 8000,
+   "keeps": "hinges, screws, tracks, glass edges, slots, clips",
+   "level": "LOD0"
   },
   {
-   "triangles": 4800,
-   "keeps": "hinges as barrels, slots in the normal map"
+   "triangles": 4000,
+   "keeps": "hinges as barrels, slots in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 1400,
-   "keeps": "doors, pulls as boxes, frame, shelves"
+   "keeps": "doors, pulls as boxes, frame, shelves",
+   "level": "LOD2"
   },
   {
    "triangles": 280,
-   "keeps": "body, door faces, frame, shelves"
+   "keeps": "body, door faces, frame, shelves",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -829,7 +892,17 @@
   "close-up of glass track, pane edge, clip and shelf"
  ],
  "reuse": [
-  "hinge, pull, screws, paint and laminate shared by glass-door-cabinet, long-cabinet and two-door-cabinet"
+  "hinge, pull, screws, paint and laminate shared by glass-door-cabinet, long-cabinet and two-door-cabinet",
+  "Shared part steel-case-shell (Steel casework shell with face frame): body",
+  "Shared part framed-glass-door (Framed glass casework door): doors",
+  "Shared part wire-pull (Wire pull 4 in centers): pulls",
+  "Shared part five-knuckle-hinge (Five-knuckle institutional hinge 2-1/2 in): hinges",
+  "Shared part steel-case-shell (Steel casework shell with face frame): back-panel",
+  "Shared part framed-glass-door (Framed glass casework door): glass-frame",
+  "Can be made from picture-frames frame: glass-frame (longer sides, steel paint)",
+  "Shared part framed-glass-door (Framed glass casework door): glass-panes",
+  "Can become two-door-cabinet body: shelves",
+  "Shared part steel-section (Rolled steel sections): wall-bracket"
  ],
  "decisions": [
   {
@@ -920,6 +993,119 @@
  "shared": {
   "single": "One wall cabinet in the prison kitchen corner above the long base cabinet, and its copy in the online version."
  },
+ "needs": {
+  "photo of the part alone": [
+   "body",
+   "pulls",
+   "back-panel",
+   "glass-panes",
+   "shelves",
+   "slot-strips",
+   "wall-bracket"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "assembly plan",
+    "title": "Kewaunee installation instructions IM-1107",
+    "source": "https://kewaunee.com/wp-content/uploads/2022/04/installation-manual-1107.pdf",
+    "page": "page 6-8",
+    "shows": "hanging a wall case, fixing points"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "Hamilton Inset Steel sheet for the sliding glass bay: track, frame and pull numbers",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "steel-case-shell",
+    "name": "Steel casework shell with face frame",
+    "parts": [
+     "body",
+     "back-panel"
+    ],
+    "how": "one build at five sizes",
+    "also_in": [
+     "base-cabinet",
+     "wall-cabinet",
+     "two-door-cabinet",
+     "visitor-counter-with-glass"
+    ]
+   },
+   {
+    "kit": "wire-pull",
+    "name": "Wire pull 4 in centers",
+    "parts": [
+     "pulls"
+    ],
+    "how": "one build",
+    "also_in": [
+     "base-cabinet",
+     "wall-cabinet",
+     "two-door-cabinet",
+     "lab-desk",
+     "visitor-counter-with-glass",
+     "roll-cart"
+    ]
+   },
+   {
+    "kit": "five-knuckle-hinge",
+    "name": "Five-knuckle institutional hinge 2-1/2 in",
+    "parts": [
+     "hinges"
+    ],
+    "how": "one build",
+    "also_in": [
+     "base-cabinet",
+     "wall-cabinet",
+     "two-door-cabinet",
+     "visitor-counter-with-glass",
+     "tall-locker"
+    ]
+   },
+   {
+    "kit": "framed-glass-door",
+    "name": "Framed glass casework door",
+    "parts": [
+     "doors",
+     "glass-frame",
+     "glass-panes"
+    ],
+    "how": "one build",
+    "also_in": [
+     "visitor-counter-with-glass"
+    ]
+   },
+   {
+    "kit": "steel-section",
+    "name": "Rolled steel sections",
+    "parts": [
+     "wall-bracket"
+    ],
+    "how": "one set of sections",
+    "also_in": [
+     "train-bumper",
+     "scaffolding",
+     "water-tower",
+     "coal-cart",
+     "steel-exterior-door"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "glass-frame",
+    "made_from": "picture-frames frame",
+    "change": "longer sides, steel paint"
+   }
+  ]
+ },
  "photo_sources": {
   "g5-case-old-back": {
    "object": "glass door cabinet",
@@ -949,6 +1135,31 @@
   "g5-case-old-inside": {
    "object": "glass door cabinet",
    "source": "https://www.chairish.com/product/36704510/vintage-steel-bel-geddes-dental-cabinet-by-hamilton",
+   "license": "unstated, reference use only"
+  },
+  "g5-case-fh-cases": {
+   "object": "Fisher Hamilton Inset Steel laboratory casework, catalog of November 2003",
+   "source": "https://web.archive.org/web/20031227080000/http://www.fisherhamilton.com:80/pdf/pdf_catalogs/13143/13143047.PDF",
+   "license": "unstated, reference use only"
+  },
+  "g5-case-kew-inset": {
+   "object": "Kewaunee Research Collection steel casework, brochure printed 08/02",
+   "source": "https://web.archive.org/web/20060320093023/http://www.kewaunee.com/documents/PDFs/Brochures/Steel%20Furniture%20Brochure.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g5-case-fh-shelf": {
+   "object": "Fisher Hamilton Inset Steel laboratory casework, catalog of November 2003",
+   "source": "https://web.archive.org/web/20031227080000/http://www.fisherhamilton.com:80/pdf/pdf_catalogs/13143/13143069.PDF",
+   "license": "unstated, reference use only"
+  },
+  "g5-case-fh-mount": {
+   "object": "Fisher Hamilton Inset Steel laboratory casework, catalog of November 2003",
+   "source": "https://web.archive.org/web/20031227080000/http://www.fisherhamilton.com:80/pdf/pdf_catalogs/13143/13143047.PDF",
+   "license": "unstated, reference use only"
+  },
+  "g5-case-fh-wall": {
+   "object": "Fisher Hamilton Inset Steel laboratory casework, catalog of November 2003",
+   "source": "https://web.archive.org/web/20031227080000/http://www.fisherhamilton.com:80/pdf/pdf_catalogs/13143/13143047.PDF",
    "license": "unstated, reference use only"
   }
  }

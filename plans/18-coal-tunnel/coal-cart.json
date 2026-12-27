@@ -202,6 +202,13 @@
     "rivet rows at both edges of each seam",
     "plates bulge 8 outward between corners",
     "one dent 120 across on the long side facing the tunnel"
+   ],
+   "made_from": [
+    {
+     "model": "14-docks/rusty-dumpster",
+     "part": "box",
+     "change": "sloped sides, heavy rust"
+    }
    ]
   },
   {
@@ -241,6 +248,9 @@
    "details": [
     "coal dust packed on the ledge",
     "weld repair 80 long at one corner"
+   ],
+   "shared_part": [
+    "steel-section"
    ]
   },
   {
@@ -280,6 +290,9 @@
     "triangle plates 120 with four bolts",
     "weld beads at the corners",
     "mud on the lower flange"
+   ],
+   "shared_part": [
+    "steel-section"
    ]
   },
   {
@@ -433,9 +446,9 @@
    "drive": "none",
    "finish": "same rust as the plate",
    "size_mm": [
-    27,
-    27,
-    11
+    28.19,
+    28.19,
+    12.31
    ],
    "count": 196,
    "where": "rows 75 apart along seams, 150 apart on the rim; count from seam lengths",
@@ -443,6 +456,15 @@
     "g18-rv-torn",
     "g18-rv-loose",
     "g18-rv-forth"
+   ],
+   "standard": "button-rivet-5-8",
+   "known": "standard",
+   "source": "https://www.globalfastener.com/standards/detail.php?sid=OTEy",
+   "says": "5/8 in: head 1.157/1.063, height 0.5/0.469 in, ANSI B18.1.2 table 1",
+   "measured": [
+    27,
+    27,
+    11
    ]
   },
   {
@@ -452,15 +474,24 @@
    "drive": "square",
    "finish": "rust and oil",
    "size_mm": [
-    24,
-    24,
-    11
+    23.81,
+    23.81,
+    10.72
    ],
    "count": 16,
    "where": "two per bearing cap, two per foot",
    "photos": [
     "g18-cc-vagoneta",
     "g18-cc-frame"
+   ],
+   "standard": "square-bolt-5-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_1",
+   "says": "5/8: 11 | 18 | 27/64 | 0.605 | 1.5 | 1.75 | 15/16 | 1.244",
+   "measured": [
+    24,
+    24,
+    11
    ]
   },
   {
@@ -478,7 +509,8 @@
    "where": "axle ends and lever pin",
    "photos": [
     "g18-cc-wheels"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -502,15 +534,16 @@
   {
    "id": "prison-stencil",
    "text": "STILWATER CORRECTIONAL",
-   "source": "stilwater-correctional-stencil.png from game texture pi_intsignage_co",
+   "source": "Library/brands/cut/stilwater-correctional-stencil.png from game texture pi_intsignage_co",
    "size_mm": [
     79,
     14
    ],
    "place": "long side, right end below the rim",
-   "sits": "thin white stencil paint, half worn off",
+   "sits": "thin white stencil paint, half worn off; separate removable layer, left off where the prop stands elsewhere",
    "brand": "Stilwater Correctional (stencil)",
-   "sharp_up_to_cm": 7.9
+   "sharp_up_to_cm": 7.9,
+   "only_here": true
   },
   {
    "id": "cart-number",
@@ -521,7 +554,8 @@
     160
    ],
    "place": "both short ends, middle",
-   "sits": "white brush paint, chipped"
+   "sits": "white brush paint, chipped; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   },
   {
    "id": "lever-name",
@@ -532,7 +566,8 @@
     28
    ],
    "place": "front shoulder of the lever base",
-   "sits": "cast letters raised 2"
+   "sits": "cast letters raised 2",
+   "only_here": false
   }
  ],
  "materials": [
@@ -746,20 +781,24 @@
  },
  "lods": [
   {
-   "triangles": 14800,
-   "keeps": "cart 11200 with rivet domes of 14 triangles, 90 stones, wheels 28 sides, chain; lever 1100; heap surface 2500"
+   "triangles": 12000,
+   "keeps": "cart 11200 with rivet domes of 14 triangles, 90 stones, wheels 28 sides, chain; lever 1100; heap surface 2500",
+   "level": "LOD0"
   },
   {
-   "triangles": 5200,
-   "keeps": "rivets in the normal map, 30 stones, wheels 16 sides, chain as bars"
+   "triangles": 5000,
+   "keeps": "rivets in the normal map, 30 stones, wheels 16 sides, chain as bars",
+   "level": "LOD1"
   },
   {
    "triangles": 1300,
-   "keeps": "plain plates with rim and ledge, heap 200, wheels 10 sides, lever 90"
+   "keeps": "plain plates with rim and ledge, heap 200, wheels 10 sides, lever 90",
+   "level": "LOD2"
   },
   {
    "triangles": 240,
-   "keeps": "box tub with ledge, heap 40, four short cylinders of 6 sides, lever 12"
+   "keeps": "box tub with ledge, heap 40, four short cylinders of 6 sides, lever 12",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -784,7 +823,10 @@
  "reuse": [
   "tunnel-track (gauge, rail height)",
   "train-bumper stands 100 behind it",
-  "rivet and square bolt from the trim sheet shared with support-beams and coal-pipes"
+  "rivet and square bolt from the trim sheet shared with support-beams and coal-pipes",
+  "Can be made from rusty-dumpster box: side-plates (sloped sides, heavy rust)",
+  "Shared part steel-section (Rolled steel sections): ledge-angle",
+  "Shared part steel-section (Rolled steel sections): frame"
  ],
  "decisions": [
   {
@@ -817,6 +859,112 @@
  "glow": [],
  "sockets": [],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "side-plates",
+   "ledge-angle",
+   "pan",
+   "frame",
+   "wheel",
+   "hub-cap",
+   "axle-and-bearing",
+   "coupler"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "plates",
+   "original": "Flat boxes with a rivet picture",
+   "real": "Riveted plates with bent edges and holes",
+   "photos": [
+    "g18-cc-bottrop"
+   ],
+   "build": "Rivets in the first level, bent rim, rust holes"
+  },
+  {
+   "feature": "load",
+   "original": "A bump with a picture",
+   "real": "Loose stones of many sizes",
+   "photos": [
+    "g18-cc-halfway"
+   ],
+   "build": "Heap with single stones on a sculpted base"
+  },
+  {
+   "feature": "running gear",
+   "original": "Four pegs on the original",
+   "real": "Flanged wheels in bearings with coupler",
+   "photos": [
+    "g18-cc-wheels"
+   ],
+   "build": "Wheels, caps, axles, bearings and coupler"
+  }
+ ],
+ "shared": {
+  "places": [
+   "coal tunnel",
+   "mines"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US588326",
+    "source": "https://patents.google.com/patent/US588326A/en",
+    "page": "page 1",
+    "shows": "mine car wheel, axle and journal box"
+   }
+  ],
+  "parts": [
+   {
+    "part": "wheel",
+    "real_name": "hollow hub wheel",
+    "number": "ref 5"
+   },
+   {
+    "part": "axle-and-bearing",
+    "real_name": "axle and journal box",
+    "number": "ref 1 and 2"
+   }
+  ],
+  "still_needed": [
+   "maker's mine car sheet with body and coupler sizes",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "steel-section",
+    "name": "Rolled steel sections",
+    "parts": [
+     "ledge-angle",
+     "frame"
+    ],
+    "how": "one set of sections",
+    "also_in": [
+     "train-bumper",
+     "scaffolding",
+     "water-tower",
+     "steel-exterior-door",
+     "glass-door-cabinet"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "side-plates",
+    "made_from": "rusty-dumpster box",
+    "change": "sloped sides, heavy rust"
+   }
+  ]
+ },
  "photo_sources": {
   "g18-cc-halfway": {
    "object": "coal cart",

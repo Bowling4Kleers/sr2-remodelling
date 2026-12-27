@@ -151,6 +151,16 @@
     "bent corner",
     "cracked paint rings round the holes",
     "thin burr at the rear edge"
+   ],
+   "shared_part": [
+    "sign-blank"
+   ],
+   "made_from": [
+    {
+     "model": "14-docks/traffic-signal",
+     "part": "plate",
+     "change": "small, other print"
+    }
    ]
   },
   {
@@ -237,13 +247,22 @@
    "drive": "external hex",
    "finish": "rusty steel",
    "size_mm": [
-    12,
+    19.0,
+    10.0,
     10
    ],
    "count": 4,
    "where": "behind the straps",
    "photos": [
     "g8-sign-stencil"
+   ],
+   "standard": "hex-nut-m12",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_934",
+   "says": "M 12: 1.75 | 1.5 | 1.25 | 10 | 9.64 | 19 | 21.10",
+   "measured": [
+    12,
+    10
    ]
   }
  ],
@@ -258,7 +277,8 @@
     120
    ],
    "place": "white face toward the walkway, centered 12 above the middle",
-   "sits": "sprayed paint, flat, same gloss as the enamel, worn with it"
+   "sits": "sprayed paint, flat, same gloss as the enamel, worn with it; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   }
  ],
  "materials": [
@@ -420,20 +440,24 @@
  },
  "lods": [
   {
-   "triangles": 620,
-   "keeps": "Bowed plate with thickness, bolts 12 sides with slot, straps, tubes and nuts"
+   "triangles": 500,
+   "keeps": "Bowed plate with thickness, bolts 12 sides with slot, straps, tubes and nuts",
+   "level": "LOD0"
   },
   {
-   "triangles": 240,
-   "keeps": "Plate box, bolts 8 sides without slot, straps as boxes"
+   "triangles": 160,
+   "keeps": "Plate box, bolts 8 sides without slot, straps as boxes",
+   "level": "LOD1"
   },
   {
-   "triangles": 76,
-   "keeps": "Plate box and bolts as 5-side caps"
+   "triangles": 50,
+   "keeps": "Plate box and bolts as 5-side caps",
+   "level": "LOD2"
   },
   {
    "triangles": 12,
-   "keeps": "Plate as one box, bolts in the picture"
+   "keeps": "Plate as one box, bolts in the picture",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -456,7 +480,9 @@
  ],
  "reuse": [
   "straps and saddles follow the 23 mm bars of cell-bars",
-  "stencil digits can be reused on other painted numbers"
+  "stencil digits can be reused on other painted numbers",
+  "Shared part sign-blank (Aluminum or steel sign plate): plate",
+  "Can be made from traffic-signal plate: plate (small, other print)"
  ],
  "decisions": [
   {
@@ -485,6 +511,78 @@
    "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
   ],
   "keep": "outline, proportions and colors of the original"
+ },
+ "needs": {
+  "photo of the part alone": [
+   "bolts",
+   "straps",
+   "spacers"
+  ],
+  "larger photo of the part": [
+   "numerals"
+  ]
+ },
+ "class": "sheet",
+ "limits": [
+  {
+   "feature": "plate",
+   "original": "A thick tile",
+   "real": "Sheet 3 thick with worn stencil paint",
+   "photos": [
+    "g8-sign-stencil"
+   ],
+   "build": "Sheet 3 thick, wavy, chipped at the holes"
+  },
+  {
+   "feature": "fixing",
+   "original": "Bolts drawn too large and square",
+   "real": "Round heads with clamp straps behind the bars",
+   "photos": [
+    "g8-bunk-white-bars"
+   ],
+   "build": "Bolt, strap and spacer round the bars"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison cell block"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "no maker: thickness must follow a real 16 gauge plate, 1.5 mm",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "sign-blank",
+    "name": "Aluminum or steel sign plate",
+    "parts": [
+     "plate"
+    ],
+    "how": "one build at four sizes",
+    "also_in": [
+     "traffic-signal",
+     "warning-sign",
+     "hanging-sign"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "plate",
+    "made_from": "traffic-signal plate",
+    "change": "small, other print"
+   }
+  ]
  },
  "photo_sources": {
   "g8-sign-stencil": {

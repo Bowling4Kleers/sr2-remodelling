@@ -57,7 +57,8 @@
     34
    ],
    "place": "upper field of every plate, bent along the rim",
-   "sits": "raised 3 mm, part of the casting"
+   "sits": "raised 3 mm, part of the casting",
+   "only_here": false
   },
   {
    "id": "plate-word",
@@ -68,7 +69,8 @@
     34
    ],
    "place": "right field, bent along the rim",
-   "sits": "raised 3 mm, part of the casting"
+   "sits": "raised 3 mm, part of the casting",
+   "only_here": false
   },
   {
    "id": "plate-standard",
@@ -79,12 +81,19 @@
     60
    ],
    "place": "lower field, word along the rim and number toward the hub",
-   "sits": "raised 3 mm, part of the casting"
+   "sits": "raised 3 mm, part of the casting",
+   "only_here": false
   }
  ],
  "reuse": [
   "plate meshes go to barbell-rack storage pegs at the same three sizes",
-  "YardIron material for all loose weights"
+  "YardIron material for all loose weights",
+  "Shared part barbell-plate (Cast plates and bar): bar",
+  "Can become pull-up-bar bar: bar",
+  "Shared part barbell-plate (Cast plates and bar): plates-large",
+  "Can become barbell-rack stored-plates: plates-large",
+  "Shared part barbell-plate (Cast plates and bar): plates-middle",
+  "Shared part barbell-plate (Cast plates and bar): plates-small"
  ],
  "open": [],
  "dimensions": [
@@ -221,6 +230,9 @@
     "diamond knurl 1.2 mm in the normal map only, nearly smooth in the grip zone",
     "two shiny bands 100 mm wide where the bench hooks carry the bar, at 591 mm from the middle",
     "saw marks and rust on the end faces"
+   ],
+   "shared_part": [
+    "barbell-plate"
    ]
   },
   {
@@ -244,6 +256,9 @@
     "each plate turned by another angle",
     "one casting nick of 12 mm in the rim",
     "sand grain 0.4 mm in the normal map"
+   ],
+   "shared_part": [
+    "barbell-plate"
    ]
   },
   {
@@ -263,6 +278,9 @@
    "details": [
     "raised letters 2.8 mm",
     "rim rubbed dark at the top"
+   ],
+   "shared_part": [
+    "barbell-plate"
    ]
   },
   {
@@ -283,6 +301,9 @@
    "details": [
     "raised letters 2.2 mm",
     "weight number under the lower word"
+   ],
+   "shared_part": [
+    "barbell-plate"
    ]
   },
   {
@@ -436,20 +457,24 @@
  },
  "lods": [
   {
-   "triangles": 6400,
-   "keeps": "real raised letters on the outer small plates, ribs, rims, keepers and welds; letters of covered faces only in the normal map"
+   "triangles": 1500,
+   "keeps": "real raised letters on the outer small plates, ribs, rims, keepers and welds; letters of covered faces only in the normal map",
+   "level": "LOD0"
   },
   {
-   "triangles": 2400,
-   "keeps": "ribs and rim steps modeled, all letters in the normal map, 32-sided disks"
+   "triangles": 800,
+   "keeps": "ribs and rim steps modeled, all letters in the normal map, 32-sided disks",
+   "level": "LOD1"
   },
   {
-   "triangles": 760,
-   "keeps": "20-sided disks with rim step, 8-sided bar, keepers as flat squares"
+   "triangles": 350,
+   "keeps": "20-sided disks with rim step, 8-sided bar, keepers as flat squares",
+   "level": "LOD2"
   },
   {
-   "triangles": 220,
-   "keeps": "12-sided plain disks and 6-sided bar as in the original"
+   "triangles": 120,
+   "keeps": "12-sided plain disks and 6-sided bar as in the original",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -487,6 +512,148 @@
    "why": "The real three-rib plate has maker, BARBELL and STANDARD in its fields; the maker is replaced as in all models."
   }
  ],
+ "needs": {
+  "larger photo of the part": [
+   "plates-middle"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "plates",
+   "original": "Flat discs with a printed word",
+   "real": "Deep dish castings with ribs and raised letters",
+   "photos": [
+    "g11-bb-standard"
+   ],
+   "build": "Sunk field, three ribs and raised letters in the mesh or relief"
+  },
+  {
+   "feature": "grip bar",
+   "original": "Eight-sided stick",
+   "real": "Round bar with knurled grip and center",
+   "photos": [
+    "g11-bb-knurl"
+   ],
+   "build": "Round bar, knurl in the relief map, smooth rings"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison yard",
+   "any gym"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US2470815",
+    "source": "https://patents.google.com/patent/US2470815/en",
+    "page": "page 1",
+    "shows": "collar, sleeve, discs and handwheel"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "York 2 inch cast iron Olympic plate page",
+    "source": "https://yorkbarbell.com/product/2-inch-cast-iron-olympic-plate",
+    "page": "page 1",
+    "shows": "diameter and thickness of each weight"
+   }
+  ],
+  "parts": [
+   {
+    "part": "bar",
+    "real_name": "shaft",
+    "number": "ref 66"
+   },
+   {
+    "part": "plates-large",
+    "real_name": "disc weight, 45 lb",
+    "number": "ref 24",
+    "sizes": [
+     {
+      "on": "plates-large",
+      "span": "round",
+      "mm": 444.5,
+      "source": "https://yorkbarbell.com/product/2-inch-cast-iron-olympic-plate",
+      "says": "45 lb: 17-1/2 in"
+     },
+     {
+      "on": "plates-large",
+      "span": "short",
+      "mm": 38.1,
+      "source": "https://yorkbarbell.com/product/2-inch-cast-iron-olympic-plate",
+      "says": "45 lb: 1-1/2 in"
+     }
+    ]
+   },
+   {
+    "part": "plates-middle",
+    "sizes": [
+     {
+      "on": "plates-middle",
+      "span": "round",
+      "mm": 288.9,
+      "source": "https://yorkbarbell.com/product/2-inch-cast-iron-olympic-plate",
+      "says": "25 lb: 11-3/8 in"
+     },
+     {
+      "on": "plates-middle",
+      "span": "short",
+      "mm": 44.5,
+      "source": "https://yorkbarbell.com/product/2-inch-cast-iron-olympic-plate",
+      "says": "25 lb: 1-3/4 in"
+     }
+    ]
+   },
+   {
+    "part": "plates-small",
+    "sizes": [
+     {
+      "on": "plates-small",
+      "span": "round",
+      "mm": 187.3,
+      "source": "https://yorkbarbell.com/product/2-inch-cast-iron-olympic-plate",
+      "says": "10 lb: 7-3/8 in"
+     },
+     {
+      "on": "plates-small",
+      "span": "short",
+      "mm": 25.4,
+      "source": "https://yorkbarbell.com/product/2-inch-cast-iron-olympic-plate",
+      "says": "10 lb: 1 in"
+     }
+    ]
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "barbell-plate",
+    "name": "Cast plates and bar",
+    "parts": [
+     "bar",
+     "plates-large",
+     "plates-middle",
+     "plates-small"
+    ],
+    "how": "one build at four sizes",
+    "also_in": [
+     "barbell-rack"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g11-bb-standard": {
    "object": "barbell",
@@ -536,6 +703,11 @@
   "g11-bb-shoulder": {
    "object": "barbell",
    "source": "https://gymcrafter.com/every-straight-garage-gym-barbell-with-pictures/",
+   "license": "unstated, reference use only"
+  },
+  "g11-bb-welded": {
+   "object": "barbell",
+   "source": "https://www.tapatalk.com/groups/savagefitnessandselfdefense/prison-workout-total-body-exercise-routines-t549-s270.html",
    "license": "unstated, reference use only"
   }
  }

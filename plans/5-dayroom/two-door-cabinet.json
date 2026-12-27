@@ -177,6 +177,16 @@
     "spot weld dimples 6 mm wide along the inner folds",
     "unit joints 1 mm",
     "slight oil-canning of 1.5 mm in the end panels"
+   ],
+   "shared_part": [
+    "steel-case-shell"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/glass-door-cabinet",
+     "part": "shelves",
+     "change": "shelf only: steel in place of glass"
+    }
    ]
   },
   {
@@ -198,6 +208,9 @@
     "inner pan seam 1 mm",
     "two rubber bumper dots inside",
     "one door sags 2 mm at the free side"
+   ],
+   "shared_part": [
+    "steel-door-front"
    ]
   },
   {
@@ -217,6 +230,9 @@
    "details": [
     "bend slightly flattened on the inside",
     "one pull loose and turned by 3 degrees"
+   ],
+   "shared_part": [
+    "wire-pull"
    ]
   },
   {
@@ -237,6 +253,9 @@
     "0.5 mm dark gaps between knuckles",
     "leaf thickness 1.8 mm",
     "paint overlaps the leaf edge"
+   ],
+   "shared_part": [
+    "five-knuckle-hinge"
    ]
   },
   {
@@ -257,6 +276,9 @@
     "flange corners with small gaps",
     "shallow dents",
     "chalk number of the installer"
+   ],
+   "shared_part": [
+    "steel-case-shell"
    ]
   },
   {
@@ -278,6 +300,9 @@
     "front edge corners eased 1 mm",
     "no joint",
     "bottom board surface raw"
+   ],
+   "shared_part": [
+    "laminate-edge-top"
    ]
   },
   {
@@ -299,6 +324,9 @@
     "band is 3 mm thick",
     "groove 1.5 mm wide, 1 mm deep",
     "chipped at one corner"
+   ],
+   "shared_part": [
+    "laminate-edge-top"
    ]
   },
   {
@@ -329,14 +357,23 @@
    "drive": "Phillips #2",
    "finish": "stainless",
    "size_mm": [
-    7,
-    7,
-    2
+    7.0,
+    7.0,
+    2.7
    ],
    "count": 16,
    "where": "four in each hinge, flush in the leaves",
    "photos": [
     "g5-case-hinge"
+   ],
+   "standard": "pan-m3.5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3.5: 0.6 | 7 | 2.7 | 2 | 4.2 | 4",
+   "measured": [
+    7,
+    7,
+    2
    ]
   },
   {
@@ -346,9 +383,9 @@
    "drive": "Phillips #2",
    "finish": "zinc",
    "size_mm": [
-    8,
-    8,
-    2.5
+    7.92,
+    7.92,
+    2.03
    ],
    "count": 4,
    "where": "inside of the doors behind each pull",
@@ -356,6 +393,15 @@
     "g5-case-kew-open",
     "g5-case-fh-base",
     "g5-case-kew-inset"
+   ],
+   "standard": "truss-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "TRUSS 6: A 0.321/0.303, H 0.086/0.074 in",
+   "measured": [
+    8,
+    8,
+    2.5
    ]
   },
   {
@@ -365,15 +411,24 @@
    "drive": "Phillips #2",
    "finish": "zinc, dull",
    "size_mm": [
-    8,
-    8,
-    3
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 10,
    "where": "around the back sheets every 350 to 450 mm",
    "photos": [
     "g5-case-kew-open",
     "g5-case-fh-base"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    8,
+    8,
+    3
    ]
   }
  ],
@@ -680,19 +735,23 @@
  "lods": [
   {
    "triangles": 7000,
-   "keeps": "hinges, screws, pulls, folds, edge groove"
+   "keeps": "hinges, screws, pulls, folds, edge groove",
+   "level": "LOD0"
   },
   {
    "triangles": 2600,
-   "keeps": "hinges as barrels, round pulls"
+   "keeps": "hinges as barrels, round pulls",
+   "level": "LOD1"
   },
   {
    "triangles": 800,
-   "keeps": "doors, pulls as boxes, top"
+   "keeps": "doors, pulls as boxes, top",
+   "level": "LOD2"
   },
   {
    "triangles": 110,
-   "keeps": "body, top and door faces"
+   "keeps": "body, top and door faces",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -714,7 +773,18 @@
   "close-up of the top corner with edge band and chip"
  ],
  "reuse": [
-  "hinge, pull, screws, paint and laminate shared by glass-door-cabinet, long-cabinet and two-door-cabinet"
+  "hinge, pull, screws, paint and laminate shared by glass-door-cabinet, long-cabinet and two-door-cabinet",
+  "Shared part steel-case-shell (Steel casework shell with face frame): body",
+  "Can be made from glass-door-cabinet shelves: body (shelf only: steel in place of glass)",
+  "Can become base-cabinet case: body",
+  "Shared part steel-door-front (Pressed steel casework door): doors",
+  "Can become base-cabinet tall-door: doors",
+  "Can become fire-hose-box door: doors",
+  "Shared part wire-pull (Wire pull 4 in centers): pulls",
+  "Shared part five-knuckle-hinge (Five-knuckle institutional hinge 2-1/2 in): hinges",
+  "Shared part steel-case-shell (Steel casework shell with face frame): back-panel",
+  "Shared part laminate-edge-top (Laminate top with vinyl edge): top",
+  "Shared part laminate-edge-top (Laminate top with vinyl edge): edge-strip"
  ],
  "decisions": [
   {
@@ -790,6 +860,121 @@
  "shared": {
   "single": "One base cabinet at the kitchen wall of the prison dayroom, and its copy in the online version of the prison."
  },
+ "needs": {
+  "photo of the part alone": [
+   "body",
+   "pulls",
+   "back-panel",
+   "top",
+   "edge-strip",
+   "feet"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "assembly plan",
+    "title": "Kewaunee installation instructions IM-1107",
+    "source": "https://kewaunee.com/wp-content/uploads/2022/04/installation-manual-1107.pdf",
+    "page": "page 6-8",
+    "shows": "cabinet parts, levelers, strut, top fixing"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "Kewaunee Steel Style sheet with section sizes and pull and hinge numbers",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "steel-door-front",
+    "name": "Pressed steel casework door",
+    "parts": [
+     "doors"
+    ],
+    "how": "one build at three sizes",
+    "also_in": [
+     "base-cabinet",
+     "wall-cabinet",
+     "visitor-counter-with-glass"
+    ]
+   },
+   {
+    "kit": "steel-case-shell",
+    "name": "Steel casework shell with face frame",
+    "parts": [
+     "body",
+     "back-panel"
+    ],
+    "how": "one build at five sizes",
+    "also_in": [
+     "base-cabinet",
+     "wall-cabinet",
+     "glass-door-cabinet",
+     "visitor-counter-with-glass"
+    ]
+   },
+   {
+    "kit": "wire-pull",
+    "name": "Wire pull 4 in centers",
+    "parts": [
+     "pulls"
+    ],
+    "how": "one build",
+    "also_in": [
+     "base-cabinet",
+     "wall-cabinet",
+     "glass-door-cabinet",
+     "lab-desk",
+     "visitor-counter-with-glass",
+     "roll-cart"
+    ]
+   },
+   {
+    "kit": "five-knuckle-hinge",
+    "name": "Five-knuckle institutional hinge 2-1/2 in",
+    "parts": [
+     "hinges"
+    ],
+    "how": "one build",
+    "also_in": [
+     "base-cabinet",
+     "wall-cabinet",
+     "glass-door-cabinet",
+     "visitor-counter-with-glass",
+     "tall-locker"
+    ]
+   },
+   {
+    "kit": "laminate-edge-top",
+    "name": "Laminate top with vinyl edge",
+    "parts": [
+     "top",
+     "edge-strip"
+    ],
+    "how": "one finish set, own size each",
+    "also_in": [
+     "cubicle-desks",
+     "desk-pedestal",
+     "wooden-desk",
+     "folding-table-a",
+     "folding-table-b",
+     "coffee-table",
+     "visitor-counter-with-glass"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "body",
+    "made_from": "glass-door-cabinet shelves",
+    "change": "shelf only: steel in place of glass"
+   }
+  ]
+ },
  "photo_sources": {
   "g5-case-old-back": {
    "object": "glass door cabinet",
@@ -809,6 +994,26 @@
   "g5-case-hinge": {
    "object": "glass door cabinet",
    "source": "https://www.richelieu.com/us/en/category/hinges-slides-and-opening-systems/hinges-and-accessories/wraparound-hinges/institutional-wraparound-hinges/1-2-overlay-institutional-hinge/1165389",
+   "license": "unstated, reference use only"
+  },
+  "g5-case-fh-room": {
+   "object": "Fisher Hamilton Inset Steel laboratory casework, catalog of November 2003",
+   "source": "https://web.archive.org/web/20031227080000/http://www.fisherhamilton.com:80/pdf/pdf_catalogs/13143/13143004.PDF",
+   "license": "unstated, reference use only"
+  },
+  "g5-case-kew-inset": {
+   "object": "Kewaunee Research Collection steel casework, brochure printed 08/02",
+   "source": "https://web.archive.org/web/20060320093023/http://www.kewaunee.com/documents/PDFs/Brochures/Steel%20Furniture%20Brochure.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g5-case-kew-open": {
+   "object": "Kewaunee Research Collection steel casework, brochure printed 08/02",
+   "source": "https://web.archive.org/web/20060320093023/http://www.kewaunee.com/documents/PDFs/Brochures/Steel%20Furniture%20Brochure.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g5-case-fh-base": {
+   "object": "Fisher Hamilton Inset Steel laboratory casework, catalog of November 2003",
+   "source": "https://web.archive.org/web/20031227080000/http://www.fisherhamilton.com:80/pdf/pdf_catalogs/13143/13143018.PDF",
    "license": "unstated, reference use only"
   }
  }

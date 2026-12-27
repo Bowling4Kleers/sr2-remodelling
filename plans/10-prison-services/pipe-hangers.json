@@ -140,6 +140,9 @@
     "rod end cut with a burr",
     "1.5 lean on a few rods",
     "pipe dope smear at the flange"
+   ],
+   "shared_part": [
+    "threaded-rod-hanger"
    ]
   },
   {
@@ -161,6 +164,9 @@
     "two bolt ears",
     "sprue mark",
     "grey ceiling paint on the edge"
+   ],
+   "shared_part": [
+    "threaded-rod-hanger"
    ]
   },
   {
@@ -221,6 +227,9 @@
     "strap joint lapped 30 with one bolt",
     "rod ends threaded 25",
     "pipe touches at two points"
+   ],
+   "shared_part": [
+    "threaded-rod-hanger"
    ]
   },
   {
@@ -239,6 +248,9 @@
    "details": [
     "inspection hole 6 across in the middle",
     "rust in the thread gap"
+   ],
+   "shared_part": [
+    "threaded-rod-hanger"
    ]
   }
  ],
@@ -259,7 +271,11 @@
    "photos": [
     "g10-ph-bolt",
     "g10-ph-bars"
-   ]
+   ],
+   "standard": "hex-nut-1-1-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.2_table_4",
+   "says": "1-1/8: 7 | 12 | 1.859 | 1.949 | 1.631 | 1.625 | 0.939 | 0.999 | 0.579 | 0.639"
   },
   {
    "id": "flange-anchors",
@@ -268,15 +284,24 @@
    "drive": "hex",
    "finish": "rusty zinc",
    "size_mm": [
-    19,
-    22,
-    8
+    19.05,
+    19.05,
+    8.74
    ],
    "count": 2,
    "where": "ears of each ceiling flange, 104 apart",
    "photos": [
     "g10-ph-strut",
     "g10-ph-channel"
+   ],
+   "standard": "hex-bolt-1-2",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/2: 13 | 20 | - | 0.344 | 0.482 | 1.25 | 1.5 | 0.826 | 3/4",
+   "measured": [
+    19,
+    22,
+    8
    ]
   },
   {
@@ -286,14 +311,23 @@
    "drive": "none",
    "finish": "rusty",
    "size_mm": [
-    22,
-    22,
-    9
+    22.63,
+    22.63,
+    9.92
    ],
    "count": 7,
    "where": "center line of the saddle bar, 95 apart, eleven on H4",
    "photos": [
     "g10-ph-channel"
+   ],
+   "standard": "button-rivet-1-2",
+   "known": "standard",
+   "source": "https://www.globalfastener.com/standards/detail.php?sid=OTEy",
+   "says": "1/2 in: head 0.938/0.844, height 0.406/0.375 in, ANSI B18.1.2 table 1",
+   "measured": [
+    22,
+    22,
+    9
    ]
   }
  ],
@@ -413,19 +447,23 @@
  "lods": [
   {
    "triangles": 1500,
-   "keeps": "one trapeze: 10-sided rods with thread rings on 60, nuts, washers, rivets, bar thickness"
+   "keeps": "one trapeze: 10-sided rods with thread rings on 60, nuts, washers, rivets, bar thickness",
+   "level": "LOD0"
   },
   {
    "triangles": 560,
-   "keeps": "8-sided rods, thread baked, rivets as low domes"
+   "keeps": "8-sided rods, thread baked, rivets as low domes",
+   "level": "LOD1"
   },
   {
    "triangles": 170,
-   "keeps": "5-sided rods, bar as bent strip, block flanges"
+   "keeps": "5-sided rods, bar as bent strip, block flanges",
+   "level": "LOD2"
   },
   {
    "triangles": 44,
-   "keeps": "4-sided rods and folded bar like the original"
+   "keeps": "4-sided rods and folded bar like the original",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -448,7 +486,14 @@
   "Row of eight copies showing no repeated rust"
  ],
  "reuse": [
-  "H1, H2 and H6 are used again for the duct supports and lamp stems where the game shows them"
+  "H1, H2 and H6 are used again for the duct supports and lamp stems where the game shows them",
+  "Shared part threaded-rod-hanger (Threaded rod, ceiling flange, pipe clamp): H1-rod",
+  "Can become coal-air-duct stay-rodx10: H1-rod",
+  "Can become hanging-sign rods: H1-rod",
+  "Shared part threaded-rod-hanger (Threaded rod, ceiling flange, pipe clamp): H2-ceiling-flange",
+  "Can become hanging-sign ceiling-plates: H2-ceiling-flange",
+  "Shared part threaded-rod-hanger (Threaded rod, ceiling flange, pipe clamp): H5-ring-frame",
+  "Shared part threaded-rod-hanger (Threaded rod, ceiling flange, pipe clamp): H6-mid-coupling"
  ],
  "decisions": [
   {
@@ -473,6 +518,112 @@
  "sockets": [],
  "marks": [],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "H2-ceiling-flange",
+   "H4-wide-saddle-bar",
+   "H6-mid-coupling"
+  ],
+  "larger photo of the part": [
+   "H5-ring-frame"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "rods",
+   "original": "Thick six-sided posts 58 wide",
+   "real": "Threaded round rod 7/8 to 1-1/8 inch",
+   "photos": [
+    "g10-ph-bolt"
+   ],
+   "build": "Round rod with cut thread at both ends, block kept as flange"
+  },
+  {
+   "feature": "saddle bar",
+   "original": "A bent flat strip with painted dots",
+   "real": "Formed steel bar with nuts and plate washers",
+   "photos": [
+    "g10-ph-corridor"
+   ],
+   "build": "Bar with real thickness, holes, nuts and washers above and below"
+  },
+  {
+   "feature": "ceiling end",
+   "original": "Plain block on the ceiling",
+   "real": "Cast flange with bolts",
+   "photos": [
+    "g10-ph-channel"
+   ],
+   "build": "Flange casting with rounded corners and two bolts"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison cell block ceilings",
+   "tunnels",
+   "plant rooms"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US2616645",
+    "source": "https://patents.google.com/patent/US2616645/en",
+    "page": "page 1",
+    "shows": "hanger strap, nut and rest"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US3265340",
+    "source": "https://patents.google.com/patent/US3265340/en",
+    "page": "page 1",
+    "shows": "hanger with threaded rod, nut and strap"
+   }
+  ],
+  "parts": [
+   {
+    "part": "H1-rod",
+    "real_name": "threaded rod",
+    "number": "ref 28"
+   },
+   {
+    "part": "H3-saddle-bar",
+    "real_name": "strap member",
+    "number": "ref 10"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "threaded-rod-hanger",
+    "name": "Threaded rod, ceiling flange, pipe clamp",
+    "parts": [
+     "H1-rod",
+     "H2-ceiling-flange",
+     "H5-ring-frame",
+     "H6-mid-coupling"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "pipes",
+     "coal-air-duct",
+     "hanging-sign",
+     "wall-vent-ducts"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g10-ph-corridor": {
    "object": "pipe hangers",

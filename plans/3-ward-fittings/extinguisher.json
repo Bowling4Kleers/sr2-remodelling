@@ -150,6 +150,13 @@
     "Stamped line round the shoulder",
     "Small dent 1 mm deep, 22 mm wide, right rear",
     "Neck shows three thread turns with white tape"
+   ],
+   "made_from": [
+    {
+     "model": "14-docks/propane-shelf",
+     "part": "cylinder-bodies",
+     "change": "tall and thin, red"
+    }
    ]
   },
   {
@@ -227,6 +234,13 @@
     "Fabric print through the rubber, 0.15 mm",
     "White size line printed along it, half worn",
     "Slight kink 40 mm behind the first ferrule"
+   ],
+   "made_from": [
+    {
+     "model": "2-ward-equipment/air-supply",
+     "part": "hose",
+     "change": "thicker black rubber, crimped ends"
+    }
    ]
   },
   {
@@ -312,14 +326,23 @@
    "drive": "hex with slot",
    "finish": "zinc",
    "size_mm": [
-    11.1,
-    4,
+    11.13,
+    11.13,
     22
    ],
    "count": 1,
    "where": "horn clip of the band",
    "photos": [
     "g3-ext-used"
+   ],
+   "standard": "hex-bolt-1-4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/4: 20 | 28 | - | 0.172 | 0.237 | 0.75 | 1 | 0.484 | 0.438",
+   "measured": [
+    11.1,
+    4,
+    22
    ]
   },
   {
@@ -329,14 +352,23 @@
    "drive": "none",
    "finish": "chrome",
    "size_mm": [
-    9,
-    2.6,
+    8.8,
+    8.8,
     26
    ],
    "count": 1,
    "where": "valve head, through both levers",
    "photos": [
     "g3-ext-front"
+   ],
+   "standard": "round-rivet-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "5: 8.8 | 4.82 | 3 | 2.5",
+   "measured": [
+    9,
+    2.6,
+    26
    ]
   }
  ],
@@ -689,20 +721,24 @@
  },
  "lods": [
   {
-   "triangles": 14800,
-   "keeps": "valve, levers, pin, seal, horn ribs, hose ferrules, tag"
+   "triangles": 12000,
+   "keeps": "valve, levers, pin, seal, horn ribs, hose ferrules, tag",
+   "level": "LOD0"
   },
   {
    "triangles": 4900,
-   "keeps": "ribs in the normal map, pin ring 8-sided"
+   "keeps": "ribs in the normal map, pin ring 8-sided",
+   "level": "LOD1"
   },
   {
    "triangles": 1200,
-   "keeps": "cylinder 20-sided, hose 6-sided, one lever pair"
+   "keeps": "cylinder 20-sided, hose 6-sided, one lever pair",
+   "level": "LOD2"
   },
   {
    "triangles": 180,
-   "keeps": "cylinder, horn, hose as low blocks"
+   "keeps": "cylinder, horn, hose as low blocks",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -744,7 +780,11 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
- "reuse": [],
+ "reuse": [
+  "Can be made from propane-shelf cylinder-bodies: cylinder (tall and thin, red)",
+  "Can be made from air-supply hose: hose (thicker black rubber, crimped ends)",
+  "Can become gurney hoses-cable: hose"
+ ],
  "open": [],
  "class": "device",
  "limits": [
@@ -817,6 +857,78 @@
    "loft hallway",
    "chunk 170",
    "25 cases in 7 parts of the game"
+  ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "cylinder",
+   "valve",
+   "levers",
+   "pin-and-seal",
+   "hose",
+   "horn",
+   "band",
+   "label"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Amerex parts book, 10 to 20 lb carbon dioxide extinguishers",
+    "source": "https://absupply.net/pdf/Amerex_Portable_and_Wheeled_Parts_Book.pdf",
+    "page": "page 13",
+    "shows": "exploded models 330, 331, 332 with numbers"
+   }
+  ],
+  "parts": [
+   {
+    "part": "valve",
+    "real_name": "1 valve assembly, 2 safety disc and nut, 7 elbow, 16 downtube",
+    "number": "03090, 04000, 02309, 00564"
+   },
+   {
+    "part": "levers",
+    "real_name": "5 lever with rivet, 6 handle with two rivets",
+    "number": "07762 and 09020"
+   },
+   {
+    "part": "hose",
+    "real_name": "8 hose assembly, one piece with horn as 9",
+    "number": "01776 (with horn 01782)"
+   },
+   {
+    "part": "horn",
+    "real_name": "12 horn, 11 nozzle, 10 U-pin",
+    "number": "00572, 01777, 00594"
+   },
+   {
+    "part": "pin-and-seal",
+    "real_name": "3 ring pin, 3A nylon chain, 4 yellow wire seal",
+    "number": "00160, 00532, 01387"
+   },
+   {
+    "part": "band",
+    "real_name": "18 strap and clip",
+    "number": "20570"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "cylinder",
+    "made_from": "propane-shelf cylinder-bodies",
+    "change": "tall and thin, red"
+   },
+   {
+    "part": "hose",
+    "made_from": "air-supply hose",
+    "change": "thicker black rubber, crimped ends"
+   }
   ]
  },
  "photo_sources": {

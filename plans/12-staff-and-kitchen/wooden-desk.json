@@ -50,15 +50,24 @@
    "drive": "Phillips no. 2",
    "finish": "zinc",
    "size_mm": [
-    9.5,
-    9.5,
-    3
+    9.27,
+    9.27,
+    2.65
    ],
    "count": 12,
    "where": "both braces below the top, 200 mm apart",
    "photos": [
     "g12-dk-under",
     "g1-file-frame"
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in",
+   "measured": [
+    9.5,
+    9.5,
+    3
    ]
   },
   {
@@ -68,14 +77,23 @@
    "drive": "7/16 inch wrench",
    "finish": "zinc with brown haze",
    "size_mm": [
-    11.1,
-    11.1,
-    4
+    11.13,
+    11.13,
+    4.37
    ],
    "count": 4,
    "where": "ends of the rear rail, inner side",
    "photos": [
     "g12-dk-under"
+   ],
+   "standard": "hex-bolt-1-4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/4: 20 | 28 | - | 0.172 | 0.237 | 0.75 | 1 | 0.484 | 0.438",
+   "measured": [
+    11.1,
+    11.1,
+    4
    ]
   },
   {
@@ -85,14 +103,23 @@
    "drive": "none, set by a press",
    "finish": "satin",
    "size_mm": [
-    4.5,
-    4.5,
-    0.8
+    4.4,
+    4.4,
+    1.5
    ],
    "count": 12,
    "where": "two in each label frame",
    "photos": [
     "g1-file-cards"
+   ],
+   "standard": "round-rivet-m2.5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "2.5: 4.4 | 2.37 | 1.5 | 1.25",
+   "measured": [
+    4.5,
+    4.5,
+    0.8
    ]
   }
  ],
@@ -130,7 +157,8 @@
    "sits": "raised letters 0.4 in a pressed plate",
    "brand": "ULTOR",
    "brand_file": "none, plain text in the letters of Models/Office/Brand/wordmark.png",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   },
   {
    "id": "cards",
@@ -141,7 +169,8 @@
     5
    ],
    "place": "five of the six label frames",
-   "sits": "typewriter print"
+   "sits": "typewriter print; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   },
   {
    "id": "property-seal",
@@ -156,7 +185,8 @@
    "brand": "City of Stilwater seal",
    "brand_file": "Library/brands/logos/city-of-stilwater-seal.png",
    "brand_texture": "dcl_citylogo",
-   "brand_use": "the cut artwork itself, sharp up to 64 mm"
+   "brand_use": "the cut artwork itself, sharp up to 64 mm",
+   "only_here": false
   },
   {
    "id": "stamp",
@@ -170,12 +200,17 @@
    "sits": "ink, no thickness",
    "brand": "ULTOR",
    "brand_file": "none, plain text in the letters of Models/Office/Brand/wordmark.png",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   }
  ],
  "reuse": [
   "1-office/desk-pedestal: band, frames, pulls, latch tabs, lock, enamel masters",
-  "1-office/file-cabinet: drawer front master and cards"
+  "1-office/file-cabinet: drawer front master and cards",
+  "Shared part laminate-edge-top (Laminate top with vinyl edge): wood-top",
+  "Shared part laminate-edge-top (Laminate top with vinyl edge): edge-moulding",
+  "Can be made from file-cabinet drawer-fronts: drawer-fronts (narrower, recessed pull in place of the strap pull)",
+  "Shared part drawer-pull-recessed (Recessed desk drawer pull and core lock): label-hardware"
  ],
  "open": [],
  "dimensions": [
@@ -289,6 +324,9 @@
     "grain runs along the long side",
     "laminate lifted 1 mm for 80 mm at the front left",
     "round lamp base mark 180 mm wide at the left rear"
+   ],
+   "shared_part": [
+    "laminate-edge-top"
    ]
   },
   {
@@ -309,6 +347,9 @@
    "details": [
     "front left mitre open by 0.8 mm",
     "rub shine at the front middle"
+   ],
+   "shared_part": [
+    "laminate-edge-top"
    ]
   },
   {
@@ -352,6 +393,13 @@
    "details": [
     "lower fronts scratched by shoes",
     "gap widens from 2.5 to 4 mm on the open drawer"
+   ],
+   "made_from": [
+    {
+     "model": "1-office/file-cabinet",
+     "part": "drawer-fronts",
+     "change": "narrower, recessed pull in place of the strap pull"
+    }
    ]
   },
   {
@@ -372,6 +420,9 @@
    "details": [
     "cards yellowed, one missing",
     "pull shine in the middle"
+   ],
+   "shared_part": [
+    "drawer-pull-recessed"
    ]
   },
   {
@@ -673,19 +724,23 @@
  "lods": [
   {
    "triangles": 5200,
-   "keeps": "six pull sets, frames, pressed lines, gaps, band profile, center pull, braces"
+   "keeps": "six pull sets, frames, pressed lines, gaps, band profile, center pull, braces",
+   "level": "LOD0"
   },
   {
    "triangles": 1900,
-   "keeps": "pulls with fewer sides, band with two steps, frames as rims"
+   "keeps": "pulls with fewer sides, band with two steps, frames as rims",
+   "level": "LOD1"
   },
   {
    "triangles": 520,
-   "keeps": "cases, fronts with small chamfer, pulls as strips"
+   "keeps": "cases, fronts with small chamfer, pulls as strips",
+   "level": "LOD2"
   },
   {
    "triangles": 120,
-   "keeps": "original outline with band and two pedestals"
+   "keeps": "original outline with band and two pedestals",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -718,6 +773,181 @@
    "why": "The original kneehole is open to the rear and its shape wins."
   }
  ],
+ "needs": {
+  "larger photo of the part": [
+   "rear-rail"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "pedestals",
+   "original": "Box with drawn lines",
+   "real": "Folded steel with drawer gaps and base",
+   "photos": [
+    "g12-dk-ped"
+   ],
+   "build": "Cases with real gaps, folds and glides"
+  },
+  {
+   "feature": "pulls",
+   "original": "Pale painted label frame and dot",
+   "real": "HON 38000 fronts have a full width recessed pull",
+   "photos": [
+    "g12-dk-front"
+   ],
+   "build": "Real pull of the photographed desk, label frames only where the original shows them"
+  },
+  {
+   "feature": "top edge",
+   "original": "Dark painted band",
+   "real": "Vinyl moulding with a joint, loose in one place",
+   "photos": [
+    "g1-ped-edge"
+   ],
+   "build": "Moulding with crown, joint and lifted end"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison office",
+   "any office"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "standard",
+    "title": "HON 38000 series specifications, rev 4.0",
+    "source": "https://assets.wfcdn.com/dm/document/07cd72a2-d46d-4e06-a634-5a80b54000a5/desk%20specifications",
+    "page": "page 1-5",
+    "shows": "tops, pedestals, drawers, sizes, gauges"
+   }
+  ],
+  "parts": [
+   {
+    "part": "wood-top",
+    "real_name": "1-1/8 in particle board core, 5/8 in radius edge, laminate",
+    "number": "model 38180 (36 x 72)",
+    "sizes": [
+     {
+      "on": "wood-top",
+      "span": "long",
+      "mm": 1828.8,
+      "source": "https://assets.wfcdn.com/dm/document/07cd72a2-d46d-4e06-a634-5a80b54000a5/desk%20specifications",
+      "says": "36 x 72 in"
+     },
+     {
+      "on": "wood-top",
+      "span": "short",
+      "mm": 28.6,
+      "source": "https://assets.wfcdn.com/dm/document/07cd72a2-d46d-4e06-a634-5a80b54000a5/desk%20specifications",
+      "says": "1-1/8 in core"
+     }
+    ]
+   },
+   {
+    "part": "edge-moulding",
+    "real_name": "1/32 in matching laminate edge",
+    "number": "none: part of the top"
+   },
+   {
+    "part": "pedestals",
+    "real_name": "pedestal, two drawer rows",
+    "number": "none: part of model 38180",
+    "sizes": [
+     {
+      "on": "pedestals",
+      "span": "x",
+      "mm": 378.2,
+      "source": "https://assets.wfcdn.com/dm/document/07cd72a2-d46d-4e06-a634-5a80b54000a5/desk%20specifications",
+      "says": "14-57/64 in wide"
+     },
+     {
+      "on": "pedestals",
+      "span": "y",
+      "mm": 733.8,
+      "source": "https://assets.wfcdn.com/dm/document/07cd72a2-d46d-4e06-a634-5a80b54000a5/desk%20specifications",
+      "says": "28-57/64 in deep"
+     },
+     {
+      "on": "pedestals",
+      "span": "z",
+      "mm": 482.6,
+      "source": "https://assets.wfcdn.com/dm/document/07cd72a2-d46d-4e06-a634-5a80b54000a5/desk%20specifications",
+      "says": "19 in high"
+     }
+    ]
+   },
+   {
+    "part": "drawer-fronts",
+    "real_name": "box and letter drawer fronts",
+    "number": "none: part of model 38180"
+   },
+   {
+    "part": "center-drawer",
+    "real_name": "center drawer 19-1/4 or 25 in wide",
+    "number": "none: part of model 38180",
+    "sizes": [
+     {
+      "on": "center-drawer",
+      "span": "high",
+      "mm": 63.5,
+      "source": "https://assets.wfcdn.com/dm/document/07cd72a2-d46d-4e06-a634-5a80b54000a5/desk%20specifications",
+      "says": "2-1/2 in"
+     }
+    ]
+   }
+  ],
+  "still_needed": [
+   "the 38000 series has recessed pulls, the game shows label frames: keep the label frames from the older 1970s HON rows and say so",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "drawer-pull-recessed",
+    "name": "Recessed desk drawer pull and core lock",
+    "parts": [
+     "label-hardware"
+    ],
+    "how": "one build",
+    "also_in": [
+     "cubicle-desks"
+    ]
+   },
+   {
+    "kit": "laminate-edge-top",
+    "name": "Laminate top with vinyl edge",
+    "parts": [
+     "wood-top",
+     "edge-moulding"
+    ],
+    "how": "one finish set, own size each",
+    "also_in": [
+     "cubicle-desks",
+     "desk-pedestal",
+     "folding-table-a",
+     "folding-table-b",
+     "coffee-table",
+     "visitor-counter-with-glass",
+     "two-door-cabinet"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "drawer-fronts",
+    "made_from": "file-cabinet drawer-fronts",
+    "change": "narrower, recessed pull in place of the strap pull"
+   }
+  ]
+ },
  "photo_sources": {
   "g12-dk-under": {
    "object": "wooden desk",

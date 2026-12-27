@@ -137,6 +137,9 @@
    "details": [
     "Neck 1 mm off center",
     "Faint mold line on the foot"
+   ],
+   "shared_part": [
+    "lab-glass"
    ]
   },
   {
@@ -155,6 +158,16 @@
    "details": [
     "Two tiny chips 1.5 mm",
     "Dull ring where a stopper sat"
+   ],
+   "shared_part": [
+    "lab-glass"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/beaker-b",
+     "part": "rim",
+     "change": "same rolled rim, other width"
+    }
    ]
   },
   {
@@ -174,6 +187,9 @@
    "details": [
     "Rungs 13 mm long, spacing grows upward",
     "Numbers 5.5 mm high"
+   ],
+   "shared_part": [
+    "lab-glass"
    ]
   },
   {
@@ -434,20 +450,24 @@
  },
  "lods": [
   {
-   "triangles": 2500,
-   "keeps": "round double wall, bead, soft neck, raised floor, liquid, tape"
+   "triangles": 1500,
+   "keeps": "round double wall, bead, soft neck, raised floor, liquid, tape",
+   "level": "LOD0"
   },
   {
    "triangles": 800,
-   "keeps": "double wall of 22 sides, liquid, tape"
+   "keeps": "double wall of 22 sides, liquid, tape",
+   "level": "LOD1"
   },
   {
    "triangles": 250,
-   "keeps": "single wall of 12 sides, liquid"
+   "keeps": "single wall of 12 sides, liquid",
+   "level": "LOD2"
   },
   {
    "triangles": 80,
-   "keeps": "closed cone and neck of 8 sides"
+   "keeps": "closed cone and neck of 8 sides",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -468,7 +488,11 @@
   "Both flasks in place"
  ],
  "reuse": [
-  "Clear glass and White print are shared with beaker-b and graduated-cylinder"
+  "Clear glass and White print are shared with beaker-b and graduated-cylinder",
+  "Shared part lab-glass (Laboratory glass): glass",
+  "Shared part lab-glass (Laboratory glass): rim",
+  "Can be made from beaker-b rim: rim (same rolled rim, other width)",
+  "Shared part lab-glass (Laboratory glass): print"
  ],
  "decisions": [
   {
@@ -543,6 +567,47 @@
    "mission hospital and a warehouse with the same drug kitchen set"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "rim",
+   "print",
+   "tape"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Kimble 26650 sheet is linked in the building notes; own photos of rim and tape still are still to be collected",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "lab-glass",
+    "name": "Laboratory glass",
+    "parts": [
+     "glass",
+     "rim",
+     "print"
+    ],
+    "how": "rim, print and glass finish shared",
+    "also_in": [
+     "beaker-b",
+     "graduated-cylinder"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "rim",
+    "made_from": "beaker-b rim",
+    "change": "same rolled rim, other width"
+   }
+  ]
+ },
  "photo_sources": {
   "g3-flask-print": {
    "object": "flask",
@@ -557,6 +622,11 @@
   "g3-flask-floor": {
    "object": "flask",
    "source": "https://commons.wikimedia.org/wiki/File:Artistic_Crystallization,_Bottom_View.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-flask-kimble": {
+   "object": "flask",
+   "source": "https://web.archive.org/web/20030809233415/http://www.kimble-kontes.com:80/prod-art/26650.gif",
    "license": "unstated, reference use only"
   }
  }

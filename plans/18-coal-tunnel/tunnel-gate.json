@@ -166,7 +166,10 @@
     "thinned to 18 near the floor",
     "one bar twisted 4 degrees"
    ],
-   "count": 6
+   "count": 6,
+   "shared_part": [
+    "flat-grille"
+   ]
   },
   {
    "id": "level-bar",
@@ -186,7 +189,10 @@
     "rust ledge on top",
     "paint rests on the back side"
    ],
-   "count": 7
+   "count": 7,
+   "shared_part": [
+    "flat-grille"
+   ]
   },
   {
    "id": "arched-head",
@@ -204,6 +210,9 @@
    "details": [
     "hammer marks at the bends",
     "two seams 1 wide"
+   ],
+   "shared_part": [
+    "flat-grille"
    ]
   },
   {
@@ -274,9 +283,9 @@
    "drive": "none",
    "finish": "rust",
    "size_mm": [
-    26,
-    26,
-    10
+    28.19,
+    28.19,
+    12.31
    ],
    "count": 48,
    "where": "at each crossing of upright and level bar, both sides; six crossings on seven bars plus six at the lock bar",
@@ -284,6 +293,15 @@
     "g18-rv-loose",
     "g18-rv-forth",
     "g18-sb-gusset"
+   ],
+   "standard": "button-rivet-5-8",
+   "known": "standard",
+   "source": "https://www.globalfastener.com/standards/detail.php?sid=OTEy",
+   "says": "5/8 in: head 1.157/1.063, height 0.5/0.469 in, ANSI B18.1.2 table 1",
+   "measured": [
+    26,
+    26,
+    10
    ]
   },
   {
@@ -293,14 +311,23 @@
    "drive": "hex",
    "finish": "rust, thread showing 14",
    "size_mm": [
-    24,
-    24,
-    10
+    23.81,
+    23.81,
+    10.72
    ],
    "count": 3,
    "where": "where rivets were replaced: two at the lock bar, one low on the right",
    "photos": [
     "g18-tg-bolt"
+   ],
+   "standard": "hex-bolt-5-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "5/8: 11 | 18 | - | 0.422 | 0.605 | 1.5 | 1.75 | 1.033 | 15/16",
+   "measured": [
+    24,
+    24,
+    10
    ]
   }
  ],
@@ -397,20 +424,24 @@
  },
  "lods": [
   {
-   "triangles": 5200,
-   "keeps": "bars with rounded and hammered edges, all rivets, torn ends, hinges"
+   "triangles": 1500,
+   "keeps": "bars with rounded and hammered edges, all rivets, torn ends, hinges",
+   "level": "LOD0"
   },
   {
-   "triangles": 1700,
-   "keeps": "square bars, rivets as eight triangle heads near the cut only"
+   "triangles": 800,
+   "keeps": "square bars, rivets as eight triangle heads near the cut only",
+   "level": "LOD1"
   },
   {
-   "triangles": 420,
-   "keeps": "plain bars, twelve triangles each"
+   "triangles": 350,
+   "keeps": "plain bars, twelve triangles each",
+   "level": "LOD2"
   },
   {
    "triangles": 90,
-   "keeps": "two crossing flat cards with holes, bent bar as a strip"
+   "keeps": "two crossing flat cards with holes, bent bar as a strip",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -433,7 +464,12 @@
  ],
  "reuse": [
   "rivet mesh of coal-cart",
-  "wall opening of tunnel-walls-and-rock"
+  "wall opening of tunnel-walls-and-rock",
+  "Shared part flat-grille (Riveted flat bar grille): upright",
+  "Can become stone-grate upright-bars: upright",
+  "Can become yard-drain bars: upright",
+  "Shared part flat-grille (Riveted flat bar grille): level-bar",
+  "Shared part flat-grille (Riveted flat bar grille): arched-head"
  ],
  "decisions": [
   {
@@ -452,6 +488,77 @@
  "sockets": [],
  "marks": [],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "upright",
+   "level-bar",
+   "arched-head",
+   "edge-post",
+   "bent-bar",
+   "hinge-strap"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "crossings",
+   "original": "Bars in one plane",
+   "real": "Two layers riveted at each crossing",
+   "photos": [
+    "g18-tg-bolt"
+   ],
+   "build": "Two layers with rivets at each crossing"
+  },
+  {
+   "feature": "bent bar",
+   "original": "A shifted strip",
+   "real": "Bar pulled out with a torn end",
+   "photos": [
+    "g18-tg-stonehinge"
+   ],
+   "build": "Smooth bend and torn, thin end"
+  }
+ ],
+ "shared": {
+  "places": [
+   "tunnel mouths",
+   "forts",
+   "old cellars"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "one-off smith's work; needs a survey drawing (HAER) of a mine portal gate",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "flat-grille",
+    "name": "Riveted flat bar grille",
+    "parts": [
+     "upright",
+     "level-bar",
+     "arched-head"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "stone-grate",
+     "sewer-pipe",
+     "yard-drain",
+     "floor-grating"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g18-tg-copped": {
    "object": "tunnel gate",
@@ -492,6 +599,11 @@
    "object": "coal cart",
    "source": "https://commons.wikimedia.org/wiki/File:ForthRivet.JPG",
    "license": "unstated, reference use only"
+  },
+  "g18-sb-gusset": {
+   "object": "support-beams",
+   "source": "https://commons.wikimedia.org/wiki/File:Hubbr%C3%BCcke_(Magdeburg).Ostteil.Tragwerk.Detail.1.ajb.jpg",
+   "license": "CC BY-SA 3.0 de"
   }
  }
 }

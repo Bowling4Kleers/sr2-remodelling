@@ -172,6 +172,9 @@
     "left cushion pushed 9 mm forward and turned 1 degree",
     "back seam with hidden zipper line 420 mm long",
     "puckers along the cord every 15 to 30 mm"
+   ],
+   "shared_part": [
+    "upholstered-chair"
    ]
   },
   {
@@ -192,6 +195,9 @@
     "upper edge 15 mm below the frame top",
     "slack folds fan out from the lower corners as in the original normal map",
     "middle one slipped down 12 mm"
+   ],
+   "shared_part": [
+    "upholstered-chair"
    ]
   },
   {
@@ -333,7 +339,8 @@
    "where": "around the edge of the dust cloth",
    "photos": [
     "g5-sofa-under"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "glides",
@@ -350,7 +357,8 @@
    "where": "below each leg",
    "photos": [
     "g5-sofa-under"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "tag-staples",
@@ -367,7 +375,8 @@
    "where": "upper edge of the shipping tag",
    "photos": [
     "g5-sofa-under"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -625,20 +634,24 @@
  },
  "lods": [
   {
-   "triangles": 15000,
-   "keeps": "six crowned cushions with welts, curved back frame, rolled arms, platform, legs, dust cloth, tags; folds in the relief map"
+   "triangles": 8000,
+   "keeps": "six crowned cushions with welts, curved back frame, rolled arms, platform, legs, dust cloth, tags; folds in the relief map",
+   "level": "LOD0"
   },
   {
-   "triangles": 5000,
-   "keeps": "cushions, back, arms, platform, legs"
+   "triangles": 4000,
+   "keeps": "cushions, back, arms, platform, legs",
+   "level": "LOD1"
   },
   {
    "triangles": 1400,
-   "keeps": "cushions as one row each, back, arms, legs"
+   "keeps": "cushions as one row each, back, arms, legs",
+   "level": "LOD2"
   },
   {
    "triangles": 400,
-   "keeps": "simple back, seat, arms, legs"
+   "keeps": "simple back, seat, arms, legs",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -660,7 +673,11 @@
   "close-up of burn, split seam and cloth weave"
  ],
  "reuse": [
-  "twill and dust cloth can serve other upholstered furniture"
+  "twill and dust cloth can serve other upholstered furniture",
+  "Shared part upholstered-chair (Foam cushion with welt, wood back and arms): seat-cushions",
+  "Can become patio-chair cushion: seat-cushions",
+  "Shared part upholstered-chair (Foam cushion with welt, wood back and arms): back-cushions",
+  "Can become patio-chair arms: arms"
  ],
  "decisions": [
   {
@@ -746,6 +763,44 @@
  ],
  "shared": {
   "single": "One sofa in the prison dayroom facing the television, and its copy in the riot version of the same room."
+ },
+ "needs": {
+  "photo of the part alone": [
+   "seat-cushions",
+   "back-cushions",
+   "platform",
+   "dust-cloth",
+   "labels"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Fritz Hansen catalogue page or auction record with sizes; own photos of legs and frame",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "upholstered-chair",
+    "name": "Foam cushion with welt, wood back and arms",
+    "parts": [
+     "seat-cushions",
+     "back-cushions"
+    ],
+    "how": "welt, vinyl and cloth finish",
+    "also_in": [
+     "visitor-chair",
+     "dining-chair-a",
+     "patio-chair",
+     "office-chair"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g5-sofa-front": {

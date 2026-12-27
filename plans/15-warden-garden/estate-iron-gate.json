@@ -200,6 +200,9 @@
     "weld beads 8 mm ground on the front",
     "foot end mushroomed",
     "frame sags 12 mm at the lock side"
+   ],
+   "shared_part": [
+    "iron-gate"
    ]
   },
   {
@@ -220,6 +223,9 @@
    "details": [
     "weld spatter",
     "rust swelling at the joints"
+   ],
+   "shared_part": [
+    "iron-gate"
    ]
   },
   {
@@ -240,6 +246,9 @@
    "details": [
     "bent bar as in the original",
     "thin waist where rust ate the lower end"
+   ],
+   "shared_part": [
+    "iron-gate"
    ]
   },
   {
@@ -279,6 +288,9 @@
     "case screws",
     "latch bolt worn bright",
     "key hole cover hangs loose"
+   ],
+   "shared_part": [
+    "iron-gate"
    ]
   },
   {
@@ -299,6 +311,9 @@
    "details": [
     "clamps 155 mm high",
     "mortar cracked round the clamp"
+   ],
+   "shared_part": [
+    "iron-gate"
    ]
   },
   {
@@ -319,6 +334,9 @@
    "details": [
     "grease black ring",
     "loop worn oval"
+   ],
+   "shared_part": [
+    "iron-gate"
    ]
   },
   {
@@ -370,15 +388,24 @@
    "drive": "none",
    "finish": "rusted paint",
    "size_mm": [
-    22,
-    22,
-    9
+    22.0,
+    22.0,
+    9.0
    ],
    "count": 12,
    "where": "four per diamond plate",
    "photos": [
     "g15-gate-deco",
     "g15-gate-strap2"
+   ],
+   "standard": "round-rivet-m14",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_124",
+   "says": "14: 22 | 13.2 | 7 | 9 | 11 | 14.21",
+   "measured": [
+    22,
+    22,
+    9
    ]
   },
   {
@@ -388,14 +415,23 @@
    "drive": "none",
    "finish": "rusty",
    "size_mm": [
-    18,
-    18,
-    7
+    19.0,
+    19.0,
+    7.5
    ],
    "count": 14,
    "where": "inner ends of the fan plates",
    "photos": [
     "g15-gate-rays"
+   ],
+   "standard": "round-rivet-m12",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_124",
+   "says": "12: 19 | 11.3 | 6 | 7.5 | 9.5 | 12.18",
+   "measured": [
+    18,
+    18,
+    7
    ]
   },
   {
@@ -405,15 +441,24 @@
    "drive": "slot",
    "finish": "rusty",
    "size_mm": [
-    15,
-    15,
-    4
+    16.0,
+    16.0,
+    6.0
    ],
    "count": 6,
    "where": "lock case cover",
    "photos": [
     "g15-gate-lock",
     "g15-gate-lock2"
+   ],
+   "standard": "pan-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 8: 1.25 | 16 | 6 | 4 | 9 | 8.8",
+   "measured": [
+    15,
+    15,
+    4
    ]
   },
   {
@@ -423,16 +468,21 @@
    "drive": "wrench",
    "finish": "heavy rust",
    "size_mm": [
-    26,
-    26,
-    12
+    23.81,
+    23.81,
+    10.72
    ],
    "count": 8,
    "where": "four per hinge clamp",
    "photos": [
     "g15-gate-strap",
     "g15-gate-strap2"
-   ]
+   ],
+   "standard": "square-bolt-5-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_1",
+   "says": "5/8: 11 | 18 | 27/64 | 0.605 | 1.5 | 1.75 | 15/16 | 1.244",
+   "size_note": "16 mm shank is a 5/8 inch bolt"
   }
  ],
  "moving": [
@@ -618,20 +668,24 @@
  },
  "lods": [
   {
-   "triangles": 8200,
-   "keeps": "leaf 4300, hinge 700, fan 3200: welds, rivets, lock parts, plate steps"
+   "triangles": 8000,
+   "keeps": "leaf 4300, hinge 700, fan 3200: welds, rivets, lock parts, plate steps",
+   "level": "LOD0"
   },
   {
    "triangles": 3000,
-   "keeps": "square bars, lock box simple, plates single"
+   "keeps": "square bars, lock box simple, plates single",
+   "level": "LOD1"
   },
   {
    "triangles": 950,
-   "keeps": "bars as three-sided prisms, diamonds, arcs coarser"
+   "keeps": "bars as three-sided prisms, diamonds, arcs coarser",
+   "level": "LOD2"
   },
   {
    "triangles": 220,
-   "keeps": "leaf and fan as cut-out cards with frame"
+   "keeps": "leaf and fan as cut-out cards with frame",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -654,7 +708,14 @@
  ],
  "reuse": [
   "rust and bar strips for other garden iron work in group 16",
-  "fan bars use the same trim sheet as the leaf"
+  "fan bars use the same trim sheet as the leaf",
+  "Shared part iron-gate (Wrought iron gate parts): frame",
+  "Shared part iron-gate (Wrought iron gate parts): uprights-and-rails",
+  "Shared part iron-gate (Wrought iron gate parts): bars",
+  "Can become floor-grating R1-railingx20: bars",
+  "Shared part iron-gate (Wrought iron gate parts): lock-box",
+  "Shared part iron-gate (Wrought iron gate parts): hinge-bar",
+  "Shared part iron-gate (Wrought iron gate parts): pins"
  ],
  "decisions": [
   {
@@ -669,6 +730,84 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "frame",
+   "bars",
+   "diamonds",
+   "fan-rays",
+   "fan-plates"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "joints",
+   "original": "Bars cut through each other",
+   "real": "Forge welds, tenons and collars",
+   "photos": [
+    "g15-gate-weld"
+   ],
+   "build": "Tenons with peened ends, collars and weld beads"
+  },
+  {
+   "feature": "diamonds",
+   "original": "Flat black shapes",
+   "real": "Two sheets folded over the bars",
+   "photos": [
+    "g15-gate-deco"
+   ],
+   "build": "Two plates with folded edge and rivets"
+  },
+  {
+   "feature": "fan above",
+   "original": "Half round fan of single polygons",
+   "real": "Rays set in a half ring with stepped plates",
+   "photos": [
+    "g15-gate-arch"
+   ],
+   "build": "Half ring, rays and stepped plates as own pieces, one ray broken"
+  }
+ ],
+ "shared": {
+  "places": [
+   "warden garden",
+   "villas"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "one-off smith's work; needs the auction record with its sizes and close photos of each kind of joint",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "iron-gate",
+    "name": "Wrought iron gate parts",
+    "parts": [
+     "frame",
+     "bars",
+     "uprights-and-rails",
+     "hinge-bar",
+     "pins",
+     "lock-box"
+    ],
+    "how": "frame, bars and hinge shared",
+    "also_in": [
+     "floor-grating"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g15-gate-deco": {
    "object": "estate iron gate",

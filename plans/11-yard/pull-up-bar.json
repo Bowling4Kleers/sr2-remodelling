@@ -50,15 +50,24 @@
    "drive": "outer hexagon",
    "finish": "zinc, rusted",
    "size_mm": [
-    18,
-    18,
-    8
+    19.0,
+    19.0,
+    7.68
    ],
    "count": 6,
    "where": "three per wall tube at 40, 278 and 515 mm height",
    "photos": [
     "g11-pu-brick",
     "g11-pu-bullrock"
+   ],
+   "standard": "hex-bolt-m12",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 12: 1.75 | 19 | 7.68 | 7.32 | 7.79 | 7.21",
+   "measured": [
+    18,
+    18,
+    8
    ]
   },
   {
@@ -76,7 +85,8 @@
    "where": "under each bolt head",
    "photos": [
     "g11-pu-brick"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -85,7 +95,10 @@
  "sockets": [],
  "marks": [],
  "reuse": [
-  "M12 wall anchor with washer for other yard fittings"
+  "M12 wall anchor with washer for other yard fittings",
+  "Can be made from bed-trapeze upper-tube: arms (square tube, straight)",
+  "Can be made from fence end-post: bar (1-1/4 in tube, short, worn bare in the middle)",
+  "Can be made from barbell bar: bar (shorter, no sleeves)"
  ],
  "open": [],
  "dimensions": [
@@ -230,6 +243,13 @@
     "weld ripple ring 6 mm",
     "front caps polished by hands",
     "left arm hangs 2 mm lower at the front"
+   ],
+   "made_from": [
+    {
+     "model": "2-ward-equipment/bed-trapeze",
+     "part": "upper-tube",
+     "change": "square tube, straight"
+    }
    ]
   },
   {
@@ -270,6 +290,18 @@
     "two grip zones 300 mm wide, smooth and bright",
     "wrap of old cloth tape remains 60 mm wide at the left grip",
     "weld ring at both ends"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/fence",
+     "part": "end-post",
+     "change": "1-1/4 in tube, short, worn bare in the middle"
+    },
+    {
+     "model": "11-yard/barbell",
+     "part": "bar",
+     "change": "shorter, no sleeves"
+    }
    ]
   },
   {
@@ -460,20 +492,24 @@
  },
  "lods": [
   {
-   "triangles": 2600,
-   "keeps": "rounded tubes, weld rings, bolts with washers, 24-sided bar with sag"
+   "triangles": 1500,
+   "keeps": "rounded tubes, weld rings, bolts with washers, 24-sided bar with sag",
+   "level": "LOD0"
   },
   {
-   "triangles": 980,
-   "keeps": "one bevel per tube edge, 16-sided bar, bolts as low hexagons"
+   "triangles": 800,
+   "keeps": "one bevel per tube edge, 16-sided bar, bolts as low hexagons",
+   "level": "LOD1"
   },
   {
    "triangles": 340,
-   "keeps": "square tubes, 10-sided bar, bolts in the texture"
+   "keeps": "square tubes, 10-sided bar, bolts in the texture",
+   "level": "LOD2"
   },
   {
    "triangles": 120,
-   "keeps": "square tubes and 6-sided bar as in the original"
+   "keeps": "square tubes and 6-sided bar as in the original",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -505,6 +541,99 @@
    "why": "The original and the institution pattern are straight."
   }
  ],
+ "needs": {
+  "photo of the part alone": [
+   "wall-tubes",
+   "arms"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "wall pieces",
+   "original": "Bars that touch the wall",
+   "real": "Tube with bolts and big washers",
+   "photos": [
+    "g11-pu-brick"
+   ],
+   "build": "Tube on the wall with six anchors and washers"
+  },
+  {
+   "feature": "grip bar",
+   "original": "Bright eight-sided stick",
+   "real": "Pipe worn bare in two hand places",
+   "photos": [
+    "g11-pu-anchortex"
+   ],
+   "build": "Round pipe, bare in the grip places, rust at the welds"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison yard wall",
+   "any gym"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US2817523",
+    "source": "https://patents.google.com/patent/US2817523A/en",
+    "page": "page 1",
+    "shows": "standard, arms, braces, sleeves and chinning bar"
+   }
+  ],
+  "parts": [
+   {
+    "part": "bar",
+    "real_name": "chinning bar",
+    "number": "ref 50"
+   },
+   {
+    "part": "arms",
+    "real_name": "arm",
+    "number": "ref 30"
+   },
+   {
+    "part": "braces",
+    "real_name": "brace",
+    "number": "ref 54"
+   },
+   {
+    "part": "wall-tubes",
+    "real_name": "standard",
+    "number": "ref 14"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "bar",
+    "made_from": "fence end-post",
+    "change": "1-1/4 in tube, short, worn bare in the middle"
+   },
+   {
+    "part": "bar",
+    "made_from": "barbell bar",
+    "change": "shorter, no sleeves"
+   },
+   {
+    "part": "arms",
+    "made_from": "bed-trapeze upper-tube",
+    "change": "square tube, straight"
+   }
+  ]
+ },
  "photo_sources": {
   "g11-pu-brick": {
    "object": "pull up bar",

@@ -157,6 +157,9 @@
     "weld fillet 6 wide with small ripples inside each corner",
     "two filled old bolt holes 11 across on the lock edge at 980 and 1100 up",
     "paint run 40 long under the upper lock-side corner"
+   ],
+   "shared_part": [
+    "jail-bar"
    ]
   },
   {
@@ -178,6 +181,16 @@
     "thick paint filling the hole edges as a soft ring 2 wide",
     "scratched tally marks and short words along the upper faces",
     "flat bars bowed up to 2 mm along their length"
+   ],
+   "shared_part": [
+    "jail-bar"
+   ],
+   "made_from": [
+    {
+     "model": "8-cell-block/cell-bars",
+     "part": "crossbars",
+     "change": "cut to door width"
+    }
    ]
   },
   {
@@ -198,6 +211,16 @@
     "0 to 1.5 mm sideways bow, different on each bar",
     "ring weld at both ends",
     "hand-polished stretch between 1100 and 1700 up"
+   ],
+   "shared_part": [
+    "jail-bar"
+   ],
+   "made_from": [
+    {
+     "model": "8-cell-block/cell-bars",
+     "part": "round-bars",
+     "change": "cut to door height"
+    }
    ]
   },
   {
@@ -217,6 +240,9 @@
    "details": [
     "six domed weld discs facing the slot, 2 high",
     "grinder marks 30 long round each disc"
+   ],
+   "shared_part": [
+    "jail-bar"
    ]
   },
   {
@@ -258,6 +284,9 @@
     "paint rubbed off in an uneven ring 70 across around it",
     "two 5 mm dimples above and below the ring",
     "keyway walls real depth, not a painted line"
+   ],
+   "shared_part": [
+    "security-door"
    ]
   },
   {
@@ -307,7 +336,8 @@
    "drive": "external hex",
    "finish": "paint chipped to bare zinc",
    "size_mm": [
-    8,
+    13.0,
+    5.45,
     20
    ],
    "count": 4,
@@ -315,6 +345,14 @@
    "photos": [
     "g8-door-jail-door-lockbox",
     "g8-door-jail-door-lock-edge"
+   ],
+   "standard": "hex-bolt-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 8: 1.25 | 13 | 5.45 | 5.15 | 5.54 | 5.06",
+   "measured": [
+    8,
+    20
    ]
   },
   {
@@ -324,13 +362,22 @@
    "drive": "single slot",
    "finish": "painted over",
    "size_mm": [
-    8,
+    14.5,
+    4.0,
     16
    ],
    "count": 6,
    "where": "rear lock plate, two rows of three",
    "photos": [
     "g8-door-ohio-lock-plate"
+   ],
+   "standard": "flat-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_965",
+   "says": "M 8: 1.25 | 4 | 14.5 | 4 | 8.7 | 8.5",
+   "measured": [
+    8,
+    16
    ]
   }
  ],
@@ -362,7 +409,8 @@
     14
    ],
    "place": "upper faces of the 1025 and 1225 crossbars, cell side",
-   "sits": "cut 0.2 into the paint through roughness, color and normal detail, not a flat decal"
+   "sits": "cut 0.2 into the paint through roughness, color and normal detail, not a flat decal",
+   "only_here": false
   }
  ],
  "materials": [
@@ -532,19 +580,23 @@
  "lods": [
   {
    "triangles": 5200,
-   "keeps": "All bars with 12 sides, punched hole rings, real lock box, bolts, cylinder with keyway, rear plate and bolt"
+   "keeps": "All bars with 12 sides, punched hole rings, real lock box, bolts, cylinder with keyway, rear plate and bolt",
+   "level": "LOD0"
   },
   {
    "triangles": 1900,
-   "keeps": "Bars with 8 sides, hole rings and screws baked, lock box and cylinder still separate shapes"
+   "keeps": "Bars with 8 sides, hole rings and screws baked, lock box and cylinder still separate shapes",
+   "level": "LOD1"
   },
   {
    "triangles": 620,
-   "keeps": "Bars with 5 sides, frame, crossbars and lock box as plain boxes, everything else baked"
+   "keeps": "Bars with 5 sides, frame, crossbars and lock box as plain boxes, everything else baked",
+   "level": "LOD2"
   },
   {
    "triangles": 208,
-   "keeps": "Same triangle count as the original: bars with 3 or 4 sides, slot and lock box outline kept"
+   "keeps": "Same triangle count as the original: bars with 3 or 4 sides, slot and lock box outline kept",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -570,7 +622,14 @@
  "reuse": [
   "bar, crossbar and paint materials shared with cell-bars",
   "tally mark scratches shared with cell-bars",
-  "finished door reused unchanged as riot-sliding-door"
+  "finished door reused unchanged as riot-sliding-door",
+  "Shared part jail-bar (Jail bars through flat crossbars): frame",
+  "Shared part jail-bar (Jail bars through flat crossbars): crossbars",
+  "Can be made from cell-bars crossbars: crossbars (cut to door width)",
+  "Shared part jail-bar (Jail bars through flat crossbars): long-bars",
+  "Can be made from cell-bars round-bars: long-bars (cut to door height)",
+  "Shared part jail-bar (Jail bars through flat crossbars): short-bars",
+  "Shared part security-door (Institutional door hardware): lock-cylinder"
  ],
  "decisions": [
   {
@@ -598,6 +657,125 @@
    "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
   ],
   "keep": "outline, proportions and colors of the original"
+ },
+ "needs": {
+  "photo of the part alone": [
+   "long-bars",
+   "short-bars",
+   "lock-box",
+   "lock-cylinder",
+   "bolt-bar"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "lock box",
+   "original": "A plain square",
+   "real": "Plate with key nose, screws and edge bolt",
+   "photos": [
+    "g8-door-jail-door-lockbox"
+   ],
+   "build": "Box with nose, key slot, screws and bolt"
+  },
+  {
+   "feature": "bars",
+   "original": "Cut through the crossbars",
+   "real": "Round bars through swollen or punched bars",
+   "photos": [
+    "g8-door-jail-door-crossbar"
+   ],
+   "build": "Bars through holes with paint built up"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison cell block",
+   "police cells"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Southern Folger detention hardware catalogue",
+    "source": "https://www.accesshardware.com.au/media/downloads/Southern_Folger_-_Access_Hardware.pdf",
+    "page": "page 1",
+    "shows": "locks, hinges, pulls with sizes"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US1007316",
+    "source": "https://patents.google.com/patent/US1007316/en",
+    "page": "page 1",
+    "shows": "cell front, bars, gear rack, brackets"
+   }
+  ],
+  "parts": [
+   {
+    "part": "long-bars",
+    "real_name": "guard bar",
+    "number": "ref 17"
+   },
+   {
+    "part": "lock-box",
+    "real_name": "box casing",
+    "number": "ref 13"
+   },
+   {
+    "part": "bolt-bar",
+    "real_name": "bolt with lug",
+    "number": "ref 9"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "jail-bar",
+    "name": "Jail bars through flat crossbars",
+    "parts": [
+     "long-bars",
+     "short-bars",
+     "crossbars",
+     "frame"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "cell-bars"
+    ]
+   },
+   {
+    "kit": "security-door",
+    "name": "Institutional door hardware",
+    "parts": [
+     "lock-cylinder"
+    ],
+    "how": "closer and hinge shared, leaves differ",
+    "also_in": [
+     "metal-door",
+     "isolation-door",
+     "steel-exterior-door"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "long-bars",
+    "made_from": "cell-bars round-bars",
+    "change": "cut to door height"
+   },
+   {
+    "part": "crossbars",
+    "made_from": "cell-bars crossbars",
+    "change": "cut to door width"
+   }
+  ]
  },
  "photo_sources": {
   "g8-door-jail-door-front": {

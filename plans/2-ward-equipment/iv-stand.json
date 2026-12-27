@@ -30,7 +30,7 @@
    "Hook ends are plain balls"
   ],
   "keep": "Total height and the two hook top",
-  "picture": "iv-stand.jpg"
+  "picture": "Plans/2-ward-equipment/current/iv-stand.jpg"
  },
  "counterpart": {
   "variant": "Clinton Industries economy twist-lock 4-leg stand IV-40, same build as the Drive economy 4-leg pole",
@@ -269,6 +269,9 @@
     "molded arrow and small padlock mark",
     "gap 0.8 mm between rings",
     "crack 14 mm long from the top edge"
+   ],
+   "shared_part": [
+    "iv-pole-top"
    ]
   },
   {
@@ -289,6 +292,9 @@
     "bright rubbed ring lines at three used heights",
     "stop groove 20 mm above the collar",
     "end burr"
+   ],
+   "shared_part": [
+    "iv-pole-top"
    ]
   },
   {
@@ -308,6 +314,9 @@
     "cap 2 mm high",
     "two spring buttons",
     "weld dots at the crossbar"
+   ],
+   "shared_part": [
+    "iv-pole-top"
    ]
   },
   {
@@ -328,6 +337,9 @@
     "tips 11 mm diameter",
     "bend slightly uneven, one curl 4 mm lower",
     "paint gone inside the curl"
+   ],
+   "shared_part": [
+    "iv-pole-top"
    ]
   }
  ],
@@ -339,14 +351,23 @@
    "drive": "13 mm wrench",
    "finish": "zinc, dull with white bloom",
    "size_mm": [
-    13,
-    13,
-    14
+    13.0,
+    13.0,
+    15.0
    ],
    "count": 4,
    "where": "top of each strip end",
    "photos": [
     "g2-iv-stand-stepped-base"
+   ],
+   "standard": "cap-nut-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_1587",
+   "says": "M 8: 1.25 | 12.5 | 15 | 8.5 | 2.5 | - | 13",
+   "measured": [
+    13,
+    13,
+    14
    ]
   },
   {
@@ -365,7 +386,11 @@
    "photos": [
     "g2-iv-stand-stepped-base",
     "g2-iv-stand-caster-stem"
-   ]
+   ],
+   "standard": "washer-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_125",
+   "says": "M 8 din 125: 8.4 | 16 | 1.6 | 1.83"
   },
   {
    "id": "middle-bolt",
@@ -374,14 +399,23 @@
    "drive": "17 mm wrench",
    "finish": "zinc, rusty",
    "size_mm": [
-    17,
-    17,
-    7
+    17.0,
+    17.0,
+    6.56
    ],
    "count": 1,
    "where": "below the crossing",
    "photos": [
     "g2-iv-stand-parts-drawing"
+   ],
+   "standard": "hex-bolt-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 10: 1.5 | 17 | 6.56 | 6.22 | 6.69 | 6.11",
+   "measured": [
+    17,
+    17,
+    7
    ]
   },
   {
@@ -399,7 +433,8 @@
    "where": "hook head sides",
    "photos": [
     "g2-iv-stand-hooks"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -681,7 +716,7 @@
  "lods": [
   {
    "level": "LOD0",
-   "triangles": 2500,
+   "triangles": 1500,
    "keeps": "round tubes, curled hooks, stepped base, collar, nuts and feet; flutes and threads in the normal map"
   },
   {
@@ -722,7 +757,13 @@
  ],
  "reuse": [
   "hook top and spring buttons shared with iv-stand-with-monitor",
-  "acorn nut M8"
+  "acorn nut M8",
+  "Can become iv-stand-with-monitor pole: lower-tube",
+  "Shared part iv-pole-top (Drip stand pole and hook head): collar",
+  "Shared part iv-pole-top (Drip stand pole and hook head): upper-tube",
+  "Shared part iv-pole-top (Drip stand pole and hook head): hook-head",
+  "Shared part iv-pole-top (Drip stand pole and hook head): hooks",
+  "Can become iv-stand-with-monitor hooks: hooks"
  ],
  "decisions": [
   {
@@ -801,6 +842,81 @@
    "downtown mission hospital, eight stands",
    "10 stands in 2 parts of the game"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "strip-upper",
+   "pole-bolt",
+   "collar",
+   "upper-tube",
+   "hook-head",
+   "hooks"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "Clinton IV-40 at a dealer, maker's sizes",
+    "source": "https://3bscientific.com/us/economy-x-base-2-hook-iv-stand-w65078-clinton-iv-40,p_968_16898.html",
+    "page": "page 1",
+    "shows": "base, height range, legs, hooks"
+   }
+  ],
+  "parts": [
+   {
+    "part": "hooks",
+    "real_name": "ram's horn hook, two",
+    "number": "none: named by the maker, no number given"
+   },
+   {
+    "part": "lower-tube",
+    "real_name": "chrome tube, twist lock",
+    "number": "none: named by the maker, no number given"
+   },
+   {
+    "part": "upper-tube",
+    "sizes": [
+     {
+      "on": "upper-tube",
+      "span": "top height",
+      "mm": 2108.0,
+      "source": "https://3bscientific.com/us/economy-x-base-2-hook-iv-stand-w65078-clinton-iv-40,p_968_16898.html",
+      "says": "83 in at the top setting"
+     },
+     {
+      "on": "upper-tube",
+      "span": "low height",
+      "mm": 1168.0,
+      "source": "https://3bscientific.com/us/economy-x-base-2-hook-iv-stand-w65078-clinton-iv-40,p_968_16898.html",
+      "says": "46 in at the lowest setting"
+     }
+    ]
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "iv-pole-top",
+    "name": "Drip stand pole and hook head",
+    "parts": [
+     "upper-tube",
+     "hook-head",
+     "hooks",
+     "collar"
+    ],
+    "how": "one build",
+    "also_in": [
+     "iv-stand-with-monitor"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g2-iv-stand-blue": {

@@ -219,7 +219,10 @@
     "scrape 200 long through the orange",
     "layers split at the lower corner"
    ],
-   "count": 2
+   "count": 2,
+   "shared_part": [
+    "barricade"
+   ]
   },
   {
    "id": "low-boards",
@@ -292,7 +295,10 @@
     "introduced": "by 1965",
     "source": "https://patents.google.com/patent/US3221300/en (US patent 3221300, Warning signal device, granted 1965-11-30)",
     "note": "Battery flasher with plastic box, filament bulb and two lenses; the pictured orange collector unit has no printed year."
-   }
+   },
+   "shared_part": [
+    "barricade"
+   ]
   },
   {
    "id": "lamp-head",
@@ -321,7 +327,17 @@
     "introduced": "by 1965",
     "source": "https://patents.google.com/patent/US3221300/en (US patent 3221300, Warning signal device, granted 1965-11-30)",
     "note": "Battery flasher with plastic box, filament bulb and two lenses; the pictured orange collector unit has no printed year."
-   }
+   },
+   "shared_part": [
+    "barricade"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/backup-lighting",
+     "part": "lamp-head",
+     "change": "larger amber lens on both sides"
+    }
+   ]
   },
   {
    "id": "lamp-bulb",
@@ -346,7 +362,10 @@
     "introduced": "by 1965",
     "source": "https://patents.google.com/patent/US3221300/en (US patent 3221300, Warning signal device, granted 1965-11-30)",
     "note": "Battery flasher with plastic box, filament bulb and two lenses; the pictured orange collector unit has no printed year."
-   }
+   },
+   "shared_part": [
+    "barricade"
+   ]
   }
  ],
  "fasteners": [
@@ -357,8 +376,8 @@
    "drive": "nut 11 across flats",
    "finish": "zinc, rusty nut",
    "size_mm": [
-    15,
-    15,
+    14.69,
+    14.69,
     30
    ],
    "count": 12,
@@ -367,6 +386,15 @@
     "g16-bc-tapco",
     "g16-bc-plywood",
     "g16-bc-c17"
+   ],
+   "standard": "carriage-bolt-1-4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.5_table_2",
+   "says": "1/4 (0.2500): 0.260 | 0.237 | 0.594 | 0.563 | 0.145 | 0.125 | 0.156 | 0.125 | 0.260 | 0.245",
+   "measured": [
+    15,
+    15,
+    30
    ]
   },
   {
@@ -376,8 +404,8 @@
    "drive": "hex",
    "finish": "zinc with paint",
    "size_mm": [
-    19,
-    19,
+    19.05,
+    19.05,
     48
    ],
    "count": 2,
@@ -385,6 +413,15 @@
    "photos": [
     "g16-bc-angle",
     "g16-bc-c18"
+   ],
+   "standard": "hex-bolt-1-2",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/2: 13 | 20 | - | 0.344 | 0.482 | 1.25 | 1.5 | 0.826 | 3/4",
+   "measured": [
+    19,
+    19,
+    48
    ]
   },
   {
@@ -403,7 +440,8 @@
    "photos": [
     "g16-wl-old-back",
     "g16-wl-old-front"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "ring-screws",
@@ -412,8 +450,8 @@
    "drive": "cross recess",
    "finish": "zinc",
    "size_mm": [
-    7,
-    7,
+    7.0,
+    7.0,
     16
    ],
    "count": 6,
@@ -422,6 +460,15 @@
     "g16-wl-old-front",
     "g16-wl-pat65",
     "g16-wl-old-close"
+   ],
+   "standard": "pan-m3.5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3.5: 0.6 | 7 | 2.7 | 2 | 4.2 | 4",
+   "measured": [
+    7,
+    7,
+    16
    ]
   }
  ],
@@ -460,7 +507,8 @@
     236
    ],
    "place": "outer side of both striped boards",
-   "sits": "flat sheet, no thickness"
+   "sits": "flat sheet, no thickness",
+   "only_here": false
   },
   {
    "id": "owner",
@@ -471,7 +519,8 @@
     28
    ],
    "place": "inner side of the low board, front half",
-   "sits": "stencil paint in black, half worn"
+   "sits": "stencil paint in black, half worn",
+   "only_here": false
   }
  ],
  "materials": [
@@ -739,19 +788,23 @@
  "lods": [
   {
    "triangles": 5200,
-   "keeps": "both halves: angle legs, layered board edges, lens ribs in the normal map, box ribs and all bolts"
+   "keeps": "both halves: angle legs, layered board edges, lens ribs in the normal map, box ribs and all bolts",
+   "level": "LOD0"
   },
   {
    "triangles": 1900,
-   "keeps": "legs keep the L cut, bolts as low domes, lamp with 20 sides"
+   "keeps": "legs keep the L cut, bolts as low domes, lamp with 20 sides",
+   "level": "LOD1"
   },
   {
    "triangles": 520,
-   "keeps": "legs as bars, boards as slabs, lamp with 10 sides"
+   "keeps": "legs as bars, boards as slabs, lamp with 10 sides",
+   "level": "LOD2"
   },
   {
    "triangles": 110,
-   "keeps": "two leaning boards, four thin bars, one flat lamp disc"
+   "keeps": "two leaning boards, four thin bars, one flat lamp disc",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -774,7 +827,13 @@
   "Both halves lying apart as after a hit"
  ],
  "reuse": [
-  "lamp is also used by the long barricade in 16-fences-gates-and-street/concrete-barrier"
+  "lamp is also used by the long barricade in 16-fences-gates-and-street/concrete-barrier",
+  "Shared part barricade (Type I/III barricade boards and warning lamp): striped-boards",
+  "Can become concrete-barrier barricade-boardsx3: striped-boards",
+  "Shared part barricade (Type I/III barricade boards and warning lamp): lamp-box",
+  "Shared part barricade (Type I/III barricade boards and warning lamp): lamp-head",
+  "Can be made from backup-lighting lamp-head: lamp-head (larger amber lens on both sides)",
+  "Shared part barricade (Type I/III barricade boards and warning lamp): lamp-bulb"
  ],
  "decisions": [
   {
@@ -921,6 +980,125 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "legs",
+   "lamp-box",
+   "lamp-head",
+   "lamp-bulb"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "legs",
+   "original": "White sticks",
+   "real": "Angle steel with holes and a pivot bolt",
+   "photos": [
+    "g16-bc-angle"
+   ],
+   "build": "Angle section with real inner corner and bolt"
+  },
+  {
+   "feature": "lamp",
+   "original": "Orange disc on a box",
+   "real": "Two fluted lenses in a ring with a bulb",
+   "photos": [
+    "g16-wl-old-front"
+   ],
+   "build": "Lens with prism pattern, bulb and handle"
+  }
+ ],
+ "shared": {
+  "places": [
+   "coal road",
+   "building sites"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts drawing",
+    "title": "North Dakota DOT standard drawing D-704-13",
+    "source": "https://www.dot.nd.gov/sites/www/files/documents/Standard%20Drawings/D-704-13.pdf",
+    "page": "page 1",
+    "shows": "type I barricade with all sizes"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US2701127",
+    "source": "https://patents.google.com/patent/US2701127/en",
+    "page": "page 1",
+    "shows": "folding road barricade, legs, panels and brace"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US3221300",
+    "source": "https://patents.google.com/patent/US3221300/en",
+    "page": "page 1",
+    "shows": "warning lamp with case, head and batteries"
+   }
+  ],
+  "parts": [
+   {
+    "part": "legs",
+    "real_name": "leg",
+    "number": "ref 13 and 14"
+   },
+   {
+    "part": "striped-boards",
+    "real_name": "panel",
+    "number": "ref 20"
+   },
+   {
+    "part": "lamp-box",
+    "real_name": "case with batteries",
+    "number": "ref 40 and 91"
+   },
+   {
+    "part": "lamp-head",
+    "real_name": "head assembly",
+    "number": "ref 58"
+   },
+   {
+    "part": "lamp-bulb",
+    "real_name": "bulb fitting",
+    "number": "ref 79"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "barricade",
+    "name": "Type I/III barricade boards and warning lamp",
+    "parts": [
+     "striped-boards",
+     "lamp-box",
+     "lamp-head",
+     "lamp-bulb"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "concrete-barrier"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "lamp-head",
+    "made_from": "backup-lighting lamp-head",
+    "change": "larger amber lens on both sides"
+   }
+  ]
+ },
  "photo_sources": {
   "g16-bc-plywood2": {
    "object": "traffic barrier arm",

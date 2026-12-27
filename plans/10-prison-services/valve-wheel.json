@@ -28,8 +28,8 @@
   ]
  },
  "counterpart": {
-  "variant": "US cast iron hand wheel for a 6 in gate valve, about 13 in, square bore on a bronze stem, 1930s to 1950s",
-  "why": "A 333 wheel is the 13 in class used on pipes of the size next to it. The photographed old wheels have the same round-topped rim, thick hub and nut on the stem.",
+  "variant": "US cast iron hand wheel of the 12 in class for a 4 or 5 in gate valve, square bore on a bronze stem, 1930s to 1950s",
+  "why": "The NIBCO gate valve sheet gives a 12 in wheel on the 4 and 5 in valve and 16 in on the 6 in valve; the game wheel of 333 mm is nearest to 12 in and keeps its game size. The photographed old wheels have the same round-topped rim, thick hub and nut on the stem.",
   "sources": [
    "https://commons.wikimedia.org/wiki/Category:Handwheels (photographed cast wheels)",
    "https://www.mcmaster.com/products/rod-hangers (hex nut sizes)"
@@ -131,6 +131,9 @@
     "grip side worn smoother",
     "small casting pit on one spoke",
     "chipped edge 12 long"
+   ],
+   "shared_part": [
+    "handwheel-valve"
    ]
   },
   {
@@ -151,6 +154,9 @@
     "dry grease in the thread",
     "bright wear at the gland",
     "end turned to a dome"
+   ],
+   "shared_part": [
+    "handwheel-valve"
    ]
   },
   {
@@ -171,6 +177,9 @@
     "rounded hex corners",
     "rust ring",
     "old paint in the thread groove"
+   ],
+   "shared_part": [
+    "handwheel-valve"
    ]
   },
   {
@@ -191,6 +200,9 @@
    "details": [
     "one flat chewed",
     "washer slightly cupped"
+   ],
+   "shared_part": [
+    "handwheel-valve"
    ]
   }
  ],
@@ -211,7 +223,11 @@
    "photos": [
     "g10-vw-old",
     "g10-vw-gate"
-   ]
+   ],
+   "standard": "hex-nut-3-4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.2_table_4",
+   "says": "3/4: 10 | 16 | 1.254 | 1.299 | 1.088 | 1.125 | 0.617 | 0.665 | 0.398 | 0.446"
   }
  ],
  "moving": [
@@ -343,20 +359,24 @@
  },
  "lods": [
   {
-   "triangles": 1700,
-   "keeps": "rim 28 segments by 8, filleted spokes, nut, thread rings"
+   "triangles": 1500,
+   "keeps": "rim 28 segments by 8, filleted spokes, nut, thread rings",
+   "level": "LOD0"
   },
   {
    "triangles": 700,
-   "keeps": "rim 20 by 6, thread baked"
+   "keeps": "rim 20 by 6, thread baked",
+   "level": "LOD1"
   },
   {
    "triangles": 240,
-   "keeps": "rim 14 by 4, square stem"
+   "keeps": "rim 14 by 4, square stem",
+   "level": "LOD2"
   },
   {
    "triangles": 90,
-   "keeps": "rim 10 by 3 and two bars"
+   "keeps": "rim 10 by 3 and two bars",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -376,7 +396,14 @@
   "Wheel on pipe at 1148"
  ],
  "reuse": [
-  "stem nut shares the hex nut mesh of pipe-hangers scaled to 28.6"
+  "stem nut shares the hex nut mesh of pipe-hangers scaled to 28.6",
+  "Shared part handwheel-valve (Handwheel, stem, bonnet): wheel",
+  "Can become cast-iron-radiator steam-valve: wheel",
+  "Can become fire-hose-box valve-and-nozzle: wheel",
+  "Can become boiler-water-tank outlet-valve: wheel",
+  "Shared part handwheel-valve (Handwheel, stem, bonnet): stem",
+  "Shared part handwheel-valve (Handwheel, stem, bonnet): gland-and-bonnet",
+  "Shared part handwheel-valve (Handwheel, stem, bonnet): stem-nut"
  ],
  "decisions": [
   {
@@ -395,6 +422,128 @@
  "sockets": [],
  "marks": [],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "stem",
+   "gland-and-bonnet"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "upper rim",
+   "original": "Six-sided ring with flat faces",
+   "real": "Oval cast rim with a parting line",
+   "photos": [
+    "g10-vw-rusty"
+   ],
+   "build": "Oval rim with parting line and worn hand places"
+  },
+  {
+   "feature": "hub body",
+   "original": "A square post through the wheel",
+   "real": "Square hole on a tapered square stem with nut",
+   "photos": [
+    "g10-vw-gate"
+   ],
+   "build": "Stem with square end, nut and washer on a round hub"
+  },
+  {
+   "feature": "back",
+   "original": "The post simply ends",
+   "real": "Stem, packing nut and bonnet collar",
+   "photos": [
+    "g10-vw-old"
+   ],
+   "build": "Thread, packing nut and collar behind the wheel"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison pipe runs",
+   "tunnels",
+   "power plant"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts drawing",
+    "title": "NIBCO F-667-O gate valve sheet",
+    "source": "https://cdn11.bigcommerce.com/s-h7xitcpvze/content/products/specifications/F667OBI.pdf",
+    "page": "page 51",
+    "shows": "section with numbered parts, material list and handwheel sizes"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US1149057",
+    "source": "https://patents.google.com/patent/US1149057/en",
+    "page": "page 1",
+    "shows": "section through a gate valve"
+   }
+  ],
+  "parts": [
+   {
+    "part": "wheel",
+    "real_name": "5 handwheel, cast iron ASTM A 126 class B",
+    "number": "none: item 5 on the sheet",
+    "sizes": [
+     {
+      "on": "wheel",
+      "span": "round",
+      "mm": 305.0,
+      "source": "https://cdn11.bigcommerce.com/s-h7xitcpvze/content/products/specifications/F667OBI.pdf",
+      "says": "handwheel 12 in 305 mm on the 4 and 5 in valve, 16 in on the 6 in valve"
+     }
+    ]
+   },
+   {
+    "part": "stem",
+    "real_name": "1 stem, brass ASTM B 16",
+    "number": "none: item 1 on the sheet"
+   },
+   {
+    "part": "stem-nut",
+    "real_name": "2 handwheel nut, cast bronze ASTM B 584",
+    "number": "none: item 2 on the sheet"
+   },
+   {
+    "part": "gland-and-bonnet",
+    "real_name": "7 bonnet cap and 8 bonnet, cast iron",
+    "number": "none: items 7 and 8 on the sheet"
+   }
+  ],
+  "still_needed": [
+   "the sheet prints 12 in and 16 in wheels only; the game wheel is 333 mm, so it is a 12 in class wheel kept at the game size",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "handwheel-valve",
+    "name": "Handwheel, stem, bonnet",
+    "parts": [
+     "wheel",
+     "stem",
+     "gland-and-bonnet",
+     "stem-nut"
+    ],
+    "how": "one build at three sizes",
+    "also_in": [
+     "cast-iron-radiator",
+     "fire-hose-box",
+     "boiler-water-tank",
+     "fuel-dispenser"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g10-vw-rusty": {
    "object": "valve wheel",

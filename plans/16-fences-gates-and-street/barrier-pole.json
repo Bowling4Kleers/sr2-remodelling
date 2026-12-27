@@ -153,6 +153,18 @@
     "weld line 2 high",
     "slight lean of 0.8 degrees",
     "scrape band at 700"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/fence",
+     "part": "end-post",
+     "change": "8 in pipe, yellow paint, no cap"
+    },
+    {
+     "model": "10-prison-services/pipes",
+     "part": "P1-straight",
+     "change": "cut, paint yellow"
+    }
    ]
   },
   {
@@ -251,7 +263,8 @@
     28
    ],
    "place": "back of the post, 1050 high, on one post of each row",
-   "sits": "flat black stencil"
+   "sits": "flat black stencil; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   }
  ],
  "materials": [
@@ -410,19 +423,23 @@
  "lods": [
   {
    "triangles": 1500,
-   "keeps": "32 sides, modeled dents, dome with groove, blistered foot edge"
+   "keeps": "32 sides, modeled dents, dome with groove, blistered foot edge",
+   "level": "LOD0"
   },
   {
    "triangles": 520,
-   "keeps": "20 sides, dents kept"
+   "keeps": "20 sides, dents kept",
+   "level": "LOD1"
   },
   {
    "triangles": 150,
-   "keeps": "12 sides, dome of two rings"
+   "keeps": "12 sides, dome of two rings",
+   "level": "LOD2"
   },
   {
    "triangles": 48,
-   "keeps": "8 sides, about the original 38 triangles"
+   "keeps": "8 sides, about the original 38 triangles",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -442,7 +459,10 @@
   "Foot with crust and collar at 400 mm",
   "Dent with paint layers in side light"
  ],
- "reuse": [],
+ "reuse": [
+  "Can be made from fence end-post: pipe (8 in pipe, yellow paint, no cap)",
+  "Can be made from pipes P1-straight: pipe (cut, paint yellow)"
+ ],
  "decisions": [
   {
    "question": "Round or eight sided?",
@@ -540,6 +560,90 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "pipe",
+   "dome",
+   "rim",
+   "ground-collar"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "top face",
+   "original": "Eight-sided slanted lid",
+   "real": "Hand formed concrete dome in the pipe",
+   "photos": [
+    "g16-bp-curb"
+   ],
+   "build": "Round dome with trowel marks and a bare pipe rim"
+  },
+  {
+   "feature": "foot",
+   "original": "Pole cuts into the road",
+   "real": "Pipe set in patched paving with rust",
+   "photos": [
+    "g16-bp-foot"
+   ],
+   "build": "Cement ring and paint crust at the foot"
+  }
+ ],
+ "shared": {
+  "places": [
+   "roads",
+   "docks",
+   "shops"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "standard",
+    "title": "ASME pipe table, used for the pipe size only",
+    "source": "https://www.texasflange.com/products/flange-dims-weights/ansi-b16-5-forged-flanges/class-150/",
+    "page": "page 1",
+    "shows": "8 in pipe outside size"
+   }
+  ],
+  "parts": [
+   {
+    "part": "pipe",
+    "sizes": [
+     {
+      "on": "pipe",
+      "span": "round",
+      "mm": 219.1,
+      "source": "https://www.texasflange.com/products/flange-dims-weights/ansi-b16-5-forged-flanges/class-150/",
+      "says": "8 in pipe is 8.625 in outside"
+     }
+    ]
+   }
+  ],
+  "still_needed": [
+   "city standard drawing of a filled bollard with depth, height and dome",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "pipe",
+    "made_from": "fence end-post",
+    "change": "8 in pipe, yellow paint, no cap"
+   },
+   {
+    "part": "pipe",
+    "made_from": "pipes P1-straight",
+    "change": "cut, paint yellow"
+   }
+  ]
+ },
  "photo_sources": {
   "g16-bp-curb": {
    "object": "barrier pole",

@@ -22,6 +22,9 @@
     "rim worn to steel where it is dragged",
     "drill holes 9 across for floor bolts, two with rust",
     "weight and straps below"
+   ],
+   "shared_part": [
+    "pedestal-fan"
    ]
   },
   {
@@ -62,6 +65,9 @@
     "collar split 3 wide with squeezed edge",
     "tape rest 48 wide at z 1230",
     "rust ring under the collar"
+   ],
+   "shared_part": [
+    "pedestal-fan"
    ]
   },
   {
@@ -82,6 +88,9 @@
     "arc slot polished",
     "weld bead 6 wide round the socket",
     "star washers bite marks"
+   ],
+   "shared_part": [
+    "pedestal-fan"
    ]
   },
   {
@@ -104,6 +113,9 @@
     "label plate 72 by 46 on the left side",
     "two cover screws at the seam",
     "grease run under the front bearing"
+   ],
+   "shared_part": [
+    "pedestal-fan"
    ]
   },
   {
@@ -145,6 +157,16 @@
     "heavy dust felt on inner rings",
     "welds with small burn rings",
     "cord tied to a bar with a string"
+   ],
+   "shared_part": [
+    "pedestal-fan"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/floor-fan",
+     "part": "rear-guard",
+     "change": "30 in in place of 24 in ring, other wire count"
+    }
    ]
   },
   {
@@ -166,6 +188,9 @@
     "lower band bent 9 inward by a fall",
     "carry grips of tape at 3 and 9 o clock",
     "two broken welds at the lower rings"
+   ],
+   "shared_part": [
+    "pedestal-fan"
    ]
   },
   {
@@ -188,6 +213,9 @@
     "balance clip on one blade",
     "dirt fans from the hub",
     "dust thick on the leading edges"
+   ],
+   "shared_part": [
+    "pedestal-fan"
    ]
   },
   {
@@ -209,6 +237,9 @@
     "memory waves from being coiled",
     "one wrap of grey tape at y 660",
     "floor dirt on the lower part"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   },
   {
@@ -230,6 +261,9 @@
     "bend relief 34 long with six slots",
     "scuffed corners",
     "pin tips not visible when in"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   }
  ],
@@ -249,7 +283,11 @@
    "where": "base hub on a circle of 68",
    "photos": [
     "g4-fantpimount"
-   ]
+   ],
+   "standard": "hex-bolt-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/8: 16 | 24 | - | 0.25 | 0.360 | 1 | 1.25 | 0.620 | 0.563"
   },
   {
    "id": "tilt-bolts",
@@ -267,7 +305,11 @@
    "photos": [
     "g4-motorleft",
     "g4-motor45"
-   ]
+   ],
+   "standard": "hex-bolt-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/8: 16 | 24 | - | 0.25 | 0.360 | 1 | 1.25 | 0.620 | 0.563"
   },
   {
    "id": "stud-nuts",
@@ -278,13 +320,22 @@
    "size_mm": [
     12.7,
     12.7,
-    6.7
+    6.74
    ],
    "count": 4,
    "where": "motor front bell, circle of 160 across",
    "photos": [
     "g4-motor45",
     "g4-guarddraw"
+   ],
+   "standard": "hex-nut-5-16",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.2_table_4",
+   "says": "5/16: 18 | 24 | 0.557 | 0.577 | 0.489 | 0.5 | 0.258 | 0.273 | 0.180 | 0.195",
+   "measured": [
+    12.7,
+    12.7,
+    6.7
    ]
   },
   {
@@ -294,14 +345,23 @@
    "drive": "slot",
    "finish": "zinc, dusty",
    "size_mm": [
-    12,
-    12,
+    11.13,
+    11.13,
     14
    ],
    "count": 12,
    "where": "three on every blade",
    "photos": [
     "g4-fantpi"
+   ],
+   "standard": "hex-bolt-1-4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/4: 20 | 28 | - | 0.172 | 0.237 | 0.75 | 1 | 0.484 | 0.438",
+   "measured": [
+    12,
+    12,
+    14
    ]
   },
   {
@@ -311,14 +371,23 @@
    "drive": "cross slot",
    "finish": "zinc",
    "size_mm": [
-    8,
-    8,
+    7.57,
+    7.57,
     9
    ],
    "count": 6,
    "where": "outer band clips every 60 degrees",
    "photos": [
     "g4-guardclip"
+   ],
+   "standard": "round-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 8: A 0.309/0.287, H 0.12/0.107 in",
+   "measured": [
+    8,
+    8,
+    9
    ]
   }
  ],
@@ -816,7 +885,17 @@
  "reuse": [
   "outlet slots of the outlet plan",
   "bead chain from ceiling-fan",
-  "grey tape look from the finished office leads"
+  "grey tape look from the finished office leads",
+  "Shared part pedestal-fan (Industrial pedestal fan): base",
+  "Shared part pedestal-fan (Industrial pedestal fan): post",
+  "Shared part pedestal-fan (Industrial pedestal fan): yoke",
+  "Shared part pedestal-fan (Industrial pedestal fan): motor",
+  "Shared part pedestal-fan (Industrial pedestal fan): rear-guard",
+  "Can be made from floor-fan rear-guard: rear-guard (30 in in place of 24 in ring, other wire count)",
+  "Shared part pedestal-fan (Industrial pedestal fan): front-guard",
+  "Shared part pedestal-fan (Industrial pedestal fan): blades",
+  "Shared part power-cord (Power cord and plug): cord",
+  "Shared part power-cord (Power cord and plug): plug"
  ],
  "open": [],
  "original": {
@@ -899,20 +978,24 @@
  },
  "lods": [
   {
-   "triangles": 20000,
-   "keeps": "all rings and bars, clips, grid holes, bead chain"
+   "triangles": 12000,
+   "keeps": "all rings and bars, clips, grid holes, bead chain",
+   "level": "LOD0"
   },
   {
-   "triangles": 7500,
-   "keeps": "rings with 4 sides, grid in the normal map"
+   "triangles": 5000,
+   "keeps": "rings with 4 sides, grid in the normal map",
+   "level": "LOD1"
   },
   {
-   "triangles": 2300,
-   "keeps": "guard as alpha cones, cord with 5 sides"
+   "triangles": 2200,
+   "keeps": "guard as alpha cones, cord with 5 sides",
+   "level": "LOD2"
   },
   {
    "triangles": 500,
-   "keeps": "original build with alpha guard"
+   "keeps": "original build with alpha guard",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -1002,6 +1085,122 @@
    "prison office building"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "base",
+   "base-edging",
+   "post",
+   "yoke",
+   "motor",
+   "pull-switch",
+   "cord",
+   "plug"
+  ],
+  "larger photo of the part": [
+   "rear-guard"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "assembly plan",
+    "title": "TPI pedestal fan manual CACU24-P and CACU30-P",
+    "source": "https://cdn.shopify.com/s/files/1/0972/5538/files/TPI_CACU_manual.pdf",
+    "page": "page 1-2",
+    "shows": "base, coupling, outer and inner tube, motor bracket, guards"
+   },
+   {
+    "kind": "assembly plan",
+    "title": "TPI air circulator instructions",
+    "source": "https://cdn.shopify.com/s/files/1/0972/5538/files/Air_Circulator_Instruction_Manual.pdf",
+    "page": "page 1-2",
+    "shows": "motor studs, rear guard, blade set screw, front guard with clips"
+   }
+  ],
+  "parts": [
+   {
+    "part": "post",
+    "real_name": "outer tube with coupling and set screw, inner tube",
+    "number": "none: named in the manual"
+   },
+   {
+    "part": "blades",
+    "real_name": "fan blade, set screw on the shaft flat",
+    "number": "none: named in the manual"
+   },
+   {
+    "part": "rear-guard",
+    "real_name": "rear guard on four motor studs, 1/4 in nuts",
+    "number": "none: named in the manual"
+   },
+   {
+    "part": "front-guard",
+    "real_name": "front guard with grill screws",
+    "number": "none: named in the manual"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "pedestal-fan",
+    "name": "Industrial pedestal fan",
+    "parts": [
+     "base",
+     "post",
+     "yoke",
+     "motor",
+     "rear-guard",
+     "front-guard",
+     "blades"
+    ],
+    "how": "one build; the second model adds edging and another switch",
+    "also_in": [
+     "floor-fan"
+    ]
+   },
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "cord",
+     "plug"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "dvd-player",
+     "coffee-maker",
+     "floor-fan",
+     "fridge",
+     "microwave",
+     "water-cooler",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "bench-scale",
+     "hotplate",
+     "x-ray-illuminator",
+     "power-strip"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "rear-guard",
+    "made_from": "floor-fan rear-guard",
+    "change": "30 in in place of 24 in ring, other wire count"
+   }
+  ]
+ },
  "photo_sources": {
   "g4-fanbase2": {
    "object": "floor fan",
@@ -1041,6 +1240,16 @@
   "g4-guarddust": {
    "object": "floor fan",
    "source": "https://www.vecteezy.com/free-photos/fan-blade",
+   "license": "unstated, reference use only"
+  },
+  "g4-fantpi": {
+   "object": "floor-fan-with-cord",
+   "source": "https://web.archive.org/web/20060312220116/http://www.tpicorp.com/01-MenuSystem-CatalogPages/06-IndustrialFans/Circulator-IndustrialAssembledHeadsMounts/cat.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g4-fantpimount": {
+   "object": "floor-fan-with-cord",
+   "source": "https://web.archive.org/web/20060312220116/http://www.tpicorp.com/01-MenuSystem-CatalogPages/06-IndustrialFans/Circulator-IndustrialAssembledHeadsMounts/cat.pdf",
    "license": "unstated, reference use only"
   }
  }

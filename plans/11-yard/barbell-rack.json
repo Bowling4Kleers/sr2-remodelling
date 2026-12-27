@@ -53,14 +53,23 @@
    "drive": "outer hexagon",
    "finish": "zinc, rusted",
    "size_mm": [
-    18,
-    18,
-    8
+    19.0,
+    19.0,
+    7.68
    ],
    "count": 16,
    "where": "four per cross tube end, nuts on the other side",
    "photos": [
     "g11-hr-angle"
+   ],
+   "standard": "hex-bolt-m12",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 12: 1.75 | 19 | 7.68 | 7.32 | 7.79 | 7.21",
+   "measured": [
+    18,
+    18,
+    8
    ]
   },
   {
@@ -70,15 +79,24 @@
    "drive": "outer hexagon",
    "finish": "zinc, rusted",
    "size_mm": [
-    18,
-    18,
-    8
+    19.0,
+    19.0,
+    7.68
    ],
    "count": 8,
    "where": "two per gusset through the base tube",
    "photos": [
     "g11-hr-angle",
     "g11-hr-blue2"
+   ],
+   "standard": "hex-bolt-m12",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 12: 1.75 | 19 | 7.68 | 7.32 | 7.79 | 7.21",
+   "measured": [
+    18,
+    18,
+    8
    ]
   },
   {
@@ -96,7 +114,11 @@
    "where": "behind every bolt, two threads visible",
    "photos": [
     "g11-hr-back"
-   ]
+   ],
+   "standard": "hex-nut-m12",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_934",
+   "says": "M 12: 1.75 | 1.5 | 1.25 | 10 | 9.64 | 19 | 21.10"
   }
  ],
  "moving": [],
@@ -113,12 +135,21 @@
     60
    ],
    "place": "outer face of the right front post, 1450 mm high",
-   "sits": "stamped steel plate 1.5 mm thick with two rivets, corners bent"
+   "sits": "stamped steel plate 1.5 mm thick with two rivets, corners bent",
+   "only_here": false
   }
  ],
  "reuse": [
   "three plate sizes and YardIron sheet from barbell",
-  "M12 bolt and nut shared with pull-up-bar"
+  "M12 bolt and nut shared with pull-up-bar",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): side-frames",
+  "Can become dumbbell-rack side-frames: side-frames",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): rear-posts",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): cross-tubes",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): bar-hooks",
+  "Shared part barbell-plate (Cast plates and bar): pegs",
+  "Shared part barbell-plate (Cast plates and bar): stored-plates",
+  "Can be made from barbell plates-large: stored-plates (same plates, other rust)"
  ],
  "open": [],
  "dimensions": [
@@ -271,6 +302,9 @@
     "cap missing on one top tube end, rusty mouth",
     "plate scratches on the outer faces beside the pegs",
     "seam line on the inner side"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -291,6 +325,9 @@
    "details": [
     "weld ring at both ends",
     "paint rubbed off in half circles behind the plates"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -312,6 +349,9 @@
     "lower one scuffed by shoes on top",
     "upper one with hand polish zones",
     "end plate corners cut"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -353,6 +393,9 @@
     "cradle polished bright by bars",
     "flame-cut ridges on the edges",
     "tips hammered blunt"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -375,6 +418,9 @@
     "rust ring at the base",
     "upper side worn bright by plates",
     "one empty peg per side"
+   ],
+   "shared_part": [
+    "barbell-plate"
    ]
   },
   {
@@ -395,6 +441,16 @@
     "all turned differently",
     "one hung with its flat back outward",
     "rust stain on the post behind each"
+   ],
+   "shared_part": [
+    "barbell-plate"
+   ],
+   "made_from": [
+    {
+     "model": "11-yard/barbell",
+     "part": "plates-large",
+     "change": "same plates, other rust"
+    }
    ]
   }
  ],
@@ -606,20 +662,24 @@
  },
  "lods": [
   {
-   "triangles": 9800,
-   "keeps": "plates with raised letters, bolts and nuts, hooks with cradle, gussets, welds"
+   "triangles": 8000,
+   "keeps": "plates with raised letters, bolts and nuts, hooks with cradle, gussets, welds",
+   "level": "LOD0"
   },
   {
    "triangles": 3400,
-   "keeps": "plates with ribs and letters in the normal map, bolts as low hexagons, 12-sided pegs"
+   "keeps": "plates with ribs and letters in the normal map, bolts as low hexagons, 12-sided pegs",
+   "level": "LOD1"
   },
   {
    "triangles": 1100,
-   "keeps": "16-sided plates with rim, square tubes, hooks as wedges, bolts in the texture"
+   "keeps": "16-sided plates with rim, square tubes, hooks as wedges, bolts in the texture",
+   "level": "LOD2"
   },
   {
    "triangles": 330,
-   "keeps": "12-sided disks, plain boxes and pegs as in the original"
+   "keeps": "12-sided disks, plain boxes and pegs as in the original",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -658,6 +718,134 @@
    "why": "It is the oldest documented rack with outer plate pegs and hooks, and it matches the outline of the original. The later photos stay only as surface and weld references."
   }
  ],
+ "needs": {
+  "photo of the part alone": [
+   "gussets"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "hooks",
+   "original": "Slanted strips",
+   "real": "Flame-cut plate hooks with welds",
+   "photos": [
+    "g11-hr-old"
+   ],
+   "build": "Hooks from 20 plate with cut marks and weld beads"
+  },
+  {
+   "feature": "pegs",
+   "original": "Bright cylinders",
+   "real": "Pipe pegs with domed ends and a stop collar",
+   "photos": [
+    "g11-hr-pegs"
+   ],
+   "build": "Pipe with domed cap, collar and polished track"
+  },
+  {
+   "feature": "frame joints",
+   "original": "Tubes run into each other",
+   "real": "Welded square tube with gussets and end caps",
+   "photos": [
+    "g11-hr-angle"
+   ],
+   "build": "Weld beads, gussets and caps at each tube end"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison yard",
+   "any gym"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US4955604",
+    "source": "https://patents.google.com/patent/US4955604/en",
+    "page": "page 1",
+    "shows": "frame, base, support members, pegs and bar hooks"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US4306715",
+    "source": "https://patents.google.com/patent/US4306715/en",
+    "page": "page 1",
+    "shows": "storage and exercise rack with cradles and side rails"
+   }
+  ],
+  "parts": [
+   {
+    "part": "side-frames",
+    "real_name": "frame with side portions",
+    "number": "ref 12 and 20"
+   },
+   {
+    "part": "bar-hooks",
+    "real_name": "hook",
+    "number": "ref 80"
+   },
+   {
+    "part": "pegs",
+    "real_name": "support member for weights",
+    "number": "ref 26 and 38"
+   },
+   {
+    "part": "stored-plates",
+    "real_name": "weight",
+    "number": "ref 16"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "gym-tube",
+    "name": "Gym frame tube, end cap, bolted plate",
+    "parts": [
+     "side-frames",
+     "rear-posts",
+     "cross-tubes",
+     "bar-hooks"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "weight-bench",
+     "bench-press",
+     "sit-up-bench",
+     "dumbbell-rack"
+    ]
+   },
+   {
+    "kit": "barbell-plate",
+    "name": "Cast plates and bar",
+    "parts": [
+     "stored-plates",
+     "pegs"
+    ],
+    "how": "one build at four sizes",
+    "also_in": [
+     "barbell"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "stored-plates",
+    "made_from": "barbell plates-large",
+    "change": "same plates, other rust"
+   }
+  ]
+ },
  "photo_sources": {
   "g11-hr-angle": {
    "object": "barbell rack",

@@ -150,6 +150,13 @@
     "lap line",
     "two bent rib ends",
     "leaf dirt behind the wall strip"
+   ],
+   "made_from": [
+    {
+     "model": "19-cell-block-building/boiler-water-tank",
+     "part": "ribbed-jacket",
+     "change": "flat strip of the ribbed sheet, bent once"
+    }
    ]
   },
   {
@@ -237,7 +244,8 @@
    "drive": "wrench",
    "finish": "rusted",
    "size_mm": [
-    10,
+    17.0,
+    6.56,
     70
    ],
    "count": 5,
@@ -245,6 +253,14 @@
    "photos": [
     "g19-dh-1958",
     "g4-rustbolts"
+   ],
+   "standard": "hex-bolt-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 10: 1.5 | 17 | 6.56 | 6.22 | 6.69 | 6.11",
+   "measured": [
+    10,
+    70
    ]
   },
   {
@@ -261,7 +277,11 @@
    "where": "roof sheets on the frame, per hood",
    "photos": [
     "g19-dh-1958"
-   ]
+   ],
+   "standard": "pan-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 5: 0.8 | 10 | 3.8 | 2 | 5.3 | 5"
   },
   {
    "id": "corner-rivets",
@@ -270,13 +290,22 @@
    "drive": "hammered",
    "finish": "painted",
    "size_mm": [
-    5,
+    8.8,
+    3.0,
     4
    ],
    "count": 16,
    "where": "corners of the frame, per hood",
    "photos": [
     "g19-dh-1958"
+   ],
+   "standard": "round-rivet-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "5: 8.8 | 4.82 | 3 | 2.5",
+   "measured": [
+    5,
+    4
    ]
   }
  ],
@@ -482,19 +511,23 @@
  "lods": [
   {
    "triangles": 5200,
-   "keeps": "one hood with ribs, rivets and struts plus door from teal-steel-door"
+   "keeps": "one hood with ribs, rivets and struts plus door from teal-steel-door",
+   "level": "LOD0"
   },
   {
    "triangles": 1700,
-   "keeps": "ribs as waves of 6 edges, door with flat window"
+   "keeps": "ribs as waves of 6 edges, door with flat window",
+   "level": "LOD1"
   },
   {
    "triangles": 380,
-   "keeps": "curved flat roof with ribs in the normal map, door as box"
+   "keeps": "curved flat roof with ribs in the normal map, door as box",
+   "level": "LOD2"
   },
   {
    "triangles": 24,
-   "keeps": "hood as one wedge, door as the picture of object ALDorrs01"
+   "keeps": "hood as one wedge, door as the picture of object ALDorrs01",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -516,7 +549,8 @@
  ],
  "reuse": [
   "teal-steel-door of this group for leaf, frame, hinges and lock",
-  "ledge profile from concrete-wall-kit"
+  "ledge profile from concrete-wall-kit",
+  "Can be made from boiler-water-tank ribbed-jacket: hood-roof (flat strip of the ribbed sheet, bent once)"
  ],
  "decisions": [
   {
@@ -536,6 +570,106 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "hood-frame",
+   "hood-roof",
+   "wall-strip",
+   "drip-edge"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "roof",
+   "original": "A picture of ribs",
+   "real": "Ribbed sheets with a lap and screws",
+   "photos": [
+    "g19-dh-1958"
+   ],
+   "build": "Ribs, lap and screws with lead washers"
+  },
+  {
+   "feature": "fixing",
+   "original": "Floats on the wall",
+   "real": "Wall strip, sealant and struts",
+   "photos": [
+    "g19-dh-1909"
+   ],
+   "build": "Strip, sealant, two struts with bolts"
+  }
+ ],
+ "shared": {
+  "places": [
+   "cell block building",
+   "plants",
+   "shops"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US2862259",
+    "source": "https://patents.google.com/patent/US2862259",
+    "page": "page 1",
+    "shows": "hood, struts, angle plates, header and lips"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US910393",
+    "source": "https://patents.google.com/patent/US910393",
+    "page": "page 1",
+    "shows": "roof portion, brace rods and gutter"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US2629904",
+    "source": "https://patents.google.com/patent/US2629904",
+    "page": "page 1",
+    "shows": "frame bars, straps and braces"
+   }
+  ],
+  "parts": [
+   {
+    "part": "hood-roof",
+    "real_name": "hood",
+    "number": "ref 16"
+   },
+   {
+    "part": "struts",
+    "real_name": "strut",
+    "number": "ref 26"
+   },
+   {
+    "part": "wall-strip",
+    "real_name": "angle plate",
+    "number": "ref 20"
+   },
+   {
+    "part": "drip-edge",
+    "real_name": "gutter and lip",
+    "number": "ref 17 and 12"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "hood-roof",
+    "made_from": "boiler-water-tank ribbed-jacket",
+    "change": "flat strip of the ribbed sheet, bent once"
+   }
+  ]
+ },
  "photo_sources": {
   "g19-dh-1909": {
    "object": "door hood",

@@ -190,6 +190,9 @@
     "visible sheet edge at the bottom",
     "dents at the rear edge",
     "tape remains on the top"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -211,6 +214,9 @@
     "name strip",
     "streaky dirt below the upper edge",
     "scuff at the rear"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -231,6 +237,9 @@
     "round slot ends",
     "dust fringe on edges",
     "dark inner screen"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -251,6 +260,9 @@
     "two countersunk screws",
     "four corner screws",
     "scratches around the insert"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -273,6 +285,9 @@
     "two screws",
     "rubbed lower corners",
     "lens opening ring"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -295,6 +310,9 @@
     "fuse cap with slot",
     "pilot lamp",
     "slide switch in the slot"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -336,6 +354,9 @@
     "white numbers",
     "lock screws",
     "bright mount ring"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -378,6 +399,9 @@
     "retaining ring with two slots",
     "dust specks",
     "iris opening 14 across"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -399,6 +423,9 @@
     "grommet hole",
     "weld seam line",
     "scratches from clamps"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -431,14 +458,23 @@
    "drive": "Phillips no. 1",
    "finish": "nickel, some rust",
    "size_mm": [
-    6,
-    6,
-    1.8
+    6.0,
+    6.0,
+    2.4
    ],
    "count": 4,
    "where": "cover top near its corners",
    "photos": [
     "g1-cctv-body"
+   ],
+   "standard": "pan-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3: 0.5 | 6 | 2.4 | 1 | 3.1 | 3",
+   "measured": [
+    6,
+    6,
+    1.8
    ]
   },
   {
@@ -448,14 +484,23 @@
    "drive": "Phillips no. 1",
    "finish": "black oxide",
    "size_mm": [
-    5.5,
-    5.5,
-    2
+    6.0,
+    6.0,
+    2.4
    ],
    "count": 2,
    "where": "sides of the rear plate",
    "photos": [
     "g1-cctv-rear"
+   ],
+   "standard": "pan-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3: 0.5 | 6 | 2.4 | 1 | 3.1 | 3",
+   "measured": [
+    5.5,
+    5.5,
+    2
    ]
   },
   {
@@ -465,14 +510,23 @@
    "drive": "Phillips no. 1",
    "finish": "nickel",
    "size_mm": [
-    6,
-    6,
-    1.8
+    6.0,
+    6.0,
+    2.4
    ],
    "count": 6,
    "where": "corners of the bottom and beside the insert",
    "photos": [
     "g1-cctv-body"
+   ],
+   "standard": "pan-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3: 0.5 | 6 | 2.4 | 1 | 3.1 | 3",
+   "measured": [
+    6,
+    6,
+    1.8
    ]
   },
   {
@@ -490,7 +544,11 @@
    "where": "through the ears of the foot",
    "photos": [
     "ward-cast0"
-   ]
+   ],
+   "standard": "hex-bolt-m6",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 6: 1 | 10 | 4.15 | 3.85 | 4.24 | 3.76"
   }
  ],
  "moving": [
@@ -889,20 +947,24 @@
  },
  "lods": [
   {
-   "triangles": 14800,
-   "keeps": "ribs on lens rings, slots, socket collar, screws, hood steps, foot bolt, sheet edges"
+   "triangles": 12000,
+   "keeps": "ribs on lens rings, slots, socket collar, screws, hood steps, foot bolt, sheet edges",
+   "level": "LOD0"
   },
   {
    "triangles": 4600,
-   "keeps": "ribs by relief, slots shallow, lens 28 sided; outline within 1 percent"
+   "keeps": "ribs by relief, slots shallow, lens 28 sided; outline within 1 percent",
+   "level": "LOD1"
   },
   {
    "triangles": 980,
-   "keeps": "box with bevels, lens 14 sided, post, foot block; outline within 2 percent"
+   "keeps": "box with bevels, lens 14 sided, post, foot block; outline within 2 percent",
+   "level": "LOD2"
   },
   {
    "triangles": 260,
-   "keeps": "box, cone and post; outline within 4 percent"
+   "keeps": "box, cone and post; outline within 4 percent",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -925,7 +987,18 @@
  ],
  "reuse": [
   "ceiling pan and cable from the camera-bracket plan",
-  "ULTOR wordmark"
+  "ULTOR wordmark",
+  "Shared part box-camera (Box security camera): cover",
+  "Can become broken-security-camera cover: cover",
+  "Shared part box-camera (Box security camera): side-panels",
+  "Shared part box-camera (Box security camera): vents",
+  "Shared part box-camera (Box security camera): bottom-sheet",
+  "Shared part box-camera (Box security camera): front-bezel",
+  "Shared part box-camera (Box security camera): rear-plate",
+  "Shared part box-camera (Box security camera): lens-barrel",
+  "Can become broken-security-camera lens: lens-barrel",
+  "Shared part box-camera (Box security camera): front-glass",
+  "Shared part box-camera (Box security camera): post"
  ],
  "decisions": [
   {
@@ -1038,6 +1111,57 @@
    "any ceiling camera of this kind"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "cover",
+   "side-panels",
+   "vents",
+   "bottom-sheet",
+   "front-bezel",
+   "front-lamp",
+   "lens-barrel",
+   "hood",
+   "front-glass",
+   "post",
+   "post-foot"
+  ],
+  "larger photo of the part": [
+   "rear-plate"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Sanyo VC-1120 instruction or service sheet with outline drawing; none found free so far",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "box-camera",
+    "name": "Box security camera",
+    "parts": [
+     "cover",
+     "side-panels",
+     "vents",
+     "bottom-sheet",
+     "front-bezel",
+     "rear-plate",
+     "lens-barrel",
+     "front-glass",
+     "post"
+    ],
+    "how": "one build, the broken one is cut from it",
+    "also_in": [
+     "broken-security-camera"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g1-cctv-front": {
    "object": "cctv camera",
@@ -1062,6 +1186,26 @@
   "ward-cast0": {
    "object": "Twin-wheel furniture caster",
    "source": "https://www.hmemedicalshop.com/caster-without-lock-drive-overbed-table-13007c.html",
+   "license": "unstated, reference use only"
+  },
+  "g1-cctv-sanyo": {
+   "object": "cctv-camera",
+   "source": "https://labguysworld.com/Sanyo_VC-1120.htm",
+   "license": "unstated, reference use only"
+  },
+  "g1-cctv-ceilarm": {
+   "object": "cctv-camera",
+   "source": "https://web.archive.org/web/20050206190849/http://videolarm.com:80/products/poles/mb/houbrack/ca1200/photo.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g1-cctv-sanyorear": {
+   "object": "cctv-camera",
+   "source": "https://labguysworld.com/Sanyo_VC-1120.htm",
+   "license": "unstated, reference use only"
+  },
+  "g1-cctv-mount": {
+   "object": "cctv-camera",
+   "source": "https://web.archive.org/web/19971114233648/http://www.pelco.com:80/bwimages/MM22.JPG",
    "license": "unstated, reference use only"
   }
  }

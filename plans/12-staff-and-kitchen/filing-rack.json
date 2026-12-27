@@ -58,7 +58,8 @@
    "where": "upper left corner of the second loose sheet",
    "photos": [
     "g12-lt-feet"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -75,7 +76,8 @@
     5
    ],
    "place": "label slip on the right side wall",
-   "sits": "typewriter print, flat"
+   "sits": "typewriter print, flat",
+   "only_here": false
   },
   {
    "id": "bottom",
@@ -90,7 +92,8 @@
    "brand": "Sandman & Sons Paper Industries",
    "brand_file": "Library/brands/logos/sandman-sons-paper-industries.png",
    "brand_texture": "a12_deco01_pl",
-   "brand_use": "name in plain text only, the artwork would be too small or too soft here (sharp up to 64 mm)"
+   "brand_use": "name in plain text only, the artwork would be too small or too soft here (sharp up to 64 mm)",
+   "only_here": false
   },
   {
    "id": "top-sheet",
@@ -104,11 +107,14 @@
    "sits": "flat black print with ruled lines",
    "brand": "ULTOR",
    "brand_file": "none, plain text in the letters of Models/Office/Brand/wordmark.png",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   }
  ],
  "reuse": [
-  "form sheet layout shared with 12-staff-and-kitchen/desk-papers"
+  "form sheet layout shared with 12-staff-and-kitchen/desk-papers",
+  "Shared part papers (Printed letters and paper stacks): paper-stack",
+  "Can be made from ward-log loose-sheets: paper-stack (straight stack, other print)"
  ],
  "open": [],
  "dimensions": [
@@ -275,6 +281,16 @@
     "two sheets with a staple in the left corner",
     "one blue form sheet sticks out 8 mm",
     "edges show single sheets as fine uneven lines"
+   ],
+   "shared_part": [
+    "papers"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/ward-log",
+     "part": "loose-sheets",
+     "change": "straight stack, other print"
+    }
    ]
   },
   {
@@ -420,19 +436,23 @@
  "lods": [
   {
    "triangles": 1100,
-   "keeps": "shell with wall thickness, dip, foot steps, five turned bundles and lifted sheets"
+   "keeps": "shell with wall thickness, dip, foot steps, five turned bundles and lifted sheets",
+   "level": "LOD0"
   },
   {
    "triangles": 420,
-   "keeps": "shell with thickness, two bundles, lip dip"
+   "keeps": "shell with thickness, two bundles, lip dip",
+   "level": "LOD1"
   },
   {
    "triangles": 130,
-   "keeps": "shell as thin walls, one paper block"
+   "keeps": "shell as thin walls, one paper block",
+   "level": "LOD2"
   },
   {
    "triangles": 44,
-   "keeps": "original outline with paper block"
+   "keeps": "original outline with paper block",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -468,6 +488,105 @@
    "why": "The bottom plan of the design patent shows a flat sheet with small feet. The original has two strips instead, and the original shape wins."
   }
  ],
+ "needs": {},
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "walls",
+   "original": "Flat black sheets",
+   "real": "Moulded shell with radius, ribs and feet",
+   "photos": [
+    "g12-lt-pat81"
+   ],
+   "build": "Even wall with rounded edges, steps below"
+  },
+  {
+   "feature": "paper",
+   "original": "One cream block",
+   "real": "Loose bundles, edges not in line",
+   "photos": [
+    "g12-lt-feet"
+   ],
+   "build": "Five turned bundles, one clip mark, curled corner"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison office",
+   "staff room",
+   "any desk"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US4353470",
+    "source": "https://patents.google.com/patent/US4353470/en",
+    "page": "page 1",
+    "shows": "stackable tray with posts and ports"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US4785939",
+    "source": "https://patents.google.com/patent/US4785939/en",
+    "page": "page 1",
+    "shows": "stacking tray with posts, keys and feet"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent d142",
+    "source": "https://patents.google.com/patent/USD261904/en",
+    "page": "page 1",
+    "shows": "outside look of a stacked letter tray"
+   }
+  ],
+  "parts": [
+   {
+    "part": "tray-shell",
+    "real_name": "tray",
+    "number": "ref 6"
+   },
+   {
+    "part": "foot-steps",
+    "real_name": "foot member and post",
+    "number": "ref 31 and 8"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "papers",
+    "name": "Printed letters and paper stacks",
+    "parts": [
+     "paper-stack"
+    ],
+    "how": "one print set",
+    "also_in": [
+     "ward-log",
+     "envelope",
+     "trash-bin",
+     "loose-trash",
+     "guard-booth-radio-and-mini-tv"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "paper-stack",
+    "made_from": "ward-log loose-sheets",
+    "change": "straight stack, other print"
+   }
+  ]
+ },
  "photo_sources": {
   "g12-lt-feet": {
    "object": "filing rack",

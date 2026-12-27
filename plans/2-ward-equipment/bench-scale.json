@@ -33,7 +33,7 @@
    "Underside and connectors not modeled"
   ],
   "keep": "Overall 351 x 317 x 114 mm envelope and the position on the desk",
-  "picture": "bench-scale.jpg"
+  "picture": "Plans/2-ward-equipment/current/bench-scale.jpg"
  },
  "counterpart": {
   "variant": "Mettler PM30-K top-loading balance, 32 kg x 1 g, as in the manual of 1998",
@@ -353,6 +353,9 @@
    "details": [
     "rubber disc worn flat and grey",
     "lint stuck at the edge"
+   ],
+   "shared_part": [
+    "rubber-foot"
    ]
   },
   {
@@ -451,6 +454,9 @@
     "loose S-curve, touches the desk",
     "kink 90 mm from the plug",
     "ribbed strain relief both ends"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   }
  ],
@@ -462,15 +468,24 @@
    "drive": "Phillips",
    "finish": "zinc, dull",
    "size_mm": [
-    8,
-    8,
-    3
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 6,
    "where": "recessed wells in the underside",
    "photos": [
     "g2-bench-scale-back-corner",
     "g2-bench-scale-manual-connections"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    8,
+    8,
+    3
    ]
   },
   {
@@ -480,15 +495,24 @@
    "drive": "Phillips",
    "finish": "zinc, spotted",
    "size_mm": [
-    5.5,
-    5.5,
-    2
+    6.0,
+    6.0,
+    2.4
    ],
    "count": 2,
    "where": "ends of the data connector plate",
    "photos": [
     "g2-bench-scale-connectors",
     "g2-bench-scale-plate"
+   ],
+   "standard": "pan-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3: 0.5 | 6 | 2.4 | 1 | 3.1 | 3",
+   "measured": [
+    5.5,
+    5.5,
+    2
    ]
   },
   {
@@ -498,15 +522,24 @@
    "drive": "slotted",
    "finish": "black oxide",
    "size_mm": [
-    5.5,
-    5.5,
-    1
+    5.6,
+    5.6,
+    1.65
    ],
    "count": 2,
    "where": "power inlet flange",
    "photos": [
     "g2-bench-scale-back",
     "g2-bench-scale-back-corner"
+   ],
+   "standard": "flat-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_965",
+   "says": "M 3: 0.5 | 1.65 | 5.6 | 1 | 2.9 | 2.8",
+   "measured": [
+    5.5,
+    5.5,
+    1
    ]
   },
   {
@@ -525,7 +558,10 @@
    "photos": [
     "g2-bench-scale-seal",
     "g2-bench-scale-side"
-   ]
+   ],
+   "standard": "pan-m3",
+   "known": "photo",
+   "check": "Published head for M3 is 6.0 mm across; this plan says 5. Look at the photo: a washer or wider head belongs to it, or the published size is right."
   }
  ],
  "moving": [
@@ -1009,12 +1045,12 @@
  "lods": [
   {
    "level": "LOD0",
-   "triangles": 14000,
+   "triangles": 12000,
    "keeps": "everything, knurls, grommets, connector holes, cord"
   },
   {
    "level": "LOD1",
-   "triangles": 5200,
+   "triangles": 5000,
    "keeps": "all outlines; keys and connector holes from the normal map"
   },
   {
@@ -1052,7 +1088,10 @@
  "reuse": [
   "power inlet IEC C14 with flange (shared with centrifuge, bedside monitor)",
   "moulded C13 plug and 7 mm cord",
-  "M3 and M4 Phillips screw heads"
+  "M3 and M4 Phillips screw heads",
+  "Can become compact-scale platform-plate: platform",
+  "Shared part rubber-foot (Screw-on rubber foot): front-feet",
+  "Shared part power-cord (Power cord and plug): mains-lead"
  ],
  "decisions": [
   {
@@ -1150,6 +1189,111 @@
    "multiplayer copy of the prison"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "lower-case",
+   "upper-case",
+   "key-panel",
+   "platform",
+   "carrier",
+   "posts",
+   "levelling-feet",
+   "front-feet",
+   "hanger-plug",
+   "data-connectors",
+   "power-inlet",
+   "fuse-holder",
+   "mains-lead"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "service manual",
+    "title": "Mettler PM operating instructions",
+    "source": "https://cdn.shopify.com/s/files/1/0252/1228/9072/files/0680K-BALANCE.pdf",
+    "page": "page 8-46",
+    "shows": "parts named on the overview, housing size, connectors, feet"
+   }
+  ],
+  "parts": [
+   {
+    "part": "platform",
+    "real_name": "weighing pan",
+    "number": "none: named in the overview"
+   },
+   {
+    "part": "levelling-feet",
+    "real_name": "levelling screw",
+    "number": "none: named in the overview"
+   },
+   {
+    "part": "key-panel",
+    "real_name": "control bar and keys",
+    "number": "none: named in the overview"
+   }
+  ],
+  "still_needed": [
+   "the housing size on page 46 (194 x 316 x 68 mm) belongs to the small PM models, not the PM30-K; read the PM30-K column",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "mains-lead"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "dvd-player",
+     "coffee-maker",
+     "floor-fan",
+     "floor-fan-with-cord",
+     "fridge",
+     "microwave",
+     "water-cooler",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "hotplate",
+     "x-ray-illuminator",
+     "power-strip"
+    ]
+   },
+   {
+    "kit": "rubber-foot",
+    "name": "Screw-on rubber foot",
+    "parts": [
+     "front-feet"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "compact-scale",
+     "hotplate",
+     "dvd-player",
+     "coffee-maker",
+     "desk-phone",
+     "microwave",
+     "broken-tv",
+     "computer",
+     "printer"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g2-bench-scale-front-lit": {
    "object": "bench scale",
@@ -1199,6 +1343,16 @@
   "g2-bench-scale-seal": {
    "object": "bench scale",
    "source": "https://www.cap-lab.fr/showroom/preparation/balances/p2207-1810-balance-mettler-toledo-pm30/",
+   "license": "unstated, reference use only"
+  },
+  "g2-bench-scale-manual-open": {
+   "object": "Mettler PM scale with platform and support lifted, operating manual of 1998",
+   "source": "https://cdn.shopify.com/s/files/1/0252/1228/9072/files/0680K-BALANCE.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g2-bench-scale-manual-connections": {
+   "object": "Mettler PM scale, controls and rear connections, operating manual of 1998",
+   "source": "https://cdn.shopify.com/s/files/1/0252/1228/9072/files/0680K-BALANCE.pdf",
    "license": "unstated, reference use only"
   }
  }

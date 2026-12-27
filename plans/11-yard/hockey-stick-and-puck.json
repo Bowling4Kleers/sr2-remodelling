@@ -51,15 +51,24 @@
    "drive": "Phillips 2",
    "finish": "zinc, rusty",
    "size_mm": [
-    8,
-    8,
-    2.6
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 2,
    "where": "one on each side of the hosel",
    "photos": [
     "g11-hs-white",
     "g11-hs-neck"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    8,
+    8,
+    2.6
    ]
   }
  ],
@@ -77,7 +86,8 @@
     28
    ],
    "place": "three times along the wide face of shaft A",
-   "sits": "flat print below the varnish, worn"
+   "sits": "flat print below the varnish, worn",
+   "only_here": false
   },
   {
    "id": "puckmaster",
@@ -88,11 +98,14 @@
     60
    ],
    "place": "on the blade side of stick B at the original place",
-   "sits": "flat print soaked in the wood, half worn"
+   "sits": "flat print soaked in the wood, half worn",
+   "only_here": false
   }
  ],
  "reuse": [
-  "tape spiral for tool handles"
+  "tape spiral for tool handles",
+  "Can become hockey-stick-and-puck stick-b: shaft-a",
+  "Can be made from hockey-stick-and-puck shaft-a: stick-b (other color and tape)"
  ],
  "open": [],
  "dimensions": [
@@ -289,6 +302,13 @@
     "joint line at the heel",
     "edges rounded and splintered",
     "two layers open at the toe"
+   ],
+   "made_from": [
+    {
+     "model": "11-yard/hockey-stick-and-puck",
+     "part": "shaft-a",
+     "change": "other color and tape"
+    }
    ]
   },
   {
@@ -498,20 +518,24 @@
  },
  "lods": [
   {
-   "triangles": 2400,
-   "keeps": "both sticks: curved blade with open holes, tape turns, knob, screws"
+   "triangles": 1500,
+   "keeps": "both sticks: curved blade with open holes, tape turns, knob, screws",
+   "level": "LOD0"
   },
   {
-   "triangles": 860,
-   "keeps": "open holes 8 sides, tape as one sleeve, screws gone"
+   "triangles": 800,
+   "keeps": "open holes 8 sides, tape as one sleeve, screws gone",
+   "level": "LOD1"
   },
   {
    "triangles": 320,
-   "keeps": "holes in the picture, 8-sided shafts"
+   "keeps": "holes in the picture, 8-sided shafts",
+   "level": "LOD2"
   },
   {
    "triangles": 120,
-   "keeps": "boxes with flat blades like the original"
+   "keeps": "boxes with flat blades like the original",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -548,6 +572,81 @@
    "why": "They are SR2 own jokes, not real maker names."
   }
  ],
+ "needs": {
+  "photo of the part alone": [
+   "grip-a"
+  ],
+  "larger photo of the part": [
+   "tape-b"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "blade A",
+   "original": "Flat plate with four holes",
+   "real": "Moulded blade with hosel, ribs and two screws",
+   "photos": [
+    "g11-hs-blade"
+   ],
+   "build": "Curved blade with real holes, ribs and screws"
+  },
+  {
+   "feature": "grip",
+   "original": "A black end of the stick",
+   "real": "Wound cloth tape with overlaps and a knob",
+   "photos": [
+    "g11-hs-knob"
+   ],
+   "build": "Tape turns in relief, knob built up in layers"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison yard corner",
+   "sports shop"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US5429352",
+    "source": "https://patents.google.com/patent/US5429352A/en",
+    "page": "page 1",
+    "shows": "blade and handle of a hockey stick"
+   }
+  ],
+  "parts": [
+   {
+    "part": "shaft-a",
+    "real_name": "stick handle",
+    "number": "ref 22"
+   },
+   {
+    "part": "blade-a",
+    "real_name": "blade",
+    "number": "ref 20"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "stick-b",
+    "made_from": "hockey-stick-and-puck shaft-a",
+    "change": "other color and tape"
+   }
+  ]
+ },
  "photo_sources": {
   "g11-hs-white": {
    "object": "hockey stick and puck",

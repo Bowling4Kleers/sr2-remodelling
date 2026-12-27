@@ -150,6 +150,13 @@
    "details": [
     "two hairline cracks 900 and 1400 long",
     "chips along the edge"
+   ],
+   "made_from": [
+    {
+     "model": "16-fences-gates-and-street/concrete-barrier",
+     "part": "body",
+     "change": "flat slab, same concrete, new breaks"
+    }
    ]
   },
   {
@@ -169,6 +176,13 @@
    "details": [
     "underside partly visible",
     "corner tip broken again, 90 piece missing"
+   ],
+   "made_from": [
+    {
+     "model": "15-warden-garden/stepping-stones",
+     "part": "slab",
+     "change": "other outline"
+    }
    ]
   },
   {
@@ -392,20 +406,24 @@
  },
  "lods": [
   {
-   "triangles": 6400,
-   "keeps": "jagged break faces, wires, stones and crumbs as real shapes"
+   "triangles": 1500,
+   "keeps": "jagged break faces, wires, stones and crumbs as real shapes",
+   "level": "LOD0"
   },
   {
-   "triangles": 1900,
-   "keeps": "break faces with one inner row of points, 40 stones, 10 wires"
+   "triangles": 800,
+   "keeps": "break faces with one inner row of points, 40 stones, 10 wires",
+   "level": "LOD1"
   },
   {
-   "triangles": 420,
-   "keeps": "outline and tilt, stones in the height map"
+   "triangles": 350,
+   "keeps": "outline and tilt, stones in the height map",
+   "level": "LOD2"
   },
   {
    "triangles": 70,
-   "keeps": "three flat pieces with thick edges"
+   "keeps": "three flat pieces with thick edges",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -427,7 +445,11 @@
  ],
  "reuse": [
   "gravel scan shared with tunnel-walls-and-rock and coal-cart",
-  "crumb shapes reused at archway"
+  "crumb shapes reused at archway",
+  "Can be made from concrete-barrier body: main-slab (flat slab, same concrete, new breaks)",
+  "Can become manhole-cover asphalt-collar: main-slab",
+  "Can be made from stepping-stones slab: corner-piece (other outline)",
+  "Can become parking-block broken-corner: crumbs"
  ],
  "decisions": [
   {
@@ -448,6 +470,69 @@
  "sockets": [],
  "marks": [],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "main-slab",
+   "corner-piece"
+  ],
+  "larger photo of the part": [
+   "mesh-wire"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "break",
+   "original": "A straight zigzag",
+   "real": "Broken face with stones and wire",
+   "photos": [
+    "g18-gp-break"
+   ],
+   "build": "Ragged face with stones, wire ends"
+  },
+  {
+   "feature": "gravel bed",
+   "original": "Grey picture",
+   "real": "Single stones under the slab",
+   "photos": [
+    "g18-gp-edge"
+   ],
+   "build": "Loose stones along the open edges"
+  }
+ ],
+ "shared": {
+  "places": [
+   "coal tunnel",
+   "building sites"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "slab detail with mesh size (ASTM A185, 6 x 6 W1.4) and stone bed",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "main-slab",
+    "made_from": "concrete-barrier body",
+    "change": "flat slab, same concrete, new breaks"
+   },
+   {
+    "part": "corner-piece",
+    "made_from": "stepping-stones slab",
+    "change": "other outline"
+   }
+  ]
+ },
  "photo_sources": {
   "g18-gp-edge": {
    "object": "ground panel",

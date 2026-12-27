@@ -181,6 +181,9 @@
    "details": [
     "tiny chips",
     "brown heat edge"
+   ],
+   "shared_part": [
+    "hung-lamp-guard"
    ]
   },
   {
@@ -201,6 +204,9 @@
     "printed top mark",
     "dust on the upper shoulder",
     "slightly brighter lower half"
+   ],
+   "shared_part": [
+    "hung-lamp-guard"
    ]
   },
   {
@@ -221,6 +227,9 @@
    "details": [
     "one rib bent in by 6",
     "paint filled weld necks"
+   ],
+   "shared_part": [
+    "hung-lamp-guard"
    ]
   },
   {
@@ -240,6 +249,9 @@
    "details": [
     "bottom hoop oval by 3",
     "bare metal on the lowest edge"
+   ],
+   "shared_part": [
+    "hung-lamp-guard"
    ]
   },
   {
@@ -287,13 +299,22 @@
    "drive": "slotted",
    "finish": "painted over",
    "size_mm": [
-    4.8,
+    10.0,
+    3.8,
     30
    ],
    "count": 2,
    "where": "opposite each other in the dish, 190 apart",
    "photos": [
     "g8-lamp-cage-head"
+   ],
+   "standard": "pan-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 5: 0.8 | 10 | 3.8 | 2 | 5.3 | 5",
+   "measured": [
+    4.8,
+    30
    ]
   },
   {
@@ -303,7 +324,8 @@
    "drive": "slotted",
    "finish": "rusty zinc",
    "size_mm": [
-    4,
+    6.89,
+    2.53,
     8
    ],
    "count": 4,
@@ -311,6 +333,14 @@
    "photos": [
     "g8-lamp-cage-head",
     "g8-lamp-cage-wire"
+   ],
+   "standard": "cheese-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_84",
+   "says": "M 4: 0.7 | 7 | 6.78 | 2.6 | 2.46 | 1.1 | 1.51",
+   "measured": [
+    4,
+    8
    ]
   },
   {
@@ -320,13 +350,22 @@
    "drive": "none",
    "finish": "painted grey",
    "size_mm": [
-    3,
+    5.2,
+    1.8,
     4
    ],
    "count": 8,
    "where": "outer step of the plate, equal spacing",
    "photos": [
     "g8-lamp-us-guards"
+   ],
+   "standard": "round-rivet-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "3: 5.2 | 2.87 | 1.8 | 1.5",
+   "measured": [
+    3,
+    4
    ]
   }
  ],
@@ -351,7 +390,8 @@
     14
    ],
    "place": "lower middle of the globe",
-   "sits": "thin grey print, half burnt off"
+   "sits": "thin grey print, half burnt off",
+   "only_here": false
   }
  ],
  "materials": [
@@ -551,19 +591,23 @@
  "lods": [
   {
    "triangles": 4300,
-   "keeps": "Round plate with steps, wire with 6 sides, bent ribs, straps, rivets, lampholder and round bulb"
+   "keeps": "Round plate with steps, wire with 6 sides, bent ribs, straps, rivets, lampholder and round bulb",
+   "level": "LOD0"
   },
   {
    "triangles": 1700,
-   "keeps": "Plate with 24 sides, wire with 4 sides, 16-side hoops, rivets in the normal map"
+   "keeps": "Plate with 24 sides, wire with 4 sides, 16-side hoops, rivets in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 560,
-   "keeps": "Plate with 12 sides, eight 3-side ribs, three 8-side hoops, bulb with 8 sides"
+   "keeps": "Plate with 12 sides, eight 3-side ribs, three 8-side hoops, bulb with 8 sides",
+   "level": "LOD2"
   },
   {
    "triangles": 170,
-   "keeps": "Six-side plate and neck, cage as an alpha card cone with rib picture, bulb as 6-side drop"
+   "keeps": "Six-side plate and neck, cage as an alpha card cone with rib picture, bulb as 6-side drop",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -589,7 +633,12 @@
  ],
  "reuse": [
   "cell-light-fixture is the same model",
-  "bulb and lampholder can serve outdoor-caged-light of group 11 if its lamp has the same size"
+  "bulb and lampholder can serve outdoor-caged-light of group 11 if its lamp has the same size",
+  "Shared part hung-lamp-guard (Lampholder and bulb): lampholder",
+  "Shared part hung-lamp-guard (Lampholder and bulb): bulb",
+  "Can become ground-light-inset lamp-inside: bulb",
+  "Shared part hung-lamp-guard (Lampholder and bulb): cage-ribs",
+  "Shared part hung-lamp-guard (Lampholder and bulb): cage-rings"
  ],
  "decisions": [
   {
@@ -617,6 +666,98 @@
    "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
   ],
   "keep": "outline, proportions and colors of the original"
+ },
+ "needs": {
+  "photo of the part alone": [
+   "ceiling-plate",
+   "neck",
+   "lampholder",
+   "bulb",
+   "cage-ribs",
+   "cage-arms",
+   "wedge-dirt"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "canopy",
+   "original": "Six or eight flat sides",
+   "real": "Round pressed plate with stepped rim",
+   "photos": [
+    "g8-lamp-cage-head"
+   ],
+   "build": "Round plate of the same width with the step kept"
+  },
+  {
+   "feature": "cage",
+   "original": "Flat strips",
+   "real": "Round wire welded at the crossings",
+   "photos": [
+    "g8-lamp-cage-wire"
+   ],
+   "build": "Round wire, weld spots, flat arms with screws"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison cells",
+   "corridors",
+   "basements"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US989013",
+    "source": "https://patents.google.com/patent/US989013/en",
+    "page": "page 1",
+    "shows": "wire lamp guard, strips, eyes and nut"
+   }
+  ],
+  "parts": [
+   {
+    "part": "cage-ribs",
+    "real_name": "longitudinal strip with eyes",
+    "number": "ref 13 and 15"
+   },
+   {
+    "part": "cage-rings",
+    "real_name": "ring through the eyes",
+    "number": "ref 17"
+   },
+   {
+    "part": "cage-arms",
+    "real_name": "clamp nut",
+    "number": "ref 20"
+   }
+  ],
+  "still_needed": [
+   "McGill 4435 page: not found; 1433 and 1434 are the nearest (1-1/2 in collar, 10 and 12 gauge wire)",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "hung-lamp-guard",
+    "name": "Lampholder and bulb",
+    "parts": [
+     "lampholder",
+     "bulb",
+     "cage-ribs",
+     "cage-rings"
+    ],
+    "how": "one build",
+    "also_in": []
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g8-lamp-us-guards": {

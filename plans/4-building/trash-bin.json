@@ -23,6 +23,9 @@
     "one corner pushed in 7 near the top",
     "white stress marks at the dent",
     "sink marks at the lip"
+   ],
+   "shared_part": [
+    "trash-basket"
    ]
   },
   {
@@ -105,6 +108,9 @@
     "air bulges between folds",
     "film doubles darker",
     "paper presses it at the bottom"
+   ],
+   "shared_part": [
+    "trash-basket"
    ]
   },
   {
@@ -127,6 +133,9 @@
     "torn notch 18 long",
     "twisted tail tucked under",
     "highest puff at z 483"
+   ],
+   "shared_part": [
+    "trash-basket"
    ]
   },
   {
@@ -147,7 +156,11 @@
     "coffee drip on one ball",
     "hard creases with soft shadows"
    ],
-   "count": 7
+   "count": 7,
+   "shared_part": [
+    "papers",
+    "trash-basket"
+   ]
   }
  ],
  "fasteners": [],
@@ -395,7 +408,15 @@
    "why": "Larger than the real 300 high basket, but the game reads it as a floor bin."
   }
  ],
- "reuse": [],
+ "reuse": [
+  "Shared part trash-basket (Office waste basket with liner): body",
+  "Can become loose-trash basket: body",
+  "Shared part trash-basket (Office waste basket with liner): liner-inside",
+  "Can become round-trash-can-and-lid bag: liner-inside",
+  "Shared part trash-basket (Office waste basket with liner): liner-fold",
+  "Shared part papers (Printed letters and paper stacks): papers",
+  "Shared part trash-basket (Office waste basket with liner): papers"
+ ],
  "open": [],
  "original": {
   "size_mm": [
@@ -473,19 +494,23 @@
  "lods": [
   {
    "triangles": 8000,
-   "keeps": "basket with rounded corners, lip, liner with waves and folds, seven papers"
+   "keeps": "basket with rounded corners, lip, liner with waves and folds, seven papers",
+   "level": "LOD0"
   },
   {
    "triangles": 3000,
-   "keeps": "half the folds, papers simple"
+   "keeps": "half the folds, papers simple",
+   "level": "LOD1"
   },
   {
    "triangles": 900,
-   "keeps": "eight walls, liner with 24 waves"
+   "keeps": "eight walls, liner with 24 waves",
+   "level": "LOD2"
   },
   {
    "triangles": 200,
-   "keeps": "original build"
+   "keeps": "original build",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -552,6 +577,59 @@
    "prison office building",
    "prison infirmary"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "body",
+   "relief-panels",
+   "lip",
+   "floor-plate",
+   "liner-inside",
+   "papers"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Rubbermaid sheet of the octagonal basket",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "papers",
+    "name": "Printed letters and paper stacks",
+    "parts": [
+     "papers"
+    ],
+    "how": "one print set",
+    "also_in": [
+     "ward-log",
+     "envelope",
+     "loose-trash",
+     "filing-rack",
+     "guard-booth-radio-and-mini-tv"
+    ]
+   },
+   {
+    "kit": "trash-basket",
+    "name": "Office waste basket with liner",
+    "parts": [
+     "body",
+     "liner-inside",
+     "liner-fold",
+     "papers"
+    ],
+    "how": "same basket",
+    "also_in": [
+     "loose-trash"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g4-binocta": {

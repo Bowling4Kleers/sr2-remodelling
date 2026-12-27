@@ -133,6 +133,16 @@
     "folds 1 to 4 mm high",
     "flat contact below",
     "one corner turned up 12 mm"
+   ],
+   "shared_part": [
+    "zip-bag"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/envelope",
+     "part": "body",
+     "change": "clear film, zip in place of flap; flat pillow shape is reused"
+    }
    ]
   },
   {
@@ -173,6 +183,9 @@
     "open end lifts 5 mm",
     "bright line along each rib",
     "crumbs caught in the open end"
+   ],
+   "shared_part": [
+    "zip-bag"
    ]
   },
   {
@@ -260,7 +273,8 @@
     3
    ],
    "place": "14 mm from the lip, on both faces",
-   "sits": "colour in the film, no relief"
+   "sits": "colour in the film, no relief",
+   "only_here": false
   },
   {
    "id": "yellow-band",
@@ -271,7 +285,8 @@
     10
    ],
    "place": "next to the red line toward the zip",
-   "sits": "tinted film, slightly rubbed"
+   "sits": "tinted film, slightly rubbed",
+   "only_here": false
   },
   {
    "id": "evidence-no",
@@ -282,10 +297,11 @@
     22
    ],
    "place": "upper face, near the zip",
-   "sits": "black pen on a small white sticker, edge lifting",
+   "sits": "black pen on a small white sticker, edge lifting; separate removable layer, left off where the prop stands elsewhere",
    "brand": "ULTOR",
    "file": "plain text",
-   "texture": "none: the only listed bags are snack bags, which do not fit an evidence bag"
+   "texture": "none: the only listed bags are snack bags, which do not fit an evidence bag",
+   "only_here": true
   }
  ],
  "materials": [
@@ -461,10 +477,120 @@
   "keep": "nothing to keep; the original game mesh is the guide"
  },
  "open": [],
- "reuse": [],
+ "reuse": [
+  "Shared part zip-bag (Plastic film and bags): film",
+  "Can be made from envelope body: film (clear film, zip in place of flap; flat pillow shape is reused)",
+  "Shared part zip-bag (Plastic film and bags): zip"
+ ],
  "cushions": [],
  "glow": [],
  "sockets": [],
+ "needs": {
+  "larger photo of the part": [
+   "film",
+   "zip"
+  ],
+  "photo of the part alone": [
+   "side-welds",
+   "lip",
+   "buds",
+   "crumbs"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "film",
+   "original": "Opaque pillow with a painted shine",
+   "real": "Clear film with folds and welded border",
+   "photos": [
+    "g13-bag-full"
+   ],
+   "build": "Clear film, folds, plant visible through it"
+  },
+  {
+   "feature": "zip line",
+   "original": "A red line",
+   "real": "Two ribs, one closing in the other",
+   "photos": [
+    "g13-bag-zip"
+   ],
+   "build": "Two ribs with the red line, open 20 at one side"
+  }
+ ],
+ "shared": {
+  "places": [
+   "evidence room",
+   "any hideout"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US3198228",
+    "source": "https://patents.google.com/patent/US3198228/en",
+    "page": "page 1",
+    "shows": "zip rail, hooks and bag body in section"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US3054434",
+    "source": "https://patents.google.com/patent/US3054434/en",
+    "page": "page 1",
+    "shows": "fastener strip, ribs, grooves and flap"
+   }
+  ],
+  "parts": [
+   {
+    "part": "zip",
+    "real_name": "rib and groove strips",
+    "number": "ref 24 and 23"
+   },
+   {
+    "part": "film",
+    "real_name": "pouch",
+    "number": "ref 7"
+   },
+   {
+    "part": "lip",
+    "real_name": "flap portion",
+    "number": "ref 21"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "zip-bag",
+    "name": "Plastic film and bags",
+    "parts": [
+     "film",
+     "zip"
+    ],
+    "how": "one film finish",
+    "also_in": [
+     "round-trash-can-and-lid",
+     "burning-barrel",
+     "loose-trash"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "film",
+    "made_from": "envelope body",
+    "change": "clear film, zip in place of flap; flat pillow shape is reused"
+   }
+  ]
+ },
  "photo_sources": {
   "g13-bag-full": {
    "object": "bag",

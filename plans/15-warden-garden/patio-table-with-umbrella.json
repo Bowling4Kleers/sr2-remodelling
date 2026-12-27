@@ -254,6 +254,13 @@
     "casting grain",
     "rounded corners 6 mm",
     "one foot missing"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/floor-fan",
+     "part": "base",
+     "change": "eight sided casting, thicker, no motor post socket"
+    }
    ]
   },
   {
@@ -386,15 +393,24 @@
    "drive": "Phillips",
    "finish": "rusty zinc",
    "size_mm": [
-    12,
-    12,
-    4
+    12.0,
+    12.0,
+    4.6
    ],
    "count": 4,
    "where": "spider arms into the board",
    "photos": [
     "g15-table-spider",
     "g15-table-spider2"
+   ],
+   "standard": "pan-m6",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 6: 1 | 12 | 4.6 | 3 | 6.8 | 6.7",
+   "measured": [
+    12,
+    12,
+    4
    ]
   },
   {
@@ -404,14 +420,23 @@
    "drive": "wrench 17 mm",
    "finish": "brown rust",
    "size_mm": [
-    17,
-    17,
-    7
+    17.0,
+    17.0,
+    6.56
    ],
    "count": 4,
    "where": "post flange to base",
    "photos": [
     "g15-umb-base2"
+   ],
+   "standard": "hex-bolt-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 10: 1.5 | 17 | 6.56 | 6.22 | 6.69 | 6.11",
+   "measured": [
+    17,
+    17,
+    7
    ]
   },
   {
@@ -421,15 +446,24 @@
    "drive": "none",
    "finish": "dull zinc",
    "size_mm": [
-    8,
-    8,
-    2
+    8.8,
+    8.8,
+    3.0
    ],
    "count": 32,
    "where": "rib joints, hub and runner",
    "photos": [
     "g15-umb-ribs",
     "g15-umb-ribs2"
+   ],
+   "standard": "round-rivet-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "5: 8.8 | 4.82 | 3 | 2.5",
+   "measured": [
+    8,
+    8,
+    2
    ]
   },
   {
@@ -447,7 +481,8 @@
    "where": "table post, holds the pole",
    "photos": [
     "g15-umb-base2"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -478,8 +513,9 @@
    "sits": "flat paper sticker, satin, worn",
    "brand": "Nico's Furniture",
    "text": "NICO'S FURNITURE",
-   "file": "nicos-furniture.png",
-   "texture": "advert1_wo"
+   "file": "Library/brands/logos/nicos-furniture.png",
+   "texture": "advert1_wo",
+   "only_here": false
   }
  ],
  "materials": [
@@ -722,19 +758,23 @@
  "lods": [
   {
    "triangles": 7600,
-   "keeps": "round top 48 sides, cut tiles in the normal map, canopy sag, ribs, hub, chain"
+   "keeps": "round top 48 sides, cut tiles in the normal map, canopy sag, ribs, hub, chain",
+   "level": "LOD0"
   },
   {
    "triangles": 2700,
-   "keeps": "canopy with sag, ribs as thin boxes, top 28 sides"
+   "keeps": "canopy with sag, ribs as thin boxes, top 28 sides",
+   "level": "LOD1"
   },
   {
    "triangles": 850,
-   "keeps": "canopy 8 panels, four cross ribs, top 16 sides"
+   "keeps": "canopy 8 panels, four cross ribs, top 16 sides",
+   "level": "LOD2"
   },
   {
    "triangles": 200,
-   "keeps": "canopy cone, pole, disc and base"
+   "keeps": "canopy cone, pole, disc and base",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -756,7 +796,8 @@
   "base with bolts"
  ],
  "reuse": [
-  "rivets, canvas wear and steel materials for other garden furniture"
+  "rivets, canvas wear and steel materials for other garden furniture",
+  "Can be made from floor-fan base: base (eight sided casting, thicker, no motor post socket)"
  ],
  "decisions": [
   {
@@ -781,6 +822,101 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "spider",
+   "vent-cap",
+   "pole",
+   "maker-sticker"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "top face",
+   "original": "Printed tile picture",
+   "real": "Single tiles with grout and chips",
+   "photos": [
+    "g15-table-tiles"
+   ],
+   "build": "Tiles in relief with grout, one cracked tile"
+  },
+  {
+   "feature": "umbrella",
+   "original": "Eight flat triangles",
+   "real": "Cloth sagging between the ribs",
+   "photos": [
+    "g15-umb-top"
+   ],
+   "build": "Sag between ribs, seams, vent and rib pockets"
+  },
+  {
+   "feature": "base",
+   "original": "Stepped grey block",
+   "real": "Cast foot with lettering and rust",
+   "photos": [
+    "g15-umb-base"
+   ],
+   "build": "Casting with soft edges and leveling feet"
+  }
+ ],
+ "shared": {
+  "places": [
+   "warden garden",
+   "villas",
+   "hotel"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US5601103",
+    "source": "https://patents.google.com/patent/US5601103/en",
+    "page": "page 1",
+    "shows": "canopy, vent, ribs, stretchers and pole"
+   }
+  ],
+  "parts": [
+   {
+    "part": "canopy",
+    "real_name": "main canopy",
+    "number": "ref 22"
+   },
+   {
+    "part": "vent-cap",
+    "real_name": "top canopy",
+    "number": "ref 12"
+   },
+   {
+    "part": "ribs",
+    "real_name": "support rib and stretcher rib",
+    "number": "ref 14 and 16"
+   },
+   {
+    "part": "pole",
+    "real_name": "umbrella pole",
+    "number": "ref 20"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "base",
+    "made_from": "floor-fan base",
+    "change": "eight sided casting, thicker, no motor post socket"
+   }
+  ]
+ },
  "photo_sources": {
   "g15-table-side": {
    "object": "patio table with umbrella",

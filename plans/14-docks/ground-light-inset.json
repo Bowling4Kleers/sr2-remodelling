@@ -187,6 +187,13 @@
    "details": [
     "reflector ribs",
     "bright centre"
+   ],
+   "made_from": [
+    {
+     "model": "8-cell-block/caged-light",
+     "part": "bulb",
+     "change": "small halogen bulb, new"
+    }
    ]
   },
   {
@@ -267,7 +274,11 @@
    "photos": [
     "g14-lig-top",
     "g14-lig-parts"
-   ]
+   ],
+   "standard": "hex-bolt-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 10: 1.5 | 17 | 6.56 | 6.22 | 6.69 | 6.11"
   },
   {
    "id": "ring-screws",
@@ -276,13 +287,22 @@
    "drive": "hex socket",
    "finish": "stainless",
    "size_mm": [
-    5,
+    8.5,
+    4.91,
     16
    ],
    "count": 6,
    "where": "clamp ring",
    "photos": [
     "g14-lig-parts"
+   ],
+   "standard": "socket-cap-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_912",
+   "says": "M 5 din 912: 0.8 | 8.72 | 8.28 | 5 | 4.82 | 4 | 2.5",
+   "measured": [
+    5,
+    16
    ]
   },
   {
@@ -292,13 +312,22 @@
    "drive": "cross recess",
    "finish": "stainless",
    "size_mm": [
-    5,
+    10.0,
+    3.8,
     14
    ],
    "count": 5,
    "where": "bottom cover",
    "photos": [
     "g14-lig-parts"
+   ],
+   "standard": "pan-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 5: 0.8 | 10 | 3.8 | 2 | 5.3 | 5",
+   "measured": [
+    5,
+    14
    ]
   }
  ],
@@ -323,7 +352,8 @@
    "sits": "cast, raised 0.5",
    "brand": "Green Eye Natural Future Technology",
    "brand_file": "logos/green-eye-natural-future-technology.png gives the name; plain raised text because the plate is cast",
-   "brand_texture": "see brands.json entry"
+   "brand_texture": "see brands.json entry",
+   "only_here": false
   }
  ],
  "materials": [
@@ -484,19 +514,23 @@
  "lods": [
   {
    "triangles": 1500,
-   "keeps": "32-sided body with slight flats, sunk ring, screws, prism dome with depth, cable"
+   "keeps": "32-sided body with slight flats, sunk ring, screws, prism dome with depth, cable",
+   "level": "LOD0"
   },
   {
    "triangles": 520,
-   "keeps": "16-sided body, ring step, dome"
+   "keeps": "16-sided body, ring step, dome",
+   "level": "LOD1"
   },
   {
    "triangles": 170,
-   "keeps": "8-sided body with dome as in the original"
+   "keeps": "8-sided body with dome as in the original",
+   "level": "LOD2"
   },
   {
    "triangles": 36,
-   "keeps": "8-sided puck with lit cap"
+   "keeps": "8-sided puck with lit cap",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -517,7 +551,9 @@
   "Screws beside g14-lig-parts",
   "Four levels in clay"
  ],
- "reuse": [],
+ "reuse": [
+  "Can be made from caged-light bulb: lamp-inside (small halogen bulb, new)"
+ ],
  "decisions": [
   {
    "question": "Eight corners or round?",
@@ -541,6 +577,169 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "lens-ring",
+   "dome",
+   "base-gasket",
+   "cable-end"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "body",
+   "original": "Eight flat sides",
+   "real": "Round cast ring with slanted rim",
+   "photos": [
+    "g14-lig-top"
+   ],
+   "build": "Round casting that keeps very slight flats"
+  },
+  {
+   "feature": "lens",
+   "original": "Flat pink disc",
+   "real": "Thick glass dome with inner prisms",
+   "photos": [
+    "g14-lig-03-prism"
+   ],
+   "build": "Clear dome with prism pattern and lamp behind"
+  },
+  {
+   "feature": "screws",
+   "original": "None on the original mesh",
+   "real": "Six screws and a drain groove",
+   "photos": [
+    "g14-lig-parts"
+   ],
+   "build": "Six screws in the clamp ring"
+  }
+ ],
+ "shared": {
+  "places": [
+   "airfield",
+   "helipads",
+   "ship decks"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "ZA292 data sheet, Common Replacement Parts, 2006",
+    "source": "https://web.archive.org/web/20061018094903/http://www.flightlight.com/airportlighting/2.5.1/2.5.1_L-852_ZA292.pdf",
+    "page": "parts page",
+    "shows": "exploded view with numbered list of casting, gaskets, prism, clamp, lamp, spring, lead and plug"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "ZA292 General Arrangement",
+    "source": "https://flightlight.com/products/za292-taxiway-semiflush-light-faa-certified-l-852t-faa-compliant-l-852e-l-852f/",
+    "page": "page 1",
+    "shows": "outer sizes of casting, dome and lower cover"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US4382274",
+    "source": "https://patents.google.com/patent/US4382274/en",
+    "page": "page 1",
+    "shows": "runway light, cover, flange ring, prism, lamp holder and seal"
+   }
+  ],
+  "parts": [
+   {
+    "part": "cast-body",
+    "real_name": "Body Casting (Std)",
+    "number": "none: item 1 of the list is printed without an order number",
+    "sizes": [
+     {
+      "on": "cast-body",
+      "span": "diameter",
+      "mm": 203.0,
+      "source": "https://flightlight.com/products/za292-taxiway-semiflush-light-faa-certified-l-852t-faa-compliant-l-852e-l-852f/",
+      "says": "8\" (203)"
+     },
+     {
+      "on": "cast-body",
+      "span": "height",
+      "mm": 25.0,
+      "source": "https://flightlight.com/products/za292-taxiway-semiflush-light-faa-certified-l-852t-faa-compliant-l-852e-l-852f/",
+      "says": ".98\" (25)"
+     }
+    ]
+   },
+   {
+    "part": "lens-ring",
+    "real_name": "Prism Gasket, item 16",
+    "number": "80-033090"
+   },
+   {
+    "part": "dome",
+    "real_name": "Prism Dome, item 18",
+    "number": "80-019180 blue, 80-016077 clear",
+    "sizes": [
+     {
+      "on": "dome",
+      "span": "height over the casting",
+      "mm": 10.0,
+      "source": "https://flightlight.com/products/za292-taxiway-semiflush-light-faa-certified-l-852t-faa-compliant-l-852e-l-852f/",
+      "says": ".39\" (10)"
+     }
+    ]
+   },
+   {
+    "part": "base-gasket",
+    "real_name": "Body/Base Gasket, item 14",
+    "number": "80-033093"
+   },
+   {
+    "part": "bottom-cover",
+    "real_name": "Bottom Cover Casting, item 2",
+    "number": "80-040101",
+    "sizes": [
+     {
+      "on": "bottom-cover",
+      "span": "width",
+      "mm": 135.0,
+      "source": "https://flightlight.com/products/za292-taxiway-semiflush-light-faa-certified-l-852t-faa-compliant-l-852e-l-852f/",
+      "says": "5.31\" (135)"
+     },
+     {
+      "on": "bottom-cover",
+      "span": "depth below the casting",
+      "mm": 61.0,
+      "source": "https://flightlight.com/products/za292-taxiway-semiflush-light-faa-certified-l-852t-faa-compliant-l-852e-l-852f/",
+      "says": "2.4\" (61)"
+     }
+    ]
+   },
+   {
+    "part": "lamp-inside",
+    "real_name": "48W 6.6A Reflector Lamp, item 20",
+    "number": "50-008065, spring 80-032039, gasket 80-033077"
+   },
+   {
+    "part": "cable-end",
+    "real_name": "B Type Male Lead, item 24",
+    "number": "CO-10518-114-DO2"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "lamp-inside",
+    "made_from": "caged-light bulb",
+    "change": "small halogen bulb, new"
+   }
+  ]
+ },
  "photo_sources": {
   "g14-lig-top": {
    "object": "ground light inset",

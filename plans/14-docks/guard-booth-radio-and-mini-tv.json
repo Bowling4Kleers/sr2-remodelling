@@ -134,6 +134,13 @@
     "swollen corner",
     "screen pattern on the rear",
     "edge fibres"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/ward-log",
+     "part": "board",
+     "change": "thicker brown hardboard with rounded corners"
+    }
    ]
   },
   {
@@ -215,6 +222,9 @@
     "curled corner",
     "shifted edges",
     "torn hole under the clip"
+   ],
+   "shared_part": [
+    "papers"
    ]
   },
   {
@@ -245,7 +255,8 @@
    "drive": "rolled",
    "finish": "dull brass",
    "size_mm": [
-    4,
+    7.0,
+    2.4,
     8
    ],
    "count": 2,
@@ -253,6 +264,14 @@
    "photos": [
     "g14-clip-back",
     "g14-clip-top"
+   ],
+   "standard": "round-rivet-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "4: 7 | 3.87 | 2.4 | 2",
+   "measured": [
+    4,
+    8
    ]
   }
  ],
@@ -277,7 +296,8 @@
    "sits": "printed flat",
    "brand": "none, prison form",
    "brand_file": "none",
-   "brand_texture": "Mec_Clipboard_wo (layout)"
+   "brand_texture": "Mec_Clipboard_wo (layout)",
+   "only_here": false
   },
   {
    "id": "table",
@@ -289,7 +309,8 @@
    "sits": "printed flat",
    "brand": "none",
    "brand_file": "none",
-   "brand_texture": "Mec_Clipboard_wo (layout)"
+   "brand_texture": "Mec_Clipboard_wo (layout)",
+   "only_here": false
   },
   {
    "id": "board-owner",
@@ -298,10 +319,11 @@
    "source": "own words",
    "size_mm": "letter height 16",
    "place": "rear of the board",
-   "sits": "written flat, rubbed",
+   "sits": "written flat, rubbed; separate removable layer, left off where the prop stands elsewhere",
    "brand": "none",
    "brand_file": "none",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": true
   },
   {
    "id": "clip-stamp",
@@ -313,7 +335,8 @@
    "sits": "punched 0.2 deep",
    "brand": "ULTOR",
    "brand_file": "none, plain text",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   }
  ],
  "materials": [
@@ -485,19 +508,23 @@
  "lods": [
   {
    "triangles": 1150,
-   "keeps": "clip with ears, coil, rod, eye, curled sheet, pen and string"
+   "keeps": "clip with ears, coil, rod, eye, curled sheet, pen and string",
+   "level": "LOD0"
   },
   {
    "triangles": 420,
-   "keeps": "clip as bent plate with ears, sheet block with curl, pen"
+   "keeps": "clip as bent plate with ears, sheet block with curl, pen",
+   "level": "LOD1"
   },
   {
    "triangles": 130,
-   "keeps": "board, paper block, clip of 20 faces"
+   "keeps": "board, paper block, clip of 20 faces",
+   "level": "LOD2"
   },
   {
    "triangles": 24,
-   "keeps": "board with picture and low clip box"
+   "keeps": "board with picture and low clip box",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -522,7 +549,9 @@
   "boombox (object 19) = 1-office/stereo, whole model; brand change needed there: library.py brand stereo gives Volition Audio, which the game puts on its own stereo (cut/volition-audio.png, sharp to 2.4 cm)",
   "mini television (object 20) = 1-office/small-tv, whole model",
   "clock (object 21) = 1-office/wall-clock, whole model",
-  "sheet printing method and handwriting = 3-ward-fittings/ward-log"
+  "sheet printing method and handwriting = 3-ward-fittings/ward-log",
+  "Can be made from ward-log board: board (thicker brown hardboard with rounded corners)",
+  "Shared part papers (Printed letters and paper stacks): paper-stack"
  ],
  "decisions": [
   {
@@ -542,6 +571,106 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "board",
+   "clip-plate",
+   "clip-base",
+   "rivets",
+   "paper-stack",
+   "pen-on-string"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "clip",
+   "original": "A silver block",
+   "real": "Bent spring jaw with coil and rod",
+   "photos": [
+    "g14-clip-side"
+   ],
+   "build": "Jaw with roll, spring and rod"
+  },
+  {
+   "feature": "paper",
+   "original": "White picture on the board",
+   "real": "Nine sheets with a curled corner",
+   "photos": [
+    "g14-clip-top"
+   ],
+   "build": "Separate sheets, curl, punched holes"
+  }
+ ],
+ "shared": {
+  "places": [
+   "guard booths",
+   "offices",
+   "hospital",
+   "police"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US2996774",
+    "source": "https://patents.google.com/patent/US2996774/en",
+    "page": "page 1",
+    "shows": "clipboard clip, base, spring, hinge pin and stop"
+   }
+  ],
+  "parts": [
+   {
+    "part": "clip-plate",
+    "real_name": "handle with planar portion",
+    "number": "ref 34 and 42"
+   },
+   {
+    "part": "clip-base",
+    "real_name": "base with stop",
+    "number": "ref 6 and 46"
+   },
+   {
+    "part": "rivets",
+    "real_name": "rivet",
+    "number": "ref 8"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "papers",
+    "name": "Printed letters and paper stacks",
+    "parts": [
+     "paper-stack"
+    ],
+    "how": "one print set",
+    "also_in": [
+     "ward-log",
+     "envelope",
+     "trash-bin",
+     "loose-trash",
+     "filing-rack"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "board",
+    "made_from": "ward-log board",
+    "change": "thicker brown hardboard with rounded corners"
+   }
+  ]
+ },
  "photo_sources": {
   "g14-clip-front": {
    "object": "guard booth radio and mini tv",

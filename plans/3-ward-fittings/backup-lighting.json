@@ -270,6 +270,9 @@
    "details": [
     "Painted over with wall color on the front half",
     "Strap 160 mm above the box"
+   ],
+   "shared_part": [
+    "conduit"
    ]
   },
   {
@@ -299,8 +302,8 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    8,
-    2.6,
+    7.98,
+    7.98,
     10
    ],
    "count": 2,
@@ -308,6 +311,15 @@
    "photos": [
     "g3-emer-steel",
     "g3-emer-2005"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    8,
+    2.6,
+    10
    ]
   },
   {
@@ -317,14 +329,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    6,
-    2.1,
+    6.68,
+    6.68,
     18
    ],
    "count": 2,
    "where": "cross screw of each fork",
    "photos": [
     "g3-emer-steel"
+   ],
+   "standard": "pan-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 6: A 0.27/0.256, H 0.082/0.072 in",
+   "measured": [
+    6,
+    2.1,
+    18
    ]
   },
   {
@@ -334,14 +355,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    9.5,
-    3,
+    9.27,
+    9.27,
     38
    ],
    "count": 2,
    "where": "keyholes in the back box, hidden by the cover",
    "photos": [
     "g3-emer-steel"
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in",
+   "measured": [
+    9.5,
+    3,
+    38
    ]
   }
  ],
@@ -639,19 +669,23 @@
  "lods": [
   {
    "triangles": 9200,
-   "keeps": "heads with ribs, dish, lamp, lens thickness, vent slots, screws"
+   "keeps": "heads with ribs, dish, lamp, lens thickness, vent slots, screws",
+   "level": "LOD0"
   },
   {
    "triangles": 3100,
-   "keeps": "prisms and slots in the normal map"
+   "keeps": "prisms and slots in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 780,
-   "keeps": "four-faced case, 10-sided heads, glowing lamp dot"
+   "keeps": "four-faced case, 10-sided heads, glowing lamp dot",
+   "level": "LOD2"
   },
   {
    "triangles": 120,
-   "keeps": "case and two simple heads"
+   "keeps": "case and two simple heads",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -692,7 +726,10 @@
  ],
  "cushions": [],
  "sockets": [],
- "reuse": [],
+ "reuse": [
+  "Can become traffic-barrier-arm lamp-head: lamp-head",
+  "Shared part conduit (Conduit and fittings): conduit"
+ ],
  "open": [],
  "class": "device",
  "limits": [
@@ -763,10 +800,123 @@
    "multiplayer copy of the prison"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "back-box",
+   "cover",
+   "lamp-head",
+   "lens-and-reflector",
+   "swivel",
+   "test-panel",
+   "conduit",
+   "labels"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "H.E. Williams EMER sheet, later LED version of the unit",
+    "source": "https://hew.com/specifications/EMER-LED_quickship.pdf",
+    "page": "page 1-2",
+    "shows": "front, top and back view with sizes, knock-out pattern"
+   }
+  ],
+  "parts": [
+   {
+    "part": "back-box",
+    "real_name": "back plate with knock-outs",
+    "number": "none: drawn on page 2"
+   },
+   {
+    "part": "cover",
+    "real_name": "injection-molded housing",
+    "number": "none: named on page 1",
+    "sizes": [
+     {
+      "on": "cover",
+      "span": "x",
+      "mm": 255.6,
+      "source": "https://hew.com/specifications/EMER-LED_quickship.pdf",
+      "says": "10-1/16 in over the housing"
+     },
+     {
+      "on": "cover",
+      "span": "y",
+      "mm": 95.3,
+      "source": "https://hew.com/specifications/EMER-LED_quickship.pdf",
+      "says": "3-3/4 in deep"
+     }
+    ]
+   },
+   {
+    "part": "lamp-head",
+    "real_name": "adjustable head",
+    "number": "none: named on page 1",
+    "sizes": [
+     {
+      "on": "lamp-head",
+      "span": "over both",
+      "mm": 304.8,
+      "source": "https://hew.com/specifications/EMER-LED_quickship.pdf",
+      "says": "12 in over both heads"
+     },
+     {
+      "on": "lamp-head",
+      "span": "z",
+      "mm": 93.7,
+      "source": "https://hew.com/specifications/EMER-LED_quickship.pdf",
+      "says": "3-11/16 in high"
+     }
+    ]
+   }
+  ],
+  "still_needed": [
+   "this sheet is the LED version of today; the 2005 lamp unit must be told apart from it",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "conduit",
+    "name": "Conduit and fittings",
+    "parts": [
+     "conduit"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "alarm",
+     "breaker-box",
+     "power-box",
+     "outdoor-power-box",
+     "main-power-door",
+     "fire-alarm-pull-station"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g3-emer-steel": {
    "object": "backup lighting",
    "source": "https://hew.com/products/EMER-S",
+   "license": "unstated, reference use only"
+  },
+  "g3-emer-2005-drawing": {
+   "object": "backup-lighting",
+   "source": "https://web.archive.org/web/20061101172402/http://www.hew.com/brochure/emerexit%2Epdf",
+   "license": "unstated, reference use only"
+  },
+  "g3-emer-2005": {
+   "object": "backup-lighting",
+   "source": "https://web.archive.org/web/20061101172402/http://www.hew.com/brochure/emerexit%2Epdf",
+   "license": "unstated, reference use only"
+  },
+  "g3-emer-2005-mr16": {
+   "object": "backup-lighting",
+   "source": "https://web.archive.org/web/20061101172402/http://www.hew.com/brochure/emerexit%2Epdf",
    "license": "unstated, reference use only"
   }
  }

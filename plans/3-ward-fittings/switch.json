@@ -209,7 +209,8 @@
    "photos": [
     "g3-switch-aged",
     "g3-switch-plate"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -364,19 +365,23 @@
  "lods": [
   {
    "triangles": 900,
-   "keeps": "bevelled plate, slot with collar, tapered toggle, two slotted screws"
+   "keeps": "bevelled plate, slot with collar, tapered toggle, two slotted screws",
+   "level": "LOD0"
   },
   {
    "triangles": 340,
-   "keeps": "plate, slot, toggle, flat screws"
+   "keeps": "plate, slot, toggle, flat screws",
+   "level": "LOD1"
   },
   {
    "triangles": 120,
-   "keeps": "plate and toggle"
+   "keeps": "plate and toggle",
+   "level": "LOD2"
   },
   {
    "triangles": 44,
-   "keeps": "plate box and toggle block"
+   "keeps": "plate box and toggle block",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -410,7 +415,10 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
- "reuse": [],
+ "reuse": [
+  "Can become outlet wall-plate: plate",
+  "Can become cubicle-desks outlet-plate: plate"
+ ],
  "open": [],
  "class": "simple",
  "limits": [
@@ -467,6 +475,100 @@
    "prison cell block and halls, 70 switches of the prison mesh",
    "220 plates of the same kind in 32 parts of the game"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "collar"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Leviton 1221-2W product page",
+    "source": "https://leviton.com/products/1221-2W",
+    "page": "page 1",
+    "shows": "rating, wiring and matching plates"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Leviton CATSTD-18201-0CX-D01, toggle switch of the same frame",
+    "source": "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/none/CATSTD-18201-0CX-D01.PDF",
+    "page": "page 1",
+    "shows": "front and side with strap, screws, body and toggle, all with sizes"
+   }
+  ],
+  "parts": [
+   {
+    "part": "toggle",
+    "real_name": "toggle, part of the switch",
+    "number": "1221-2W",
+    "sizes": [
+     {
+      "on": "toggle",
+      "span": "y",
+      "mm": 15.3,
+      "source": "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/none/CATSTD-18201-0CX-D01.PDF",
+      "says": "0.60 in in front of the strap"
+     }
+    ]
+   },
+   {
+    "part": "body-and-yoke",
+    "real_name": "switch body on its steel strap with two captive screws",
+    "number": "1221-2W",
+    "sizes": [
+     {
+      "on": "body-and-yoke",
+      "span": "z",
+      "mm": 103.1,
+      "source": "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/none/CATSTD-18201-0CX-D01.PDF",
+      "says": "strap 4.06 in"
+     },
+     {
+      "on": "body-and-yoke",
+      "span": "x",
+      "mm": 33.3,
+      "source": "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/none/CATSTD-18201-0CX-D01.PDF",
+      "says": "1.31 in"
+     },
+     {
+      "on": "body-and-yoke",
+      "span": "plate screws",
+      "mm": 60.3,
+      "source": "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/none/CATSTD-18201-0CX-D01.PDF",
+      "says": "2.38 in"
+     },
+     {
+      "on": "body-and-yoke",
+      "span": "box screws",
+      "mm": 89.7,
+      "source": "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/none/CATSTD-18201-0CX-D01.PDF",
+      "says": "3.53 in, 89.7 mm as printed"
+     },
+     {
+      "on": "body-and-yoke",
+      "span": "y",
+      "mm": 22.3,
+      "source": "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/none/CATSTD-18201-0CX-D01.PDF",
+      "says": "0.88 in behind the strap"
+     }
+    ]
+   },
+   {
+    "part": "plate",
+    "real_name": "oversized one gang plate",
+    "number": "86101"
+   }
+  ],
+  "still_needed": [
+   "the drawing is of the 15 A 347 V sister (18201) with the same strap; the 1221-2W own drawing sits behind a button on its page"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
  },
  "photo_sources": {
   "g3-switch-aged": {

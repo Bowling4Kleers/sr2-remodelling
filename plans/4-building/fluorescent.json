@@ -131,7 +131,10 @@
     "dark end rings on that tube",
     "aluminum caps with crimp line"
    ],
-   "count": 2
+   "count": 2,
+   "shared_part": [
+    "fluorescent"
+   ]
   },
   {
    "id": "lamp-holders",
@@ -153,7 +156,10 @@
     "two blue and red wire stubs 2.4 across",
     "steel clip foot"
    ],
-   "count": 4
+   "count": 4,
+   "shared_part": [
+    "fluorescent"
+   ]
   }
  ],
  "fasteners": [
@@ -164,8 +170,8 @@
    "drive": "slot",
    "finish": "zinc under white paint drops",
    "size_mm": [
-    9.5,
-    9.5,
+    9.27,
+    9.27,
     25
    ],
    "count": 10,
@@ -173,6 +179,15 @@
    "photos": [
     "g4-ballastopen",
     "g4-wrapdims"
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in",
+   "measured": [
+    9.5,
+    9.5,
+    25
    ]
   },
   {
@@ -182,14 +197,23 @@
    "drive": "slot",
    "finish": "white, chipped to steel",
    "size_mm": [
-    8,
-    8,
+    7.57,
+    7.57,
     12
    ],
    "count": 4,
    "where": "one on each side of both end caps at z 262",
    "photos": [
     "g4-wrap1996"
+   ],
+   "standard": "round-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 8: A 0.309/0.287, H 0.12/0.107 in",
+   "measured": [
+    8,
+    8,
+    12
    ]
   }
  ],
@@ -500,7 +524,9 @@
   }
  ],
  "reuse": [
-  "none from other groups; lamp holder and pan strap are described here in full"
+  "none from other groups; lamp holder and pan strap are described here in full",
+  "Shared part fluorescent (Fluorescent tube, lampholder, ballast cover): tubes",
+  "Shared part fluorescent (Fluorescent tube, lampholder, ballast cover): lamp-holders"
  ],
  "open": [],
  "original": {
@@ -572,19 +598,23 @@
  "lods": [
   {
    "triangles": 9000,
-   "keeps": "tubes and holders, pan straps, hook edge, knock-outs"
+   "keeps": "tubes and holders, pan straps, hook edge, knock-outs",
+   "level": "LOD0"
   },
   {
    "triangles": 3600,
-   "keeps": "no inner channel; tube bands in the glow map"
+   "keeps": "no inner channel; tube bands in the glow map",
+   "level": "LOD1"
   },
   {
    "triangles": 1100,
-   "keeps": "smooth half barrel in 12 steps, caps"
+   "keeps": "smooth half barrel in 12 steps, caps",
+   "level": "LOD2"
   },
   {
    "triangles": 220,
-   "keeps": "outline of the original with the glow map"
+   "keeps": "outline of the original with the glow map",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -662,6 +692,84 @@
    "mission hospital and court hospital, 43 in three parts"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "neck",
+   "end-caps",
+   "lens",
+   "reflector-channel",
+   "tubes"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "Lithonia LB wraparound sheet, four foot size",
+    "source": "https://www.1000bulbs.com/pdf/lithonia-lb232-mv-specs.pdf",
+    "page": "page 1-2",
+    "shows": "channel, diffuser, end plates, sizes, mounting holes"
+   }
+  ],
+  "parts": [
+   {
+    "part": "ceiling-pan",
+    "real_name": "fixture body",
+    "number": "LB",
+    "sizes": [
+     {
+      "on": "ceiling-pan",
+      "span": "y",
+      "mm": 254.0,
+      "source": "https://www.1000bulbs.com/pdf/lithonia-lb232-mv-specs.pdf",
+      "says": "10 in 25.4 cm"
+     },
+     {
+      "on": "ceiling-pan",
+      "span": "z",
+      "mm": 76.0,
+      "source": "https://www.1000bulbs.com/pdf/lithonia-lb232-mv-specs.pdf",
+      "says": "3 in 7.6 cm"
+     }
+    ]
+   },
+   {
+    "part": "lens",
+    "real_name": "curved prismatic diffuser",
+    "number": "LB"
+   },
+   {
+    "part": "end-caps",
+    "real_name": "end plate",
+    "number": "LB"
+   }
+  ],
+  "still_needed": [
+   "the sheet is for the four foot unit; the eight foot tandem size, and the wide sloped ceiling pan above it, need their own sheet",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "fluorescent",
+    "name": "Fluorescent tube, lampholder, ballast cover",
+    "parts": [
+     "tubes",
+     "lamp-holders"
+    ],
+    "how": "one build at three lengths",
+    "also_in": [
+     "cell-fluorescent",
+     "reading-light",
+     "x-ray-illuminator",
+     "snack-machine"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g4-backplate": {
    "object": "fluorescent",
@@ -696,6 +804,11 @@
   "g4-tombstones": {
    "object": "fluorescent",
    "source": "https://shellysavonlea.net/fluorescent-light-tombstone-replacement/",
+   "license": "unstated, reference use only"
+  },
+  "g4-wrap1996": {
+   "object": "fluorescent",
+   "source": "https://web.archive.org/web/20010629012647/http://www.lithonia.com:80/library/specsheets/Fluorescent/LBN.PDF",
    "license": "unstated, reference use only"
   }
  }

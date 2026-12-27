@@ -413,14 +413,23 @@
    "drive": "slotted",
    "finish": "black over brass",
    "size_mm": [
-    5,
-    5,
-    1.6
+    5.13,
+    5.13,
+    2.04
    ],
    "count": 4,
    "where": "hour marks 12, 3, 6 and 9",
    "photos": [
     "g1-clk-front"
+   ],
+   "standard": "round-4",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 4: A 0.211/0.193, H 0.086/0.075 in",
+   "measured": [
+    5,
+    5,
+    1.6
    ]
   },
   {
@@ -430,14 +439,23 @@
    "drive": "slotted",
    "finish": "nickel",
    "size_mm": [
-    5,
-    5,
-    1.6
+    5.13,
+    5.13,
+    2.04
    ],
    "count": 1,
    "where": "31 above the centre of the dial",
    "photos": [
     "g1-clk-numerals"
+   ],
+   "standard": "round-4",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 4: A 0.211/0.193, H 0.086/0.075 in",
+   "measured": [
+    5,
+    5,
+    1.6
    ]
   },
   {
@@ -455,7 +473,10 @@
    "where": "rim clips at the rear",
    "photos": [
     "g1-clk-back"
-   ]
+   ],
+   "standard": "pan-6",
+   "known": "photo",
+   "check": "Published head for no. 6 is 6.68 mm across; this plan says 4. Look at the photo: a washer or wider head belongs to it, or the published size is right."
   },
   {
    "id": "hanger",
@@ -464,16 +485,21 @@
    "drive": "Phillips no. 2",
    "finish": "zinc",
    "size_mm": [
-    8.5,
-    8.5,
-    0
+    7.26,
+    7.26,
+    2.54
    ],
    "count": 2,
    "where": "wall hanger",
    "photos": [
     "g1-clk-movement",
     "pc-screws"
-   ]
+   ],
+   "standard": "flat-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FLAT 8: A 0.287/0.285, H 0.1/None in",
+   "size_note": "flat no. 8 head, 8.5 is the sharp outer edge"
   }
  ],
  "moving": [
@@ -884,20 +910,24 @@
  },
  "lods": [
   {
-   "triangles": 9000,
-   "keeps": "round rim with rings, dome glass, separate hands, screws, clips, movement with wheel and battery"
+   "triangles": 8000,
+   "keeps": "round rim with rings, dome glass, separate hands, screws, clips, movement with wheel and battery",
+   "level": "LOD0"
   },
   {
    "triangles": 3000,
-   "keeps": "rim in 48 parts, flat hands with thickness, movement as box with relief; outline within 1 percent"
+   "keeps": "rim in 48 parts, flat hands with thickness, movement as box with relief; outline within 1 percent",
+   "level": "LOD1"
   },
   {
    "triangles": 820,
-   "keeps": "rim in 28 parts, glass flat, hands as thin plates; outline within 2 percent"
+   "keeps": "rim in 28 parts, glass flat, hands as thin plates; outline within 2 percent",
+   "level": "LOD2"
   },
   {
    "triangles": 200,
-   "keeps": "disc of 16 parts with face picture and three flat hands; outline within 4 percent"
+   "keeps": "disc of 16 parts with face picture and three flat hands; outline within 4 percent",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -919,7 +949,8 @@
  ],
  "reuse": [
   "ULTOR wordmark",
-  "AA battery is a new small part that can serve remote controls later"
+  "AA battery is a new small part that can serve remote controls later",
+  "Can become emergency-switch glass: glass"
  ],
  "decisions": [
   {
@@ -1040,6 +1071,32 @@
    "mission bank",
    "shops and homes, 46 clocks in 32 parts of the game"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "glass",
+   "numerals",
+   "minute-track",
+   "hands",
+   "second-hand",
+   "rim-clips",
+   "movement",
+   "battery",
+   "wall-hanger"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Standard Electric Time wall clock catalogue page with case sizes by dial diameter; none found free so far",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
  },
  "photo_sources": {
   "g1-clk-front": {

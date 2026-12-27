@@ -350,6 +350,9 @@
     "mop line 35 high",
     "scraped ribs",
     "rust at the lowest edge up to 6 mm"
+   ],
+   "shared_part": [
+    "leveling-glide"
    ]
   },
   {
@@ -473,6 +476,9 @@
     "strip with fine hinge gap 0.5",
     "two snap openings below",
     "moulded wordmark on the strip"
+   ],
+   "shared_part": [
+    "metal-keypad"
    ]
   },
   {
@@ -493,6 +499,13 @@
     "wear on 1, 4, 7 and 0",
     "printed numbers",
     "small orange back light through the legends"
+   ],
+   "made_from": [
+    {
+     "model": "9-security-and-visitors/alarm-keypad",
+     "part": "keys",
+     "change": "light grey plastic, printed legends"
+    }
    ]
   },
   {
@@ -533,6 +546,9 @@
     "keys black with white numbers",
     "one keypad with a cracked corner",
     "gasket line"
+   ],
+   "shared_part": [
+    "metal-keypad"
    ]
   },
   {
@@ -572,7 +588,11 @@
    "where": "leg covers, underside plate and shelf",
    "photos": [
     "g1-disp-screw"
-   ]
+   ],
+   "standard": "truss-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "TRUSS 10: A 0.448/0.425, H 0.118/0.103 in"
   },
   {
    "id": "quarter-turn",
@@ -581,15 +601,24 @@
    "drive": "slot",
    "finish": "nickel",
    "size_mm": [
-    14,
-    14,
-    2.5
+    14.57,
+    14.57,
+    5.26
    ],
    "count": 6,
    "where": "top of the rear panels",
    "photos": [
     "g1-disp-rear",
     "g1-disp-plate"
+   ],
+   "standard": "round-5-16",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 5/16: A 0.59/0.557, H 0.216/0.198 in",
+   "measured": [
+    14,
+    14,
+    2.5
    ]
   },
   {
@@ -599,14 +628,23 @@
    "drive": "slot",
    "finish": "stainless",
    "size_mm": [
-    6.7,
-    6.7,
-    1.8
+    6.64,
+    6.64,
+    2.96
    ],
    "count": 6,
    "where": "lower corners of the small keypads",
    "photos": [
     "g1-disp-plate"
+   ],
+   "standard": "oval-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "OVAL 6: A 0.279/0.244, H 0.128/0.105 in",
+   "measured": [
+    6.7,
+    6.7,
+    1.8
    ]
   },
   {
@@ -624,7 +662,8 @@
    "where": "inside the plinth feet",
    "photos": [
     "g1-disp-explode"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -1113,20 +1152,24 @@
  },
  "lods": [
   {
-   "triangles": 26000,
-   "keeps": "open slots with hoods, all keys, screws, ribs with 4 segments, lamps, keypad gaps, underside"
+   "triangles": 12000,
+   "keeps": "open slots with hoods, all keys, screws, ribs with 4 segments, lamps, keypad gaps, underside",
+   "level": "LOD0"
   },
   {
-   "triangles": 9500,
-   "keeps": "slots open with fewer end segments, screws in the normal map, keys as bevelled blocks; outline within 1 percent"
+   "triangles": 5000,
+   "keeps": "slots open with fewer end segments, screws in the normal map, keys as bevelled blocks; outline within 1 percent",
+   "level": "LOD1"
   },
   {
-   "triangles": 2600,
-   "keeps": "beam profile kept, slots as inset dark strips with checked facing, keypads as bodies with key relief; outline within 2 percent"
+   "triangles": 2200,
+   "keeps": "beam profile kept, slots as inset dark strips with checked facing, keypads as bodies with key relief; outline within 2 percent",
+   "level": "LOD2"
   },
   {
    "triangles": 620,
-   "keeps": "legs, beam with one rib, cap, open bay, keypad boxes with lit textures; outline within 4 percent"
+   "keeps": "legs, beam with one rib, cap, open bay, keypad boxes with lit textures; outline within 4 percent",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -1155,7 +1198,11 @@
   "truss and slotted screws from the shared set",
   "NEMA 5-15 cord and plug of the power strip",
   "levelling bolt shared with the cubicle pedestals",
-  "ULTOR wordmark"
+  "ULTOR wordmark",
+  "Shared part leveling-glide (Leveling glide): plinth-feet",
+  "Shared part metal-keypad (Keypads): alarm-keypad",
+  "Can be made from alarm-keypad keys: alarm-keys (light grey plastic, printed legends)",
+  "Shared part metal-keypad (Keypads): small-keypads"
  ],
  "decisions": [
   {
@@ -1256,6 +1303,112 @@
  "shared": {
   "single": "One console in the Midshift office; the second copy is the same room in the multiplayer map, so the keypads can keep their own signs."
  },
+ "needs": {
+  "photo of the part alone": [
+   "cap",
+   "beam",
+   "vents",
+   "end-panels",
+   "columns",
+   "leg-frames",
+   "plinth-feet",
+   "bay-shelf",
+   "bay-lining",
+   "rear-panel",
+   "underside",
+   "alarm-keys",
+   "alarm-display",
+   "small-keypads",
+   "keypad-lamps"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Winsted control room console catalogue 2014",
+    "source": "https://indsecom.com/uploads/product/pdf/2014_catalog.pdf",
+    "page": "page 1",
+    "shows": "console bays and accessories with sizes"
+   },
+   {
+    "kind": "service manual",
+    "title": "Ademco 6150 and 6160 keypad installation guide K3590-ADV2",
+    "source": "https://d60pucbzpebje.cloudfront.net/docs/manuals/honeywell-6160-installation-manual.pdf",
+    "page": "page 1",
+    "shows": "keypad case, display, keys, lamps"
+   },
+   {
+    "kind": "assembly plan",
+    "title": "Linear 212i keypad wiring sheet 6-040400",
+    "source": "https://linear-solutions.com/wp-content/uploads/pdf/manuals/212i_install.pdf",
+    "page": "page 1",
+    "shows": "small keypad and its two lamps"
+   }
+  ],
+  "parts": [
+   {
+    "part": "alarm-keypad",
+    "real_name": "Ademco 6160 case back and front",
+    "number": "6160"
+   },
+   {
+    "part": "small-keypads",
+    "real_name": "IEI 212i indoor keypad",
+    "number": "212i"
+   },
+   {
+    "part": "keypad-lamps",
+    "real_name": "red and green lamp under the 212i",
+    "number": "none: part of 212i"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "leveling-glide",
+    "name": "Leveling glide",
+    "parts": [
+     "plinth-feet"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "base-cabinet",
+     "lab-desk",
+     "file-cabinet",
+     "desk-pedestal",
+     "cubicle-desks",
+     "visitor-counter-with-glass"
+    ]
+   },
+   {
+    "kit": "metal-keypad",
+    "name": "Keypads",
+    "parts": [
+     "alarm-keypad",
+     "small-keypads"
+    ],
+    "how": "keys differ, one layout",
+    "also_in": [
+     "alarm-keypad",
+     "door-keypad",
+     "inmate-pay-phone",
+     "snack-machine",
+     "microwave"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "alarm-keys",
+    "made_from": "alarm-keypad keys",
+    "change": "light grey plastic, printed legends"
+   }
+  ]
+ },
  "photo_sources": {
   "g1-disp-console": {
    "object": "dispatch console",
@@ -1320,6 +1473,11 @@
   "g1-disp-screw": {
    "object": "dispatch console",
    "source": "https://indsecom.com/uploads/product/pdf/2014_catalog.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g1-disp-1997": {
+   "object": "dispatch-console",
+   "source": "https://web.archive.org/web/19970329211710/http://www.winsted.com:80/gif/k8551.gif",
    "license": "unstated, reference use only"
   }
  }

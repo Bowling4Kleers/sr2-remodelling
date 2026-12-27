@@ -125,7 +125,11 @@
    "where": "two rows on each leg every 400 and on each head every 350, 12 from both edges",
    "photos": [
     "g4-trimnails"
-   ]
+   ],
+   "standard": "nail-8d",
+   "known": "standard",
+   "source": "https://us.misumi-ec.com/blog/nail-size-chart-and-nail-diameter-table/",
+   "says": "8d: length 64mm, shank 0.131 in, head 5/16″"
   },
   {
    "id": "corner-nails",
@@ -143,7 +147,11 @@
    "photos": [
     "g4-miterjoint",
     "g4-trimnails"
-   ]
+   ],
+   "standard": "nail-6d",
+   "known": "standard",
+   "source": "https://us.misumi-ec.com/blog/nail-size-chart-and-nail-diameter-table/",
+   "says": "6d: length 51mm, shank 0.113 in, head 9/32″"
   }
  ],
  "moving": [],
@@ -373,7 +381,9 @@
    "why": "No door stands in this opening in the game."
   }
  ],
- "reuse": [],
+ "reuse": [
+  "Can become transverse-beam ceiling-trimx2: casing-legs"
+ ],
  "open": [],
  "original": {
   "size_mm": [
@@ -442,20 +452,24 @@
  },
  "lods": [
   {
-   "triangles": 1600,
-   "keeps": "eight bars with eased edges, joints, filler bead, scars, floor gap"
+   "triangles": 1500,
+   "keeps": "eight bars with eased edges, joints, filler bead, scars, floor gap",
+   "level": "LOD0"
   },
   {
    "triangles": 600,
-   "keeps": "bars with one bevel, filler bead"
+   "keeps": "bars with one bevel, filler bead",
+   "level": "LOD1"
   },
   {
    "triangles": 200,
-   "keeps": "bars with one bevel"
+   "keeps": "bars with one bevel",
+   "level": "LOD2"
   },
   {
    "triangles": 72,
-   "keeps": "six plain bars"
+   "keeps": "six plain bars",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -527,6 +541,42 @@
  ],
  "shared": {
   "single": "One deep doorway in the ward walls of the prison and its copy in the online version of the same building."
+ },
+ "needs": {
+  "larger photo of the part": [
+   "casing-legs"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "assembly plan",
+    "title": "Pine and Prospect, 1930s cased opening built step by step",
+    "source": "https://www.pineandprospecthome.com/1930s-cased-opening-tutorial/",
+    "page": "page 1",
+    "shows": "boards, backband, joints"
+   }
+  ],
+  "parts": [
+   {
+    "part": "casing-legs",
+    "real_name": "side casing with backband",
+    "number": "none: named in the building steps"
+   },
+   {
+    "part": "casing-heads",
+    "real_name": "head casing with backband",
+    "number": "none: named in the building steps"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
  },
  "photo_sources": {
   "g4-casingsection": {

@@ -134,6 +134,16 @@
     "quilted wave pattern pressed into the cloth",
     "twelve tufts with flat buttons 16 across",
     "loose threads at two corners"
+   ],
+   "shared_part": [
+    "mattress"
+   ],
+   "made_from": [
+    {
+     "model": "8-cell-block/cell-bunk-bed",
+     "part": "mattresses",
+     "change": "open cover, burnt edge, springs bared"
+    }
    ]
   },
   {
@@ -269,6 +279,9 @@
     "cord edge",
     "eyelets",
     "torn handle"
+   ],
+   "shared_part": [
+    "mattress"
    ]
   }
  ],
@@ -511,19 +524,23 @@
  "lods": [
   {
    "triangles": 9800,
-   "keeps": "78 springs with 12-segment top ring and waist turn, 3-sided wire, foam edge, curled cloth, lacing"
+   "keeps": "78 springs with 12-segment top ring and waist turn, 3-sided wire, foam edge, curled cloth, lacing",
+   "level": "LOD0"
   },
   {
    "triangles": 3400,
-   "keeps": "Springs as top ring only with 8 segments, lacing in the picture, cloth curl kept"
+   "keeps": "Springs as top ring only with 8 segments, lacing in the picture, cloth curl kept",
+   "level": "LOD1"
   },
   {
    "triangles": 900,
-   "keeps": "Springs as alpha picture sheets at two heights, char relief, cloth outline"
+   "keeps": "Springs as alpha picture sheets at two heights, char relief, cloth outline",
+   "level": "LOD2"
   },
   {
    "triangles": 180,
-   "keeps": "Outline with wave, hole as 25 deep hollow with baked picture"
+   "keeps": "Outline with wave, hole as 25 deep hollow with baked picture",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -549,7 +566,11 @@
  ],
  "reuse": [
   "ticking pattern shared with the mattresses of cell-bunk-bed",
-  "char crust shared with burning-barrel"
+  "char crust shared with burning-barrel",
+  "Shared part mattress (Mattress, sheet, pillow): ticking",
+  "Can be made from cell-bunk-bed mattresses: ticking (open cover, burnt edge, springs bared)",
+  "Can become office-chair tension-spring: coils",
+  "Shared part mattress (Mattress, sheet, pillow): border"
  ],
  "decisions": [
   {
@@ -577,6 +598,111 @@
    "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
   ],
   "keep": "outline, proportions and colors of the original"
+ },
+ "needs": {
+  "photo of the part alone": [
+   "ticking",
+   "burnt-edge",
+   "foam",
+   "coils",
+   "lacing",
+   "border-rod",
+   "char-crust",
+   "border"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "hole",
+   "original": "Flat cut with a picture",
+   "real": "Burnt cloth, melted foam, bare springs",
+   "photos": [
+    "g8-mattress-burnt-top"
+   ],
+   "build": "Curled cloth edge, foam skin, rust springs"
+  },
+  {
+   "feature": "springs",
+   "original": "Dark printed rings",
+   "real": "Wire spirals laced together",
+   "photos": [
+    "g8-mattress-burnt-end"
+   ],
+   "build": "Wire coils in the first level"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison riot cells",
+   "alleys"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US1791237",
+    "source": "https://patents.google.com/patent/US1791237/en",
+    "page": "page 1",
+    "shows": "spring unit, outer frame, clips, tufting disk and loop"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US2265426",
+    "source": "https://patents.google.com/patent/US2265426/en",
+    "page": "page 1",
+    "shows": "coils tied by wires at the ends"
+   }
+  ],
+  "parts": [
+   {
+    "part": "coils",
+    "real_name": "coiled spring",
+    "number": "ref 6"
+   },
+   {
+    "part": "border-rod",
+    "real_name": "outer frame",
+    "number": "ref 13"
+   },
+   {
+    "part": "lacing",
+    "real_name": "helical wire and clip",
+    "number": "ref 8 and 12"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "mattress",
+    "name": "Mattress, sheet, pillow",
+    "parts": [
+     "ticking",
+     "border"
+    ],
+    "how": "mattress and ticking",
+    "also_in": [
+     "cell-bunk-bed",
+     "gurney"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "ticking",
+    "made_from": "cell-bunk-bed mattresses",
+    "change": "open cover, burnt edge, springs bared"
+   }
+  ]
  },
  "photo_sources": {
   "g8-mattress-burnt-whole": {

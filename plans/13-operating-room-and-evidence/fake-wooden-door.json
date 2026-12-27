@@ -181,6 +181,13 @@
     "veneer torn at the lower edge under the plate",
     "small dents 2 to 6 mm at knee height",
     "back face flat, raw brown"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/isolation-door",
+     "part": "boardsx11",
+     "change": "horizontal boards, straight edges"
+    }
    ]
   },
   {
@@ -269,7 +276,10 @@
     "introduced": "by 1978",
     "source": "https://trademarks.justia.com/731/92/aw-super-diamond-73192526.html (trademark for raised diamond floor plate, filed 1978-11-08)",
     "note": "Steel sheet with raised diamond bars was a trademarked product by 1978."
-   }
+   },
+   "shared_part": [
+    "kick-plate"
+   ]
   },
   {
    "id": "grip",
@@ -294,6 +304,16 @@
     "lower foot 46 x 60 mm",
     "middle polished by hands",
     "casting line on both sides"
+   ],
+   "shared_part": [
+    "grip-handle-set"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/isolation-door",
+     "part": "grip-handlex2",
+     "change": "same casting, other finish"
+    }
    ]
   },
   {
@@ -316,6 +336,9 @@
     "slot 11 x 24 mm",
     "rim worn bright",
     "2 mm side play"
+   ],
+   "shared_part": [
+    "grip-handle-set"
    ]
   },
   {
@@ -337,6 +360,9 @@
    "details": [
     "key slot 8 x 2 mm, upright, tilted 6 degrees",
     "scratches around the slot"
+   ],
+   "shared_part": [
+    "grip-handle-set"
    ]
   },
   {
@@ -423,9 +449,9 @@
    "drive": "cross",
    "finish": "zinc, dull, rust ring",
    "size_mm": [
-    8,
-    8,
-    1.8
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 22,
    "where": "8 along each long edge, 3 on each short side, 12 mm from the edge",
@@ -433,6 +459,15 @@
     "g13-hnd-kick-corner",
     "g13-hnd-kick-old",
     "g13-hnd-kick-new"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    8,
+    8,
+    1.8
    ]
   },
   {
@@ -442,9 +477,9 @@
    "drive": "slot",
    "finish": "dark brown, worn slots",
    "size_mm": [
-    8,
-    8,
-    1.4
+    7.5,
+    7.5,
+    2.2
    ],
    "count": 5,
    "where": "three in the upper foot, two in the lower foot",
@@ -452,6 +487,15 @@
     "g13-hnd-front",
     "g13-hnd-set",
     "g13-door-thumb"
+   ],
+   "standard": "flat-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_965",
+   "says": "M 4: 0.7 | 2.2 | 7.5 | 2 | 4.4 | 4",
+   "measured": [
+    8,
+    8,
+    1.4
    ]
   },
   {
@@ -461,14 +505,23 @@
    "drive": "slot",
    "finish": "dark brown",
    "size_mm": [
-    7,
-    7,
-    1.2
+    6.5,
+    6.5,
+    1.93
    ],
    "count": 2,
    "where": "upper and lower edge of the lock plate",
    "photos": [
     "g13-hnd-front"
+   ],
+   "standard": "flat-m3.5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_965",
+   "says": "M 3.5: 0.6 | 1.93 | 6.5 | 2 | 3.9 | 3.7",
+   "measured": [
+    7,
+    7,
+    1.2
    ]
   },
   {
@@ -487,7 +540,8 @@
    "photos": [
     "g4-trimnails",
     "g13-door-jamb"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -523,7 +577,8 @@
    "file": "Library/brands/logos/lockmaster.png",
    "texture": "storesafe_me",
    "sharp_up_to_cm": 1.2,
-   "artwork": "the cut logo at 12 x 3.2 mm, turned into relief; plain text on the lower levels"
+   "artwork": "the cut logo at 12 x 3.2 mm, turned into relief; plain text on the lower levels",
+   "only_here": false
   },
   {
    "id": "board-blank",
@@ -534,7 +589,8 @@
     195
    ],
    "place": "second door",
-   "sits": "two old tape rests and faint drip lines"
+   "sits": "two old tape rests and faint drip lines",
+   "only_here": false
   }
  ],
  "materials": [
@@ -839,7 +895,13 @@
  ],
  "reuse": [
   "kick plate screws and tread pattern for other prison doors",
-  "the thumb latch set of 4-building doors uses the same photo group"
+  "the thumb latch set of 4-building doors uses the same photo group",
+  "Can be made from isolation-door boardsx11: leaf (horizontal boards, straight edges)",
+  "Shared part kick-plate (Kick plate): kick-plate",
+  "Shared part grip-handle-set (Grip handle with thumb piece): grip",
+  "Can be made from isolation-door grip-handlex2: grip (same casting, other finish)",
+  "Shared part grip-handle-set (Grip handle with thumb piece): thumb-piece",
+  "Shared part grip-handle-set (Grip handle with thumb piece): lock-plate"
  ],
  "decisions": [
   {
@@ -887,6 +949,125 @@
  "open": [],
  "cushions": [],
  "glow": [],
+ "needs": {
+  "photo of the part alone": [
+   "stop",
+   "nail",
+   "board",
+   "string"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "leaf",
+   "original": "Flat picture on the wall",
+   "real": "Door leaf with gap, stop and trim",
+   "photos": [
+    "g13-door-jamb"
+   ],
+   "build": "Leaf with 3 gap, stop, mitred trim"
+  },
+  {
+   "feature": "grip",
+   "original": "Half-round lump",
+   "real": "Cast bow handle with thumb lever",
+   "photos": [
+    "g13-hnd-side"
+   ],
+   "build": "Handle with waist, lever and plate screws"
+  },
+  {
+   "feature": "kick plate",
+   "original": "Printed pattern",
+   "real": "Raised lozenge sheet with screws",
+   "photos": [
+    "g13-door-diamond"
+   ],
+   "build": "Lozenges in relief, plate 1.5 thick with screws"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison inner walls",
+   "any building"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US5060991",
+    "source": "https://patents.google.com/patent/US5060991/en",
+    "page": "page 1",
+    "shows": "thumb latch, escutcheon, cylinder and latch bolt"
+   }
+  ],
+  "parts": [
+   {
+    "part": "thumb-piece",
+    "real_name": "thumbpiece",
+    "number": "ref 12"
+   },
+   {
+    "part": "lock-plate",
+    "real_name": "escutcheon with base plate",
+    "number": "ref 14 and 44"
+   },
+   {
+    "part": "leaf",
+    "real_name": "door",
+    "number": "ref 20"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "grip-handle-set",
+    "name": "Grip handle with thumb piece",
+    "parts": [
+     "grip",
+     "thumb-piece",
+     "lock-plate"
+    ],
+    "how": "one build",
+    "also_in": [
+     "isolation-door"
+    ]
+   },
+   {
+    "kit": "kick-plate",
+    "name": "Kick plate",
+    "parts": [
+     "kick-plate"
+    ],
+    "how": "one build",
+    "also_in": [
+     "isolation-door"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "grip",
+    "made_from": "isolation-door grip-handle",
+    "change": "same casting, other finish"
+   },
+   {
+    "part": "leaf",
+    "made_from": "isolation-door boards",
+    "change": "horizontal boards, straight edges"
+   }
+  ]
+ },
  "photo_sources": {
   "g13-hnd-kick-old": {
    "object": "hnd",

@@ -145,6 +145,9 @@
    "details": [
     "miter line .3 open in one corner",
     "grain runs along each side"
+   ],
+   "shared_part": [
+    "framed-picture"
    ]
   },
   {
@@ -162,6 +165,9 @@
    "material": "Picture glass",
    "details": [
     "own surface above the print"
+   ],
+   "shared_part": [
+    "framed-picture"
    ]
   },
   {
@@ -198,6 +204,9 @@
    "material": "Kraft backing",
    "details": [
     "points 8 x 5 in the closest version only"
+   ],
+   "shared_part": [
+    "framed-picture"
    ]
   },
   {
@@ -216,6 +225,9 @@
    "material": "Kraft backing",
    "details": [
     "half of the copies without paper so that the board shows"
+   ],
+   "shared_part": [
+    "framed-picture"
    ]
   },
   {
@@ -234,6 +246,9 @@
    "material": "Zinc hangers",
    "details": [
     "wire 1.5 thick with wound ends"
+   ],
+   "shared_part": [
+    "framed-picture"
    ]
   },
   {
@@ -251,6 +266,9 @@
    "material": "Kraft backing",
    "details": [
     "one missing on two copies"
+   ],
+   "shared_part": [
+    "framed-picture"
    ]
   }
  ],
@@ -262,14 +280,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    6,
-    6,
-    2
+    6.35,
+    6.35,
+    2.46
    ],
    "count": 2,
    "where": "one in each D ring plate",
    "photos": [
     "g9-frame-hangers"
+   ],
+   "standard": "round-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 6: A 0.26/0.24, H 0.103/0.091 in",
+   "measured": [
+    6,
+    6,
+    2
    ]
   }
  ],
@@ -287,7 +314,8 @@
     480
    ],
    "place": "print of the certificate",
-   "sits": "black script on cream paper, gold seal AMLI"
+   "sits": "black script on cream paper, gold seal AMLI",
+   "only_here": false
   },
   {
    "id": "cert2",
@@ -298,7 +326,8 @@
     480
    ],
    "place": "print of the award",
-   "sits": "black script on tan paper, red seal and signature"
+   "sits": "black script on tan paper, red seal and signature",
+   "only_here": false
   }
  ],
  "materials": [
@@ -526,19 +555,23 @@
  "lods": [
   {
    "triangles": 760,
-   "keeps": "inner step, points, D rings, wire"
+   "keeps": "inner step, points, D rings, wire",
+   "level": "LOD0"
   },
   {
    "triangles": 260,
-   "keeps": "no back hardware"
+   "keeps": "no back hardware",
+   "level": "LOD1"
   },
   {
    "triangles": 76,
-   "keeps": "frame with straight step"
+   "keeps": "frame with straight step",
+   "level": "LOD2"
   },
   {
    "triangles": 20,
-   "keeps": "box with picture"
+   "keeps": "box with picture",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -560,7 +593,15 @@
  ],
  "reuse": [
   "frame profile, glass, back and hangers: 3-ward-fittings/landscape",
-  "picture of frame 96: 3-ward-fittings/landscape"
+  "picture of frame 96: 3-ward-fittings/landscape",
+  "Shared part framed-picture (Framed picture): frame",
+  "Can become big-whiteboard frame: frame",
+  "Can become glass-door-cabinet glass-frame: frame",
+  "Shared part framed-picture (Framed picture): glass",
+  "Shared part framed-picture (Framed picture): board",
+  "Shared part framed-picture (Framed picture): dust-paper",
+  "Shared part framed-picture (Framed picture): hangers",
+  "Shared part framed-picture (Framed picture): bumpers"
  ],
  "decisions": [
   {
@@ -580,6 +621,77 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "frame",
+   "glass",
+   "prints",
+   "board",
+   "dust-paper",
+   "bumpers"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "frame",
+   "original": "Flat brown border",
+   "real": "Mitred moulding with glass in a rebate",
+   "photos": [
+    "g9-frame-wood"
+   ],
+   "build": "Mitre lines, inner step, glass and board"
+  },
+  {
+   "feature": "back",
+   "original": "Nothing on the original mesh",
+   "real": "Paper, wire and D rings",
+   "photos": [
+    "g9-frame-back"
+   ],
+   "build": "Dust paper, wire, rings and bumpers"
+  }
+ ],
+ "shared": {
+  "places": [
+   "offices",
+   "visitor rooms",
+   "warden house"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "moulding section, D-ring and wire size from a frame maker's sheet",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "framed-picture",
+    "name": "Framed picture",
+    "parts": [
+     "frame",
+     "glass",
+     "board",
+     "dust-paper",
+     "hangers",
+     "bumpers"
+    ],
+    "how": "same thing, other prints",
+    "also_in": [
+     "landscape"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g9-frame-wood": {
    "object": "picture frames",

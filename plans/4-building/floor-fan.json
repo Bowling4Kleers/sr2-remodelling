@@ -22,6 +22,9 @@
     "casting pits",
     "paint chips along the rim",
     "six ribs below"
+   ],
+   "shared_part": [
+    "pedestal-fan"
    ]
   },
   {
@@ -61,6 +64,9 @@
     "ring scratches 60 long above the collar",
     "drip in the enamel",
     "bare steel band below the yoke"
+   ],
+   "shared_part": [
+    "pedestal-fan"
    ]
   },
   {
@@ -81,6 +87,9 @@
     "hex bolt with star washer",
     "arc slot wear to bare steel",
     "paint cracks at the bend"
+   ],
+   "shared_part": [
+    "pedestal-fan"
    ]
   },
   {
@@ -103,6 +112,9 @@
     "seam band 6 wide round the drum",
     "label plate low on the left",
     "oil hole cap 6 across"
+   ],
+   "shared_part": [
+    "pedestal-fan"
    ]
   },
   {
@@ -142,6 +154,9 @@
     "spot weld flats at each crossing",
     "two rings bent 4",
     "dust threads on lower rings"
+   ],
+   "shared_part": [
+    "pedestal-fan"
    ]
   },
   {
@@ -163,6 +178,9 @@
     "one clip missing its rubber, wire tied instead",
     "dent on the upper right",
     "disc fixed by two rivets"
+   ],
+   "shared_part": [
+    "pedestal-fan"
    ]
   },
   {
@@ -183,6 +201,9 @@
     "dust line 8 wide on leading edges",
     "scraped arc on one tip",
     "dull fingerprints"
+   ],
+   "shared_part": [
+    "pedestal-fan"
    ]
   },
   {
@@ -203,6 +224,9 @@
     "cable tie 3.5 wide with cut tail",
     "grey floor dust on the lower side",
     "slight twist"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   },
   {
@@ -224,6 +248,9 @@
     "grip ribs",
     "bend relief with five rings",
     "blades with fine scratches"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   }
  ],
@@ -244,7 +271,11 @@
    "photos": [
     "g4-motor45",
     "g4-fange1934side"
-   ]
+   ],
+   "standard": "hex-nut-1-4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.2_table_4",
+   "says": "1/4: 20 | 28 | 0.488 | 0.505 | 0.428 | 0.438 | 0.212 | 0.226 | 0.150 | 0.163"
   },
   {
    "id": "tilt-bolt",
@@ -261,6 +292,15 @@
    "where": "yoke, right side",
    "photos": [
     "g4-fange1934side"
+   ],
+   "standard": "hex-bolt-5-16",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "5/16: 18 | 24 | - | 0.219 | 0.298 | 0.875 | 1.125 | 0.552 | 0.5",
+   "measured": [
+    12.7,
+    12.7,
+    34
    ]
   },
   {
@@ -270,14 +310,23 @@
    "drive": "none",
    "finish": "aluminum",
    "size_mm": [
-    8,
-    8,
-    2
+    8.8,
+    8.8,
+    3.0
    ],
    "count": 12,
    "where": "three on every blade root",
    "photos": [
     "g4-oldshopfan"
+   ],
+   "standard": "round-rivet-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "5: 8.8 | 4.82 | 3 | 2.5",
+   "measured": [
+    8,
+    8,
+    2
    ]
   },
   {
@@ -287,14 +336,23 @@
    "drive": "slot",
    "finish": "steel",
    "size_mm": [
-    6.5,
-    6.5,
+    6.35,
+    6.35,
     10
    ],
    "count": 4,
    "where": "back plate at radius 42",
    "photos": [
     "g4-fange1934motor"
+   ],
+   "standard": "round-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 6: A 0.26/0.24, H 0.103/0.091 in",
+   "measured": [
+    6.5,
+    6.5,
+    10
    ]
   }
  ],
@@ -714,7 +772,20 @@
  "reuse": [
   "outlet slots of the outlet plan",
   "plug and cord proportions of the lead set in Midshift/Models/Office/Leads/R1",
-  "bead chain is not used here"
+  "bead chain is not used here",
+  "Shared part pedestal-fan (Industrial pedestal fan): base",
+  "Can become patio-table-with-umbrella base: base",
+  "Shared part pedestal-fan (Industrial pedestal fan): post",
+  "Shared part pedestal-fan (Industrial pedestal fan): yoke",
+  "Shared part pedestal-fan (Industrial pedestal fan): motor",
+  "Can become exhaust-fan motor-shells: motor",
+  "Shared part pedestal-fan (Industrial pedestal fan): rear-guard",
+  "Can become floor-fan-with-cord rear-guard: rear-guard",
+  "Shared part pedestal-fan (Industrial pedestal fan): front-guard",
+  "Shared part pedestal-fan (Industrial pedestal fan): blades",
+  "Can become exhaust-fan bladesx3: blades",
+  "Shared part power-cord (Power cord and plug): cord",
+  "Shared part power-cord (Power cord and plug): plug"
  ],
  "open": [],
  "original": {
@@ -798,20 +869,24 @@
  },
  "lods": [
   {
-   "triangles": 17000,
-   "keeps": "real rings, clips, grid holes, cord ties"
+   "triangles": 12000,
+   "keeps": "real rings, clips, grid holes, cord ties",
+   "level": "LOD0"
   },
   {
-   "triangles": 6000,
-   "keeps": "rings with 4 sides, grid in the normal map"
+   "triangles": 5000,
+   "keeps": "rings with 4 sides, grid in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 1700,
-   "keeps": "guard as alpha cones, plain motor"
+   "keeps": "guard as alpha cones, plain motor",
+   "level": "LOD2"
   },
   {
    "triangles": 400,
-   "keeps": "original build with alpha guard"
+   "keeps": "original build with alpha guard",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -900,6 +975,81 @@
    "police station and tattoo shop"
   ]
  },
+ "needs": {
+  "larger photo of the part": [
+   "base"
+  ],
+  "photo of the part alone": [
+   "post",
+   "yoke",
+   "motor",
+   "speed-switch",
+   "rear-guard",
+   "front-guard",
+   "cord",
+   "plug"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "GE pedestal fan patent and a dealer's sizes; none found free so far",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "pedestal-fan",
+    "name": "Industrial pedestal fan",
+    "parts": [
+     "base",
+     "post",
+     "yoke",
+     "motor",
+     "rear-guard",
+     "front-guard",
+     "blades"
+    ],
+    "how": "one build; the second model adds edging and another switch",
+    "also_in": [
+     "floor-fan-with-cord"
+    ]
+   },
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "cord",
+     "plug"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "dvd-player",
+     "coffee-maker",
+     "floor-fan-with-cord",
+     "fridge",
+     "microwave",
+     "water-cooler",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "bench-scale",
+     "hotplate",
+     "x-ray-illuminator",
+     "power-strip"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g4-oldshopfan": {
    "object": "floor fan",
@@ -924,6 +1074,26 @@
   "g4-guarddust": {
    "object": "floor fan",
    "source": "https://www.vecteezy.com/free-photos/fan-blade",
+   "license": "unstated, reference use only"
+  },
+  "g4-fange1934": {
+   "object": "floor-fan",
+   "source": "https://laurelleaffarm.com/products/floor-fan.htm",
+   "license": "unstated, reference use only"
+  },
+  "g4-fange1934motor": {
+   "object": "floor-fan",
+   "source": "https://laurelleaffarm.com/products/floor-fan.htm",
+   "license": "unstated, reference use only"
+  },
+  "g4-fange1934side": {
+   "object": "floor-fan",
+   "source": "https://laurelleaffarm.com/products/floor-fan.htm",
+   "license": "unstated, reference use only"
+  },
+  "g4-fange1934base": {
+   "object": "floor-fan",
+   "source": "https://laurelleaffarm.com/products/floor-fan.htm",
    "license": "unstated, reference use only"
   }
  }

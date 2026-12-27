@@ -182,6 +182,13 @@
     "sunk key pockets 1.2 deep",
     "small raised ULTOR badge field",
     "screw recesses 9 across"
+   ],
+   "made_from": [
+    {
+     "model": "9-security-and-visitors/door-keypad",
+     "part": "cover",
+     "change": "cast metal plate, other key layout, turned sideways"
+    }
    ]
   },
   {
@@ -201,6 +208,9 @@
    "details": [
     "raised dots of Braille beside each digit, .4 high",
     "keys 1, 2, 5, 8 polished"
+   ],
+   "shared_part": [
+    "metal-keypad"
    ]
   },
   {
@@ -259,7 +269,10 @@
    "photos": [
     "g9-iei-em",
     "g9-iei-e"
-   ]
+   ],
+   "standard": "round-6",
+   "known": "photo",
+   "check": "Published head for no. 6 is 6.35 mm across; this plan says 8.5. Look at the photo: a washer or wider head belongs to it, or the published size is right."
   }
  ],
  "moving": [],
@@ -287,7 +300,8 @@
     9
    ],
    "place": "one per key, on their side with the whole keypad",
-   "sits": "stamped .3 deep, filled black"
+   "sits": "stamped .3 deep, filled black",
+   "only_here": false
   },
   {
    "id": "brand",
@@ -298,7 +312,8 @@
     4
    ],
    "place": "small field beside the 0 key end of the cover",
-   "sits": "raised .3, same color"
+   "sits": "raised .3, same color",
+   "only_here": false
   }
  ],
  "materials": [
@@ -455,19 +470,23 @@
  "lods": [
   {
    "triangles": 2600,
-   "keeps": "beveled keys, dots, screw slots, lamp recesses"
+   "keeps": "beveled keys, dots, screw slots, lamp recesses",
+   "level": "LOD0"
   },
   {
    "triangles": 900,
-   "keeps": "keys as boxes, dots in the normal map"
+   "keeps": "keys as boxes, dots in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 240,
-   "keeps": "keys flat in the picture, bowed cover kept"
+   "keeps": "keys flat in the picture, bowed cover kept",
+   "level": "LOD2"
   },
   {
    "triangles": 60,
-   "keeps": "plate and box"
+   "keeps": "plate and box",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -487,7 +506,10 @@
   "On its wall with the door"
  ],
  "reuse": [
-  "metal key shape and letters are shared with inmate-pay-phone"
+  "metal key shape and letters are shared with inmate-pay-phone",
+  "Can be made from door-keypad cover: cover (cast metal plate, other key layout, turned sideways)",
+  "Shared part metal-keypad (Keypads): keys",
+  "Can become dispatch-console alarm-keys: keys"
  ],
  "decisions": [
   {
@@ -502,6 +524,95 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "plate",
+   "lamp-green",
+   "lamp-red"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "keys",
+   "original": "Small bright squares",
+   "real": "Cast metal keys with letters",
+   "photos": [
+    "g9-iei-em"
+   ],
+   "build": "Twelve keys in slots, digits stamped"
+  },
+  {
+   "feature": "lamps",
+   "original": "Green and red dots",
+   "real": "Two round lens caps, green above red",
+   "photos": [
+    "g9-iei-e"
+   ],
+   "build": "Two clear lenses with a lamp behind"
+  },
+  {
+   "feature": "direction",
+   "original": "Lying on its long side",
+   "real": "The real unit hangs upright",
+   "photos": [
+    "g9-iei-se"
+   ],
+   "build": "Hung turned by 90 degrees as in the game, digits lie on their side"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison doors",
+   "offices"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "service manual",
+    "title": "IEI Door-Gard 2000 installation manual",
+    "source": "https://absupply.net/pdf/IEI/IEI_2000E-InstallationManual.pdf",
+    "page": "page 1",
+    "shows": "keypad face, lamps, mounting; the link opens in a browser only"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "save the manual by hand",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "metal-keypad",
+    "name": "Keypads",
+    "parts": [
+     "keys"
+    ],
+    "how": "keys differ, one layout",
+    "also_in": [
+     "door-keypad",
+     "inmate-pay-phone",
+     "dispatch-console",
+     "snack-machine",
+     "microwave"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "cover",
+    "made_from": "door-keypad cover",
+    "change": "cast metal plate, other key layout, turned sideways"
+   }
+  ]
+ },
  "photo_sources": {
   "g9-iei-em": {
    "object": "alarm keypad",

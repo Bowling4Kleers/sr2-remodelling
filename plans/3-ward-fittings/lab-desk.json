@@ -191,7 +191,7 @@
   },
   {
    "id": "apron",
-   "shape": "Folded steel frame below the slab, 35 mm visible under the drop edge and set back 24 mm, dark taupe enamel, lower edge turned in 25 mm.",
+   "shape": "Folded steel frame below the slab, 35 mm visible under the drop edge and set back 40 mm, cream enamel, lower edge turned in 25 mm.",
    "size_mm": [
     5994,
     1494,
@@ -264,11 +264,14 @@
    "details": [
     "Dust line on the lower return",
     "Black closing sheet 60 mm behind the front"
+   ],
+   "shared_part": [
+    "steel-drawer-front"
    ]
   },
   {
    "id": "drawer-fronts",
-   "shape": "Eight hollow fronts 513 x 136 x 20 mm in dark taupe enamel, folded edges with 2 mm radius, 3 mm dark gap all round and 0.4 mm bow outward.",
+   "shape": "Eight hollow fronts 513 x 136 x 20 mm in the cream enamel of the case, folded edges with 2 mm radius, 3 mm dark gap all round and 0.4 mm bow outward.",
    "size_mm": [
     513,
     20,
@@ -284,6 +287,16 @@
     "One stands 7 mm open",
     "Two hang 1.5 mm low on one side",
     "Paint worn around each pull"
+   ],
+   "shared_part": [
+    "steel-drawer-front"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/base-cabinet",
+     "part": "drawer",
+     "change": "new width, same folded edge"
+    }
    ]
   },
   {
@@ -303,6 +316,9 @@
    "details": [
     "Runner end with black plastic wheel",
     "Box edge folded over 8 mm"
+   ],
+   "shared_part": [
+    "steel-drawer-front"
    ]
   },
   {
@@ -322,6 +338,9 @@
    "details": [
     "Two turned by 2 degrees",
     "Dirt ring at the legs"
+   ],
+   "shared_part": [
+    "wire-pull"
    ]
   },
   {
@@ -345,7 +364,7 @@
   },
   {
    "id": "middle-block",
-   "shape": "Dark steel block 4214 x 502 x 750 mm of three steel sheets each side, joints 3 mm wide at 1405 and 2810 mm with screws beside them, black base strip 80 mm high set back 12 mm.",
+   "shape": "Cream block 4214 x 502 x 750 mm of three steel sheets each side, joints 3 mm wide at 1405 and 2810 mm with screws beside them, black base strip 80 mm high set back 12 mm.",
    "size_mm": [
     4214,
     502,
@@ -377,6 +396,9 @@
    "material": "Black steel",
    "details": [
     "One stands on a folded card"
+   ],
+   "shared_part": [
+    "leveling-glide"
    ]
   },
   {
@@ -416,6 +438,16 @@
     "open slot below each louvre",
     "dust on the upper lips",
     "one louvre pressed flat"
+   ],
+   "shared_part": [
+    "louver-grille"
+   ],
+   "made_from": [
+    {
+     "model": "12-staff-and-kitchen/tall-locker",
+     "part": "louvers",
+     "change": "same pressing, other count"
+    }
    ]
   }
  ],
@@ -427,14 +459,23 @@
    "drive": "Phillips",
    "finish": "zinc, painted over on half",
    "size_mm": [
-    8,
-    2.6,
+    7.98,
+    7.98,
     16
    ],
    "count": 36,
    "where": "middle block sheets every 230 mm near the edges",
    "photos": [
     "g3-kew-2002-open"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    8,
+    2.6,
+    16
    ]
   },
   {
@@ -444,14 +485,23 @@
    "drive": "slotted",
    "finish": "zinc",
    "size_mm": [
-    9,
-    2.4,
+    9.5,
+    9.5,
     12
    ],
    "count": 16,
    "where": "behind the fronts, visible only in the open drawer",
    "photos": [
     "pc-screws"
+   ],
+   "standard": "truss-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "TRUSS 8: A 0.384/0.364, H 0.102/0.088 in",
+   "measured": [
+    9,
+    2.4,
+    12
    ]
   },
   {
@@ -469,7 +519,8 @@
    "where": "both ends of each card holder",
    "photos": [
     "g3-lab-run"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "leveler-bolt",
@@ -478,14 +529,23 @@
    "drive": "hexagon",
    "finish": "black",
    "size_mm": [
-    17,
-    6,
+    17.0,
+    17.0,
     45
    ],
    "count": 22,
    "where": "corner gussets",
    "photos": [
     "g3-leveler"
+   ],
+   "standard": "hex-bolt-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 10: 1.5 | 17 | 6.56 | 6.22 | 6.69 | 6.11",
+   "measured": [
+    17,
+    6,
+    45
    ]
   }
  ],
@@ -542,6 +602,18 @@
    "sits": "etched plate, black letters",
    "text": "ULTOR LABORATORY FURNITURE",
    "only_here": false
+  },
+  {
+   "id": "property",
+   "source": "number chosen to follow the other ward tags",
+   "size_mm": [
+    50,
+    20
+   ],
+   "place": "left end face, upper corner",
+   "sits": "aluminum foil sticker, flat",
+   "text": "PROPERTY OF STILWATER PENITENTIARY  004181",
+   "only_here": false
   }
  ],
  "materials": [
@@ -555,9 +627,9 @@
    ],
    "finish": "smooth",
    "rgb": [
-    96,
-    91,
-    89
+    92,
+    92,
+    91
    ],
    "roughness": [
     0.35,
@@ -567,7 +639,7 @@
     {
      "what": "burn ring near the middle",
      "where": "middle",
-     "how": "dark brown heart 64 53 46, rust-brown rim 122 74 48"
+     "how": "faded copper green 96 112 88, darker cores and sharp drip edges"
     },
     {
      "what": "glass rings",
@@ -601,9 +673,9 @@
    ],
    "finish": "textured",
    "rgb": [
-    80,
-    75,
-    73
+    204,
+    197,
+    178
    ],
    "roughness": [
     0.35,
@@ -642,9 +714,9 @@
    ],
    "finish": "textured",
    "rgb": [
-    190,
-    193,
-    188
+    208,
+    202,
+    184
    ],
    "roughness": [
     0.3,
@@ -682,9 +754,9 @@
    ],
    "finish": "textured",
    "rgb": [
-    72,
-    76,
-    74
+    190,
+    184,
+    167
    ],
    "roughness": [
     0.45,
@@ -795,9 +867,9 @@
    "middle-block",
    "end-blocks"
   ],
-  "vents and grilles": [
-   "louvres"
-  ],
+  "vents and grilles": {
+   "absent": "closed cabinet, no vents"
+  },
   "hinges and latches": {
    "absent": "drawers only, no hinges"
   },
@@ -826,20 +898,24 @@
  },
  "lods": [
   {
-   "triangles": 15000,
-   "keeps": "rounded slab with joints, eight fronts with gaps, pulls, holders, locks, louvres, panels, base, open drawer"
+   "triangles": 8000,
+   "keeps": "rounded slab with joints, eight fronts with gaps, pulls, holders, locks, louvres, panels, base, open drawer",
+   "level": "LOD0"
   },
   {
-   "triangles": 5000,
-   "keeps": "pulls 6-sided, screws in the normal map"
+   "triangles": 4000,
+   "keeps": "pulls 6-sided, screws in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 1400,
-   "keeps": "fronts as raised boxes, pulls as bars"
+   "keeps": "fronts as raised boxes, pulls as bars",
+   "level": "LOD2"
   },
   {
    "triangles": 240,
-   "keeps": "slab, two blocks, middle block, fronts as color"
+   "keeps": "slab, two blocks, middle block, fronts as color",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -850,7 +926,7 @@
   "Give the middle block its sheets, joints and set-back rail; keep it dark.",
   "Unwrap: tiling resin with one full mask, each drawer front on its own area.",
   "Paint the burn ring with its rusty rim near the middle, pale chips along the edge, then rings, scratches, worn pulls and kick marks.",
-  "Add cards, tapes, and the maker plate, flat on the surface.",
+  "Add cards, tapes, maker plate and property sticker flat on the surface.",
   "Put hotplate, glassware and scale on it, match rings to their feet, then bake simpler versions."
  ],
  "proof": [
@@ -865,33 +941,41 @@
  ],
  "reuse": [
   "Pull and white enamel come from wall-cabinet",
-  "Leveling feet and gussets come from base-cabinet"
+  "Leveling feet and gussets come from base-cabinet",
+  "Shared part steel-drawer-front (Pressed steel casework drawer): drawer-frames",
+  "Shared part steel-drawer-front (Pressed steel casework drawer): drawer-fronts",
+  "Can be made from base-cabinet drawer: drawer-fronts (new width, same folded edge)",
+  "Shared part steel-drawer-front (Pressed steel casework drawer): drawer-boxes",
+  "Shared part wire-pull (Wire pull 4 in centers): pulls",
+  "Shared part leveling-glide (Leveling glide): levelers",
+  "Shared part louver-grille (Pressed louvers and return grille): louvres",
+  "Can be made from tall-locker louvers: louvres (same pressing, other count)"
  ],
  "decisions": [
   {
    "question": "One 125 mm thick slab?",
    "chosen": "25 mm resin slab with a 90 mm deep drop edge over a steel apron",
-   "why": "The user preferred the first version on 2026-12-22 for its DETAIL, not for its color. The thick rounded edge is one of those details, and resin tops are made with such a drop edge."
+   "why": "The user compared both versions on 2026-12-22 and called the first one ten times better in model and texture. Its thick rounded edge is part of that look, and resin tops are made with such a drop edge."
   },
   {
    "question": "Drawer and middle block color?",
-   "chosen": "The game's own colors: white cases, dark taupe drawers, dark middle, black base strip",
-   "why": "The user preferred the first version on 2026-12-22 for its DETAIL, not for its color. The original colors say what this island is, so they stay."
+   "chosen": "Cream enamel on drawers, cases and middle block, black base strip",
+   "why": "The user compared both versions on 2026-12-22 and called the first one ten times better in model and texture. The dark fronts and middle block made the rebuilt island gloomy; the wishes of the user stand above the original colors."
   },
   {
    "question": "What is the green stain?",
    "chosen": "One burn ring with a rusty rim, taken from the first remake",
-   "why": "The green blur of the original cannot be read; a burn from a hotplate is what stands on this island."
+   "why": "The user compared both versions on 2026-12-22 and called the first one ten times better in model and texture. The green blur of the original cannot be read; a burn from a hotplate is what stands on this island."
   },
   {
    "question": "Keep vents and barcode of the present model?",
    "chosen": "Louvres stay on both end faces, the barcode goes",
-   "why": "The user preferred the first version on 2026-12-22 for its DETAIL, not for its color. Louvres are normal in steel cases for chemicals; a barcode or property number has no source and would tie a shared prop to one place."
+   "why": "The user compared both versions on 2026-12-22 and called the first one ten times better in model and texture. Pressed louvres are normal in ventilated steel cases for chemicals; a barcode has no source."
   },
   {
    "question": "Toe space under the blocks?",
    "chosen": "Black base strip set back 12 mm",
-   "why": "Real bench cases stand on a set-back dark base; the outer size stays the same."
+   "why": "The user compared both versions on 2026-12-22 and called the first one ten times better in model and texture. The dark strip lets the island stand instead of melting into the floor, and the outer size stays the same."
   },
   {
    "question": "Which island pictures may lead?",
@@ -913,7 +997,7 @@
     "g3-lab-bench",
     "g3-kew-2002-island"
    ],
-   "build": "Warm grey top with a 90 deep drop edge, rounded 9 above and 4 below, with pale worn chips along it"
+   "build": "Graphite top with a 90 deep drop edge, rounded 8 above and 4 below, with pale worn chips along it"
   },
   {
    "feature": "drawers",
@@ -924,7 +1008,7 @@
     "g3-kew-2002-inset",
     "g3-lab-run"
    ],
-   "build": "Dark taupe fronts as in the game, fine gap, bent pulls, card holders and locks"
+   "build": "Fronts in the same cream enamel as the case, 3 gap, bent pulls, card holders and locks"
   },
   {
    "feature": "end blocks",
@@ -945,7 +1029,7 @@
     "g3-kew-2002-open",
     "g3-lab-side"
    ],
-   "build": "Dark steel panels with two joints, screws and a black base strip"
+   "build": "Cream steel panels with three joints and a black base strip"
   },
   {
    "feature": "contact with the floor",
@@ -960,21 +1044,128 @@
  ],
  "earlier": [
   {
-   "better": "The first remake had more to look at: louvre plates, name plate, base strip, fold seams, joints, chipped edge, a burn with a rusty rim",
-   "kept": "All of these are built again, with more of each, and stay on the far levels"
+   "better": "The first remake has cream enamel on cases, drawers and middle panels; the rebuilt one turned dark, green and flat",
+   "kept": "Cream enamel on all steel, warm and clear, with thin rust at folds, screws and the lower edge only"
   },
   {
-   "better": "Its wear sat where it really happens: rust in folds and at the lower edge, runs below joints, pale chips along the top edge",
-   "kept": "The same places, painted from scans of real enamel and rust"
+   "better": "Its graphite top has a soft sheen, pale chipped edges and one rusty burn mark that tells a story",
+   "kept": "The same graphite tone, sheen, pale chips along the edge and one burn ring with a rusty rim are built again from scans"
   },
   {
-   "better": "Its cream color was a change from the game and not what made it better",
-   "kept": "The colors of the game stay: white cases, dark taupe drawers, dark middle, warm grey top"
+   "better": "Its louvres, black base strip and thick rounded edge give the big plain shape something to look at",
+   "kept": "Louvres on the end faces, base strip and rounded thick edge are all taken over"
   }
  ],
  "shared": {
   "places": [
    "prison infirmary lab, one island of this size; the second island A06 uses the same parts"
+  ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "top-slab",
+   "apron",
+   "top-frame",
+   "drawer-frames",
+   "drawer-boxes",
+   "pulls",
+   "locks",
+   "middle-block",
+   "labels"
+  ],
+  "larger photo of the part": [
+   "louvres"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "assembly plan",
+    "title": "Kewaunee installation instructions IM-1107",
+    "source": "https://kewaunee.com/wp-content/uploads/2022/04/installation-manual-1107.pdf",
+    "page": "page 6-8",
+    "shows": "cabinet parts, levelers, strut, top fixing"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "Kewaunee Steel Style sheet with section sizes and pull and lock numbers",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "steel-drawer-front",
+    "name": "Pressed steel casework drawer",
+    "parts": [
+     "drawer-fronts",
+     "drawer-boxes",
+     "drawer-frames"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "base-cabinet"
+    ]
+   },
+   {
+    "kit": "wire-pull",
+    "name": "Wire pull 4 in centers",
+    "parts": [
+     "pulls"
+    ],
+    "how": "one build",
+    "also_in": [
+     "base-cabinet",
+     "wall-cabinet",
+     "two-door-cabinet",
+     "glass-door-cabinet",
+     "visitor-counter-with-glass",
+     "roll-cart"
+    ]
+   },
+   {
+    "kit": "leveling-glide",
+    "name": "Leveling glide",
+    "parts": [
+     "levelers"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "base-cabinet",
+     "file-cabinet",
+     "desk-pedestal",
+     "cubicle-desks",
+     "dispatch-console",
+     "visitor-counter-with-glass"
+    ]
+   },
+   {
+    "kit": "louver-grille",
+    "name": "Pressed louvers and return grille",
+    "parts": [
+     "louvres"
+    ],
+    "how": "one build",
+    "also_in": [
+     "return-vent",
+     "tall-locker",
+     "roof-air-unit"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "drawer-fronts",
+    "made_from": "base-cabinet drawer",
+    "change": "new width, same folded edge"
+   },
+   {
+    "part": "louvres",
+    "made_from": "tall-locker louvers",
+    "change": "same pressing, other count"
+   }
   ]
  },
  "photo_sources": {
@@ -1022,6 +1213,21 @@
    "object": "PC case screws, assorted",
    "source": "https://commons.wikimedia.org/wiki/File:PC_Screws.jpg",
    "license": "CC BY-SA 2.5"
+  },
+  "g3-kew-2002-open": {
+   "object": "casework",
+   "source": "https://web.archive.org/web/20060320093023/http://www.kewaunee.com/documents/PDFs/Brochures/Steel%20Furniture%20Brochure.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g3-kew-2002-inset": {
+   "object": "casework",
+   "source": "https://web.archive.org/web/20060320093023/http://www.kewaunee.com/documents/PDFs/Brochures/Steel%20Furniture%20Brochure.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g3-kew-2002-island": {
+   "object": "casework",
+   "source": "https://web.archive.org/web/20060320093023/http://www.kewaunee.com/documents/PDFs/Brochures/Steel%20Furniture%20Brochure.pdf",
+   "license": "unstated, reference use only"
   }
  }
 }

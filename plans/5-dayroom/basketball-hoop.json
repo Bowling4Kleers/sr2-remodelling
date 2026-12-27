@@ -212,6 +212,13 @@
     "one drying crack running from the left end 420 mm into the second board",
     "ten old bolt holes and gouges, 6 to 14 mm wide and 4 mm deep",
     "end grain visible on the left and right edges"
+   ],
+   "made_from": [
+    {
+     "model": "13-operating-room-and-evidence/plywood-and-post",
+     "part": "sheet",
+     "change": "cut to fan or square shape, white paint, torn patch"
+    }
    ]
   },
   {
@@ -431,7 +438,11 @@
    "photos": [
     "g5-hoop-nyc-1940s",
     "g5-hoop-bison-manual"
-   ]
+   ],
+   "standard": "carriage-bolt-5-16",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.5_table_2",
+   "says": "5/16 (0.3125): 0.324 | 0.298 | 0.719 | 0.688 | 0.176 | 0.156 | 0.187 | 0.156 | 0.324 | 0.307"
   },
   {
    "id": "rim-bolts",
@@ -446,7 +457,11 @@
     "g5-hoop-gared-close",
     "g5-hoop-porter-double",
     "g5-hoop-chain-net"
-   ]
+   ],
+   "standard": "hex-bolt-1-2",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/2: 13 | 20 | - | 0.344 | 0.482 | 1.25 | 1.5 | 0.826 | 3/4"
   },
   {
    "id": "clamp-bolts",
@@ -460,7 +475,11 @@
    "photos": [
     "g5-hoop-bison-manual",
     "g5-hoop-underside"
-   ]
+   ],
+   "standard": "carriage-bolt-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_603",
+   "says": "M 8: 1.25 | 22 | 28 | 41 | 20 | 4.4 | 5.6"
   }
  ],
  "moving": [
@@ -739,20 +758,24 @@
  },
  "lods": [
   {
-   "triangles": 16000,
-   "keeps": "boards, frame, round pipe, clamps, braces, double ring, hooks, net sheets, loose links, bolts"
+   "triangles": 12000,
+   "keeps": "boards, frame, round pipe, clamps, braces, double ring, hooks, net sheets, loose links, bolts",
+   "level": "LOD0"
   },
   {
-   "triangles": 5500,
-   "keeps": "boards, pipe, braces, ring, net sheets, plate"
+   "triangles": 5000,
+   "keeps": "boards, pipe, braces, ring, net sheets, plate",
+   "level": "LOD1"
   },
   {
    "triangles": 1500,
-   "keeps": "board, pipe, braces, ring, net sheet"
+   "keeps": "board, pipe, braces, ring, net sheet",
+   "level": "LOD2"
   },
   {
    "triangles": 350,
-   "keeps": "board, pipe, arm, ring and net sheet"
+   "keeps": "board, pipe, arm, ring and net sheet",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -775,7 +798,8 @@
   "post foot and top cap close-ups: round pipe, weld seam, rust ring"
  ],
  "reuse": [
-  "The hex bolt, carriage bolt, washer and nut can be used on dumbbell-rack and weight-bench at their own sizes"
+  "The hex bolt, carriage bolt, washer and nut can be used on dumbbell-rack and weight-bench at their own sizes",
+  "Can be made from plywood-and-post sheet: board (cut to fan or square shape, white paint, torn patch)"
  ],
  "decisions": [
   {
@@ -877,6 +901,117 @@
  "shared": {
   "single": "One goal on the court of the prison yard, chunk 151 of the game map, with its own tags painted on the board."
  },
+ "needs": {
+  "photo of the part alone": [
+   "board",
+   "torn-patch",
+   "post",
+   "post-clamps",
+   "v-braces",
+   "crossbar",
+   "lower-arm",
+   "rim-plate",
+   "double-ring",
+   "ring-brace",
+   "chain-net"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Bison BA780 gooseneck installation guide",
+    "source": "https://cdn.shopify.com/s/files/1/0662/6905/3159/files/BA780_Mega_Duty_Gooseneck_Basketball_Systems_REV_2___920476.pdf",
+    "page": "page 1",
+    "shows": "parts A to V: pole, adapter, clamps, braces, all bolts"
+   },
+   {
+    "kind": "assembly plan",
+    "title": "Bison BA780 Mega Duty guide, dealer's copy",
+    "source": "https://cdn.shopify.com/s/files/1/0662/6905/3159/files/BA780_Mega_Duty_Gooseneck_Basketball_Systems_REV_2___920476.pdf",
+    "page": "page 1",
+    "shows": "order of assembly, footing"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Draper 503579 double rim playground goal",
+    "source": "https://www.draperinc.com/DocumentDownload.aspx?path=GymEquipment/submittals&file=503579_DoubleRimPlaygroundBasketballGoal_Sub.pdf",
+    "page": "page 1",
+    "shows": "rim, second ring, brace rod, plate, twelve net clips with sizes; related double rim, not the Gared 140"
+   }
+  ],
+  "parts": [
+   {
+    "part": "post",
+    "real_name": "gooseneck pole",
+    "number": "BA780"
+   },
+   {
+    "part": "post-clamps",
+    "real_name": "band clamp, three",
+    "number": "none: lettered in the list"
+   },
+   {
+    "part": "v-braces",
+    "real_name": "brace, two",
+    "number": "none: lettered in the list"
+   },
+   {
+    "part": "double-ring",
+    "real_name": "double rim, 5/8 and 1/2 in rod",
+    "number": "503579",
+    "sizes": [
+     {
+      "on": "double-ring",
+      "span": "inside",
+      "mm": 457.2,
+      "source": "https://www.draperinc.com/DocumentDownload.aspx?path=GymEquipment/submittals&file=503579_DoubleRimPlaygroundBasketballGoal_Sub.pdf",
+      "says": "18\""
+     },
+     {
+      "on": "double-ring",
+      "span": "top rod",
+      "mm": 15.9,
+      "source": "https://www.draperinc.com/DocumentDownload.aspx?path=GymEquipment/submittals&file=503579_DoubleRimPlaygroundBasketballGoal_Sub.pdf",
+      "says": "5/8\" Steel Rod"
+     }
+    ]
+   },
+   {
+    "part": "ring-brace",
+    "real_name": "brace rod",
+    "number": "503579",
+    "sizes": [
+     {
+      "on": "ring-brace",
+      "span": "round",
+      "mm": 11.1,
+      "source": "https://www.draperinc.com/DocumentDownload.aspx?path=GymEquipment/submittals&file=503579_DoubleRimPlaygroundBasketballGoal_Sub.pdf",
+      "says": "7/16\" Steel Rod"
+     }
+    ]
+   },
+   {
+    "part": "rim-plate",
+    "real_name": "mounting plate, 8 gauge",
+    "number": "503579"
+   }
+  ],
+  "still_needed": [
+   "Gared 140 double rim sheet: plate holes, rim and chain"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "board",
+    "made_from": "plywood-and-post sheet",
+    "change": "cut to fan or square shape, white paint, torn patch"
+   }
+  ]
+ },
  "photo_sources": {
   "g5-hoop-nyc-1940s": {
    "object": "basketball hoop",
@@ -921,6 +1056,16 @@
   "g5-hoop-chain-net": {
    "object": "basketball hoop",
    "source": "https://www.bsnsports.com/bison-chain-basketball-net",
+   "license": "unstated, reference use only"
+  },
+  "g5-hoop-gared-close": {
+   "object": "Gared 2003 catalog, page 12, enlarged goals 7555 and 240",
+   "source": "https://web.archive.org/web/20040728055534/http://www.garedsports.com:80/new/gared2003.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g5-hoop-porter-double": {
+   "object": "Porter Outdoor Equipment catalog, January 2003: double rim playground goal",
+   "source": "https://web.archive.org/web/20030606232953/http://porterathletic.com:80/catalogs/Outdoor%20Equipment.pdf",
    "license": "unstated, reference use only"
   }
  }

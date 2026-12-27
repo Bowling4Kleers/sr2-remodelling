@@ -242,7 +242,8 @@
    "sits": "moulded, raised 0.6",
    "brand": "none, trade wording without company name",
    "brand_file": "none",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   },
   {
    "id": "owner",
@@ -254,7 +255,8 @@
    "sits": "moulded, raised 0.8",
    "brand": "ULTOR",
    "brand_file": "none, plain text",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   }
  ],
  "materials": [
@@ -341,20 +343,24 @@
  },
  "lods": [
   {
-   "triangles": 2600,
-   "keeps": "all wall ribs as raised bars, real floor grid, double rim, ladder posts"
+   "triangles": 1500,
+   "keeps": "all wall ribs as raised bars, real floor grid, double rim, ladder posts",
+   "level": "LOD0"
   },
   {
-   "triangles": 900,
-   "keeps": "flat walls with ribs in the normal map, real hand slots and rim"
+   "triangles": 800,
+   "keeps": "flat walls with ribs in the normal map, real hand slots and rim",
+   "level": "LOD1"
   },
   {
    "triangles": 260,
-   "keeps": "flat walls, hand slots as holes, floor as cut-out picture"
+   "keeps": "flat walls, hand slots as holes, floor as cut-out picture",
+   "level": "LOD2"
   },
   {
    "triangles": 28,
-   "keeps": "box with hand slots in the cut-out picture"
+   "keeps": "box with hand slots in the cut-out picture",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -399,6 +405,103 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "corner-posts",
+   "wall-ribs",
+   "hand-rails",
+   "top-rim",
+   "lower-band"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "walls",
+   "original": "Ribs in a picture",
+   "real": "Moulded ribs with real depth",
+   "photos": [
+    "g14-crate-corner"
+   ],
+   "build": "Ribs 9 deep, rim double with small webs"
+  },
+  {
+   "feature": "color",
+   "original": "Dirty red all over",
+   "real": "Red plastic, pale at the worn corners",
+   "photos": [
+    "g14-crate-front"
+   ],
+   "build": "Red kept from the original; scuffs paler, dirt in corners"
+  },
+  {
+   "feature": "floor",
+   "original": "Printed grid",
+   "real": "Open grid of square holes",
+   "photos": [
+    "g14-crate-under"
+   ],
+   "build": "Open 8 by 8 grid built for real"
+  }
+ ],
+ "shared": {
+  "places": [
+   "docks",
+   "shops",
+   "alleys"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US3390808",
+    "source": "https://patents.google.com/patent/US3390808/en",
+    "page": "page 1",
+    "shows": "crate side, bottom, ribs and flanges"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US3419182",
+    "source": "https://patents.google.com/patent/US3419182/en",
+    "page": "page 1",
+    "shows": "crate with rod, handle and stiffening ribs"
+   }
+  ],
+  "parts": [
+   {
+    "part": "wall-ribs",
+    "real_name": "panel segment",
+    "number": "ref 11"
+   },
+   {
+    "part": "top-rim",
+    "real_name": "flange",
+    "number": "ref 4"
+   },
+   {
+    "part": "hand-rails",
+    "real_name": "handle",
+    "number": "ref 7"
+   },
+   {
+    "part": "floor-grid",
+    "real_name": "bottom panel grid",
+    "number": "ref 2 and 12"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g14-crate-front": {
    "object": "milk crate",

@@ -283,7 +283,17 @@
     "introduced": "by 1955",
     "source": "https://patents.google.com/patent/US2701127/en (US patent 2701127, Road barricade, granted 1955-02-01)",
     "note": "Striped road barricade; the pictured three board form on angle steel is a current shop item and no first year was found for it."
-   }
+   },
+   "shared_part": [
+    "barricade"
+   ],
+   "made_from": [
+    {
+     "model": "16-fences-gates-and-street/traffic-barrier-arm",
+     "part": "striped-boardsx2",
+     "change": "longer board, same stripes"
+    }
+   ]
   },
   {
    "id": "barricade-posts",
@@ -309,7 +319,10 @@
     "introduced": "by 1955",
     "source": "https://patents.google.com/patent/US2701127/en (US patent 2701127, Road barricade, granted 1955-02-01)",
     "note": "Striped road barricade; the pictured three board form on angle steel is a current shop item and no first year was found for it."
-   }
+   },
+   "shared_part": [
+    "barricade"
+   ]
   },
   {
    "id": "barricade-feet",
@@ -362,7 +375,10 @@
     "introduced": "by 1965",
     "source": "https://patents.google.com/patent/US3221300/en (US patent 3221300, Warning signal device, granted 1965-11-30)",
     "note": "Battery flasher with filament bulb between two lenses."
-   }
+   },
+   "shared_part": [
+    "barricade"
+   ]
   }
  ],
  "fasteners": [
@@ -373,8 +389,8 @@
    "drive": "nut 14.3 across flats",
    "finish": "zinc, rust run below",
    "size_mm": [
-    21,
-    21,
+    20.65,
+    20.65,
     110
    ],
    "count": 18,
@@ -383,6 +399,15 @@
     "g16-t3-angle",
     "g16-t3-front",
     "g16-bc-c17"
+   ],
+   "standard": "carriage-bolt-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.5_table_2",
+   "says": "3/8 (0.3750): 0.388 | 0.360 | 0.844 | 0.782 | 0.208 | 0.188 | 0.219 | 0.188 | 0.388 | 0.368",
+   "measured": [
+    21,
+    21,
+    110
    ]
   },
   {
@@ -400,6 +425,15 @@
    "where": "through foot socket and post",
    "photos": [
     "g16-t3-foot"
+   ],
+   "standard": "hex-bolt-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/8: 16 | 24 | - | 0.25 | 0.360 | 1 | 1.25 | 0.620 | 0.563",
+   "measured": [
+    14.3,
+    14.3,
+    95
    ]
   },
   {
@@ -417,7 +451,8 @@
    "where": "through lamp box and post",
    "photos": [
     "g16-wl-old-back"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -450,7 +485,8 @@
     237
    ],
    "place": "front of all three boards",
-   "sits": "flat sheet"
+   "sits": "flat sheet",
+   "only_here": false
   },
   {
    "id": "cast-number",
@@ -461,7 +497,8 @@
     60
    ],
    "place": "left end of the steep face, 1150 high",
-   "sits": "pressed 3 into the concrete"
+   "sits": "pressed 3 into the concrete",
+   "only_here": false
   },
   {
    "id": "owner-stencil",
@@ -472,7 +509,8 @@
     120
    ],
    "place": "right third of the steep face, prison side only",
-   "sits": "black stencil paint, flat, half washed off"
+   "sits": "black stencil paint, flat, half washed off",
+   "only_here": false
   }
  ],
  "materials": [
@@ -710,19 +748,23 @@
  "lods": [
   {
    "triangles": 9000,
-   "keeps": "concrete 2600 with chips, holes and loops; barricade 6400 with tubes, socket plates, bolts and lamps"
+   "keeps": "concrete 2600 with chips, holes and loops; barricade 6400 with tubes, socket plates, bolts and lamps",
+   "level": "LOD0"
   },
   {
    "triangles": 3200,
-   "keeps": "concrete 700 without small chips; tube holes only in the shading; bolts as domes"
+   "keeps": "concrete 700 without small chips; tube holes only in the shading; bolts as domes",
+   "level": "LOD1"
   },
   {
    "triangles": 850,
-   "keeps": "concrete 130 with rounded top; barricade 720 as boxes with 10-sided lamps"
+   "keeps": "concrete 130 with rounded top; barricade 720 as boxes with 10-sided lamps",
+   "level": "LOD2"
   },
   {
    "triangles": 170,
-   "keeps": "concrete 28 as the original profile; barricade 140 with flat boards"
+   "keeps": "concrete 28 as the original profile; barricade 140 with flat boards",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -745,7 +787,13 @@
   "Lamp pair on in dusk light"
  ],
  "reuse": [
-  "lamp from traffic-barrier-arm"
+  "lamp from traffic-barrier-arm",
+  "Can become parking-block bar: body",
+  "Can become ground-panel main-slab: body",
+  "Shared part barricade (Type I/III barricade boards and warning lamp): barricade-boards",
+  "Can be made from traffic-barrier-arm striped-boardsx2: barricade-boards (longer board, same stripes)",
+  "Shared part barricade (Type I/III barricade boards and warning lamp): barricade-posts",
+  "Shared part barricade (Type I/III barricade boards and warning lamp): barricade-lamps"
  ],
  "decisions": [
   {
@@ -832,6 +880,129 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "drain-holes",
+   "end-loops",
+   "barricade-posts"
+  ],
+  "larger photo of the part": [
+   "barricade-feet"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "faces",
+   "original": "Two flat slopes",
+   "real": "Cast faces with air holes and form lines",
+   "photos": [
+    "g16-jb-46"
+   ],
+   "build": "Bubbles, form line, chipped toe"
+  },
+  {
+   "feature": "barricade",
+   "original": "Boards with a stripe picture",
+   "real": "Punched tube posts, boards and lamps",
+   "photos": [
+    "g16-t3-angle"
+   ],
+   "build": "Real holes in the tube, bolts, lamp with lens"
+  }
+ ],
+ "shared": {
+  "places": [
+   "roads",
+   "docks",
+   "building sites"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US3980279",
+    "source": "https://patents.google.com/patent/US3980279/en",
+    "page": "page 1",
+    "shows": "barrier sections, reinforcing and joint"
+   },
+   {
+    "kind": "parts drawing",
+    "title": "North Dakota DOT standard drawing D-704-13",
+    "source": "https://www.dot.nd.gov/sites/www/files/documents/Standard%20Drawings/D-704-13.pdf",
+    "page": "page 1",
+    "shows": "type I, II and III barricades with all sizes"
+   },
+   {
+    "kind": "parts drawing",
+    "title": "New York DOT sheet 619-002",
+    "source": "https://dot.ny.gov/document/619-002-type-iii-construction-barricades",
+    "page": "page 1",
+    "shows": "type III barricade with lamp and bracket"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US3221300",
+    "source": "https://patents.google.com/patent/US3221300/en",
+    "page": "page 1",
+    "shows": "warning lamp with case, head and batteries"
+   }
+  ],
+  "parts": [
+   {
+    "part": "body",
+    "real_name": "barrier",
+    "number": "ref 1"
+   },
+   {
+    "part": "barricade-posts",
+    "real_name": "upright",
+    "number": "ref 11"
+   },
+   {
+    "part": "barricade-boards",
+    "real_name": "panel",
+    "number": "ref 20"
+   },
+   {
+    "part": "barricade-lamps",
+    "real_name": "case and head assembly",
+    "number": "ref 40 and 58"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "barricade",
+    "name": "Type I/III barricade boards and warning lamp",
+    "parts": [
+     "barricade-boards",
+     "barricade-lamps",
+     "barricade-posts"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "traffic-barrier-arm"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "barricade-boards",
+    "made_from": "traffic-barrier-arm striped-boards",
+    "change": "longer board, same stripes"
+   }
+  ]
+ },
  "photo_sources": {
   "g16-jb-54": {
    "object": "concrete barrier",

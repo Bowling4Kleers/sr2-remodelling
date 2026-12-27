@@ -152,6 +152,16 @@
     "bolt rows at the corners",
     "two small patch plates",
     "rust tears from the lap"
+   ],
+   "shared_part": [
+    "tension-tank"
+   ],
+   "made_from": [
+    {
+     "model": "19-cell-block-building/boiler-water-tank",
+     "part": "ribbed-jacket",
+     "change": "other diameter, same ribbed sheet"
+    }
    ]
   },
   {
@@ -194,6 +204,9 @@
     "corner fish plates with four bolts",
     "dirt ledge on the upper edge",
     "rust tears below"
+   ],
+   "shared_part": [
+    "tension-tank"
    ]
   },
   {
@@ -217,6 +230,16 @@
     "one dent",
     "paint lost at shin height",
     "tie plates every 1100"
+   ],
+   "shared_part": [
+    "steel-section"
+   ],
+   "made_from": [
+    {
+     "model": "18-coal-tunnel/train-bumper",
+     "part": "floor-beamx2",
+     "change": "round or angle leg, long"
+    }
    ]
   },
   {
@@ -303,6 +326,9 @@
     "rungs worn",
     "top ends bent over the rim",
     "one rung missing"
+   ],
+   "shared_part": [
+    "tension-tank"
    ]
   }
  ],
@@ -323,7 +349,11 @@
    "photos": [
     "g17-wt-rust",
     "g17-riv-tank"
-   ]
+   ],
+   "standard": "hex-bolt-m20",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 20: 2.5 | 30 | 12.72 | 12.28 | 12.85 | 12.15"
   },
   {
    "id": "lap-bolts",
@@ -340,7 +370,10 @@
    "where": "both sheet laps, 150 apart; real geometry on level 0 only",
    "photos": [
     "g17-wt-rim"
-   ]
+   ],
+   "standard": "hex-bolt-m10",
+   "known": "photo",
+   "check": "Published head for M10 is 17.0 mm across; this plan says 20. Look at the photo: a washer or wider head belongs to it, or the published size is right."
   },
   {
    "id": "flange-bolts",
@@ -349,14 +382,23 @@
    "drive": "hex",
    "finish": "rust scale",
    "size_mm": [
-    30,
-    30,
+    30.0,
+    30.0,
     60
    ],
    "count": 16,
    "where": "riser flange",
    "photos": [
     "g10-pp-bolts"
+   ],
+   "standard": "hex-bolt-m20",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 20: 2.5 | 30 | 12.72 | 12.28 | 12.85 | 12.15",
+   "measured": [
+    30,
+    30,
+    60
    ]
   },
   {
@@ -366,14 +408,23 @@
    "drive": "hex",
    "finish": "rusty",
    "size_mm": [
-    24,
-    24,
-    40
+    24.0,
+    24.0,
+    14.8
    ],
    "count": 16,
    "where": "four at each foot plate",
    "photos": [
     "g11-pf-basecr"
+   ],
+   "standard": "hex-nut-m16",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_934",
+   "says": "M 16: 2 | 1.5 | / | 14.8 | 14.1 | 24 | 26.75",
+   "measured": [
+    24,
+    24,
+    40
    ]
   }
  ],
@@ -400,11 +451,12 @@
     0
    ],
    "place": "wall on two opposite sides between the band and the upper lap, in faded black capital letters",
-   "sits": "paint, flat, follows the ribs",
+   "sits": "paint, flat, follows the ribs; separate removable layer, left off where the prop stands elsewhere",
    "brand": "Stilwater Correctional",
    "file": "Library/brands/cut/stilwater-correctional-stencil.png",
    "texture": "pi_intsignage_co",
-   "use": "letters set as plain text because the artwork is too small for 1.5 m"
+   "use": "letters set as plain text because the artwork is too small for 1.5 m",
+   "only_here": true
   }
  ],
  "materials": [
@@ -573,20 +625,24 @@
  },
  "lods": [
   {
-   "triangles": 8800,
-   "keeps": "ribs as geometry, bolts at band and flange, hatch, vent, ladder, 16-sided riser"
+   "triangles": 8000,
+   "keeps": "ribs as geometry, bolts at band and flange, hatch, vent, ladder, 16-sided riser",
+   "level": "LOD0"
   },
   {
    "triangles": 2900,
-   "keeps": "ribs as surface relief with cut top and bottom edge, no bolts, ladder rails with flat rungs"
+   "keeps": "ribs as surface relief with cut top and bottom edge, no bolts, ladder rails with flat rungs",
+   "level": "LOD1"
   },
   {
    "triangles": 900,
-   "keeps": "octagon drum, roof, band, legs as boxes, riser 8-sided"
+   "keeps": "octagon drum, roof, band, legs as boxes, riser 8-sided",
+   "level": "LOD2"
   },
   {
    "triangles": 230,
-   "keeps": "octagon with roof and bottom, band, four legs, riser 6-sided"
+   "keeps": "octagon with roof and bottom, band, four legs, riser 6-sided",
+   "level": "LOD3"
   }
  ],
  "lod_check": "outline difference at most 1, 2 and 4 percent of the height",
@@ -610,7 +666,13 @@
  ],
  "reuse": [
   "cell-roof-water-tower uses this model unchanged",
-  "rib sheet shared with the crane machinery house"
+  "rib sheet shared with the crane machinery house",
+  "Shared part tension-tank (Riveted and ribbed tank shells): W1-tank-wall",
+  "Can be made from boiler-water-tank ribbed-jacket: W1-tank-wall (other diameter, same ribbed sheet)",
+  "Shared part tension-tank (Riveted and ribbed tank shells): W3-band",
+  "Shared part steel-section (Rolled steel sections): W4-leg",
+  "Can be made from train-bumper floor-beamx2: W4-leg (round or angle leg, long)",
+  "Shared part tension-tank (Riveted and ribbed tank shells): W8-ladder"
  ],
  "decisions": [
   {
@@ -640,6 +702,101 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
+ "needs": {
+  "photo of the part alone": [
+   "W2-roof",
+   "W3-band",
+   "W6-bottom",
+   "W8-ladder"
+  ],
+  "larger photo of the part": [
+   "W5-foot"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "tank",
+   "original": "Printed ribs on eight sides",
+   "real": "Corrugated sheets with laps and bolts",
+   "photos": [
+    "g17-wt-rust"
+   ],
+   "build": "Ribs in the first level, laps and bolt rows"
+  },
+  {
+   "feature": "legs",
+   "original": "Ribbed sticks",
+   "real": "Built legs with foot plates and tie rods",
+   "photos": [
+    "g17-wt-nyc2"
+   ],
+   "build": "Leg section with plates, bolts and welds"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison roofs",
+   "factories"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "hopper tank drawing with leg, brace and ladder sizes from a tank maker or a HAER sheet",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "tension-tank",
+    "name": "Riveted and ribbed tank shells",
+    "parts": [
+     "W1-tank-wall",
+     "W3-band",
+     "W8-ladder"
+    ],
+    "how": "shell and band finish shared",
+    "also_in": [
+     "boiler-water-tank",
+     "fuel-dispenser"
+    ]
+   },
+   {
+    "kit": "steel-section",
+    "name": "Rolled steel sections",
+    "parts": [
+     "W4-leg"
+    ],
+    "how": "one set of sections",
+    "also_in": [
+     "train-bumper",
+     "scaffolding",
+     "coal-cart",
+     "steel-exterior-door",
+     "glass-door-cabinet"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "W1-tank-wall",
+    "made_from": "boiler-water-tank ribbed-jacket",
+    "change": "other diameter, same ribbed sheet"
+   },
+   {
+    "part": "W4-leg",
+    "made_from": "train-bumper floor-beam",
+    "change": "round or angle leg, long"
+   }
+  ]
+ },
  "photo_sources": {
   "g17-wt-rust": {
    "object": "water tower",

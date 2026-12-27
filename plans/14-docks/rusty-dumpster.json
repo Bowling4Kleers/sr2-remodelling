@@ -167,6 +167,9 @@
     "two fork dents 300 wide and 25 deep",
     "bulged wall",
     "three small rust holes near the floor with thin ragged edge"
+   ],
+   "shared_part": [
+    "dumpster"
    ]
   },
   {
@@ -187,6 +190,9 @@
     "crushed place 400 long",
     "weld bead at each corner",
     "torn edge 70 long"
+   ],
+   "shared_part": [
+    "dumpster"
    ]
   },
   {
@@ -207,6 +213,9 @@
     "see through opening",
     "bent mouth",
     "weld seam 14 wide"
+   ],
+   "shared_part": [
+    "dumpster"
    ]
   },
   {
@@ -264,6 +273,9 @@
     "panel ribs 22 high from the original relief picture",
     "hand opening 160 x 45",
     "warped corner"
+   ],
+   "shared_part": [
+    "dumpster"
    ]
   },
   {
@@ -319,7 +331,8 @@
    "where": "rear wall near the floor",
    "photos": [
     "g14-dum-green"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "rod-pins",
@@ -336,7 +349,8 @@
    "photos": [
     "g14-dum-green",
     "g14-dum-slant"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -365,7 +379,8 @@
    "sits": "sprayed flat, 70 percent hidden by grime and rust",
    "brand": "City of Stilwater Waste Services",
    "brand_file": "logos/city-of-stilwater-waste-services.png gives the wording; plain text because the stencil is wider than 6.4 cm",
-   "brand_texture": "dcl_wasteserv"
+   "brand_texture": "dcl_wasteserv",
+   "only_here": false
   }
  ],
  "materials": [
@@ -492,19 +507,23 @@
  "lods": [
   {
    "triangles": 2400,
-   "keeps": "dents, folded rim, open pockets, lid ribs, ears, skids, drain, rust holes as cut-outs"
+   "keeps": "dents, folded rim, open pockets, lid ribs, ears, skids, drain, rust holes as cut-outs",
+   "level": "LOD0"
   },
   {
    "triangles": 850,
-   "keeps": "rim as a simple box, pockets open, lid ribs in the normal map"
+   "keeps": "rim as a simple box, pockets open, lid ribs in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 300,
-   "keeps": "box with slope, closed pockets, rod of 4 sides, flat lids"
+   "keeps": "box with slope, closed pockets, rod of 4 sides, flat lids",
+   "level": "LOD2"
   },
   {
    "triangles": 64,
-   "keeps": "box with slope and lids"
+   "keeps": "box with slope and lids",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -526,7 +545,14 @@
   "Lids open and shut without crossing",
   "Four levels in clay"
  ],
- "reuse": [],
+ "reuse": [
+  "Shared part dumpster (Steel refuse container): box",
+  "Can become concrete-and-construction-dumpster walls: box",
+  "Can become coal-cart side-plates: box",
+  "Shared part dumpster (Steel refuse container): rim",
+  "Shared part dumpster (Steel refuse container): fork-pockets",
+  "Shared part dumpster (Steel refuse container): lids"
+ ],
  "decisions": [
   {
    "question": "Steel or plastic lids?",
@@ -545,6 +571,117 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "box",
+   "rim",
+   "fork-pockets",
+   "hinge-rod",
+   "rod-ears",
+   "lids",
+   "skids",
+   "drain"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "lids",
+   "original": "Flat plates",
+   "real": "Pressed lids on a bent rod",
+   "photos": [
+    "g14-dum-slant"
+   ],
+   "build": "Pressed panels, rolled edge, lids lying uneven"
+  },
+  {
+   "feature": "pockets",
+   "original": "Blocks on the sides",
+   "real": "Open tube pockets for the forks",
+   "photos": [
+    "g14-dum-green"
+   ],
+   "build": "Open pockets with wear and gussets"
+  }
+ ],
+ "shared": {
+  "places": [
+   "docks",
+   "alleys",
+   "back yards"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US4726616",
+    "source": "https://patents.google.com/patent/US4726616/en",
+    "page": "page 1",
+    "shows": "walls, pivot rod, lid frame and fork sleeves"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US3669485",
+    "source": "https://patents.google.com/patent/US3669485/en",
+    "page": "page 1",
+    "shows": "refuse container with lids, channels and skids"
+   }
+  ],
+  "parts": [
+   {
+    "part": "box",
+    "real_name": "front, side, back and bottom walls",
+    "number": "ref 12, 10, 13 and 14"
+   },
+   {
+    "part": "hinge-rod",
+    "real_name": "pivot rod",
+    "number": "ref 33"
+   },
+   {
+    "part": "lids",
+    "real_name": "lid",
+    "number": "ref 23"
+   },
+   {
+    "part": "fork-pockets",
+    "real_name": "sleeve",
+    "number": "ref 16"
+   },
+   {
+    "part": "skids",
+    "real_name": "skid",
+    "number": "ref 16 on US 3,669,485"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "dumpster",
+    "name": "Steel refuse container",
+    "parts": [
+     "box",
+     "rim",
+     "fork-pockets",
+     "lids"
+    ],
+    "how": "rim, stiffener, paint shared",
+    "also_in": [
+     "concrete-and-construction-dumpster"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g14-dum-front": {
    "object": "rusty dumpster",

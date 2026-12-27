@@ -128,6 +128,9 @@
     "cut lower ends",
     "long scrape to bare metal",
     "swollen edge"
+   ],
+   "shared_part": [
+    "steel-stair"
    ]
   },
   {
@@ -142,6 +145,16 @@
    "details": [
     "raised slots",
     "middle crease"
+   ],
+   "shared_part": [
+    "steel-stair"
+   ],
+   "made_from": [
+    {
+     "model": "17-cranes-towers-and-roofs/scaffolding",
+     "part": "S2-treadx25",
+     "change": "narrow rung, bent and broken copies"
+    }
    ]
   },
   {
@@ -157,6 +170,9 @@
    "details": [
     "fresh looking torn edge now rusted",
     "one stump hangs by one rivet"
+   ],
+   "shared_part": [
+    "steel-stair"
    ]
   },
   {
@@ -214,7 +230,8 @@
    "drive": "hammered",
    "finish": "rusted",
    "size_mm": [
-    10,
+    16.0,
+    6.5,
     22
    ],
    "count": 22,
@@ -222,6 +239,14 @@
    "photos": [
     "g19-fe-m4",
     "g18-rv-loose"
+   ],
+   "standard": "round-rivet-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_124",
+   "says": "10: 16 | 9.4 | 5 | 6.5 | 8 | 10.15",
+   "measured": [
+    10,
+    22
    ]
   },
   {
@@ -231,7 +256,8 @@
    "drive": "wrench",
    "finish": "rusted",
    "size_mm": [
-    12,
+    19.05,
+    8.33,
     60
    ],
    "count": 4,
@@ -239,6 +265,14 @@
    "photos": [
     "g18-tg-bolt",
     "g19-fe-m4"
+   ],
+   "standard": "square-bolt-1-2",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_1",
+   "says": "1/2: 13 | 20 | 21/64 | 0.482 | 1.25 | 1.5 | 3/4 | 0.995",
+   "measured": [
+    12,
+    60
    ]
   }
  ],
@@ -324,20 +358,24 @@
  },
  "lods": [
   {
-   "triangles": 2400,
-   "keeps": "torn ends, rivets, sleeves with folds, hooks"
+   "triangles": 1500,
+   "keeps": "torn ends, rivets, sleeves with folds, hooks",
+   "level": "LOD0"
   },
   {
-   "triangles": 860,
-   "keeps": "flat rungs with cut ends, sleeves as boxes"
+   "triangles": 800,
+   "keeps": "flat rungs with cut ends, sleeves as boxes",
+   "level": "LOD1"
   },
   {
    "triangles": 190,
-   "keeps": "two bars, seven flat stumps"
+   "keeps": "two bars, seven flat stumps",
+   "level": "LOD2"
   },
   {
    "triangles": 20,
-   "keeps": "two crossed strips with cut-out picture"
+   "keeps": "two crossed strips with cut-out picture",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -356,7 +394,11 @@
   "Fits in form to the fire escape of group 17"
  ],
  "reuse": [
-  "17-cranes-towers-and-roofs/fire-escape for the bar sizes and rivets"
+  "17-cranes-towers-and-roofs/fire-escape for the bar sizes and rivets",
+  "Shared part steel-stair (Steel stair, rungs, rails): side-rails",
+  "Shared part steel-stair (Steel stair, rungs, rails): whole-rung",
+  "Can be made from scaffolding S2-treadx25: whole-rung (narrow rung, bent and broken copies)",
+  "Shared part steel-stair (Steel stair, rungs, rails): broken-rungs"
  ],
  "decisions": [
   {
@@ -371,6 +413,102 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "whole-rung"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "rungs",
+   "original": "Bent cards",
+   "real": "Rungs set in the rail, torn and thinned",
+   "photos": [
+    "g19-fe-m4"
+   ],
+   "build": "Set through the rail, torn ends, bent"
+  },
+  {
+   "feature": "hooks",
+   "original": "Small boxes",
+   "real": "Forged hook with round end",
+   "photos": [
+    "g17-fe-ny14"
+   ],
+   "build": "Forged hook with eye and wear"
+  }
+ ],
+ "shared": {
+  "places": [
+   "fire escapes",
+   "alleys"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US1117018",
+    "source": "https://patents.google.com/patent/US1117018",
+    "page": "page 1",
+    "shows": "drop ladder with bar, guides and pivot"
+   }
+  ],
+  "parts": [
+   {
+    "part": "side-rails",
+    "real_name": "member",
+    "number": "ref 15"
+   },
+   {
+    "part": "whole-rung",
+    "real_name": "bar",
+    "number": "ref 14"
+   },
+   {
+    "part": "sleeves",
+    "real_name": "guide",
+    "number": "ref 10"
+   },
+   {
+    "part": "hooks",
+    "real_name": "pivot and recess",
+    "number": "ref 13 and 11"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "steel-stair",
+    "name": "Steel stair, rungs, rails",
+    "parts": [
+     "side-rails",
+     "whole-rung",
+     "broken-rungs"
+    ],
+    "how": "rails and steps",
+    "also_in": [
+     "scaffolding"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "whole-rung",
+    "made_from": "scaffolding S2-tread",
+    "change": "narrow rung, bent and broken copies"
+   }
+  ]
+ },
  "photo_sources": {
   "g17-fe-ny14": {
    "object": "fire escape",
@@ -406,6 +544,21 @@
    "object": "coal cart",
    "source": "https://commons.wikimedia.org/wiki/File:Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg",
    "license": "unstated, reference use only"
+  },
+  "g19-fe-brick": {
+   "object": "fire-escape",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire-excape.jpg",
+   "license": "CC0"
+  },
+  "g19-fe-m4": {
+   "object": "fire-escape",
+   "source": "https://commons.wikimedia.org/wiki/File:Feuerleiter_in_Manhattan_004.JPG",
+   "license": "CC BY-SA 3.0"
+  },
+  "g19-ru-stairs": {
+   "object": "scaffolding",
+   "source": "https://commons.wikimedia.org/wiki/File:Rusty_stairs_(32562495077).jpg",
+   "license": "CC BY-SA 2.0"
   }
  }
 }

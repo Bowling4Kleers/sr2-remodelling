@@ -145,6 +145,13 @@
     "hub with 3 thread turns",
     "knock-out circle at the bottom",
     "paint line on the wall"
+   ],
+   "made_from": [
+    {
+     "model": "10-prison-services/breaker-box",
+     "part": "rear-body",
+     "change": "smaller cast box, rounded edges"
+    }
    ]
   },
   {
@@ -261,6 +268,16 @@
    "details": [
     "painted over with wall paint on the upper 40",
     "ring 28 across flats"
+   ],
+   "shared_part": [
+    "conduit"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/alarm",
+     "part": "conduit",
+     "change": "shorter"
+    }
    ]
   }
  ],
@@ -272,15 +289,24 @@
    "drive": "slot",
    "finish": "painted red, slot worn bare",
    "size_mm": [
-    8,
-    8,
-    3
+    7.57,
+    7.57,
+    2.88
    ],
    "count": 2,
    "where": "lower corners of the cover, 14 from the edges",
    "photos": [
     "g10-pull-worn",
     "g10-pull-side"
+   ],
+   "standard": "round-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 8: A 0.309/0.287, H 0.12/0.107 in",
+   "measured": [
+    8,
+    8,
+    3
    ]
   },
   {
@@ -290,14 +316,23 @@
    "drive": "slot",
    "finish": "brass",
    "size_mm": [
-    8,
-    8,
-    2.5
+    7.18,
+    7.18,
+    2.1
    ],
    "count": 2,
    "where": "on the inner switch block",
    "photos": [
     "g10-pull-open"
+   ],
+   "standard": "binding-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "BINDING 6: A 0.29/0.275, H 0.087/0.078 in",
+   "measured": [
+    8,
+    8,
+    2.5
    ]
   }
  ],
@@ -323,7 +358,8 @@
     13
    ],
    "place": "above the frame, split left and right of the lock",
-   "sits": "raised 0.6 and painted white, worn on the high corners"
+   "sits": "raised 0.6 and painted white, worn on the high corners",
+   "only_here": false
   },
   {
    "id": "words-handle",
@@ -334,7 +370,8 @@
     11
    ],
    "place": "middle of the T bar",
-   "sits": "flat red print under a clear coat, rubbed thin by fingers"
+   "sits": "flat red print under a clear coat, rubbed thin by fingers",
+   "only_here": false
   },
   {
    "id": "arrow",
@@ -345,7 +382,8 @@
     30
    ],
    "place": "middle of the stem",
-   "sits": "flat red print"
+   "sits": "flat red print",
+   "only_here": false
   }
  ],
  "materials": [
@@ -516,19 +554,23 @@
  "lods": [
   {
    "triangles": 2600,
-   "keeps": "raised letters, recess, handle lip, lock, hub"
+   "keeps": "raised letters, recess, handle lip, lock, hub",
+   "level": "LOD0"
   },
   {
    "triangles": 1100,
-   "keeps": "letters baked, simple lock"
+   "keeps": "letters baked, simple lock",
+   "level": "LOD1"
   },
   {
    "triangles": 380,
-   "keeps": "recess with flat floor, box handle"
+   "keeps": "recess with flat floor, box handle",
+   "level": "LOD2"
   },
   {
    "triangles": 90,
-   "keeps": "box with frame and T as in the original"
+   "keeps": "box with frame and T as in the original",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -570,8 +612,134 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
- "reuse": [],
+ "reuse": [
+  "Can be made from breaker-box rear-body: wall-box (smaller cast box, rounded edges)",
+  "Shared part conduit (Conduit and fittings): conduit-stub",
+  "Can be made from alarm conduit: conduit-stub (shorter)"
+ ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "wall-box",
+   "cover",
+   "recess-tray",
+   "t-handle",
+   "lock",
+   "inner-lever",
+   "conduit-stub"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "front",
+   "original": "One block with a beveled edge",
+   "real": "Cast cover on a cast box with a joint and hinge",
+   "photos": [
+    "g10-pull-side"
+   ],
+   "build": "Two castings with a joint line, rounded edges and wall box"
+  },
+  {
+   "feature": "T handle",
+   "original": "White painted T standing on a flat field",
+   "real": "Cast handle in a deep tray with a finger lip",
+   "photos": [
+    "g10-pull-front"
+   ],
+   "build": "Tray 26 deep, handle on pivots with a lip behind"
+  },
+  {
+   "feature": "lock",
+   "original": "A white round knob",
+   "real": "Chrome lock with dished face and key slot",
+   "photos": [
+    "g10-pull-open"
+   ],
+   "build": "Turned lock with a real slot"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison corridors",
+   "hospital",
+   "any public building"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US4551707",
+    "source": "https://patents.google.com/patent/US4551707/en",
+    "page": "page 1",
+    "shows": "pull station with back plate, door, lever and glass rod"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US2083324",
+    "source": "https://patents.google.com/patent/US2083324/en",
+    "page": "page 1",
+    "shows": "alarm station with lever, latch and glass"
+   }
+  ],
+  "parts": [
+   {
+    "part": "wall-box",
+    "real_name": "back plate and frame",
+    "number": "ref 14 and 40"
+   },
+   {
+    "part": "cover",
+    "real_name": "door",
+    "number": "ref 18"
+   },
+   {
+    "part": "inner-lever",
+    "real_name": "cam means and tumbler",
+    "number": "ref 46 and 54"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "conduit",
+    "name": "Conduit and fittings",
+    "parts": [
+     "conduit-stub"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "alarm",
+     "backup-lighting",
+     "breaker-box",
+     "power-box",
+     "outdoor-power-box",
+     "main-power-door"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "wall-box",
+    "made_from": "breaker-box rear-body",
+    "change": "smaller cast box, rounded edges"
+   },
+   {
+    "part": "conduit-stub",
+    "made_from": "alarm conduit",
+    "change": "shorter"
+   }
+  ]
+ },
  "photo_sources": {
   "g10-pull-front": {
    "object": "fire alarm pull station",

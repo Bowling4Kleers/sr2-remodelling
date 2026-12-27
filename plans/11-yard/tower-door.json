@@ -51,15 +51,24 @@
    "drive": "square, wrench",
    "finish": "black iron, rusty",
    "size_mm": [
-    18,
-    18,
-    8
+    20.0,
+    20.0,
+    4.12
    ],
    "count": 8,
    "where": "four per strap",
    "photos": [
     "g11-td-strap2",
     "g11-td-cellar"
+   ],
+   "standard": "carriage-bolt-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_603",
+   "says": "M 8: 1.25 | 22 | 28 | 41 | 20 | 4.4 | 5.6",
+   "measured": [
+    18,
+    18,
+    8
    ]
   },
   {
@@ -78,7 +87,8 @@
    "photos": [
     "g11-td-ring2",
     "g11-td-strap"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -99,7 +109,14 @@
  "marks": [],
  "reuse": [
   "strap hinge and nails for other wooden doors",
-  "plank strips for wood post"
+  "plank strips for wood post",
+  "Shared part weathered-lumber (Sawn weathered lumber): boards",
+  "Can be made from wood-pallet top-boards: boards (thicker boards side by side, dark grey wood)",
+  "Can be made from isolation-door boardsx11: boards (shorter, weathered)",
+  "Shared part weathered-lumber (Sawn weathered lumber): frame",
+  "Shared part weathered-lumber (Sawn weathered lumber): battens",
+  "Can be made from wood-pallet stringer-left: battens (thinner, no notches)",
+  "Can be made from steel-exterior-door hingex3: strap-hinges (longer tapered strap, forged end)"
  ],
  "open": [],
  "dimensions": [
@@ -222,6 +239,21 @@
     "two boards newer and lighter as in SR2",
     "one split 380 mm long",
     "wane edge on one board"
+   ],
+   "shared_part": [
+    "weathered-lumber"
+   ],
+   "made_from": [
+    {
+     "model": "14-docks/wood-pallet",
+     "part": "top-boards",
+     "change": "thicker boards side by side, dark grey wood"
+    },
+    {
+     "model": "4-building/isolation-door",
+     "part": "boardsx11",
+     "change": "shorter, weathered"
+    }
    ]
   },
   {
@@ -242,6 +274,9 @@
     "one corner open by 5 mm",
     "rounded walking edge on the stair side",
     "end grain at the laps"
+   ],
+   "shared_part": [
+    "weathered-lumber"
    ]
   },
   {
@@ -261,6 +296,16 @@
     "lighter wood because no sun",
     "cobweb corners",
     "clenched nail tips"
+   ],
+   "shared_part": [
+    "weathered-lumber"
+   ],
+   "made_from": [
+    {
+     "model": "14-docks/wood-pallet",
+     "part": "stringer-left",
+     "change": "thinner, no notches"
+    }
    ]
   },
   {
@@ -281,6 +326,13 @@
    "details": [
     "one replaced by a flat bar with two bolts",
     "rust runs on the wood below"
+   ],
+   "made_from": [
+    {
+     "model": "18-coal-tunnel/steel-exterior-door",
+     "part": "hingex3",
+     "change": "longer tapered strap, forged end"
+    }
    ]
   },
   {
@@ -449,19 +501,23 @@
  "lods": [
   {
    "triangles": 4200,
-   "keeps": "separate cupped planks with gaps, lapped frame, straps, ring with plate, battens, chain"
+   "keeps": "separate cupped planks with gaps, lapped frame, straps, ring with plate, battens, chain",
+   "level": "LOD0"
   },
   {
    "triangles": 1500,
-   "keeps": "planks with height steps, straps, ring, battens"
+   "keeps": "planks with height steps, straps, ring, battens",
+   "level": "LOD1"
   },
   {
    "triangles": 420,
-   "keeps": "frame and one plank field with grooves, straps flat"
+   "keeps": "frame and one plank field with grooves, straps flat",
+   "level": "LOD2"
   },
   {
    "triangles": 60,
-   "keeps": "slab with frame edge as in the original"
+   "keeps": "slab with frame edge as in the original",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -498,6 +554,93 @@
    "why": "Every photographed hatch has them, and they stay within 12 mm of the original surface."
   }
  ],
+ "needs": {},
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "boards",
+   "original": "One flat slab with a wood photo",
+   "real": "Cupped planks with open joints",
+   "photos": [
+    "g11-td-hatch"
+   ],
+   "build": "Nine planks with gaps, cup and split ends"
+  },
+  {
+   "feature": "hinges",
+   "original": "None on the original mesh",
+   "real": "Forged tapered straps with a pin",
+   "photos": [
+    "g11-td-strap2"
+   ],
+   "build": "Two straps with bolts and knuckle"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison tower top",
+   "barns"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "built on site: needs a survey drawing (HABS sheets of a coastal fort) for boards, battens and strap hinges",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "weathered-lumber",
+    "name": "Sawn weathered lumber",
+    "parts": [
+     "boards",
+     "frame",
+     "battens"
+    ],
+    "how": "one finish and end-grain set",
+    "also_in": [
+     "wood-post-and-cinder-block",
+     "plywood-and-post",
+     "dock-railing",
+     "propane-shelf",
+     "picket-fence",
+     "police-bench",
+     "transverse-beam",
+     "park-bench",
+     "burning-barrel"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "boards",
+    "made_from": "wood-pallet top-boards",
+    "change": "thicker boards side by side, dark grey wood"
+   },
+   {
+    "part": "battens",
+    "made_from": "wood-pallet stringer-left",
+    "change": "thinner, no notches"
+   },
+   {
+    "part": "boards",
+    "made_from": "isolation-door boards",
+    "change": "shorter, weathered"
+   },
+   {
+    "part": "strap-hinges",
+    "made_from": "steel-exterior-door hinge",
+    "change": "longer tapered strap, forged end"
+   }
+  ]
+ },
  "photo_sources": {
   "g11-td-strap2": {
    "object": "tower door",

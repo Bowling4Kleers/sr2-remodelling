@@ -159,6 +159,9 @@
     "Top plate dipped 1.5 mm in the middle",
     "Two pierced holes in each side wall, 5 mm",
     "Lap seam line on top at both sides"
+   ],
+   "shared_part": [
+    "switchgear-box"
    ]
   },
   {
@@ -177,6 +180,9 @@
    "details": [
     "Mitre weld ground, faint line",
     "Door sits flush within 0.5 mm"
+   ],
+   "shared_part": [
+    "switchgear-box"
    ]
   },
   {
@@ -195,6 +201,9 @@
    "details": [
     "Inner edge folded back 12 mm",
     "Lower right corner bent out 2 mm"
+   ],
+   "shared_part": [
+    "switchgear-box"
    ]
   },
   {
@@ -315,8 +324,8 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    9.5,
-    3.2,
+    9.27,
+    9.27,
     64
    ],
    "count": 4,
@@ -324,6 +333,15 @@
    "photos": [
     "g3-firebox-sf",
     "g3-cabinet-mount"
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in",
+   "measured": [
+    9.5,
+    3.2,
+    64
    ]
   },
   {
@@ -333,14 +351,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    7,
-    2.4,
+    7.98,
+    7.98,
     14
    ],
    "count": 2,
    "where": "inside face of the right door rail, seen through the pane edge",
    "photos": [
     "g3-firebox-jl"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    7,
+    2.4,
+    14
    ]
   }
  ],
@@ -605,19 +632,23 @@
  "lods": [
   {
    "triangles": 7800,
-   "keeps": "folds, hinge knuckles, gasket, handle, mat"
+   "keeps": "folds, hinge knuckles, gasket, handle, mat",
+   "level": "LOD0"
   },
   {
    "triangles": 2600,
-   "keeps": "hinge in the normal map"
+   "keeps": "hinge in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 640,
-   "keeps": "box, door frame, pane, handle block"
+   "keeps": "box, door frame, pane, handle block",
+   "level": "LOD2"
   },
   {
    "triangles": 90,
-   "keeps": "box with pane quad"
+   "keeps": "box with pane quad",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -640,7 +671,11 @@
   "Underside and top"
  ],
  "reuse": [
-  "Holds the model from the extinguisher plan"
+  "Holds the model from the extinguisher plan",
+  "Shared part switchgear-box (Steel wall box with hinged cover): box",
+  "Can become fire-hose-box box: box",
+  "Shared part switchgear-box (Steel wall box with hinged cover): trim",
+  "Shared part switchgear-box (Steel wall box with hinged cover): door"
  ],
  "decisions": [
   {
@@ -724,6 +759,135 @@
    "chunk 170",
    "25 cases in 7 parts of the game"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "box",
+   "trim",
+   "door",
+   "piano-hinge",
+   "pane",
+   "gasket",
+   "handle",
+   "sign",
+   "inside"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "JL Industries Ambassador cabinets, product data",
+    "source": "https://www.buildsite.com/pdf/jlindustries/Ambassador-Series-Steel-Fire-Extinguisher-Cabinets-Product-Data-2972597.pdf",
+    "page": "page 1-3",
+    "shows": "tub, trim, door styles, glazing, handles; model C1013 surface mount square"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Dealer page of the 1013F10",
+    "source": "https://ameraproducts.com/JL-Ambassador-Surface-Mounted-Fire-Extinguisher-1013F10.htm",
+    "page": "page 1",
+    "shows": "full depth, handles, finishes"
+   }
+  ],
+  "parts": [
+   {
+    "part": "box",
+    "real_name": "tub",
+    "number": "1013F10",
+    "sizes": [
+     {
+      "on": "box",
+      "span": "x",
+      "mm": 347.7,
+      "source": "https://www.buildsite.com/pdf/jlindustries/Ambassador-Series-Steel-Fire-Extinguisher-Cabinets-Product-Data-2972597.pdf",
+      "says": "13-11/16 in"
+     },
+     {
+      "on": "box",
+      "span": "z",
+      "mm": 690.6,
+      "source": "https://www.buildsite.com/pdf/jlindustries/Ambassador-Series-Steel-Fire-Extinguisher-Cabinets-Product-Data-2972597.pdf",
+      "says": "27-3/16 in"
+     },
+     {
+      "on": "box",
+      "span": "y",
+      "mm": 165.1,
+      "source": "https://www.buildsite.com/pdf/jlindustries/Ambassador-Series-Steel-Fire-Extinguisher-Cabinets-Product-Data-2972597.pdf",
+      "says": "6-1/2 in"
+     }
+    ]
+   },
+   {
+    "part": "trim",
+    "real_name": "return trim, surface mounted",
+    "number": "1013F10",
+    "sizes": [
+     {
+      "on": "trim",
+      "span": "x",
+      "mm": 352.4,
+      "source": "https://www.buildsite.com/pdf/jlindustries/Ambassador-Series-Steel-Fire-Extinguisher-Cabinets-Product-Data-2972597.pdf",
+      "says": "13-7/8 in"
+     },
+     {
+      "on": "trim",
+      "span": "z",
+      "mm": 695.3,
+      "source": "https://www.buildsite.com/pdf/jlindustries/Ambassador-Series-Steel-Fire-Extinguisher-Cabinets-Product-Data-2972597.pdf",
+      "says": "27-3/8 in"
+     },
+     {
+      "on": "trim",
+      "span": "y",
+      "mm": 184.2,
+      "source": "https://ameraproducts.com/JL-Ambassador-Surface-Mounted-Fire-Extinguisher-1013F10.htm",
+      "says": "7-1/4 in"
+     }
+    ]
+   },
+   {
+    "part": "pane",
+    "real_name": "clear glazing",
+    "number": "F10 style"
+   },
+   {
+    "part": "door",
+    "real_name": "full glazed door with continuous hinge",
+    "number": "F10 style"
+   },
+   {
+    "part": "handle",
+    "real_name": "pull handle with roller catch",
+    "number": "none: named in the product data"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "switchgear-box",
+    "name": "Steel wall box with hinged cover",
+    "parts": [
+     "box",
+     "trim",
+     "door"
+    ],
+    "how": "one build at five sizes",
+    "also_in": [
+     "breaker-box",
+     "power-box",
+     "outdoor-power-box",
+     "fire-hose-box"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g3-firebox-jl": {

@@ -32,7 +32,7 @@
    "Cloth has no hems, seams or tension folds"
   ],
   "keep": "Hoop form, two cross tubes, clamp idea",
-  "picture": "privacy-screen.jpg"
+  "picture": "Plans/2-ward-equipment/current/privacy-screen.jpg"
  },
  "counterpart": {
   "variant": "Winco 364 four-panel folding ward screen on the caster legs of the same maker, bent steel tube, cloth between cross tubes",
@@ -266,6 +266,9 @@
     "two wheels 16 mm with 14 mm gap",
     "hair in the gap",
     "one hood cracked"
+   ],
+   "shared_part": [
+    "caster-stem-3in"
    ]
   },
   {
@@ -314,9 +317,9 @@
    "drive": "slot",
    "finish": "zinc",
    "size_mm": [
-    9,
-    9,
-    4
+    10.0,
+    10.0,
+    3.8
    ],
    "count": 6,
    "where": "one per clamp, three joints with two clamps",
@@ -324,6 +327,15 @@
     "g2-privacy-screen-winco",
     "g2-privacy-screen-vintage",
     "g2-privacy-screen-painted"
+   ],
+   "standard": "pan-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 5: 0.8 | 10 | 3.8 | 2 | 5.3 | 5",
+   "measured": [
+    9,
+    9,
+    4
    ]
   },
   {
@@ -341,7 +353,8 @@
    "where": "top and bottom hem of each cloth",
    "photos": [
     "g2-privacy-screen-cloth"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -582,12 +595,12 @@
  "lods": [
   {
    "level": "LOD0",
-   "triangles": 13500,
+   "triangles": 8000,
    "keeps": "four panels, cloth with folds, clamps"
   },
   {
    "level": "LOD1",
-   "triangles": 5000,
+   "triangles": 4000,
    "keeps": "cloth folds in the normal map, 8 sided tubes"
   },
   {
@@ -621,7 +634,8 @@
  "reuse": [
   "caster form shared with other small ward stands",
   "cotton weave shared with hospital bed",
-  "laundry stamp style shared with bed linen"
+  "laundry stamp style shared with bed linen",
+  "Shared part caster-stem-3in (Swivel caster, stem mount): casters"
  ],
  "decisions": [
   {
@@ -707,6 +721,82 @@
    "prison riot and infirmary room (sr2_intsrmisprison02), several panels"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "hoops",
+   "cross-tubes",
+   "cloth",
+   "stripes",
+   "clamps",
+   "casters",
+   "end-plugs",
+   "ties"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Winco 363, 364 and 365 customer instructions",
+    "source": "https://manualmachine.com/winco/3659/1805905-user-manual",
+    "page": "page 1",
+    "shows": "four panel screen: frame, legs, end caps, panel, rods with count, bolt sizes"
+   },
+   {
+    "kind": "assembly plan",
+    "title": "Winco customer instructions for screens",
+    "source": "https://rehabmart.com/pdfs/customer_instructions~1.pdf",
+    "page": "page 1-4",
+    "shows": "legs to frame, caster inserts, casters"
+   }
+  ],
+  "parts": [
+   {
+    "part": "hoops",
+    "real_name": "complete frame, two wing and two mid frames",
+    "number": "none: listed by name and count"
+   },
+   {
+    "part": "casters",
+    "real_name": "caster in caster insert",
+    "number": "none: listed by name and count"
+   },
+   {
+    "part": "end-plugs",
+    "real_name": "end cap, eight",
+    "number": "none: listed by name and count"
+   },
+   {
+    "part": "cloth",
+    "real_name": "panel on rod and rod spring",
+    "number": "none: listed by name and count"
+   },
+   {
+    "part": "cross-tubes",
+    "real_name": "rod, eight",
+    "number": "none: listed by name and count"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "caster-stem-3in",
+    "name": "Swivel caster, stem mount",
+    "parts": [
+     "casters"
+    ],
+    "how": "one build, wheel size changes",
+    "also_in": [
+     "iv-stand-with-monitor",
+     "office-chair"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g2-privacy-screen-flat": {
    "object": "privacy screen",
@@ -746,6 +836,11 @@
   "g2-privacy-screen-caster": {
    "object": "privacy screen",
    "source": "https://ocelco.com/healthline-replacement-twin-wheel-composite-caster-set/",
+   "license": "unstated, reference use only"
+  },
+  "g2-privacy-screen-winco": {
+   "object": "Winco 364 four-panel folding screen, maker picture on its web site in 2007",
+   "source": "https://web.archive.org/web/20070831150055im_/http://www.wincomfg.com/Admin/ProductImages/364.jpg",
    "license": "unstated, reference use only"
   }
  }

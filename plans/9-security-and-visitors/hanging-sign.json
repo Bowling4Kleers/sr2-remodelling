@@ -141,6 +141,16 @@
    "details": [
     "corners open by 1",
     "dent near the lower right"
+   ],
+   "shared_part": [
+    "sign-blank"
+   ],
+   "made_from": [
+    {
+     "model": "14-docks/traffic-signal",
+     "part": "plate",
+     "change": "folded edges, stencil letters"
+    }
    ]
   },
   {
@@ -196,6 +206,16 @@
    "details": [
     "slightly bent, not equal",
     "threaded last 60 mm at the top"
+   ],
+   "shared_part": [
+    "threaded-rod-hanger"
+   ],
+   "made_from": [
+    {
+     "model": "10-prison-services/pipe-hangers",
+     "part": "H1-rod",
+     "change": "thinner, painted"
+    }
    ]
   },
   {
@@ -214,6 +234,16 @@
    "details": [
     "added, since the rods end bare in the original",
     "two screws each"
+   ],
+   "shared_part": [
+    "threaded-rod-hanger"
+   ],
+   "made_from": [
+    {
+     "model": "10-prison-services/pipe-hangers",
+     "part": "H2-ceiling-flange",
+     "change": "smaller, round"
+    }
    ]
   }
  ],
@@ -234,7 +264,11 @@
    "photos": [
     "g9-sign-norte",
     "g9-sign-edge"
-   ]
+   ],
+   "standard": "hex-bolt-m22",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 22: 2.5 | 32 | 14.22 | 13.78 | 14.35 | 13.65"
   },
   {
    "id": "plate-screws",
@@ -243,14 +277,23 @@
    "drive": "slotted",
    "finish": "dark",
    "size_mm": [
-    9,
-    9,
-    3
+    8.8,
+    8.8,
+    3.3
    ],
    "count": 4,
    "where": "two in every ceiling plate",
    "photos": [
     "g9-sign-edge"
+   ],
+   "standard": "round-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 10: A 0.359/0.334, H 0.137/0.123 in",
+   "measured": [
+    9,
+    9,
+    3
    ]
   }
  ],
@@ -268,7 +311,8 @@
     380
    ],
    "place": "front, two lines",
-   "sits": "white stencil paint"
+   "sits": "white stencil paint; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   },
   {
    "id": "fac",
@@ -279,7 +323,8 @@
     190
    ],
    "place": "front, one line",
-   "sits": "white stencil paint"
+   "sits": "white stencil paint; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   }
  ],
  "materials": [
@@ -442,20 +487,24 @@
  },
  "lods": [
   {
-   "triangles": 900,
-   "keeps": "folds, lips, bolts, rods with 12 sides"
+   "triangles": 500,
+   "keeps": "folds, lips, bolts, rods with 12 sides",
+   "level": "LOD0"
   },
   {
-   "triangles": 340,
-   "keeps": "rods with 8 sides, no lips"
+   "triangles": 160,
+   "keeps": "rods with 8 sides, no lips",
+   "level": "LOD1"
   },
   {
-   "triangles": 90,
-   "keeps": "box, rods with 4 sides"
+   "triangles": 50,
+   "keeps": "box, rods with 4 sides",
+   "level": "LOD2"
   },
   {
-   "triangles": 20,
-   "keeps": "one box, two strips"
+   "triangles": 12,
+   "keeps": "one box, two strips",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -476,7 +525,13 @@
   "Hanging in the hall"
  ],
  "reuse": [
-  "stencil letters and arrows for all other words of the PI_IntSignage sheet"
+  "stencil letters and arrows for all other words of the PI_IntSignage sheet",
+  "Shared part sign-blank (Aluminum or steel sign plate): board",
+  "Can be made from traffic-signal plate: board (folded edges, stencil letters)",
+  "Shared part threaded-rod-hanger (Threaded rod, ceiling flange, pipe clamp): rods",
+  "Can be made from pipe-hangers H1-rod: rods (thinner, painted)",
+  "Shared part threaded-rod-hanger (Threaded rod, ceiling flange, pipe clamp): ceiling-plates",
+  "Can be made from pipe-hangers H2-ceiling-flange: ceiling-plates (smaller, round)"
  ],
  "decisions": [
   {
@@ -491,6 +546,99 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "back-lips",
+   "rods"
+  ]
+ },
+ "class": "sheet",
+ "limits": [
+  {
+   "feature": "board",
+   "original": "A thick block",
+   "real": "Folded tray, open at the back",
+   "photos": [
+    "g9-sign-back"
+   ],
+   "build": "Tray with lips and stiffener"
+  },
+  {
+   "feature": "letters",
+   "original": "Sharp picture letters",
+   "real": "Stencil letters with bridges and overspray",
+   "photos": [
+    "g9-stencil-wall"
+   ],
+   "build": "Stencil bridges, thin worn paint"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison corridors"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "no maker: 16 gauge plate with folded edge; rod and ceiling plate from a hanger catalogue",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "threaded-rod-hanger",
+    "name": "Threaded rod, ceiling flange, pipe clamp",
+    "parts": [
+     "rods",
+     "ceiling-plates"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "pipe-hangers",
+     "pipes",
+     "coal-air-duct",
+     "wall-vent-ducts"
+    ]
+   },
+   {
+    "kit": "sign-blank",
+    "name": "Aluminum or steel sign plate",
+    "parts": [
+     "board"
+    ],
+    "how": "one build at four sizes",
+    "also_in": [
+     "traffic-signal",
+     "cell-sign",
+     "warning-sign"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "rods",
+    "made_from": "pipe-hangers H1-rod",
+    "change": "thinner, painted"
+   },
+   {
+    "part": "ceiling-plates",
+    "made_from": "pipe-hangers H2-ceiling-flange",
+    "change": "smaller, round"
+   },
+   {
+    "part": "board",
+    "made_from": "traffic-signal plate",
+    "change": "folded edges, stencil letters"
+   }
+  ]
+ },
  "photo_sources": {
   "g9-sign-norte": {
    "object": "hanging sign",

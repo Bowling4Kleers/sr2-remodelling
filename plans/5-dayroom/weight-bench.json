@@ -168,6 +168,9 @@
     "upper sheet and side strip meet in a double top-stitched seam",
     "vertical joining seam in the middle of each narrow end",
     "vinyl folded under the board 30 mm wide"
+   ],
+   "shared_part": [
+    "gym-pad"
    ]
   },
   {
@@ -188,6 +191,9 @@
     "staples every 25 to 35 mm around the folded vinyl",
     "cloth hangs 4 mm between the brackets",
     "folded corners with three pleats"
+   ],
+   "shared_part": [
+    "gym-pad"
    ]
   },
   {
@@ -207,6 +213,9 @@
    "details": [
     "end plates ground smooth",
     "two through holes for bracket bolts"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -228,6 +237,9 @@
     "bead with fine ripples 2 mm apart",
     "small spatter dots near the bead",
     "one dent at knee height 1.5 mm deep"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -248,6 +260,9 @@
    "details": [
     "lower face scraped to bare rusty steel",
     "slight rock: one end 1 mm higher"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -267,6 +282,9 @@
    "details": [
     "one cap cracked across a corner",
     "one cap stands out 2 mm on one side"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -285,6 +303,9 @@
    "details": [
     "rounded free corners 5 mm",
     "slotted hole 9 x 14 mm in the upper flange"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   }
  ],
@@ -304,7 +325,11 @@
    "where": "below each bracket, up into the board",
    "photos": [
     "g5-bench-manual"
-   ]
+   ],
+   "standard": "hex-bolt-5-16",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "5/16: 18 | 24 | - | 0.219 | 0.298 | 0.875 | 1.125 | 0.552 | 0.5"
   },
   {
    "id": "through-bolts",
@@ -313,14 +338,23 @@
    "drive": "hex wrench",
    "finish": "zinc plated, rust at the thread end",
    "size_mm": [
-    19,
-    19,
-    8
+    19.0,
+    19.0,
+    7.68
    ],
    "count": 2,
    "where": "across the center tube, one per bracket pair",
    "photos": [
     "g5-bench-manual"
+   ],
+   "standard": "hex-bolt-m12",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 12: 1.75 | 19 | 7.68 | 7.32 | 7.79 | 7.21",
+   "measured": [
+    19,
+    19,
+    8
    ]
   },
   {
@@ -338,7 +372,8 @@
    "where": "folded vinyl edge under the board",
    "photos": [
     "g5-bench-tipped"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -591,20 +626,24 @@
  },
  "lods": [
   {
-   "triangles": 9000,
-   "keeps": "stitches, wrinkles, weld beads, brackets, bolts, staples"
+   "triangles": 8000,
+   "keeps": "stitches, wrinkles, weld beads, brackets, bolts, staples",
+   "level": "LOD0"
   },
   {
    "triangles": 3400,
-   "keeps": "pad crown and wrinkles, welds simple, brackets"
+   "keeps": "pad crown and wrinkles, welds simple, brackets",
+   "level": "LOD1"
   },
   {
    "triangles": 1100,
-   "keeps": "soft pad, tubes with rounded edges, caps"
+   "keeps": "soft pad, tubes with rounded edges, caps",
+   "level": "LOD2"
   },
   {
    "triangles": 300,
-   "keeps": "pad box with crown, legs, center tube, feet"
+   "keeps": "pad box with crown, legs, center tube, feet",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -627,7 +666,17 @@
  ],
  "reuse": [
   "tube, weld and end cap set shared with the dumbbell rack where sizes agree",
-  "grey vinyl can serve other gym pads"
+  "grey vinyl can serve other gym pads",
+  "Shared part gym-pad (Vinyl gym pad): pad",
+  "Can become bench-press pad-body: pad",
+  "Can become sit-up-bench pad: pad",
+  "Shared part gym-pad (Vinyl gym pad): pad-board",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): center-tube",
+  "Can become bench-press center-tube: center-tube",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): legs",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): feet",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): end-caps",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): brackets"
  ],
  "decisions": [
   {
@@ -710,6 +759,99 @@
  "shared": {
   "single": "One bench in the weight area of the prison yard, chunk 151 of the game map, beside the rack and loose dumbbells."
  },
+ "needs": {
+  "photo of the part alone": [
+   "feet",
+   "end-caps",
+   "brackets"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "Legend Fitness catalogue, free weight page 10-2",
+    "source": "https://www.legendfitness.com/wp-content/uploads/catalog_10-2-freeweight.pdf",
+    "page": "page 2",
+    "shows": "3100 bench: pad size and height, fully welded, no fasteners"
+   }
+  ],
+  "parts": [
+   {
+    "part": "pad",
+    "real_name": "upholstered pad",
+    "number": "3100",
+    "sizes": [
+     {
+      "on": "pad",
+      "span": "long",
+      "mm": 1155.7,
+      "source": "https://www.legendfitness.com/wp-content/uploads/catalog_10-2-freeweight.pdf",
+      "says": "45-1/2 in"
+     },
+     {
+      "on": "pad",
+      "span": "middle",
+      "mm": 266.7,
+      "source": "https://www.legendfitness.com/wp-content/uploads/catalog_10-2-freeweight.pdf",
+      "says": "10-1/2 in"
+     },
+     {
+      "on": "pad",
+      "span": "top height",
+      "mm": 482.6,
+      "source": "https://www.legendfitness.com/wp-content/uploads/catalog_10-2-freeweight.pdf",
+      "says": "19 in from the floor"
+     }
+    ]
+   },
+   {
+    "part": "center-tube",
+    "real_name": "3 in square 11 gauge tube, welded",
+    "number": "3100"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "gym-tube",
+    "name": "Gym frame tube, end cap, bolted plate",
+    "parts": [
+     "center-tube",
+     "legs",
+     "feet",
+     "end-caps",
+     "brackets"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "bench-press",
+     "sit-up-bench",
+     "barbell-rack",
+     "dumbbell-rack"
+    ]
+   },
+   {
+    "kit": "gym-pad",
+    "name": "Vinyl gym pad",
+    "parts": [
+     "pad",
+     "pad-board"
+    ],
+    "how": "one build at four sizes",
+    "also_in": [
+     "bench-press",
+     "sit-up-bench"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g5-bench-legend": {
    "object": "weight bench",
@@ -734,6 +876,21 @@
   "g5-bench-tipped": {
    "object": "weight bench",
    "source": "https://www.fitnessfactory.com/item/body-solid-flat-bench/",
+   "license": "unstated, reference use only"
+  },
+  "g5-bench-legend-2006": {
+   "object": "Legend Fitness 3100 utility flat bench, picture archived May 2006, enlarged six times",
+   "source": "https://web.archive.org/web/20060509161424/http://www.legendfitness.com:80/smallimages/s3100.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-bench-york-2007": {
+   "object": "York flat bench, picture archived February 2007, enlarged three times",
+   "source": "https://web.archive.org/web/20070215190927/http://www.yorkbarbell.com/images/flat_bench.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g5-bench-york-2006": {
+   "object": "York flat bench, picture archived May 2006, enlarged three times",
+   "source": "https://web.archive.org/web/20060507193102/http://www.yorkbarbell.com:80/images/flat_benches.jpg",
    "license": "unstated, reference use only"
   }
  }

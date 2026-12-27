@@ -57,7 +57,8 @@
    "where": "upper edge of the month pad, 90 mm left and right of the middle",
    "photos": [
     "g12-ca-bank"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "wall-nail",
@@ -74,7 +75,11 @@
    "where": "middle of the upper edge",
    "photos": [
     "g12-ca-hang"
-   ]
+   ],
+   "standard": "nail-6d",
+   "known": "standard",
+   "source": "https://us.misumi-ec.com/blog/nail-size-chart-and-nail-diameter-table/",
+   "says": "6d: length 51mm, shank 0.113 in, head 9/32″"
   }
  ],
  "moving": [],
@@ -91,7 +96,8 @@
     12
    ],
    "place": "middle, below the photo",
-   "sits": "flat print"
+   "sits": "flat print",
+   "only_here": false
   },
   {
    "id": "days",
@@ -102,7 +108,8 @@
     131
    ],
    "place": "month pad",
-   "sits": "flat print"
+   "sits": "flat print",
+   "only_here": false
   },
   {
    "id": "bank-logo",
@@ -117,7 +124,8 @@
    "brand": "Darfillinx Bank",
    "brand_file": "Library/brands/logos/darfillinx-bank.png",
    "brand_texture": "babank_sign01_gl",
-   "brand_use": "the cut artwork itself, sharp up to 38 mm"
+   "brand_use": "the cut artwork itself, sharp up to 38 mm",
+   "only_here": false
   },
   {
    "id": "notes",
@@ -128,10 +136,13 @@
     8
    ],
    "place": "five day fields",
-   "sits": "red and black pen"
+   "sits": "red and black pen; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   }
  ],
- "reuse": [],
+ "reuse": [
+  "Can be made from ward-log page-block: month-pad (thin, stapled top, calendar print)"
+ ],
  "open": [],
  "dimensions": [
   {
@@ -254,6 +265,13 @@
    "details": [
     "rest strips of torn months below the staple line",
     "sheet edges fanned"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/ward-log",
+     "part": "page-block",
+     "change": "thin, stapled top, calendar print"
+    }
    ]
   },
   {
@@ -431,20 +449,24 @@
  },
  "lods": [
   {
-   "triangles": 620,
-   "keeps": "bowed sheets with 8 x 8 grid, curled corner, strip, nail, staples"
+   "triangles": 500,
+   "keeps": "bowed sheets with 8 x 8 grid, curled corner, strip, nail, staples",
+   "level": "LOD0"
   },
   {
-   "triangles": 240,
-   "keeps": "bowed sheets 4 x 4, strip, nail"
+   "triangles": 160,
+   "keeps": "bowed sheets 4 x 4, strip, nail",
+   "level": "LOD1"
   },
   {
-   "triangles": 70,
-   "keeps": "board and one bowed sheet"
+   "triangles": 50,
+   "keeps": "board and one bowed sheet",
+   "level": "LOD2"
   },
   {
    "triangles": 12,
-   "keeps": "flat box with the picture"
+   "keeps": "flat box with the picture",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -477,6 +499,70 @@
   }
  ],
  "simple": true,
+ "needs": {
+  "photo of the part alone": [
+   "backer",
+   "tin-strip",
+   "nail"
+  ]
+ },
+ "class": "sheet",
+ "limits": [
+  {
+   "feature": "paper",
+   "original": "One flat card",
+   "real": "Pad of sheets on a tin strip, corners curling",
+   "photos": [
+    "g12-ca-curl"
+   ],
+   "build": "Four sheets with curl, tin strip, staples"
+  },
+  {
+   "feature": "nail",
+   "original": "None, it floats on the wall",
+   "real": "Hole and nail, paper torn round it",
+   "photos": [
+    "g12-ca-hang"
+   ],
+   "build": "Nail with shadow and a worn hole"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison office",
+   "shops",
+   "police station"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US729427",
+    "source": "https://patents.google.com/patent/US729427/en",
+    "page": "page 1",
+    "shows": "calendar pad and its binding strip"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "month-pad",
+    "made_from": "ward-log page-block",
+    "change": "thin, stapled top, calendar print"
+   }
+  ]
+ },
  "photo_sources": {
   "g12-ca-bank": {
    "object": "wall calendar",

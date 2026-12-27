@@ -303,14 +303,23 @@
    "drive": "3/8 inch hex",
    "finish": "zinc",
    "size_mm": [
-    14,
-    14,
-    8
+    14.3,
+    14.3,
+    6.35
    ],
    "count": 4,
    "where": "flange slots",
    "photos": [
     "g1-campan-parts"
+   ],
+   "standard": "hex-bolt-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/8: 16 | 24 | - | 0.25 | 0.360 | 1 | 1.25 | 0.620 | 0.563",
+   "measured": [
+    14,
+    14,
+    8
    ]
   },
   {
@@ -320,14 +329,23 @@
    "drive": "Phillips no. 2",
    "finish": "zinc",
    "size_mm": [
-    9,
-    9,
-    3.5
+    10.0,
+    10.0,
+    3.8
    ],
    "count": 1,
    "where": "rear of the ring",
    "photos": [
     "g1-campan-post"
+   ],
+   "standard": "pan-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 5: 0.8 | 10 | 3.8 | 2 | 5.3 | 5",
+   "measured": [
+    9,
+    9,
+    3.5
    ]
   },
   {
@@ -337,14 +355,23 @@
    "drive": "Phillips no. 2",
    "finish": "zinc, grey over paint",
    "size_mm": [
-    7.5,
-    7.5,
-    2.6
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 4,
    "where": "laps of the end caps",
    "photos": [
     "pc-screws"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    7.5,
+    7.5,
+    2.6
    ]
   },
   {
@@ -354,14 +381,23 @@
    "drive": "Phillips no. 2",
    "finish": "zinc",
    "size_mm": [
-    7.5,
-    7.5,
-    2.6
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 1,
    "where": "cable ear",
    "photos": [
     "pc-screws"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    7.5,
+    7.5,
+    2.6
    ]
   }
  ],
@@ -632,19 +668,23 @@
  "lods": [
   {
    "triangles": 4200,
-   "keeps": "folds, cap laps, collar, screw heads, 16 sided cable; gland ribs, weld ripple and tie teeth in the normal map"
+   "keeps": "folds, cap laps, collar, screw heads, 16 sided cable; gland ribs, weld ripple and tie teeth in the normal map",
+   "level": "LOD0"
   },
   {
    "triangles": 1400,
-   "keeps": "gland and bolts simple, 10 sided cable; outline within 1 percent"
+   "keeps": "gland and bolts simple, 10 sided cable; outline within 1 percent",
+   "level": "LOD1"
   },
   {
    "triangles": 420,
-   "keeps": "pan with slopes, collar, 6 sided cable; outline within 2 percent"
+   "keeps": "pan with slopes, collar, 6 sided cable; outline within 2 percent",
+   "level": "LOD2"
   },
   {
    "triangles": 150,
-   "keeps": "pan and 4 sided cable with 6 bends; outline within 4 percent"
+   "keeps": "pan and 4 sided cable with 6 bends; outline within 4 percent",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -743,6 +783,91 @@
    "Midshift office, above the camera 10415",
    "any ceiling camera of this kind"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "pan-body",
+   "end-caps",
+   "ceiling-screws",
+   "cable-gland",
+   "cable-ear"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Peerless CMJ470 assembly instructions, sheet 128-9176-1",
+    "source": "https://peerless-av.com/_product-assets/en-us/10579127/Assembly-Instructions.pdf",
+    "page": "page 6",
+    "shows": "the four listed parts with number and count"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Peerless CMJ470 technical data sheet, sheet 128-9574-2",
+    "source": "https://peerless-av.com/_product-assets/en-us/10579127/Product-Datasheet.pdf",
+    "page": "page 1",
+    "shows": "ceiling plate from three sides with sizes"
+   }
+  ],
+  "parts": [
+   {
+    "part": "pan-body",
+    "real_name": "ceiling plate",
+    "number": "128-1039 (white 128-2039)",
+    "sizes": [
+     {
+      "on": "pan-body",
+      "span": "long",
+      "mm": 457.0,
+      "source": "https://peerless-av.com/_product-assets/en-us/10579127/Product-Datasheet.pdf",
+      "says": "18 in 457 mm"
+     },
+     {
+      "on": "pan-body",
+      "span": "holes",
+      "mm": 406.0,
+      "source": "https://peerless-av.com/_product-assets/en-us/10579127/Product-Datasheet.pdf",
+      "says": "16 in 406 mm between slots"
+     },
+     {
+      "on": "pan-body",
+      "span": "middle",
+      "mm": 88.0,
+      "source": "https://peerless-av.com/_product-assets/en-us/10579127/Product-Datasheet.pdf",
+      "says": "3.45 in 88 mm"
+     },
+     {
+      "on": "pan-body",
+      "span": "slot",
+      "mm": 9.0,
+      "source": "https://peerless-av.com/_product-assets/en-us/10579127/Product-Datasheet.pdf",
+      "says": "slots 1.35 x .35 in, 34 x 9 mm"
+     }
+    ]
+   },
+   {
+    "part": "end-caps",
+    "real_name": "end cap, two",
+    "number": "2PT-22CA01D (white 2PT-22CA01F)"
+   },
+   {
+    "part": "ceiling-screws",
+    "real_name": "#14 x 2-1/2 in wood screw, four",
+    "number": "5S1-015-C03"
+   },
+   {
+    "part": "post-ring",
+    "real_name": "threaded fitting 1-1/2 in - 11.5 NPS, part of the plate",
+    "number": "none: part of plate 128-1039"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
  },
  "photo_sources": {
   "g1-campan-below": {

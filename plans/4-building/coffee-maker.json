@@ -309,7 +309,10 @@
     "dust ring",
     "flat sole"
    ],
-   "count": 4
+   "count": 4,
+   "shared_part": [
+    "rubber-foot"
+   ]
   },
   {
    "id": "cord",
@@ -330,6 +333,16 @@
     "yellow-grey at the plug",
     "kinks of the packing",
     "coffee splash near the machine"
+   ],
+   "shared_part": [
+    "power-cord"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/microwave",
+     "part": "cord",
+     "change": "shorter"
+    }
    ]
   },
   {
@@ -350,6 +363,9 @@
     "blade with fine marks",
     "grey fingerprints",
     "no ground pin, as photographed"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   }
  ],
@@ -361,14 +377,23 @@
    "drive": "Phillips, one with a slot insert",
    "finish": "zinc, brown stained",
    "size_mm": [
-    7,
-    7,
+    6.68,
+    6.68,
     14
    ],
    "count": 4,
    "where": "posts of the bottom plate",
    "photos": [
     "g4-coffeebottom"
+   ],
+   "standard": "pan-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 6: A 0.27/0.256, H 0.082/0.072 in",
+   "measured": [
+    7,
+    7,
+    14
    ]
   },
   {
@@ -378,14 +403,23 @@
    "drive": "Phillips",
    "finish": "steel",
    "size_mm": [
-    6,
-    6,
+    6.35,
+    6.35,
     20
    ],
    "count": 1,
    "where": "steel band behind the handle",
    "photos": [
     "g4-mrcoffee3"
+   ],
+   "standard": "round-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 6: A 0.26/0.24, H 0.103/0.091 in",
+   "measured": [
+    6,
+    6,
+    20
    ]
   }
  ],
@@ -1063,7 +1097,11 @@
  ],
  "reuse": [
   "outlet slots of the outlet plan",
-  "rocker form shared in type with the water cooler, other size"
+  "rocker form shared in type with the water cooler, other size",
+  "Shared part rubber-foot (Screw-on rubber foot): feet",
+  "Shared part power-cord (Power cord and plug): cord",
+  "Can be made from microwave cord: cord (shorter)",
+  "Shared part power-cord (Power cord and plug): plug"
  ],
  "open": [],
  "original": {
@@ -1149,20 +1187,24 @@
  },
  "lods": [
   {
-   "triangles": 15000,
-   "keeps": "glass walls, coffee, scale, switches, cord, underside"
+   "triangles": 12000,
+   "keeps": "glass walls, coffee, scale, switches, cord, underside",
+   "level": "LOD0"
   },
   {
    "triangles": 5000,
-   "keeps": "switch frames and slots in the normal map"
+   "keeps": "switch frames and slots in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 1500,
-   "keeps": "body with 12 front sides, jug with 16 sides"
+   "keeps": "body with 12 front sides, jug with 16 sides",
+   "level": "LOD2"
   },
   {
    "triangles": 380,
-   "keeps": "original build"
+   "keeps": "original build",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -1252,6 +1294,131 @@
    "police, tattoo, shops and homes, 21 in 9 parts of the game"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "shell",
+   "trim-lines",
+   "top-cover",
+   "water-lid",
+   "basket-outlet",
+   "badge",
+   "jug",
+   "coffee",
+   "collar-and-lid",
+   "handle",
+   "cup-scale",
+   "base-plate",
+   "feet",
+   "cord",
+   "plug"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "service manual",
+    "title": "Mr. Coffee manual",
+    "source": "https://images.thdstatic.com/catalog/pdfImages/c5/c599fae6-4f0e-430b-a486-eee3f6548ac8.pdf",
+    "page": "page 1",
+    "shows": "parts named: lid, basket, decanter, plate, switch, cup scale"
+   },
+   {
+    "kind": "service manual",
+    "title": "Mr. Coffee instruction book",
+    "source": "https://archive.org/download/manualsonline-id-6ed19797-2770-404f-aa80-094127d73ecc/6ed19797-2770-404f-aa80-094127d73ecc.pdf",
+    "page": "page 1",
+    "shows": "parts drawing with names"
+   }
+  ],
+  "parts": [
+   {
+    "part": "jug",
+    "real_name": "decanter",
+    "number": "none: named on the parts drawing"
+   },
+   {
+    "part": "basket-outlet",
+    "real_name": "brew basket with pause valve",
+    "number": "none: named on the parts drawing"
+   },
+   {
+    "part": "water-lid",
+    "real_name": "reservoir lid",
+    "number": "none: named on the parts drawing"
+   },
+   {
+    "part": "warming-plate",
+    "real_name": "warming plate",
+    "number": "none: named on the parts drawing"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "cord",
+     "plug"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "dvd-player",
+     "floor-fan",
+     "floor-fan-with-cord",
+     "fridge",
+     "microwave",
+     "water-cooler",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "bench-scale",
+     "hotplate",
+     "x-ray-illuminator",
+     "power-strip"
+    ]
+   },
+   {
+    "kit": "rubber-foot",
+    "name": "Screw-on rubber foot",
+    "parts": [
+     "feet"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "compact-scale",
+     "hotplate",
+     "dvd-player",
+     "desk-phone",
+     "microwave",
+     "broken-tv",
+     "bench-scale",
+     "computer",
+     "printer"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "cord",
+    "made_from": "microwave cord",
+    "change": "shorter"
+   }
+  ]
+ },
  "photo_sources": {
   "g4-mrcoffee2": {
    "object": "coffee maker",
@@ -1296,6 +1463,16 @@
   "g4-coffeebottom": {
    "object": "coffee maker",
    "source": "https://www.shareyourrepair.com/2017/04/repair-leaking-cuisinart-coffee-maker.html",
+   "license": "unstated, reference use only"
+  },
+  "g4-coffee2001b": {
+   "object": "coffee-maker",
+   "source": "https://web.archive.org/web/20010706050518/http://mrcoffee.com:80/images/product/760.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g4-coffee2001": {
+   "object": "coffee-maker",
+   "source": "https://web.archive.org/web/20010706051541/http://mrcoffee.com:80/images/product/752.jpg",
    "license": "unstated, reference use only"
   }
  }

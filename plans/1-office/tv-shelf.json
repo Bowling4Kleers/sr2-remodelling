@@ -180,6 +180,13 @@
     "rear edge with fine saw marks",
     "grain along the length",
     "ring mark and fan foot marks on top"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/coffee-table",
+     "part": "top-panel",
+     "change": "long, bowed front"
+    }
    ]
   },
   {
@@ -391,6 +398,9 @@
     "sunk nail head",
     "flat rubbed face",
     "ring of dirt"
+   ],
+   "shared_part": [
+    "nail-glide"
    ]
   }
  ],
@@ -411,24 +421,31 @@
    "photos": [
     "g1-tvs-hardware",
     "g1-tvs-nails"
-   ]
+   ],
+   "standard": "nail-2d",
+   "known": "standard",
+   "source": "https://us.misumi-ec.com/blog/nail-size-chart-and-nail-diameter-table/",
+   "says": "2d: length 25mm, shank 0.072 in, head 5/32″"
   },
   {
    "id": "batten",
-   "type": "no. 6 x 5/8 wood screw",
-   "head": "large pan",
+   "type": "7/8 inch large head screw, number 17S",
+   "head": "large flat round with a ring",
    "drive": "Phillips no. 2",
    "finish": "black",
    "size_mm": [
-    10,
-    10,
+    11.2,
+    11.2,
     2
    ],
-   "count": 3,
+   "count": 2,
    "where": "batten over the seam",
    "photos": [
     "g1-tvs-hardware"
-   ]
+   ],
+   "known": "special",
+   "source": "Sauder 426307 instruction sheet, page 4",
+   "says": "BLACK 7/8\" LARGE HEAD SCREW - 2, shown actual size; head measured on the sheet at 150 dots per inch"
   },
   {
    "id": "bottom",
@@ -437,16 +454,21 @@
    "drive": "Phillips no. 2",
    "finish": "black",
    "size_mm": [
-    8.5,
-    8.5,
-    0
+    7.26,
+    7.26,
+    2.54
    ],
    "count": 4,
    "where": "lower face of the bottom board into the sides",
    "photos": [
     "g1-tvs-bottom",
     "g1-tvs-hardware"
-   ]
+   ],
+   "standard": "flat-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FLAT 8: A 0.287/0.285, H 0.1/None in",
+   "size_note": "flat no. 8 head, 8.5 is the sharp outer edge"
   },
   {
    "id": "blocks",
@@ -455,15 +477,20 @@
    "drive": "Phillips no. 2",
    "finish": "yellow zinc",
    "size_mm": [
-    8.5,
-    8.5,
-    0
+    7.26,
+    7.26,
+    2.54
    ],
    "count": 11,
    "where": "corner blocks and cross rails",
    "photos": [
     "g1-tvs-frame"
-   ]
+   ],
+   "standard": "flat-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FLAT 8: A 0.287/0.285, H 0.1/None in",
+   "size_note": "flat no. 8 head, 8.5 is the sharp outer edge"
   }
  ],
  "moving": [
@@ -728,20 +755,24 @@
  },
  "lods": [
   {
-   "triangles": 9800,
-   "keeps": "rounded edges, strip joints, pegs, nails, sagged shelves, batten, blocks, glides"
+   "triangles": 8000,
+   "keeps": "rounded edges, strip joints, pegs, nails, sagged shelves, batten, blocks, glides",
+   "level": "LOD0"
   },
   {
    "triangles": 3000,
-   "keeps": "rounded edges in one step, pegs and nails by relief, bow in 8 parts; outline within 1 percent"
+   "keeps": "rounded edges in one step, pegs and nails by relief, bow in 8 parts; outline within 1 percent",
+   "level": "LOD1"
   },
   {
    "triangles": 760,
-   "keeps": "case, plinth slope, shelves and bow in 6 parts; outline within 2 percent"
+   "keeps": "case, plinth slope, shelves and bow in 6 parts; outline within 2 percent",
+   "level": "LOD2"
   },
   {
    "triangles": 170,
-   "keeps": "plain boxes with bow in 4 parts and dark inside; outline within 4 percent"
+   "keeps": "plain boxes with bow in 4 parts and dark inside; outline within 4 percent",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -764,7 +795,11 @@
  ],
  "reuse": [
   "ULTOR wordmark",
-  "floor glides are a new small part, also usable under other wooden furniture"
+  "floor glides are a new small part, also usable under other wooden furniture",
+  "Can be made from coffee-table top-panel: top-board (long, bowed front)",
+  "Can become book-shelf shelves: shelves",
+  "Can become book-shelf back-panel: back-panel",
+  "Shared part nail-glide (Nail-on glide): floor-glides"
  ],
  "decisions": [
   {
@@ -856,6 +891,83 @@
  ],
  "shared": {
   "single": "One shelf in the Midshift office; the second copy is the same room in the multiplayer map."
+ },
+ "needs": {
+  "photo of the part alone": [
+   "cable-hole-ring"
+  ],
+  "larger photo of the part": [
+   "corner-blocks"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Sauder 426307 five shelf bookcase, lot 564043",
+    "source": "https://cdn.shopify.com/s/files/1/2660/5202/files/426307.pdf",
+    "page": "page 3-4",
+    "shows": "panels A to G and all hardware with count"
+   }
+  ],
+  "parts": [
+   {
+    "part": "top-board",
+    "real_name": "F top",
+    "number": "none: letter F on the sheet"
+   },
+   {
+    "part": "sides",
+    "real_name": "A right end and B left end",
+    "number": "none: letters A and B on the sheet"
+   },
+   {
+    "part": "bottom-board",
+    "real_name": "C bottom",
+    "number": "none: letter C on the sheet"
+   },
+   {
+    "part": "shelves",
+    "real_name": "D adjustable shelf and G fixed shelf",
+    "number": "none: letters D and G on the sheet"
+   },
+   {
+    "part": "back-panel",
+    "real_name": "E back, nailed on with 43 nails",
+    "number": "none: letter E on the sheet"
+   },
+   {
+    "part": "shelf-rests",
+    "real_name": "shelf rest with rubber sleeve, 12",
+    "number": "10R and 2R"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "nail-glide",
+    "name": "Nail-on glide",
+    "parts": [
+     "floor-glides"
+    ],
+    "how": "one build",
+    "also_in": [
+     "coffee-table",
+     "dining-chair-a",
+     "visitor-chair"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "top-board",
+    "made_from": "coffee-table top-panel",
+    "change": "long, bowed front"
+   }
+  ]
  },
  "photo_sources": {
   "g1-tvs-front": {

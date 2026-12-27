@@ -316,6 +316,16 @@
     "tucked sheet corner folds at the foot",
     "piping cord along the vinyl corner",
     "ink laundry stamp near the foot"
+   ],
+   "shared_part": [
+    "mattress"
+   ],
+   "made_from": [
+    {
+     "model": "2-ward-equipment/gurney",
+     "part": "mattress",
+     "change": "longer, ticking cloth in place of vinyl"
+    }
    ]
   },
   {
@@ -336,6 +346,9 @@
     "stitched hem 25 wide with thread line",
     "pulled wrinkles across the hollow",
     "yellowish sweat stain rings at the upper body"
+   ],
+   "shared_part": [
+    "mattress"
    ]
   },
   {
@@ -355,6 +368,9 @@
     "seam line with 1.5 mm welt all round",
     "five folds fanning into the hollow",
     "open pillowcase mouth on one short side with a 30 hem"
+   ],
+   "shared_part": [
+    "mattress"
    ]
   }
  ],
@@ -366,7 +382,8 @@
    "drive": "external hex",
    "finish": "painted over, corners worn bright",
    "size_mm": [
-    9.5,
+    17.0,
+    6.56,
     60
    ],
    "count": 16,
@@ -374,6 +391,14 @@
    "photos": [
     "g8-bunk-gi-two-bolts",
     "g8-bunk-gi-bolted-tab"
+   ],
+   "standard": "hex-bolt-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 10: 1.5 | 17 | 6.56 | 6.22 | 6.69 | 6.11",
+   "measured": [
+    9.5,
+    60
    ]
   },
   {
@@ -390,7 +415,11 @@
    "where": "inner side of the posts behind each bolt",
    "photos": [
     "g8-bunk-gi-two-bolts"
-   ]
+   ],
+   "standard": "hex-nut-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_934",
+   "says": "M 10: 1.5 | 1 | / | 8 | 7.64 | 17 | 18.90"
   }
  ],
  "moving": [
@@ -431,7 +460,8 @@
     22
    ],
    "place": "foot end hem of each sheet",
-   "sits": "flat faded blue-black ink inside the cloth, no thickness"
+   "sits": "flat faded blue-black ink inside the cloth, no thickness",
+   "only_here": false
   },
   {
    "id": "scratches",
@@ -443,7 +473,8 @@
     60
    ],
    "place": "underside of the upper pan",
-   "sits": "cut 0.2 deep through paint"
+   "sits": "cut 0.2 deep through paint",
+   "only_here": false
   }
  ],
  "materials": [
@@ -648,20 +679,24 @@
  },
  "lods": [
   {
-   "triangles": 9800,
-   "keeps": "Rounded tubes, bolts, tabs, pan with stiffeners, cloth surface with folds (6200 of the triangles are cloth and pillows)"
+   "triangles": 8000,
+   "keeps": "Rounded tubes, bolts, tabs, pan with stiffeners, cloth surface with folds (6200 of the triangles are cloth and pillows)",
+   "level": "LOD0"
   },
   {
    "triangles": 3600,
-   "keeps": "Square tubes with one bevel, tabs as plates, bolts baked, cloth at one third"
+   "keeps": "Square tubes with one bevel, tabs as plates, bolts baked, cloth at one third",
+   "level": "LOD1"
   },
   {
    "triangles": 1050,
-   "keeps": "Plain tubes, deck slabs, mattress with crown and pillow hollow kept as large forms"
+   "keeps": "Plain tubes, deck slabs, mattress with crown and pillow hollow kept as large forms",
+   "level": "LOD2"
   },
   {
    "triangles": 300,
-   "keeps": "Boxes with the original outline: four posts, six rails, two decks, two bedding slabs, two pillows"
+   "keeps": "Boxes with the original outline: four posts, six rails, two decks, two bedding slabs, two pillows",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -688,7 +723,12 @@
  "reuse": [
   "blue-grey bunk paint also suits other painted cell steel",
   "pillow and sheet cloth can serve other beds",
-  "tally marks shared with cell-door and cell-bars"
+  "tally marks shared with cell-door and cell-bars",
+  "Shared part mattress (Mattress, sheet, pillow): mattresses",
+  "Can be made from gurney mattress: mattresses (longer, ticking cloth in place of vinyl)",
+  "Can become junk-mattress ticking: mattresses",
+  "Shared part mattress (Mattress, sheet, pillow): sheets-and-blankets",
+  "Shared part mattress (Mattress, sheet, pillow): pillows"
  ],
  "decisions": [
   {
@@ -715,6 +755,116 @@
    "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
   ],
   "keep": "outline, proportions and colors of the original"
+ },
+ "needs": {
+  "photo of the part alone": [
+   "posts",
+   "post-caps",
+   "feet",
+   "end-rails",
+   "deck-rails",
+   "mattresses",
+   "pillows"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "frame joints",
+   "original": "Boxes that touch",
+   "real": "Tabs with two bolts at each corner",
+   "photos": [
+    "g8-bunk-gi-two-bolts"
+   ],
+   "build": "Tabs, bolts and nuts at each corner"
+  },
+  {
+   "feature": "bedding",
+   "original": "One box with a sheet picture",
+   "real": "Mattress with sag, loose sheet and blanket",
+   "photos": [
+    "g8-bunk-gi-bunk-black"
+   ],
+   "build": "Sag, folds hanging over the edge, dented pillow"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison cells",
+   "barracks"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US895898",
+    "source": "https://patents.google.com/patent/US895898/en",
+    "page": "page 1",
+    "shows": "cross bars, long bars, corner posts, elbows, slats"
+   },
+   {
+    "kind": "standard",
+    "title": "CALPIA double tiered bunk bed",
+    "source": "https://catalog.calpia.ca.gov/product/double-tiered-bunk-bed",
+    "page": "page 1",
+    "shows": "sizes, gauges, finish"
+   }
+  ],
+  "parts": [
+   {
+    "part": "posts",
+    "real_name": "corner post",
+    "number": "ref 1"
+   },
+   {
+    "part": "deck-rails",
+    "real_name": "longitudinal bar",
+    "number": "ref 2"
+   },
+   {
+    "part": "end-rails",
+    "real_name": "cross bar",
+    "number": "ref 3"
+   },
+   {
+    "part": "deck-pans",
+    "real_name": "deck in place of slats",
+    "number": "ref 5"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "mattress",
+    "name": "Mattress, sheet, pillow",
+    "parts": [
+     "mattresses",
+     "sheets-and-blankets",
+     "pillows"
+    ],
+    "how": "mattress and ticking",
+    "also_in": [
+     "gurney",
+     "junk-mattress"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "mattresses",
+    "made_from": "gurney mattress",
+    "change": "longer, ticking cloth in place of vinyl"
+   }
+  ]
  },
  "photo_sources": {
   "g8-bunk-robben-room": {

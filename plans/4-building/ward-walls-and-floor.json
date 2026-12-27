@@ -213,7 +213,11 @@
    "photos": [
     "g4-trimnails",
     "g4-basetrim"
-   ]
+   ],
+   "standard": "nail-6d",
+   "known": "standard",
+   "source": "https://us.misumi-ec.com/blog/nail-size-chart-and-nail-diameter-table/",
+   "says": "6d: length 51mm, shank 0.113 in, head 9/32″"
   },
   {
    "id": "old-plugs",
@@ -230,7 +234,8 @@
    "where": "groups of two and four beside beds and shelves, z 1150 to 2100",
    "photos": [
     "g4-cornerpeel"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "floor-plugs",
@@ -247,7 +252,8 @@
    "where": "three groups of four on the floor where tables stood",
    "photos": [
     "g4-terrworn"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -785,7 +791,7 @@
    "https://www.bradhedges.com/post/precast-vs-poured-in-place-terrazzo",
    "https://www.grainger.com/product/ARMSTRONG-Ceiling-Tile-Fissured-5NGK3",
    "https://engineeringdiscoveries.com/how-to-install-a-suspended-ceiling/",
-   "README.md"
+   "WardDetail/README.md"
   ],
   "year": "about 1955, building method",
   "period": {
@@ -828,20 +834,24 @@
  },
  "lods": [
   {
-   "triangles": 42000,
-   "keeps": "broken corners, wood profiles, bars and lifted boards as geometry, inlay strips in the normal map"
+   "triangles": 35000,
+   "keeps": "broken corners, wood profiles, bars and lifted boards as geometry, inlay strips in the normal map",
+   "level": "LOD0"
   },
   {
-   "triangles": 16000,
-   "keeps": "flat boards, simple profiles"
+   "triangles": 15000,
+   "keeps": "flat boards, simple profiles",
+   "level": "LOD1"
   },
   {
    "triangles": 5200,
-   "keeps": "bands and boards in textures"
+   "keeps": "bands and boards in textures",
+   "level": "LOD2"
   },
   {
    "triangles": 1400,
-   "keeps": "original outline with chases"
+   "keeps": "original outline with chases",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -933,6 +943,30 @@
  ],
  "shared": {
   "single": "One room shell, the whole infirmary of the prison; the floor below it uses the same floor mesh in the game."
+ },
+ "needs": {
+  "larger photo of the part": [
+   "wall-faces",
+   "floor-slab"
+  ],
+  "photo of the part alone": [
+   "dado-band",
+   "olive-bands",
+   "wood-base"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "built on site: a hospital room detail with dado, base and cornice heights (HABS sheet or period standard)",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
  },
  "photo_sources": {
   "g4-cementstain": {

@@ -193,6 +193,9 @@
    "details": [
     "paint rolls up at the inner edge",
     "red-brown primer visible"
+   ],
+   "shared_part": [
+    "steel-section"
    ]
   },
   {
@@ -250,6 +253,9 @@
    "details": [
     "brass rubbed at the corners",
     "key cover plate turned aside"
+   ],
+   "shared_part": [
+    "padlock"
    ]
   },
   {
@@ -270,7 +276,10 @@
     "bright ring lines between knuckles",
     "dry grease"
    ],
-   "count": 3
+   "count": 3,
+   "shared_part": [
+    "security-door"
+   ]
   },
   {
    "id": "notice",
@@ -339,16 +348,21 @@
    "drive": "slot, filled with paint",
    "finish": "paint and rust",
    "size_mm": [
-    13,
-    13,
-    4
+    11.62,
+    11.62,
+    4.25
    ],
    "count": 34,
    "where": "edge band at about 200 pitch",
    "photos": [
     "g18-sd-rivets",
     "g18-sd-gatehouse"
-   ]
+   ],
+   "standard": "round-1-4",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 1/4: A 0.472/0.443, H 0.175/0.16 in",
+   "size_note": "round slotted head 1/4 inch, not a hexagon"
   },
   {
    "id": "housing-bolts",
@@ -357,15 +371,24 @@
    "drive": "hex",
    "finish": "red paint, bright corners",
    "size_mm": [
-    14,
-    14,
-    6
+    14.3,
+    14.3,
+    6.35
    ],
    "count": 8,
    "where": "four per plate",
    "photos": [
     "g18-sd-padbolt",
     "g18-tg-bolt"
+   ],
+   "standard": "hex-bolt-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/8: 16 | 24 | - | 0.25 | 0.360 | 1 | 1.25 | 0.620 | 0.563",
+   "measured": [
+    14,
+    14,
+    6
    ]
   },
   {
@@ -375,14 +398,23 @@
    "drive": "none",
    "finish": "grey aluminum",
    "size_mm": [
-    8,
-    8,
-    1.5
+    7.5,
+    7.5,
+    1.0
    ],
    "count": 4,
    "where": "corners of the notice, 15 from the edges",
    "photos": [
     "g18-ws-enamel"
+   ],
+   "standard": "blind-rivet-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7337",
+   "says": "&Oslash; 4.0: 7 | 8.0 | 1.00 | 2.20 | 27",
+   "measured": [
+    8,
+    8,
+    1.5
    ]
   }
  ],
@@ -402,18 +434,19 @@
   {
    "id": "notice-text",
    "text": "DANGER HIGH VOLTAGE / NOT FOR PUBLIC USE. VIOLATORS WILL BE PROSECUTED.",
-   "source": "danger-high-voltage.png from game texture b14_elec_deco1 as layout; sharp to 3.2 cm only, so all lines are set again as clean plain letters",
+   "source": "Library/brands/logos/danger-high-voltage.png from game texture b14_elec_deco1 as layout; sharp to 3.2 cm only, so all lines are set again as clean plain letters",
    "size_mm": [
     380,
     445
    ],
    "place": "upper middle, center 1480 above the floor",
-   "sits": "flat screen print: red field with white letters, white field with black letters, algae and scratches run over it"
+   "sits": "flat screen print: red field with white letters, white field with black letters, algae and scratches run over it",
+   "only_here": false
   },
   {
    "id": "lock-name",
    "text": "LOCKMASTER",
-   "source": "lockmaster.png from game texture storesafe_me",
+   "source": "Library/brands/logos/lockmaster.png from game texture storesafe_me",
    "size_mm": [
     12,
     3
@@ -421,7 +454,8 @@
    "place": "front of the padlock body",
    "sits": "stamped 0.3 deep, dirt in the letters",
    "brand": "Lockmaster",
-   "sharp_up_to_cm": 1.2
+   "sharp_up_to_cm": 1.2,
+   "only_here": false
   },
   {
    "id": "door-number",
@@ -432,7 +466,8 @@
     90
    ],
    "place": "back face, upper right",
-   "sits": "white stencil, faded"
+   "sits": "white stencil, faded; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   }
  ],
  "materials": [
@@ -658,19 +693,23 @@
  "lods": [
   {
    "triangles": 7800,
-   "keeps": "folded band, housings with slot, padlock, hinges, bolts, wavy lower edge, frame with chipped corners"
+   "keeps": "folded band, housings with slot, padlock, hinges, bolts, wavy lower edge, frame with chipped corners",
+   "level": "LOD0"
   },
   {
    "triangles": 2300,
-   "keeps": "band step, housings as boxes, hinges 8 sided, bolts in the map"
+   "keeps": "band step, housings as boxes, hinges 8 sided, bolts in the map",
+   "level": "LOD1"
   },
   {
    "triangles": 420,
-   "keeps": "leaf, two boxes, frame"
+   "keeps": "leaf, two boxes, frame",
+   "level": "LOD2"
   },
   {
    "triangles": 60,
-   "keeps": "leaf and frame boxes"
+   "keeps": "leaf and frame boxes",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -694,7 +733,11 @@
  ],
  "reuse": [
   "concrete of archway",
-  "hinge type known from the cell block doors"
+  "hinge type known from the cell block doors",
+  "Shared part steel-section (Rolled steel sections): edge-band",
+  "Shared part padlock (Padlock): padlock",
+  "Shared part security-door (Institutional door hardware): hinge",
+  "Can become tower-door strap-hinges: hinge"
  ],
  "decisions": [
   {
@@ -717,6 +760,116 @@
  "glow": [],
  "sockets": [],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "leaf",
+   "latch-housing",
+   "right-plate",
+   "padlock",
+   "back-face"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "frame bolts",
+   "original": "Dots in the picture",
+   "real": "Riveted cover strips over a sheet leaf",
+   "photos": [
+    "g18-sd-rivets"
+   ],
+   "build": "Own strips with rivets, sheet pushed in between"
+  },
+  {
+   "feature": "latch",
+   "original": "A flat plate",
+   "real": "Forged hasp with staple and padlock",
+   "photos": [
+    "g18-sd-padbolt"
+   ],
+   "build": "Hasp, staple and padlock from the maker's drawing"
+  },
+  {
+   "feature": "paint",
+   "original": "One rust picture",
+   "real": "Paint in curled islands over rust",
+   "photos": [
+    "g18-sd-bunker"
+   ],
+   "build": "Islands with a raised edge, rust below"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison outside walls",
+   "tunnel",
+   "plants"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US1297534",
+    "source": "https://patents.google.com/patent/US1297534A/en",
+    "page": "page 1",
+    "shows": "metal door, stiles, rails and channel bars"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "complete parts list, 27 published sizes and matches are already written with the maker of this model; that list replaces this plan's older parts",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "security-door",
+    "name": "Institutional door hardware",
+    "parts": [
+     "hinge"
+    ],
+    "how": "closer and hinge shared, leaves differ",
+    "also_in": [
+     "metal-door",
+     "isolation-door",
+     "cell-door"
+    ]
+   },
+   {
+    "kit": "steel-section",
+    "name": "Rolled steel sections",
+    "parts": [
+     "edge-band"
+    ],
+    "how": "one set of sections",
+    "also_in": [
+     "train-bumper",
+     "scaffolding",
+     "water-tower",
+     "coal-cart",
+     "glass-door-cabinet"
+    ]
+   },
+   {
+    "kit": "padlock",
+    "name": "Padlock",
+    "parts": [
+     "padlock"
+    ],
+    "how": "one build",
+    "also_in": [
+     "outdoor-power-box"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g18-sd-bunker": {
    "object": "steel exterior door",

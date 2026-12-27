@@ -137,6 +137,13 @@
     "four dents 40 to 120 wide and 4 to 12 deep, one at the rim",
     "lap seam with six spot marks",
     "slightly oval, 672 by 639 as in the original"
+   ],
+   "made_from": [
+    {
+     "model": "14-docks/steel-barrel",
+     "part": "wall",
+     "change": "tapered, pressed ribs, galvanized"
+    }
    ]
   },
   {
@@ -272,6 +279,16 @@
     "stretched pale lines near the knot",
     "two small holes",
     "film gathers under the neck"
+   ],
+   "shared_part": [
+    "zip-bag"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/trash-bin",
+     "part": "liner-inside",
+     "change": "larger, black film"
+    }
    ]
   }
  ],
@@ -283,7 +300,8 @@
    "drive": "none",
    "finish": "zinc, rust ring",
    "size_mm": [
-    4.5,
+    7.0,
+    2.4,
     8
    ],
    "count": 6,
@@ -291,6 +309,14 @@
    "photos": [
     "g8-can-old-lid-off",
     "g8-can-witt-corrugated"
+   ],
+   "standard": "round-rivet-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "4: 7 | 3.87 | 2.4 | 2",
+   "measured": [
+    4.5,
+    8
    ]
   }
  ],
@@ -316,7 +342,8 @@
     80
    ],
    "place": "front between the two beads and the panels",
-   "sits": "flat sprayed black paint, half worn away"
+   "sits": "flat sprayed black paint, half worn away; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   }
  ],
  "materials": [
@@ -448,19 +475,23 @@
  "lods": [
   {
    "triangles": 6400,
-   "keeps": "Panels with real creases, beads, rolled rim, dents, handles, lid rings, knotted bag with 18 folds"
+   "keeps": "Panels with real creases, beads, rolled rim, dents, handles, lid rings, knotted bag with 18 folds",
+   "level": "LOD0"
   },
   {
    "triangles": 2300,
-   "keeps": "16 panels, 24-side rim, bag with 9 folds, handles as 4-side wire"
+   "keeps": "16 panels, 24-side rim, bag with 9 folds, handles as 4-side wire",
+   "level": "LOD1"
   },
   {
    "triangles": 720,
-   "keeps": "Smooth 16-side can with the creases in the normal map, lid cone with strap, bag as a low dome with knot"
+   "keeps": "Smooth 16-side can with the creases in the normal map, lid cone with strap, bag as a low dome with knot",
+   "level": "LOD2"
   },
   {
    "triangles": 200,
-   "keeps": "10-side can, cone lid with handle block, 12-triangle bag dome"
+   "keeps": "10-side can, cone lid with handle block, 12-triangle bag dome",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -487,7 +518,10 @@
  "reuse": [
   "the empty can of square-trash-can-and-lid uses this can and lid without the bag",
   "the same galvanized material as the picnic table",
-  "can and lid may serve the yard-trash-can of group 11 if that original has the same shape"
+  "can and lid may serve the yard-trash-can of group 11 if that original has the same shape",
+  "Can be made from steel-barrel wall: body (tapered, pressed ribs, galvanized)",
+  "Shared part zip-bag (Plastic film and bags): bag",
+  "Can be made from trash-bin liner-inside: bag (larger, black film)"
  ],
  "decisions": [
   {
@@ -510,6 +544,142 @@
    "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
   ],
   "keep": "outline, proportions and colors of the original"
+ },
+ "needs": {
+  "photo of the part alone": [
+   "body",
+   "rim",
+   "foot-ring",
+   "bottom",
+   "lid",
+   "lid-handle",
+   "bag"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "body",
+   "original": "Smooth cone",
+   "real": "Sheet with pressed ribs and a side seam",
+   "photos": [
+    "g8-can-witt-new"
+   ],
+   "build": "Ribs, seam, rolled rim and foot ring"
+  },
+  {
+   "feature": "rubbish bag",
+   "original": "A black knob",
+   "real": "Tied film with folds pressed to the rim",
+   "photos": [
+    "g8-bag-open-bag"
+   ],
+   "build": "Knot, folds, film over the rim"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison cell block",
+   "alleys"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "Witt galvanized can sheet",
+    "source": "https://trashcansunlimited.com/content/Galvanized-Trash-Cans-Spec-Sheet.pdf",
+    "page": "page 1",
+    "shows": "light and heavy can and lid by number, gauge, size, weight"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US836555",
+    "source": "https://patents.google.com/patent/US836555A/en",
+    "page": "page 1",
+    "shows": "can body, bead and lid"
+   }
+  ],
+  "parts": [
+   {
+    "part": "body",
+    "real_name": "23 gauge heavy duty can",
+    "number": "WHD32C",
+    "sizes": [
+     {
+      "on": "body",
+      "span": "round",
+      "mm": 539.8,
+      "source": "https://trashcansunlimited.com/content/Galvanized-Trash-Cans-Spec-Sheet.pdf",
+      "says": "21.25 in"
+     },
+     {
+      "on": "body",
+      "span": "z",
+      "mm": 666.8,
+      "source": "https://trashcansunlimited.com/content/Galvanized-Trash-Cans-Spec-Sheet.pdf",
+      "says": "26.25 in"
+     }
+    ]
+   },
+   {
+    "part": "lid",
+    "real_name": "23 gauge heavy duty lid",
+    "number": "WHD32L",
+    "sizes": [
+     {
+      "on": "lid",
+      "span": "round",
+      "mm": 546.1,
+      "source": "https://trashcansunlimited.com/content/Galvanized-Trash-Cans-Spec-Sheet.pdf",
+      "says": "21.5 in"
+     },
+     {
+      "on": "lid",
+      "span": "z",
+      "mm": 101.6,
+      "source": "https://trashcansunlimited.com/content/Galvanized-Trash-Cans-Spec-Sheet.pdf",
+      "says": "4 in"
+     }
+    ]
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "zip-bag",
+    "name": "Plastic film and bags",
+    "parts": [
+     "bag"
+    ],
+    "how": "one film finish",
+    "also_in": [
+     "drug-bag",
+     "burning-barrel",
+     "loose-trash"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "bag",
+    "made_from": "trash-bin liner-inside",
+    "change": "larger, black film"
+   },
+   {
+    "part": "body",
+    "made_from": "steel-barrel wall",
+    "change": "tapered, pressed ribs, galvanized"
+   }
+  ]
  },
  "photo_sources": {
   "g8-can-old-lid-on": {
@@ -550,6 +720,11 @@
   "g8-can-witt-corrugated": {
    "object": "can",
    "source": "https://www.urbanremainschicago.com/unusually-sized-portable-american-vintage-industrial-reinforced-galvanized-corrugated-metal-witt-trash-can-with-original-matching-lid.html",
+   "license": "unstated, reference use only"
+  },
+  "g8-bag-open-bag": {
+   "object": "bag",
+   "source": "https://pixel-shot.com/en/showcase/i-2620-0/open-black-garbage-bag-with-trash-isolated-on-white",
    "license": "unstated, reference use only"
   }
  }

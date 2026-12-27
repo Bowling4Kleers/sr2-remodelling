@@ -138,6 +138,16 @@
     "two fold lines with cracked paint",
     "bullet or club hole with inward petals",
     "sprung edge showing 7 gap"
+   ],
+   "shared_part": [
+    "box-camera"
+   ],
+   "made_from": [
+    {
+     "model": "1-office/cctv-camera",
+     "part": "cover",
+     "change": "dent and tear the sheet, lose screws"
+    }
    ]
   },
   {
@@ -157,6 +167,9 @@
    "details": [
     "crease",
     "printed strip scratched through"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -175,6 +188,9 @@
    "details": [
     "three squeezed slots",
     "black screen torn behind them"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -193,6 +209,9 @@
    "details": [
     "empty screw hole",
     "gap wedge 0 to 6 at the rear"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -213,6 +232,9 @@
     "rough break faces 3 wide",
     "white stress marks along the crack",
     "board corner visible inside"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -232,6 +254,9 @@
     "framed label with Sec camera text",
     "broken pilot lamp with empty ring",
     "crack with white edge"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -252,6 +277,16 @@
     "torn thread ring",
     "flat spot in the hood lip",
     "focus ring twisted"
+   ],
+   "shared_part": [
+    "box-camera"
+   ],
+   "made_from": [
+    {
+     "model": "1-office/cctv-camera",
+     "part": "lens-barrel",
+     "change": "crack the glass"
+    }
    ]
   },
   {
@@ -272,6 +307,9 @@
     "seven modeled shards",
     "fine radial cracks in two shards",
     "glass crumbs in the lower hood"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   },
   {
@@ -308,6 +346,9 @@
    "details": [
     "scrape",
     "cross bolt turned with gap 1"
+   ],
+   "shared_part": [
+    "box-camera"
    ]
   }
  ],
@@ -319,7 +360,8 @@
    "drive": "phillips",
    "finish": "steel, one missing",
    "size_mm": [
-    4,
+    8.0,
+    3.1,
     10
    ],
    "count": 3,
@@ -327,6 +369,14 @@
    "photos": [
     "g8-cam-body",
     "g8-cam-rear"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    4,
+    10
    ]
   },
   {
@@ -336,13 +386,22 @@
    "drive": "external hex",
    "finish": "zinc",
    "size_mm": [
-    8,
+    13.0,
+    5.45,
     60
    ],
    "count": 1,
    "where": "post foot",
    "photos": [
     "g8-cam-ceiling"
+   ],
+   "standard": "hex-bolt-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 8: 1.25 | 13 | 5.45 | 5.15 | 5.54 | 5.06",
+   "measured": [
+    8,
+    60
    ]
   }
  ],
@@ -357,7 +416,8 @@
     34
    ],
    "place": "upper middle of the rear plate",
-   "sits": "printed flat on plastic, scratched with the plate"
+   "sits": "printed flat on plastic, scratched with the plate",
+   "only_here": false
   }
  ],
  "sockets": [
@@ -670,20 +730,24 @@
  },
  "lods": [
   {
-   "triangles": 14800,
-   "keeps": "Same budget as the working camera: shards, crack faces, petals, wires, screws"
+   "triangles": 12000,
+   "keeps": "Same budget as the working camera: shards, crack faces, petals, wires, screws",
+   "level": "LOD0"
   },
   {
    "triangles": 4600,
-   "keeps": "Shards and folds kept, wires 4 sides, vents in the normal map"
+   "keeps": "Shards and folds kept, wires 4 sides, vents in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 980,
-   "keeps": "Bent box, hanging lens, dark glass picture, post"
+   "keeps": "Bent box, hanging lens, dark glass picture, post",
+   "level": "LOD2"
   },
   {
    "triangles": 260,
-   "keeps": "Bent box with measured corners, lens 5 sides, post"
+   "keeps": "Bent box with measured corners, lens 5 sides, post",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -709,7 +773,18 @@
  "reuse": [
   "whole model starts from 1-office/cctv-camera with its sheets, post and lens",
   "ceiling pan and cable: 1-office/camera-bracket",
-  "second name CameraSecAnimCpseB is the same mesh"
+  "second name CameraSecAnimCpseB is the same mesh",
+  "Shared part box-camera (Box security camera): cover",
+  "Can be made from cctv-camera cover: cover (dent and tear the sheet, lose screws)",
+  "Shared part box-camera (Box security camera): side-panels",
+  "Shared part box-camera (Box security camera): vents",
+  "Shared part box-camera (Box security camera): bottom-sheet",
+  "Shared part box-camera (Box security camera): front-bezel",
+  "Shared part box-camera (Box security camera): rear-plate",
+  "Shared part box-camera (Box security camera): lens",
+  "Can be made from cctv-camera lens-barrel: lens (crack the glass)",
+  "Shared part box-camera (Box security camera): front-glass",
+  "Shared part box-camera (Box security camera): post"
  ],
  "decisions": [
   {
@@ -737,6 +812,94 @@
    "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
   ],
   "keep": "outline, proportions and colors of the original"
+ },
+ "needs": {
+  "photo of the part alone": [
+   "cover",
+   "side-panels",
+   "vents",
+   "bottom-sheet",
+   "front-bezel",
+   "rear-plate",
+   "lens",
+   "front-glass",
+   "wires",
+   "post"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "break",
+   "original": "The whole camera is only tilted",
+   "real": "Torn sheet, loose lens and hanging wires",
+   "photos": [
+    "g8-cam-body"
+   ],
+   "build": "Dented cover, cracked bezel, wires pulled out"
+  },
+  {
+   "feature": "lens",
+   "original": "Dark hole on the original",
+   "real": "Glass elements in a ribbed barrel",
+   "photos": [
+    "g8-cam-lens"
+   ],
+   "build": "Barrel with ring, glass cracked in a star"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison corridors",
+   "any building"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Koyo TVC-5100 sheet; none found free so far; shares all outer parts with the CCTV camera",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "box-camera",
+    "name": "Box security camera",
+    "parts": [
+     "cover",
+     "side-panels",
+     "vents",
+     "bottom-sheet",
+     "front-bezel",
+     "rear-plate",
+     "lens",
+     "front-glass",
+     "post"
+    ],
+    "how": "one build, the broken one is cut from it",
+    "also_in": [
+     "cctv-camera"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "cover",
+    "made_from": "cctv-camera cover",
+    "change": "dent and tear the sheet, lose screws"
+   },
+   {
+    "part": "lens",
+    "made_from": "cctv-camera lens-barrel",
+    "change": "crack the glass"
+   }
+  ]
  },
  "photo_sources": {
   "g8-cam-front": {

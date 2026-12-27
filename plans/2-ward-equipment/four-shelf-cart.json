@@ -31,7 +31,7 @@
    "No cut corners, no slides, no underside"
   ],
   "keep": "Overall size and four casters",
-  "picture": "four-shelf-cart.jpg"
+  "picture": "Plans/2-ward-equipment/current/four-shelf-cart.jpg"
  },
  "counterpart": {
   "variant": "White steel ward trolley of the Haeberle Variocar type with drawer box, on sale by 2003, cabinet side built like the Pedigo anesthetist cabinet",
@@ -365,6 +365,9 @@
     "axle cover",
     "thread and hair round the axle",
     "flat worn tread"
+   ],
+   "shared_part": [
+    "caster-plate-5in"
    ]
   },
   {
@@ -395,15 +398,24 @@
    "drive": "hex socket 4 mm",
    "finish": "zinc",
    "size_mm": [
-    11,
-    11,
-    6
+    12.0,
+    12.0,
+    4.6
    ],
    "count": 8,
    "where": "posts at shelves and deck",
    "photos": [
     "g2-four-shelf-cart-shelves",
     "g2-four-shelf-cart-rear"
+   ],
+   "standard": "pan-m6",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 6: 1 | 12 | 4.6 | 3 | 6.8 | 6.7",
+   "measured": [
+    11,
+    11,
+    6
    ]
   },
   {
@@ -421,7 +433,11 @@
    "where": "below the top plate under the handles",
    "photos": [
     "g2-four-shelf-cart-top"
-   ]
+   ],
+   "standard": "cap-nut-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_1587",
+   "says": "M 8: 1.25 | 12.5 | 15 | 8.5 | 2.5 | - | 13"
   },
   {
    "id": "drawer-screw",
@@ -430,14 +446,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    8,
-    8,
-    3
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 6,
    "where": "drawer handles, inside",
    "photos": [
     "g2-four-shelf-cart-drawers"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    8,
+    8,
+    3
    ]
   },
   {
@@ -447,15 +472,24 @@
    "drive": "13 mm wrench",
    "finish": "zinc",
    "size_mm": [
-    13,
-    13,
-    5
+    13.0,
+    13.0,
+    5.45
    ],
    "count": 16,
    "where": "caster plates",
    "photos": [
     "g2-utility-cart-caster2",
     "g2-utility-cart-upside"
+   ],
+   "standard": "hex-bolt-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 8: 1.25 | 13 | 5.45 | 5.15 | 5.54 | 5.06",
+   "measured": [
+    13,
+    13,
+    5
    ]
   },
   {
@@ -465,14 +499,23 @@
    "drive": "none",
    "finish": "aluminum",
    "size_mm": [
-    8,
-    8,
-    1.5
+    7.5,
+    7.5,
+    1.0
    ],
    "count": 8,
    "where": "inside of the band",
    "photos": [
     "g2-four-shelf-cart-drawers"
+   ],
+   "standard": "blind-rivet-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7337",
+   "says": "&Oslash; 4.0: 7 | 8.0 | 1.00 | 2.20 | 27",
+   "measured": [
+    8,
+    8,
+    1.5
    ]
   }
  ],
@@ -836,7 +879,7 @@
  "lods": [
   {
    "level": "LOD0",
-   "triangles": 9500,
+   "triangles": 8000,
    "keeps": "all parts, slides and rounded folds"
   },
   {
@@ -877,7 +920,10 @@
  ],
  "reuse": [
   "caster set shared with overbed table and utility cart family",
-  "drawer slide and label frame from the shared cabinet parts"
+  "drawer slide and label frame from the shared cabinet parts",
+  "Can become utility-cart lower-shelf: shelves",
+  "Can become utility-cart legs: posts",
+  "Shared part caster-plate-5in (Swivel caster, plate mount): casters"
  ],
  "decisions": [
   {
@@ -968,6 +1014,51 @@
    "downtown mission hospital",
    "4 carts in 3 parts of the game"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "top",
+   "top-band",
+   "cabinet",
+   "drawers",
+   "drawer-handles",
+   "slides",
+   "shelves",
+   "posts",
+   "deck",
+   "label-frames"
+  ],
+  "larger photo of the part": [
+   "end-handles"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "Haeberle Variocar catalogue page with sizes and order numbers of drawers, shelves and casters",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "caster-plate-5in",
+    "name": "Swivel caster, plate mount",
+    "parts": [
+     "casters"
+    ],
+    "how": "one build, wheel size and brake change",
+    "also_in": [
+     "bedside-monitor",
+     "utility-cart",
+     "gurney",
+     "roll-cart"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g2-four-shelf-cart-front": {

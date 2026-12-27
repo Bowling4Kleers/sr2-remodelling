@@ -143,6 +143,16 @@
     "each side bulges 6 to 12",
     "one dent 400 wide",
     "screw row"
+   ],
+   "shared_part": [
+    "sheet-duct"
+   ],
+   "made_from": [
+    {
+     "model": "18-coal-tunnel/coal-air-duct",
+     "part": "duct-kit",
+     "change": "other cross section, short pieces, outdoor grime"
+    }
    ]
   },
   {
@@ -159,6 +169,9 @@
     "standing seams at each fold",
     "lip folded back",
     "two inner guide vanes"
+   ],
+   "shared_part": [
+    "sheet-duct"
    ]
   },
   {
@@ -175,6 +188,9 @@
     "20 bolts",
     "one corner opened 8",
     "the last duct has no foot ring as in the original"
+   ],
+   "shared_part": [
+    "sheet-duct"
    ]
   },
   {
@@ -191,6 +207,13 @@
     "feathers",
     "bent frame",
     "mouth black inside for 600"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/return-vent",
+     "part": "grille-border",
+     "change": "wire mesh in place of fins"
+    }
    ]
   },
   {
@@ -224,6 +247,9 @@
     "blade edges bent",
     "rusty box frame",
     "blades with lint"
+   ],
+   "shared_part": [
+    "sheet-duct"
    ]
   },
   {
@@ -239,6 +265,9 @@
    "details": [
     "sealant smear",
     "one missing screw"
+   ],
+   "shared_part": [
+    "sheet-duct"
    ]
   },
   {
@@ -254,6 +283,9 @@
    "details": [
     "six rods at foot and mid height",
     "one hangs loose"
+   ],
+   "shared_part": [
+    "threaded-rod-hanger"
    ]
   }
  ],
@@ -265,7 +297,8 @@
    "drive": "wrench",
    "finish": "rusted",
    "size_mm": [
-    8,
+    13.0,
+    5.45,
     25
    ],
    "count": 20,
@@ -273,6 +306,14 @@
    "photos": [
     "g10-du-joint",
     "g18-cp-hexheads"
+   ],
+   "standard": "hex-bolt-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 8: 1.25 | 13 | 5.45 | 5.15 | 5.54 | 5.06",
+   "measured": [
+    8,
+    25
    ]
   },
   {
@@ -282,13 +323,22 @@
    "drive": "wrench",
    "finish": "grey, rust ring",
    "size_mm": [
-    5,
+    10.0,
+    3.8,
     16
    ],
    "count": 64,
    "where": "head, sleeve and mouth frame, per duct",
    "photos": [
     "g10-du-end"
+   ],
+   "standard": "pan-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 5: 0.8 | 10 | 3.8 | 2 | 5.3 | 5",
+   "measured": [
+    5,
+    16
    ]
   }
  ],
@@ -458,19 +508,23 @@
  "lods": [
   {
    "triangles": 4300,
-   "keeps": "one duct with folds, collars, vanes, screen"
+   "keeps": "one duct with folds, collars, vanes, screen",
+   "level": "LOD0"
   },
   {
    "triangles": 1500,
-   "keeps": "flat folds, collar rings, screen as cut picture"
+   "keeps": "flat folds, collar rings, screen as cut picture",
+   "level": "LOD1"
   },
   {
    "triangles": 320,
-   "keeps": "shaft, bend of 3 parts, collar strips"
+   "keeps": "shaft, bend of 3 parts, collar strips",
+   "level": "LOD2"
   },
   {
    "triangles": 38,
-   "keeps": "bent box with baked picture of collar and mouth"
+   "keeps": "bent box with baked picture of collar and mouth",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -490,7 +544,16 @@
   "Foot meets its curb without a gap"
  ],
  "reuse": [
-  "10-prison-services/roof-air-ducts: D1 straight, D4 elbow, D5 outlet hood, D6 louver grille, D8 wall plate, with angle rings in place of the pressed corner joint"
+  "10-prison-services/roof-air-ducts: D1 straight, D4 elbow, D5 outlet hood, D6 louver grille, D8 wall plate, with angle rings in place of the pressed corner joint",
+  "Shared part sheet-duct (Galvanized duct): shaft",
+  "Can be made from coal-air-duct duct-kit: shaft (other cross section, short pieces, outdoor grime)",
+  "Shared part sheet-duct (Galvanized duct): bent-head",
+  "Can become fuel-dispenser duct: bent-head",
+  "Shared part sheet-duct (Galvanized duct): collars",
+  "Can be made from return-vent grille-border: mouth-screen (wire mesh in place of fins)",
+  "Shared part sheet-duct (Galvanized duct): large-duct",
+  "Shared part sheet-duct (Galvanized duct): side-duct",
+  "Shared part threaded-rod-hanger (Threaded rod, ceiling flange, pipe clamp): wall-rods"
  ],
  "decisions": [
   {
@@ -505,6 +568,101 @@
   }
  ],
  "open": [],
+ "needs": {
+  "larger photo of the part": [
+   "mouth-screen"
+  ],
+  "photo of the part alone": [
+   "side-duct"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "bend",
+   "original": "Three hard steps",
+   "real": "Wedge folds with lock seams",
+   "photos": [
+    "g10-du-elbow"
+   ],
+   "build": "Five wedges with raised seams"
+  },
+  {
+   "feature": "sheets",
+   "original": "One grey cloud picture",
+   "real": "Cross folds, laps, runs below each joint",
+   "photos": [
+    "g10-du-brick"
+   ],
+   "build": "Cross folds and laps, stain below the collars"
+  }
+ ],
+ "shared": {
+  "places": [
+   "cell block building",
+   "factories",
+   "roofs"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "SMACNA duct table for sheet gauge and angle flange size by duct width",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "threaded-rod-hanger",
+    "name": "Threaded rod, ceiling flange, pipe clamp",
+    "parts": [
+     "wall-rods"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "pipe-hangers",
+     "pipes",
+     "coal-air-duct",
+     "hanging-sign"
+    ]
+   },
+   {
+    "kit": "sheet-duct",
+    "name": "Galvanized duct",
+    "parts": [
+     "shaft",
+     "bent-head",
+     "collars",
+     "large-duct",
+     "side-duct"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "coal-air-duct",
+     "roof-air-unit",
+     "fuel-dispenser"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "mouth-screen",
+    "made_from": "return-vent grille-border",
+    "change": "wire mesh in place of fins"
+   },
+   {
+    "part": "shaft",
+    "made_from": "coal-air-duct duct-kit",
+    "change": "other cross section, short pieces, outdoor grime"
+   }
+  ]
+ },
  "photo_sources": {
   "g10-du-brick": {
    "object": "roof air ducts",

@@ -155,6 +155,9 @@
    "details": [
     "yellow brown runs from the lid",
     "two weld patches"
+   ],
+   "shared_part": [
+    "tension-tank"
    ]
   },
   {
@@ -170,6 +173,9 @@
    "details": [
     "bent sheet with dark gap",
     "ribs crushed near the pipe"
+   ],
+   "shared_part": [
+    "tension-tank"
    ]
   },
   {
@@ -186,6 +192,16 @@
     "bolted ears",
     "rust line below",
     "strap ends"
+   ],
+   "shared_part": [
+    "tension-tank"
+   ],
+   "made_from": [
+    {
+     "model": "14-docks/steel-barrel",
+     "part": "hoops",
+     "change": "flat band, much larger"
+    }
    ]
   },
   {
@@ -254,6 +270,9 @@
     "clamp half way",
     "drip line",
     "flange with 12 bolts"
+   ],
+   "shared_part": [
+    "steel-pipe"
    ]
   },
   {
@@ -270,6 +289,16 @@
     "missing bolt",
     "lime crust",
     "drip stain on the lid"
+   ],
+   "shared_part": [
+    "steel-pipe"
+   ],
+   "made_from": [
+    {
+     "model": "10-prison-services/pipes",
+     "part": "P5-flange-joint",
+     "change": "one flange, other size"
+    }
    ]
   },
   {
@@ -286,6 +315,16 @@
     "wheel with five spokes",
     "dripping gland",
     "lime beard"
+   ],
+   "shared_part": [
+    "handwheel-valve"
+   ],
+   "made_from": [
+    {
+     "model": "10-prison-services/valve-wheel",
+     "part": "wheel",
+     "change": "wheel at half size"
+    }
    ]
   }
  ],
@@ -297,7 +336,8 @@
    "drive": "hammered",
    "finish": "rusted",
    "size_mm": [
-    16,
+    25.0,
+    10.0,
     30
    ],
    "count": 110,
@@ -305,6 +345,14 @@
    "photos": [
     "g18-rv-torn",
     "g19-riv-rows"
+   ],
+   "standard": "round-rivet-m16",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_124",
+   "says": "16: 25 | 15.2 | 8 | 10 | 13 | 16.24",
+   "measured": [
+    16,
+    30
    ]
   },
   {
@@ -314,13 +362,22 @@
    "drive": "wrench",
    "finish": "rusted",
    "size_mm": [
-    20,
+    30.0,
+    12.72,
     90
    ],
    "count": 24,
    "where": "pipe flanges",
    "photos": [
     "g18-cp-boltring"
+   ],
+   "standard": "hex-bolt-m20",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 20: 2.5 | 30 | 12.72 | 12.28 | 12.85 | 12.15",
+   "measured": [
+    20,
+    90
    ]
   },
   {
@@ -330,7 +387,8 @@
    "drive": "wrench",
    "finish": "rusted",
    "size_mm": [
-    18,
+    27.0,
+    11.72,
     50
    ],
    "count": 72,
@@ -338,6 +396,14 @@
    "photos": [
     "g18-sb-xplate",
     "g18-cp-hexheads"
+   ],
+   "standard": "hex-bolt-m18",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 18: 2.5 | 27 | 11.72 | 11.28 | 11.85 | 11.15",
+   "measured": [
+    18,
+    50
    ]
   },
   {
@@ -347,13 +413,22 @@
    "drive": "wrench",
    "finish": "rusted",
    "size_mm": [
-    12,
+    19.0,
+    7.68,
     120
    ],
    "count": 3,
    "where": "tension straps",
    "photos": [
     "g19-ch-hun"
+   ],
+   "standard": "hex-bolt-m12",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 12: 1.75 | 19 | 7.68 | 7.32 | 7.79 | 7.21",
+   "measured": [
+    12,
+    120
    ]
   }
  ],
@@ -600,19 +675,23 @@
  "lods": [
   {
    "triangles": 13800,
-   "keeps": "ribs, straps, bolts, braces with gussets, valve"
+   "keeps": "ribs, straps, bolts, braces with gussets, valve",
+   "level": "LOD0"
   },
   {
    "triangles": 4300,
-   "keeps": "ribs as waves, braces as boxes"
+   "keeps": "ribs as waves, braces as boxes",
+   "level": "LOD1"
   },
   {
    "triangles": 980,
-   "keeps": "shell of 16 sides with rib map, stand posts, braces as strips"
+   "keeps": "shell of 16 sides with rib map, stand posts, braces as strips",
+   "level": "LOD2"
   },
   {
    "triangles": 90,
-   "keeps": "round body, four posts, pipe"
+   "keeps": "round body, four posts, pipe",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -635,7 +714,18 @@
  ],
  "reuse": [
   "10-prison-services/pipes: P3 bend, P5 flange joint, P7 clamp",
-  "plate pattern of roof-steel-stair"
+  "plate pattern of roof-steel-stair",
+  "Shared part tension-tank (Riveted and ribbed tank shells): plate-shell",
+  "Shared part tension-tank (Riveted and ribbed tank shells): ribbed-jacket",
+  "Can become water-tower W1-tank-wallx1: ribbed-jacket",
+  "Can become door-awning hood-roof: ribbed-jacket",
+  "Shared part tension-tank (Riveted and ribbed tank shells): bands",
+  "Can be made from steel-barrel hoops: bands (flat band, much larger)",
+  "Shared part steel-pipe (Steel pipe, flange, elbow, tee, coupling): fill-pipe",
+  "Shared part steel-pipe (Steel pipe, flange, elbow, tee, coupling): end-flange",
+  "Can be made from pipes P5-flange-joint: end-flange (one flange, other size)",
+  "Shared part handwheel-valve (Handwheel, stem, bonnet): outlet-valve",
+  "Can be made from valve-wheel wheel: outlet-valve (wheel at half size)"
  ],
  "decisions": [
   {
@@ -655,6 +745,135 @@
   }
  ],
  "open": [],
+ "needs": {},
+ "class": "complex",
+ "limits": [
+  {
+   "feature": "ribs",
+   "original": "Printed stripes",
+   "real": "Ribbed sheets with laps and screws",
+   "photos": [
+    "g19-si-side"
+   ],
+   "build": "Real ribs in the first level, laps and screws"
+  },
+  {
+   "feature": "stand",
+   "original": "Crossed cards",
+   "real": "Channels and angles with gussets",
+   "photos": [
+    "g19-si-legs"
+   ],
+   "build": "Real sections, gussets and bolts"
+  }
+ ],
+ "shared": {
+  "places": [
+   "cell block building",
+   "plants"
+  ]
+ },
+ "budget_why": "A tank of 2.4 m on a braced stand with a pipe 9 m high; ribs, rivets and bracing stand against the sky",
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US2684171",
+    "source": "https://patents.google.com/patent/US2684171",
+    "page": "page 1",
+    "shows": "jacket sheets, studs, clips and battens on a tank"
+   }
+  ],
+  "parts": [
+   {
+    "part": "ribbed-jacket",
+    "real_name": "sheet",
+    "number": "ref 48"
+   },
+   {
+    "part": "bands",
+    "real_name": "batten and flange",
+    "number": "ref 50 and 59"
+   },
+   {
+    "part": "plate-shell",
+    "real_name": "tank wall with stud",
+    "number": "ref 30"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "steel-pipe",
+    "name": "Steel pipe, flange, elbow, tee, coupling",
+    "parts": [
+     "fill-pipe",
+     "end-flange"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "pipes",
+     "main-power-door",
+     "cast-iron-radiator",
+     "fire-hose-box",
+     "fuel-dispenser"
+    ]
+   },
+   {
+    "kit": "handwheel-valve",
+    "name": "Handwheel, stem, bonnet",
+    "parts": [
+     "outlet-valve"
+    ],
+    "how": "one build at three sizes",
+    "also_in": [
+     "valve-wheel",
+     "cast-iron-radiator",
+     "fire-hose-box",
+     "fuel-dispenser"
+    ]
+   },
+   {
+    "kit": "tension-tank",
+    "name": "Riveted and ribbed tank shells",
+    "parts": [
+     "plate-shell",
+     "ribbed-jacket",
+     "bands"
+    ],
+    "how": "shell and band finish shared",
+    "also_in": [
+     "water-tower",
+     "fuel-dispenser"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "end-flange",
+    "made_from": "pipes P5-flange-joint",
+    "change": "one flange, other size"
+   },
+   {
+    "part": "outlet-valve",
+    "made_from": "valve-wheel wheel",
+    "change": "wheel at half size"
+   },
+   {
+    "part": "bands",
+    "made_from": "steel-barrel hoops",
+    "change": "flat band, much larger"
+   }
+  ]
+ },
  "photo_sources": {
   "g19-si-side": {
    "object": "steel silo on legs",
@@ -765,6 +984,16 @@
    "object": "coal pipes",
    "source": "https://commons.wikimedia.org/wiki/File:Simple_Unnoticable_Everyday_Details_(60243064).jpeg",
    "license": "unstated, reference use only"
+  },
+  "g19-wt-nyc2": {
+   "object": "water-tower",
+   "source": "https://commons.wikimedia.org/wiki/File:Water-Tower-in-NYC-1.jpg",
+   "license": "CC0"
+  },
+  "g19-riv-rows": {
+   "object": "steel-guard-tower",
+   "source": "https://commons.wikimedia.org/wiki/File:N%C3%BDty_-_Pet%C5%99%C3%ADnsk%C3%A1_rozhledna.jpg",
+   "license": "Public domain"
   }
  }
 }

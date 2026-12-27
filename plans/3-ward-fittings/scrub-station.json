@@ -464,14 +464,23 @@
    "drive": "slotted",
    "finish": "steel, dull",
    "size_mm": [
-    7,
-    2,
+    6.64,
+    6.64,
     19
    ],
    "count": 8,
    "where": "corners of the control plates",
    "photos": [
     "ward-socket0"
+   ],
+   "standard": "oval-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "OVAL 6: A 0.279/0.244, H 0.128/0.105 in",
+   "measured": [
+    7,
+    2,
+    19
    ]
   },
   {
@@ -481,14 +490,23 @@
    "drive": "Phillips",
    "finish": "black",
    "size_mm": [
-    8,
-    2.5,
+    7.98,
+    7.98,
     22
    ],
    "count": 4,
    "where": "ends of the latch bases",
    "photos": [
     "screw-632-hex"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    8,
+    2.5,
+    22
    ]
   },
   {
@@ -498,14 +516,23 @@
    "drive": "none",
    "finish": "cream cap",
    "size_mm": [
-    12,
-    2,
+    12.0,
+    12.0,
     35
    ],
    "count": 10,
    "where": "side panels, 40 mm from front and back edges",
    "photos": [
     "g3-scrub-white"
+   ],
+   "standard": "pan-m6",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 6: 1 | 12 | 4.6 | 3 | 6.8 | 6.7",
+   "measured": [
+    12,
+    2,
+    35
    ]
   },
   {
@@ -515,14 +542,23 @@
    "drive": "slotted",
    "finish": "chrome",
    "size_mm": [
-    9,
-    2,
+    9.27,
+    9.27,
     12
    ],
    "count": 2,
    "where": "center of each strainer",
    "photos": [
     "g3-scrub-ward"
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in",
+   "measured": [
+    9,
+    2,
+    12
    ]
   }
  ],
@@ -994,20 +1030,24 @@
  },
  "lods": [
   {
-   "triangles": 26500,
-   "keeps": "trough radii, strainer holes, faucets, latches, traps"
+   "triangles": 12000,
+   "keeps": "trough radii, strainer holes, faucets, latches, traps",
+   "level": "LOD0"
   },
   {
-   "triangles": 8600,
-   "keeps": "holes in the normal map, 12-sided tubes"
+   "triangles": 5000,
+   "keeps": "holes in the normal map, 12-sided tubes",
+   "level": "LOD1"
   },
   {
    "triangles": 2100,
-   "keeps": "simple faucets, plates, lit windows"
+   "keeps": "simple faucets, plates, lit windows",
+   "level": "LOD2"
   },
   {
    "triangles": 260,
-   "keeps": "main panels, bands, two spout lines"
+   "keeps": "main panels, bands, two spout lines",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -1118,6 +1158,114 @@
   "places": [
    "prison riot and infirmary rooms (sr2_intsrmisprison02), two stations"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "back-panel",
+   "side-panels",
+   "trough",
+   "trough-front",
+   "front-band",
+   "top-band",
+   "drains",
+   "faucets",
+   "cross-handles",
+   "control-plates",
+   "dispenser",
+   "doors",
+   "latches",
+   "trap"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "T&S B-0330 exploded view with numbers",
+    "source": "https://www.webstaurantstore.com/documents/pdf/510b0331_manual_12_01_2014.pdf",
+    "page": "page 2",
+    "shows": "every faucet part by number"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Amsco Flexmatic two bay sink, sheet of a refurbisher",
+    "source": "https://auxomedical.com/wp-content/uploads/2017/06/Dual-Bay-Flexematic-Scrubsink-IR-Auxo-Brochure.pdf",
+    "page": "page 1",
+    "shows": "sizes, panel controls, spouts, sheet gauge"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "T&S B-0330 sheet",
+    "source": "https://argo.webstaurantstore.com/documents/specsheets/b-0330-ln.pdf",
+    "page": "page 1",
+    "shows": "spout and body sizes"
+   }
+  ],
+  "parts": [
+   {
+    "part": "faucets",
+    "real_name": "T&S B-0330 wall faucet with rigid gooseneck",
+    "number": "B-0330 (gooseneck 120X)",
+    "sizes": [
+     {
+      "on": "faucets",
+      "span": "centers",
+      "mm": 203.0,
+      "source": "https://argo.webstaurantstore.com/documents/specsheets/b-0330-ln.pdf",
+      "says": "8 in 203 mm"
+     },
+     {
+      "on": "faucets",
+      "span": "flange",
+      "mm": 51.0,
+      "source": "https://argo.webstaurantstore.com/documents/specsheets/b-0330-ln.pdf",
+      "says": "2 in 51 mm"
+     }
+    ]
+   },
+   {
+    "part": "cross-handles",
+    "real_name": "hot and cold handle",
+    "number": "001637-45 and 001636-45"
+   },
+   {
+    "part": "back-panel",
+    "sizes": [
+     {
+      "on": "back-panel",
+      "span": "x",
+      "mm": 1625.6,
+      "source": "https://auxomedical.com/wp-content/uploads/2017/06/Dual-Bay-Flexematic-Scrubsink-IR-Auxo-Brochure.pdf",
+      "says": "64 in"
+     },
+     {
+      "on": "back-panel",
+      "span": "z",
+      "mm": 1308.1,
+      "source": "https://auxomedical.com/wp-content/uploads/2017/06/Dual-Bay-Flexematic-Scrubsink-IR-Auxo-Brochure.pdf",
+      "says": "51-1/2 in"
+     }
+    ]
+   },
+   {
+    "part": "trough",
+    "sizes": [
+     {
+      "on": "trough",
+      "span": "y",
+      "mm": 692.9,
+      "source": "https://auxomedical.com/wp-content/uploads/2017/06/Dual-Bay-Flexematic-Scrubsink-IR-Auxo-Brochure.pdf",
+      "says": "27-9/32 in"
+     }
+    ]
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
  },
  "photo_sources": {
   "g3-scrub-steris": {

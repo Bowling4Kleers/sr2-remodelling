@@ -178,6 +178,9 @@
     "fine straight grain, no large waves",
     "laminate edge line 1 mm wide",
     "brown hardboard backer below"
+   ],
+   "shared_part": [
+    "laminate-edge-top"
    ]
   },
   {
@@ -199,6 +202,9 @@
     "slightly wavy at the corners",
     "ends shrunk apart",
     "pulled out 3 mm along 90 mm at one corner"
+   ],
+   "shared_part": [
+    "laminate-edge-top"
    ]
   },
   {
@@ -219,6 +225,9 @@
     "lower edge fold radius 3 mm",
     "joint weld at the back",
     "small dents along the front"
+   ],
+   "shared_part": [
+    "folding-table"
    ]
   },
   {
@@ -237,6 +246,9 @@
    "details": [
     "two spot weld dimples at each end",
     "brace pivots sit on the outer ones"
+   ],
+   "shared_part": [
+    "folding-table"
    ]
   },
   {
@@ -259,6 +271,9 @@
     "weld beads 4 mm at the foot arch",
     "tube inner bends flattened 1 mm",
     "flattened post ends around the pivot"
+   ],
+   "shared_part": [
+    "folding-table"
    ]
   },
   {
@@ -281,6 +296,9 @@
     "bars bent twice near the fork",
     "stop tongue at the joint",
     "scrape arc on the bar beside the rivet"
+   ],
+   "shared_part": [
+    "folding-table"
    ]
   },
   {
@@ -301,6 +319,9 @@
    "details": [
     "rolled seam",
     "one ring pushed 12 mm higher than the other"
+   ],
+   "shared_part": [
+    "folding-table"
    ]
   },
   {
@@ -320,6 +341,9 @@
    "details": [
     "edges bent, corners cut",
     "slot holes with screws off center"
+   ],
+   "shared_part": [
+    "folding-table"
    ]
   },
   {
@@ -340,6 +364,9 @@
    "details": [
     "rim 2 mm wider than the body",
     "one worn through at the outer edge"
+   ],
+   "shared_part": [
+    "folding-table"
    ]
   }
  ],
@@ -351,14 +378,23 @@
    "drive": "Torx T20 with center pin",
    "finish": "black, rubbed at the edge",
    "size_mm": [
-    9,
-    9,
-    3.5
+    9.27,
+    9.27,
+    2.65
    ],
    "count": 16,
    "where": "five along each long side and three at each end, up through the oblong holes of the apron lip",
    "photos": [
     "g5-fold-tamper"
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in",
+   "measured": [
+    9,
+    9,
+    3.5
    ]
   },
   {
@@ -368,14 +404,23 @@
    "drive": "Phillips #2",
    "finish": "zinc, dull",
    "size_mm": [
-    9,
-    9,
-    4
+    8.8,
+    8.8,
+    3.3
    ],
    "count": 18,
    "where": "three in each of the six pivot plates, off center in the oblong holes",
    "photos": [
     "g5-fold-mounts"
+   ],
+   "standard": "round-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 10: A 0.359/0.334, H 0.137/0.123 in",
+   "measured": [
+    9,
+    9,
+    4
    ]
   },
   {
@@ -385,15 +430,24 @@
    "drive": "no drive",
    "finish": "zinc under grey paint",
    "size_mm": [
-    13,
-    13,
-    3
+    12.2,
+    12.2,
+    4.2
    ],
    "count": 14,
    "where": "post tops, brace ends and joints",
    "photos": [
     "g5-fold-patent-1937",
     "g5-fold-mounts"
+   ],
+   "standard": "round-rivet-m7",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "7: 12.2 | 6.82 | 4.2 | 3.5",
+   "measured": [
+    13,
+    13,
+    3
    ]
   }
  ],
@@ -641,20 +695,24 @@
  },
  "lods": [
   {
-   "triangles": 12000,
-   "keeps": "rivets, rings, plates, welds, molding gap"
+   "triangles": 8000,
+   "keeps": "rivets, rings, plates, welds, molding gap",
+   "level": "LOD0"
   },
   {
-   "triangles": 4200,
-   "keeps": "rings and plates simplified, rivets in the normal map"
+   "triangles": 4000,
+   "keeps": "rings and plates simplified, rivets in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 1300,
-   "keeps": "six-sided tubes, flat braces, no plates"
+   "keeps": "six-sided tubes, flat braces, no plates",
+   "level": "LOD2"
   },
   {
    "triangles": 400,
-   "keeps": "rounded top, apron, square legs and brace fork"
+   "keeps": "rounded top, apron, square legs and brace fork",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -676,7 +734,17 @@
   "beside table B: same type, shorter, different marks"
  ],
  "reuse": [
-  "legs, braces, plates, rings and caps shared by folding-table-a and folding-table-b"
+  "legs, braces, plates, rings and caps shared by folding-table-a and folding-table-b",
+  "Shared part laminate-edge-top (Laminate top with vinyl edge): top",
+  "Can become folding-table-b top: top",
+  "Shared part laminate-edge-top (Laminate top with vinyl edge): edge-molding",
+  "Shared part folding-table (Folding table frame): apron",
+  "Shared part folding-table (Folding table frame): cross-bars",
+  "Shared part folding-table (Folding table frame): legs",
+  "Shared part folding-table (Folding table frame): braces",
+  "Shared part folding-table (Folding table frame): lock-rings",
+  "Shared part folding-table (Folding table frame): pivot-plates",
+  "Shared part folding-table (Folding table frame): foot-caps"
  ],
  "decisions": [
   {
@@ -759,6 +827,113 @@
  "shared": {
   "single": "One table in the prison dayroom and its copy in the riot version of the same room."
  },
+ "needs": {
+  "photo of the part alone": [
+   "top",
+   "edge-molding",
+   "apron",
+   "cross-bars",
+   "lock-rings",
+   "pivot-plates"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "catalogue",
+    "title": "Midwest Folding Products hospitality catalogue, saved March 2006",
+    "source": "https://web.archive.org/web/20060320092013/http://www.midwestfolding.com/hoscat.pdf",
+    "page": "EF series pages",
+    "shows": "plywood core, laminate, backing sheet, vinyl molding, square corner steel frame, spring detent braces, 14 gauge legs, leg glides"
+   }
+  ],
+  "parts": [
+   {
+    "part": "top",
+    "real_name": "3/4 in plywood, high pressure laminate, backing sheet",
+    "number": "EF series",
+    "sizes": [
+     {
+      "on": "top",
+      "span": "core thickness",
+      "mm": 19.0,
+      "source": "https://web.archive.org/web/20060320092013/http://www.midwestfolding.com/hoscat.pdf",
+      "says": "3/4\" thick plywood"
+     }
+    ]
+   },
+   {
+    "part": "edge-molding",
+    "real_name": "vinyl molding",
+    "number": "EF series"
+   },
+   {
+    "part": "apron",
+    "real_name": "square corner steel frame",
+    "number": "EF series"
+   },
+   {
+    "part": "braces",
+    "real_name": "leg brace with spring loaded hardened detents",
+    "number": "EF series"
+   },
+   {
+    "part": "legs",
+    "real_name": "14 gauge steel leg",
+    "number": "EF series"
+   },
+   {
+    "part": "foot-caps",
+    "real_name": "non-removable plastic leg glide",
+    "number": "EF series"
+   }
+  ],
+  "still_needed": [
+   "leg tube width and brace lengths: the catalogue prints none",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "laminate-edge-top",
+    "name": "Laminate top with vinyl edge",
+    "parts": [
+     "top",
+     "edge-molding"
+    ],
+    "how": "one finish set, own size each",
+    "also_in": [
+     "cubicle-desks",
+     "desk-pedestal",
+     "wooden-desk",
+     "folding-table-b",
+     "coffee-table",
+     "visitor-counter-with-glass",
+     "two-door-cabinet"
+    ]
+   },
+   {
+    "kit": "folding-table",
+    "name": "Folding table frame",
+    "parts": [
+     "apron",
+     "cross-bars",
+     "legs",
+     "braces",
+     "lock-rings",
+     "pivot-plates",
+     "foot-caps"
+    ],
+    "how": "same object twice, only the top differs",
+    "also_in": [
+     "folding-table-b"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g5-fold-mw-front": {
    "object": "Midwest Folding Products catalog, made 18 March 2002: EF series tables",
@@ -788,6 +963,26 @@
   "g5-fold-foot": {
    "object": "folding table a",
    "source": "https://tablelegsonline.com/wishbone",
+   "license": "unstated, reference use only"
+  },
+  "g5-fold-mw-parts": {
+   "object": "Midwest Folding Products catalog, made 18 March 2002: construction details",
+   "source": "https://web.archive.org/web/20060320092013/http://www.midwestfolding.com/hoscat.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g5-fold-mw-brown": {
+   "object": "Midwest Folding Products catalog, made 18 March 2002: table 630RP with brown legs",
+   "source": "https://web.archive.org/web/20060320092013/http://www.midwestfolding.com/hoscat.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g5-fold-patent-1937": {
+   "object": "US patent 2,086,463, folding table, 6 July 1937",
+   "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/2086463",
+   "license": "unstated, reference use only"
+  },
+  "g5-fold-mw-end": {
+   "object": "Midwest Folding Products catalog, made 18 March 2002: leg types from the end",
+   "source": "https://web.archive.org/web/20060320092013/http://www.midwestfolding.com/hoscat.pdf",
    "license": "unstated, reference use only"
   }
  }

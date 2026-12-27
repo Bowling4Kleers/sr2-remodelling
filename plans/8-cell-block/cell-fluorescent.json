@@ -250,6 +250,9 @@
    "details": [
     "grey ends",
     "print near the cap"
+   ],
+   "shared_part": [
+    "fluorescent"
    ]
   },
   {
@@ -269,6 +272,9 @@
    "details": [
     "browned slot",
     "cracked lip"
+   ],
+   "shared_part": [
+    "fluorescent"
    ]
   },
   {
@@ -299,7 +305,8 @@
    "drive": "six-lobe with center pin",
    "finish": "stainless, scratched",
    "size_mm": [
-    6,
+    11.0,
+    3.0,
     20
    ],
    "count": 8,
@@ -308,6 +315,14 @@
     "g8-fluor-ken04-below",
     "g8-fluor-kenall-whole",
     "g8-fluor-ken04-cut"
+   ],
+   "standard": "flat-m6",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_965",
+   "says": "M 6: 1 | 3 | 11 | 3 | 6.6 | 6.1",
+   "measured": [
+    6,
+    20
    ]
   },
   {
@@ -325,7 +340,11 @@
    "photos": [
     "g8-fluor-ken04-back",
     "g8-fluor-ken04-cut"
-   ]
+   ],
+   "standard": "hex-bolt-m12",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 12: 1.75 | 19 | 7.68 | 7.32 | 7.79 | 7.21"
   },
   {
    "id": "lens-studs",
@@ -341,7 +360,8 @@
    "where": "ten along each long side inside the frame",
    "photos": [
     "g8-fluor-kenall-door"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -388,7 +408,8 @@
     35
    ],
    "place": "outer end face of the housing, low right corner",
-   "sits": "flat foil sticker 0.1 thick, worn corner, slightly shiny"
+   "sits": "flat foil sticker 0.1 thick, worn corner, slightly shiny",
+   "only_here": false
   },
   {
    "id": "tube-print",
@@ -399,7 +420,8 @@
     22
    ],
    "place": "40 from one cap of each tube",
-   "sits": "thin grey print"
+   "sits": "thin grey print",
+   "only_here": false
   }
  ],
  "materials": [
@@ -642,19 +664,23 @@
  "lods": [
   {
    "triangles": 3000,
-   "keeps": "Folded housing and door frame, screws, gasket line, bellied lens; tubes and holders only in the version without lens"
+   "keeps": "Folded housing and door frame, screws, gasket line, bellied lens; tubes and holders only in the version without lens",
+   "level": "LOD0"
   },
   {
    "triangles": 1200,
-   "keeps": "Bevels reduced to one, screws and hinge in the normal map, tubes with 8 sides"
+   "keeps": "Bevels reduced to one, screws and hinge in the normal map, tubes with 8 sides",
+   "level": "LOD1"
   },
   {
    "triangles": 360,
-   "keeps": "Trapezoid body, frame step, flat lens, 6-side tubes"
+   "keeps": "Trapezoid body, frame step, flat lens, 6-side tubes",
+   "level": "LOD2"
   },
   {
    "triangles": 90,
-   "keeps": "Trapezoid body with lit lens picture"
+   "keeps": "Trapezoid body with lit lens picture",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -681,7 +707,9 @@
  "reuse": [
   "cell-fluorescent-b is the lens and lens-frame of this plan",
   "tubes and lamp holders shared with ceiling-light-box",
-  "security screws can serve other detention fittings"
+  "security screws can serve other detention fittings",
+  "Shared part fluorescent (Fluorescent tube, lampholder, ballast cover): tubes",
+  "Shared part fluorescent (Fluorescent tube, lampholder, ballast cover): lampholders"
  ],
  "decisions": [
   {
@@ -712,6 +740,133 @@
    "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
   ],
   "keep": "outline, proportions and colors of the original"
+ },
+ "needs": {
+  "photo of the part alone": [
+   "housing",
+   "lens-frame",
+   "lens",
+   "reflector",
+   "hold-downs"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "lens",
+   "original": "A yellow plate",
+   "real": "Clear outer sheet over a prism sheet",
+   "photos": [
+    "g8-fluor-ken04-below"
+   ],
+   "build": "Frame, clear sheet, prism sheet, tubes behind"
+  },
+  {
+   "feature": "housing",
+   "original": "Folded box",
+   "real": "Welded body with tamper screws and hinge",
+   "photos": [
+    "g8-fluor-kenall-whole"
+   ],
+   "build": "Ground welds, hinge, safety screws"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison cell block",
+   "police cells"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US20070086198",
+    "source": "https://patents.google.com/patent/US20070086198A1/en",
+    "page": "page 1",
+    "shows": "housing, lens frame, reflector, bolts, keyholes"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Kenall SDA sheet",
+    "source": "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/SDA.pdf",
+    "page": "page 3",
+    "shows": "front, back and section with all sizes and mounting holes"
+   }
+  ],
+  "parts": [
+   {
+    "part": "housing",
+    "real_name": "housing, back and side walls",
+    "number": "ref 10, 20 and 32",
+    "sizes": [
+     {
+      "on": "housing",
+      "span": "x",
+      "mm": 1255.5,
+      "source": "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/SDA.pdf",
+      "says": "49.43 in 126 cm"
+     },
+     {
+      "on": "housing",
+      "span": "y",
+      "mm": 355.6,
+      "source": "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/SDA.pdf",
+      "says": "14.00 in 35.56 cm"
+     },
+     {
+      "on": "housing",
+      "span": "z",
+      "mm": 88.9,
+      "source": "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/SDA.pdf",
+      "says": "3.50 in 8.89 cm"
+     }
+    ]
+   },
+   {
+    "part": "lens-frame",
+    "real_name": "lens frame with bolts",
+    "number": "ref 70 and 71"
+   },
+   {
+    "part": "lens",
+    "real_name": "lens",
+    "number": "ref 77"
+   },
+   {
+    "part": "reflector",
+    "real_name": "reflector",
+    "number": "ref 65"
+   }
+  ],
+  "still_needed": [
+   "the patent came out in 2007 (filed 2005); check that the fixture itself was on sale before 2008",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "fluorescent",
+    "name": "Fluorescent tube, lampholder, ballast cover",
+    "parts": [
+     "tubes",
+     "lampholders"
+    ],
+    "how": "one build at three lengths",
+    "also_in": [
+     "fluorescent",
+     "reading-light",
+     "x-ray-illuminator",
+     "snack-machine"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g8-fluor-kenall-whole": {

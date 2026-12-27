@@ -262,14 +262,23 @@
    "drive": "none",
    "finish": "rusted like the blade",
    "size_mm": [
-    16,
-    16,
-    6
+    16.89,
+    16.89,
+    7.14
    ],
    "count": 30,
    "where": "two rows of three at each blade neck, half of them just outside the cover rim",
    "photos": [
     "g10-vf-row"
+   ],
+   "standard": "button-rivet-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.1.1_table_3",
+   "says": "3/8: 0.375 | 0.380 | 0.365 | 0.684 | 0.646 | 0.291 | 0.271 | 0.332",
+   "measured": [
+    16,
+    16,
+    6
    ]
   },
   {
@@ -287,7 +296,11 @@
    "where": "on a 520 circle, five on each face",
    "photos": [
     "g10-vf-rusty"
-   ]
+   ],
+   "standard": "hex-bolt-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/8: 16 | 24 | - | 0.25 | 0.360 | 1 | 1.25 | 0.620 | 0.563"
   },
   {
    "id": "set-screw",
@@ -304,7 +317,8 @@
    "where": "on the rear collar, 90 degrees apart",
    "photos": [
     "g10-vf-industrial"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -495,19 +509,23 @@
  "lods": [
   {
    "triangles": 3600,
-   "keeps": "curved outlines of blades and hooks with 3.2 thickness, rivets, both dished covers, shaft"
+   "keeps": "curved outlines of blades and hooks with 3.2 thickness, rivets, both dished covers, shaft",
+   "level": "LOD0"
   },
   {
    "triangles": 1500,
-   "keeps": "blades with eight outline segments per side, rivets baked, spider gone"
+   "keeps": "blades with eight outline segments per side, rivets baked, spider gone",
+   "level": "LOD1"
   },
   {
    "triangles": 520,
-   "keeps": "single sided thick blades, 16-sided hub disc"
+   "keeps": "single sided thick blades, 16-sided hub disc",
+   "level": "LOD2"
   },
   {
    "triangles": 150,
-   "keeps": "flat blades and hub like the original"
+   "keeps": "flat blades and hub like the original",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -551,6 +569,87 @@
  "marks": [],
  "reuse": [],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "blades",
+   "spider",
+   "shaft-end",
+   "balance-weight"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "blades",
+   "original": "Flat brown cut-outs",
+   "real": "Pressed sheet paddles with twist and rolled edge",
+   "photos": [
+    "g10-vf-industrial"
+   ],
+   "build": "Sheet with 85 deep twist, pressed rib and rivets"
+  },
+  {
+   "feature": "hub body",
+   "original": "Flat grey disc",
+   "real": "Dished discs over a cast spider with bolts",
+   "photos": [
+    "g10-vf-row"
+   ],
+   "build": "Two dished discs, spider arms seen in the gaps"
+  },
+  {
+   "feature": "shaft",
+   "original": "Nothing in the middle",
+   "real": "Shaft end with key and set screws",
+   "photos": [
+    "g10-vf-farm"
+   ],
+   "build": "Shaft end, key slot and two set screws"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison fan walls",
+   "tunnels",
+   "power plant"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US2390804",
+    "source": "https://patents.google.com/patent/US2390804/en",
+    "page": "page 1",
+    "shows": "propeller blade, spider and edge shapes"
+   },
+   {
+    "kind": "service manual",
+    "title": "Marley exhaust fan instructions and parts list",
+    "source": "https://www.marleymep.com/wp-content/uploads/exhaustfaninst.pdf",
+    "page": "page 1",
+    "shows": "propeller fan, motor base, bearings and drive"
+   }
+  ],
+  "parts": [
+   {
+    "part": "blades",
+    "real_name": "propeller blade",
+    "number": "ref 6 and 8"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g10-vf-industrial": {
    "object": "ventilation fan",

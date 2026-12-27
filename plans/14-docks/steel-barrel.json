@@ -272,7 +272,8 @@
    "where": "head, 95 from the rim",
    "photos": [
     "g14-bar-top"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "small-plug",
@@ -288,7 +289,8 @@
    "where": "head, opposite the large plug",
    "photos": [
     "g14-bar-top"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -312,7 +314,8 @@
    "sits": "thin film, lies flat on the curve",
    "brand": "none, public hazard sign",
    "brand_file": "Barrel_optDecal.tga",
-   "brand_texture": "Barrel_optDecal"
+   "brand_texture": "Barrel_optDecal",
+   "only_here": false
   },
   {
    "id": "owner",
@@ -324,7 +327,8 @@
    "sits": "sprayed flat, 60 percent worn away",
    "brand": "Clayton and Veil Wharf",
    "brand_file": "logos/clayton-and-veil-wharf.png gives the wording; written as plain text because a stencil is wider than 12.8 cm",
-   "brand_texture": "b24_signbig_wo"
+   "brand_texture": "b24_signbig_wo",
+   "only_here": false
   }
  ],
  "materials": [
@@ -485,19 +489,23 @@
  "lods": [
   {
    "triangles": 1500,
-   "keeps": "24 sides, round hoops, chime gutter, bungs with lugs, dent"
+   "keeps": "24 sides, round hoops, chime gutter, bungs with lugs, dent",
+   "level": "LOD0"
   },
   {
    "triangles": 620,
-   "keeps": "16 sides, hoops as three edges, chimes with gutter, large bung only"
+   "keeps": "16 sides, hoops as three edges, chimes with gutter, large bung only",
+   "level": "LOD1"
   },
   {
    "triangles": 220,
-   "keeps": "12 sides like the original, hoops as two edges, flat heads"
+   "keeps": "12 sides like the original, hoops as two edges, flat heads",
+   "level": "LOD2"
   },
   {
    "triangles": 48,
-   "keeps": "8 sides, hoops in the picture"
+   "keeps": "8 sides, hoops in the picture",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -522,7 +530,10 @@
  ],
  "reuse": [
   "hazard diamond sheet shared with propane-shelf (FLAMMABLE 3 field)",
-  "drum can stand in for any 55 gallon drum in other areas"
+  "drum can stand in for any 55 gallon drum in other areas",
+  "Can become round-trash-can-and-lid body: wall",
+  "Can become fuel-dispenser tank-shell: wall",
+  "Can become boiler-water-tank bands: hoops"
  ],
  "decisions": [
   {
@@ -547,6 +558,69 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "wall",
+   "hoops",
+   "chimes",
+   "head",
+   "bottom",
+   "large-bung",
+   "small-bung"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "wall",
+   "original": "Twelve flat sides",
+   "real": "Round shell with rolled hoops",
+   "photos": [
+    "g14-bar-hoops"
+   ],
+   "build": "24 to 32 sides, hoops with round crest"
+  },
+  {
+   "feature": "head",
+   "original": "One flat disc",
+   "real": "Recessed head with rolled rim and two plugs",
+   "photos": [
+    "g14-bar-top"
+   ],
+   "build": "Head 16 below the rim, flanged plugs"
+  }
+ ],
+ "shared": {
+  "places": [
+   "docks",
+   "warehouses",
+   "fuel sites"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US808327",
+    "source": "https://patents.google.com/patent/US808327/en",
+    "page": "page 1",
+    "shows": "metal barrel with rolled head"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "the patent has no hoops or bungs; a drum maker's drawing (ANSI MH2) is still needed",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g14-bar-hoops": {
    "object": "steel barrel",

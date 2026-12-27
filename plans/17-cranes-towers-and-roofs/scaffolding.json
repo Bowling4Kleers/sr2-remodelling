@@ -182,6 +182,16 @@
     "one splice at mid length with two plates",
     "foot plate 220 x 120 with two anchors",
     "rust band along the lower flange"
+   ],
+   "shared_part": [
+    "steel-section"
+   ],
+   "made_from": [
+    {
+     "model": "18-coal-tunnel/train-bumper",
+     "part": "floor-beamx2",
+     "change": "channel in place of beam, sloped"
+    }
    ]
   },
   {
@@ -205,6 +215,9 @@
     "end angle 50 x 50",
     "two bolts per end",
     "dirt wedge in the rear fold"
+   ],
+   "shared_part": [
+    "steel-stair"
    ]
   },
   {
@@ -227,6 +240,16 @@
     "two bolts at the post foot",
     "polished upper side",
     "one slightly bent post"
+   ],
+   "shared_part": [
+    "steel-stair"
+   ],
+   "made_from": [
+    {
+     "model": "11-yard/yard-park-fence",
+     "part": "bars",
+     "change": "longer, sloped, posts welded to the side channel"
+    }
    ]
   },
   {
@@ -330,7 +353,12 @@
    "where": "four per long flight tread",
    "photos": [
     "g17-fe-m4"
-   ]
+   ],
+   "standard": "hex-bolt-m12",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 12: 1.75 | 19 | 7.68 | 7.32 | 7.79 | 7.21",
+   "size_note": "24 is the washer"
   },
   {
    "id": "anchors",
@@ -347,7 +375,12 @@
    "where": "foot plates",
    "photos": [
     "g11-pf-basecr"
-   ]
+   ],
+   "standard": "hex-nut-m16",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_934",
+   "says": "M 16: 2 | 1.5 | / | 14.8 | 14.1 | 24 | 26.75",
+   "size_note": "30 is the washer"
   },
   {
    "id": "post-bolts",
@@ -364,7 +397,12 @@
    "where": "two per rail post",
    "photos": [
     "g17-gr-frame"
-   ]
+   ],
+   "standard": "hex-bolt-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 10: 1.5 | 17 | 6.56 | 6.22 | 6.69 | 6.11",
+   "size_note": "20 is the washer"
   }
  ],
  "marks": [
@@ -381,7 +419,8 @@
    "sits": "stamped plate, half covered with paint and rust",
    "brand": "Kempf Scaffold & Gear",
    "file": "Library/brands/logos/kempf-scaffold-gear.png",
-   "texture": "e04_foil_pl"
+   "texture": "e04_foil_pl",
+   "only_here": false
   }
  ],
  "materials": [
@@ -507,19 +546,23 @@
  "lods": [
   {
    "triangles": 7200,
-   "keeps": "long flight: folded treads, channels, bolts, round rails; step units take 1100 and 1300"
+   "keeps": "long flight: folded treads, channels, bolts, round rails; step units take 1100 and 1300",
+   "level": "LOD0"
   },
   {
    "triangles": 2500,
-   "keeps": "no bolts, channels with flanges, rails 6 sides"
+   "keeps": "no bolts, channels with flanges, rails 6 sides",
+   "level": "LOD1"
   },
   {
    "triangles": 900,
-   "keeps": "treads as single plates, sides as boxes, rails 4 sides"
+   "keeps": "treads as single plates, sides as boxes, rails 4 sides",
+   "level": "LOD2"
   },
   {
    "triangles": 260,
-   "keeps": "stair as one slab with tread picture, sides and rails with half of the posts"
+   "keeps": "stair as one slab with tread picture, sides and rails with half of the posts",
+   "level": "LOD3"
   }
  ],
  "lod_check": "outline difference at most 1, 2 and 4 percent of the length",
@@ -541,7 +584,13 @@
   "Levels 0 to 3"
  ],
  "reuse": [
-  "rail, tread sheet and bolts from fire-escape"
+  "rail, tread sheet and bolts from fire-escape",
+  "Shared part steel-section (Rolled steel sections): S1-side",
+  "Can be made from train-bumper floor-beamx2: S1-side (channel in place of beam, sloped)",
+  "Shared part steel-stair (Steel stair, rungs, rails): S2-tread",
+  "Can become broken-drop-ladder whole-rung: S2-tread",
+  "Shared part steel-stair (Steel stair, rungs, rails): S3-rail",
+  "Can be made from yard-park-fence bars: S3-rail (longer, sloped, posts welded to the side channel)"
  ],
  "decisions": [
   {
@@ -567,6 +616,98 @@
  "cushions": [],
  "glow": [],
  "sockets": [],
+ "needs": {
+  "photo of the part alone": [
+   "S1-side",
+   "S3-rail",
+   "S4-step-plate",
+   "S5-step-side",
+   "S6-end-rail",
+   "S7-support"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "treads",
+   "original": "Printed plates",
+   "real": "Folded plates bolted to the sides",
+   "photos": [
+    "g17-ru-stairs"
+   ],
+   "build": "Folds, bolts and worn noses"
+  },
+  {
+   "feature": "rails",
+   "original": "Square sticks",
+   "real": "Round pipe with welds and bent end",
+   "photos": [
+    "g17-ru-duis"
+   ],
+   "build": "Round pipe, weld beads, bent end"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison roofs",
+   "plants"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "NAAMM AMP 510 metal stairs manual is for sale only; a free city standard drawing of a channel sided plate stair is still needed",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "steel-section",
+    "name": "Rolled steel sections",
+    "parts": [
+     "S1-side"
+    ],
+    "how": "one set of sections",
+    "also_in": [
+     "train-bumper",
+     "water-tower",
+     "coal-cart",
+     "steel-exterior-door",
+     "glass-door-cabinet"
+    ]
+   },
+   {
+    "kit": "steel-stair",
+    "name": "Steel stair, rungs, rails",
+    "parts": [
+     "S2-tread",
+     "S3-rail"
+    ],
+    "how": "rails and steps",
+    "also_in": [
+     "broken-drop-ladder"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "S3-rail",
+    "made_from": "yard-park-fence bars",
+    "change": "longer, sloped, posts welded to the side channel"
+   },
+   {
+    "part": "S1-side",
+    "made_from": "train-bumper floor-beam",
+    "change": "channel in place of beam, sloped"
+   }
+  ]
+ },
  "photo_sources": {
   "g10-st-down": {
    "object": "steel stairs",

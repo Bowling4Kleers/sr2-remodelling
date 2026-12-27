@@ -286,6 +286,13 @@
     "grit in the gap",
     "tar patch on one side",
     "edge height falls 12 toward the ring"
+   ],
+   "made_from": [
+    {
+     "model": "18-coal-tunnel/ground-panel",
+     "part": "main-slab",
+     "change": "asphalt in place of concrete"
+    }
    ]
   },
   {
@@ -331,7 +338,8 @@
     72
    ],
    "place": "upper arc of the word ring, centered",
-   "sits": "cast, 5 high"
+   "sits": "cast, 5 high",
+   "only_here": false
   },
   {
    "id": "year",
@@ -342,7 +350,8 @@
     68
    ],
    "place": "lower arc, centered",
-   "sits": "cast, 5 high"
+   "sits": "cast, 5 high",
+   "only_here": false
   }
  ],
  "materials": [
@@ -534,20 +543,24 @@
  },
  "lods": [
   {
-   "triangles": 4200,
-   "keeps": "letters, squares, dots and holes as real relief; ring step; crumbs. The lower side costs 420 of these"
+   "triangles": 1500,
+   "keeps": "letters, squares, dots and holes as real relief; ring step; crumbs. The lower side costs 420 of these",
+   "level": "LOD0"
   },
   {
-   "triangles": 1300,
-   "keeps": "squares and letters in the normal map, ring, gap and holes as geometry"
+   "triangles": 800,
+   "keeps": "squares and letters in the normal map, ring, gap and holes as geometry",
+   "level": "LOD1"
   },
   {
    "triangles": 260,
-   "keeps": "disc in ring with a sunk gap, collar as a flat plane"
+   "keeps": "disc in ring with a sunk gap, collar as a flat plane",
+   "level": "LOD2"
   },
   {
    "triangles": 24,
-   "keeps": "one flat 12 sided disc plus the ground square"
+   "keeps": "one flat 12 sided disc plus the ground square",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -568,7 +581,10 @@
   "Lower side with ribs",
   "Two copies with different wear in one picture"
  ],
- "reuse": [],
+ "reuse": [
+  "Can become floor-grating G3-blank-plate: cover-plate",
+  "Can be made from ground-panel main-slab: asphalt-collar (asphalt in place of concrete)"
+ ],
  "decisions": [
   {
    "question": "How wide is the cover?",
@@ -869,6 +885,89 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "cover-plate",
+   "square-field"
+  ],
+  "larger photo of the part": [
+   "pick-holes",
+   "under-ribs"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "letters",
+   "original": "A flat picture",
+   "real": "Raised cast letters worn bright",
+   "photos": [
+    "g16-mh-65"
+   ],
+   "build": "Letters and squares raised 5, bright on top"
+  },
+  {
+   "feature": "seat",
+   "original": "Cover and road are one plane",
+   "real": "Cover sits in a ring with a dirt gap",
+   "photos": [
+    "g16-mh-pick"
+   ],
+   "build": "Ring, gap with dirt and pick holes"
+  }
+ ],
+ "shared": {
+  "places": [
+   "roads of Stilwater"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US1833794",
+    "source": "https://patents.google.com/patent/US1833794/en",
+    "page": "page 1",
+    "shows": "rim, cover, seat and flange"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US2004335",
+    "source": "https://patents.google.com/patent/US2004335/en",
+    "page": "page 1",
+    "shows": "frame and cover"
+   }
+  ],
+  "parts": [
+   {
+    "part": "street-ring",
+    "real_name": "rim with seat and flange",
+    "number": "ref 12, 14 and 18"
+   },
+   {
+    "part": "cover-plate",
+    "real_name": "cover",
+    "number": "ref 10"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "asphalt-collar",
+    "made_from": "ground-panel main-slab",
+    "change": "asphalt in place of concrete"
+   }
+  ]
+ },
  "photo_sources": {
   "g16-mh-scrap": {
    "object": "manhole cover",

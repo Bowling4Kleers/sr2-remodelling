@@ -383,6 +383,13 @@
     "printed letters and digit",
     "worn 5 and 0",
     "grime in the openings"
+   ],
+   "made_from": [
+    {
+     "model": "9-security-and-visitors/inmate-pay-phone",
+     "part": "keypad",
+     "change": "plastic keys in place of metal"
+    }
    ]
   },
   {
@@ -406,6 +413,9 @@
     "one small mouth hole field",
     "jack in the end",
     "oily centre"
+   ],
+   "shared_part": [
+    "phone-handset"
    ]
   },
   {
@@ -427,6 +437,9 @@
     "uneven turns",
     "grey dirt inside the turns",
     "clear plugs with four contacts"
+   ],
+   "shared_part": [
+    "phone-handset"
    ]
   },
   {
@@ -486,6 +499,9 @@
     "clear plug",
     "twist after 200",
     "flattened bend"
+   ],
+   "shared_part": [
+    "phone-handset"
    ]
   },
   {
@@ -527,6 +543,9 @@
     "shiny rim",
     "stuck lint",
     "dust ring"
+   ],
+   "shared_part": [
+    "rubber-foot"
    ]
   }
  ],
@@ -546,7 +565,12 @@
    "where": "in the wells of the base plate",
    "photos": [
     "g1-phone-open"
-   ]
+   ],
+   "standard": "hex-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "HEX 6: A 0.25/0.244, H 0.093/0.08 in",
+   "size_note": "7.5 is the washer face, the hexagon is the standard one"
   }
  ],
  "moving": [
@@ -982,20 +1006,24 @@
  },
  "lods": [
   {
-   "triangles": 16500,
-   "keeps": "coil turns with 8 sided wire, hollow keys in openings, slots, jacks with contacts, hook, screws"
+   "triangles": 12000,
+   "keeps": "coil turns with 8 sided wire, hollow keys in openings, slots, jacks with contacts, hook, screws",
+   "level": "LOD0"
   },
   {
-   "triangles": 5200,
-   "keeps": "coil with 5 sided wire and half the segments, keys as chamfered blocks, slots by depth texture; outline within 1 percent"
+   "triangles": 5000,
+   "keeps": "coil with 5 sided wire and half the segments, keys as chamfered blocks, slots by depth texture; outline within 1 percent",
+   "level": "LOD1"
   },
   {
    "triangles": 1100,
-   "keeps": "cord as ribbed tube, keys as low blocks, cups kept, handset with chamfers; outline within 2 percent"
+   "keeps": "cord as ribbed tube, keys as low blocks, cups kept, handset with chamfers; outline within 2 percent",
+   "level": "LOD2"
   },
   {
    "triangles": 260,
-   "keeps": "wedge with sunk cup areas and simple handset bar and cord tube; outline within 4 percent"
+   "keeps": "wedge with sunk cup areas and simple handset bar and cord tube; outline within 4 percent",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -1022,7 +1050,15 @@
  "reuse": [
   "modular jack and clear plug from the library rj11 family, shared with the wall phone plan",
   "flat line cord",
-  "ULTOR wordmark"
+  "ULTOR wordmark",
+  "Can be made from inmate-pay-phone keypad: keypad (plastic keys in place of metal)",
+  "Shared part phone-handset (Telephone handset, coil cord, hook): handset",
+  "Can become ward-phone handset: handset",
+  "Can become inmate-pay-phone handset: handset",
+  "Shared part phone-handset (Telephone handset, coil cord, hook): coil-cord",
+  "Can become ward-phone coil-cord: coil-cord",
+  "Shared part phone-handset (Telephone handset, coil cord, hook): line-cord",
+  "Shared part rubber-foot (Screw-on rubber foot): feet"
  ],
  "decisions": [
   {
@@ -1131,6 +1167,89 @@
    "police station",
    "mission bank",
    "crib and business interiors, 54 phones in 28 parts of the game"
+  ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "upper-shell",
+   "cups",
+   "hook-tongue",
+   "speaker-slots",
+   "name-strip",
+   "card-window",
+   "line-strips",
+   "line-buttons",
+   "keypad",
+   "handset",
+   "coil-cord",
+   "front-jack",
+   "rear-panel",
+   "line-cord",
+   "base-plate",
+   "feet"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "service manual",
+    "title": "AT&T Merlin Plus user card",
+    "source": "https://archive.org/download/manualsonline-id-0f561882-7708-4c6c-bde5-dfe10f427704/0f561882-7708-4c6c-bde5-dfe10f427704.pdf",
+    "page": "page 1",
+    "shows": "how the set is used; names the buttons, no parts"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "rubber-foot",
+    "name": "Screw-on rubber foot",
+    "parts": [
+     "feet"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "compact-scale",
+     "hotplate",
+     "dvd-player",
+     "coffee-maker",
+     "microwave",
+     "broken-tv",
+     "bench-scale",
+     "computer",
+     "printer"
+    ]
+   },
+   {
+    "kit": "phone-handset",
+    "name": "Telephone handset, coil cord, hook",
+    "parts": [
+     "handset",
+     "coil-cord",
+     "line-cord"
+    ],
+    "how": "one build at desk and wall phone; armored version for the pay phone",
+    "also_in": [
+     "ward-phone",
+     "inmate-pay-phone"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "keypad",
+    "made_from": "inmate-pay-phone keypad",
+    "change": "plastic keys in place of metal"
+   }
   ]
  },
  "photo_sources": {

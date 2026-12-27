@@ -60,7 +60,11 @@
    "photos": [
     "g12-bs-back3",
     "g12-bs-back"
-   ]
+   ],
+   "standard": "nail-3d",
+   "known": "standard",
+   "source": "https://us.misumi-ec.com/blog/nail-size-chart-and-nail-diameter-table/",
+   "says": "3d: length 32mm, shank 0.080 in, head 3/16″"
   },
   {
    "id": "block-screws",
@@ -69,14 +73,23 @@
    "drive": "slotted",
    "finish": "brown steel",
    "size_mm": [
-    7.6,
-    7.6,
-    0.4
+    7.26,
+    7.26,
+    2.54
    ],
    "count": 6,
    "where": "inside of the upper rail, seen from below",
    "photos": [
     "g12-bs-shelf"
+   ],
+   "standard": "flat-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FLAT 8: A 0.287/0.285, H 0.1/None in",
+   "measured": [
+    7.6,
+    7.6,
+    0.4
    ]
   }
  ],
@@ -86,7 +99,9 @@
  "sockets": [],
  "marks": [],
  "reuse": [
-  "book rows from 12-staff-and-kitchen/books-and-magazines"
+  "book rows from 12-staff-and-kitchen/books-and-magazines",
+  "Can be made from tv-shelf shelves: shelves (other depth, waved front edge)",
+  "Can be made from tv-shelf back-panel: back-panel (other size)"
  ],
  "open": [],
  "dimensions": [
@@ -297,6 +312,13 @@
     "clear rub path along the front 60 mm",
     "book dust line 180 mm behind the front",
     "one shelf turned forward 3 mm at the left"
+   ],
+   "made_from": [
+    {
+     "model": "1-office/tv-shelf",
+     "part": "shelves",
+     "change": "other depth, waved front edge"
+    }
    ]
   },
   {
@@ -339,6 +361,13 @@
     "row of small nail heads along every shelf",
     "darker wood behind the books",
     "one board shrunk with a 4 mm gap"
+   ],
+   "made_from": [
+    {
+     "model": "1-office/tv-shelf",
+     "part": "back-panel",
+     "change": "other size"
+    }
    ]
   }
  ],
@@ -468,19 +497,23 @@
  "lods": [
   {
    "triangles": 3600,
-   "keeps": "smooth wave with 24 divisions, mouldings, flutes, sagging shelves, back grooves, pin holes as dots in the map"
+   "keeps": "smooth wave with 24 divisions, mouldings, flutes, sagging shelves, back grooves, pin holes as dots in the map",
+   "level": "LOD0"
   },
   {
    "triangles": 1300,
-   "keeps": "wave with 12 divisions, mouldings with two steps, caps with 6 sides"
+   "keeps": "wave with 12 divisions, mouldings with two steps, caps with 6 sides",
+   "level": "LOD1"
   },
   {
    "triangles": 420,
-   "keeps": "wave with 6 divisions, plain rails and shelves"
+   "keeps": "wave with 6 divisions, plain rails and shelves",
+   "level": "LOD2"
   },
   {
    "triangles": 150,
-   "keeps": "original outline and shelves"
+   "keeps": "original outline and shelves",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -513,6 +546,61 @@
    "why": "The books of object 1222 are placed for straight shelves and the original shape wins."
   }
  ],
+ "needs": {},
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "front wave",
+   "original": "Five straight steps",
+   "real": "One smooth bowed front",
+   "photos": [
+    "g12-bs-serp"
+   ],
+   "build": "Smooth wave with even strips"
+  },
+  {
+   "feature": "board edges",
+   "original": "Sharp paper edges",
+   "real": "Worn moulded edges with dents",
+   "photos": [
+    "g12-bs-edge"
+   ],
+   "build": "Moulded top edge, softened corners, dents"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison office",
+   "warden house"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "no parts list exists for an antique; needs the dealer's sizes and one photo each of shelf, plinth and column cap",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "shelves",
+    "made_from": "tv-shelf shelves",
+    "change": "other depth, waved front edge"
+   },
+   {
+    "part": "back-panel",
+    "made_from": "tv-shelf back-panel",
+    "change": "other size"
+   }
+  ]
+ },
  "photo_sources": {
   "g12-bs-back3": {
    "object": "book shelf",

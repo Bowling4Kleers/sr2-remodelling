@@ -165,6 +165,16 @@
     "Right box stands 1.5 mm higher",
     "Spot weld dimples every 150 mm on the end panels",
     "Blind dark box behind the gaps"
+   ],
+   "shared_part": [
+    "steel-case-shell"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/two-door-cabinet",
+     "part": "body",
+     "change": "new width, add drawer opening"
+    }
    ]
   },
   {
@@ -184,6 +194,9 @@
    "details": [
     "Corners ground smooth",
     "Kicked dents 1 to 2 mm deep in the lowest rail"
+   ],
+   "shared_part": [
+    "steel-case-shell"
    ]
   },
   {
@@ -203,6 +216,9 @@
    "details": [
     "Door 1 hangs 2 mm low",
     "Shoe scuffs up to 180 mm height"
+   ],
+   "shared_part": [
+    "steel-door-front"
    ]
   },
   {
@@ -222,6 +238,16 @@
    "details": [
     "Lock face with key slot, 3 mm proud",
     "Dent 40 mm wide, 1.5 mm deep near the floor"
+   ],
+   "shared_part": [
+    "steel-door-front"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/two-door-cabinet",
+     "part": "doors",
+     "change": "new width and height, keep edge folds, hinge and pull places move"
+    }
    ]
   },
   {
@@ -242,6 +268,9 @@
    "details": [
     "Drawer 3 stands 9 mm open",
     "Card holder rest: two screw holes 60 mm apart on drawer 2"
+   ],
+   "shared_part": [
+    "steel-drawer-front"
    ]
   },
   {
@@ -260,6 +289,9 @@
    "details": [
     "Fourteen pieces",
     "Lower ones rust stained"
+   ],
+   "shared_part": [
+    "five-knuckle-hinge"
    ]
   },
   {
@@ -279,6 +311,9 @@
    "details": [
     "Drawer pulls sag 4 mm in the middle as in the original",
     "One flange loose with 0.5 mm gap"
+   ],
+   "shared_part": [
+    "wire-pull"
    ]
   },
   {
@@ -335,6 +370,9 @@
    "details": [
     "Foot and bolt black, set 3 mm below the panels",
     "Box floor is a loose panel above them"
+   ],
+   "shared_part": [
+    "leveling-glide"
    ]
   }
  ],
@@ -346,14 +384,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    7,
-    2.4,
+    7.98,
+    7.98,
     19
    ],
    "count": 20,
    "where": "inside the fronts, hidden",
    "photos": [
     "g3-lab-drawer"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    7,
+    2.4,
+    19
    ]
   },
   {
@@ -363,14 +410,23 @@
    "drive": "Phillips",
    "finish": "nickel",
    "size_mm": [
-    7.5,
-    2.5,
+    7.98,
+    7.98,
     10
    ],
    "count": 56,
    "where": "under the closed leaves",
    "photos": [
     "g3-casework-hinges"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    7.5,
+    2.5,
+    10
    ]
   },
   {
@@ -380,14 +436,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    9.5,
-    3,
+    9.27,
+    9.27,
     28
    ],
    "count": 18,
    "where": "upward through the case flange, hidden",
    "photos": [
     "g3-kew-2002-open"
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in",
+   "measured": [
+    9.5,
+    3,
+    28
    ]
   }
  ],
@@ -651,20 +716,24 @@
  },
  "lods": [
   {
-   "triangles": 15000,
-   "keeps": "case, fourteen fronts with gaps, pulls, hinges, top with edge strip, levelers"
+   "triangles": 8000,
+   "keeps": "case, fourteen fronts with gaps, pulls, hinges, top with edge strip, levelers",
+   "level": "LOD0"
   },
   {
-   "triangles": 5000,
-   "keeps": "hinges simplified, pulls 6-sided"
+   "triangles": 4000,
+   "keeps": "hinges simplified, pulls 6-sided",
+   "level": "LOD1"
   },
   {
    "triangles": 1400,
-   "keeps": "fronts with bevels, flat pulls"
+   "keeps": "fronts with bevels, flat pulls",
+   "level": "LOD2"
   },
   {
    "triangles": 170,
-   "keeps": "case and top blocks"
+   "keeps": "case and top blocks",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -689,7 +758,19 @@
   "Lock and tall doors"
  ],
  "reuse": [
-  "Hinge, pull and White enamel come from wall-cabinet"
+  "Hinge, pull and White enamel come from wall-cabinet",
+  "Shared part steel-case-shell (Steel casework shell with face frame): case",
+  "Can be made from two-door-cabinet body: case (new width, add drawer opening)",
+  "Can become wall-cabinet case: case",
+  "Shared part steel-case-shell (Steel casework shell with face frame): face-frame",
+  "Shared part steel-door-front (Pressed steel casework door): short-door",
+  "Shared part steel-door-front (Pressed steel casework door): tall-door",
+  "Can be made from two-door-cabinet doors: tall-door (new width and height, keep edge folds, hinge and pull places move)",
+  "Shared part steel-drawer-front (Pressed steel casework drawer): drawer",
+  "Can become lab-desk drawer-fronts: drawer",
+  "Shared part five-knuckle-hinge (Five-knuckle institutional hinge 2-1/2 in): hinge",
+  "Shared part wire-pull (Wire pull 4 in centers): pull",
+  "Shared part leveling-glide (Leveling glide): levelers"
  ],
  "decisions": [
   {
@@ -781,6 +862,140 @@
    "multiplayer copy of the prison"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "case",
+   "face-frame",
+   "short-door",
+   "tall-door",
+   "drawer",
+   "pull",
+   "sealant"
+  ],
+  "larger photo of the part": [
+   "hinge"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "assembly plan",
+    "title": "Kewaunee installation instructions IM-1107",
+    "source": "https://kewaunee.com/wp-content/uploads/2022/04/installation-manual-1107.pdf",
+    "page": "page 6-8",
+    "shows": "cabinet parts, levelers, strut, top fixing"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "Kewaunee Steel Style sheet with section sizes and pull and hinge numbers",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "steel-door-front",
+    "name": "Pressed steel casework door",
+    "parts": [
+     "short-door",
+     "tall-door"
+    ],
+    "how": "one build at three sizes",
+    "also_in": [
+     "wall-cabinet",
+     "two-door-cabinet",
+     "visitor-counter-with-glass"
+    ]
+   },
+   {
+    "kit": "steel-drawer-front",
+    "name": "Pressed steel casework drawer",
+    "parts": [
+     "drawer"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "lab-desk"
+    ]
+   },
+   {
+    "kit": "steel-case-shell",
+    "name": "Steel casework shell with face frame",
+    "parts": [
+     "case",
+     "face-frame"
+    ],
+    "how": "one build at five sizes",
+    "also_in": [
+     "wall-cabinet",
+     "two-door-cabinet",
+     "glass-door-cabinet",
+     "visitor-counter-with-glass"
+    ]
+   },
+   {
+    "kit": "wire-pull",
+    "name": "Wire pull 4 in centers",
+    "parts": [
+     "pull"
+    ],
+    "how": "one build",
+    "also_in": [
+     "wall-cabinet",
+     "two-door-cabinet",
+     "glass-door-cabinet",
+     "lab-desk",
+     "visitor-counter-with-glass",
+     "roll-cart"
+    ]
+   },
+   {
+    "kit": "five-knuckle-hinge",
+    "name": "Five-knuckle institutional hinge 2-1/2 in",
+    "parts": [
+     "hinge"
+    ],
+    "how": "one build",
+    "also_in": [
+     "wall-cabinet",
+     "two-door-cabinet",
+     "glass-door-cabinet",
+     "visitor-counter-with-glass",
+     "tall-locker"
+    ]
+   },
+   {
+    "kit": "leveling-glide",
+    "name": "Leveling glide",
+    "parts": [
+     "levelers"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "lab-desk",
+     "file-cabinet",
+     "desk-pedestal",
+     "cubicle-desks",
+     "dispatch-console",
+     "visitor-counter-with-glass"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "tall-door",
+    "made_from": "two-door-cabinet doors",
+    "change": "new width and height, keep edge folds, hinge and pull places move"
+   },
+   {
+    "part": "case",
+    "made_from": "two-door-cabinet body",
+    "change": "new width, add drawer opening"
+   }
+  ]
+ },
  "photo_sources": {
   "g3-lab-run": {
    "object": "base cabinet",
@@ -810,6 +1025,16 @@
   "g3-casework-hinges": {
    "object": "wall cabinet",
    "source": "https://kewaunee.com/steel-casework/",
+   "license": "unstated, reference use only"
+  },
+  "g3-kew-2002-open": {
+   "object": "casework",
+   "source": "https://web.archive.org/web/20060320093023/http://www.kewaunee.com/documents/PDFs/Brochures/Steel%20Furniture%20Brochure.pdf",
+   "license": "unstated, reference use only"
+  },
+  "g3-kew-2002-inset": {
+   "object": "casework",
+   "source": "https://web.archive.org/web/20060320093023/http://www.kewaunee.com/documents/PDFs/Brochures/Steel%20Furniture%20Brochure.pdf",
    "license": "unstated, reference use only"
   }
  }

@@ -152,6 +152,9 @@
     "one lengthwise overlap line 0.4 mm high on each side wall near the back",
     "front bottom edge pushed in 2 mm on the left",
     "bottom panel step lines"
+   ],
+   "shared_part": [
+    "cigarettes"
    ]
   },
   {
@@ -172,6 +175,9 @@
     "seam gap 0.6 to 1.1 mm",
     "small split at both front ends of the seam",
     "front lower edge folded double"
+   ],
+   "shared_part": [
+    "cigarettes"
    ]
   },
   {
@@ -191,6 +197,9 @@
    "details": [
     "seen through the seam gap",
     "top edge stops 3 mm below the lid top"
+   ],
+   "shared_part": [
+    "cigarettes"
    ]
   }
  ],
@@ -410,19 +419,23 @@
  "lods": [
   {
    "triangles": 1200,
-   "keeps": "bowed body, lid with slope and seam, inner frame, rounded edges"
+   "keeps": "bowed body, lid with slope and seam, inner frame, rounded edges",
+   "level": "LOD0"
   },
   {
    "triangles": 400,
-   "keeps": "body and lid with one bevel"
+   "keeps": "body and lid with one bevel",
+   "level": "LOD1"
   },
   {
    "triangles": 120,
-   "keeps": "plain body with the lid line"
+   "keeps": "plain body with the lid line",
+   "level": "LOD2"
   },
   {
    "triangles": 24,
-   "keeps": "plain box with the print"
+   "keeps": "plain box with the print",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -441,7 +454,11 @@
   "close-up of the lid seam with the collar inside and a split end",
   "wear close-up beside g5-cig-worn"
  ],
- "reuse": [],
+ "reuse": [
+  "Shared part cigarettes (Cigarette pack and stubs): body",
+  "Shared part cigarettes (Cigarette pack and stubs): lid",
+  "Shared part cigarettes (Cigarette pack and stubs): collar"
+ ],
  "decisions": [
   {
    "question": "Two versions of the brand exist in the game files. Which print?",
@@ -509,6 +526,63 @@
    "prison office building",
    "massage room, shops and homes, 8 in 5 parts of the game"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "collar"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US4850482, flip-top cigarette box",
+    "source": "https://patents.google.com/patent/US4850482A/en",
+    "page": "page 1",
+    "shows": "box, lid and inner frame pulled apart"
+   }
+  ],
+  "parts": [
+   {
+    "part": "collar",
+    "real_name": "inner frame with cut-out",
+    "number": "ref 1"
+   },
+   {
+    "part": "body",
+    "real_name": "box",
+    "number": "ref 38"
+   },
+   {
+    "part": "lid",
+    "real_name": "hinged lid",
+    "number": "ref 37"
+   }
+  ],
+  "still_needed": [
+   "panel sizes of a 100s pack from a blank drawing",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "cigarettes",
+    "name": "Cigarette pack and stubs",
+    "parts": [
+     "body",
+     "lid",
+     "collar"
+    ],
+    "how": "same pack",
+    "also_in": [
+     "loose-trash",
+     "ashtray"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g5-cig-worn": {

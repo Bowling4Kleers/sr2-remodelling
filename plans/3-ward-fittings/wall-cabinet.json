@@ -155,6 +155,16 @@
     "Middle box sits 0.8 mm further out",
     "Spot weld dimples 6 mm wide every 150 mm on the end panels",
     "Interior is a dark 60 mm deep blind box behind the gaps"
+   ],
+   "shared_part": [
+    "steel-case-shell"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/base-cabinet",
+     "part": "case",
+     "change": "shorter and shallower, no toe space, add hanging rail"
+    }
    ]
   },
   {
@@ -174,6 +184,9 @@
    "details": [
     "Inner edges folded back 19 mm",
     "Faint weld mark at rail ends"
+   ],
+   "shared_part": [
+    "steel-case-shell"
    ]
   },
   {
@@ -195,6 +208,9 @@
     "Door 2 hangs 1.5 mm low at the pull side",
     "Door 5 stands 3 mm open at the lower corner",
     "Two black rubber bumpers inside, seen only in the open gap"
+   ],
+   "shared_part": [
+    "steel-door-front"
    ]
   },
   {
@@ -213,6 +229,9 @@
    "details": [
     "0.3 mm lines between knuckles",
     "White paint in two of twelve barrels"
+   ],
+   "shared_part": [
+    "five-knuckle-hinge"
    ]
   },
   {
@@ -233,6 +252,9 @@
    "details": [
     "Pull on door 3 turned 1.5 degrees",
     "Dark ring round each flange"
+   ],
+   "shared_part": [
+    "wire-pull"
    ]
   },
   {
@@ -281,14 +303,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    7,
-    2.4,
+    7.98,
+    7.98,
     19
    ],
    "count": 12,
    "where": "inside the doors, hidden from the room",
    "photos": [
     "g3-lab-drawer"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    7,
+    2.4,
+    19
    ]
   },
   {
@@ -298,14 +329,23 @@
    "drive": "Phillips",
    "finish": "nickel",
    "size_mm": [
-    7.5,
-    2.5,
+    7.98,
+    7.98,
     10
    ],
    "count": 48,
    "where": "under the closed hinge leaves",
    "photos": [
     "g3-casework-hinges"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    7.5,
+    2.5,
+    10
    ]
   },
   {
@@ -315,14 +355,23 @@
    "drive": "hex",
    "finish": "zinc",
    "size_mm": [
-    11.1,
-    4,
+    11.13,
+    11.13,
     25
    ],
    "count": 8,
    "where": "through neighbouring side walls inside the boxes",
    "photos": [
     "g3-casework-open"
+   ],
+   "standard": "hex-bolt-1-4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/4: 20 | 28 | - | 0.172 | 0.237 | 0.75 | 1 | 0.484 | 0.438",
+   "measured": [
+    11.1,
+    4,
+    25
    ]
   }
  ],
@@ -509,20 +558,24 @@
  },
  "lods": [
   {
-   "triangles": 15000,
-   "keeps": "cases, frame, six doors, hinges, pulls, rails"
+   "triangles": 8000,
+   "keeps": "cases, frame, six doors, hinges, pulls, rails",
+   "level": "LOD0"
   },
   {
-   "triangles": 5000,
-   "keeps": "hinges as boxes with normal map, pulls 6-sided"
+   "triangles": 4000,
+   "keeps": "hinges as boxes with normal map, pulls 6-sided",
+   "level": "LOD1"
   },
   {
    "triangles": 1300,
-   "keeps": "door edges kept as bevels, pulls flat bows"
+   "keeps": "door edges kept as bevels, pulls flat bows",
+   "level": "LOD2"
   },
   {
    "triangles": 140,
-   "keeps": "one box with doors in the color map"
+   "keeps": "one box with doors in the color map",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -544,7 +597,13 @@
   "Both placed runs side by side"
  ],
  "reuse": [
-  "Hinge, pull and White enamel are shared with base-cabinet"
+  "Hinge, pull and White enamel are shared with base-cabinet",
+  "Shared part steel-case-shell (Steel casework shell with face frame): case",
+  "Can be made from base-cabinet case: case (shorter and shallower, no toe space, add hanging rail)",
+  "Shared part steel-case-shell (Steel casework shell with face frame): face-frame",
+  "Shared part steel-door-front (Pressed steel casework door): door",
+  "Shared part five-knuckle-hinge (Five-knuckle institutional hinge 2-1/2 in): hinge",
+  "Shared part wire-pull (Wire pull 4 in centers): pull"
  ],
  "decisions": [
   {
@@ -626,6 +685,101 @@
    "multiplayer copy of the prison"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "face-frame",
+   "door",
+   "hinge",
+   "hanging"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "assembly plan",
+    "title": "Kewaunee installation instructions IM-1107",
+    "source": "https://kewaunee.com/wp-content/uploads/2022/04/installation-manual-1107.pdf",
+    "page": "page 6-8",
+    "shows": "hanging a wall case, fixing points"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "Kewaunee Steel Style sheet with section sizes and pull and hinge numbers",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "steel-door-front",
+    "name": "Pressed steel casework door",
+    "parts": [
+     "door"
+    ],
+    "how": "one build at three sizes",
+    "also_in": [
+     "base-cabinet",
+     "two-door-cabinet",
+     "visitor-counter-with-glass"
+    ]
+   },
+   {
+    "kit": "steel-case-shell",
+    "name": "Steel casework shell with face frame",
+    "parts": [
+     "case",
+     "face-frame"
+    ],
+    "how": "one build at five sizes",
+    "also_in": [
+     "base-cabinet",
+     "two-door-cabinet",
+     "glass-door-cabinet",
+     "visitor-counter-with-glass"
+    ]
+   },
+   {
+    "kit": "wire-pull",
+    "name": "Wire pull 4 in centers",
+    "parts": [
+     "pull"
+    ],
+    "how": "one build",
+    "also_in": [
+     "base-cabinet",
+     "two-door-cabinet",
+     "glass-door-cabinet",
+     "lab-desk",
+     "visitor-counter-with-glass",
+     "roll-cart"
+    ]
+   },
+   {
+    "kit": "five-knuckle-hinge",
+    "name": "Five-knuckle institutional hinge 2-1/2 in",
+    "parts": [
+     "hinge"
+    ],
+    "how": "one build",
+    "also_in": [
+     "base-cabinet",
+     "two-door-cabinet",
+     "glass-door-cabinet",
+     "visitor-counter-with-glass",
+     "tall-locker"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "case",
+    "made_from": "base-cabinet case",
+    "change": "shorter and shallower, no toe space, add hanging rail"
+   }
+  ]
+ },
  "photo_sources": {
   "g3-lab-run": {
    "object": "base cabinet",
@@ -670,6 +824,11 @@
   "g3-cabinet-sticker": {
    "object": "wall cabinet",
    "source": "https://1stdibs.com/furniture/storage-case-pieces/cabinets/st-charles-mid-century-modern-steel-kitchen-cabinet-wall-mount-gray-original/id-f_17384582",
+   "license": "unstated, reference use only"
+  },
+  "g3-kew-2002-inset": {
+   "object": "casework",
+   "source": "https://web.archive.org/web/20060320093023/http://www.kewaunee.com/documents/PDFs/Brochures/Steel%20Furniture%20Brochure.pdf",
    "license": "unstated, reference use only"
   }
  }

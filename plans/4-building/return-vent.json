@@ -43,6 +43,9 @@
     "eight screw dimples",
     "paint worn off at two corners",
     "edge radius 1.5"
+   ],
+   "shared_part": [
+    "louver-grille"
    ]
   },
   {
@@ -66,7 +69,10 @@
     "grey lint fringe on the upstream edges",
     "end slots visible at an angle"
    ],
-   "count": 14
+   "count": 14,
+   "shared_part": [
+    "louver-grille"
+   ]
   },
   {
    "id": "fin-channels",
@@ -118,8 +124,8 @@
    "drive": "slot",
    "finish": "white paint, two bare",
    "size_mm": [
-    8.3,
-    8.3,
+    7.92,
+    7.92,
     32
    ],
    "count": 8,
@@ -127,6 +133,15 @@
    "photos": [
     "g4-ventscrews",
     "g4-ventdust"
+   ],
+   "standard": "oval-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "OVAL 8: A 0.332/0.292, H 0.152/0.126 in",
+   "measured": [
+    8.3,
+    8.3,
+    32
    ]
   },
   {
@@ -136,14 +151,23 @@
    "drive": "none",
    "finish": "aluminum",
    "size_mm": [
-    6.4,
-    6.4,
-    1.2
+    6.15,
+    6.15,
+    0.8
    ],
    "count": 8,
    "where": "two at each box corner lap",
    "photos": [
     "g4-ventframe"
+   ],
+   "standard": "blind-rivet-m3.2",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7337",
+   "says": "&Oslash; 3.2: 5.8 | 6.5 | 0.80 | 1.80 | 27",
+   "measured": [
+    6.4,
+    6.4,
+    1.2
    ]
   },
   {
@@ -161,7 +185,11 @@
    "where": "flange, 60 from corners and mid sides",
    "photos": [
     "g4-ventscrews"
-   ]
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in"
   }
  ],
  "moving": [],
@@ -364,7 +392,12 @@
    "why": "The violet tone is an old texture tint, not a real paint."
   }
  ],
- "reuse": [],
+ "reuse": [
+  "Shared part louver-grille (Pressed louvers and return grille): grille-border",
+  "Can become wall-vent-ducts mouth-screen: grille-border",
+  "Shared part louver-grille (Pressed louvers and return grille): fins",
+  "Can become roof-air-unit A10-servicex1: fins"
+ ],
  "open": [],
  "original": {
   "size_mm": [
@@ -433,20 +466,24 @@
  },
  "lods": [
   {
-   "triangles": 2200,
-   "keeps": "rim with laps, border, fourteen thin blades, channels, screen sheet"
+   "triangles": 1500,
+   "keeps": "rim with laps, border, fourteen thin blades, channels, screen sheet",
+   "level": "LOD0"
   },
   {
    "triangles": 750,
-   "keeps": "rim, border, fourteen flat blades"
+   "keeps": "rim, border, fourteen flat blades",
+   "level": "LOD1"
   },
   {
    "triangles": 220,
-   "keeps": "rim, border, blades as one relief sheet"
+   "keeps": "rim, border, blades as one relief sheet",
+   "level": "LOD2"
   },
   {
    "triangles": 60,
-   "keeps": "open box with one sheet"
+   "keeps": "open box with one sheet",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -512,6 +549,85 @@
    "prison infirmary ceiling, 5"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "plenum-box",
+   "fins",
+   "fin-channels",
+   "inner-dark"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "Hart and Cooley RH45T submittal sheet",
+    "source": "https://resource.ecmdi.com/is/content/Watscocom/Gemaire/hart-cooley_045520_article_1371468618105_en_subs.pdf",
+    "page": "page 1",
+    "shows": "section with fins, spacing, face and depth"
+   }
+  ],
+  "parts": [
+   {
+    "part": "grille-border",
+    "real_name": "face frame",
+    "number": "RH45T",
+    "sizes": [
+     {
+      "on": "grille-border",
+      "span": "x",
+      "mm": 603.3,
+      "source": "https://resource.ecmdi.com/is/content/Watscocom/Gemaire/hart-cooley_045520_article_1371468618105_en_subs.pdf",
+      "says": "23.75 in overall for a 22 in opening"
+     },
+     {
+      "on": "grille-border",
+      "span": "depth",
+      "mm": 31.8,
+      "source": "https://resource.ecmdi.com/is/content/Watscocom/Gemaire/hart-cooley_045520_article_1371468618105_en_subs.pdf",
+      "says": "1.25 in"
+     }
+    ]
+   },
+   {
+    "part": "fins",
+    "real_name": "45 degree fin, 3/4 in spacing",
+    "number": "RH45T",
+    "sizes": [
+     {
+      "on": "fins",
+      "span": "spacing",
+      "mm": 19.1,
+      "source": "https://resource.ecmdi.com/is/content/Watscocom/Gemaire/hart-cooley_045520_article_1371468618105_en_subs.pdf",
+      "says": "3/4 in"
+     }
+    ]
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "louver-grille",
+    "name": "Pressed louvers and return grille",
+    "parts": [
+     "grille-border",
+     "fins"
+    ],
+    "how": "one build",
+    "also_in": [
+     "tall-locker",
+     "lab-desk",
+     "roof-air-unit"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g4-ventframe": {
    "object": "return vent",
@@ -541,6 +657,11 @@
   "g4-hc672": {
    "object": "return vent",
    "source": "https://www.hartandcooley.com/product/672-a672-steel-aluminum-return-air-grille-1-2-fin-spacing",
+   "license": "unstated, reference use only"
+  },
+  "g4-rh45white": {
+   "object": "return-vent",
+   "source": "https://web.archive.org/web/20060327172832/http://www.hartandcooley.com:80/classics/images/RH45_hi.jpg",
    "license": "unstated, reference use only"
   }
  }

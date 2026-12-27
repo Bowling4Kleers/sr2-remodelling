@@ -24,7 +24,17 @@
     "paint bridge torn along the joints",
     "old filled hole 70 across at x 4300, slightly hollow"
    ],
-   "count": 4
+   "count": 4,
+   "shared_part": [
+    "weathered-lumber"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/wall-guard",
+     "part": "wood-rail",
+     "change": "flat board, white paint"
+    }
+   ]
   },
   {
    "id": "bottom-boards",
@@ -66,7 +76,14 @@
     "dark gap 1 to 4 at the ceiling",
     "heavy paint layers fill the bead in places"
    ],
-   "count": 2
+   "count": 2,
+   "made_from": [
+    {
+     "model": "4-building/door-frame",
+     "part": "casing-legsx4",
+     "change": "other profile"
+    }
+   ]
   },
   {
    "id": "brackets",
@@ -172,7 +189,11 @@
    "where": "pairs in each face board every 610, 25 from the edges",
    "photos": [
     "g4-trimnails"
-   ]
+   ],
+   "standard": "nail-8d",
+   "known": "standard",
+   "source": "https://us.misumi-ec.com/blog/nail-size-chart-and-nail-diameter-table/",
+   "says": "8d: length 64mm, shank 0.131 in, head 5/16″"
   },
   {
    "id": "strap-bolts",
@@ -190,7 +211,12 @@
    "photos": [
     "ward-beam1",
     "g4-rustbolts"
-   ]
+   ],
+   "standard": "hex-bolt-1-2",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/2: 13 | 20 | - | 0.344 | 0.482 | 1.25 | 1.5 | 0.826 | 3/4",
+   "size_note": "21.9 is across the corners, 19 across flats"
   }
  ],
  "moving": [],
@@ -431,7 +457,11 @@
    "why": "The original picture is near white; aged paint should not be yellow."
   }
  ],
- "reuse": [],
+ "reuse": [
+  "Shared part weathered-lumber (Sawn weathered lumber): face-boards",
+  "Can be made from wall-guard wood-rail: face-boards (flat board, white paint)",
+  "Can be made from door-frame casing-legsx4: ceiling-trim (other profile)"
+ ],
  "open": [],
  "original": {
   "size_mm": [
@@ -502,20 +532,24 @@
  },
  "lods": [
   {
-   "triangles": 9000,
-   "keeps": "board joints, bevels, open butts, straps, bolts, moulding profile"
+   "triangles": 8000,
+   "keeps": "board joints, bevels, open butts, straps, bolts, moulding profile",
+   "level": "LOD0"
   },
   {
    "triangles": 3500,
-   "keeps": "joints as shallow grooves, bolts kept"
+   "keeps": "joints as shallow grooves, bolts kept",
+   "level": "LOD1"
   },
   {
    "triangles": 1100,
-   "keeps": "plain box with moulding and brackets"
+   "keeps": "plain box with moulding and brackets",
+   "level": "LOD2"
   },
   {
    "triangles": 220,
-   "keeps": "outline of the original with baked lines"
+   "keeps": "outline of the original with baked lines",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -589,6 +623,58 @@
  ],
  "shared": {
   "single": "Two beams across the infirmary ceiling of the prison and their copies in the online version of the building."
+ },
+ "needs": {
+  "photo of the part alone": [
+   "face-boards",
+   "bottom-boards",
+   "ceiling-trim",
+   "wall-trim"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "box beam detail from a trim carpentry book; the linked sheet was empty",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "weathered-lumber",
+    "name": "Sawn weathered lumber",
+    "parts": [
+     "face-boards"
+    ],
+    "how": "one finish and end-grain set",
+    "also_in": [
+     "wood-post-and-cinder-block",
+     "plywood-and-post",
+     "dock-railing",
+     "propane-shelf",
+     "picket-fence",
+     "tower-door",
+     "police-bench",
+     "park-bench",
+     "burning-barrel"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "face-boards",
+    "made_from": "wall-guard wood-rail",
+    "change": "flat board, white paint"
+   },
+   {
+    "part": "ceiling-trim",
+    "made_from": "door-frame casing-legs",
+    "change": "other profile"
+   }
+  ]
  },
  "photo_sources": {
   "g4-boxbuild": {

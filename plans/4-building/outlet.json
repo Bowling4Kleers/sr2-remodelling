@@ -23,6 +23,13 @@
     "hairline crack from the lower screw to the edge",
     "wall paint on the left edge, 1 to 2 wide",
     "screw recess 9 across, 1.2 deep"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/switch",
+     "part": "plate",
+     "change": "two gang openings for sockets"
+    }
    ]
   },
   {
@@ -116,8 +123,8 @@
    "drive": "slot, 1.1 wide and 1.2 deep",
    "finish": "ivory paint worn to steel in the slot",
    "size_mm": [
-    7,
-    7,
+    6.64,
+    6.64,
     19
    ],
    "count": 2,
@@ -125,6 +132,15 @@
    "photos": [
     "g4-despardplate",
     "g4-platebackclean"
+   ],
+   "standard": "oval-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "OVAL 6: A 0.279/0.244, H 0.128/0.105 in",
+   "measured": [
+    7,
+    7,
+    19
    ]
   }
  ],
@@ -489,7 +505,8 @@
  ],
  "reuse": [
   "blade and ground numbers of the finished power strip R1",
-  "plug-5-15 of the finished lead set mates with it"
+  "plug-5-15 of the finished lead set mates with it",
+  "Can be made from switch plate: wall-plate (two gang openings for sockets)"
  ],
  "open": [],
  "original": {
@@ -567,20 +584,24 @@
  },
  "lods": [
   {
-   "triangles": 2500,
-   "keeps": "bevelled plate, two socket faces with open slots and ground holes, screws"
+   "triangles": 1500,
+   "keeps": "bevelled plate, two socket faces with open slots and ground holes, screws",
+   "level": "LOD0"
   },
   {
    "triangles": 800,
-   "keeps": "plate, socket faces, slots as sunk shapes"
+   "keeps": "plate, socket faces, slots as sunk shapes",
+   "level": "LOD1"
   },
   {
    "triangles": 250,
-   "keeps": "plate and two raised faces"
+   "keeps": "plate and two raised faces",
+   "level": "LOD2"
   },
   {
    "triangles": 60,
-   "keeps": "bevelled plate"
+   "keeps": "bevelled plate",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -655,6 +676,48 @@
    "prison infirmary walls, 10",
    "prison office building, 13",
    "the whole city, 320 in 27 parts of the game"
+  ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "box-rim"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "Pass and Seymour 1432 Despard receptacle page",
+    "source": "https://www.legrand.us/wiring-devices/electrical-accessories/special-purpose-devices-despard/despard-receptacle-ivory/p/1432",
+    "page": "page 1",
+    "shows": "rating, body, strap"
+   }
+  ],
+  "parts": [
+   {
+    "part": "socket-body",
+    "real_name": "Despard receptacle 15 A 125 V",
+    "number": "1432"
+   },
+   {
+    "part": "strap",
+    "real_name": "mounting strap",
+    "number": "348"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "wall-plate",
+    "made_from": "switch plate",
+    "change": "two gang openings for sockets"
+   }
   ]
  },
  "photo_sources": {

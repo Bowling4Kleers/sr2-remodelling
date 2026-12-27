@@ -254,6 +254,13 @@
    "details": [
     "smooth polished seat areas",
     "dark dirt along the gap"
+   ],
+   "made_from": [
+    {
+     "model": "4-building/park-bench",
+     "part": "seat-boardsx3",
+     "change": "2 x 10 in planks, square ends, other bolts"
+    }
    ]
   }
  ],
@@ -265,7 +272,8 @@
    "drive": "none on the dome, square neck below",
    "finish": "dull zinc with rust freckles",
    "size_mm": [
-    9.5,
+    24.0,
+    4.62,
     64
    ],
    "count": 34,
@@ -273,6 +281,14 @@
    "photos": [
     "g8-table-ut-drawing",
     "g8-table-ut-wood"
+   ],
+   "standard": "carriage-bolt-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_603",
+   "says": "M 10: 1.5 | 26 | 32 | 45 | 24 | 5.4 | 6.6",
+   "measured": [
+    9.5,
+    64
    ]
   },
   {
@@ -289,7 +305,11 @@
    "where": "under all 34 plank bolts and at the four brace ends",
    "photos": [
     "g8-table-ut-frame"
-   ]
+   ],
+   "standard": "washer-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_125",
+   "says": "M 10 din 125: 10.5 | 20 | 2 | 3.57"
   }
  ],
  "marks": [
@@ -302,7 +322,8 @@
     60
    ],
    "place": "near one end of the middle plank",
-   "sits": "cut 1.5 deep into the wood, darkened by dirt"
+   "sits": "cut 1.5 deep into the wood, darkened by dirt",
+   "only_here": false
   }
  ],
  "materials": [
@@ -442,19 +463,23 @@
  "lods": [
   {
    "triangles": 7200,
-   "keeps": "Round pipes and bends, coped joints with weld beads, warped planks with rounded edges, bolt domes, angles and braces"
+   "keeps": "Round pipes and bends, coped joints with weld beads, warped planks with rounded edges, bolt domes, angles and braces",
+   "level": "LOD0"
   },
   {
    "triangles": 2700,
-   "keeps": "Pipes with 10 sides, bends of 5 segments, planks with one bevel, bolts as low domes on the top only"
+   "keeps": "Pipes with 10 sides, bends of 5 segments, planks with one bevel, bolts as low domes on the top only",
+   "level": "LOD1"
   },
   {
    "triangles": 850,
-   "keeps": "Pipes with 6 sides, bends of 3 segments, plain warped planks, angles kept, bolts painted"
+   "keeps": "Pipes with 6 sides, bends of 3 segments, plain warped planks, angles kept, bolts painted",
+   "level": "LOD2"
   },
   {
    "triangles": 260,
-   "keeps": "Seven flat boards and square pipes with two-segment bends, same outline as the original"
+   "keeps": "Seven flat boards and square pipes with two-segment bends, same outline as the original",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -481,7 +506,10 @@
  "reuse": [
   "galvanized pipe material shared with the trash can",
   "weathered plank strips shared with other wood in the yard",
-  "carriage bolt, washer and nut set"
+  "carriage bolt, washer and nut set",
+  "Can become yard-park-fence hoop: leg-loops",
+  "Can become dock-railing cap-plank: top-planks",
+  "Can be made from park-bench seat-boardsx3: bench-planks (2 x 10 in planks, square ends, other bolts)"
  ],
  "decisions": [
   {
@@ -515,6 +543,95 @@
    "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
   ],
   "keep": "outline, proportions and colors of the original"
+ },
+ "needs": {
+  "photo of the part alone": [
+   "leg-loops",
+   "cross-pipes",
+   "plank-angles",
+   "braces",
+   "bench-planks"
+  ],
+  "larger photo of the part": [
+   "top-planks"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "frame",
+   "original": "Square bends",
+   "real": "One bent pipe with even radius",
+   "photos": [
+    "g8-table-ut-drawing"
+   ],
+   "build": "Pipe bends after the maker's drawing"
+  },
+  {
+   "feature": "planks",
+   "original": "Three brown boxes",
+   "real": "Worn planks with carriage bolts",
+   "photos": [
+    "g8-table-ut-wood"
+   ],
+   "build": "Worn edges, carving, bolts and washers below"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison cell block",
+   "parks"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Pilot Rock UT/G sheet, 6 and 8 ft lumber",
+    "source": "https://www.pilotrock.com/userdocs/specs/ut6-8_lmbr.pdf",
+    "page": "page 1",
+    "shows": "frame tube, planks, bolts, sizes"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Pilot Rock SPC-TB-005",
+    "source": "https://www.pilotrock.com/userdocs/specs/ut6-8_lmbr.pdf",
+    "page": "page 1",
+    "shows": "top, end and side view with sizes"
+   }
+  ],
+  "parts": [
+   {
+    "part": "leg-loops",
+    "real_name": "walk-through end frame, bent pipe",
+    "number": "UT/G"
+   },
+   {
+    "part": "top-planks",
+    "real_name": "top plank",
+    "number": "none: listed by size"
+   },
+   {
+    "part": "bench-planks",
+    "real_name": "seat plank",
+    "number": "none: listed by size"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": [
+   {
+    "part": "bench-planks",
+    "made_from": "park-bench seat-boards",
+    "change": "2 x 10 in planks, square ends, other bolts"
+   }
+  ]
  },
  "photo_sources": {
   "g8-table-ut-wood": {

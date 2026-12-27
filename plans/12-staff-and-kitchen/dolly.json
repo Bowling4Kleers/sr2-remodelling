@@ -58,7 +58,8 @@
    "where": "outer ends of the axle",
    "photos": [
     "g12-do-plate"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "axle-washers",
@@ -75,7 +76,11 @@
    "where": "both sides of each wheel",
    "photos": [
     "g12-do-plate2"
-   ]
+   ],
+   "standard": "washer-5-8-n",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.21.1_table_11",
+   "says": "5/8 N: 0.656 x 1.312 x 0.095 in"
   },
   {
    "id": "hub-bolts",
@@ -92,7 +97,12 @@
    "where": "five on each wheel hub",
    "photos": [
     "g12-do-plate2"
-   ]
+   ],
+   "standard": "hex-nut-5-16",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.2_table_4",
+   "says": "5/16: 18 | 24 | 0.557 | 0.577 | 0.489 | 0.5 | 0.258 | 0.273 | 0.180 | 0.195",
+   "size_note": "the visible side is the nut with a 1/2 inch wrench size"
   }
  ],
  "moving": [
@@ -119,7 +129,8 @@
    "brand": "Stonk Tough Tools",
    "brand_file": "Library/brands/logos/stonk-tough-tools.png",
    "brand_texture": "jt_semi1_side5",
-   "brand_use": "the cut artwork itself, sharp up to 128 mm"
+   "brand_use": "the cut artwork itself, sharp up to 128 mm",
+   "only_here": false
   },
   {
    "id": "capacity",
@@ -130,7 +141,8 @@
     8
    ],
    "place": "middle cross bar, front",
-   "sits": "flat sticker, half scraped off"
+   "sits": "flat sticker, half scraped off",
+   "only_here": false
   },
   {
    "id": "unit",
@@ -141,7 +153,8 @@
     16
    ],
    "place": "rear of the middle cross bar",
-   "sits": "thin worn paint"
+   "sits": "thin worn paint; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   },
   {
    "id": "tyre",
@@ -152,7 +165,8 @@
     6
    ],
    "place": "side wall of both wheels",
-   "sits": "raised 0.5"
+   "sits": "raised 0.5",
+   "only_here": false
   }
  ],
  "reuse": [],
@@ -490,19 +504,23 @@
  "lods": [
   {
    "triangles": 3700,
-   "keeps": "tube with 12 sides and dense bends, curved bars, weld beads, hubs, cotter pins"
+   "keeps": "tube with 12 sides and dense bends, curved bars, weld beads, hubs, cotter pins",
+   "level": "LOD0"
   },
   {
    "triangles": 1400,
-   "keeps": "tube 8 sides, wheels 18 sides, welds in the map"
+   "keeps": "tube 8 sides, wheels 18 sides, welds in the map",
+   "level": "LOD1"
   },
   {
    "triangles": 420,
-   "keeps": "tube 5 sides, wheels 10 sides"
+   "keeps": "tube 5 sides, wheels 10 sides",
+   "level": "LOD2"
   },
   {
    "triangles": 150,
-   "keeps": "original outline as thin strips"
+   "keeps": "original outline as thin strips",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -535,6 +553,91 @@
    "why": "The original picture is one pale grey scratched metal."
   }
  ],
+ "needs": {
+  "photo of the part alone": [
+   "toe-plate",
+   "axle-braces"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "frame",
+   "original": "Tube of flat steps",
+   "real": "One smooth bent tube with welds",
+   "photos": [
+    "g12-do-bend"
+   ],
+   "build": "Even bends of 85 radius, weld beads at the bars"
+  },
+  {
+   "feature": "wheels",
+   "original": "Flat grey discs",
+   "real": "Rubber tyre on a pressed hub with axle and pin",
+   "photos": [
+    "g12-do-plate2"
+   ],
+   "build": "Tyre with groove, hub with bolts, washer and cotter pin"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison storage",
+   "docks",
+   "warehouses"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US3257018",
+    "source": "https://patents.google.com/patent/US3257018/en",
+    "page": "page 1",
+    "shows": "hand truck frame, lift fork and shaft"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US3997182",
+    "source": "https://patents.google.com/patent/US3997182/en",
+    "page": "page 1",
+    "shows": "two wheel truck, side rails, cross rails, axle"
+   }
+  ],
+  "parts": [
+   {
+    "part": "loop-frame",
+    "real_name": "side rail and handle",
+    "number": "ref 14 and 16"
+   },
+   {
+    "part": "cross-bars",
+    "real_name": "cross rail",
+    "number": "ref 15"
+   },
+   {
+    "part": "axle-braces",
+    "real_name": "bracket and axle",
+    "number": "ref 12 and 11"
+   },
+   {
+    "part": "toe-plate",
+    "real_name": "lift fork",
+    "number": "ref 20"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g12-do-plate": {
    "object": "dolly",

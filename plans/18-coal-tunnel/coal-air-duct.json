@@ -183,6 +183,9 @@
     "cross-break lines",
     "lock seam",
     "gasket line"
+   ],
+   "shared_part": [
+    "sheet-duct"
    ]
   },
   {
@@ -203,7 +206,10 @@
     "bent bar near one corner",
     "coal crumbs in the frame"
    ],
-   "count": 2
+   "count": 2,
+   "shared_part": [
+    "sheet-duct"
+   ]
   },
   {
    "id": "stay-rod",
@@ -223,7 +229,17 @@
     "thread dirt",
     "rust flakes at the lower half"
    ],
-   "count": 10
+   "count": 10,
+   "shared_part": [
+    "threaded-rod-hanger"
+   ],
+   "made_from": [
+    {
+     "model": "10-prison-services/pipe-hangers",
+     "part": "H1-rod",
+     "change": "thinner, hook ends"
+    }
+   ]
   },
   {
    "id": "stay-sleeve",
@@ -243,7 +259,10 @@
     "flats polished by a wrench",
     "both rod ends visible in the slot"
    ],
-   "count": 10
+   "count": 10,
+   "shared_part": [
+    "threaded-rod-hanger"
+   ]
   },
   {
    "id": "duct-clip",
@@ -262,7 +281,10 @@
    "details": [
     "rust print on the zinc sheet around it"
    ],
-   "count": 10
+   "count": 10,
+   "shared_part": [
+    "threaded-rod-hanger"
+   ]
   },
   {
    "id": "stay-wall-plate",
@@ -282,7 +304,10 @@
     "rust run 200 on the wall",
     "cast rim"
    ],
-   "count": 10
+   "count": 10,
+   "shared_part": [
+    "threaded-rod-hanger"
+   ]
   }
  ],
  "fasteners": [
@@ -293,14 +318,23 @@
    "drive": "hex",
    "finish": "zinc with orange edges",
    "size_mm": [
-    14,
-    16,
+    14.3,
+    14.3,
     32
    ],
    "count": 4,
    "where": "four per duct joint, as in roof-air-ducts",
    "photos": [
     "g10-du-corner"
+   ],
+   "standard": "hex-bolt-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/8: 16 | 24 | - | 0.25 | 0.360 | 1 | 1.25 | 0.620 | 0.563",
+   "measured": [
+    14,
+    16,
+    32
    ]
   },
   {
@@ -310,14 +344,23 @@
    "drive": "hex",
    "finish": "brown rust",
    "size_mm": [
-    19,
-    19,
-    8
+    19.05,
+    19.05,
+    8.74
    ],
    "count": 20,
    "where": "one at the clip and one at the wall fork of each stay",
    "photos": [
     "g18-tg-bolt"
+   ],
+   "standard": "hex-bolt-1-2",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/2: 13 | 20 | - | 0.344 | 0.482 | 1.25 | 1.5 | 0.826 | 3/4",
+   "measured": [
+    19,
+    19,
+    8
    ]
   },
   {
@@ -327,14 +370,23 @@
    "drive": "hex",
    "finish": "brown rust, thread 10 out",
    "size_mm": [
-    14,
-    14,
-    18
+    14.27,
+    14.27,
+    8.34
    ],
    "count": 40,
    "where": "four per wall plate",
    "photos": [
     "g18-sb-foot"
+   ],
+   "standard": "hex-nut-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.2_table_4",
+   "says": "3/8: 16 | 24 | 0.628 | 0.650 | 0.551 | 0.562 | 0.320 | 0.337 | 0.210 | 0.227",
+   "measured": [
+    14,
+    14,
+    18
    ]
   }
  ],
@@ -348,7 +400,8 @@
     40
    ],
    "place": "beside one joint on each run, side cheek",
-   "sits": "flat foil sticker, grey, edges lifted and coal stained"
+   "sits": "flat foil sticker, grey, edges lifted and coal stained",
+   "only_here": false
   }
  ],
  "materials": [
@@ -488,20 +541,24 @@
  },
  "lods": [
   {
-   "triangles": 1900,
-   "keeps": "one stay with sleeve slot, clip, fork, bolts; duct pieces as in roof-air-ducts"
+   "triangles": 1500,
+   "keeps": "one stay with sleeve slot, clip, fork, bolts; duct pieces as in roof-air-ducts",
+   "level": "LOD0"
   },
   {
    "triangles": 420,
-   "keeps": "rod 8 sides, sleeve solid, bolts as heads"
+   "keeps": "rod 8 sides, sleeve solid, bolts as heads",
+   "level": "LOD1"
   },
   {
    "triangles": 90,
-   "keeps": "rod 4 sides, plate 8 sides"
+   "keeps": "rod 4 sides, plate 8 sides",
+   "level": "LOD2"
   },
   {
    "triangles": 16,
-   "keeps": "rod as one strip, plate as a square"
+   "keeps": "rod as one strip, plate as a square",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -524,7 +581,16 @@
  ],
  "reuse": [
   "all duct pieces of 10-prison-services/roof-air-ducts",
-  "bolts of coal-pipes"
+  "bolts of coal-pipes",
+  "Shared part sheet-duct (Galvanized duct): duct-kit",
+  "Can become wall-vent-ducts shaft: duct-kit",
+  "Shared part sheet-duct (Galvanized duct): up-hood",
+  "Can become roof-air-unit A8-elbowx1: up-hood",
+  "Shared part threaded-rod-hanger (Threaded rod, ceiling flange, pipe clamp): stay-rod",
+  "Can be made from pipe-hangers H1-rod: stay-rod (thinner, hook ends)",
+  "Shared part threaded-rod-hanger (Threaded rod, ceiling flange, pipe clamp): stay-sleeve",
+  "Shared part threaded-rod-hanger (Threaded rod, ceiling flange, pipe clamp): duct-clip",
+  "Shared part threaded-rod-hanger (Threaded rod, ceiling flange, pipe clamp): stay-wall-plate"
  ],
  "decisions": [
   {
@@ -543,6 +609,122 @@
  "glow": [],
  "sockets": [],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "stay-rod",
+   "stay-sleeve",
+   "duct-clip"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "joints",
+   "original": "A wider ring",
+   "real": "Flange frames with corner pieces and clips",
+   "photos": [
+    "g10-du-corner"
+   ],
+   "build": "Frames with corners, clips and gasket"
+  },
+  {
+   "feature": "sheets",
+   "original": "Flat grey faces",
+   "real": "Cross-broken sheets that bulge",
+   "photos": [
+    "g10-du-joint"
+   ],
+   "build": "Diagonal breaks in the sheet, slight bulge"
+  },
+  {
+   "feature": "stays",
+   "original": "Thin crossed cards",
+   "real": "Rods with a turnbuckle and wall plates",
+   "photos": [
+    "g10-ph-bracket"
+   ],
+   "build": "Rod, turnbuckle, thread and plate"
+  }
+ ],
+ "shared": {
+  "places": [
+   "coal tunnel",
+   "plants",
+   "roofs"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US4466641",
+    "source": "https://patents.google.com/patent/US4466641A/en",
+    "page": "page 1",
+    "shows": "duct flange with corner plate, bolts and stiffener"
+   }
+  ],
+  "parts": [
+   {
+    "part": "duct-kit",
+    "real_name": "connector and corner connector",
+    "number": "ref 50 and 34"
+   },
+   {
+    "part": "duct-clip",
+    "real_name": "flange with bead",
+    "number": "ref 30 and 28"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "threaded-rod-hanger",
+    "name": "Threaded rod, ceiling flange, pipe clamp",
+    "parts": [
+     "stay-rod",
+     "stay-sleeve",
+     "duct-clip",
+     "stay-wall-plate"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "pipe-hangers",
+     "pipes",
+     "hanging-sign",
+     "wall-vent-ducts"
+    ]
+   },
+   {
+    "kit": "sheet-duct",
+    "name": "Galvanized duct",
+    "parts": [
+     "duct-kit",
+     "up-hood"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "wall-vent-ducts",
+     "roof-air-unit",
+     "fuel-dispenser"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "stay-rod",
+    "made_from": "pipe-hangers H1-rod",
+    "change": "thinner, hook ends"
+   }
+  ]
+ },
  "photo_sources": {
   "g10-du-end": {
    "object": "roof air ducts",

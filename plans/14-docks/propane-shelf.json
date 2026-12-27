@@ -171,7 +171,10 @@
     "introduced": "generic",
     "source": "photos g14-shelf-pots and g14-shelf-garden",
     "note": "Workshop rack welded from square steel tube with plywood boards, handmade without make or model."
-   }
+   },
+   "shared_part": [
+    "weathered-lumber"
+   ]
   },
   {
    "id": "rails",
@@ -195,7 +198,10 @@
     "introduced": "generic",
     "source": "photos g14-shelf-pots and g14-shelf-garden",
     "note": "Workshop rack welded from square steel tube with plywood boards, handmade without make or model."
-   }
+   },
+   "shared_part": [
+    "weathered-lumber"
+   ]
   },
   {
    "id": "boards",
@@ -220,7 +226,17 @@
     "introduced": "generic",
     "source": "photos g14-shelf-pots and g14-shelf-garden",
     "note": "Workshop rack welded from square steel tube with plywood boards, handmade without make or model."
-   }
+   },
+   "shared_part": [
+    "weathered-lumber"
+   ],
+   "made_from": [
+    {
+     "model": "14-docks/wood-pallet",
+     "part": "top-boards",
+     "change": "longer and without gaps"
+    }
+   ]
   },
   {
    "id": "dividers",
@@ -244,7 +260,14 @@
     "introduced": "generic",
     "source": "photos g14-shelf-pots and g14-shelf-garden",
     "note": "Workshop rack welded from square steel tube with plywood boards, handmade without make or model."
-   }
+   },
+   "made_from": [
+    {
+     "model": "13-operating-room-and-evidence/plywood-and-post",
+     "part": "sheet",
+     "change": "cut to size, clean edges"
+    }
+   ]
   },
   {
    "id": "cylinder-bodies",
@@ -338,13 +361,22 @@
    "drive": "cross recess",
    "finish": "rusted",
    "size_mm": [
-    5,
+    9.2,
+    2.5,
     50
    ],
    "count": 24,
    "where": "boards into the rails and battens",
    "photos": [
     "g14-shelf-garden"
+   ],
+   "standard": "flat-m5",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_965",
+   "says": "M 5: 0.8 | 2.5 | 9.2 | 2 | 4.6 | 4.4",
+   "measured": [
+    5,
+    50
    ]
   },
   {
@@ -361,7 +393,11 @@
    "where": "dividers through the middle board",
    "photos": [
     "g14-shelf-pots"
-   ]
+   ],
+   "standard": "nail-8d",
+   "known": "standard",
+   "source": "https://us.misumi-ec.com/blog/nail-size-chart-and-nail-diameter-table/",
+   "says": "8d: length 64mm, shank 0.131 in, head 5/16″"
   }
  ],
  "moving": [],
@@ -379,7 +415,8 @@
    "sits": "thin film that follows the round body without bulge, edges curled by rust under it",
    "brand": "public hazard sign",
    "brand_file": "none",
-   "brand_texture": "Barrel_optDecal"
+   "brand_texture": "Barrel_optDecal",
+   "only_here": false
   },
   {
    "id": "collar-stamp",
@@ -391,7 +428,8 @@
    "sits": "punched 0.4 deep, half filled with rust",
    "brand": "ULTOR",
    "brand_file": "none, plain text",
-   "brand_texture": "none"
+   "brand_texture": "none",
+   "only_here": false
   }
  ],
  "materials": [
@@ -599,19 +637,23 @@
  "lods": [
   {
    "triangles": 4600,
-   "keeps": "32-sided cylinders with weld bead, neck, slots, board sag, screws, wedges"
+   "keeps": "32-sided cylinders with weld bead, neck, slots, board sag, screws, wedges",
+   "level": "LOD0"
   },
   {
    "triangles": 1700,
-   "keeps": "16-sided cylinders, neck stub, plain boards"
+   "keeps": "16-sided cylinders, neck stub, plain boards",
+   "level": "LOD1"
   },
   {
    "triangles": 520,
-   "keeps": "10-sided cylinders as the original, posts and boards"
+   "keeps": "10-sided cylinders as the original, posts and boards",
+   "level": "LOD2"
   },
   {
    "triangles": 110,
-   "keeps": "box rack with eight 6-sided bodies"
+   "keeps": "box rack with eight 6-sided bodies",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -633,7 +675,15 @@
   "Board edge close-up",
   "Four levels in clay"
  ],
- "reuse": [],
+ "reuse": [
+  "Shared part weathered-lumber (Sawn weathered lumber): posts",
+  "Shared part weathered-lumber (Sawn weathered lumber): rails",
+  "Shared part weathered-lumber (Sawn weathered lumber): boards",
+  "Can be made from wood-pallet top-boards: boards (longer and without gaps)",
+  "Can be made from plywood-and-post sheet: dividers (cut to size, clean edges)",
+  "Can become extinguisher cylinder: cylinder-bodies",
+  "Can become fuel-dispenser tank-shell: cylinder-bodies"
+ ],
  "decisions": [
   {
    "question": "Add the big collar of the real cylinder?",
@@ -652,6 +702,109 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "posts",
+   "rails",
+   "boards",
+   "dividers",
+   "wedges"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "cylinders",
+   "original": "Eight-sided lumps",
+   "real": "Two pressed halves with weld, collar and foot ring",
+   "photos": [
+    "g14-pro-collar"
+   ],
+   "build": "Round shells with weld, collar, foot ring and valve"
+  },
+  {
+   "feature": "rack",
+   "original": "Beams through each other",
+   "real": "Welded tube with open ends",
+   "photos": [
+    "g14-shelf-pots"
+   ],
+   "build": "Weld beads, open tube ends, bowed rails"
+  }
+ ],
+ "shared": {
+  "places": [
+   "docks",
+   "garages"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US4907712",
+    "source": "https://patents.google.com/patent/US4907712/en",
+    "page": "page 1",
+    "shows": "cylinder, foot ring and tank stabilizer"
+   }
+  ],
+  "parts": [
+   {
+    "part": "cylinder-bodies",
+    "real_name": "cylinder",
+    "number": "ref 9"
+   },
+   {
+    "part": "foot-rings",
+    "real_name": "foot",
+    "number": "ref 10"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "weathered-lumber",
+    "name": "Sawn weathered lumber",
+    "parts": [
+     "posts",
+     "rails",
+     "boards"
+    ],
+    "how": "one finish and end-grain set",
+    "also_in": [
+     "wood-post-and-cinder-block",
+     "plywood-and-post",
+     "dock-railing",
+     "picket-fence",
+     "tower-door",
+     "police-bench",
+     "transverse-beam",
+     "park-bench",
+     "burning-barrel"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "boards",
+    "made_from": "wood-pallet top-boards",
+    "change": "longer and without gaps"
+   },
+   {
+    "part": "dividers",
+    "made_from": "plywood-and-post sheet",
+    "change": "cut to size, clean edges"
+   }
+  ]
+ },
  "photo_sources": {
   "g14-shelf-pots": {
    "object": "propane shelf",

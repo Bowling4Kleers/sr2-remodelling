@@ -408,15 +408,24 @@
    "drive": "no drive",
    "finish": "chrome, dull",
    "size_mm": [
-    7,
-    7,
-    1.4
+    7.0,
+    7.0,
+    2.4
    ],
    "count": 24,
    "where": "three on each corner set",
    "photos": [
     "g13-gun-corner",
     "g13-gun-closed-top"
+   ],
+   "standard": "round-rivet-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "4: 7 | 3.87 | 2.4 | 2",
+   "measured": [
+    7,
+    7,
+    1.4
    ]
   },
   {
@@ -426,15 +435,24 @@
    "drive": "no drive",
    "finish": "chrome with brown rims",
    "size_mm": [
-    7,
-    7,
-    1.4
+    7.0,
+    7.0,
+    2.4
    ],
    "count": 16,
    "where": "two on every latch, two on every strike",
    "photos": [
     "g13-gun-dirty-latch",
     "g13-gun-four-latch"
+   ],
+   "standard": "round-rivet-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "4: 7 | 3.87 | 2.4 | 2",
+   "measured": [
+    7,
+    7,
+    1.4
    ]
   },
   {
@@ -452,7 +470,8 @@
    "where": "ends and middle of both stays",
    "photos": [
     "g13-gun-stay"
-   ]
+   ],
+   "known": "photo"
   },
   {
    "id": "clip-rivet",
@@ -461,14 +480,23 @@
    "drive": "no drive",
    "finish": "chrome, dull",
    "size_mm": [
-    5,
-    5,
-    1
+    5.2,
+    5.2,
+    1.8
    ],
    "count": 6,
    "where": "one on every panel clip",
    "photos": [
     "g13-gun-panel"
+   ],
+   "standard": "round-rivet-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "3: 5.2 | 2.87 | 1.8 | 1.5",
+   "measured": [
+    5,
+    5,
+    1
    ]
   }
  ],
@@ -523,7 +551,8 @@
    "sits": "thin black and silver plate, two pins, scratched",
    "brand": "ULTOR",
    "file": "plain text",
-   "texture": "none: library.py brand gives nothing for gun; the only hit for case is a law book"
+   "texture": "none: library.py brand gives nothing for gun; the only hit for case is a law book",
+   "only_here": false
   },
   {
    "id": "tag",
@@ -534,7 +563,8 @@
     34
    ],
    "place": "paper tag on a string at the handle",
-   "sits": "typed on tan card, folded corner, grey thumb print"
+   "sits": "typed on tan card, folded corner, grey thumb print; separate removable layer, left off where the prop stands elsewhere",
+   "only_here": true
   }
  ],
  "materials": [
@@ -806,7 +836,9 @@
   "Base from below with panel and clips"
  ],
  "reuse": [
-  "foam tile, corner caps and latches for other cases"
+  "foam tile, corner caps and latches for other cases",
+  "Can become weapon-crate handles: handle",
+  "Can become weapon-crate latches: latches"
  ],
  "decisions": [
   {
@@ -854,6 +886,95 @@
  "open": [],
  "glow": [],
  "sockets": [],
+ "needs": {
+  "photo of the part alone": [
+   "panels",
+   "corners",
+   "foam-base",
+   "foam-lid",
+   "handle",
+   "strikes",
+   "stays",
+   "panel-clips"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "shell",
+   "original": "Flat box halves",
+   "real": "Extruded frame round ribbed sheet",
+   "photos": [
+    "g13-gun-pat99"
+   ],
+   "build": "Frame profile, ribbed skin and corner caps"
+  },
+  {
+   "feature": "foam",
+   "original": "Bumps in a picture",
+   "real": "Cut foam with round peaks, pressed flat in use",
+   "photos": [
+    "g13-gun-ribs-foam"
+   ],
+   "build": "27 by 9 peaks in the mesh, lower where a rifle lay"
+  },
+  {
+   "feature": "latches",
+   "original": "Grey plates",
+   "real": "Draw latches with keyhole and rivets",
+   "photos": [
+    "g13-gun-dirty-latch"
+   ],
+   "build": "Latch with lever, strike, rivets and key slot"
+  }
+ ],
+ "shared": {
+  "places": [
+   "evidence room",
+   "gun shops"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US4446900",
+    "source": "https://patents.google.com/patent/US4446900/en",
+    "page": "page 1",
+    "shows": "case shells, foam, hinge and latch line"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent d143",
+    "source": "https://patents.google.com/patent/USD407557/en",
+    "page": "page 1",
+    "shows": "outside look of a hard weapon case"
+   }
+  ],
+  "parts": [
+   {
+    "part": "base-frame",
+    "real_name": "half shell",
+    "number": "ref 24"
+   },
+   {
+    "part": "foam-base",
+    "real_name": "foam bedding",
+    "number": "ref 44"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g13-gun-pat99": {
    "object": "gun",

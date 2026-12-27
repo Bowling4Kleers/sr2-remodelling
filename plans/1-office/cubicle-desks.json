@@ -351,6 +351,9 @@
     "thread visible 12 mm",
     "floor dirt ring",
     "hex flats 17"
+   ],
+   "shared_part": [
+    "leveling-glide"
    ]
   },
   {
@@ -373,6 +376,9 @@
     "edge strip seam",
     "cup ring and pen dents",
     "laminate chip 8 mm at one corner"
+   ],
+   "shared_part": [
+    "laminate-edge-top"
    ]
   },
   {
@@ -395,6 +401,9 @@
     "polished arc where forearms rest",
     "edge strip lifted 0.6 at one bend",
     "backer board below"
+   ],
+   "shared_part": [
+    "laminate-edge-top"
    ]
   },
   {
@@ -536,6 +545,9 @@
     "bar worn bright",
     "cup corners dark with dirt",
     "rim with fine scratches"
+   ],
+   "shared_part": [
+    "drawer-pull-recessed"
    ]
   },
   {
@@ -557,6 +569,9 @@
     "keyway with real wards",
     "scratches around the keyway",
     "number 7 stamped on the plug"
+   ],
+   "shared_part": [
+    "drawer-pull-recessed"
    ]
   },
   {
@@ -621,6 +636,13 @@
     "D shaped socket faces with 0.6 gap to the plate",
     "one plate cracked at a screw",
     "plug and cord marks round the sockets"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/switch",
+     "part": "plate",
+     "change": "grey plastic, other opening"
+    }
    ]
   }
  ],
@@ -640,7 +662,12 @@
    "where": "pedestal tops and leg plates at the edge channel",
    "photos": [
     "g1-desk-under"
-   ]
+   ],
+   "standard": "hex-bolt-1-4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1/4: 20 | 28 | - | 0.172 | 0.237 | 0.75 | 1 | 0.484 | 0.438",
+   "size_note": "14 is the washer face, the hexagon takes a 7/16 inch wrench"
   },
   {
    "id": "wood-screws",
@@ -649,15 +676,24 @@
    "drive": "Phillips no. 2",
    "finish": "zinc",
    "size_mm": [
-    9.5,
-    9.5,
-    3.2
+    9.27,
+    9.27,
+    2.65
    ],
    "count": 168,
    "where": "brackets, braces and leg plates into the board underside",
    "photos": [
     "g1-desk-brace",
     "g1-desk-under"
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in",
+   "measured": [
+    9.5,
+    9.5,
+    3.2
    ]
   },
   {
@@ -667,14 +703,23 @@
    "drive": "slot",
    "finish": "ivory painted",
    "size_mm": [
-    7,
-    7,
-    1.6
+    6.64,
+    6.64,
+    2.96
    ],
    "count": 16,
    "where": "two per outlet plate",
    "photos": [
     "ward-socketextra0"
+   ],
+   "standard": "oval-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "OVAL 6: A 0.279/0.244, H 0.128/0.105 in",
+   "measured": [
+    7,
+    7,
+    1.6
    ]
   },
   {
@@ -686,12 +731,21 @@
    "size_mm": [
     12.7,
     12.7,
-    5
+    5.56
    ],
    "count": 16,
    "where": "inside the connector post below the cap, seen at the open end cap",
    "photos": [
     "g1-desk-post"
+   ],
+   "standard": "hex-bolt-5-16",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "5/16: 18 | 24 | - | 0.219 | 0.298 | 0.875 | 1.125 | 0.552 | 0.5",
+   "measured": [
+    12.7,
+    12.7,
+    5
    ]
   }
  ],
@@ -1148,20 +1202,24 @@
  },
  "lods": [
   {
-   "triangles": 38000,
-   "keeps": "all parts, screws below the tops, slots, real outlet openings, rounded frames"
+   "triangles": 35000,
+   "keeps": "all parts, screws below the tops, slots, real outlet openings, rounded frames",
+   "level": "LOD0"
   },
   {
    "triangles": 12500,
-   "keeps": "rounded frames with two segments, weave as normal map, screws dropped, pulls and lock kept; outline within 1 percent"
+   "keeps": "rounded frames with two segments, weave as normal map, screws dropped, pulls and lock kept; outline within 1 percent",
+   "level": "LOD1"
   },
   {
    "triangles": 3600,
-   "keeps": "frames as chamfered boxes, tiles inset, legs six sided, rods, pulls as inset boxes, slots kept; outline within 2 percent"
+   "keeps": "frames as chamfered boxes, tiles inset, legs six sided, rods, pulls as inset boxes, slots kept; outline within 2 percent",
+   "level": "LOD2"
   },
   {
    "triangles": 980,
-   "keeps": "panels, belt rail, posts, tops, legs four sided, pedestals with two fronts, boxes and shelves; outline within 3 percent"
+   "keeps": "panels, belt rail, posts, tops, legs four sided, pedestals with two fronts, boxes and shelves; outline within 3 percent",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -1190,7 +1248,13 @@
   "cam lock 19 mm from the shared hardware set",
   "NEMA 5-15 socket outline used by the power strip",
   "Phillips and hex screws from the shared set",
-  "ULTOR wordmark"
+  "ULTOR wordmark",
+  "Shared part leveling-glide (Leveling glide): panel-glides",
+  "Shared part laminate-edge-top (Laminate top with vinyl edge): straight-top",
+  "Shared part laminate-edge-top (Laminate top with vinyl edge): corner-top",
+  "Shared part drawer-pull-recessed (Recessed desk drawer pull and core lock): recessed-pull",
+  "Shared part drawer-pull-recessed (Recessed desk drawer pull and core lock): drawer-lock",
+  "Can be made from switch plate: outlet-plate (grey plastic, other opening)"
  ],
  "decisions": [
   {
@@ -1305,6 +1369,132 @@
  ],
  "shared": {
   "single": "One set in the middle of the Midshift office; the second copy is the same room in the multiplayer map, so it may carry its own words."
+ },
+ "needs": {
+  "photo of the part alone": [
+   "panel-frame",
+   "top-cap",
+   "upper-tile",
+   "lower-tile",
+   "channel-post",
+   "end-post",
+   "straight-top",
+   "cable-ring",
+   "pedestal-drawers",
+   "overhead-box",
+   "slotted-shelf"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Steelcase Avenir specification guide",
+    "source": "https://www.steelcase.com/content/uploads/2015/01/avenir.pdf",
+    "page": "page 1",
+    "shows": "panels, trims, tops, storage by order number"
+   },
+   {
+    "kind": "assembly plan",
+    "title": "Steelcase 9000 cantilevered worksurface installation, 939501125 rev F",
+    "source": "https://s3.amazonaws.com/steelcase.productdata.psl/PROD/AssemblyDirections/AD1871/Rev_A/Version_1/e999e3c1-4449-4308-95ac-e24e105aff9c/9501125.pdf",
+    "page": "page 1",
+    "shows": "worksurface, supports, end panels, 90 degree brackets, pedestal"
+   },
+   {
+    "kind": "assembly plan",
+    "title": "Steelcase assembly directions AD156",
+    "source": "https://s3.amazonaws.com/steelcase.productdata.psl/PROD/AssemblyDirections/AD156/Rev_A/Version_1/05f65105-50ff-408f-b8fa-fcc535066603/9501259.pdf",
+    "page": "page 1",
+    "shows": "panel joints and trims"
+   }
+  ],
+  "parts": [
+   {
+    "part": "straight-top",
+    "real_name": "worksurface",
+    "number": "see order tables in the guide"
+   },
+   {
+    "part": "corner-top",
+    "real_name": "corner worksurface",
+    "number": "see order tables in the guide"
+   },
+   {
+    "part": "wall-bracket",
+    "real_name": "cantilevered worksurface support, left, right and center",
+    "number": "none: shown and named on 939501125"
+   },
+   {
+    "part": "leg-pair",
+    "real_name": "1-1/8 in full or clear access end panel",
+    "number": "none: shown and named on 939501125"
+   },
+   {
+    "part": "pedestal-case",
+    "real_name": "pedestal",
+    "number": "see order tables in the guide"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "leveling-glide",
+    "name": "Leveling glide",
+    "parts": [
+     "panel-glides"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "base-cabinet",
+     "lab-desk",
+     "file-cabinet",
+     "desk-pedestal",
+     "dispatch-console",
+     "visitor-counter-with-glass"
+    ]
+   },
+   {
+    "kit": "drawer-pull-recessed",
+    "name": "Recessed desk drawer pull and core lock",
+    "parts": [
+     "recessed-pull",
+     "drawer-lock"
+    ],
+    "how": "one build",
+    "also_in": [
+     "wooden-desk"
+    ]
+   },
+   {
+    "kit": "laminate-edge-top",
+    "name": "Laminate top with vinyl edge",
+    "parts": [
+     "straight-top",
+     "corner-top"
+    ],
+    "how": "one finish set, own size each",
+    "also_in": [
+     "desk-pedestal",
+     "wooden-desk",
+     "folding-table-a",
+     "folding-table-b",
+     "coffee-table",
+     "visitor-counter-with-glass",
+     "two-door-cabinet"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "outlet-plate",
+    "made_from": "switch plate",
+    "change": "grey plastic, other opening"
+   }
+  ]
  },
  "photo_sources": {
   "g1-desk-station": {

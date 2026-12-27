@@ -267,6 +267,9 @@
     "grey fluff mat low",
     "some wires bent",
     "drip marks"
+   ],
+   "shared_part": [
+    "compressor"
    ]
   },
   {
@@ -306,6 +309,9 @@
     "oil dust",
     "brown copper pipes",
     "hanging wire loop"
+   ],
+   "shared_part": [
+    "compressor"
    ]
   },
   {
@@ -369,6 +375,9 @@
     "dust side",
     "taped place 40 long",
     "kink near the plug"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   },
   {
@@ -390,6 +399,9 @@
     "grip ribs",
     "relief rings",
     "brown dust on top"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   }
  ],
@@ -401,14 +413,23 @@
    "drive": "Phillips No. 2",
    "finish": "black, worn",
    "size_mm": [
-    10.5,
-    10.5,
+    11.09,
+    11.09,
     22
    ],
    "count": 8,
    "where": "handle feet, 18 apart",
    "photos": [
     "g4-fridgehandle"
+   ],
+   "standard": "truss-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "TRUSS 10: A 0.448/0.425, H 0.118/0.103 in",
+   "measured": [
+    10.5,
+    10.5,
+    22
    ]
   },
   {
@@ -426,7 +447,11 @@
    "where": "three top, two center, three lower",
    "photos": [
     "g4-fridgehinge"
-   ]
+   ],
+   "standard": "hex-1-4",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "HEX 1/4: A 0.375/0.367, H 0.19/0.172 in"
   },
   {
    "id": "cover-screws",
@@ -443,7 +468,10 @@
    "where": "compressor cover edge",
    "photos": [
     "g4-fridgepanel"
-   ]
+   ],
+   "standard": "pan-8",
+   "known": "photo",
+   "check": "Published head for no. 8 is 7.98 mm across; this plan says 11. Look at the photo: a washer or wider head belongs to it, or the published size is right."
   },
   {
    "id": "coil-screws",
@@ -452,14 +480,23 @@
    "drive": "Phillips",
    "finish": "black",
    "size_mm": [
-    8,
-    8,
+    7.98,
+    7.98,
     13
    ],
    "count": 8,
    "where": "condenser clips",
    "photos": [
     "g4-fridgerear"
+   ],
+   "standard": "pan-8",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 8: A 0.322/0.306, H 0.096/0.085 in",
+   "measured": [
+    8,
+    8,
+    13
    ]
   }
  ],
@@ -1069,7 +1106,13 @@
  ],
  "reuse": [
   "plug and outlet slots of the outlet plan",
-  "compressor form shared with the water cooler plan, own size here"
+  "compressor form shared with the water cooler plan, own size here",
+  "Shared part compressor (Refrigeration compressor, condenser, thermostat): condenser",
+  "Can become water-cooler condenser: condenser",
+  "Shared part compressor (Refrigeration compressor, condenser, thermostat): compressor",
+  "Can become water-cooler compressor: compressor",
+  "Shared part power-cord (Power cord and plug): cord",
+  "Shared part power-cord (Power cord and plug): plug"
  ],
  "open": [],
  "original": {
@@ -1147,20 +1190,24 @@
  },
  "lods": [
   {
-   "triangles": 18000,
-   "keeps": "gasket ribs, handles, wire condenser, cover slots"
+   "triangles": 12000,
+   "keeps": "gasket ribs, handles, wire condenser, cover slots",
+   "level": "LOD0"
   },
   {
-   "triangles": 7000,
-   "keeps": "condenser as alpha card, simple gasket"
+   "triangles": 5000,
+   "keeps": "condenser as alpha card, simple gasket",
+   "level": "LOD1"
   },
   {
    "triangles": 2000,
-   "keeps": "doors, handles, hinge caps, flat back"
+   "keeps": "doors, handles, hinge caps, flat back",
+   "level": "LOD2"
   },
   {
    "triangles": 330,
-   "keeps": "original build"
+   "keeps": "original build",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -1249,6 +1296,114 @@
    "prison kitchen",
    "prison office rooms and their online copy"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "lower-door",
+   "freezer-door",
+   "gaskets",
+   "door-liners",
+   "top-hinge",
+   "center-hinge",
+   "lower-hinge",
+   "badge",
+   "kick-grille",
+   "back-sheet",
+   "condenser",
+   "compressor-cover",
+   "compressor",
+   "base-frame",
+   "feet-and-rollers",
+   "cord"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Frigidaire FFTR2045V parts catalogue 5995719977",
+    "source": "https://assets.ajmadison.com/ajmadison/itemdocs/FFTR2045V_PARTS.pdf",
+    "page": "page 2-11",
+    "shows": "same build by the later maker: door, cabinet, shelves, cooling system exploded with numbers"
+   }
+  ],
+  "parts": [
+   {
+    "part": "top-hinge",
+    "real_name": "top hinge",
+    "number": "see cabinet page"
+   },
+   {
+    "part": "lower-hinge",
+    "real_name": "bottom hinge assembly",
+    "number": "5304519775"
+   },
+   {
+    "part": "gaskets",
+    "real_name": "door gasket, fresh food and freezer",
+    "number": "5304523138 and 5304523139"
+   },
+   {
+    "part": "lower-door",
+    "real_name": "refrigerator door assembly",
+    "number": "5304519701"
+   },
+   {
+    "part": "freezer-door",
+    "real_name": "freezer door assembly",
+    "number": "5304519700"
+   }
+  ],
+  "still_needed": [
+   "this is a 2020 model used for how the parts go together only; sizes and handles must come from the old Westinghouse"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "cord",
+     "plug"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "dvd-player",
+     "coffee-maker",
+     "floor-fan",
+     "floor-fan-with-cord",
+     "microwave",
+     "water-cooler",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "centrifuge",
+     "bench-scale",
+     "hotplate",
+     "x-ray-illuminator",
+     "power-strip"
+    ]
+   },
+   {
+    "kit": "compressor",
+    "name": "Refrigeration compressor, condenser, thermostat",
+    "parts": [
+     "compressor",
+     "condenser"
+    ],
+    "how": "one build",
+    "also_in": [
+     "water-cooler"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g4-fridgewh": {

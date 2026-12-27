@@ -28,7 +28,7 @@
    "Cord is even like a spring"
   ],
   "keep": "Place on the wall, light color, long cord loop, extension card",
-  "picture": "ward-phone.jpg"
+  "picture": "Plans/2-ward-equipment/current/ward-phone.jpg"
  },
  "counterpart": {
   "variant": "Western Electric 2554BMP touch-tone wall telephone, 1977",
@@ -270,6 +270,9 @@
     "arms 13 mm wide, flared tips",
     "slot 88 x 24",
     "pitted ends"
+   ],
+   "shared_part": [
+    "phone-handset"
    ]
   },
   {
@@ -294,6 +297,16 @@
     "small pressed label field inside the waist",
     "thread seam 0.6 mm",
     "mould line"
+   ],
+   "shared_part": [
+    "phone-handset"
+   ],
+   "made_from": [
+    {
+     "model": "1-office/desk-phone",
+     "part": "handset",
+     "change": "same handset, other color"
+    }
    ]
   },
   {
@@ -378,6 +391,16 @@
     "strain relief at the case",
     "stretch sag",
     "grime between turns"
+   ],
+   "shared_part": [
+    "phone-handset"
+   ],
+   "made_from": [
+    {
+     "model": "1-office/desk-phone",
+     "part": "coil-cord",
+     "change": "longer, hangs down"
+    }
    ]
   }
  ],
@@ -397,7 +420,10 @@
    "where": "middle of the lower edge, seen from below",
    "photos": [
     "g2-ward-phone-we-back"
-   ]
+   ],
+   "standard": "pan-m4",
+   "known": "photo",
+   "check": "Published head for M4 is 8.0 mm across; this plan says 6.5. Look at the photo: a washer or wider head belongs to it, or the published size is right."
   },
   {
    "id": "pan-rivets",
@@ -415,7 +441,10 @@
    "photos": [
     "g2-ward-phone-we-back",
     "g2-ward-phone-plate-fit"
-   ]
+   ],
+   "standard": "round-rivet-m5",
+   "known": "photo",
+   "check": "Published head for 5 mm is 8.8 mm across; this plan says 6. Look at the photo: a washer or wider head belongs to it, or the published size is right."
   },
   {
    "id": "plate-screws",
@@ -424,14 +453,23 @@
    "drive": "slot",
    "finish": "beige paint",
    "size_mm": [
-    7,
-    7,
-    2
+    6.64,
+    6.64,
+    2.96
    ],
    "count": 2,
    "where": "wall plate, inside the studs",
    "photos": [
     "g2-ward-phone-plate-fit"
+   ],
+   "standard": "oval-6",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "OVAL 6: A 0.279/0.244, H 0.128/0.105 in",
+   "measured": [
+    7,
+    7,
+    2
    ]
   }
  ],
@@ -782,12 +820,12 @@
  "lods": [
   {
    "level": "LOD0",
-   "triangles": 15000,
+   "triangles": 12000,
    "keeps": "real coil, cap holes, back pan with ribs"
   },
   {
    "level": "LOD1",
-   "triangles": 5600,
+   "triangles": 5000,
    "keeps": "coil 5 sided, holes in the normal map"
   },
   {
@@ -824,7 +862,12 @@
  "reuse": [
   "library socket rj11",
   "coil cord tool shared with diagnostic station cords",
-  "label tape shared with office objects"
+  "label tape shared with office objects",
+  "Shared part phone-handset (Telephone handset, coil cord, hook): hook",
+  "Shared part phone-handset (Telephone handset, coil cord, hook): handset",
+  "Can be made from desk-phone handset: handset (same handset, other color)",
+  "Shared part phone-handset (Telephone handset, coil cord, hook): coil-cord",
+  "Can be made from desk-phone coil-cord: coil-cord (longer, hangs down)"
  ],
  "decisions": [
   {
@@ -860,6 +903,77 @@
  ],
  "shared": {
   "single": "One telephone on the counter wall of the infirmary, with the number card of that extension."
+ },
+ "needs": {
+  "photo of the part alone": [
+   "cover",
+   "base-pan",
+   "plug-block",
+   "wall-plate",
+   "hook",
+   "handset",
+   "keys",
+   "number-card",
+   "ringer-lever"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "service manual",
+    "title": "Cortelco 2500 and 2554 set, technical manual",
+    "source": "https://www.k-state.edu/it/resources/communications-training/telecom-voice/pdfs/cortelco-2500-2554-manual.pdf",
+    "page": "page 1",
+    "shows": "same set by the later maker: cover, base, dial, handset, ringer"
+   }
+  ],
+  "parts": [
+   {
+    "part": "handset",
+    "real_name": "handset",
+    "number": "not found yet, code to be read off Bell practice 502-503-101"
+   },
+   {
+    "part": "keys",
+    "real_name": "touch-tone dial",
+    "number": "not found yet, code to be read off Bell practice 502-503-101"
+   }
+  ],
+  "still_needed": [
+   "Bell practice 502-503-101 names each part of the 2554; it sits behind a collectors' site",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "phone-handset",
+    "name": "Telephone handset, coil cord, hook",
+    "parts": [
+     "handset",
+     "coil-cord",
+     "hook"
+    ],
+    "how": "one build at desk and wall phone; armored version for the pay phone",
+    "also_in": [
+     "desk-phone",
+     "inmate-pay-phone"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "handset",
+    "made_from": "desk-phone handset",
+    "change": "same handset, other color"
+   },
+   {
+    "part": "coil-cord",
+    "made_from": "desk-phone coil-cord",
+    "change": "longer, hangs down"
+   }
+  ]
  },
  "photo_sources": {
   "g2-ward-phone-worn-front": {

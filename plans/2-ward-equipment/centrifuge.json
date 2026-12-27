@@ -30,7 +30,7 @@
    "No rear plate, vents, feet or cord"
   ],
   "keep": "Box size",
-  "picture": "centrifuge.jpg"
+  "picture": "Plans/2-ward-equipment/current/centrifuge.jpg"
  },
  "counterpart": {
   "variant": "Clay Adams Autocrit Ultra 3 blood centrifuge, cat. 420575",
@@ -318,6 +318,13 @@
     "36 ribs",
     "white button dirty at the rim",
     "1 mm gap to the plate"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/hotplate",
+     "part": "knobs",
+     "change": "smaller, other scale"
+    }
    ]
   },
   {
@@ -378,6 +385,9 @@
     "screw 4 mm deep",
     "flat worn",
     "lint ring"
+   ],
+   "shared_part": [
+    "rubber-foot"
    ]
   },
   {
@@ -457,6 +467,9 @@
     "relief 28 mm with six ribs",
     "one kink",
     "plug with maker area blank"
+   ],
+   "shared_part": [
+    "power-cord"
    ]
   }
  ],
@@ -468,14 +481,23 @@
    "drive": "Phillips",
    "finish": "black, bright cross",
    "size_mm": [
-    6,
-    6,
-    1.5
+    6.0,
+    6.0,
+    2.4
    ],
    "count": 4,
    "where": "control plate corners",
    "photos": [
     "g2-centrifuge-dial"
+   ],
+   "standard": "pan-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3: 0.5 | 6 | 2.4 | 1 | 3.1 | 3",
+   "measured": [
+    6,
+    6,
+    1.5
    ]
   },
   {
@@ -485,15 +507,24 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    9,
-    9,
-    3
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 5,
    "where": "inside the feet",
    "photos": [
     "g2-centrifuge-bottom",
     "g2-centrifuge-label"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    9,
+    9,
+    3
    ]
   },
   {
@@ -503,14 +534,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    8,
-    8,
-    3
+    8.0,
+    8.0,
+    3.1
    ],
    "count": 1,
    "where": "edge of the base tray",
    "photos": [
     "g2-centrifuge-label"
+   ],
+   "standard": "pan-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 4: 0.7 | 8 | 3.1 | 2 | 4.6 | 4.3",
+   "measured": [
+    8,
+    8,
+    3
    ]
   },
   {
@@ -520,14 +560,23 @@
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    6,
-    6,
-    2
+    6.0,
+    6.0,
+    2.4
    ],
    "count": 8,
    "where": "hinges",
    "photos": [
     "g2-centrifuge-open"
+   ],
+   "standard": "pan-m3",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 3: 0.5 | 6 | 2.4 | 1 | 3.1 | 3",
+   "measured": [
+    6,
+    6,
+    2
    ]
   }
  ],
@@ -947,12 +996,12 @@
  "lods": [
   {
    "level": "LOD0",
-   "triangles": 16000,
+   "triangles": 12000,
    "keeps": "all parts and the open bowl"
   },
   {
    "level": "LOD1",
-   "triangles": 6000,
+   "triangles": 5000,
    "keeps": "mesh and screws as texture"
   },
   {
@@ -986,7 +1035,11 @@
  ],
  "reuse": [
   "round rubber foot with sunk screw, also on air-supply",
-  "wall plug from the shared cables"
+  "wall plug from the shared cables",
+  "Can be made from hotplate knobs: timer-knob (smaller, other scale)",
+  "Can become microwave dial: timer-knob",
+  "Shared part rubber-foot (Screw-on rubber foot): feet",
+  "Shared part power-cord (Power cord and plug): cord"
  ],
  "decisions": [
   {
@@ -1070,6 +1123,127 @@
   "places": [
    "prison infirmary counters, three copies",
    "multiplayer copy of the prison"
+  ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "body",
+   "wedge-front",
+   "lid",
+   "lid-handle",
+   "latch",
+   "control-plate",
+   "timer-knob",
+   "lamp",
+   "base-tray",
+   "feet",
+   "rear-plate",
+   "hinges",
+   "cord"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "RPI parts to fit Clay Adams Autocrit I, II and III, June 2005",
+    "source": "https://www.rpiparts.com/pdf/Jun05_ClayAdams.pdf",
+    "page": "page 1",
+    "shows": "OEM numbers for lid liner, latch switch, timer, lamp, cord, feet, tray liner"
+   }
+  ],
+  "parts": [
+   {
+    "part": "cord",
+    "real_name": "power cord",
+    "number": "42054109 (RPI CAC015)"
+   },
+   {
+    "part": "lamp",
+    "real_name": "pilot light",
+    "number": "42010110 (RPI CAL082)"
+   },
+   {
+    "part": "timer-knob",
+    "real_name": "electric time switch, 15 minutes",
+    "number": "42055805 (RPI CAT074)"
+   },
+   {
+    "part": "latch",
+    "real_name": "safety switch under the lid latch",
+    "number": "42055107 (RPI CAS052) and 42055806 (RPI CAS051)"
+   },
+   {
+    "part": "base-tray",
+    "real_name": "rubber carrying tray liner",
+    "number": "42059001 (RPI CAL033)"
+   }
+  ],
+  "still_needed": [
+   "feet and rubber lid liner: the numbers in the list are for the sister models, not the Autocrit III",
+   "outer case size only from a listing (8.8 x 10.1 x 12.6 in); a maker sheet with case sizes is still to be found, the body shape is decided in the plan"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "power-cord",
+    "name": "Power cord and plug",
+    "parts": [
+     "cord"
+    ],
+    "how": "two builds, own length",
+    "also_in": [
+     "black-tv",
+     "small-tv",
+     "broken-tv",
+     "stereo",
+     "dvd-player",
+     "coffee-maker",
+     "floor-fan",
+     "floor-fan-with-cord",
+     "fridge",
+     "microwave",
+     "water-cooler",
+     "snack-machine",
+     "air-supply",
+     "bedside-monitor",
+     "bench-scale",
+     "hotplate",
+     "x-ray-illuminator",
+     "power-strip"
+    ]
+   },
+   {
+    "kit": "rubber-foot",
+    "name": "Screw-on rubber foot",
+    "parts": [
+     "feet"
+    ],
+    "how": "one build at two sizes",
+    "also_in": [
+     "air-supply",
+     "bedside-monitor",
+     "compact-scale",
+     "hotplate",
+     "dvd-player",
+     "coffee-maker",
+     "desk-phone",
+     "microwave",
+     "broken-tv",
+     "bench-scale",
+     "computer",
+     "printer"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "timer-knob",
+    "made_from": "hotplate knobs",
+    "change": "smaller, other scale"
+   }
   ]
  },
  "photo_sources": {

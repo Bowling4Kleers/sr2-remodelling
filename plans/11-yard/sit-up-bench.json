@@ -50,14 +50,23 @@
    "drive": "outer hexagon",
    "finish": "zinc, rusted",
    "size_mm": [
-    13,
-    13,
-    5.5
+    13.0,
+    13.0,
+    5.45
    ],
    "count": 6,
    "where": "under the pad, two per strip",
    "photos": [
     "g11-wb-under"
+   ],
+   "standard": "hex-bolt-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 8: 1.25 | 13 | 5.45 | 5.15 | 5.54 | 5.06",
+   "measured": [
+    13,
+    13,
+    5.5
    ]
   },
   {
@@ -75,7 +84,11 @@
    "where": "middle of each foam sleeve end",
    "photos": [
     "g11-su-roller"
-   ]
+   ],
+   "standard": "hex-bolt-m10",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 10: 1.5 | 17 | 6.56 | 6.22 | 6.69 | 6.11"
   },
   {
    "id": "cotter",
@@ -92,7 +105,8 @@
    "where": "free end of the pivot rod",
    "photos": [
     "g11-su-draw"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -130,12 +144,20 @@
     32
    ],
    "place": "left side of the spine, between foot holder and pad",
-   "sits": "flat screen print, worn"
+   "sits": "flat screen print, worn",
+   "only_here": false
   }
  ],
  "reuse": [
   "pad underside, bolts and caps from bench-press",
-  "foam sleeve for other gym models"
+  "foam sleeve for other gym models",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): post-stand",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): spine-tube",
+  "Shared part gym-pad (Vinyl gym pad): foam-sleeves",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): low-foot",
+  "Shared part gym-pad (Vinyl gym pad): pad",
+  "Can be made from weight-bench pad: pad (longer, thinner)",
+  "Shared part gym-pad (Vinyl gym pad): pad-underside"
  ],
  "open": [],
  "dimensions": [
@@ -257,6 +279,9 @@
     "foot ends: one plastic cap, one open rusty mouth",
     "weld bead 6 mm at the post base with swollen rust",
     "spare holes with rust runs"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -297,6 +322,9 @@
     "upper 500 mm show no pad and are worn by hands",
     "sags 2 mm in the middle",
     "seam line below"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -339,6 +367,9 @@
     "end washer pulled 4 mm into the foam",
     "tear with rough edge",
     "flat spot below"
+   ],
+   "shared_part": [
+    "gym-pad"
    ]
   },
   {
@@ -358,6 +389,9 @@
    "details": [
     "scraped front edge",
     "dirt filled corner at the weld"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -379,6 +413,16 @@
     "upper edge worn through 90 mm wide with backing cloth showing",
     "folds crowd toward the low end",
     "side seams at the low corners"
+   ],
+   "shared_part": [
+    "gym-pad"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/weight-bench",
+     "part": "pad",
+     "change": "longer, thinner"
+    }
    ]
   },
   {
@@ -399,6 +443,9 @@
    "details": [
     "staples every 30 mm",
     "hem corner torn loose"
+   ],
+   "shared_part": [
+    "gym-pad"
    ]
   }
  ],
@@ -681,19 +728,23 @@
  "lods": [
   {
    "triangles": 5600,
-   "keeps": "crowned pad with folds and worn edge, split sleeve, rod with pin, welds, screws below"
+   "keeps": "crowned pad with folds and worn edge, split sleeve, rod with pin, welds, screws below",
+   "level": "LOD0"
   },
   {
    "triangles": 2000,
-   "keeps": "crowned pad, 12-sided sleeves and rod, tubes with one bevel"
+   "keeps": "crowned pad, 12-sided sleeves and rod, tubes with one bevel",
+   "level": "LOD1"
   },
   {
    "triangles": 680,
-   "keeps": "pad as rounded box with crown, 8-sided sleeves, square tubes"
+   "keeps": "pad as rounded box with crown, 8-sided sleeves, square tubes",
+   "level": "LOD2"
   },
   {
    "triangles": 200,
-   "keeps": "boxes in the original outline"
+   "keeps": "boxes in the original outline",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -726,6 +777,117 @@
    "why": "The rod and the twin posts only make sense in an adjustable stand, as on the surplus photo."
   }
  ],
+ "needs": {
+  "photo of the part alone": [
+   "spine-tube",
+   "foot-holder",
+   "foam-sleeves",
+   "low-foot"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "foot rollers",
+   "original": "Straight tubes",
+   "real": "Foam sleeves pressed flat where feet hold",
+   "photos": [
+    "g11-su-roller"
+   ],
+   "build": "Foam with flat worn side and open pores at the ends"
+  },
+  {
+   "feature": "seat pad",
+   "original": "A flat board",
+   "real": "Foam under vinyl with crown and seam",
+   "photos": [
+    "g11-su-weidertop"
+   ],
+   "build": "Crowned pad with creases and stapled under side"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison yard",
+   "any gym"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "patent",
+    "title": "Patent US3545748",
+    "source": "https://patents.google.com/patent/US3545748/en",
+    "page": "page 1",
+    "shows": "slant board, legs, cross members and leg strap"
+   }
+  ],
+  "parts": [
+   {
+    "part": "post-stand",
+    "real_name": "leg pair with cross member",
+    "number": "ref 4 and 9"
+   },
+   {
+    "part": "pad",
+    "real_name": "board with covering",
+    "number": "ref 5 and 30"
+   },
+   {
+    "part": "foot-holder",
+    "real_name": "leg strap and sleeve",
+    "number": "ref 47 and 42"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "gym-tube",
+    "name": "Gym frame tube, end cap, bolted plate",
+    "parts": [
+     "post-stand",
+     "spine-tube",
+     "low-foot"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "weight-bench",
+     "bench-press",
+     "barbell-rack",
+     "dumbbell-rack"
+    ]
+   },
+   {
+    "kit": "gym-pad",
+    "name": "Vinyl gym pad",
+    "parts": [
+     "pad",
+     "pad-underside",
+     "foam-sleeves"
+    ],
+    "how": "one build at four sizes",
+    "also_in": [
+     "weight-bench",
+     "bench-press"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "pad",
+    "made_from": "weight-bench pad",
+    "change": "longer, thinner"
+   }
+  ]
+ },
  "photo_sources": {
   "g11-wb-under": {
    "object": "sit up bench",

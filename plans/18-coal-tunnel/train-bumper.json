@@ -190,7 +190,10 @@
     "sawn end faces rusty",
     "gravel dust on the lower flange"
    ],
-   "count": 2
+   "count": 2,
+   "shared_part": [
+    "steel-section"
+   ]
   },
   {
    "id": "front-post",
@@ -210,7 +213,10 @@
     "weld bead 8 round the foot plate",
     "tops stand 45 above the upper cross beam"
    ],
-   "count": 2
+   "count": 2,
+   "shared_part": [
+    "steel-section"
+   ]
   },
   {
    "id": "rear-brace",
@@ -230,7 +236,10 @@
     "stencil on the outer web",
     "triangle stiffener 90 at the upper end"
    ],
-   "count": 2
+   "count": 2,
+   "shared_part": [
+    "steel-section"
+   ]
   },
   {
    "id": "cross-beam",
@@ -250,7 +259,10 @@
     "end caps 8 thick",
     "grease and rubber marks on the front flange"
    ],
-   "count": 2
+   "count": 2,
+   "shared_part": [
+    "steel-section"
+   ]
   },
   {
    "id": "rear-tie",
@@ -359,15 +371,24 @@
    "drive": "hex",
    "finish": "dark rust with paint rests",
    "size_mm": [
-    46,
-    46,
-    18
+    41.27,
+    41.27,
+    19.05
    ],
    "count": 26,
    "where": "one row of 13 on the outer side of each floor beam",
    "photos": [
     "g18-tb-yellowbolts",
     "g18-cp-boltring"
+   ],
+   "standard": "hex-bolt-1-1-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1-1/8: 7 | 12 | 8 | 0.75 | 1.098 | 2.5 | 2.75 | 1.859 | 1.625",
+   "measured": [
+    46,
+    46,
+    18
    ]
   },
   {
@@ -377,15 +398,24 @@
    "drive": "hex",
    "finish": "paint and rust",
    "size_mm": [
-    29,
-    29,
-    12
+    28.57,
+    28.57,
+    12.7
    ],
    "count": 48,
    "where": "four per end plate",
    "photos": [
     "g18-tb-yellowbolts",
     "g18-tb-urbex"
+   ],
+   "standard": "hex-bolt-3-4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/4: 10 | 16 | - | 0.5 | 0.729 | 1.75 | 2 | 1.240 | 1.125",
+   "measured": [
+    29,
+    29,
+    12
    ]
   },
   {
@@ -395,14 +425,23 @@
    "drive": "hex",
    "finish": "bare worn steel",
    "size_mm": [
-    38,
-    38,
-    16
+    38.1,
+    38.1,
+    17.07
    ],
    "count": 4,
    "where": "middle of each corner pad",
    "photos": [
     "g18-tb-yellowbolts"
+   ],
+   "standard": "hex-bolt-1",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "1: 8 | 12 | - | 0.672 | 0.976 | 2.25 | 2.5 | 1.653 | 1.50",
+   "measured": [
+    38,
+    38,
+    16
    ]
   },
   {
@@ -412,14 +451,23 @@
    "drive": "hex",
    "finish": "rust and oil",
    "size_mm": [
-    33,
-    33,
-    14
+    33.34,
+    33.34,
+    15.08
    ],
    "count": 16,
    "where": "two per rail clamp",
    "photos": [
     "g18-tt-fasten2"
+   ],
+   "standard": "square-bolt-7-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_1",
+   "says": "7/8: 9 | 14 | 19/32 | 0.852 | 2 | 2.25 | 1 5/16 | 1.742",
+   "measured": [
+    33,
+    33,
+    14
    ]
   }
  ],
@@ -433,7 +481,8 @@
     150
    ],
    "place": "outer web of both braces, middle",
-   "sits": "black stencil paint, flat, with the same scratches as the yellow"
+   "sits": "black stencil paint, flat, with the same scratches as the yellow",
+   "only_here": false
   },
   {
    "id": "maker-cast",
@@ -444,7 +493,8 @@
     24
    ],
    "place": "nose face of the rubber block, lower left",
-   "sits": "letters raised 1.5 in the rubber, worn"
+   "sits": "letters raised 1.5 in the rubber, worn",
+   "only_here": false
   }
  ],
  "materials": [
@@ -613,19 +663,23 @@
  "lods": [
   {
    "triangles": 9200,
-   "keeps": "H sections with flanges and radius, all bolts as hex heads, clamps, rubber nose with rounded edges"
+   "keeps": "H sections with flanges and radius, all bolts as hex heads, clamps, rubber nose with rounded edges",
+   "level": "LOD0"
   },
   {
    "triangles": 3100,
-   "keeps": "H sections with sharp edges, 30 large bolts as six sided heads, plates in the normal map"
+   "keeps": "H sections with sharp edges, 30 large bolts as six sided heads, plates in the normal map",
+   "level": "LOD1"
   },
   {
    "triangles": 820,
-   "keeps": "H sections as three flats each, block with step, bolts in the texture"
+   "keeps": "H sections as three flats each, block with step, bolts in the texture",
+   "level": "LOD2"
   },
   {
    "triangles": 180,
-   "keeps": "boxes for beams, stepped block, painted webs"
+   "keeps": "boxes for beams, stepped block, painted webs",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -649,7 +703,13 @@
  ],
  "reuse": [
   "rails and clamps of tunnel-track",
-  "bolt meshes shared with support-beams and coal-pipes"
+  "bolt meshes shared with support-beams and coal-pipes",
+  "Shared part steel-section (Rolled steel sections): floor-beam",
+  "Can become scaffolding S1-sidex2: floor-beam",
+  "Can become water-tower W4-legx4: floor-beam",
+  "Shared part steel-section (Rolled steel sections): front-post",
+  "Shared part steel-section (Rolled steel sections): rear-brace",
+  "Shared part steel-section (Rolled steel sections): cross-beam"
  ],
  "decisions": [
   {
@@ -673,6 +733,123 @@
  "glow": [],
  "sockets": [],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "front-post",
+   "rear-brace",
+   "cross-beam",
+   "rear-tie",
+   "end-plate"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "beams",
+   "original": "Boxes with a beam picture",
+   "real": "Rolled H-beams with rounded inner corners",
+   "photos": [
+    "g18-tb-metro"
+   ],
+   "build": "True H section with fillets and sawn ends"
+  },
+  {
+   "feature": "bolts",
+   "original": "Dark dots on the original",
+   "real": "Hexagon heads with plates",
+   "photos": [
+    "g18-cp-hexheads"
+   ],
+   "build": "Heads, washers and nuts below"
+  }
+ ],
+ "shared": {
+  "places": [
+   "coal tunnel",
+   "railway ends"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts drawing",
+    "title": "Harmer Steel bumping posts, page IV-12",
+    "source": "https://www.harmersteel.com/v2/wp-content/themes/kayjayone/catalog/56.pdf",
+    "page": "page 1",
+    "shows": "post on track with every member named; types and weights"
+   },
+   {
+    "kind": "patent",
+    "title": "Patent US846260",
+    "source": "https://patents.google.com/patent/US846260A/en",
+    "page": "page 1",
+    "shows": "bumper base, stem, sockets, guides and ties"
+   }
+  ],
+  "parts": [
+   {
+    "part": "front-post",
+    "real_name": "tension member",
+    "number": "none: named on page IV-12"
+   },
+   {
+    "part": "rear-brace",
+    "real_name": "compression member",
+    "number": "none: named on page IV-12"
+   },
+   {
+    "part": "rear-tie",
+    "real_name": "cross track tie bar",
+    "number": "none: named on page IV-12"
+   },
+   {
+    "part": "cross-beam",
+    "real_name": "cross track spacer",
+    "number": "none: named on page IV-12"
+   },
+   {
+    "part": "end-plate",
+    "real_name": "head",
+    "number": "none: named on page IV-12"
+   },
+   {
+    "part": "floor-beam",
+    "real_name": "base",
+    "number": "ref 32"
+   }
+  ],
+  "still_needed": [
+   "member sizes are not on the page; type WK weighs 705 lb, WD 800 lb",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "steel-section",
+    "name": "Rolled steel sections",
+    "parts": [
+     "floor-beam",
+     "front-post",
+     "rear-brace",
+     "cross-beam"
+    ],
+    "how": "one set of sections",
+    "also_in": [
+     "scaffolding",
+     "water-tower",
+     "coal-cart",
+     "steel-exterior-door",
+     "glass-door-cabinet"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g18-tb-greenport": {
    "object": "train bumper",

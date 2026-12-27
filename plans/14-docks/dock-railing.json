@@ -151,6 +151,16 @@
     "two open cracks",
     "knot bumps",
     "rope worn hollow of 8 beside the eye"
+   ],
+   "shared_part": [
+    "weathered-lumber"
+   ],
+   "made_from": [
+    {
+     "model": "11-yard/wood-post-and-cinder-block",
+     "part": "post",
+     "change": "scaled to 6 x 6 in, wet foot"
+    }
    ]
   },
   {
@@ -170,6 +180,21 @@
     "cupped face",
     "end split 4 wide",
     "cut-off corner 60 long"
+   ],
+   "shared_part": [
+    "weathered-lumber"
+   ],
+   "made_from": [
+    {
+     "model": "8-cell-block/prison-picnic-table",
+     "part": "top-planks",
+     "change": "one plank, weathered finish"
+    },
+    {
+     "model": "16-fences-gates-and-street/utility-pole",
+     "part": "upper-arm",
+     "change": "longer, wetter wood"
+    }
    ]
   },
   {
@@ -265,7 +290,11 @@
    "where": "cap plank into the post tops",
    "photos": [
     "g14-rail-rope"
-   ]
+   ],
+   "standard": "nail-60d",
+   "known": "standard",
+   "source": "https://us.misumi-ec.com/blog/nail-size-chart-and-nail-diameter-table/",
+   "says": "60d: length 152mm, shank 0.262 in, head 3/4″"
   },
   {
    "id": "eye-screws",
@@ -274,13 +303,22 @@
    "drive": "wrench",
    "finish": "rusted",
    "size_mm": [
-    8,
+    13.0,
+    5.5,
     80
    ],
    "count": 4,
    "where": "eye back plates",
    "photos": [
     "g14-rail-pass"
+   ],
+   "standard": "lag-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_571",
+   "says": "8: 7.42 | 5.5 | 13 | 14.2",
+   "measured": [
+    8,
+    80
    ]
   },
   {
@@ -290,13 +328,22 @@
    "drive": "square nut on the back",
    "finish": "rusted",
    "size_mm": [
-    8,
+    20.0,
+    4.12,
     45
    ],
    "count": 2,
    "where": "strap overlap",
    "photos": [
     "g14-rail-pass"
+   ],
+   "standard": "carriage-bolt-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_603",
+   "says": "M 8: 1.25 | 22 | 28 | 41 | 20 | 4.4 | 5.6",
+   "measured": [
+    8,
+    45
    ]
   }
  ],
@@ -468,19 +515,23 @@
  "lods": [
   {
    "triangles": 1500,
-   "keeps": "twisted three-strand rope, cracks, eyes, straps, foot collars, cupped plank"
+   "keeps": "twisted three-strand rope, cracks, eyes, straps, foot collars, cupped plank",
+   "level": "LOD0"
   },
   {
    "triangles": 560,
-   "keeps": "round rope of 6 sides, eyes as open rings, straps"
+   "keeps": "round rope of 6 sides, eyes as open rings, straps",
+   "level": "LOD1"
   },
   {
    "triangles": 180,
-   "keeps": "square posts, plank, rope of 4 sides, brackets as blocks"
+   "keeps": "square posts, plank, rope of 4 sides, brackets as blocks",
+   "level": "LOD2"
   },
   {
    "triangles": 52,
-   "keeps": "boxes and a flat rope strip"
+   "keeps": "boxes and a flat rope strip",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -503,7 +554,12 @@
  ],
  "reuse": [
   "dock timber sheet for plywood-stack edges, pallets and pier-walkway of group 17",
-  "rope material for life-preserver"
+  "rope material for life-preserver",
+  "Shared part weathered-lumber (Sawn weathered lumber): posts",
+  "Can be made from wood-post-and-cinder-block post: posts (scaled to 6 x 6 in, wet foot)",
+  "Shared part weathered-lumber (Sawn weathered lumber): cap-plank",
+  "Can be made from prison-picnic-table top-planks: cap-plank (one plank, weathered finish)",
+  "Can be made from utility-pole upper-arm: cap-plank (longer, wetter wood)"
  ],
  "decisions": [
   {
@@ -523,6 +579,96 @@
   }
  ],
  "open": [],
+ "needs": {
+  "photo of the part alone": [
+   "posts",
+   "cap-plank",
+   "foot-blocks",
+   "rope",
+   "eye-brackets",
+   "straps"
+  ]
+ },
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "rope",
+   "original": "Round grey tube in three bends",
+   "real": "Three-strand rope in a true curve",
+   "photos": [
+    "g14-rail-rope"
+   ],
+   "build": "Twisted strands, chain curve, frayed end"
+  },
+  {
+   "feature": "posts",
+   "original": "Square box",
+   "real": "Checked timber with worn edges",
+   "photos": [
+    "g14-rail-pass"
+   ],
+   "build": "Checks, rounded edges, strap bites the wood"
+  }
+ ],
+ "shared": {
+  "places": [
+   "docks",
+   "piers"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "timber rail standard drawing of a marina or parks department, and a rope and eye plate size sheet",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "weathered-lumber",
+    "name": "Sawn weathered lumber",
+    "parts": [
+     "posts",
+     "cap-plank"
+    ],
+    "how": "one finish and end-grain set",
+    "also_in": [
+     "wood-post-and-cinder-block",
+     "plywood-and-post",
+     "propane-shelf",
+     "picket-fence",
+     "tower-door",
+     "police-bench",
+     "transverse-beam",
+     "park-bench",
+     "burning-barrel"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "posts",
+    "made_from": "wood-post-and-cinder-block post",
+    "change": "scaled to 6 x 6 in, wet foot"
+   },
+   {
+    "part": "cap-plank",
+    "made_from": "prison-picnic-table top-planks",
+    "change": "one plank, weathered finish"
+   },
+   {
+    "part": "cap-plank",
+    "made_from": "utility-pole upper-arm",
+    "change": "longer, wetter wood"
+   }
+  ]
+ },
  "photo_sources": {
   "g14-rail-rope": {
    "object": "dock railing",

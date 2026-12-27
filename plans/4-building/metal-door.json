@@ -178,7 +178,10 @@
     "weld ring of 2.5 bead on both pin ends",
     "leaf edges left square with a 0.8 bevel"
    ],
-   "real_part": "R.R. Brink No. 5, drawing HINGES 09-09-14; barrel and pin diameter from Southern Folger 205FS, sheet SF7"
+   "real_part": "R.R. Brink No. 5, drawing HINGES 09-09-14; barrel and pin diameter from Southern Folger 205FS, sheet SF7",
+   "shared_part": [
+    "security-door"
+   ]
   },
   {
    "id": "key-cylinder",
@@ -202,7 +205,10 @@
     "scratch fan of old keys",
     "bronze color kept by a vertex tint, rgb .47 .34 .20"
    ],
-   "real_part": "Southern Folger paracentric cylinder, 218-2 escutcheon cut from 76 to 50 to fit the box"
+   "real_part": "Southern Folger paracentric cylinder, 218-2 escutcheon cut from 76 to 50 to fit the box",
+   "shared_part": [
+    "security-door"
+   ]
   },
   {
    "id": "rods",
@@ -266,6 +272,9 @@
     "polished bright band where hands hold it",
     "casting line on top, half filed away",
     "two pinned screws in the rose, dirt ring round it"
+   ],
+   "shared_part": [
+    "security-door"
    ]
   },
   {
@@ -329,7 +338,10 @@
     "worn stripe where the arm shadow keeps dust",
     "cylinder body in dark cast iron seen only through the spindle hole"
    ],
-   "real_part": "LCN 4510 series, sheet 009426"
+   "real_part": "LCN 4510 series, sheet 009426",
+   "shared_part": [
+    "security-door"
+   ]
   },
   {
    "id": "closer-arm",
@@ -351,7 +363,10 @@
     "foot plate with four pinned Torx screws",
     "bare steel ring at the elbow where the coat has rubbed off"
    ],
-   "real_part": "LCN 4510 extra duty arm"
+   "real_part": "LCN 4510 extra duty arm",
+   "shared_part": [
+    "security-door"
+   ]
   }
  ],
  "fasteners": [
@@ -372,7 +387,12 @@
     "ward-beam1",
     "g4-rustbolts",
     "ward-beam0"
-   ]
+   ],
+   "standard": "hex-bolt-3-4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/4: 10 | 16 | - | 0.5 | 0.729 | 1.75 | 2 | 1.240 | 1.125",
+   "size_note": "33 is across the corners, 28.6 across flats"
   },
   {
    "id": "hex-border",
@@ -390,7 +410,12 @@
    "photos": [
     "ward-beam1",
     "g4-rustbolts"
-   ]
+   ],
+   "standard": "hex-bolt-3-4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "3/4: 10 | 16 | - | 0.5 | 0.729 | 1.75 | 2 | 1.240 | 1.125",
+   "size_note": "33 is across the corners, 28.6 across flats"
   },
   {
    "id": "seam-rivets",
@@ -399,15 +424,24 @@
    "drive": "none",
    "finish": "rusted, dark ring round each",
    "size_mm": [
-    11,
-    11,
-    3.5
+    10.5,
+    10.5,
+    3.6
    ],
    "count": 150,
    "where": "both sides of every seam and round the sheet edges, 45 apart, 14 from the edge; the two faces carry the same number, count is for one face",
    "photos": [
     "g4-foodpass-open",
     "g4-olddoor-window"
+   ],
+   "standard": "round-rivet-m6",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "6: 10.5 | 5.82 | 3.6 | 3",
+   "measured": [
+    11,
+    11,
+    3.5
    ]
   },
   {
@@ -426,7 +460,12 @@
    "photos": [
     "ward-beam1",
     "g4-foodhinge"
-   ]
+   ],
+   "standard": "hex-bolt-5-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.1_table_2",
+   "says": "5/8: 11 | 18 | - | 0.422 | 0.605 | 1.5 | 1.75 | 1.033 | 15/16",
+   "size_note": "27.5 is across the corners, 23.8 across flats"
   },
   {
    "id": "window-screws",
@@ -435,14 +474,23 @@
    "drive": "six-lobe socket with a centre pin",
    "finish": "stainless steel, dulled, rust-brown ring at the edge",
    "size_mm": [
-    11.9,
-    11.9,
+    12.0,
+    12.0,
     20
    ],
    "count": 8,
    "where": "window frame, two per side, 120 apart",
    "photos": [
     "g4-pintorx-button"
+   ],
+   "standard": "pan-m6",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_7985",
+   "says": "M 6: 1 | 12 | 4.6 | 3 | 6.8 | 6.7",
+   "measured": [
+    11.9,
+    11.9,
+    20
    ]
   },
   {
@@ -452,14 +500,23 @@
    "drive": "six-lobe socket with a centre pin",
    "finish": "stainless steel, dulled, rust-brown ring at the edge",
    "size_mm": [
-    12.7,
-    12.7,
+    11.42,
+    11.42,
     20
    ],
    "count": 8,
    "where": "lock covers, four each, 9 in from the edges",
    "photos": [
     "g4-pintorx-flat"
+   ],
+   "standard": "flat-1-4",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FLAT 1/4: A 0.477/0.422, H 0.153/None in",
+   "measured": [
+    12.7,
+    12.7,
+    20
    ]
   },
   {
@@ -469,14 +526,23 @@
    "drive": "six-lobe socket with a centre pin",
    "finish": "stainless steel, dulled, rust-brown ring at the edge",
    "size_mm": [
-    8,
-    8,
+    7.5,
+    7.5,
     16
    ],
    "count": 8,
    "where": "two in each keyhole escutcheon and two in each lever rose",
    "photos": [
     "g4-pintorx-flat"
+   ],
+   "standard": "flat-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_965",
+   "says": "M 4: 0.7 | 2.2 | 7.5 | 2 | 4.4 | 4",
+   "measured": [
+    8,
+    8,
+    16
    ]
   },
   {
@@ -486,14 +552,23 @@
    "drive": "six-lobe socket with a centre pin",
    "finish": "stainless steel, dulled, rust-brown ring at the edge",
    "size_mm": [
-    16,
-    16,
+    14.64,
+    14.64,
     30
    ],
    "count": 24,
    "where": "eight per hinge, four in each leaf on an 89 by 38 pattern",
    "photos": [
     "g4-pintorx-flat"
+   ],
+   "standard": "flat-5-16",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FLAT 5/16: A 0.597/0.556, H 0.191/None in",
+   "measured": [
+    16,
+    16,
+    30
    ]
   },
   {
@@ -503,14 +578,23 @@
    "drive": "six-lobe socket with a centre pin",
    "finish": "stainless steel, dulled, rust-brown ring at the edge",
    "size_mm": [
-    12.7,
-    12.7,
+    11.42,
+    11.42,
     25
    ],
    "count": 20,
    "where": "tread panels, ten each, 20 in from the edge",
    "photos": [
     "g4-pintorx-flat"
+   ],
+   "standard": "flat-1-4",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FLAT 1/4: A 0.477/0.422, H 0.153/None in",
+   "measured": [
+    12.7,
+    12.7,
+    25
    ]
   },
   {
@@ -520,14 +604,23 @@
    "drive": "six-lobe socket with a centre pin",
    "finish": "stainless steel, dulled, rust-brown ring at the edge",
    "size_mm": [
-    10.5,
-    10.5,
+    10.06,
+    10.06,
     16
    ],
    "count": 14,
    "where": "astragal, every 180",
    "photos": [
     "g4-pintorx-flat"
+   ],
+   "standard": "flat-12",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "FLAT 12: A 0.412/0.38, H 0.132/None in",
+   "measured": [
+    10.5,
+    10.5,
+    16
    ]
   }
  ],
@@ -1074,7 +1167,14 @@
   "hinge: described here, also used by metal-door-b and isolation-door",
   "closer-case and closer-arm: described here, also used by isolation-door",
   "key-cylinder, lock-cover, lever and rods: described here, also used by metal-door-b",
-  "hex bolt set 3/4-10: described here, also used by metal-door-b and transverse-beam"
+  "hex bolt set 3/4-10: described here, also used by metal-door-b and transverse-beam",
+  "Shared part security-door (Institutional door hardware): hinge",
+  "Can become isolation-door hinge: hinge",
+  "Shared part security-door (Institutional door hardware): key-cylinder",
+  "Shared part security-door (Institutional door hardware): lever",
+  "Shared part security-door (Institutional door hardware): closer-case",
+  "Can become isolation-door closer-case: closer-case",
+  "Shared part security-door (Institutional door hardware): closer-arm"
  ],
  "open": [],
  "original": {
@@ -1176,20 +1276,24 @@
  },
  "lods": [
   {
-   "triangles": 24000,
-   "keeps": "lozenges, bolt heads with washers, knuckles, seams, socket screws as geometry"
+   "triangles": 12000,
+   "keeps": "lozenges, bolt heads with washers, knuckles, seams, socket screws as geometry",
+   "level": "LOD0"
   },
   {
-   "triangles": 9000,
-   "keeps": "lozenges and socket screws become normal map, bolts keep six sides"
+   "triangles": 5000,
+   "keeps": "lozenges and socket screws become normal map, bolts keep six sides",
+   "level": "LOD1"
   },
   {
-   "triangles": 2600,
-   "keeps": "one-piece hinges, border and window frame as single steps, lever and closer simplified"
+   "triangles": 2200,
+   "keeps": "one-piece hinges, border and window frame as single steps, lever and closer simplified",
+   "level": "LOD2"
   },
   {
    "triangles": 700,
-   "keeps": "leaf box with frame step, lever and closer blocks, baked textures"
+   "keeps": "leaf box with frame step, lever and closer blocks, baked textures",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -1289,6 +1393,106 @@
    "prison infirmary entrance, left leaf",
    "another prison door with the same mesh"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "core",
+   "lever",
+   "bolt-bar",
+   "closer-arm"
+  ],
+  "larger photo of the part": [
+   "closer-case"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "LCN 4510 closer sheet",
+    "source": "https://www.popularhardware.com/catalogcuts/lcn-4510.pdf",
+    "page": "page 1",
+    "shows": "cylinder, cover, arm, plate with numbers and hole pattern"
+   },
+   {
+    "kind": "parts list",
+    "title": "Southern Folger detention hardware catalogue",
+    "source": "https://www.accesshardware.com.au/media/downloads/Southern_Folger_-_Access_Hardware.pdf",
+    "page": "page 1",
+    "shows": "locks, hinges, pulls, food pass doors with sizes"
+   },
+   {
+    "kind": "standard",
+    "title": "HMMA 863 guide for detention security doors and frames",
+    "source": "https://canadabuys.canada.ca/documents/pub/att/2019/11/15/f8936e212a27f577d70b0e51e3656c83/3311607_-_hmma863-04_1.pdf",
+    "page": "page 1",
+    "shows": "face sheets, stiffeners, edges, frames, hinges, glazing"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "R. R. Brink detention hinges",
+    "source": "https://static1.squarespace.com/static/58fe002c37c5811d5b89a0ce/t/590a0adb414fb5faa93bf26f/1493830378576/hingesSeries.pdf",
+    "page": "page 1",
+    "shows": "hinge sizes, leaf thickness, screws"
+   }
+  ],
+  "parts": [
+   {
+    "part": "closer-case",
+    "real_name": "cylinder with security cover",
+    "number": "4510-3071 and 4510-72MC"
+   },
+   {
+    "part": "closer-arm",
+    "real_name": "arm",
+    "number": "4510-3077EDA"
+   },
+   {
+    "part": "hinge",
+    "real_name": "institutional hinge 4-1/2 in",
+    "number": "#4-1/2 (R. R. Brink)",
+    "sizes": [
+     {
+      "on": "hinge",
+      "span": "z",
+      "mm": 114.3,
+      "source": "https://static1.squarespace.com/static/58fe002c37c5811d5b89a0ce/t/590a0adb414fb5faa93bf26f/1493830378576/hingesSeries.pdf",
+      "says": "4.500 in"
+     },
+     {
+      "on": "hinge",
+      "span": "leaf",
+      "mm": 4.8,
+      "source": "https://static1.squarespace.com/static/58fe002c37c5811d5b89a0ce/t/590a0adb414fb5faa93bf26f/1493830378576/hingesSeries.pdf",
+      "says": ".188 in"
+     }
+    ]
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "security-door",
+    "name": "Institutional door hardware",
+    "parts": [
+     "hinge",
+     "closer-case",
+     "closer-arm",
+     "lever",
+     "key-cylinder"
+    ],
+    "how": "closer and hinge shared, leaves differ",
+    "also_in": [
+     "isolation-door",
+     "steel-exterior-door",
+     "cell-door"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g4-olddoor-front": {
@@ -1469,6 +1673,11 @@
   "g4-pintorx-flat": {
    "object": "metal door",
    "source": "https://www.jcfasteners.com/products/security/reusable/pin-torx-sts/",
+   "license": "unstated, reference use only"
+  },
+  "g4-cremone2004": {
+   "object": "metal-door",
+   "source": "https://web.archive.org/web/20060311153611/http://www.southernsteel.com/catalog/english/D_Mechanical_Locks.pdf",
    "license": "unstated, reference use only"
   }
  }

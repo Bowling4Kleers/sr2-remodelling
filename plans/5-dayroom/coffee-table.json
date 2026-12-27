@@ -178,6 +178,9 @@
     "center veneer joint 0.2 mm wide",
     "face warped 0.8 mm across the middle",
     "two ring dents 0.1 mm deep"
+   ],
+   "shared_part": [
+    "laminate-edge-top"
    ]
   },
   {
@@ -317,6 +320,9 @@
    "details": [
     "rounded lower rim",
     "one worn flat on its outer half"
+   ],
+   "shared_part": [
+    "nail-glide"
    ]
   }
  ],
@@ -328,15 +334,24 @@
    "drive": "single slot",
    "finish": "brass, tarnished in the slot",
    "size_mm": [
-    8,
-    8,
-    4
+    7.5,
+    7.5,
+    2.2
    ],
    "count": 32,
    "where": "eight per side in the two dark grooves, alternating, first one 45 mm from each corner; slots at different angles, one screw missing at the back",
    "photos": [
     "g5-coffee-trim-screw",
     "g5-coffee-trim-side"
+   ],
+   "standard": "flat-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_965",
+   "says": "M 4: 0.7 | 2.2 | 7.5 | 2 | 4.4 | 4",
+   "measured": [
+    8,
+    8,
+    4
    ]
   },
   {
@@ -346,14 +361,23 @@
    "drive": "single slot",
    "finish": "dull steel",
    "size_mm": [
-    8,
-    8,
-    4
+    7.5,
+    7.5,
+    2.2
    ],
    "count": 8,
    "where": "two in each corner block",
    "photos": [
     "g5-coffee-trim-screw"
+   ],
+   "standard": "flat-m4",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_965",
+   "says": "M 4: 0.7 | 2.2 | 7.5 | 2 | 4.4 | 4",
+   "measured": [
+    8,
+    8,
+    4
    ]
   }
  ],
@@ -576,20 +600,24 @@
  },
  "lods": [
   {
-   "triangles": 9000,
-   "keeps": "full band profile, screws, blocks, chips"
+   "triangles": 8000,
+   "keeps": "full band profile, screws, blocks, chips",
+   "level": "LOD0"
   },
   {
    "triangles": 3200,
-   "keeps": "band profile with fewer rounds, screws in the normal map, blocks kept"
+   "keeps": "band profile with fewer rounds, screws in the normal map, blocks kept",
+   "level": "LOD1"
   },
   {
    "triangles": 900,
-   "keeps": "band as four steps, plain legs, no inner parts"
+   "keeps": "band as four steps, plain legs, no inner parts",
+   "level": "LOD2"
   },
   {
    "triangles": 188,
-   "keeps": "box top with band step and four tapered legs"
+   "keeps": "box top with band step and four tapered legs",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -610,7 +638,11 @@
   "leg and apron joint close-up beside g5-coffee-leg-corner"
  ],
  "reuse": [
-  "band-screws: plain slotted oval brass wood screw, also good for other wood furniture"
+  "band-screws: plain slotted oval brass wood screw, also good for other wood furniture",
+  "Shared part laminate-edge-top (Laminate top with vinyl edge): top-panel",
+  "Can become tv-shelf top-board: top-panel",
+  "Can become prison-bar-stool front-legs: legs",
+  "Shared part nail-glide (Nail-on glide): glides"
  ],
  "decisions": [
   {
@@ -687,6 +719,59 @@
  "shared": {
   "single": "One table in front of the sofa in the prison dayroom and its copy in the riot version of the same rooms."
  },
+ "needs": {
+  "photo of the part alone": [
+   "legs",
+   "bottom-panel",
+   "corner-blocks",
+   "center-rail",
+   "glides"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "no list exists; dealer's sizes and photos of the brass band are to be collected",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "nail-glide",
+    "name": "Nail-on glide",
+    "parts": [
+     "glides"
+    ],
+    "how": "one build",
+    "also_in": [
+     "dining-chair-a",
+     "visitor-chair",
+     "tv-shelf"
+    ]
+   },
+   {
+    "kit": "laminate-edge-top",
+    "name": "Laminate top with vinyl edge",
+    "parts": [
+     "top-panel"
+    ],
+    "how": "one finish set, own size each",
+    "also_in": [
+     "cubicle-desks",
+     "desk-pedestal",
+     "wooden-desk",
+     "folding-table-a",
+     "folding-table-b",
+     "visitor-counter-with-glass",
+     "two-door-cabinet"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g5-coffee-trim-side": {
    "object": "coffee table",
@@ -701,6 +786,36 @@
   "g5-coffee-trim-screw": {
    "object": "coffee table",
    "source": "https://chairish.com/product/2286812/square-mid-century-modern-coffee-table",
+   "license": "unstated, reference use only"
+  },
+  "g5-coffee-sq-whole": {
+   "object": "Square coffee table, dealer date mid 20th century",
+   "source": "https://chairish.com/product/20739851/square-mid-century-modern-coffee-table",
+   "license": "unstated, reference use only"
+  },
+  "g5-coffee-sq-wear": {
+   "object": "Square coffee table, dealer date mid 20th century",
+   "source": "https://chairish.com/product/20739851/square-mid-century-modern-coffee-table",
+   "license": "unstated, reference use only"
+  },
+  "g5-coffee-sq-top": {
+   "object": "Square coffee table, dealer date mid 20th century",
+   "source": "https://chairish.com/product/20739851/square-mid-century-modern-coffee-table",
+   "license": "unstated, reference use only"
+  },
+  "g5-coffee-widdicomb": {
+   "object": "Square Widdicomb table, dealer date mid 20th century",
+   "source": "https://www.1stdibs.com/furniture/tables/coffee-tables-cocktail-tables/mid-century-modern-sherry-coffee-table-by-widdcomb/id-f_44413852/",
+   "license": "unstated, reference use only"
+  },
+  "g5-coffee-sq-foot": {
+   "object": "Square coffee table, dealer date mid 20th century",
+   "source": "https://chairish.com/product/20739851/square-mid-century-modern-coffee-table",
+   "license": "unstated, reference use only"
+  },
+  "g5-coffee-sq-front": {
+   "object": "Square coffee table, dealer date mid 20th century",
+   "source": "https://chairish.com/product/20739851/square-mid-century-modern-coffee-table",
    "license": "unstated, reference use only"
   }
  }

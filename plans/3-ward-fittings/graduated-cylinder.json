@@ -140,6 +140,16 @@
    "details": [
     "Two long draw lines in the wall",
     "Small seed bubble 1 mm at 260 mm height"
+   ],
+   "shared_part": [
+    "lab-glass"
+   ],
+   "made_from": [
+    {
+     "model": "3-ward-fittings/beaker-b",
+     "part": "glass",
+     "change": "narrow and tall, foot added"
+    }
    ]
   },
   {
@@ -159,6 +169,9 @@
    "details": [
     "Chip 3 x 1.5 mm at the rim, 80 degrees from the spout",
     "Dried run below the spout"
+   ],
+   "shared_part": [
+    "lab-glass"
    ]
   },
   {
@@ -179,6 +192,9 @@
     "Line width 0.4 mm",
     "Numbers 4.5 mm high, right of the lines",
     "Lines rubbed off between 520 and 590"
+   ],
+   "shared_part": [
+    "lab-glass"
    ]
   },
   {
@@ -468,20 +484,24 @@
  },
  "lods": [
   {
-   "triangles": 2500,
-   "keeps": "double wall tube, bead and spout, sleeve, curved foot, residue"
+   "triangles": 1500,
+   "keeps": "double wall tube, bead and spout, sleeve, curved foot, residue",
+   "level": "LOD0"
   },
   {
    "triangles": 800,
-   "keeps": "tube of 20 sides, spout, sleeve, foot"
+   "keeps": "tube of 20 sides, spout, sleeve, foot",
+   "level": "LOD1"
   },
   {
    "triangles": 250,
-   "keeps": "tube of 10 sides, sleeve, foot"
+   "keeps": "tube of 10 sides, sleeve, foot",
+   "level": "LOD2"
   },
   {
    "triangles": 80,
-   "keeps": "tube of 6 sides and foot"
+   "keeps": "tube of 6 sides and foot",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -501,7 +521,11 @@
   "Underside with ribs"
  ],
  "reuse": [
-  "Clear glass is shared with beaker-b and flask"
+  "Clear glass is shared with beaker-b and flask",
+  "Shared part lab-glass (Laboratory glass): tube",
+  "Can be made from beaker-b glass: tube (narrow and tall, foot added)",
+  "Shared part lab-glass (Laboratory glass): rim-and-spout",
+  "Shared part lab-glass (Laboratory glass): scale"
  ],
  "decisions": [
   {
@@ -586,6 +610,48 @@
    "mission hospital and a warehouse with the same drug kitchen set"
   ]
  },
+ "needs": {
+  "photo of the part alone": [
+   "rim-and-spout",
+   "scale",
+   "sleeve",
+   "foot"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [],
+  "parts": [],
+  "still_needed": [
+   "already built and passing; only publishing is left",
+   "no parts list with numbers found yet: search goes on before shaping"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "lab-glass",
+    "name": "Laboratory glass",
+    "parts": [
+     "tube",
+     "rim-and-spout",
+     "scale"
+    ],
+    "how": "rim, print and glass finish shared",
+    "also_in": [
+     "beaker-b",
+     "flask"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "tube",
+    "made_from": "beaker-b glass",
+    "change": "narrow and tall, foot added"
+   }
+  ]
+ },
  "photo_sources": {
   "g3-cyl-print": {
    "object": "graduated cylinder",
@@ -600,6 +666,11 @@
   "g3-cyl-foot": {
    "object": "graduated cylinder",
    "source": "https://commons.wikimedia.org/wiki/File:Pile_of_graduated_cylinders.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g3-cyl-kimble": {
+   "object": "graduated-cylinder",
+   "source": "https://web.archive.org/web/19990830053951/http://www.kimble-kontes.com:80/html/pg-20025H.html",
    "license": "unstated, reference use only"
   }
  }

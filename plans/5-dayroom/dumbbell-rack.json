@@ -178,6 +178,16 @@
     "weld bead 5 mm around the post base",
     "seam line of the tube on the inner side",
     "foot front end scraped"
+   ],
+   "shared_part": [
+    "gym-tube"
+   ],
+   "made_from": [
+    {
+     "model": "11-yard/barbell-rack",
+     "part": "side-frames",
+     "change": "other slope, three rails"
+    }
    ]
   },
   {
@@ -218,6 +228,9 @@
     "bend radius 4 mm",
     "middle bent down 1.5 mm on the lowest tier",
     "paint worn where every dumbbell sits"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -237,6 +250,9 @@
    "details": [
     "one post cap missing on the right, open tube with rusty rim",
     "front caps scraped flat at the tip"
+   ],
+   "shared_part": [
+    "gym-tube"
    ]
   },
   {
@@ -257,6 +273,9 @@
     "numbers up, down and to the side",
     "one shifted 15 mm forward",
     "gap 40 to 48 mm between them"
+   ],
+   "shared_part": [
+    "dumbbell"
    ]
   },
   {
@@ -276,6 +295,9 @@
    "details": [
     "two lean against each other",
     "one with a rust ring"
+   ],
+   "shared_part": [
+    "dumbbell"
    ]
   },
   {
@@ -295,6 +317,16 @@
    "details": [
     "one turned end for end",
     "outer one chipped"
+   ],
+   "shared_part": [
+    "dumbbell"
+   ],
+   "made_from": [
+    {
+     "model": "5-dayroom/dumbbell-20",
+     "part": "heads",
+     "change": "smaller, new number"
+    }
    ]
   }
  ],
@@ -306,15 +338,24 @@
    "drive": "outer hexagon",
    "finish": "zinc, dull with rust edge",
    "size_mm": [
-    13,
-    13,
-    5.3
+    13.0,
+    13.0,
+    5.45
    ],
    "count": 12,
    "where": "one at each end of each rail, head on top",
    "photos": [
     "g5-rack-2006",
     "g5-rack-man-parts"
+   ],
+   "standard": "hex-bolt-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 8: 1.25 | 13 | 5.45 | 5.15 | 5.54 | 5.06",
+   "measured": [
+    13,
+    13,
+    5.3
    ]
   },
   {
@@ -324,15 +365,24 @@
    "drive": "outer hexagon",
    "finish": "zinc",
    "size_mm": [
-    13,
-    13,
-    8
+    13.0,
+    13.0,
+    8.0
    ],
    "count": 12,
    "where": "below the bracket lip, three threads visible",
    "photos": [
     "g5-rack-man-parts",
     "g5-rack-man-exploded"
+   ],
+   "standard": "lock-nut-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_985",
+   "says": "M 8: 1/1.25 | 14.38 | 13 | 4.7 | 8 | 7.64 | 5.1",
+   "measured": [
+    13,
+    13,
+    8
    ]
   }
  ],
@@ -522,20 +572,24 @@
  },
  "lods": [
   {
-   "triangles": 22000,
-   "keeps": "all 16 dumbbells with raised numbers, bolts, welds, caps"
+   "triangles": 12000,
+   "keeps": "all 16 dumbbells with raised numbers, bolts, welds, caps",
+   "level": "LOD0"
   },
   {
-   "triangles": 8000,
-   "keeps": "number fields simplified, bolts low, knurl in the normal map"
+   "triangles": 5000,
+   "keeps": "number fields simplified, bolts low, knurl in the normal map",
+   "level": "LOD1"
   },
   {
-   "triangles": 2400,
-   "keeps": "bevelled heads, flat handles, angles without bolts"
+   "triangles": 2200,
+   "keeps": "bevelled heads, flat handles, angles without bolts",
+   "level": "LOD2"
   },
   {
    "triangles": 700,
-   "keeps": "simple hexagon heads, rails as angles, posts as boxes"
+   "keeps": "simple hexagon heads, rails as angles, posts as boxes",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -557,7 +611,15 @@
  ],
  "reuse": [
   "dumbbells from dumbbell-20 and dumbbell-45; small size is the same mesh scaled in head only",
-  "M8 hex bolt and lock nut"
+  "M8 hex bolt and lock nut",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): side-frames",
+  "Can be made from barbell-rack side-frames: side-frames (other slope, three rails)",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): rails",
+  "Shared part gym-tube (Gym frame tube, end cap, bolted plate): end-caps",
+  "Shared part dumbbell (Rubber or iron hexagon dumbbell): dumbbells-large",
+  "Shared part dumbbell (Rubber or iron hexagon dumbbell): dumbbells-medium",
+  "Shared part dumbbell (Rubber or iron hexagon dumbbell): dumbbells-small",
+  "Can be made from dumbbell-20 heads: dumbbells-small (smaller, new number)"
  ],
  "decisions": [
   {
@@ -634,6 +696,123 @@
  "shared": {
   "single": "One rack with sixteen dumbbells in the weight area of the prison yard, chunk 151 of the game map."
  },
+ "needs": {
+  "photo of the part alone": [
+   "side-frames",
+   "end-brackets",
+   "rails",
+   "dumbbells-medium",
+   "dumbbells-small"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Body-Solid GDR363 owner's manual v0506",
+    "source": "https://bodysolid.com/content/manuals/GDR363.pdf",
+    "page": "page 1",
+    "shows": "exploded rack, frames, rails, caps and bolts with number and count"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Body-Solid GDR363 product sheet",
+    "source": "https://bodysolid.com/content/GDR363_PDS.pdf",
+    "page": "page 1",
+    "shows": "outer size"
+   }
+  ],
+  "parts": [
+   {
+    "part": "side-frames",
+    "real_name": "A right frame and B left frame",
+    "number": "none: letters A and B",
+    "sizes": [
+     {
+      "on": "side-frames",
+      "span": "z",
+      "mm": 762.0,
+      "source": "https://bodysolid.com/content/GDR363_PDS.pdf",
+      "says": "30 in high"
+     },
+     {
+      "on": "side-frames",
+      "span": "y",
+      "mm": 508.0,
+      "source": "https://bodysolid.com/content/GDR363_PDS.pdf",
+      "says": "20 in deep"
+     }
+    ]
+   },
+   {
+    "part": "rails",
+    "real_name": "C rail, six",
+    "number": "none: letter C",
+    "sizes": [
+     {
+      "on": "rails",
+      "span": "overall",
+      "mm": 1016.0,
+      "source": "https://bodysolid.com/content/GDR363_PDS.pdf",
+      "says": "40 in long"
+     }
+    ]
+   },
+   {
+    "part": "end-caps",
+    "real_name": "D1 end cap 2 x 2 in, six",
+    "number": "9211-087"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "gym-tube",
+    "name": "Gym frame tube, end cap, bolted plate",
+    "parts": [
+     "side-frames",
+     "rails",
+     "end-caps"
+    ],
+    "how": "one kit",
+    "also_in": [
+     "weight-bench",
+     "bench-press",
+     "sit-up-bench",
+     "barbell-rack"
+    ]
+   },
+   {
+    "kit": "dumbbell",
+    "name": "Rubber or iron hexagon dumbbell",
+    "parts": [
+     "dumbbells-large",
+     "dumbbells-medium",
+     "dumbbells-small"
+    ],
+    "how": "the rack uses the two models",
+    "also_in": [
+     "dumbbell-20",
+     "dumbbell-45"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "side-frames",
+    "made_from": "barbell-rack side-frames",
+    "change": "other slope, three rails"
+   },
+   {
+    "part": "dumbbells-small",
+    "made_from": "dumbbell-20 heads",
+    "change": "smaller, new number"
+   }
+  ]
+ },
  "photo_sources": {
   "g5-rack-iron": {
    "object": "dumbbell rack",
@@ -673,6 +852,11 @@
   "g5-db-sdx20": {
    "object": "dumbbell 20",
    "source": "https://www.fitnessfactory.com/item/body-solid-cast-iron-hex-dumbbell-sets",
+   "license": "unstated, reference use only"
+  },
+  "g5-rack-2006": {
+   "object": "Body-Solid GDR363 dumbbell rack, picture archived February 2006",
+   "source": "https://web.archive.org/web/20060203034913/http://bodysolid.com:80/images/Item/533l.jpg",
    "license": "unstated, reference use only"
   }
  }

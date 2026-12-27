@@ -409,7 +409,11 @@
     "g8-toilet-c3-sizes",
     "g8-toilet-c3-bolts",
     "g8-toilet-c3-join"
-   ]
+   ],
+   "standard": "hex-bolt-m6",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 6: 1 | 10 | 4.15 | 3.85 | 4.24 | 3.76"
   },
   {
    "id": "tank-bolts",
@@ -428,7 +432,11 @@
     "g8-toilet-c3-sizes",
     "g8-toilet-c3-bolts",
     "g8-toilet-c3-join"
-   ]
+   ],
+   "standard": "hex-bolt-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_933",
+   "says": "M 8: 1.25 | 13 | 5.45 | 5.15 | 5.54 | 5.06"
   },
   {
    "id": "seat-nuts",
@@ -444,7 +452,8 @@
    "where": "under the shelf below the hinge posts",
    "photos": [
     "g8-toilet-church-seat"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -474,7 +483,8 @@
     11
    ],
    "place": "flat china between seat hinges and tank",
-   "sits": "thin blue-grey print under the glaze, worn at one end"
+   "sits": "thin blue-grey print under the glaze, worn at one end",
+   "only_here": false
   }
  ],
  "materials": [
@@ -748,19 +758,23 @@
  "lods": [
   {
    "triangles": 9200,
-   "keeps": "Full bowl curves inside and out, rim holes on the visible part, seat with rounded edges, hinge, lever, valve and hose, foot recess"
+   "keeps": "Full bowl curves inside and out, rim holes on the visible part, seat with rounded edges, hinge, lever, valve and hose, foot recess",
+   "level": "LOD0"
   },
   {
    "triangles": 3300,
-   "keeps": "Bowl with half the loops, seat with one bevel, hose as 5-side tube, hidden foot underside removed"
+   "keeps": "Bowl with half the loops, seat with one bevel, hose as 5-side tube, hidden foot underside removed",
+   "level": "LOD1"
   },
   {
    "triangles": 950,
-   "keeps": "Bowl 16 around, tank and lid with single bevel, flat seat ring, lever as a small bar, no valve"
+   "keeps": "Bowl 16 around, tank and lid with single bevel, flat seat ring, lever as a small bar, no valve",
+   "level": "LOD2"
   },
   {
    "triangles": 280,
-   "keeps": "Bowl 10 around, box tank and lid, seat ring plate, water disk"
+   "keeps": "Bowl 10 around, box tank and lid, seat ring plate, water disk",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -819,6 +833,154 @@
    "no remake exists yet; the original is a low-triangle 2008 mesh whose detail is only painted on"
   ],
   "keep": "outline, proportions and colors of the original"
+ },
+ "needs": {
+  "photo of the part alone": [
+   "bowl",
+   "foot-underside",
+   "bowl-water",
+   "tank",
+   "tank-lid",
+   "lever",
+   "seat-hinge",
+   "seat-bumpers",
+   "bolt-caps",
+   "supply",
+   "caulk"
+  ]
+ },
+ "class": "device",
+ "limits": [
+  {
+   "feature": "bowl",
+   "original": "Coarse tub",
+   "real": "Cast china with trap shape and rolled rim",
+   "photos": [
+    "g8-toilet-c3-sizes"
+   ],
+   "build": "Rounded body after the maker's drawing, open trap below"
+  },
+  {
+   "feature": "seat",
+   "original": "Flat ring on the original",
+   "real": "Moulded seat with bumpers and hinge posts",
+   "photos": [
+    "g8-toilet-church-seat"
+   ],
+   "build": "Open-front seat with bumpers, hinge, screws"
+  },
+  {
+   "feature": "tank",
+   "original": "Straight box with a lid",
+   "real": "Tapered tank with bowed front and lever",
+   "photos": [
+    "g8-toilet-c3"
+   ],
+   "build": "Taper, bow, lid overhang, lever and bolts"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison cells",
+   "any washroom"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "American Standard installation sheet 730928-100",
+    "source": "https://pdf.lowes.com/installationguides/033056753231_install.pdf",
+    "page": "page 1-2",
+    "shows": "bowl, tank, bolts, washers, wax ring, caps"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "American Standard Cadet 3 sheet K44, model 2386.012",
+    "source": "https://pdf.lowes.com/useandcareguides/033056671092_use.pdf",
+    "page": "page 1",
+    "shows": "all outer sizes, outlet, supply"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "Church 295CT seat sheet",
+    "source": "https://image.stockpileexpress.com/ProductInfo/295CT.pdf",
+    "page": "page 1",
+    "shows": "seat size, bumpers, posts"
+   }
+  ],
+  "parts": [
+   {
+    "part": "bowl",
+    "real_name": "bowl",
+    "number": "3016.016",
+    "sizes": [
+     {
+      "on": "bowl",
+      "span": "rim height",
+      "mm": 419.0,
+      "source": "https://pdf.lowes.com/useandcareguides/033056671092_use.pdf",
+      "says": "16-1/2 in 419 mm"
+     },
+     {
+      "on": "bowl",
+      "span": "depth",
+      "mm": 768.0,
+      "source": "https://pdf.lowes.com/useandcareguides/033056671092_use.pdf",
+      "says": "768 mm from the wall"
+     }
+    ]
+   },
+   {
+    "part": "tank",
+    "real_name": "tank",
+    "number": "4021.016",
+    "sizes": [
+     {
+      "on": "tank",
+      "span": "top height",
+      "mm": 768.0,
+      "source": "https://pdf.lowes.com/useandcareguides/033056671092_use.pdf",
+      "says": "768 mm"
+     },
+     {
+      "on": "tank",
+      "span": "x",
+      "mm": 438.0,
+      "source": "https://pdf.lowes.com/useandcareguides/033056671092_use.pdf",
+      "says": "438 mm"
+     }
+    ]
+   },
+   {
+    "part": "seat",
+    "real_name": "open front seat",
+    "number": "295C",
+    "sizes": [
+     {
+      "on": "seat",
+      "span": "y",
+      "mm": 469.9,
+      "source": "https://image.stockpileexpress.com/ProductInfo/295CT.pdf",
+      "says": "18-1/2 in"
+     }
+    ]
+   },
+   {
+    "part": "bolt-caps",
+    "real_name": "bolt cap, two",
+    "number": "none: named on the sheet"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
  },
  "photo_sources": {
   "g8-toilet-c3": {

@@ -22,6 +22,9 @@
     "slides 14 down in one photographed fan; here 3 gap to the ceiling",
     "casting line",
     "ring of old ceiling paint"
+   ],
+   "shared_part": [
+    "ceiling-fan"
    ]
   },
   {
@@ -41,6 +44,9 @@
     "tool bite marks at the lower thread",
     "cotter pin 3.2 across",
     "thin chips to iron"
+   ],
+   "shared_part": [
+    "ceiling-fan"
    ]
   },
   {
@@ -62,6 +68,9 @@
     "oil streaks from the neck",
     "brand boss 62 by 24 on the drum",
     "slot vents 24 by 7 between ribs, twelve"
+   ],
+   "shared_part": [
+    "ceiling-fan"
    ]
   },
   {
@@ -127,7 +136,10 @@
     "file marks on the foot edge",
     "burr around holes"
    ],
-   "count": 4
+   "count": 4,
+   "shared_part": [
+    "ceiling-fan"
+   ]
   },
   {
    "id": "blades",
@@ -183,8 +195,8 @@
    "drive": "slot",
    "finish": "green overpainted, slot edges bright",
    "size_mm": [
-    12,
-    12,
+    11.62,
+    11.62,
     16
    ],
    "count": 8,
@@ -192,6 +204,15 @@
    "photos": [
     "g4-irondims",
     "g4-bladescrew"
+   ],
+   "standard": "round-1-4",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "ROUND 1/4: A 0.472/0.443, H 0.175/0.16 in",
+   "measured": [
+    12,
+    12,
+    16
    ]
   },
   {
@@ -211,7 +232,11 @@
     "g4-bladescrew",
     "g4-bladehub",
     "g4-irondims"
-   ]
+   ],
+   "standard": "pan-10",
+   "known": "standard",
+   "source": "https://cdn.shopify.com/s/files/1/0791/0201/7855/files/Screws-Head-Dimensions-Chart-Inch-R9-to-R10_db3c39ab-cee8-4aa3-8f06-d5af0463ea6e.pdf",
+   "says": "PAN 10: A 0.373/0.357, H 0.11/0.099 in"
   },
   {
    "id": "cup-setscrews",
@@ -228,7 +253,8 @@
    "where": "ceiling cup sides",
    "photos": [
     "g4-hunterorig"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [
@@ -539,7 +565,13 @@
   }
  ],
  "reuse": [
-  "none from other groups; the bead chain is described here in full and may be used by the floor fans"
+  "none from other groups; the bead chain is described here in full and may be used by the floor fans",
+  "Shared part ceiling-fan (Three and four blade ceiling fan): ceiling-cup",
+  "Shared part ceiling-fan (Three and four blade ceiling fan): rod",
+  "Can become exhaust-fan rod: rod",
+  "Shared part ceiling-fan (Three and four blade ceiling fan): upper-shell",
+  "Shared part ceiling-fan (Three and four blade ceiling fan): blade-irons",
+  "Can become exhaust-fan bladesx3: blades"
  ],
  "open": [],
  "original": {
@@ -612,20 +644,24 @@
  },
  "lods": [
   {
-   "triangles": 15000,
-   "keeps": "all openings, forked irons, bead chain"
+   "triangles": 12000,
+   "keeps": "all openings, forked irons, bead chain",
+   "level": "LOD0"
   },
   {
    "triangles": 5000,
-   "keeps": "openings in alpha, irons without posts"
+   "keeps": "openings in alpha, irons without posts",
+   "level": "LOD1"
   },
   {
    "triangles": 1500,
-   "keeps": "housing 16 sides, blades with cut corners"
+   "keeps": "housing 16 sides, blades with cut corners",
+   "level": "LOD2"
   },
   {
    "triangles": 330,
-   "keeps": "original outline"
+   "keeps": "original outline",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -712,6 +748,84 @@
    "prison office building, nine fans",
    "police station, tattoo shop and other rooms with the same mesh"
   ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "ceiling-cup",
+   "rod",
+   "rotor",
+   "switch-cup"
+  ],
+  "larger photo of the part": [
+   "upper-shell",
+   "blades"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "parts list",
+    "title": "Hunter Original parts guide 98000-01-306, models 23852A, 23855A, 23856A",
+    "source": "https://archive.org/download/manualsonline-id-29158cd7-0610-4d48-8311-a9c0c0b46cc2/29158cd7-0610-4d48-8311-a9c0c0b46cc2.pdf",
+    "page": "page 1",
+    "shows": "all parts and hardware with number and count"
+   },
+   {
+    "kind": "parts drawing",
+    "title": "Antique Fan Parts, Hunter blade iron",
+    "source": "https://antiquefanparts.com/hunter-aluminum-recast-blade-iron-bracket-ceiling-fan/",
+    "page": "page 1",
+    "shows": "blade iron with sizes"
+   }
+  ],
+  "parts": [
+   {
+    "part": "ceiling-cup",
+    "real_name": "canopy",
+    "number": "73393-01"
+   },
+   {
+    "part": "rod",
+    "real_name": "hanger pipe",
+    "number": "73523-04"
+   },
+   {
+    "part": "switch-cup",
+    "real_name": "switch housing cover",
+    "number": "63351-01"
+   },
+   {
+    "part": "blade-irons",
+    "real_name": "blade iron set",
+    "number": "92523-05"
+   },
+   {
+    "part": "blades",
+    "real_name": "blade set",
+    "number": "73922-08"
+   }
+  ],
+  "still_needed": []
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "ceiling-fan",
+    "name": "Three and four blade ceiling fan",
+    "parts": [
+     "ceiling-cup",
+     "rod",
+     "upper-shell",
+     "blade-irons"
+    ],
+    "how": "canopy, rod and hanger shared, blades and motor differ",
+    "also_in": [
+     "exhaust-fan"
+    ]
+   }
+  ],
+  "edited_from": []
  },
  "photo_sources": {
   "g4-hunterorig": {

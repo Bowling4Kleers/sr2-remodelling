@@ -51,15 +51,24 @@
    "drive": "none",
    "finish": "rusty steel",
    "size_mm": [
-    13,
-    13,
-    2.5
+    14.0,
+    14.0,
+    4.8
    ],
    "count": 12,
    "where": "two at every hoop lap",
    "photos": [
     "g11-ba-stand",
     "g11-ba-pair"
+   ],
+   "standard": "round-rivet-m8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/din_660",
+   "says": "8: 14 | 7.76 | 4.8 | 4",
+   "measured": [
+    13,
+    13,
+    2.5
    ]
   },
   {
@@ -78,7 +87,8 @@
    "photos": [
     "g11-ba-hooprust",
     "g11-ba-hoop3"
-   ]
+   ],
+   "known": "photo"
   }
  ],
  "moving": [],
@@ -462,19 +472,23 @@
  "lods": [
   {
    "triangles": 4300,
-   "keeps": "26 staves with own edges, thick hoops with laps and rivets, sunk heads, bung"
+   "keeps": "26 staves with own edges, thick hoops with laps and rivets, sunk heads, bung",
+   "level": "LOD0"
   },
   {
    "triangles": 1500,
-   "keeps": "26-sided body with joint grooves in the normal map, thick hoops, sunk heads"
+   "keeps": "26-sided body with joint grooves in the normal map, thick hoops, sunk heads",
+   "level": "LOD1"
   },
   {
    "triangles": 480,
-   "keeps": "14 sides, hoops raised 2 mm, sunk top"
+   "keeps": "14 sides, hoops raised 2 mm, sunk top",
+   "level": "LOD2"
   },
   {
    "triangles": 110,
-   "keeps": "10 sides like the original"
+   "keeps": "10 sides like the original",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -512,6 +526,125 @@
    "why": "The head hole is in the SR2 picture, the belly bung is on every photo."
   }
  ],
+ "needs": {
+  "photo of the part alone": [
+   "staves",
+   "bung"
+  ]
+ },
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "staves",
+   "original": "One smooth bulge with a wood photo",
+   "real": "Single staves with joints and dirt",
+   "photos": [
+    "g11-ba-one"
+   ],
+   "build": "26 staves with real joints and rounded edges"
+  },
+  {
+   "feature": "hoops",
+   "original": "Three dark lines",
+   "real": "Steel bands with a lap and two rivets",
+   "photos": [
+    "g11-ba-hoops"
+   ],
+   "build": "Six bands with lap, rivets and rust run"
+  },
+  {
+   "feature": "heads",
+   "original": "A flat disc",
+   "real": "Boards let into a groove, bevelled at the rim",
+   "photos": [
+    "g11-ba-rim"
+   ],
+   "build": "Five boards set 38 below the stave ends"
+  }
+ ],
+ "shared": {
+  "places": [
+   "prison yard corner",
+   "docks",
+   "bars"
+  ]
+ },
+ "earlier": {
+  "none": "The version on the page was looked at as a whole on 26 Dec 2026; its parts are compared one by one with the photos when the new one is built"
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "Canton Cooperage spirit barrel table",
+    "source": "https://cantoncooperage.com/spirit-by-canton",
+    "page": "page 1",
+    "shows": "length, head, bilge, hoops and stave thickness of the 53 gallon barrel"
+   }
+  ],
+  "parts": [
+   {
+    "part": "staves",
+    "real_name": "stave, 24 mm oak",
+    "number": "none: named in the cooper's table",
+    "sizes": [
+     {
+      "on": "staves",
+      "span": "z",
+      "mm": 889.0,
+      "source": "https://cantoncooperage.com/spirit-by-canton",
+      "says": "35 in 88.9 cm long"
+     },
+     {
+      "on": "staves",
+      "span": "round",
+      "mm": 680.0,
+      "source": "https://cantoncooperage.com/spirit-by-canton",
+      "says": "bilge 26.8 in 68 cm"
+     },
+     {
+      "on": "staves",
+      "span": "thick",
+      "mm": 24.0,
+      "source": "https://cantoncooperage.com/spirit-by-canton",
+      "says": "24 mm"
+     }
+    ]
+   },
+   {
+    "part": "hoops",
+    "real_name": "hoop, six in all",
+    "number": "none: named in the cooper's table"
+   },
+   {
+    "part": "top-head",
+    "real_name": "head",
+    "number": "none: named in the cooper's table",
+    "sizes": [
+     {
+      "on": "top-head",
+      "span": "round",
+      "mm": 558.0,
+      "source": "https://cantoncooperage.com/spirit-by-canton",
+      "says": "22 in 55.8 cm"
+     }
+    ]
+   },
+   {
+    "part": "bottom-head",
+    "real_name": "head",
+    "number": "none: named in the cooper's table"
+   }
+  ],
+  "still_needed": [
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [],
+  "edited_from": []
+ },
  "photo_sources": {
   "g11-ba-stand": {
    "object": "wooden barrel",

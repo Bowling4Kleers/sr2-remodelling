@@ -112,7 +112,17 @@
     "one old knot",
     "carving scratch lines without letters"
    ],
-   "count": 3
+   "count": 3,
+   "shared_part": [
+    "weathered-lumber"
+   ],
+   "made_from": [
+    {
+     "model": "15-warden-garden/picket-fence",
+     "part": "pickets",
+     "change": "square ends, rounded edges, green paint"
+    }
+   ]
   },
   {
    "id": "back-boards",
@@ -134,7 +144,10 @@
     "upper board replaced once: fewer cracks, paint a little whiter",
     "splinter missing 90 by 11 at the lower one"
    ],
-   "count": 3
+   "count": 3,
+   "shared_part": [
+    "weathered-lumber"
+   ]
   }
  ],
  "fasteners": [
@@ -145,8 +158,8 @@
    "drive": "none in front, nut 14.3 across flats behind",
    "finish": "zinc turned brown, paint in the ring",
    "size_mm": [
-    21,
-    21,
+    20.65,
+    20.65,
     76
    ],
    "count": 12,
@@ -155,6 +168,15 @@
     "g4-slatbolt",
     "g4-benchback",
     "g4-greenleg"
+   ],
+   "standard": "carriage-bolt-3-8",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.5_table_2",
+   "says": "3/8 (0.3750): 0.388 | 0.360 | 0.844 | 0.782 | 0.208 | 0.188 | 0.219 | 0.188 | 0.388 | 0.368",
+   "measured": [
+    21,
+    21,
+    76
    ]
   },
   {
@@ -172,7 +194,11 @@
    "where": "two on each foot at y -223 and 69",
    "photos": [
     "g4-benchchain"
-   ]
+   ],
+   "standard": "hex-nut-1-2",
+   "known": "standard",
+   "source": "https://www.fasten.it/en/norms/norm/asme_b18.2.2_table_4",
+   "says": "1/2: 13 | 20 | 0.840 | 0.866 | 0.736 | 0.75 | 0.427 | 0.448 | 0.302 | 0.323"
   }
  ],
  "moving": [],
@@ -467,7 +493,11 @@
   }
  ],
  "reuse": [
-  "end curve and board positions from BenchGreenA07/source/build.py"
+  "end curve and board positions from BenchGreenA07/source/build.py",
+  "Shared part weathered-lumber (Sawn weathered lumber): seat-boards",
+  "Can be made from picket-fence pickets: seat-boards (square ends, rounded edges, green paint)",
+  "Can become prison-picnic-table bench-planks: seat-boards",
+  "Shared part weathered-lumber (Sawn weathered lumber): back-boards"
  ],
  "open": [],
  "original": {
@@ -542,20 +572,24 @@
  },
  "lods": [
   {
-   "triangles": 12000,
-   "keeps": "flanges, plates, sagging boards with real chips at edges"
+   "triangles": 8000,
+   "keeps": "flanges, plates, sagging boards with real chips at edges",
+   "level": "LOD0"
   },
   {
-   "triangles": 4500,
-   "keeps": "bolts simple, chips baked"
+   "triangles": 4000,
+   "keeps": "bolts simple, chips baked",
+   "level": "LOD1"
   },
   {
    "triangles": 1400,
-   "keeps": "one web step, six boards"
+   "keeps": "one web step, six boards",
+   "level": "LOD2"
   },
   {
    "triangles": 400,
-   "keeps": "original outline"
+   "keeps": "original outline",
+   "level": "LOD3"
   }
  ],
  "steps": [
@@ -633,6 +667,60 @@
   "places": [
    "prison yard",
    "Stilwater parks and streets, 348 in 26 parts of the game"
+  ]
+ },
+ "needs": {
+  "photo of the part alone": [
+   "cast-ends",
+   "feet"
+  ]
+ },
+ "drawings": {
+  "state": "partial: documents, real names, numbers and published sizes only; own photos and matches are added when the model is built",
+  "documents": [
+   {
+    "kind": "dimension drawing",
+    "title": "Botou Hengsheng cast iron bench leg",
+    "source": "https://www.botouhengshengfoundry.com/product/cast-iron-bench-leg/",
+    "page": "page 1",
+    "shows": "a one-piece cast end with recessed web; related pattern, not the 1940 pedestal end"
+   }
+  ],
+  "parts": [],
+  "still_needed": [
+   "foundry sheet for the 1940 pedestal pattern: none found; proportions stay with the game and the real photo",
+   "no parts list with numbers found yet: the drawing above names the parts"
+  ]
+ },
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "weathered-lumber",
+    "name": "Sawn weathered lumber",
+    "parts": [
+     "seat-boards",
+     "back-boards"
+    ],
+    "how": "one finish and end-grain set",
+    "also_in": [
+     "wood-post-and-cinder-block",
+     "plywood-and-post",
+     "dock-railing",
+     "propane-shelf",
+     "picket-fence",
+     "tower-door",
+     "police-bench",
+     "transverse-beam",
+     "burning-barrel"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "seat-boards",
+    "made_from": "picket-fence pickets",
+    "change": "square ends, rounded edges, green paint"
+   }
   ]
  },
  "photo_sources": {
