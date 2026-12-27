@@ -25,34 +25,11 @@
    "why": "emergency light units carry a riveted rating plate with input, output, battery and lamps"
   },
   {
-   "name": "TEST",
+   "name": "PUSH TO TEST",
    "at": [
-    -0.3338,
-    -0.025,
-    0.0696
-   ],
-   "normal": [
-    -0.998,
-    0,
-    0.07
-   ],
-   "up": [
-    0,
-    0,
-    1
-   ],
-   "size": [
-    0.0085,
-    0.0034
-   ],
-   "why": "test switch is marked TEST"
-  },
-  {
-   "name": "CHARGE",
-   "at": [
-    -0.3302,
-    -0.025,
-    0.0505
+    -0.3304,
+    -0.034,
+    0.0526
    ],
    "normal": [
     -1,
@@ -65,20 +42,20 @@
     1
    ],
    "size": [
-    0.0098,
-    0.0022
+    0.0215,
+    0.0024
    ],
-   "why": "pilot lamp is marked CHARGE"
+   "why": "test switch of an emergency unit is marked"
   },
   {
-   "name": "monthly test record",
+   "name": "CHARGE",
    "at": [
-    0.33018,
-    -0.04,
-    -0.052
+    -0.3304,
+    -0.034,
+    0.0374
    ],
    "normal": [
-    1,
+    -1,
     0,
     0
    ],
@@ -88,10 +65,10 @@
     1
    ],
    "size": [
-    0.053,
-    0.079
+    0.0125,
+    0.0021
    ],
-   "why": "monthly 30 second tests are signed on a card kept at the unit"
+   "why": "pilot lamp of an emergency unit is marked"
   }
  ],
  "finish": {
@@ -110,6 +87,39 @@
   {
    "side": "back",
    "why": "It is fixed to the wall: nobody can stand behind it."
+  }
+ ],
+ "still": {
+  "rocker": "tilts by a few degrees in its frame, the gap round it is there"
+ },
+ "lit": [
+  {
+   "name": "charge_lamp: red light",
+   "at": [
+    -0.335,
+    -0.034,
+    0.0446
+   ]
+  }
+ ],
+ "unlit": {
+  "bulbL": "mains are on, the lamp waits",
+  "bulbR": "mains are on, the lamp waits"
+ },
+ "nosocket": {
+  "socketL": "holds the lamp for good, no plug goes in and it lies dark behind the dish",
+  "socketR": "holds the lamp for good, no plug goes in and it lies dark behind the dish"
+ },
+ "facets": [],
+ "far": [
+  {
+   "at": [
+    -0.301,
+    -0.21,
+    -0.063
+   ],
+   "within": 0.03,
+   "why": "Farthest level only: the line of dust along the lower edge of the left glass is 1 mm wide up close and comes out 3 mm wide in the coarse picture of that level, 88 square mm; shape and place of the glass are the same"
   }
  ]
 }
