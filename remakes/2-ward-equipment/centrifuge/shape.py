@@ -1,6 +1,7 @@
 """Blood centrifuge of the ward lab (SR2 CentrifugeA05). Millimetres, on its feet at z 0, front toward +y (game mesh frame, z + 89).
 Case outline with its wedge front, off-side lid with bar handle, front plate and rear plate stand where the game has them; timer, latch, vent, tray and feet follow the photographed Clay Adams Autocrit Ultra 3."""
 exec(compile((K/'steel_file.py').read_text(encoding='utf8'),'steel_file.py','exec'))
+from pathlib import Path
 from contextlib import contextmanager
 @contextmanager
 def onto(m):
@@ -27,6 +28,7 @@ def ringed(name,kind,L,z,w,h,fr,dens=1.6):
  "Small frame round a window: outer wall, flat rim, inner wall."
  i=inset(L,w) if 0 else L;loops(name,kind,[(L,z),(L,z+h),(inset(L,.35),z+h+.35),(inset(L,w),z+h+.35),(inset(L,w),z)] if lod<1 else [(L,z),(L,z+h),(inset(L,w),z+h),(inset(L,w),z)],fr,tol=.02,corners=False,dens=dens)
 
+exec(compile((Path.cwd().parents[1]/'mains.py').read_text(encoding='utf8'),'mains.py','exec'))
 def case():
  "Folded and welded sheet steel: every edge is bent round, as a press brake leaves it."
  with part('case'):
@@ -55,15 +57,15 @@ def tray():
    screw(f'foot_screw{i}',f.at(0,0,3.,31*i),3.6,2.2,ZN)
  screw('chain_screw',Fr((-118,90,7.3),(1,0,0),(0,-1,0)).at(turn=20),4.,2.4,ZN)
 def lid():
- L=lambda d:rr(210-2*d,206-2*d,11-d*.8,4)+[LX,LY]
+ L=lambda d:rr(210-2*d,206-2*d,11-d*.8,4 if lod<3 else 1)+[LX,LY]
  with part('gasket',2):plate('g','gasket',rr(200,196,5,2),2.2,W.at(LX,LY,Z1-.5),0,dens=.6)
  with part('lid',orient=False):
   R=[(1.,Z1+(1.2 if lod<3 else -.3)),(0,Z1+2.),(0,165.),(.7,167.2),(2.,168.5),(4.,169.)]
-  c=loops('w',EN,[(L(d),z) for d,z in R],W,tol=(.6,.8,1.,1.)[lod],least=(3,5));q=L(R[-1][0])[c[:-1]];H=[(circle(20.5,LX,LY,24)[:-1])[::-1]] if lod<1 else [];flat('top',EN,W,q,169.,H)
+  c=loops('w',EN,[(L(d),z) for d,z in R],W,tol=(.6,.8,1.,1.)[lod],least=(3,(5,5,5,9)[lod]));q=L(R[-1][0])[c[:-1]];H=[(circle(18.9,LX,LY,24)[:-1])[::-1]] if lod<1 else [];flat('top',EN,W,q,169.,H)
   q=L(R[0][0])[c[:-1]]*[1,-1];flat('low',EN,Fr((0,0,R[0][1]),(1,0,0),(0,-1,0)),q[::-1],0,[],.4)
  if True:
-  with part('vent_ring',3,orient=False):turn('r','ring',[(20.,166.6),(20.,169.6),(20.6,170.4),(27.6,170.4),(28.7,169.9),(29,168.8)][::-1],W.at(LX,LY,0),32,tol=(1.2,1.,1.,1.)[lod],dens=1.3)
- with part('vent',3,face=(0,0,1)):c=circle(20.4,0,0,24);c=c[::(1,2,3,4)[lod]];pol('m_top','mesh',W.at(LX,LY,167. if lod<1 else 169.7)(c[:-1,0],c[:-1,1],0),c[:-1],dens=1.8)
+  with part('vent_ring',3,orient=False):turn('r','ring',[(18.4,166.6),(18.4,169.6),(19.,170.4),(27.6,170.4),(28.7,169.9),(29,168.8)][::-1],W.at(LX,LY,0),36,tol=(.4,1.,1.,1.)[lod],dens=1.3)
+ with part('vent',3,face=(0,0,1)):c=circle(18.8,0,0,24);c=c[::(1,2,3,4)[lod]];pol('m_top','mesh',W.at(LX,LY,167. if lod<1 else 169.7)(c[:-1,0],c[:-1,1],0),c[:-1],dens=1.8)
  with part('caution',3,face=(0,0,1)):q=box(52,21)[:-1];pol('c_top','caution',W.at(LX+2,44,169.25,2)(q[:,0],q[:,1],0),q,dens=2.2)
  # bar handle, bent from sheet and open below
  U_=[(70.,169.),(70.,176.4),(71.6,178.),(87.4,178.),(89.,176.4),(89.,169.),(87.8,169.),(87.8,176.),(87.,176.8),(72.,176.8),(71.2,176.),(71.2,169.),(70.,169.)]
@@ -80,41 +82,38 @@ def lid():
   with part('latch',3):plate('b',BK,rr(62,13.6,2.4,2),12.6,f,.8)
   g=Fr((LX,99.0,Z1+6.4),(-1,0,0),(0,0,1))
   if True:
-   with part('latch_push',2):plate('p','window',rr(50,8.4,1.4,2),1.5,g.at(0,0,-.1),.5,dens=1.5)
+   with part('latch_push',2):plate('p','window',rr(56,10.4,1.4,2),2.,g.at(0,0,-.1),.6,dens=1.5)
    with part('latch_bolt',2):turn('b',ZN,[(3,-.2),(3,.8),(2.4,1.2),(0,1.2)],W.at(LX,90.2,Z1+12.4),12,tol=.8)
 def hinges():
  for k,x in enumerate((LX-72,LX+72)):
-  c=(x,-132.4,159.2)
+  c=(x,-140.,159.2) # stands outside the leaf, as on every butt hinge
   with part(f'leaf_low{k}',3):plate('l',ZN,rr(34,17,1.4,1),1.2,Fr((x,YB+.1,150.6),(1,0,0),(0,0,1)),.2)
-  with part(f'leaf_lid{k}',3):plate('l',ZN,rr(34,10.4,1.2,1),1.2,Fr((x,-126.9,162.6),(1,0,0),(0,0,1)),.2)
-  with part(f'barrel{k}',3):turn('b',ZN,[(0,-17),(4.2,-17),(4.2,17),(0,17)],Fr(c,(0,1,0),(0,0,1)),16,tol=.8)
+  with part(f'leaf_lid{k}',3):plate('l',ZN,rr(34,10.4,1.2,1),1.2,Fr((x,-126.9,162.6),(1,0,0),(0,0,1)),.2);plate('h',ZN,rr(34,12.4,1.2,1),1.2,Fr((x,-133.6,162.15),(1,0,0),(0,1,0)),.2) # bent over the edge of the case to the lid
+  with part(f'barrel{k}',3):turn('b',ZN,[(0,-17),(4.2,-17)]+[(q,z+e) for z in(-10.2,-3.4,3.4,10.2) for q,e in((4.2,-.35),(3.5,-.2),(3.5,.2),(4.2,.35))]+[(4.2,17),(0,17)],Fr(c,(0,1,0),(0,0,1)),16,tol=(.3,.8,.8,.8)[lod]) # five rolled knuckles with their gaps
   if True:
    for j in(-1,1):
-    with part(f'pin{k}{j}',2):turn('p',ZN,[(2.4,16.8),(2.4,18.2),(1.8,18.8),(0,18.8)],Fr(c,(0,j,0),(0,0,1)),12,tol=.8)
+    with part(f'pin{k}{j}',2):turn('p',ZN,[(2.6,16.8),(2.6,17.1),(2.3,17.35),(0,17.35)],Fr(c,(0,j,0),(0,0,1)),12,tol=.8)
     screw(f'hinge_screw{k}{j}',Fr((x+j*10,YB-1.0,147.8),(1,0,0),(0,0,1)).at(turn=30*k+44*j),2.9,1.7,ZN)
 def front():
  KX=51. # the knob stands at x -11, its scale round it
  with part('plate',3):plate('p','plate',rr(220,LU-4,2.4,2),1.2,FU.at(0,0,-.1),.25,dens=1.8)
  with part('plate_low',3):plate('p','platelow',rr(220,LD-3,2.4,2),1.2,FD.at(0,0,-.1),.25,dens=1.)
  k=FU.at(KX,-1,1.1)
- n=36;st=1 if lod<1 else 1;a=np.linspace(0,2*pi,2*n+1);rib=lambda r,g:np.stack([(r-g*(np.arange(2*n+1)%2))*np.cos(a),(r-g*(np.arange(2*n+1)%2))*np.sin(a)],1)
  if True:
-  KT=(.02,2.4,1.,.7)[lod]
-  with part('knob',3,orient=False):
-   loops('s','knob',[(rib(17.6,.1),.8),(rib(18.,.9),2.),(rib(17.8,.9),8.6),(rib(16.8,.2),9.8),(rib(12.6,0),10.6)],k,tol=KT,corners=False,dens=1.3,least=(3,(7,7,6,6)[lod]));c=circle(12.6,0,0,24);loops('n','knob',[(c,10.6),(c*(12.2/12.6),20.),(c*(11.4/12.6),21.),(c*(7.5/12.6),21.)],k,tol=(1.2,1.4,1.,.7)[lod],corners=False,dens=1.3);c=circle(7.5,0,0,24);loops('w','dark',[(c,21.),(c,18.6)],k,tol=(1.2,1.4,1.,.7)[lod],corners=False);flat('d','dark',k,c[:-1][::(1,2,4,4)[lod]],18.6,dens=.4)
-  with part('knob_button',3):turn('b','button',[(6.9,18.),(6.9,21.8),(6.2,22.7),(3.4,23.2),(0,23.3)],k,20,tol=.6,dens=1.4)
-  with part('knob_line',2):plate('l','white',box(1.4,3.6),.35,k.at(-17.6*sin(-.9)*.87,17.6*cos(-.9)*.87,10.1,degrees(-.9) if 0 else -51.6),0)
- l=FU.at(KX+30.5,17.5,1.1)
+  with part('knob',3):turn('s','knob',[(18.,.7),(18.,2.6),(17.5,3.2),(13.3,6.2),(12.9,7.),(12.7,19.4),(12.,20.3),(6.6,20.4),(6.5,18.4)],k,40,tol=(.07,1.2,1.,.7)[lod],shape=(lambda t,q:1.) if lod<1 else None,dens=1.6)
+  with part('knob_button',3):turn('b','button',[(6.2,18.2),(6.2,20.5),(5.7,20.9),(0,21.)],k,28,tol=(.07,.8,.6,.6)[lod],shape=(lambda t,q:1.) if lod<1 else None,dens=1.4)
+ l=FU.at(KX+21.5,20.,1.1)
  if True:
-  with part('lamp_ring',2,orient=False):turn('r','ring',[(5.8,-.2),(5.8,.8),(5.2,1.5),(4.5,1.5),(4.5,.4)],l,20,tol=.6)
-  with part('lamp',3):turn('l','lens',[(4.5,.4),(4.5,3.2),(3.6,4.8),(1.8,5.7),(0,5.9)],l,16,tol=.5,dens=1.6)
+  with part('lamp_ring',2,orient=False):turn('r','ring',[(4.4,-.2),(4.4,1.),(4.,1.6),(3.4,1.6),(3.4,.4)],l,24,tol=(.06,.6,.6,.6)[lod],shape=(lambda t,q:1.) if lod<1 else None)
+  with part('lamp',3):turn('l','lens',[(3.4,.4),(3.4,6.6),(3.0,7.8),(1.7,8.5),(0,8.6)],l,20,tol=(.12,.5,.5,.5)[lod],shape=(lambda t,q:1.) if lod<1 else None,dens=1.6)
   for i,(x,y) in enumerate(((-105,-21.6),(105,-21.6),(-105,21.6),(105,21.6))):screw(f'plate_screw{i}',FU.at(x,y,1.0,23+41*i),2.7,1.1,'blackscrew')
  with part('service',3,face=FU.z):q=box(26,33)[:-1];pol('s_top','service',FU.at(158.,3,.3,-2.5)(q[:,0],q[:,1],0),q,dens=2.2)
 def rear():
- with part('rear_plate',3):plate('r','foil',rr(118,64,2.4,2),.7,BF.at(-113,62,-.1),0,dens=2.)
+ with part('rear_plate',3):plate('r','foil',rr(106,64,2.4,2),.7,BF.at(-113,62,-.1),0,dens=2.)
  f=Fr((120,YB,46),(1,0,0),(0,0,1))
  if True:
-  with part('relief',3):turn('r',RB,[(11,-.4 if lod<3 else -3.),(11,2.),(10,2.8),(8.,3.)]+[q for i in range(6) for q in((7.4-.45*i,4.+4*i),(7.4-.45*i,6.4+4*i),(5.6-.2*i,6.6+4*i),(5.6-.2*i,7.8+4*i))]+[(4.6,28.4),(3.4,28.6)],f,16,tol=(1.,1.6,1.1,.9)[lod])
- with part('cord',3):along('c',RB,ring(7,7,3.49,3),[f(0,0,26),f(0,-.6,34),f(0,-2.6,42)],(1,0,0),caps=True,tol=(.8,1.,.9,.6)[lod],least=(2,5))
+  with part('relief',3):turn('r',RB,[(9.5,-.4 if lod<3 else -3.),(9.5,2.2),(8.6,3.2),(6.4,3.6),(5.4,12.),(4.4,15.),(3.4,15.2)],f,16,tol=(1.,1.6,1.1,.9)[lod])
+ cord('cord',[f(0,0,12),f(0,-1,24),f(-3,-16,35),f(-14,-34,38),f(-34,-41.9,38),f(-80,-42.2,33),f(-130,-42.2,37),f(-176,-41.,34),f(-196,-35.6,33.)])
+ plug(Fr(f(-234.5,-35.1,33.),(0,-1,0),(0,0,1)))
 def model():
  case();tray();lid();hinges();front();rear()

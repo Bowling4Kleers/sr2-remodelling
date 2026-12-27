@@ -58,9 +58,10 @@ def dial(p,c,r,h,u,v,on):
  "Dark square timer face with white marks."
  W_=56.;k=22;im=Image.new('RGB',(int(W_*k),int(52*k)),(57,64,68));d=ImageDraw.Draw(im);cx,cy=28*k,27*k;WH=(222,222,214);d.rectangle((k*.5,k*.5,W_*k-k*.5,52*k-k*.5),outline=(150,152,146),width=6)
  for i in range(16):
-  a=pi/2-i*2*pi/17;L_=(19.6,22.2) if i in(0,3,5,7,9,12,15) else(19.6,21.2);d.line((cx+L_[0]*k*np.cos(a),cy-L_[0]*k*np.sin(a),cx+L_[1]*k*np.cos(a),cy-L_[1]*k*np.sin(a)),fill=WH,width=9)
-  if i in(0,3,5,7,9,12,15):d.text((cx+24.1*k*np.cos(a),cy-24.1*k*np.sin(a)),str(i),font=A_(int(3.5*k)),fill=WH,anchor='mm')
- [d.text((54.4*k,y*k),t,font=A_(int(2.1*k)),fill=WH,anchor='rm') for y,t in((47.,'Timer'),(49.6,'Minutes'))];d.text((46.6*k,6.6*k),'ON',font=A_(int(2.1*k)),fill=WH,anchor='mm')
+  a=pi/2-i*2*pi/17;L_=(19.4,22.) if i in(0,3,5,6,9,12,15) else(20.1,21.6);d.line((cx+L_[0]*k*np.cos(a),cy-L_[0]*k*np.sin(a),cx+L_[1]*k*np.cos(a),cy-L_[1]*k*np.sin(a)),fill=WH,width=15 if i in(0,3,5,6,9,12,15) else 7)
+  if i<1:d.ellipse((cx-20.3*k,cy-20.3*k,cx+20.3*k,cy+20.3*k),outline=WH,width=7)
+  if i in(0,3,5,6,9,12,15):d.text((cx+24.1*k*np.cos(a),cy-24.1*k*np.sin(a)),str(i),font=A_(int(3.5*k)),fill=WH,anchor='mm')
+ d.text((54.4*k,49.6*k),'Timer: Minutes',font=A_(int(2.1*k)),fill=WH,anchor='rm');d.text((49.5*k,11.8*k),'ON',font=A_(int(2.1*k)),fill=WH,anchor='mm')
  X,Y=u-53,v-1;t=step(np.maximum(np.abs(X)-28,np.abs(Y+0)-26),.1,-.1)*on;q=stamp(p,im,W_,52.,np.clip(X+28,0,W_),np.clip(Y+26,0,52));return c*(1-t[...,None])+q*t[...,None],r*(1-t)+.42*t,h+.02*t,t
 def plate(p,w):
  a=n(p.S('Plastic010','Roughness',6,3)) if 0 else n(p.S('SurfaceImperfections014',k=3.,i=3));c=full(p,(186,188,176))*(1+.02*a)[...,None];r=.42+.04*a;m=np.zeros(p.shape,'f');h=np.full(p.shape,.5,'f');s=p.slope('Plastic013B',6,4.,4);u,v=slope(p);on=step(p.N[...,1],.5,.7)
@@ -81,7 +82,8 @@ def platelow(p,w):
  if w:q=soil(p);X=p.x-40;k=arcs(p,X,p.z-85,15,40,106,14,(5,50),(.12,.6),.3);c=mix(c,.5*k,(134,134,126));k=sat(.2+.5*q.film);c=mix(c,.36*k,(120,114,98));r=r+.12*k;k=sat(p.crest*(.8+.5*q.cloud));c=mix(c,.6*k,(148,148,140));k=ga(p.z-94,2.)*sat(.4+.6*q.cloud);c=mix(c,.4*k,(140,140,132));k=sat(p.crease)*.8;c=mix(c,.6*k,(46,43,35))
  return c,sat(r),m,h,s
 def knob(p,w):
- c,r,m,h,s=plastic(p,w,(38,38,39),.46,relief=8.)
+ c,r,m,h,s=plastic(p,w,(34,34,36),.44,relief=6.);u,v=slope(p);X,Y=u-51,v+1;R=np.hypot(X,Y);a=np.arctan2(Y,X);z=(p.y-MU[0])*-TU[1]*-1+(p.z-MU[1])*TU[0]*-1;side=step(np.abs((p.N[...,1]*TU[0]+p.N[...,2]*TU[1]))*0+np.abs(R-12.8),.5,.3);k=np.cos(a*120);h=h+.12*k*side;c=c*(1+.10*k*side)[...,None] # fine knurl round the grip
+ k=step(np.abs(X*np.cos(.0)),.42,.3)*(Y>13.8)*(R<17.6);c=mix(c,.9*k,(214,214,206)) # white pointer line on the skirt
  if w:q=soil(p);k=sat(p.crease)*.9;c=mix(c,.6*k,(110,102,84));k=sat(p.crest*(.8+.4*q.cloud));c=mix(c,.4*k,(98,96,90));r=r-.1*k
  return c,sat(r),m,h,s
 def button(p,w):
@@ -94,7 +96,7 @@ def white(p,w):
  return c,r,np.zeros(p.shape,'f'),np.full(p.shape,.5,'f'),np.zeros((*p.shape,2),'f')
 def lens(p,w):
  "Neon behind faceted red plastic, not lit: the machine stands still."
- u,v=slope(p);X,Y=u-81.5,v-16.5;a=np.arctan2(Y,X);R=np.hypot(X,Y);c=full(p,(118,20,16));c=c*(1+.28*np.sign(np.sin(a*6))*(R>1.2))[...,None];c=mix(c,.7*ga(R,1.1),(196,70,52));r=np.full(p.shape,.14,'f')
+ u,v=slope(p);X,Y=u-72.5,v-19.;a=np.arctan2(Y,X);R=np.hypot(X,Y);c=full(p,(118,20,16));c=c*(1+.28*np.sign(np.sin(a*6))*(R>1.2))[...,None];c=mix(c,.7*ga(R,1.1),(196,70,52));r=np.full(p.shape,.14,'f')
  if w:q=soil(p);k=sat(.2+.5*q.film);c=mix(c,.35*k,(120,102,84));r=r+.22*k;k=sat(p.crease);c=mix(c,.7*k,(44,36,28))
  return c,sat(r),np.zeros(p.shape,'f'),np.full(p.shape,.5,'f'),np.zeros((*p.shape,2),'f')
 def ring(p,w):
@@ -111,7 +113,7 @@ def mesh(p,w):
  c=c*(1-wi[...,None])+full(p,(150,148,140))*(.55+.5*ht)[...,None]*wi[...,None];m=wi*.85;r=r*(1-wi)+.42*wi
  if w:f=cl(p,3.,22);k=wi*sat(.3+.5*f);c=mix(c,.5*k,(106,96,76));m=m*(1-.5*k);k=(1-wi)*step(np.minimum(da,db),.42,.9)*0+ga(np.minimum(da,db)-.5,.2)*sat(.4+.5*f);c=mix(c,.45*k,(138,132,120))
  h=.18+.34*ht*wi;return c,sat(r),sat(m),h.astype('f'),np.zeros((*p.shape,2),'f')
-def meshfar(p,w):R=np.hypot(p.x-56,p.y+24);c=full(p,(74,71,64));c=mix(c,step(R,19.5,20.5),(140,137,128));k=step(R,19.5,20.5);return c,np.full(p.shape,.5,'f'),.6*k.astype('f'),np.full(p.shape,.5,'f'),np.zeros((*p.shape,2),'f')
+def meshfar(p,w):R=np.hypot(p.x-56,p.y+24);c=full(p,(74,71,64));c=mix(c,step(R,18,19),(140,137,128));k=step(R,18,19);return c,np.full(p.shape,.5,'f'),.6*k.astype('f'),np.full(p.shape,.5,'f'),np.zeros((*p.shape,2),'f')
 def latchwin(p,w):
  c,r,m,h,s=plastic(p,w,(52,20,24),.22,relief=3.)
  if w:k=arcs(p,p.x-56,p.z-160,15,30,24,4,(2,16),(.1,.35),1.2);c=mix(c,.6*k,(140,128,120));q=soil(p);k=sat(.3+.5*q.film);c=mix(c,.35*k,(110,98,86));r=r+.2*k
@@ -145,7 +147,7 @@ def _rear():
  cx,cy,R=97.5*k,33*k,14.*k;T=lambda r:[(cx+r*np.sin(a),cy-r*np.cos(a)) for a in(0,2*pi/3,4*pi/3)]
  def rt(r,c_,e):q=T(r);d.polygon(q,fill=c_);d.line(q+[q[0],q[1]],fill=c_,width=int(2*e),joint='curve');[d.ellipse((x-e,y-e,x+e,y+e),fill=c_) for x,y in q]
  rt(R,B,1.6*k);rt(R-2.*k,(214,178,34),.7*k);d.polygon([(cx-1.35*k,cy-6.4*k),(cx+1.35*k,cy-6.4*k),(cx+.75*k,cy+2.4*k),(cx-.75*k,cy+2.4*k)],fill=B);d.ellipse((cx-1.3*k,cy+3.6*k,cx+1.3*k,cy+6.2*k),fill=B);return im
-_foil=flat_paper(_rear(),118.,64.,lambda p:p.x+113,lambda p:p.z-62,35,.36)
+_foil=flat_paper(_rear(),106.,64.,lambda p:p.x+113,lambda p:p.z-62,35,.36)
 def foil(p,w):
  c,r,m,h,s=_foil(p,w)
  if w:q=soil(p);k=np.exp(-np.maximum(p.z-30,0)/8)*sat(.4+.5*q.film);c=mix(c,.4*k,(92,84,68));k=ga(p.z-26-34*sat(.4+.3*cl(p,1.5,22)),2.)*(p.x<-130);c=mix(c,.35*k,(120,92,56))
