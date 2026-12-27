@@ -13,22 +13,19 @@ _lg=_name()
 def _tape():
  im=Image.new('RGB',(1720,190),(26,26,27));d=ImageDraw.Draw(im);d.text((860,98),'SIGN OUT ALL FILMS',font=font('consolab.ttf',132),fill=(214,214,206),anchor='mm');return im
 def enamel(p,w):
- c,r,m,h,s=paintc(p,w,(201,198,187));x,y,z=p.x,p.y,p.z;N=p.N;i=(x>0).astype(int);cx=np.where(x<0,CX[0],CX[1]);u=x-cx;fr=step(-N[...,1],.6,.8);rail=fr*(z<62)*(y<-80);up=step(N[...,2],.75,.92);sd=step(np.abs(N[...,0]),.7,.9);out=sd*(np.abs(x)>900)
+ c,r,m,h,s=paintc(p,w,(201,198,187));r=sat(.5+1.2*(r-.5));x,y,z=p.x,p.y,p.z;N=p.N;i=(x>0).astype(int);cx=np.where(x<0,CX[0],CX[1]);u=x-cx;fr=step(-N[...,1],.6,.8);rail=fr*(z<62)*(y<-80);up=step(N[...,2],.75,.92);sd=step(np.abs(N[...,0]),.7,.9);out=sd*(np.abs(x)>900)
  # maker's plate printed at the left end of each lower rail, model line under it
  X,Y=u+421,z-37;e=np.maximum(np.abs(X)-20,np.abs(Y)-7);t=step(e,.1,-.1)*rail;q_=stamp(p,_lg,40.,14.,np.clip(X+20,0,40),np.clip(Y+7,0,14));c=c*(1-.94*t[...,None])+q_*.94*t[...,None];r=r-.05*t
  im,d,P,f=sheet_im(60,8,26);d.text(P(-29.6,0),'VIEWER  TL-2',font=f(3.),fill=255,anchor='lm');a=lay(p,im,60,8,u+411,z-26)*rail
  if w:a=a*(1-.3*step(cl(p,3.,22)+.5*cl(p,9.,23),.8,1.3))
  c=mix(c,.86*a,(46,50,58));t2=np.zeros(p.shape,'f')
- # pressed vent slits low on the outer sides
- for a_ in(-1,1):
-  for b in(0,1):v=np.maximum(np.abs(y+38+a_*13)-8,np.abs(z-(92+7*b))-1.1);k=step(v,.15,-.15)*out;c=mix(c,.92*k,(24,23,21));h=h-.3*k;g=ga(v-.5,.6)*out;h=h+.06*g
  c,r,m,h,s,t2,e2=lab(p,c,r,m,h,s,_tape(),86.,9.5,(x-(CX[1]-108)),z-20+.012*(x-CX[1]),rail*(x>0),.34);h=h+.05*t2
  if not w:return c,sat(r),m,h,s
  q=soil(p);far=cl(p,.5,81);f=cl(p,1.2,82);f2=cl(p,3.,22);f8=cl(p,8.,23);K=1-.75*t2;c=c*(1+.022*far+.02*f)[...,None]
  ye=(.22+.42*sat(.4+.45*far)+.45*np.exp(-np.maximum(62-z,0)/16)*rail+.4*up)*K;c=c*(1-ye[...,None]*np.array([.005,.035,.17],'f')) # yellowed by the lamps' heat
  k=(up*sat(.45+.4*f+.25*f2))*K;c=mix(c,.62*k,(132,125,110));r=r+.26*k
  for sx in(-1,1): # thumbs round the switches
-  d_=np.hypot((u-sx*225.25)*.8,(z-31)*1.1);k=np.exp(-np.maximum(d_-9,0)/9)*rail*sat(.55+.35*f2);c=mix(c,.66*k,(112,100,81));r=r-.05*k
+  d_=np.hypot((u-sx*225.25)*.6,(z-31)*1.1);k=np.exp(-np.maximum(d_-10,0)/9)*rail*sat(.55+.35*f2);c=mix(c,.66*k,(112,100,81));r=r-.05*k
  k=(.75*arcs(p,u,z-22,41,70,440,24,(8,120),(.15,.8),.10)+.5*arcs(p,u,z-12,43,26,440,12,(30,240),(.3,1.4),.03))*rail*K;c=mix(c,.70*sat(k),(92,88,82));r=r+.08*k # rubbed by trolleys and film edges
  k=arcs(p,y+38,z-224,45,44,38,224,(6,70),(.12,.5),1.2)*sd;c=mix(c,.5*k,(112,107,98))
  dr=sat(n(p.S('SurfaceImperfections003',k=2.2,i=9))*.7-.35)*np.exp(-np.maximum(z-0,0)/150)*sd;c=mix(c,.35*dr,(128,112,84))
@@ -43,9 +40,9 @@ def back(p,w):
 def dark(p,w):
  a=n(p.S('Rubber004','Roughness',4,9));c=full(p,(22,22,21))*(1+.08*a)[...,None];return (mix(c,.4*sat(.4+.4*cl(p,3.,5)),(74,69,59)) if w else c),.8+.02*a,np.zeros(p.shape,'f'),.5+.02*a,np.zeros((*p.shape,2),'f')
 def ledge(p,w):
- c,r,m,h,s=paintc(p,w,(136,135,129));x,z=p.x,p.z;cx=np.where(x<0,CX[0],CX[1]);up=step(p.N[...,2],.3,.5)
+ c,r,m,h,s=paintc(p,w,(159,151,133));x,z=p.x,p.z;cx=np.where(x<0,CX[0],CX[1]);up=step(p.N[...,2],.3,.5)
  if w: # where every film is stood down: bright rubbed line, dust pressed into the corner
-  q=soil(p);f=cl(p,2.,22);far=cl(p,.7,81);c=c*(1+.05*far)[...,None];k=ga(z-68.5,1.7)*up*sat(.5+.4*f+.3*far);c=mix(c,.6*k,(178,175,165));r=r-.10*k;k=np.exp(-np.maximum(73.4-z,0)/1.6)*up*sat(.7+.3*f);c=mix(c,.75*k,(84,76,62));r=r+.2*k;k=arcs(p,x-cx,z-67,51,120,440,5,(4,60),(.1,.35),.05);c=mix(c,.5*k,(188,185,176));k=sat(p.crest*(.5+.5*q.cloud));c=mix(c,.5*k,(172,168,156));k=up*sat(.2+.4*q.film);c=mix(c,.3*k,(120,111,92));r=r+.12*k
+  q=soil(p);f=cl(p,2.,22);far=cl(p,.7,81);c=c*(1+.05*far)[...,None];k=ga(z-76.4,1.)*sat(.5+.4*f+.3*far);c=mix(c,.6*k,(178,175,165));r=r-.10*k;k=np.exp(-np.maximum(-p.y-73.6,0)/2.)*up*sat(.7+.3*f);c=mix(c,.75*k,(84,76,62));r=r+.2*k;k=arcs(p,x-cx,z-67,51,120,440,5,(4,60),(.1,.35),.05);c=mix(c,.5*k,(188,185,176));k=sat(p.crest*(.5+.5*q.cloud));c=mix(c,.5*k,(172,168,156));k=up*sat(.2+.4*q.film);c=mix(c,.3*k,(120,111,92));r=r+.12*k
  return c,sat(r),m,h,s
 def steel(p,w):
  c,r,m,h,s=metal(p,w,(122,123,122),'Metal009',5.,2.6,.31,.05,.32,0.,.8);x,z=p.x,p.z;lip=np.exp(-np.maximum(z-417,0)/4.5)*(z<430)
@@ -55,9 +52,34 @@ def steel(p,w):
   k=step(p.N[...,2],.75,.95)*sat(.5+.4*f);c=mix(c,.66*k,(134,127,111));r=r+.3*k;m=m*(1-.7*k);ru=step(spots(p,17,2.4,.10)*sat(.55+.35*f8)-.25*(z<440),.45,.8)*step(z,438,446);c=mix(c,.7*ru,(110,72,44));m=m*(1-.8*ru);r=r+.25*ru
   dull=sat(.25+.3*far+.25*q.film);c=mix(c,.30*dull,(134,130,119));r=r+.12*dull;k=sat(p.crest)*.5;c=mix(c,.5*k,(196,195,189));r=r-.06*k
  return c,sat(r),sat(m),h,s
+def gripbar(p,w):
+ "Film grip: extruded bar in the taupe enamel of the bottom holder, rubbed bare along its lower edge by the films."
+ c,r,m,h,s=paintc(p,w,(168,158,137));x,z=p.x,p.z;cx=np.where(x<0,CX[0],CX[1]);lip=np.exp(-np.maximum(z-419.6,0)/4.5)*(p.N[...,1]<-.3)
+ if w:
+  q=soil(p);far=cl(p,.6,81);f=cl(p,2.4,22);c=c*(1+.03*far)[...,None];k=lip*sat(.35+.5*f+.3*far);c=mix(c,.5*k,(196,192,180));r=r-.08*k;k=arcs(p,x-cx,z-431,61,130,440,16,(3,55),(.08,.35),.12);c=mix(c,.5*k,(200,196,186));h=h-.05*k
+  k=step(p.N[...,2],.75,.95)*sat(.55+.4*f);c=mix(c,.7*k,(122,113,96));r=r+.25*k;k=sat(p.crease)*sat(.6+.4*q.film);c=mix(c,.6*k,(82,74,60));k=sat(.1+.4*q.film);c=mix(c,.25*k,(128,118,98))
+  c,r,m,h=chipped(p,q,c,r,m,h,.6*p.crest*(.5+.5*q.cloud),-.02,3.,(150,148,140))
+ return c,sat(r),m,h,s
+def roller(p,w):
+ c,r,m,h,s=mould(p,w,(176,184,182),4.);r=r-.12
+ if w:q=soil(p);k=sat(.25+.5*q.film);c=mix(c,.4*k,(120,112,94));r=r+.12*k
+ return c,sat(r),m,h,s
+def rivet(p,w):
+ c,r,m,h,s=metal(p,w,(168,167,162),'Metal049B',5.,1.4,.26,.04,.25,.2,.3)
+ if w:q=soil(p);k=sat(p.crease)*sat(.6+.4*q.film);c=mix(c,.6*k,(70,62,48));low=(p.z<100)*1.;k=sat(.25+.35*q.film+.35*low);c=mix(c,.45*k,(92,86,74));r=r+.15*k;m=m*(1-.4*k)
+ return c,sat(r),sat(m),h,s
+def bezel(p,w):
+ "Ivory plastic frame of the rocker switch, gone yellow; dirt sits along its upper edge."
+ c,r,m,h,s=mould(p,w,(202,195,174),5.)
+ if w:q=soil(p);k=sat(p.crease);c=mix(c,.65*k,(84,74,56));k=np.exp(-np.maximum(39.5-p.z,0)/1.6)*sat(.55+.4*cl(p,3.,5));c=mix(c,.55*k,(118,104,84));k=sat(.1+.4*q.film);c=mix(c,.3*k,(146,132,104));r=r+.08*k
+ return c,sat(r),m,h,s
+def plugk(p,w):
+ c,r,m,h,s=mould(p,w,(198,188,162),5.)
+ if w:q=soil(p);k=sat(p.crease)*sat(.6+.4*q.film);c=mix(c,.6*k,(92,82,62));k=sat(.15+.45*q.film);c=mix(c,.3*k,(140,128,102))
+ return c,sat(r),m,h,s
 def rocker(p,w):
- c,r,m,h,s=mould(p,w,(37,37,38),5.);x,z=p.x,p.z;cx=np.where(x<0,CX[0],CX[1]);u=np.abs(x-cx)-225.25;u=np.where(x<cx,-u,u);on=step(-p.N[...,1],.6,.8);v=z-31;WH_=(222,220,208);a=np.maximum(step(np.abs(u-5.2),.45,.25)*step(np.abs(v),2.9,2.7),ga(np.hypot(u+5.2,v)-2.4,.26))*on
- if w:q=soil(p);a=a*sat(1.05-.35*q.film-.25*cl(p,5.,3));k=ga(np.hypot(u-4,v*.9),5.)*on;r=r-.12*k;c=mix(c,.25*k,(74,72,66));k=sat(p.crease);c=mix(c,.6*k,(98,90,74));k=sat(.1+.4*q.film);c=mix(c,.25*k,(112,105,90))
+ c,r,m,h,s=mould(p,w,(198,191,170),5.);x,z=p.x,p.z;cx=np.where(x<0,CX[0],CX[1]);u=np.abs(x-cx)-225.25;u=-np.where(x<cx,-u,u);on=step(-p.N[...,1],.6,.8);v=z-31;WH_=(58,56,50);a=np.maximum(step(np.abs(u-6.4),1.6,1.4)*step(np.abs(v),.4,.2),ga(np.hypot(u+6.4,v)-1.4,.24))*on
+ if w:q=soil(p);a=a*sat(1.05-.35*q.film-.25*cl(p,5.,3));k=ga(np.hypot(u-4,v*.9),5.)*on;r=r-.12*k;c=mix(c,.25*k,(150,138,112));k=sat(p.crease);c=mix(c,.6*k,(98,88,68));k=sat(.1+.4*q.film);c=mix(c,.25*k,(140,128,102))
  return mix(c,.9*a,WH_),sat(r),m,h,s
 def _rating():
  k=20;im=Image.new('RGB',(68*k,42*k),(22,22,23));d=ImageDraw.Draw(im);W_=(190,189,178);T=lambda x,y,s,q,a='lm',b=1:d.text((x*k,y*k),s,font=A_(int(q*k),b),fill=W_,anchor=a)
@@ -66,11 +88,11 @@ def _rating():
  T(13.,6.4,'MODEL',4.2);cell(30,3.2,64,9.4,'TL-2');T(13,14.4,'VOLTS',3.6);cell(26,11.4,38,17.2,'115');T(40,14.4,'CYCLES',3.4);cell(54.6,11.4,64,17.2,'60');T(3.4,22,'WATTS',3.6);cell(17,19.,36,25,'200');T(40,22,'CU.',3.6);cell(48,19.,64,25,'AC');T(3.4,30,'DATE',3.6);cell(17,27.,38,33,'06 97')
  T(3.4,37.8,'BLUE2 X-RAY',4.);T(41,38,'MADE IN U.S.A.',2.6,'lm')
  d.ellipse((3.4*k,3.2*k,10.2*k,10.*k),outline=W_,width=6);d.text((6.3*k,6.*k),'U',font=A_(int(3.4*k)),fill=W_,anchor='mm');d.text((7.8*k,7.4*k),'L',font=A_(int(3.4*k)),fill=W_,anchor='mm');T(6.8,11.8,'LISTED',1.7,'mm');T(6.8,14.2,'849C',1.7,'mm');return im
-_rt=_rating()
+_rt=_rating().resize((1600,880),Image.LANCZOS)
 def rating(p,w):
- u=np.where(p.x<0,-(p.y+38),p.y+38);v=p.z-150;c=stamp(p,_rt,68.,42.,np.clip(u+34,0,68),np.clip(v+21,0,42));a=n(p.S('SurfaceImperfections014',k=4.,i=3));r=.36+.04*a;h=np.full(p.shape,.5,'f')+.01*a;s=p.slope('Plastic013B',8,3.,4)
+ u=np.where(p.x<0,-(p.y+27),p.y+27);v=p.z-150;c=stamp(p,_rt,40.,22.,np.clip(u+20,0,40),np.clip(v+11,0,22));a=n(p.S('SurfaceImperfections014',k=4.,i=3));r=.36+.04*a;h=np.full(p.shape,.5,'f')+.01*a;s=p.slope('Plastic013B',8,3.,4)
  if w:
-  q=soil(p);f=cl(p,3.,22)+.6*(p.x<0);e=np.maximum(np.abs(u)-34,np.abs(v)-21);k=arcs(p,u,v,71 if p.x.mean()<0 else 72,30,34,21,(4,30),(.08,.35),.7);c=mix(c,.65*k,(150,148,140));h=h-.05*k;k=np.exp(np.minimum(e,0)/1.2)*sat(.4+.5*f);c=mix(c,.6*k,(152,148,136));k=sat(.15+.45*q.film);c=mix(c,.30*k,(126,118,98));r=r+.15*k;k=step(u+v-46+1.4*f,-.4,.4);c=mix(c,.95*k,(186,183,170))
+  q=soil(p);f=cl(p,3.,22)+.6*(p.x<0);e=np.maximum(np.abs(u)-20,np.abs(v)-11);k=arcs(p,u,v,71 if p.x.mean()<0 else 72,18,20,11,(4,22),(.08,.3),1.2);c=mix(c,.65*k,(150,148,140));h=h-.05*k;k=np.exp(np.minimum(e,0)/1.2)*sat(.4+.5*f);c=mix(c,.6*k,(152,148,136));k=sat(.15+.45*q.film);c=mix(c,.30*k,(126,118,98));r=r+.15*k;k=step(u+v-27+1.*f,-.4,.4);c=mix(c,.95*k,(186,183,170))
  return c,sat(r),np.zeros(p.shape,'f'),h,s
 _films=[np.load(f'films/film{i}.npy') for i in range(4)]
 def opal(p,w):

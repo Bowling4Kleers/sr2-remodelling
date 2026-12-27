@@ -2,7 +2,7 @@
 from math import pi
 from pathlib import Path
 _s=(Path.cwd().parents[1]/'BenchScale/R1/paint.py').read_text(encoding='utf8');exec(compile(_s[:_s.rindex("if __name__")],'scale_paint','exec'))
-HX=(240.,312.)
+HX=(234.,312.);HC=107.;ZB_=180.;ZG,ZN,ZD=122.,199.5,241.4
 def black_(p,w,base=(37,37,38),rough=.46,relief=9.):
  c,r,m,h,s=plastic(p,w,base,rough,relief=relief)
  if w:q=soil(p);k=sat(p.crest*(.7+.5*q.cloud));c=mix(c,.5*k,(112,110,104));k=sat(p.crease)*sat(.6+.4*q.film);c=mix(c,.55*k,(112,104,87));r=r+.1*k;k=sat(.15+.4*q.film);c=mix(c,.24*k,(112,105,92));r=r+.09*k
@@ -23,8 +23,8 @@ def board(p,w):
  k=A*fr*sat(.45+.4*f2);c=mix(c,.52*k,(98,96,90));r=r+.05*k
  k=(ga(np.hypot(x-276,(z-60)*.8),84)+.8*ga(np.hypot(x+318,(z-62)*1.2),70)+.6*ga(np.hypot(x+205,z-40),40))*fr*sat(.35+.45*f+.2*f2);c=mix(c,.30*k,(126,118,101));r=r-.06*k
  # shadow line of dust around everything that is screwed to it
- bx=np.maximum(np.maximum(45-x,x-350),np.maximum(175-z,z-287));ga_=np.maximum(np.abs(x+308)-36,np.abs(z-214)-46);pl=np.maximum(np.abs(x+110)-32,np.abs(z-226)-23);ed=np.minimum.reduce([np.where(q_>0,q_,99.) for q_ in(bx,ga_,pl)]);k=np.exp(-ed/2.6)*fr*sat(.5+.5*q.film);c=mix(c,.62*k,(112,102,82));r=r+.12*k
- k=np.exp(-ed/16)*fr*(z<175)*(x>40)*sat(.3+.5*f2);c=mix(c,.22*k,(128,120,103))
+ bx=np.maximum(np.maximum(45-x,x-350),np.maximum(ZB_-z,z-ZB_-101.6));ga_=np.maximum(np.abs(x+308)-36,np.abs(z-214)-46);pl=np.maximum(np.abs(x+110)-32,np.abs(z-226)-23);ed=np.minimum.reduce([np.where(q_>0,q_,99.) for q_ in(bx,ga_,pl)]);gr=np.hypot(x-116,z-60)-9.6;ed=np.minimum(ed,np.where(gr>0,gr,99.));k=np.exp(-ed/2.6)*fr*sat(.5+.5*q.film);c=mix(c,.62*k,(112,102,82));r=r+.12*k
+ k=np.exp(-ed/16)*fr*(z<ZB_)*(x>40)*sat(.3+.5*f2);c=mix(c,.22*k,(128,120,103))
  # square of old tape and its pencil line, two unused holes with brown dust runs
  e1=np.maximum(np.abs(x-378)-15,np.abs(z-262)-22)+.6*f2;k=(step(e1,.6,-.6)*.4+.8*ga(e1,.7))*fr;c=mix(c,.42*k,(160,142,102));r=r+.16*k*sat(.5+f8)
  k=ga(z-171-.012*(x+0),.22)*((x>30)*(x<44)+(x>352)*(x<402)+(x>-72)*(x<-40))*fr*sat(.6+.5*f8);c=mix(c,.55*k,(92,92,94))
@@ -32,7 +32,7 @@ def board(p,w):
  for x0,z0 in((-389,22),(389,22),(-389,320),(389,320)):k=ga(np.hypot(x-x0,z-z0)-7.3,1.1)*fr;c=mix(c,.5*k,(120,108,84))
  k=arcs(p,x,z-171,15,70,390,150,(14,130),(.15,.7),.12)*fr*K;c=mix(c,.42*k,(158,155,146));h=h-.05*k
  k=fr*np.exp(-np.maximum(342-z,0)/5)*sat(.5+.5*q.film);c=mix(c,.5*k,(130,121,102));r=r+.16*k;k=sat(p.crest*(.4+.6*q.cloud));c=mix(c,.45*k,(150,136,110))
- for x0,l in((-250,46),(120,30),(-60,64)):t_=170-z if x0!=120 else 172-z;k=np.exp(-((x-x0-.8*np.sin(z*.12))/2.)**2)*step(t_,l,l-8)*step(t_,0,4)*fr;c=mix(c,.24*k,(146,120,80))
+ for x0,l in((-250,46),(120,30),(-60,64)):t_=170-z if x0!=120 else 178-z;k=np.exp(-((x-x0-.8*np.sin(z*.12))/2.)**2)*step(t_,l,l-8)*step(t_,0,4)*fr;c=mix(c,.24*k,(146,120,80))
  return c,sat(r),m,h,s
 def band(p,w):
  c,r,m,h,s=plastic(p,w,(196,194,183),.42,relief=5.);seam=ga(p.x-118,.5)*(p.z<4);c=mix(c,.7*seam,(92,82,64));h=h-.1*seam
@@ -43,35 +43,35 @@ def cap(p,w):
  if w:q=soil(p);k=sat(p.crease);c=mix(c,.6*k,(110,99,78));k=sat(.2+.4*q.film);c=mix(c,.2*k,(136,126,104))
  return c,sat(r),m,h,s
 def cream(p,w):
- c,r,m,h,s=mould(p,w,(196,192,177),12.);x,y,z=p.x,p.y,p.z;N=p.N;k0=p.key.split('/')[0];box_=k0 in('transformer','box');fr=step(-N[...,1],.55,.75);X,Z=x-122.5,z-175
+ c,r,m,h,s=mould(p,w,(196,192,177),12.);x,y,z=p.x,p.y,p.z;N=p.N;k0=p.key.split('/')[0];box_=k0 in('transformer','box');fr=step(-N[...,1],.55,.75);X,Z=x-116,z-ZB_;WL=x<186.5
  if box_:
   # name on the lower front, groove along the ridge, seam behind
   im,d,P,f=sheet_im(160,60,22);d.text(P(74,-13),'BLUE2',font=font('ariblk.ttf',int(8.*22)),fill=255,anchor='rm');d.text(P(74,-21),'767 SERIES TRANSFORMER',font=f(2.7),fill=255,anchor='rm')
-  a=lay(p,im,160,60,X,Z-28)*fr*(x<199)*(z<231)
+  a=lay(p,im,160,60,X+8,Z-34)*fr*WL*(z<ZB_+38)
   if w:a=a*(1-.8*step(cl(p,3.,22)+.5*cl(p,9.,23),.85,1.3))
-  c=mix(c,.88*a,(48,58,70));g=ga(z-(ZB_+57.9),.45)*fr*(x<199.4)*(k0=='transformer');h=h-.16*g;c=mix(c,.45*g,(92,87,72));g=ga(y+30,.35)*(np.abs(N[...,1])<.3)*(k0=='transformer');h=h-.14*g;c=mix(c,.5*g,(88,82,68))
+  c=mix(c,.88*a,(48,58,70));g=ga(y+34,.4)*(np.abs(N[...,1])<.3)*(k0=='transformer');h=h-.14*g;c=mix(c,.5*g,(88,82,68))
   # check sticker on the sloped upper face, pen number between the cradles
   im=Image.new('RGB',(920,400),(178,182,178));d=ImageDraw.Draw(im);B_=(28,36,60);d.rectangle((0,0,920,112),fill=B_);d.text((460,58),'APPROVED FOR USE',font=A_(76),fill=(206,208,202),anchor='mm');d.text((40,184),'INF. BIOMED',font=A_(60),fill=B_,anchor='lm');d.text((880,184),'NO. 3167',font=A_(60),fill=B_,anchor='rm')
-  for i,(t,v) in enumerate((('DATE','2-14-05'),('DUE','2-06'))):d.text((40+i*450,316),t,font=A_(52),fill=B_,anchor='lm');d.line((190+i*430,350,440+i*430,350),fill=B_,width=5);d.text((204+i*430,308),v,font=font('segoesc.ttf',74),fill=(30,32,82),anchor='lm')
-  sl=np.hypot(14.5,52);v=((-y-92.5)*-14.5+(z-ZB_-60)*52)/sl;c,r,m,h,s,t,e=lab(p,c,r,m,h,s,im,46.,20.,x-88,v-31,step(N[...,2],.15,.25)*(N[...,2]<.6)*(x<198)*(k0=='transformer'),.30)
-  im=Image.new('L',(700,320),0);ImageDraw.Draw(im).text((350,160),'3167',font=font('segoescb.ttf',230),fill=255,anchor='mm');a=stamp(p,im,34.,15.,np.clip(x-(276-17),0,34),np.clip(z-(ZB_+76),0,15))/255*fr*(z>ZB_+72)*(x>201)*(k0=='transformer');a=a*sat(.85-.5*step(cl(p,3.,22),.2,.9)) if w else a;c=mix(c,.75*a,(44,46,66))
+  for t,v,q0,q1,q2 in(('DATE','2-14-05',40,188,500),('DUE','2-06',540,660,880)):d.text((q0,316),t,font=A_(50),fill=B_,anchor='lm');d.line((q1,350,q2,350),fill=B_,width=5);d.text((q1+14,308),v,font=font('segoesc.ttf',64),fill=(30,32,82),anchor='lm')
+  sl=np.hypot(15.6,40.6);v=((-y-120.6)*-15.6+(z-ZB_-61)*40.6)/sl;c,r,m,h,s,t,e=lab(p,c,r,m,h,s,im,46.,20.,x-88,v-22,step(N[...,2],.15,.25)*(N[...,2]<.6)*WL*(k0=='transformer'),.30)
+  im=Image.new('L',(700,320),0);ImageDraw.Draw(im).text((350,160),'3167',font=font('segoescb.ttf',230),fill=255,anchor='mm');a=stamp(p,im,34.,15.,np.clip(x-(273-17),0,34),np.clip(z-(ZB_+76),0,15))/255*fr*(z>ZB_+72)*(x>212)*(k0=='transformer');a=a*sat(.85-.5*step(cl(p,3.,22),.2,.9)) if w else a;c=mix(c,.75*a,(44,46,66))
  else:t=np.zeros(p.shape,'f');e=t+9
  if not w:return c,sat(r),m,h,s
  q=soil(p);f=cl(p,1.2,81);f2=cl(p,3.,22);f8=cl(p,8.,23);up=step(N[...,2],.8,.95);K=1-t;c=c*(1+.04*q.cloud+.03*f)[...,None]
  ye=(.55*sat(.5+.4*f)+.55*ga(x-46,34)*box_+.3*up)*K;c=c*(1-ye[...,None]*np.array([-.02,.03,.20],'f'))
- k=t*sat(.3+.4*q.film);c=mix(c,.4*k,(140,130,100));k=ga(e-.35,.5);c=mix(c,.5*k,(112,102,80));xx=(x-88)+(v-31) if box_ else x*0;k=step(xx-31+.8*f2,-.3,.3)*t;c=mix(c,.9*k,(166,163,150))
+ k=t*sat(.3+.4*q.film);c=mix(c,.4*k,(140,130,100));k=ga(e-.35,.5);c=mix(c,.5*k,(112,102,80));xx=(x-88)+(v-22) if box_ else x*0;k=step(xx-31+.8*f2,-.3,.3)*t;c=mix(c,.9*k,(166,163,150))
  k=up*sat(.3+.45*q.film+.2*f2);c=mix(c,.5*k,(140,131,111));r=r+.18*k
  k=sat(p.crease)*sat(.6+.4*q.film);c=mix(c,.62*k,(96,86,66));r=r+.12*k;k=sat(p.crest*(.35+.5*q.cloud+.3*f2));c=mix(c,.4*k,(132,120,96))
  if box_:
   # handles have rubbed the cradles grey-brown, fingers the switch, trolleys the lower edge
-  d_=np.minimum(np.hypot(x-HX[0],y+76),np.hypot(x-HX[1],y+76));k=np.exp(-np.maximum(d_-11.4,0)/3.2)*(np.abs(z-ZB_-57)<13)*(k0=='rail')*sat(.55+.5*f2);c=mix(c,.72*k,(74,68,58));r=r-.10*k
-  k=ga(np.hypot(x-166,(z-ZB_-74)*1.2)-10,15)*fr*(x<199)*sat(.45+.45*q.film);c=mix(c,.42*k,(112,101,80));r=r-.08*k
-  k=arcs(p,x-196,z-ZB_-10,9,90,156,14,(16,90),(.3,1.6),.04)*fr;c=mix(c,.6*k,(66,64,62));k=arcs(p,x-196,z-ZB_-40,19,50,156,48,(8,60),(.12,.5),.3)*fr;c=mix(c,.5*k,(154,146,126));h=h-.05*k
-  for x0,l in((62,34),(330,40)):k=np.exp(-((x-x0-.7*np.sin(z*.2))/1.7)**2)*step(z-ZB_,56-l,60-l)*(z<ZB_+56)*fr;c=mix(c,.34*k,(140,108,66))
+  d_=np.minimum(np.hypot(x-HX[0],y+HC),np.hypot(x-HX[1],y+HC));k=np.exp(-np.maximum(d_-11.4,0)/3.2)*(np.abs(z-ZB_-50)<14)*(k0=='rail')*sat(.55+.5*f2);c=mix(c,.72*k,(74,68,58));r=r-.10*k
+  g=(ga(d_-17.5,.45)*(y>-HC)+0*d_)+(ga(np.minimum(np.abs(np.abs(x-HX[0])-17.5),np.abs(np.abs(x-HX[1])-17.5)),.45)*(y<=-HC));g=g*(k0=='rail')*(np.abs(p.N[...,1])>-1);h=h-.2*g;c=mix(c,.55*g,(110,103,84)) # the cradles are pieces of their own, let into the rail
+  k=ga(np.hypot(x-157,(z-ZB_-50)*1.2)-12,15)*fr*WL*sat(.45+.45*q.film);c=mix(c,.42*k,(112,101,80));r=r-.08*k
+  k=arcs(p,x-180,z-ZB_-10,9,90,156,14,(16,90),(.3,1.6),.04)*fr;c=mix(c,.6*k,(66,64,62));k=arcs(p,x-180,z-ZB_-40,19,50,156,48,(8,60),(.12,.5),.3)*fr;c=mix(c,.5*k,(154,146,126));h=h-.05*k
+  for x0,l in((62,34),(330,40)):k=np.exp(-((x-x0-.7*np.sin(z*.2))/1.7)**2)*step(z-ZB_,38-l,42-l)*(z<ZB_+38)*fr;c=mix(c,.34*k,(140,108,66))
  else:
   X,Z=x+308,z-214;k=(ga(np.hypot(X-80,Z+82),30)+ga(np.hypot(X+84,Z+20),26))*sat(.4+.5*f2);c=mix(c,.38*k,(112,101,80));r=r-.06*k;k=arcs(p,X,Z,9,40,90,90,(4,30),(.15,.8),.6);c=mix(c,.5*k,(96,92,84));h=h-.05*k
  return c,sat(r),m,h,s
-ZB_=175.
 def _dial():
  k=20;W_=156;im=Image.new('RGB',(W_*k,W_*k),(24,25,27));d=ImageDraw.Draw(im);c=W_*k/2;WH=(214,214,206)
  def at(v,r):a=np.radians(-90-1.125*v);return c+r*k*np.cos(a),c-r*k*np.sin(a)
@@ -99,36 +99,34 @@ def glass(p,w):
  return c,sat(r),np.zeros(p.shape,'f'),h,np.zeros((*p.shape,2),'f'),sat(al)
 def black(p,w):
  k0=p.key.split('/')[0];hd=k0.startswith(('ear','eye'));c,r,m,h,s=black_(p,w,(39,40,42) if hd else (36,36,36),.40 if hd else .48,11. if hd else 6.);x,z=p.x,p.z
- if k0=='switch':
-  im=Image.new('L',(480,480),0);ImageDraw.Draw(im).ellipse((130,130,350,350),outline=255,width=44);sl=np.hypot(14.5,52);v=((-p.y-92.5)*-14.5+(z-ZB_-60)*52)/sl-15;t=stamp(p,im,10.,10.,np.clip(x-160.1+5,0,10),np.clip(v+5,0,10))/255*(np.abs(x-160.1)<4.9)*(np.abs(v)<4.9);c=mix(c,.85*t,(204,204,196));h=h-.1*t
- if k0=='eye_head':
-  im,d,P,f=sheet_im(34,70,30);d.text(P(0,-29.5),'BLUE2',font=f(3.2),fill=255,anchor='mm');a=np.radians(-14);u=(x-312)/np.cos(a);t=lay(p,im,34,70,u,z-309)*(p.N[...,1]<-.8);c=mix(c,.8*t,(176,176,168));g=ga(np.abs(-p.y-76)-8.4,.01)*0;h=h+g
+ if k0=='switch_key':
+  im=Image.new('L',(480,480),0);ImageDraw.Draw(im).ellipse((130,130,350,350),outline=255,width=44);u,v=x-150.4,z-ZB_-49.8;t=stamp(p,im,10.,10.,np.clip(u+5,0,10),np.clip(v+5,0,10))/255*(np.abs(u)<4.9)*(np.abs(v)<4.9);c=mix(c,.85*t,(204,204,196));h=h-.1*t
  if w and hd:
-  q=soil(p);f2=cl(p,2.,22);k=arcs(p,x,z-300,15,70,90,40,(3,26),(.08,.4),.6);c=mix(c,.55*k,(132,131,126));h=h-.05*k;k=ga(z-324,16)*(k0=='eye_head')*sat(.5+.4*f2);r=r+.16*k;c=mix(c,.16*k,(120,112,96)) # skin grease at the brow
+  q=soil(p);f2=cl(p,2.,22);k=arcs(p,x,z-300,15,70,90,40,(3,26),(.08,.4),.6);c=mix(c,.55*k,(132,131,126));h=h-.05*k;k=ga(z-340,16)*(k0=='eye_head')*sat(.5+.4*f2);r=r+.16*k;c=mix(c,.16*k,(120,112,96)) # skin grease at the brow
   k=sat(p.crest*(.9+.5*q.cloud));r=r-.08*k
  return c,sat(r),m,h,s
+def eyelabel(p,w):
+ a=np.radians(-9);u=(p.x-HX[1])/np.cos(a);v=p.z-(ZD+43+33.2-7.4);im,d,P,f=sheet_im(32,11.2,40);d.text(P(-3,3.4),'BLUE2',font=font('ariblk.ttf',int(3.*40)),fill=255,anchor='mm');d.text(P(0,-.3),'STILWATER U.S.A.',font=f(1.7),fill=255,anchor='mm');d.text(P(0,-2.5),'U.S. PAT. PENDING',font=f(1.4),fill=255,anchor='mm');d.text(P(2,-4.3),'REF 11720',font=f(1.4),fill=255,anchor='mm')
+ c,r,m,h,s=plastic(p,w,(22,23,25),.3,relief=2.);t=stamp(p,im,p.t['w'],p.t['h'])/255 if p.key.endswith('_top') else np.zeros(p.shape,'f');t=t*(1-.7*step(cl(p,1.5,22),.9,1.5)) if w else t;return mix(c,.85*t,(196,198,196)),r,m,h,s
 def rubber(p,w):return rubberlike(p,w,(46,46,47))
 def grip(p,w):
- c,r,m,h,s=black_(p,w,(35,35,36),.44,6.);x0=np.where(p.x<276,HX[0],HX[1]);a=np.arctan2(p.y+76,p.x-x0);R=np.hypot(p.y+76,p.x-x0);on=(p.z>97)*(p.z<191)*step(R,9.5,10.2);g=np.sin(a*30);h=h+.16*g*on;c=c*(1+.14*g*on)[...,None];e=(ga(p.z-95.5,.6)+ga(p.z-192.5,.6));h=h-.2*e
- if w:q=soil(p);k=on*sat(.5-.6*g)*sat(.4+.5*q.film);c=mix(c,.5*k,(110,103,88));k=on*sat(.4+.6*g)*ga(p.z-150,40)*sat(.6+.4*q.cloud);r=r-.16*k;c=mix(c,.12*k,(88,86,82));k=arcs(p,p.x-x0,p.z-140,21,24,14,60,(3,24),(.12,.5),.4);c=mix(c,.5*k,(126,124,118))
+ c,r,m,h,s=black_(p,w,(35,35,36),.42,6.);x0=np.where(p.x<273,HX[0],HX[1]);a=np.arctan2(p.y+HC,p.x-x0);R=np.hypot(p.y+HC,p.x-x0);on=(p.z>ZG+5)*(p.z<ZN-3.4)*step(R,7.4,8.);g=np.clip(1.6*np.sin(a*12)+.7,-1,1);h=h+.15*g*on;c=c*(1+.12*g*on)[...,None];e=ga(p.z-ZN+3,.5);h=h-.2*e # broad flutes run along it
+ if w:q=soil(p);k=on*sat(.5-.6*g)*sat(.4+.5*q.film);c=mix(c,.5*k,(110,103,88));k=on*sat(.4+.6*g)*ga(p.z-165,30)*sat(.6+.4*q.cloud);r=r-.16*k;c=mix(c,.12*k,(88,86,82));k=arcs(p,p.x-x0,p.z-160,21,24,14,50,(3,24),(.12,.5),.4);c=mix(c,.5*k,(126,124,118))
  return c,sat(r),m,h,s
 def knurl(p,w):
  c,r,m,h,s=black_(p,w,(36,36,37),.42,5.);k0=p.key.split('/')[0]
  if k0.startswith('dimmer'):
-  x0=np.where(p.x<276,HX[0],HX[1]);a=np.arctan2(p.y+76,p.x-x0);on=(p.z>245)*(p.z<258)*(np.abs(p.N[...,2])<.4);g=np.sin(a*36);h=h+.26*g*on;c=c*(1+.22*g*on)[...,None]
-  t=ga(((a+pi/2+.5+pi)%(2*pi)-pi)*13.9,.6)*(np.abs(p.z-251.5)<4.5)*on;c=mix(c,.85*t,(198,198,190))
+  x0=np.where(p.x<273,HX[0],HX[1]);a=np.arctan2(p.y+HC,p.x-x0);on=(p.z>ZD+1)*(p.z<ZD+16)*(np.abs(p.N[...,2])<.4);g=np.sin(a*36);h=h+.26*g*on;c=c*(1+.22*g*on)[...,None]
+  t=ga(((a+pi/2+.5+pi)%(2*pi)-pi)*12.1,.6)*(np.abs(p.z-ZD-8.5)<4.5)*on;c=mix(c,.85*t,(198,198,190))
   if w:q=soil(p);k=on*sat(-.2-.8*g)*sat(.5+.5*q.film);c=mix(c,.6*k,(116,107,88))
- elif k0=='side_wheel':g=np.sin(2*pi*p.gu/1.7)*(np.abs(p.N[...,0])<.5);h=h+.24*g;c=c*(1+.2*g)[...,None]
- else:
-  a=np.radians(-14);u,v=(p.x-312)/np.cos(a),p.z-294;R=np.hypot(u,v);an=np.arctan2(v,u);k=0*R
-  for i in range(5):t=pi/2+i*2*pi/5;k=np.maximum(k,step(np.hypot(u-5.1*np.cos(t),v-5.1*np.sin(t)),1.15 if i else 1.5,.9))
-  k=k*(p.N[...,1]<-.7);c=mix(c,.8*k,(188,188,180));g=np.sin(an*30)*(R>7.9);h=h+.2*g
+ else: # focus wheel, its lobed edge looks out on both sides of the head
+  a=np.radians(-9);u,v=(p.x-HX[1])/np.cos(a),p.z-(ZD+43+33.2-10.2);g=np.sin(np.arctan2(v,u)*22)*(np.hypot(u,v)>21);h=h+.5*g;c=c*(1+.25*g)[...,None]
  return c,sat(r),m,h,s
 def chrome(p,w):
- c,r,m,h,s=metal(p,w,(174,175,175),'Metal049B',5.,1.6,.20,.03,.25,0.,.5);k0=p.key.split('/')[0]
+ c,r,m,h,s=metal(p,w,(190,191,191),'Metal049B',5.,1.2,.16,.03,.10,0.,.3);k0=p.key.split('/')[0]
  if w:
-  q=soil(p);f2=cl(p,2.,22);k=sat(.12+.4*q.film);c=mix(c,.4*k,(118,108,90));r=r+.16*k;m=m*(1-.25*k);k=sat(p.crease)*.8;c=mix(c,.7*k,(58,51,40));m=m*(1-.6*k)
-  if k0.startswith('shank'):k=(ga(p.z-ZB_-47,2.4)+ga(p.z-ZB_-67,2.))*sat(.5+.5*f2);c=mix(c,.5*k,(104,99,90));r=r+.18*k;k=.5+.5*np.sin(p.z*5.2+1.5*f2);r=r+.05*k;k=step(spots(p,9,1.1,.12),0,.4);c=mix(c,.8*k,(104,68,42));m=m*(1-.8*k)
+  q=soil(p);f2=cl(p,2.,22);k=sat(.05+.3*q.film);c=mix(c,.22*k,(118,108,90));r=r+.12*k;m=m*(1-.08*k);k=sat(p.crease)*.7;c=mix(c,.6*k,(58,51,40));m=m*(1-.5*k)
+  if k0.startswith('shank'):k=(ga(p.z-ZN-38,2.4)+ga(p.z-ZN-2,2.))*sat(.5+.5*f2);c=mix(c,.5*k,(104,99,90));r=r+.18*k;k=.5+.5*np.sin(p.z*5.2+1.5*f2);r=r+.05*k;k=step(spots(p,9,.7,.012),0,.4);c=mix(c,.7*k,(104,68,42));m=m*(1-.7*k)
   if k0.startswith('valve_wheel'):g=np.sin(2*pi*p.gu/1.5)*(np.abs(p.N[...,1])<.5);h=h+.2*g
  return c,sat(r),sat(m),h,s
 def cone(p,w):
@@ -137,16 +135,14 @@ def cone(p,w):
  return c,sat(r),m,h,s
 def lens(p,w):
  c=full(p,(20,22,26));r=np.full(p.shape,.09,'f');h=.5+.004*n(p.S('Fingerprints002',k=16,i=7))
- v=p.z-301;c=mix(c,.35*step(v,-10,14),(70,78,88))
+ v=p.z-316.5;c=mix(c,.35*step(v,-10,14),(70,78,88))
  if w:k=sat(p.S('Fingerprints002',k=14,i=7))*.9;r=r+.3*k;c=mix(c,.16*k,(130,128,120));k=sat(p.crease)*.9;c=mix(c,.6*k,(104,96,80));r=r+.4*k
  return c,sat(r),np.zeros(p.shape,'f'),h,np.zeros((*p.shape,2),'f')
-def window(p,w):
- im=Image.new('RGB',(640,420),(26,44,30));d=ImageDraw.Draw(im);d.text((320,214),'0',font=A_(330),fill=(136,214,140),anchor='mm');a=np.radians(-14);u=(p.x-312)/np.cos(a);c=stamp(p,im,6.4,4.2,np.clip(u+3.2,0,6.4),np.clip(p.z-305.4+2.1,0,4.2));return c,np.full(p.shape,.16,'f'),np.zeros(p.shape,'f'),np.full(p.shape,.5,'f'),np.zeros((*p.shape,2),'f')
 def cord(p,w):
  c,r,m,h,s=rubberlike(p,w,(43,43,44));q=soil(p);k0=p.key.split('/')[0]
  if w:
   f2=cl(p,2.,22);k=sat(.25+.5*q.film+.25*f2);c=mix(c,.26*k,(112,108,99));k=sat(p.crease)*sat(.6+.4*q.film);c=mix(c,.5*k,(116,108,91))
-  if k0.startswith('relief11') or k0.startswith('relief01'):k=ga(p.z-52-1.1*f2,.8)*(f2>-.2);c=mix(c,.85*k,(172,166,150));h=h-.4*k # cracked cover, pale core
+  if k0.startswith('relief11') or k0.startswith('relief01'):k=ga(p.z-ZG+38-1.1*f2,.8)*(f2>-.2);c=mix(c,.85*k,(172,166,150));h=h-.4*k # cracked cover, pale core
   if k0.startswith(('gauge_hose','cuff_hose','bulb_hose')):k=arcs(p,p.x+p.y,p.z-150,25,40,260,150,(3,20),(.2,.9),1.);c=mix(c,.45*k,(118,115,107))
  return c,sat(r),m,h,s
 def coil(p,w):
@@ -178,7 +174,7 @@ def cloth(p,w):
  h=np.clip(.5+.11*hm,0,1);s=s*1.
  if w:
   q=soil(p);f2=cl(p,2.,22);k=sat(.6*hm+.1)*sat(.5+.4*f1);c=mix(c,.34*k,(108,114,124));k=sat(p.crest*1.3)*sat(.6+.4*q.cloud);c=mix(c,.42*k,(122,126,132));k=sat(-.7*hm)*sat(.5+.5*q.film);c=mix(c,.3*k,(84,80,72))
-  k=step(spots(p,31,1.5,.3),0,.5)*sat(.5+.6*f2);c=mix(c,.35*k,(142,140,134)) # lint
+  k=step(spots(p,31,.5,.05),0,.5)*sat(.5+.6*f2);c=mix(c,.26*k,(126,126,124)) # lint
   if tail:R=np.hypot(x+118,(z-146)*1.1)+2.2*f2;k=(.8*ga(R-21,1.4)+.22*step(R,21,18))*(y<-100);c=mix(c,.55*k,(134,126,108));k=sat(1-e/3)*step(f2,.1,.7);c=mix(c,.55*k,(128,130,132))
   c=mix(c,.10+.10*sat(f1),(116,110,98))
  return c,sat(r),m,h.astype('f'),s
@@ -187,6 +183,5 @@ def hem(p,w):
  if w:k=sat(.45+.5*cl(p,3.,22));c=mix(c,.45*k,(112,114,116))
  return c,r,np.zeros(p.shape,'f'),np.full(p.shape,.5,'f')+.02*a,p.slope('Fabric030',5,9.,1)
 def green(p,w):
- sl=np.hypot(14.5,52);v=((-p.y-92.5)*-14.5+(p.z-ZB_-60)*52)/sl-15;X=p.x-171.85;bar=step(np.abs(X),.75,.55)*step(np.abs(v),2.9,2.6);e=full(p,(46,196,92))*(1.05-.35*np.minimum(np.hypot(X/7,v/6),1))[...,None];e=mix(e,.8*bar,(214,250,220));return lit(p,w,full(p,(30,92,48)),e,.2)
-def warm(p,w):e=full(p,(255,226,170))*.8;return lit(p,0,full(p,(190,170,130)),e,.3)
+ v=p.z-ZB_-49.8;X=p.x-160.2;g=np.sin(X*3.6)*np.sin(v*3.6);e=full(p,(40,178,84))*(1.05-.35*np.minimum(np.hypot(X/3,v/5),1)+.12*g)[...,None];return lit(p,w,full(p,(30,92,48)),e,.2)
 if __name__=='__main__':run(globals())
