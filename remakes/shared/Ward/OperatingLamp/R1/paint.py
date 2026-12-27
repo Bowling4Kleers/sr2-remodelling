@@ -132,9 +132,7 @@ def black(p,w):
  c,r,m,h,s=plastic(p,w,(42,42,42),.56,relief=11.);k0=p.key.split('/')[0]
  if w and k0.startswith('drum'):
   q=soil(p);k=marks(p,31,16,8,60,.4,1.8,.9);c=mix(c,.55*k,(120,117,110));h=h-.04*k;k=step(spots(p,9,3.,.02)+.6*p.crest-.25,0,.3);c=mix(c,.6*k,(104,101,95));h=h-.08*k;k=sat(p.N[...,2])*sat(.4+.5*q.film+.3*q.lint);c=mix(c,.55*k,(132,124,110));r=r+.2*k
-  x=np.abs(np.abs(p.x-1612)-(638.8 if k0=='drum0' else 658.2));k=ga(x,1.8)*sat(.5+q.film);c=mix(c,.5*k,(96,86,70))
- if k0=='dial':
-  k=ga(np.hypot(0*p.u,0*p.u)+0,1)*0;u,v,t=dial(p);k=ga(v,.75)*(u>0)*(t>12.4);c=mix(c,.9*k*(.6 if w else 1),(222,220,210))
+  x=np.abs(np.abs(p.x-1612)-(638.8 if k0=='drum0' else 652.4));k=ga(x,1.8)*(k0!='knob')*sat(.5+q.film);c=mix(c,.5*k,(96,86,70))
  return c,sat(r),m,h,s
 def foot(p,w):
  c,r,m,h,s=plastic(p,w,(44,44,44),.6,relief=11.)
@@ -158,7 +156,7 @@ def cream_new(p,w):return cream(p,w,(226,224,214),.4)
 def grip(p,w):
  c,r,m,h,s=cream(p,0)
  if w:
-  q=soil(p);t=-hd(p)[2];hold=step(t,66,84)*step(t,172,158);k=hold*sat(.35+.6*q.hand+.35*q.film);c=mix(c,.40*k,(140,116,82));r=r-.12*hold*sat(.6+.4*q.cloud);k=sat(ga(t-63,3)+ga(t-46,4))*sat(.5+q.film);c=mix(c,.6*k,(92,76,54));k=marks(p,23,14,5,30,.2,.6,1.);c=mix(c,.5*k,(120,104,80));h=h-.05*k
+  q=soil(p);t=-hd(p)[2];hold=step(t,80,96)*step(t,150,140);k=hold*sat(.35+.6*q.hand+.35*q.film);c=mix(c,.40*k,(140,116,82));r=r-.12*hold*sat(.6+.4*q.cloud);k=sat(ga(t-50,2.4)+ga(t-58,4))*sat(.5+q.film);c=mix(c,.6*k,(92,76,54));k=marks(p,23,14,5,30,.2,.6,1.);c=mix(c,.5*k,(120,104,80));h=h-.05*k
  return c,sat(r),m,h,s
 def white(p,w):
  c,r,m,h,s=plastic(p,0,(214,211,200),.5,'Plastic013B',1.,5.)
@@ -170,8 +168,9 @@ def polar(p):u=p.u-p.u.max()/2 if 0 else p.u-p.t['w']/2;v=p.v-p.t['h']/2;return 
 def mirror(p,w):
  "Facet bowl: bright at the bulb, dark three-leg shadow, brown heat ring."
  c,r,m,h,s=metal(p,w,(205,205,204),'Metal049B',5.,1.,.14,.02,.1,0.,.2)
- if p.t['w']/max(1,p.t['h'])>1.6 or p.t['h']/max(1,p.t['w'])>1.6:a=p.u/p.t['w']*2*np.pi if p.t['w']>p.t['h'] else p.v/p.t['h']*2*np.pi;d=(p.v/p.t['h'] if p.t['w']>p.t['h'] else p.u/p.t['w']);f=sat(1-d if 1 else d)
- else:R,a=polar(p);f=sat(R/(p.t['w']/2))
+ # f: 1 at the rim, 0 at the bulb, measured along the wall over all three pieces (wall 48.5 mm, bottom 20.4 mm from radius 34.2 to 17.2)
+ if p.t['w']/max(1,p.t['h'])>1.6:a=p.u/p.t['w']*2*np.pi;f=sat(1-p.v/68.9)
+ else:R,a=polar(p);f=np.ones(p.shape,'f') if p.t['w']>90 else sat((R-17.2)/17.*20.4/68.9)
  fac=.5+.5*np.sign(np.sin(a*12))*np.sign(np.sin(f*22));shade=1-.3*np.max(np.stack([np.exp(-(np.angle(np.exp(1j*(a-t)))/.10)**2) for t in(1.4,3.5,5.6)]),0);e=(.42+.58*np.exp(-(f/.55)**2)+.05*fac)*shade
  h=h+.05*fac;c=mix(c,.45*np.exp(-(f/.28)**2)*w,(150,104,60));e=np.stack([255*e,240*e,218*e],-1)*POW(p);return c,sat(r+.08*(1-POW(p))),m,h,s,None,e
 def bulb(p,w):c=full(p,(236,232,220));z=np.zeros(p.shape,'f');return c,z+.12,z,z+.5+.001*n(p.S('Plastic010','Roughness',6,3)),p.slope('Plastic010',6,1.,4),None,np.stack([z+255,z+244,z+222],-1)*POW(p)
@@ -181,7 +180,7 @@ def lit(p,w):
  return c,z+.3,z,z+.5+.001*n(p.S('Plastic010','Roughness',6,3)),p.slope('Plastic010',6,1.,4),None,np.stack([244*e,236*e,246*e],-1)*POW(p)
 def lens(p,w):
  "Pressed glass: rings 3 mm apart cut into small prisms, clear middle, dust that lies inside at the lower edge."
- R,a=polar(p);c=full(p,(222,222,236));ring=.5+.5*np.cos(R*2*np.pi/3.);pr=.5+.5*np.cos(a*np.round(np.maximum(R,6)*2*np.pi/3.4/6)*6);out=step(R,7,9);t=(.55*ring+.45*pr)*out;h=.5+.20*(t-.5)*out;z=np.zeros(p.shape,'f');o=.24+.16*t;r=z+.08+.05*t;f=np.exp(-(R/24)**2);e=(.50+.45*f+.12*t)*POW(p);rim=step(R,54.5,56);o=o+.45*rim;e=e*(1-.6*rim)
+ R,a=polar(p);c=full(p,(222,222,236));ring=.5+.5*np.cos(R*2*np.pi/4.2);pr=.5+.5*np.cos(a*np.round(np.maximum(R,6)*2*np.pi/4./6)*6);out=step(R,7,9);t=(.55*ring+.45*pr)*out;h=.5+.20*(t-.5)*out;z=np.zeros(p.shape,'f');o=.24+.16*t;r=z+.08+.05*t;f=np.exp(-(R/24)**2);e=(.34+.36*f+.40*t)*POW(p);rim=step(R,54.5,56);o=o+.45*rim;e=e*(1-.6*rim)
  if w:
   q=soil(p);v=p.v-p.t['h']/2;d=step(R,34,56)*sat(.35+.6*q.film)+.25*sat(q.speck*q.film);o=o+.34*d;c=mix(c,.6*d,(176,160,130));r=r+.35*d;e=e*(1-.38*d);k=sat(q.hand*1.2)*(.8 if 'C' in p.key.split('/')[0] else .4);o=o+.14*k;r=r+.22*k
   k=ga((R-55)*.5,1.6)*step(np.abs(a-.9),.05,.03)*(POW(p)<1);o=o+.3*k
@@ -199,19 +198,41 @@ def plate(p,w):
 def sticker(p,w):
  k=40;W,H=int(p.t['w']*k),int(p.t['h']*k);im=Image.new('RGB',(W,H),(236,190,28));d=ImageDraw.Draw(im);X=lambda x,y:((x+13)*k,(12-y)*k);d.line([X(*q) for q in((-11,-9.8),(11,-9.8),(0,9.6),(-11,-9.8),(11,-9.8))],fill=(18,18,18),width=int(1.5*k),joint='curve')
  d.polygon([X(*q) for q in((.9,4.6),(-2.6,-2.3),(-.3,-1.7),(-1.3,-5.2),(-2.3,-4.9),(-.6,-8.),(1.2,-5.2),(.2,-5.4),(2.6,.5),(.2,-.1),(2.4,4.6))],fill=(18,18,18));return small_label(p,im,w,(236,190,28),.24)
-def dial(p):
- a=np.radians(-14);s=np.radians(47);HFx=np.array([1,0,0.]);HFy=np.array([0,-CT,-ST]);HFz=np.array([0,ST,-CT]);u=HFx*np.cos(a)+HFy*np.sin(a);t=-HFx*np.sin(a)+HFy*np.cos(a);nn=HFz*np.sin(s)+u*np.cos(s);nn/=np.linalg.norm(nn);o=np.array([1612,-387,2014.5])+u*617.5+HFz*106.5;y=np.cross(nn,t);y/=np.linalg.norm(y);d=np.dstack([p.x-o[0],p.y-o[1],p.z-o[2]]);return d@t+14,d@y,d@nn
 def scale(p,w):
- if not p.key.endswith('_top'):return black(p,w)
- k=50;W,H=int(p.t['w']*k),int(p.t['h']*k);im=Image.new('RGB',(W,H),(52,52,54));d=ImageDraw.Draw(im);wh=(214,214,206);cx,cy=(p.t['w']/2-14)*k,H/2
- for i in range(11):a=np.radians(135+27*i);r0,r1=11.6*k,(12.4+.13*i)*k;d.line((cx+r0*np.cos(a),cy+r0*np.sin(a),cx+r1*np.cos(a),cy+r1*np.sin(a)),fill=wh,width=int((.25+.08*i)*k))
- for x,r in((-12.6,.8),(12.4,1.3)):
-  X,Y=cx+x*k,cy+11.2*k;d.ellipse((X-r*k*.6,Y-r*k*.6,X+r*k*.6,Y+r*k*.6),fill=wh)
-  for j in range(8):a=j*np.pi/4;d.line((X+r*k*.85*np.cos(a),Y+r*k*.85*np.sin(a),X+r*k*1.3*np.cos(a),Y+r*k*1.3*np.sin(a)),fill=wh,width=int(.22*k))
- for i in(0,1):d.text(((p.t['w']/2+8+i*15)*k,H/2+9.8*k),('F1','F2')[i],font=FT('arialbd.ttf',2.2*1.39*k),fill=wh,anchor='mm');d.text(((p.t['w']/2+8+i*15)*k,H/2+12.4*k),'T 10 A',font=FT('arialbd.ttf',1.3*1.39*k),fill=wh,anchor='mm')
- return small_label(p,im,w,(52,52,54),.38)
+ "Blue printed film of the light switch: two white arcs round the knob, small and big sun."
+ bl=(62,104,152)
+ if not p.key.endswith('_top'):return plastic(p,w,bl,.5,relief=6.)
+ k=50;W,H=int(p.t['w']*k),int(p.t['h']*k);im=Image.new('RGB',(W,H),bl);d=ImageDraw.Draw(im);wh=(222,226,226);cx,cy=W/2,H/2
+ for a0,a1 in((150,235),(305,390)):R=12.4*k;d.arc((cx-R,cy-R,cx+R,cy+R),a0,a1,fill=wh,width=int(1.3*k))
+ for x,r in((-22,1.),(22,1.7)):
+  X,Y=cx+x*k,cy+10*k;d.ellipse((X-r*k*.6,Y-r*k*.6,X+r*k*.6,Y+r*k*.6),fill=wh)
+  for j in range(8):a=j*np.pi/4;d.line((X+r*k*.9*np.cos(a),Y+r*k*.9*np.sin(a),X+r*k*1.45*np.cos(a),Y+r*k*1.45*np.sin(a)),fill=wh,width=int(.32*k))
+ d.text((cx,H-3.*k),'LIGHT',font=FT('arialbd.ttf',2.6*1.39*k),fill=wh,anchor='mm')
+ return small_label(p,im,w,bl,.38)
+def knobw(p,w):
+ c,r,m,h,s=plastic(p,w,(212,211,204),.46,'Plastic013B',1.,5.);u,v=p.u-p.t['w']/2,p.v-p.t['h']/2
+ if p.t['w']<20 and abs(p.t['w']-p.t['h'])<3:c=mix(c,.85*ga(v,.7)*step(u,1,1.6),(60,62,66))
+ return c,sat(r),m,h,s
+def mesh(p,w):
+ "Black plug pierced with rows of small holes, dust in them."
+ c,r,m,h,s=black(p,w);u,v=p.u-p.t['w']/2,p.v-p.t['h']/2
+ if abs(p.t['w']-p.t['h'])<3:
+  k=1-step(np.hypot((u+1.3*(np.round(v/2.25)%2))%2.6-1.3,v-2.25*np.round(v/2.25)),.62,.82);k=k*step(-np.hypot(u,v),-12.8,-12.4);c=mix(c,.85*k,(10,10,10));h=h-.2*k
+  if w:q=soil(p);k=k*sat(q.lint*.9+.4*q.film-.2);c=mix(c,.6*k,(116,108,94))
+ return c,r,m,h,s
+def cap(p,w):return plastic(p,w,(126,132,136),.5,relief=9.)
+def brass(p,w):
+ "Yellow passivated steel."
+ c,r,m,h,s=metal(p,w,(176,160,96),'Metal041A',5.,2.4,.38,.06,.4,.6,.8);return c,r,m,h,s
 def cable(p,w):
  c,r,m,h,s=plastic(p,0,(166,158,146),.55,'Plastic013B',1.,6.)
  if w:q=soil(p);k=sat(.45*q.film+.35*q.hand+1.2*sat(.85-p.ao));c=mix(c,.5*k,(92,80,62));k=sat(p.N[...,2])*sat(.4+.5*q.film);c=mix(c,.35*k,(134,126,110));r=r+.12*k;k=sat(q.scr*(.4+.5*q.cloud));c=mix(c,.4*k,(120,112,98))
  return c,sat(r),m,h,s
+def behind_glass(fn):
+ "The bake takes the clear lamp glass for a lid and turns everything behind it black. These parts get the shade of an open bowl instead."
+ def own(p,w):
+  if p.key.startswith(('bowl','legs','cap','hold','bulb')):p.ao=np.maximum(p.ao,.66)
+  return fn(p,w)
+ return own
+mirror,bulb,white=behind_glass(mirror),behind_glass(bulb),behind_glass(white)
 run(globals())
