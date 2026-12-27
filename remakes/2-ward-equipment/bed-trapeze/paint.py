@@ -12,7 +12,7 @@ def chips(p,q,c,r,m,h,bias,mm=3.4,rusty=.5):
  ch=step(bias+.32*spots(p,11,mm,.5)-.95,0,.09);deep=step(spots(p,12,mm*.7,.6),-.2,.5)*ch;ru=step(spots(p,14,mm,.4)+rusty-.5,0,.5)*deep
  t=full(p,(150,150,146));t=mix(t,deep,(112,108,102));t=mix(t,ru,(106,62,36));c=c*(1-ch[...,None])+t*ch[...,None];r=r*(1-ch)+.6*ch;m=m+.6*ch*deep*(1-ru);h=h-.10*ch
  halo=sat(cv.GaussianBlur(ru,(0,0),2.4*p.s)*1.8-ch);return mix(c,.5*halo,(132,88,54)),r+.1*halo,m,h
-PX,PY=1426.5,466.;SX,SY=-.8348,-.5506
+PX,PY=1426.5,466.;SX,SY=-.70711,-.70711
 def along_boom(p):return (p.x-PX)*SX+(p.y-PY)*SY
 def cream(p,w):
  "Baked cream-grey enamel over steel."
@@ -55,22 +55,22 @@ def weld(p,w):
  return c,r,m,h,s
 def wire(p,w):
  "Bright zinc chain wire, dark and polished where the links rub, white bloom inside the bends."
- c,r,m,h,s=metal(p,w,(168,168,163),'Metal041A',6.,2.,.33,.05,.5,.9,.7)
+ c,r,m,h,s=metal(p,w,(208,208,205),'Metal041A',6.,2.,.33,.05,.3,.12,.7)
  if w:
-  q=soil(p);k=sat(1.35*sat(.86-p.ao)+.5*p.crease+.2*q.film);c=mix(c,.62*k,(66,58,46));r=r+.16*k;b=step(spots(p,5,2.,.2),0,.5)*(1-k);c=mix(c,.45*b,(198,197,190));m=m*(1-.5*b);r=r+.2*b;ru=step(spots(p,9,2.6,.12),0,.5);c=mix(c,.55*ru,(122,82,50));m=m*(1-.5*ru);r=r+.15*ru
+  q=soil(p);k=sat(.7*sat(.7-p.ao)+.35*p.crease+.15*q.film);c=mix(c,.5*k,(74,68,58));r=r+.16*k;b=step(spots(p,5,2.,.2),0,.5)*(1-k);c=mix(c,.25*b,(204,203,197));m=m*(1-.12*b);r=r+.13*b;ru=step(spots(p,9,2.6,.12),0,.5);c=mix(c,.4*ru,(122,86,56));m=m*(1-.35*ru);r=r+.15*ru
  return c,r,m,h,s
 def zinc(p,w):
- c,r,m,h,s=metal(p,w,(160,160,155),'Metal041A',5.,2.4,.42,.06,.5,1.4,.8)
- if w:k=step(spots(p,5,2.4,.18),0,.5);c=mix(c,.4*k,(198,197,190));r=r+.2*k;m=m*(1-.5*k)
+ c,r,m,h,s=metal(p,w,(192,192,188),'Metal041A',5.,2.4,.30,.06,.35,.3,.6)
+ if w:k=step(spots(p,5,2.4,.18),0,.5);c=mix(c,.25*k,(204,203,197));r=r+.13*k;m=m*(1-.12*k)
  return c,r,m,h,s
 def rubber(p,w):
- a=n(p.S('Rubber004','Roughness',4,3));c=full(p,(106,105,101))*(1+.04*a)[...,None];r=.72+.04*a;m=np.zeros(p.shape,'f');h=np.full(p.shape,.5,'f')+.012*a;s=p.slope('Rubber004',5,8,4)
+ a=n(p.S('Rubber004','Roughness',4,3));c=full(p,(106,105,101))*(1+.04*a)[...,None];r=.52+.05*a;m=np.zeros(p.shape,'f');h=np.full(p.shape,.5,'f')+.006*a;s=.5*p.slope('Rubber004',5,8,4)
  if not w:return c,r,m,h,s
- q=soil(p);k=sat(.35*q.film+.7*p.crease+1.1*sat(.9-p.ao)+q.scr*.8);c=mix(c,.5*k,(66,60,51));e=sat(p.crest*(.5+.6*q.cloud));c=mix(c,.5*e,(150,147,139));cr=step(n(p.S('Scratches005',k=3,i=6)),1.1,2.2)*sat(.3+p.crest);c=mix(c,.6*cr,(48,45,40));h=h-.1*cr
- if p.key.startswith('cap'):S=along_boom(p);an=np.arctan2(p.z-2028,(p.x-PX)*-SY+(p.y-PY)*SX);d=np.angle(np.exp(1j*(an-1.1)))*18-.12*(S-912);k=ga(d,.4)*step(S,914,911)*step(S,886,889);c=mix(c,.9*k,(34,32,29));h=h-.35*k;pl=step(S,918.5,920)*sat(.3+.7*q.film);c=mix(c,.55*pl,(176,172,162)) # split in the rim; plaster on the end
+ q=soil(p);k=sat(.35*q.film+.7*p.crease+1.1*sat(.9-p.ao)+q.scr*.8);c=mix(c,.5*k,(66,60,51));e=sat(p.crest*(.5+.6*q.cloud));c=mix(c,.5*e,(150,147,139));cr=step(n(p.S('Scratches005',k=3,i=6)),1.1,2.2)*sat(.3+p.crest);c=mix(c,.3*cr,(60,57,52));h=h-.04*cr
+ if p.key.startswith('cap'):S=along_boom(p);an=np.arctan2(p.z-2028,(p.x-PX)*-SY+(p.y-PY)*SX);d=np.angle(np.exp(1j*(an-1.1)))*18-.12*(S-912);k=ga(d,.4)*step(S,905,902)*step(S,886,889);c=mix(c,.9*k,(34,32,29));h=h-.35*k;pl=step(S,936,940)*sat(.3+.7*q.film);c=mix(c,.55*pl,(176,172,162)) # split in the rim; plaster on the end
  return dirt(p,q,c,r,m,h,s)
 def alu(p,w):
- c,r,m,h,s=metal(p,w,(158,158,155),'Metal027',6.,3.,.47,.05,.5,.0,.4)
+ c,r,m,h,s=metal(p,w,(198,198,195),'Metal027',6.,3.,.31,.05,.5,.0,.4)
  if w:q=soil(p);k=sat(p.crest*(.5+.6*q.cloud));c=mix(c,.5*k,(196,195,190));r=r-.12*k
  return c,r,m,h,s
 def paperlabel(p,w,im,W,H,wear):
@@ -87,5 +87,5 @@ def load(p,w):
 def maker(p,w):
  K=30;im=Image.new('RGB',(20*K,60*K),(40,50,62));a=Image.open(BR/'wordmark.png').getchannel('A');a=a.crop(a.getbbox());ww=int(46*K);hh=int(a.height*ww/a.width);a=a.resize((ww,hh),Image.LANCZOS).rotate(90,expand=True);im.paste(Image.new('RGB',a.size,(204,203,196)),((im.width-a.width)//2,(im.height-a.height)//2),a);ImageDraw.Draw(im).rectangle((.8*K,.8*K,19.2*K,59.2*K),outline=(204,203,196),width=int(.4*K))
  return paperlabel(p,w,im,20,60,lambda u,v:np.hypot((u-19)*1.2,(v-4)*.8)-7)
-GZ=1532.;HOOKS=846.
+GZ=1536.;HOOKS=700.
 run(globals())
