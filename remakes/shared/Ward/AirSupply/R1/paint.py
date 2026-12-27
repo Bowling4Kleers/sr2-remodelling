@@ -27,7 +27,7 @@ def slits(a,b,c,st,n,rows,hw,hh):
 def cover(p,w):
  c,r,m,h,s=cover_(p,w);y,z=p.y,p.z-FT;k=slits(y,z,17.6,49.8/7,8,(38,56),1.02,6.9)*(np.abs(p.x)>59.9)+slits(y,p.x,17.6,49.8/7,8,(-12.75,9.75),1.02,9.1)*(z>93.9);return mix(c,k,(20,20,19)),r+.2*k,m,h*(1-k)+.2*k,s
 def cover_(p,w):
- c,r,m,h,s=base(p,w,(114,154,138));r=r-.07;x,y,z=p.x,p.y,p.z-FT;N=p.N
+ c,r,m,h,s=base(p,w,(114,141,131));r=r-.07;x,y,z=p.x,p.y,p.z-FT;N=p.N
  seam=ga(y-(91.5-7.6),.28)*(np.abs(N[...,1])<.5);h=h-.12*seam;c=mix(c,.55*seam,(70,72,66)) # folded rear flange shows as a line round the box
  if not w:return c,sat(r),m,h,s
  q=soil(p);f=cl(p,3.,81);f2=cl(p,8.,22);c=c*(1-sat(.4+.4*f)[...,None]*np.array([.0,.02,.07],'f'))
@@ -60,9 +60,9 @@ def front(p,w):
  if not w:return c,sat(r),m,h,s
  q=soil(p);f=cl(p,3.,81);c=c*(1-sat(.4+.4*f)[...,None]*np.array([.0,.02,.07],'f'));c,r,m,h=chipped(p,q,c,r,m,h,.3*ga(np.hypot(np.abs(x)-51,np.abs(z)-38)-4,1.6)*sat(.4+.5*f2),-.3,1.1,(128,130,122),.25)
  k=ga(dk-19,5)*sat(.45+.5*q.film);c=mix(c,.36*k,(98,88,70));r=r-.04*k;e=np.minimum(58.6-np.abs(x),45.6-np.abs(z));k=np.exp(-np.maximum(e,0)/1.5)*sat(.55+.5*q.film);c=mix(c,.72*k,(66,60,48));r=r+.15*k;k=step(z,-32,-45)*sat(.3+.5*q.film);c=mix(c,.3*k,(98,90,74))
- k=arcs(p,x,z,15,22,55,42,(4,26),(.1,.35),.9)*on;c=mix(c,.5*k,(186,190,180));h=h-.03*k;d=np.abs(np.hypot(x+28.2,z-15.2)-21.4);k=np.exp(-d/1.3)*sat(.5+.5*q.film);c=mix(c,.55*k,(70,64,52));return c,sat(r),sat(m),h,s
+ k=arcs(p,x,z,15,22,55,42,(4,26),(.1,.35),.9)*on;c=mix(c,.5*k,(186,190,180));h=h-.03*k;d=np.abs(np.hypot(x+28.2,z-15.2)-23.2);k=np.exp(-d/1.3)*sat(.5+.5*q.film);c=mix(c,.55*k,(70,64,52));return c,sat(r),sat(m),h,s
 def back(p,w):
- c,r,m,h,s=back_(p,w);z=p.z-FT-47;k=slits(-p.x,z,-10.9,5.4,8,(17,31),1.02,4.9)*(p.N[...,1]>.6);return mix(c,k,(10,10,10)),r+.2*k,m,h*(1-k)+.2*k,s
+ c,r,m,h,s=back_(p,w);z=p.z-FT-47;k=slits(-p.x,z,8.-18.9,37.8/7,8,(17,31),1.02,4.9)*(p.N[...,1]>.6);return mix(c,k,(10,10,10)),r+.2*k,m,h*(1-k)+.2*k,s
 def back_(p,w):
  c,r,m,h,s=plastic(p,w,(58,60,58),.48,relief=4.);x,z=-p.x,p.z-FT-47;k=26;im=Image.new('L',(116*k,90*k),0);d=ImageDraw.Draw(im);P=lambda X,Z:((X+58)*k,(45-Z)*k);f=lambda a,b=1:font('arialbd.ttf' if b else 'arial.ttf',int(a*k))
  for i,(t,b) in enumerate((('CAUTION - SHOCK HAZARD.',1),('DO NOT REMOVE COVERS.',0),('SERVICE ONLY BY',0),('QUALIFIED PERSONNEL.',0))):d.text(P(-52,30-i*3.1),t,font=f(2.35,b),fill=255,anchor='lm')
@@ -84,21 +84,26 @@ def dial(p,w):
  for v in range(0,141,20):d.text(P(9.4,A(v)),str(v),font=font('arialbd.ttf',int(2.5*k)),fill=K_,anchor='mm')
  d.text((C,C+6.4*k),'psi',font=font('arialbd.ttf',int(2.6*k)),fill=K_,anchor='mm');d.text((C,C-5.*k),'ULTOR',font=font('arialbd.ttf',int(2.1*k)),fill=(140,40,34),anchor='mm')
  for s_ in(-1,1):x,y=C+s_*4.6*k,C+9.6*k;d.ellipse((x-1.1*k,y-1.1*k,x+1.1*k,y+1.1*k),fill=(128,127,120));d.line((x-.8*k,y-.3*k,x+.8*k,y+.3*k),fill=(60,58,52),width=int(.3*k))
- g=(p.x+28.2,p.z-(47+FT+15.2));c=stamp(p,im,36.,36.,g[0]+18,g[1]+18);r=np.full(p.shape,.42,'f');h=np.full(p.shape,.5,'f');s=p.slope('Paper004',12,1.,3)
+ g=((p.x+28.2)/1.1,(p.z-(47+FT+15.2))/1.1);c=stamp(p,im,36.,36.,g[0]+18,g[1]+18);r=np.full(p.shape,.42,'f');h=np.full(p.shape,.5,'f');s=p.slope('Paper004',12,1.,3)
  if w:q=soil(p);R=np.hypot(*g);c=c*np.array([1.,.985,.94],'f');k=sat((R-13)/5)*sat(.35+.6*q.film);c=mix(c,.30*k,(140,118,78));k=step(g[1],-9,-17)*sat(.4+.5*q.film);c=mix(c,.26*k,(140,124,94));k=step(spots(p,5,.6,.02),0,.4);c=mix(c,.7*k,(104,74,44))
  c=np.minimum(c*(.93/(.45+.55*sat(p.ao*1.25)))[...,None],235) # it lies in a bright metal cup: no second shadow under the glass
  return c,sat(r),np.zeros(p.shape,'f'),h,s
 def glass(p,w):
- c=full(p,(196,200,196));r=np.full(p.shape,.07,'f');al=np.full(p.shape,.05,'f');h=.5+.004*n(p.S('Fingerprints002',k=16,i=7));X,Z=p.x+28.2,p.z-(47+FT+15.2)
+ c=full(p,(196,200,196));r=np.full(p.shape,.07,'f');al=np.full(p.shape,.05,'f');h=.5+.004*n(p.S('Fingerprints002',k=16,i=7));X,Z=(p.x+28.2)/1.1,(p.z-(47+FT+15.2))/1.1
  if w:
   q=soil(p);R=np.hypot(X,Z);k=arcs(p,X,Z,3,30,17,17,(3,16),(.05,.14),1.2);al=al+.35*k;h=h-.05*k;k=sat((R-15)/2.4)*sat(.4+.5*q.film);al=al+.5*k;c=mix(c,k,(128,118,98));k=sat(p.S('Fingerprints002',k=16,i=7))*ga(np.hypot(X-5,Z-4),8);r=r+.3*k;al=al+.10*k;r=r+.10*sat(.4+.5*q.film);al=al+.04*sat(q.film)
  return c,sat(r),np.zeros(p.shape,'f'),h,np.zeros((*p.shape,2),'f'),sat(al)
 def grey(p,w):
- c,r,m,h,s=plastic(p,w,(40,41,42),.40,relief=8.);k0=p.key.split('/')[0];X,Z=p.x-22,p.z-(47+FT-18.2);a=np.radians(14);u=X*np.cos(a)+Z*np.sin(a);v=-X*np.sin(a)+Z*np.cos(a)
- if k0 in('pointer','knob'):ln=step(np.abs(v),.72,.52)*step(u,-1,-1.4)*step(np.hypot(u,v),12.9,12.6)*(p.N[...,1]<-.5);c=mix(c,(.7 if w else .95)*ln,(196,195,184))
+ c,r,m,h,s=plastic(p,w,(40,41,42),.40,relief=8.);k0=p.key.split('/')[0];X,Z=p.x-22,p.z-(47+FT-18.2);a=np.radians(14);kn=k0=='knob';u=X*np.cos(a)+Z*np.sin(a);v=-X*np.sin(a)+Z*np.cos(a)
+ if kn:ln=step(np.abs(v),.62,.45)*(u<0);r=r-.16;h=h-.12*ln;c=mix(c,(.7 if w else .95)*ln,(196,195,184))
  if w:
   q=soil(p);f=cl(p,5.,21);k=sat(p.crest*(.8+.4*f));r=r-.14*k;c=mix(c,.5*k,(92,92,88));k=sat(p.crease*1.2)*sat(.6+.4*q.film);c=mix(c,.6*k,(84,77,63));r=r+.12*k;k=sat(.2+.4*q.film);c=mix(c,.22*k,(120,113,98))
  return c,sat(r),m,h,s
+def spun(p,w):
+ "Disc of spun aluminum: fine rings round the middle, scratched and dull at the rim."
+ c,r,m,h,s=metal(p,w,(186,185,178),'Metal009',8.,2.,.27,.06,.4,.8,.5);X,Z=p.x-22,p.z-(47+FT-18.2);R=np.hypot(X,Z);k=np.sin(R*2*pi/.34)+.6*np.sin(R*2*pi/.79+1);h=h+.012*k;r=r+.02*k;c=c*(1+.02*k)[...,None]
+ if w:q=soil(p);k=arcs(p,X,Z,31,16,21,21,(2,14),(.05,.16),.9);h=h-.03*k;c=mix(c,.3*k,(120,118,110));k=sat((R-8.6)/2)*sat(.4+.6*q.film);c=mix(c,.5*k,(96,88,72));r=r+.2*k;m=m*(1-.4*k)
+ return c,sat(r),sat(m),h,s
 def dark(p,w):
  c=full(p,(21,21,20));mesh=(np.sin(p.u*2*pi/1.3)*np.sin(p.v*2*pi/1.3)>.0).astype('f');c=c*(1+.7*mesh)[...,None];r=np.full(p.shape,.75,'f');h=np.full(p.shape,.5,'f')+.05*mesh
  if w:q=soil(p);k=sat(.3+.5*q.film);c=mix(c,.4*k,(88,82,70))

@@ -21,7 +21,7 @@ def fronts():
   yo=-.8 if i in(2,3) else 0.;f=door(f'door{i}',a,b,27,861,out=.8 if yo else 0,turn=-.1 if i==1 else 0,ajar=3. if i==4 else 0,drop=1.1 if i==1 else 0);bow(f'pull{i}',f.at(-(b-a)/2+16.5,242.5-444,0,1.5 if i==2 else 0),119.)
   for k,q in enumerate((102,786)):hinge(i*2+k,b,q,yo)
 def papers():
- with part('property',3,face=(0,-1,0)):flat('p_top','sticker',face(FR[0][0]+62,62,FY-16.12,1.2),rr(56,28,1.5,nn(2,1))[:-1],0,FT,1.4)
+ with part('property',3,face=(0,-1,0)):flat('p_top','sticker',face(FR[0][0]+62,62,FY-16.12,1.2),rr(50,32,1.5,nn(2,1))[:-1],0,FT,1.4)
  for i,(x,z,w) in {1:(.62,.47,120),3:(.42,.72,96),5:(.5,.58,110)}.items():
   a,b=FR[i]
   with part(f'tape{i}',3,face=(0,-1,0)):flat('t_top','tape',face(a+(b-a)*x,27+834*z,FY-16.12-(.8 if i==3 else 0),(1.2,-1.6,2.1)[i//2]),rr(w,25,.3,1)[:-1],0,FT,1.2)
