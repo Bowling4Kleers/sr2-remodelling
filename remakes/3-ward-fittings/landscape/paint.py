@@ -7,13 +7,13 @@ def streak(p,seed,ln,wd):
  "Noise drawn out along the grain: ln long, wd wide, millimetres."
  g=cv.GaussianBlur(np.random.default_rng(seed+p.sseed%97).standard_normal((1024,1024),dtype='f'),(0,0),1.);g/=g.std();return cv.remap(g,np.float32((p.gu/ln*2+97)%1022),np.float32((p.gv/wd*2+53)%1022),cv.INTER_LINEAR)
 def wood(p,w):
- "Stained ayous: even dark brown red, short open pores, some filled dark and some showing the bright wood; ends of the bars meet in a fine line."
- x,z=p.x,p.z;c=full(p,(60,34,27));G1,G2,G3=patches(p,3,80),patches(p,5,18),patches(p,7,4);b1=streak(p,1,130,5.);b2=streak(p,2,45,1.6);px=1/max(p.s,1e-3);wd=max(.40,.75*px);p.ao=np.maximum(p.ao,.62)
- po=step(np.maximum(streak(p,3,8,wd),streak(p,8,5,wd))+.22*b1,1.75,2.25);po2=step(streak(p,4,9,wd)+.3*b2,2.45,2.9);c=c*(1+.030*b1+.032*b2+.03*G1+.02*streak(p,9,18,wd))[...,None];c=mix(c,.86*po,(20,12,11));c=mix(c,.62*po2,(134,74,38))
+ "Stained ayous: mahogany red as in the game, short open pores, some filled dark and some showing the bright wood; ends of the bars meet in a fine line."
+ x,z=p.x,p.z;c=full(p,(112,50,25));G1,G2,G3=patches(p,3,80),patches(p,5,18),patches(p,7,4);b1=streak(p,1,130,5.);b2=streak(p,2,45,1.6);px=1/max(p.s,1e-3);wd=max(.40,.75*px);p.ao=np.maximum(p.ao,.62)
+ po=step(np.maximum(streak(p,3,8,wd),streak(p,8,5,wd))+.22*b1,1.75,2.25);po2=step(streak(p,4,9,wd)+.3*b2,2.45,2.9);c=c*(1+.030*b1+.032*b2+.03*G1+.02*streak(p,9,18,wd))[...,None];c=mix(c,.82*po,(50,22,12));c=mix(c,.50*po2,(160,88,44))
  r=.44+.035*b2+.05*G1+.03*G2+.07*po;hm=-.05*po-.03*po2+.02*b2;m=np.zeros(p.shape,'f')
- mi=np.abs(np.abs(x)-356-(np.abs(z)-310.5))/1.414;front=np.abs(p.N[...,1])>.5;q=(x>0)&(z<0);j=ga(mi,np.where(q,.42,.24)+.25*px)*front;c=mix(c,np.where(q,.92,.70)*j,(14,9,8));hm=hm-np.where(q,.22,.10)*j # the lower right mitre has opened half a millimetre
+ mi=np.abs(np.abs(x)-356-(np.abs(z)-310.5))/1.414;front=np.abs(p.N[...,1])>.5;q=(x>0)&(z<0);j=ga(mi,np.where(q,.42,.24)+.25*px)*front;c=mix(c,np.where(q,.92,.70)*j,(26,13,9));hm=hm-np.where(q,.22,.10)*j # the lower right mitre has opened half a millimetre
  if w:
-  so=soil(p);cr=sat(p.crest);rub=cr*step(patches(p,21,26)+.4*G3,.1,1.);c=mix(c,.55*rub,(120,72,46));r=r+.08*rub
+  so=soil(p);cr=sat(p.crest);rub=cr*step(patches(p,21,26)+.4*G3,.1,1.);c=mix(c,.55*rub,(168,102,62));r=r+.08*rub
   co=np.hypot(356-np.abs(x),310.5-np.abs(z));k=step(co+3.*G3,13,4)*sat(.35+cr);c=mix(c,.75*k,(168,124,84));r=r+.2*k;hm=hm-.06*k
   d=np.hypot((x-118)*.8,(z+309)*1.1);dn=ga(d,3.4)*(z<-250);hm=hm-.9*dn;c=mix(c,.5*ga(d-3.2,.9)*(z<-250),(126,84,56));c=mix(c,.35*dn,(30,18,14)) # knock on the lower edge
   for x0,z0,L_,a,k_ in((-120,-286,46,.12,.8),(60,-272,30,-.3,.6),(-250,-292,22,.6,.7),(330,60,38,1.4,.5),(-338,120,26,1.7,.5),(205,284,33,.05,.4)):
