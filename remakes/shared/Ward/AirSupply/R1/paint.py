@@ -23,7 +23,7 @@ def base(p,w,col=(156,165,157)):
  c=c*(1+.018*b1+.016*b2)[...,None];c=c*(1+sat(.5*b2)[...,None]*np.array([.015,.0,-.02],'f'));r=.47+.035*a+.05*b1;h=np.full(p.shape,.5,'f')+.006*a;s=1.1*p.slope('Plastic013B',14,8.,64);return c,r,np.zeros(p.shape,'f'),h,s
 def slits(a,b,c,st,n,rows,hw,hh):
  "Dark punched slots for the far levels, where the holes are closed: along a from c in steps st, rows at b."
- i=np.clip(np.rint((a-c)/st),0,n-1);return ((np.abs(a-c-i*st)<hw)&(np.minimum(*[np.abs(b-q) for q in rows])<hh)).astype('f')
+ i=np.clip(np.rint((a-c)/st),0,n-1);da=np.abs(a-c-i*st);db=np.minimum(*[np.abs(b-q) for q in rows]);return (np.hypot(da,np.maximum(db-(hh-hw),0))<hw+.24).astype('f') # reaches a hair past the hole, so the dark and not the paint fills the hole on the far levels
 def cover(p,w):
  c,r,m,h,s=cover_(p,w);y,z=p.y,p.z-FT;k=slits(y,z,17.6,49.8/7,8,(38,56),1.02,6.9)*(np.abs(p.x)>59.9)+slits(y,p.x,17.6,49.8/7,8,(-12.75,9.75),1.02,9.1)*(z>93.9);return mix(c,k,(20,20,19)),r+.2*k,m,h*(1-k)+.2*k,s
 def cover_(p,w):
@@ -89,19 +89,19 @@ def dial(p,w):
  c=np.minimum(c*(.93/(.45+.55*sat(p.ao*1.25)))[...,None],235) # it lies in a bright metal cup: no second shadow under the glass
  return c,sat(r),np.zeros(p.shape,'f'),h,s
 def glass(p,w):
- c=full(p,(196,200,196));r=np.full(p.shape,.07,'f');al=np.full(p.shape,.05,'f');h=.5+.004*n(p.S('Fingerprints002',k=16,i=7));X,Z=(p.x+28.2)/1.1,(p.z-(47+FT+15.2))/1.1
+ c=full(p,(196,200,196));r=np.full(p.shape,.07,'f');al=np.full(p.shape,.03,'f');h=.5+.004*n(p.S('Fingerprints002',k=16,i=7));X,Z=(p.x+28.2)/1.1,(p.z-(47+FT+15.2))/1.1
  if w:
-  q=soil(p);R=np.hypot(X,Z);k=arcs(p,X,Z,3,30,17,17,(3,16),(.05,.14),1.2);al=al+.35*k;h=h-.05*k;k=sat((R-15)/2.4)*sat(.4+.5*q.film);al=al+.5*k;c=mix(c,k,(128,118,98));k=sat(p.S('Fingerprints002',k=16,i=7))*ga(np.hypot(X-5,Z-4),8);r=r+.3*k;al=al+.10*k;r=r+.10*sat(.4+.5*q.film);al=al+.04*sat(q.film)
+  q=soil(p);R=np.hypot(X,Z);k=arcs(p,X,Z,3,30,17,17,(3,16),(.05,.14),1.2);al=al+.2*k;h=h-.05*k;k=sat((R-15)/2.4)*sat(.4+.5*q.film);al=al+.35*k;c=mix(c,k,(128,118,98));k=sat(p.S('Fingerprints002',k=16,i=7))*ga(np.hypot(X-5,Z-4),8);r=r+.3*k;al=al+.05*k;r=r+.10*sat(.4+.5*q.film);al=al+.01*sat(q.film)
  return c,sat(r),np.zeros(p.shape,'f'),h,np.zeros((*p.shape,2),'f'),sat(al)
 def grey(p,w):
  c,r,m,h,s=plastic(p,w,(40,41,42),.40,relief=8.);k0=p.key.split('/')[0];X,Z=p.x-22,p.z-(47+FT-18.2);a=np.radians(14);kn=k0=='knob';u=X*np.cos(a)+Z*np.sin(a);v=-X*np.sin(a)+Z*np.cos(a)
- if kn:ln=step(np.abs(v),.62,.45)*(u<0);r=r-.16;h=h-.12*ln;c=mix(c,(.7 if w else .95)*ln,(196,195,184))
+ if kn:ln=step(np.abs(v),.62,.45)*(u<0);c=c*.62;r=r-.2;h=h-.12*ln;c=mix(c,(.7 if w else .95)*ln,(196,195,184))
  if w:
-  q=soil(p);f=cl(p,5.,21);k=sat(p.crest*(.8+.4*f));r=r-.14*k;c=mix(c,.5*k,(92,92,88));k=sat(p.crease*1.2)*sat(.6+.4*q.film);c=mix(c,.6*k,(84,77,63));r=r+.12*k;k=sat(.2+.4*q.film);c=mix(c,.22*k,(120,113,98))
+  q=soil(p);f=cl(p,5.,21);dz=.35 if kn else 1.;k=dz*sat(p.crest*(.8+.4*f));r=r-.14*k;c=mix(c,.5*k,(92,92,88));k=dz*sat(p.crease*1.2)*sat(.6+.4*q.film);c=mix(c,.6*k,(84,77,63));r=r+.12*k;k=dz*sat(.2+.4*q.film);c=mix(c,.22*k,(120,113,98))
  return c,sat(r),m,h,s
 def spun(p,w):
  "Disc of spun aluminum: fine rings round the middle, scratched and dull at the rim."
- c,r,m,h,s=metal(p,w,(186,185,178),'Metal009',8.,2.,.27,.06,.4,.8,.5);X,Z=p.x-22,p.z-(47+FT-18.2);R=np.hypot(X,Z);k=np.sin(R*2*pi/.34)+.6*np.sin(R*2*pi/.79+1);h=h+.012*k;r=r+.02*k;c=c*(1+.02*k)[...,None]
+ c,r,m,h,s=metal(p,w,(186,185,178),'Metal009',8.,2.,.27,.06,.4,.8,.5);X,Z=p.x-22,p.z-(47+FT-18.2);R=np.hypot(X,Z);k=np.sin(R*2*pi/.34)+.6*np.sin(R*2*pi/.79+1);h=h+.012*k;r=r+.02*k;an=np.arctan2(Z,X);c=c*(.80+.20*np.abs(np.cos(an-.9))**3+.10*np.abs(np.cos(an+.5))**9+.02*k)[...,None]
  if w:q=soil(p);k=arcs(p,X,Z,31,16,21,21,(2,14),(.05,.16),.9);h=h-.03*k;c=mix(c,.3*k,(120,118,110));k=sat((R-8.6)/2)*sat(.4+.6*q.film);c=mix(c,.5*k,(96,88,72));r=r+.2*k;m=m*(1-.4*k)
  return c,sat(r),sat(m),h,s
 def dark(p,w):
@@ -111,11 +111,11 @@ def dark(p,w):
 def black(p,w):
  c,r,m,h,s=plastic(p,w,(38,38,37),.44,relief=6.)
  if w:
-  q=soil(p);k=sat(p.crest*(1.+.5*q.cloud));k0=p.key;scr='screw' in k0;c=mix(c,(.8 if scr or 'gauge' in k0 else .4)*k,(142,140,132));m=m+(.6*k if scr or 'gauge' in k0 else 0);k=sat(p.crease)*sat(.6+.4*q.film);c=mix(c,.6*k,(92,84,70));r=r+.15*k;k=sat(.15+.4*q.film);c=mix(c,.25*k,(104,97,84))
+  q=soil(p);k=sat(p.crest*(1.+.5*q.cloud));k0=p.key;scr='screw' in k0;c=mix(c,(.4 if scr else .8 if 'gauge' in k0 else .4)*k,(142,140,132));m=m+(.3*k if scr else .6*k if 'gauge' in k0 else 0);k=sat(p.crease)*sat(.6+.4*q.film);c=mix(c,.6*k,(92,84,70));r=r+.15*k;k=sat(.15+.4*q.film);c=mix(c,.25*k,(104,97,84))
  return c,sat(r),sat(m),h,s
 def nickel(p,w):
- c,r,m,h,s=metal(p,w,(164,161,152),'Metal041A',10.,2.,.33,.06,.4,.8,.6)
- if w:q=soil(p);k=sat(p.crest*(.9+.4*q.cloud));c=mix(c,.4*k,(200,197,188));k=sat(p.crease)*sat(.6+.4*q.film);c=mix(c,.75*k,(88,66,42));m=m*(1-.5*k);r=r+.2*k;k=sat(.25+.4*q.film);c=mix(c,.3*k,(112,103,86));r=r+.12*k
+ wa=p.key.startswith('washer');c,r,m,h,s=metal(p,w,(180,178,170) if wa else (164,161,152),'Metal041A',10.,2.,.33,.06,.4,.8,.6)
+ if w:q=soil(p);k=sat(p.crest*(.9+.4*q.cloud));c=mix(c,(.05 if wa else .4)*k,(200,197,188));k=(.45 if wa else 1.)*sat(p.crease)*sat(.6+.4*q.film);c=mix(c,.75*k,(88,66,42));m=m*(1-.5*k);r=r+.2*k;k=sat(.25+.4*q.film);c=mix(c,.3*k,(112,103,86));r=r+.12*k
  return c,sat(r),sat(m),h,s
 def brass(p,w):
  c,r,m,h,s=metal(p,w,(160,132,82),'Metal009',8.,2.,.36,.06,.4,1.,.7);return c,sat(r),sat(m),h,s
