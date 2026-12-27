@@ -1,11 +1,18 @@
 {
  "name": "SteelExteriorDoor",
- "class": "furniture",
+ "class": "complex",
+ "budget_why": "a door leaf with some seventy rivets and bolts, three hinges, hasp and staple, and a poured concrete frame whose broken edges are real shapes",
  "sheets": {
-  "Body": 4096
+  "Leaf": 4096,
+  "Front": 4096,
+  "Parts": 2048,
+  "Concrete": 4096
  },
  "finish": {
-  "Body": "textured"
+  "Front": "textured",
+  "Leaf": "textured",
+  "Parts": "textured",
+  "Concrete": "textured"
  },
  "tolerance": [
   0.3,
@@ -82,28 +89,28 @@
     0.25
    ],
    [
-    -0.53,
-    -0.04,
-    1.16
+    -0.62,
+    -0.06,
+    1.17
    ],
-   0.52,
+   0.56,
    1200,
    1100
   ],
   "hinge": [
    [
-    0.75,
+    0.6,
     -1,
     0.3
    ],
    [
-    0.62,
-    -0.03,
-    1.18
+    0.6,
+    -0.06,
+    0.9
    ],
-   0.36,
+   0.62,
    1200,
-   900
+   1000
   ],
   "foot": [
    [
@@ -119,6 +126,118 @@
    0.8,
    1200,
    900
+  ],
+  "corner": [
+   [
+    0.5,
+    1,
+    0.3
+   ],
+   [
+    -0.35,
+    0,
+    1.95
+   ],
+   1.0,
+   1200,
+   1000
+  ],
+  "spall": [
+   [
+    0.75,
+    -1,
+    0.12
+   ],
+   [
+    0.775,
+    -0.05,
+    0.66
+   ],
+   0.52,
+   1200,
+   1300
+  ],
+  "staple": [
+   [
+    -1,
+    -0.6,
+    0.5
+   ],
+   [
+    -0.71,
+    -0.08,
+    1.155
+   ],
+   0.24,
+   1100,
+   1000
+  ],
+  "backflat": [
+   [
+    0,
+    1,
+    0.02
+   ],
+   [
+    0,
+    0,
+    1.19
+   ],
+   2.5,
+   1500,
+   2300
+  ],
+  "frontflat": [
+   [
+    0,
+    -1,
+    0.02
+   ],
+   [
+    0,
+    0,
+    1.19
+   ],
+   2.5,
+   1500,
+   2300
+  ],
+  "cornerbreak": [
+   [
+    -0.7,
+    -1,
+    0.35
+   ],
+   [
+    -0.74,
+    -0.05,
+    2.29
+   ],
+   0.42,
+   1200,
+   1100
+  ],
+  "headbreak": [
+   [
+    -0.2,
+    -1,
+    -0.35
+   ],
+   [
+    -0.26,
+    -0.05,
+    2.26
+   ],
+   0.45,
+   1200,
+   1000
   ]
+ },
+ "density": {
+  "bolt": 2.2,
+  "irivet": 2.5,
+  "pinbolt": 2.0,
+  "rivet": 1.5,
+  "hasp": 1.15
  }
 }
