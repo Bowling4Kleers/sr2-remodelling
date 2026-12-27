@@ -1,4 +1,4 @@
-"""python -X utf8 paint.py [sheet names] [clean] [worn]. Compact scale: charcoal grained plastic, pebbled vinyl on a black steel pan, red lit digits."""
+"""python -X utf8 paint.py [sheet names] [clean] [worn]. Compact scale: gray grained plastic, dark front label, pebbled mat on a steel pan, red lit digits."""
 from math import pi
 from pathlib import Path
 _s=(Path.cwd().parents[1]/'BenchScale/R1/paint.py').read_text(encoding='utf8');exec(compile(_s[:_s.rindex("if __name__")],'scale_paint','exec'))
@@ -8,10 +8,8 @@ def grain(p,w,col,relief=13.):
  c,r,m,h,s=mould(p,w,col,relief);return c,r,m,h,s
 def case(p,w):
  c,r,m,h,s=grain(p,w,(66,66,64));x,y,z=p.x,p.y,p.z;N=p.N;u,v=slope(p);st=step(N[...,0],.55,.65)*step(N[...,2],.55,.65)*(x>116);up=step(N[...,2],.85,.97);re=step(-N[...,0],.8,.95);sd=step(np.abs(N[...,1]),.7,.9)
- # brand at the left end of the strip, range line under the window
- im,d,P,f=sheet_im(300,50,20);F=font('ariblk.ttf',int(8.4*20));d.text(P(-141,5.6),'BLUE2',font=F,fill=255,anchor='lm');F2=font('ariblk.ttf',int(6.4*20));q=P(-141,-4.6);d.text(q,'DIGITAL S',font=F2,fill=0,anchor='lm',stroke_width=7,stroke_fill=255);d.text((q[0],q[1]),'DIGITAL S',font=F2,fill=0,anchor='lm');d.text(P(98,-14.8),'max. 100 g   d = 0.1 g',font=f(2.9),fill=255,anchor='rm')
- a=lay(p,im,300,50,u,v)*st
- X,Y=-y,z-22.6;im2,d,P,f=sheet_im(300,40,20);d.text(P(134,0),'9V',font=f(5.2),fill=255,anchor='mm');b=lay(p,im2,300,40,X,Y)*re*(x>-162.5)
+ a=np.zeros(p.shape,'f')
+ X,Y=-y,z-22.6;im2,d,P,f=sheet_im(300,40,20);d.text(P(118,9.6),'9 V DC',font=f(3.4),fill=255,anchor='mm');d.ellipse((*P(99.,1.6),*P(102.2,-1.6)),outline=255,width=8);d.line((*P(102.2,0),*P(106,0)),fill=255,width=8);d.line((*P(95,0),*P(99,0)),fill=255,width=8);b=lay(p,im2,300,40,X,Y)*re*(x>-162.5)
  f2=cl(p,3.,22)
  if w:a=a*(1-.3*step(f2+.6*cl(p,9.,23),.75,1.2));b=b*(1-.3*step(f2,.5,1.))
  c=mix(c,.88*sat(a+b),(192,190,180))
@@ -36,6 +34,19 @@ def case(p,w):
  k=np.exp(-np.maximum(z-6,0)/5)*(re+sd+.6*st)*sat(.5+.5*q.film);c=mix(c,.55*k,(112,104,88));r=r+.1*k
  k=sat(p.crease)*sat(.6+.4*q.film);c=mix(c,.6*k,(108,100,82));r=r+.12*k
  k=step(np.hypot((x-157)*1.,y-149)+2.2*f2,9,7.2)*(1-up);c=mix(c,.55*k,(104,102,96));h=h-.12*k;return c,sat(r),m,h,s # bruised front corner
+def label(p,w):
+ "Printed plastic label glued into the sloped front."
+ c,r,m,h,s=mould(p,w,(37,38,39),5.);u,v=slope(p);on=(p.N@np.array([SD[1],0,-SD[0]],'f')>.8)*1.
+ im,d,P,f=sheet_im(300,50,20);F=font('ariblk.ttf',int(8.4*20));d.text(P(-141,5.6),'BLUE2',font=F,fill=255,anchor='lm');d.text(P(-141,-4.6),'DIGITAL S',font=font('ariblk.ttf',int(5.*20)),fill=255,anchor='lm');d.text(P(98,-16.4),'Max 600 g   d = 0.1 g',font=f(3.),fill=255,anchor='rm')
+ for g_,t_ in((4,2),):d.rounded_rectangle((*P(-147.6,19.2),*P(147.6,-20.4)),radius=30,outline=255,width=7)
+ a=lay(p,im,300,50,u,v)*on;f2=cl(p,3.,22)
+ if w:a=a*(1-.35*step(f2+.6*cl(p,9.,23),.7,1.2))
+ c=mix(c,.86*a,(192,190,180));r=r-.08
+ if w:
+  q=soil(p);K=1-.6*a;c=c*(1+.07*q.cloud+.05*f2)[...,None];k=ga(np.hypot(u+20,(v-1)*1.7),52)*sat(.35+.5*q.film)*on;r=r-.12*k
+  k=sat(.12+.45*q.film+.2*f2)*on;c=mix(c,.26*k,(120,114,100));r=r+.14*k;k=arcs(p,u,v,17,40,150,22,(6,60),(.12,.6),.35)*on;c=mix(c,.5*k*K,(118,116,108));h=h-.04*k
+  k=sat(p.crease)*sat(.6+.4*q.film);c=mix(c,.7*k,(116,108,90));r=r+.15*k;e=np.minimum(150-np.abs(u),22-np.abs(v+.6));k=np.exp(-np.maximum(e,0)/1.6)*sat(.5+.5*q.film);c=mix(c,.5*k,(112,104,88));k=sat(p.crest*(.5+.5*q.cloud));c=mix(c,.5*k,(120,118,110))
+ return c,sat(r),m,h,s
 def key(p,w):
  c,r,m,h,s=grain(p,w,(50,50,49),6.);u,v=slope(p);f2=cl(p,2.,22);im,d,P,f=sheet_im(140,30,24);d.text(P(-48,.6),'ON',font=f(5.4),fill=255,anchor='mm');d.text(P(8,.6),'TARE',font=f(5.4),fill=255,anchor='mm');t=lay(p,im,140,30,u,v)*(p.N@np.array([SD[1],0,-SD[0]],'f')>.8)
  if w:t=t*(1-.3*step(f2+.5*ga(np.hypot(u-8,v-1),7),.8,1.2))
@@ -44,30 +55,51 @@ def key(p,w):
   q=soil(p);d_=np.minimum(np.hypot(u+48,(v-1)*1.4),np.hypot(u-8,(v-1)*1.4));k=ga(d_,11)*sat(.5+.4*q.film);r=r-.17*k;c=mix(c,.2*k,(74,71,64));k=sat(p.crest*(.7+.4*q.cloud));c=mix(c,.55*k,(128,126,118));k=arcs(p,u,v,15,22,66,12,(3,20),(.1,.4),.5);c=mix(c,.5*k,(120,118,110));k=sat(p.crease+.8*step(d_,15,19)*0);c=mix(c,.6*k,(110,102,84))
  return c,sat(r),m,h,s
 def under(p,w):
- c,r,m,h,s=grain(p,w,(58,58,57),14.);x,Y=p.x,-p.y;on=step(-p.N[...,2],.8,.95)
- # raised lettering beside the battery door
- im,d,P,f=sheet_im(110,60,22);d.text(P(0,14),'CAUTION',font=f(5.6),fill=255,anchor='mm');d.text(P(0,4.5),'USE 9 VOLT BATTERY ONLY',font=f(4.4),fill=255,anchor='mm');d.text(P(0,-4),'DISCONNECT ADAPTER BEFORE',font=f(3.2),fill=255,anchor='mm');d.text(P(0,-9.5),'OPENING THE CASE',font=f(3.2),fill=255,anchor='mm');d.text(P(0,-19),'MADE IN U.S.A.',font=f(3.6),fill=255,anchor='mm');a=lay(p,im,110,60,x+24,Y-62)*on;h=h+.30*a;r=r-.05*a;c=mix(c,.10*a,(150,148,140))
+ c,r,m,h,s=grain(p,w,(60,61,62),14.);x,Y=p.x,-p.y;on=step(-p.N[...,2],.8,.95)
+ # smooth field with raised small print, below the item label
+ F=(np.maximum(np.abs(x-52)-32,np.abs(Y+16)-41)<0)*on;s=s*(1-.85*F)[...,None];r=r-.10*F
+ im,d,P,f=sheet_im(82,64,26);T=('THIS DEVICE COMPLIES WITH THE REQUIREMENTS','OF PART 15, CLASS B, OF THE FCC RULES.','OPERATION IS SUBJECT TO THE FOLLOWING','TWO CONDITIONS: (1) THIS DEVICE MAY NOT','CAUSE HARMFUL INTERFERENCE. (2) THIS','DEVICE MUST ACCEPT ANY INTERFERENCE','RECEIVED, INCLUDING INTERFERENCE THAT','MAY CAUSE UNDESIRABLE OPERATION.')
+ for i_,t_ in enumerate(T):d.text(P(-37,26-i_*4.4),t_,font=f(2.8),fill=255,anchor='lm')
+ d.line((*P(-37,-12),*P(37,-12)),fill=255,width=6);d.text(P(-37,-18),'OPERATING HUMIDITY 10 to 80% RH',font=f(2.8),fill=255,anchor='lm');d.text(P(-37,-23),'OPERATING TEMP.: 10 to 40 C',font=f(2.8),fill=255,anchor='lm')
+ a=lay(p,im,82,64,Y+16,-(x-52))*F;h=h+.30*a;c=mix(c,.14*a,(150,150,144))
  if w:
-  q=soil(p);f2=cl(p,2.,22);c=mix(c,.35*a*sat(.6+.5*f2),(118,116,108));k=on*sat(.25+.45*q.film+.2*f2);c=mix(c,.42*k,(116,109,94));r=r+.12*k;k=arcs(p,x,Y,15,70,150,140,(10,110),(.2,1.4),1.)*on;c=mix(c,.5*k,(128,126,117));h=h-.04*k
+  q=soil(p);f2=cl(p,2.,22);c=mix(c,.35*a*sat(.6+.5*f2),(118,116,108));k=on*sat(.25+.45*q.film+.2*f2);c=mix(c,.36*k,(116,109,94));r=r+.12*k;k=arcs(p,x,Y,15,70,150,140,(10,110),(.2,1.4),1.)*on;c=mix(c,.5*k,(128,126,117));h=h-.04*k
   for a_,b_ in((-128,-108),(-128,108),(126,-108),(126,108)):R=np.hypot(x-a_,p.y-b_);k=ga(R-26.4,1.8)*on;c=mix(c,.6*k,(120,111,92));k=sat((R-25)/3)*np.exp(-np.maximum(R-25,0)/16)*sat(.4+.5*f2)*on;c=mix(c,.3*k,(40,38,34))
-  k=sat(p.crease)*sat(.6+.4*q.film);c=mix(c,.55*k,(112,104,86));k=arcs(p,x+24,Y,21,16,44,24,(6,26),(.15,.5),.05)*on;c=mix(c,.55*k,(150,148,140))
+  k=sat(p.crease)*sat(.6+.4*q.film);c=mix(c,.55*k,(112,104,86));k=sat(p.crest*(.6+.4*q.cloud));c=mix(c,.5*k,(130,128,120))
  return c,sat(r),m,h,s
 def under2(p,w):
- c,r,m,h,s=grain(p,w,(48,48,47),12.);x,Y=p.x,-p.y;k0=p.key.split('/')[0]
- if k0.startswith('door'):
-  im=Image.new('L',(400,400),0);ImageDraw.Draw(im).polygon([(40,200),(250,60),(250,340)],fill=255);t=stamp(p,im,10.,10.,np.clip(-(x+17)+5,0,10),np.clip(Y+5,0,10))/255*(p.N[...,2]<-.8)*(np.maximum(np.abs(x+17),np.abs(Y))<4.9);h=h-.3*t;c=mix(c,.4*t,(28,28,27))
- if w:q=soil(p);k=sat(p.crest*(.8+.4*q.cloud));c=mix(c,.6*k,(134,132,124));k=sat(.2+.5*q.film);c=mix(c,.35*k,(116,109,94));r=r+.1*k;k=arcs(p,x+24,Y,25,20,40,24,(6,30),(.12,.6),.05);c=mix(c,.55*k,(126,124,116));k=sat(p.crease);c=mix(c,.6*k,(110,102,85))
- if w and k0.startswith('tongue'):k=ga(x-11.5,.8);c=mix(c,.6*k,(150,149,142)) # whitened by bending
+ c,r,m,h,s=grain(p,w,(55,56,57),12.);x,Y=p.x,-p.y;k0=p.key.split('/')[0]
+ if k0=='door':
+  im,d,P,f=sheet_im(32,61,30)
+  for t_,v_ in(('BATTERY',17.5),('HOOK',-15.5),('STORAGE',-20.5)):d.text(P(0,v_),t_,font=f(4.2),fill=255,anchor='mm')
+  t=lay(p,im,32,61,Y-78,-(x+63))*(p.N[...,2]<-.8);h=h+.35*t;c=mix(c,.12*t,(150,150,144))
+  if w:c=mix(c,.4*t,(126,124,115))
+ if w:
+  q=soil(p);k=sat(p.crest*(.8+.4*q.cloud));c=mix(c,.6*k,(134,132,124));k=sat(.2+.5*q.film);c=mix(c,.32*k,(116,109,94));r=r+.1*k;k=arcs(p,x+63,Y-78,25,22,30,60,(6,30),(.12,.6),.05);c=mix(c,.5*k,(126,124,116));k=sat(p.crease);c=mix(c,.6*k,(110,102,85))
+  if k0=='door_catch':k=ga(x+94.,.8);c=mix(c,.6*k,(150,149,142)) # whitened by bending
  return c,sat(r),m,h,s
+def cell(p,w):
+ "Aluminium load cell seen through the opening."
+ c,r,m,h,s=metal(p,w,(200,201,200),'Metal049B',4.,1.,.26,.02,.03,0.,.3);x,y=p.x,-p.y
+ g=step(y,27.8,28.);c=mix(c,g,(112,150,84));m=m*(1-g);r=r+(.55-r)*g # edge of the green circuit board
+ g=np.maximum(step(-x,53.9,54.1),np.exp(-((y-27.6)/.35)**2));c=mix(c,g,(14,14,14));m=m*(1-g);r=r+(.8-r)*g # gap beside the metal bar
+ if w:k=sat(soil(p).film*.8);c=mix(c,.18*k,(92,88,78));r=r+.06*k
+ return c,sat(r),sat(m),h,s
+def brass(p,w):
+ c,r,m,h,s=metal(p,w,(196,158,92),'Metal041A',5.,1.6,.38,.05,.35,.2,.4)
+ if w:k=sat(soil(p).film*.7);c=mix(c,.35*k,(110,84,46));r=r+.1*k
+ return c,sat(r),sat(m),h,s
 def pan(p,w):
- a=n(p.S('PaintedMetal014','Roughness',6,61));c=full(p,(56,56,55))*(1+.02*a)[...,None];r=.40+.03*a;m=np.zeros(p.shape,'f');h=np.full(p.shape,.5,'f')+.01*a;s=p.slope('Plastic013B',5,7.,4)
+ "Brushed stainless tray with a turned-down skirt."
+ c,r,m,h,s=metal(p,0,(182,181,176),'Metal009',5.,2.2,.40,.03,.3,0.,.8);x,y,z=p.x,p.y,p.z
  if not w:return c,r,m,h,s
- x,y,z=p.x,p.y,p.z;q=soil(p);f2=cl(p,3.,22);f1=cl(p,1.1,81);cr=step(np.minimum(np.hypot(x,y-136),np.hypot(x,y+136)),30,6)
- c,r,m,h=chipped(p,q,c,r,m,h,1.1*p.crest*(.5+.5*q.cloud)+.9*cr*ga(z-56,2.4)+.35*ga(z-57,1.)*sat(.3+f2),-.25,2.2,(138,136,130))
- k=arcs(p,x+y,z-49,15,60,300,8,(10,120),(.15,.8),.05);c=mix(c,.5*k,(126,124,117));h=h-.04*k;k=sat(.15+.45*q.film);c=mix(c,.34*k,(122,115,98));r=r+.13*k;k=np.exp(-np.maximum(z-42,0)/3)*sat(.4+.5*q.film);c=mix(c,.6*k,(112,103,85));k=sat(p.crease);c=mix(c,.55*k,(104,96,79));return c,sat(r),sat(m),h,s
+ q=soil(p);f2=cl(p,3.,22);k=arcs(p,x+y,z-49,15,70,300,8,(10,120),(.15,.8),.05);c=c*(1+.14*k)[...,None];r=r+.12*k;h=h-.04*k
+ k=sat(.15+.45*q.film);c=mix(c,.24*k,(122,115,98));r=r+.13*k;m=m*(1-.15*k);k=np.exp(-np.maximum(z-42,0)/3)*sat(.4+.5*q.film);c=mix(c,.5*k,(112,103,85));m=m*(1-.4*k);r=r+.1*k;k=sat(p.crease);c=mix(c,.5*k,(104,96,79));m=m*(1-.4*k)
+ k=step(np.maximum(np.abs(x+81.4)-76.,np.abs(y-.4)-130.5)+.5*f2,3.2,.2)*(z>56);c=mix(c,.4*k,(112,103,86));r=r+.15*k;m=m*(1-.3*k);k=sat(p.crest*(.6+.5*q.cloud));c=c*(1+.10*k)[...,None];r=r-.08*k
+ return c,sat(r),sat(m),h,s
 def cover(p,w):
  "Pebbled vinyl: short irregular ridges, dust in the valleys, polished where things are set down."
- a=n(p.S('Leather032','Roughness',3.,3)) if 0 else n(p.S('Leather026','Roughness',5.,3));g=n(p.S('Plastic018B','Roughness',9,5));c=full(p,(60,58,54))*(1+.05*a+.05*g)[...,None];r=.66+.04*a;m=np.zeros(p.shape,'f');h=.5+.05*a+.02*g;s=p.slope('Leather026',5.,26.,3)+.6*p.slope('Plastic018B',9,14.,5)
+ a=n(p.S('Leather032','Roughness',3.,3)) if 0 else n(p.S('Leather026','Roughness',5.,3));g=n(p.S('Plastic018B','Roughness',9,5));c=full(p,(47,46,43))*(1+.05*a+.05*g)[...,None];r=.66+.04*a;m=np.zeros(p.shape,'f');h=.5+.05*a+.02*g;s=p.slope('Leather026',5.,26.,3)+.6*p.slope('Plastic018B',9,14.,5)
  if not w:return c,sat(r),m,h,s
  x,y=p.x,p.y;q=soil(p);f2=cl(p,3.,22);f8=cl(p,8.,23);far=cl(p,1.2,81);c=c*(1+.10*far+.08*f2)[...,None]
  v_=sat(.5-.5*a);k=v_*sat(.35+.4*f2+.4*far)*step(np.hypot((x+81)/76,(y)/130),.35,1.);c=mix(c,.62*k,(150,143,124)) # trapped powder
@@ -79,21 +111,28 @@ def cover(p,w):
 def rubber(p,w):
  c,r,m,h,s=rubberlike(p,w,(44,44,43))
  if w:
-  k=step(p.z,.6,.0)*sat(.5+.5*cl(p,3.,22));c=mix(c,.4*k,(98,95,88));r=r-.1*k;R=np.minimum.reduce([np.hypot(p.x-a,p.y-b) for a,b in((-128,-108),(-128,108),(126,-108),(126,108))]);k=step(R,16.4,15.)*sat(.5+.5*cl(p,6.,23));c=mix(c,.55*k,(124,117,102));r=r+.1*k
+  k=step(p.z,.9,.0)*sat(.5+.5*cl(p,3.,22));c=mix(c,.4*k,(98,95,88));r=r-.1*k;k=sat(p.crease)*.6;c=mix(c,k,(110,103,88))
  return c,sat(r),m,h,s
 def black(p,w):
  c,r,m,h,s=plastic(p,w,(34,34,34),.42,relief=6.)
  if w:q=soil(p);k=sat(p.crest*(.8+.4*q.cloud));c=mix(c,.5*k,(110,108,101));k=sat(p.crease);c=mix(c,.5*k,(108,100,84))
  return c,sat(r),m,h,s
-def _rating():
- im=Image.new('RGB',(1680,660),(176,176,170));d=ImageDraw.Draw(im);B=(26,26,28);d.rectangle((14,14,1666,646),outline=B,width=7);d.text((60,110),'BLUE2',font=font('ariblk.ttf',120),fill=B,anchor='lm');d.text((60,250),'MODEL  7701',font=A_(84),fill=B,anchor='lm');d.text((60,372),'SERIAL NO.  12700',font=A_(84),fill=B,anchor='lm');d.text((60,520),'MADE IN U.S.A.',font=A_(60),fill=B,anchor='lm')
- for i,t in enumerate(('9 VOLT DC','50 mA','MAX. 100 g','d = 0.1 g')):d.text((1610,120+i*128),t,font=A_(76),fill=B,anchor='rm')
+def _item():
+ im=Image.new('RGB',(2880,660),(222,221,214));d=ImageDraw.Draw(im);B=(24,24,26);t=lambda x,y,s_,z,b=1,a='lm':d.text((x,y),s_,font=A_(z,b),fill=B,anchor=a)
+ t(80,150,'ITEM NO.  CS-6010',150);t(1500,150,'CAPACITY: 600 x 0.1 g',118);t(80,370,'POWER: +6 to 12 VDC 70 mA MAX',82);t(1500,370,'BATTERY REQ.: (1) 9V ALKALINE',82);t(80,530,'SPAN CALIBRATION WEIGHT: 300 g',82);t(1500,530,'MFD FOR BLUE2 SCIENCE-TECHNOLOGY',74)
  return im
-_ri=_rating()
-def rating(p,w):
- X,Y=-p.y+112,p.z-22.6;c=stamp(p,_ri,56.,22.,np.clip(X+28,0,56),np.clip(Y+11,0,22));a=n(p.S('Metal009','Roughness',6,3));c=c*(1+.03*a)[...,None];r=.36+.05*a;m=np.full(p.shape,.55,'f');h=np.full(p.shape,.5,'f')+.01*a;s=p.slope('Metal009',6,3.,4)
- if w:q=soil(p);f2=cl(p,2.,22);k=sat(.2+.5*q.film);c=mix(c,.4*k,(124,114,90));r=r+.15*k;m=m*(1-.5*k);k=arcs(p,X,Y,15,34,28,11,(4,30),(.08,.35),.4);c=mix(c,.6*k,(206,205,198));k=np.exp((np.maximum(np.abs(X)-28,np.abs(Y)-11))/1.2)*sat(.5+.5*f2);c=mix(c,.6*k,(78,70,54));m=m*(1-.6*k);k=step(X+Y-36.5+.8*f2,-.3,.3);c=mix(c,k,(92,90,84))
- return c,sat(r),sat(m),h,s
+def _serial():
+ im=Image.new('RGB',(1920,592),(226,226,222));d=ImageDraw.Draw(im);x=230;rg=np.random.default_rng(5)
+ while x<1690:b_=int(rg.integers(1,4))*29;d.rectangle((x,40,x+b_-1,420),fill=(22,22,24));x+=b_+int(rg.integers(1,4))*29
+ d.text((960,520),'BL204517',font=A_(150),fill=(22,22,24),anchor='mm');return im
+_ii,_si=_item(),_serial()
+def paper(p,w,im,W_,H_,X,Y):
+ c=stamp(p,im,W_,H_,np.clip(X+W_/2,0,W_),np.clip(Y+H_/2,0,H_));a=n(p.S('Plastic010','Roughness',6,3));c=c*(1+.02*a)[...,None];r=.40+.04*a;m=np.zeros(p.shape,'f');h=np.full(p.shape,.5,'f')+.008*a;s=p.slope('Plastic010',7.,6.,3)
+ if w:
+  q=soil(p);f2=cl(p,2.,22);k=sat(.2+.5*q.film);c=mix(c,.34*k,(150,140,116));r=r+.14*k;k=arcs(p,X,Y,15,26,W_/2,H_/2,(4,30),(.08,.35),.4);c=mix(c,.5*k,(120,116,106));e=np.maximum(np.abs(X)-W_/2,np.abs(Y)-H_/2);k=np.exp(e/1.1)*sat(.5+.5*f2);c=mix(c,.6*k,(92,84,68));r=r+.1*k;k=step(X-Y-(W_+H_)/2+2.6+.8*f2,-.3,.3);c=mix(c,k,(112,108,98))
+ return c,sat(r),m,h,s
+def item(p,w):return paper(p,w,_ii,96.,22.,-p.y+24,-(p.x+18))
+def serial(p,w):return paper(p,w,_si,48.,14.8,-p.y+108,p.z-22.6)
 def _digits(d,k):
  on,off=(255,58,40),(46,9,8);seg(d,33.*k,6.2*k,8.2*k,14.*k,'0',on,off);seg(d,47.6*k,6.2*k,8.2*k,14.*k,'0',on,off);seg(d,18.4*k,6.2*k,8.2*k,14.*k,'',on,off);d.ellipse((43.6*k,19.*k,45.4*k,20.8*k),fill=on);d.rounded_rectangle((1.5*k,1.5*k,64.5*k,24.5*k),radius=1.4*k,outline=(26,9,9),width=int(.35*k))
 _win=windowed(66.,26.,WY,V0,(17,5,6),_digits)
