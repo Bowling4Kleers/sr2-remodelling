@@ -11,12 +11,14 @@ class Vessel:
   c=set(range(0,g+1,step))
   if spout:c|={0:{1,3,g-1,g-3},1:{2,g-2},2:{2,g-2},3:set()}[lod] if n==32 else {0:{1,g-1},1:{2,g-2}}.get(lod,set())
   s.c=sorted(c);s.th=np.linspace(0,2*pi,g+1)
+  if spout and spout.get('round'):a=np.angle(np.exp(1j*s.th[1:-1]));s.th[1:-1]-=.45*a*np.exp(-(a/.25)**2) # columns stand closer in the spout, so its tip is a round channel and no fold
   gap=2*pi*step/g;s.out=1+.5*(1/cos(gap/2)-1)*(lod>0) # few sides cut inside the circle: meet it half way
  def pts(s,r,z,th,out=None):
   "Point of the skin at radius r and height z, spout included."
   r,z,th=np.broadcast_arrays(np.asarray(r,float),z,th);z=z.copy();R=r*(s.out if out is None else out)
   if s.spout:
    q=s.spout;d=np.abs(np.angle(np.exp(1j*th)))*r;k=np.clip((z-q['z0'])/(q.get('top',s.rim-4)-q['z0']),0,1)**q.get('pow',2.);w=np.clip(1-d/q['half'],0,1);w=w*w*(3-2*w)*.45+w*.55
+   if q.get('round'):w=np.clip(1-(d/q['half'])**2,0,1)**2
    if 'wall' in q:R=np.where((R>q['wall'])&(z>q['z0']),q['wall']+(R-q['wall'])*(1-q.get('thin',.6)*(lod<3)*w),R) # the rolled edge runs out into the lip
    R=R+q['reach']*w*k-s.back*(w>0)*k**.5;z=z-q['drop']*w*k
   t=th+s.turn;return np.stack([R*np.cos(t),R*np.sin(t),z],-1)
