@@ -1,86 +1,28 @@
-"""Fired enamel on pressed steel: off-white body, dark grey-blue rim, age from use. All marks are placed in real millimetres, each with a cause."""
-from painter import *
-from math import pi
-# the same outline as shape.py, so chips sit on the rim and at the foot of the wall
-exec((D/'shape.py').read_text(encoding='utf8').split('# profile')[0].replace('def model','def _m'))
-RIM=XY[:-1];T_=np.roll(RIM,-1,0)-np.roll(RIM,1,0);T_/=np.linalg.norm(T_,axis=1)[:,None];IN=np.stack([-T_[:,1],T_[:,0]],1)
-def at(x,y,d=0.,z=36.):
- "Point d mm inward from the rim outline, beside (x, y), with the outline's direction there."
- i=int(np.argmin(np.hypot(RIM[:,0]-x,RIM[:,1]-y)));q=RIM[i]+IN[i]*d;return np.array((q[0],q[1],z)),np.array((T_[i,0],T_[i,1],0.))
-# chips: place, half length along the rim, half width, seed. The big one on the outer curve is 7 x 3 mm.
-CHIPS=[(*at(-45,70,.2,36.6),.9,.8),(*at(10,118,.4,36.4),1.4,.9),(*at(-62,8,.3,35.2),.8,.7),(*at(30,-20,.2,36.5),1.1,.8),(*at(-20,-108,.3,35.5),.9,.7),(*at(-60,-38,.5,35.8),4.2,2.3),(*at(40,95,.3,35.0),1.9,1.3),(*at(15,-112,1.2,36.6),1.3,1.0),(*at(60,-68,.4,34.6),1.1,.9),
- (*at(50,62,19.5,2.8),3.0,2.0),(*at(-55,-60,21.,5.0),1.7,1.3),(np.array((13.,-38.,3.4)),np.array((0.,1.,0.)),1.7,1.4)]
-K=8.;X0,Y0=-70.,-125.;W_,H_=int(140*K),int(250*K)
-def raster():
- "Instrument lines on the floor and a thin star of crazing near one end, drawn once in floor millimetres."
- g=np.random.default_rng(11);grey=np.zeros((H_,W_),'f');fine=np.zeros((H_,W_),'f');crack=np.zeros((H_,W_),'f')
- px=lambda q:(int((q[0]-X0)*K*16),int((q[1]-Y0)*K*16))
- def line(a,q,v,w=1):cv.polylines(a,[np.array([px(t) for t in q])],False,float(v),w,cv.LINE_AA,4)
- for i in range(520): # short scratches, mostly along the dish, more in the middle where things are set down
-  c=np.array((g.normal(0,20),g.normal(0,52)));a=g.normal(pi/2,.5) if g.random()<.7 else g.uniform(0,pi);l=g.uniform(2,11);d=np.array((np.cos(a),np.sin(a)))*l/2;bend=np.array((-d[1],d[0]))*g.normal(0,.12);line(fine,[c-d,c+bend,c+d],g.uniform(.25,.9))
- for i in range(34): # grey metal marks left by instruments
-  c=np.array((g.normal(2,17),g.normal(5,42)));a=g.normal(pi/2,.65);l=g.uniform(8,30);d=np.array((np.cos(a),np.sin(a)))*l/2;line(grey,[c-d,c+np.array((g.normal(0,.7),g.normal(0,.7))),c+d],g.uniform(.3,.85),int(g.integers(1,3)))
- c=np.array((-6.,-78.))
- for a in(.3,1.5,2.7,3.6,5.1):
-  q=[c];h=a
-  for i in range(int(g.integers(4,8))):h+=g.normal(0,.28);q.append(q[-1]+np.array((np.cos(h),np.sin(h)))*g.uniform(1.6,3.2))
-  line(crack,q,.9)
- return cv.GaussianBlur(grey,(0,0),.6),fine,crack
-GREY,FINE,CRACK=raster()
-def look(a,p):return cv.remap(a,np.float32((p.x-X0)*K),np.float32((p.y-Y0)*K),cv.INTER_LINEAR,borderValue=0)
-def enamel(p,w):
- big=n(p.S('SurfaceImperfections008','Opacity',1.3,3));mid=n(p.S('SurfaceImperfections016','Opacity',4.,5));fine=n(p.S('PaintedMetal014','Roughness',7,8))
- base=np.zeros((*p.shape,3),'f')+np.array((214,210,197),'f');c=base*(1+.014*big+.006*mid)[...,None];r=.2+.02*big+.012*fine;m=np.zeros(p.shape,'f');h=.5+.002*fine
- s=p.slope('PaintedMetal012',1.6,1.6,21)+p.slope('Plastic010',5.,.7,22) # the slow ripple of fired enamel and a little orange peel
- inner=p.N[...,2]>0
- # dark fired rim: the whole roll, down to where it meets the wall; its border wanders a little
- edge=step(p.z+.15*big+.1*mid,np.where(inner&(p.z<35),32.95,32.),np.where(inner&(p.z<35),33.3,32.4))
- blue=np.zeros_like(c)+np.array((22,25,33),'f');blue*=(1+.07*big+.05*mid)[...,None];thin_=step(p.z,33.2,31.6);blue=mix(blue,.25*thin_,(62,72,88))
- c=c*(1-edge[...,None])+blue*edge[...,None];r=r+.02*edge
- if not w:return c,r,m,h,s
- q=soil(p)
- floor=step(p.z,6.5,4.)*sat((p.N[...,2]-.55)*4);used=floor*step(p.z,2.3,2.8)
- # scratches and metal marks in the floor
- gr=look(GREY,p)*used;fn=look(FINE,p)*used;c=mix(c,.62*gr*(.6+.4*sat(.5+mid)),(98,98,96));r=r+.12*gr;m=m+.35*gr;h=h-.012*fn;c=mix(c,.34*fn,(122,116,104));r=r+.16*fn
- sc=sat(q.scr*1.4)*sat(.35+floor);r=r+.12*sc;h=h-.008*sc;c=mix(c,.08*sc,(130,124,110))
- # dulled where it slides and where a hand takes it
- rub=sat(G(p.x,p.y,24,2,14,34)*used*(.8+.3*big));foot=step(p.z,.7,.15)
- r=r+.13*rub+.05*sat(q.hand*1.5)*sat(.5-big);c=mix(c,.10*rub,(176,170,152));c=mix(c,foot*sat(.75+.3*mid),(138,134,124));r=r+.3*foot
- # pinholes in the wall
- pin=step(p.S('SurfaceImperfections014','Opacity',5.,31),.62,.8)*step(mid,.2,1.2)*(1-edge)*step(p.z,6,12);c=mix(c,.8*pin,(82,68,52));h=h-.04*pin
- # stain dried in the lowest part of the floor: a thin, ragged amber film, its darker edge broken in places
- w1=n(p.S('SurfaceImperfections008','Opacity',2.6,51));w2=n(p.S('SurfaceImperfections016','Opacity',7.,52));w3=n(p.S('PaintedMetal014','Roughness',2.,53))
- fx,fy=p.x+4+3.5*w1,p.y-8+5.*w3
- e=np.minimum(np.hypot(fx/17.,fy/29.),np.hypot((fx-6)/10.,(fy+33)/15.)*1.05)+.13*w1+.09*w2+.06*w3
- film=step(e,1.06,.9)*used*sat(.75+.3*w1);line=np.exp(-((e-.97)/.035)**2)*used*step(w3+.5*w2,-.6,.6)
- c=mix(c,film*(.16+.07*sat(.5+mid)),(158,118,62));c=mix(c,.42*line,(134,96,52));r=r+.12*film+.12*line;h=h+.008*line
- drop=step(n(p.S('SurfaceImperfections014','Opacity',3.,54)),1.6,2.4)*step(e,1.5,1.1)*(1-film)*used;c=mix(c,.25*drop,(146,108,60))
- low=sat(step(p.z,9,4)*step(p.z,2.6,3.6)*sat(p.crease*1.6+1.6*sat(.88-p.ao)+.25)*sat(.35+.5*big+.5*q.film))*sat((p.N[...,2]-.3)*5)*(1-floor*.6)
- c=mix(c,.2*low,(148,120,76));r=r+.1*low
- lip=np.exp(-((p.z-31.0)/.7)**2)*inner*sat(.3+.6*mid);c=mix(c,.2*lip,(150,128,90))
- # crazing: a thin star near one end
- cr=look(CRACK,p)*used;c=mix(c,.6*cr,(116,100,76));h=h-.02*cr
- # rim use: dulled spots where it knocks against other things, a few pale scratches; the breaks in it are the small chips below
- rag=n(p.S('SurfaceImperfections008','Opacity',9.,33))
- dull=edge*step(rag+.5*big,1.0,2.0)*sat(.4+p.N[...,2]+.4*step(np.abs(p.y),80,115));c=mix(c,.45*dull,(78,80,84));r=r+.2*dull;h=h-.006*dull
- ps=edge*sat(q.scr*1.3-.2)*(1-dull);c=mix(c,.2*ps,(110,118,132));r=r+.1*ps
- # chips: dark steel core, rusty edge, brown halo, the enamel's broken lip around it
- jag=n(p.S('SurfaceImperfections008','Opacity',14.,41));jag2=n(p.S('Metal053C','Rust',9.,42))
- for i,(o,t,a,b) in enumerate(CHIPS):
-  dx,dy,dz=p.x-o[0],p.y-o[1],p.z-o[2];l=dx*t[0]+dy*t[1];rest=np.sqrt(np.maximum(dx*dx+dy*dy+dz*dz-l*l,0))
-  near=(np.abs(l)<a+5)&(rest<b+5)
-  if not near.any():continue
-  d=np.hypot(l/a,rest/b)+.22*jag*(.6+.4*(i%2))+.1*jag2
-  core=step(d,1.02,.88)*near;rustr=sat(step(d,1.0,.75)-step(d,.72,.45))*near;halo=sat(1-(d-1)*b/2.)*(1-core)*near*(d<3);lipw=np.exp(-((d-1.08)/.09)**2)*near
-  c=mix(c,.42*sat(halo)*sat(.7+.4*mid),(150,100,52));c=mix(c,.55*lipw,(196,190,172))
-  steel=np.zeros_like(c)+np.array((46,42,39),'f');steel*=(1+.14*jag)[...,None];steel=mix(steel,.85*rustr*sat(.7+.5*jag2),(120,68,34));steel=mix(steel,.6*step(d,.5,.2)*step(jag2,.1,1.),(126,80,44))
-  c=c*(1-core[...,None])+steel*core[...,None];r=r*(1-core)+core*(.55+.12*rustr+.04*jag);m=m*(1-core)+core*np.clip(.7-.6*rustr,0,1);h=h-.13*core+.025*lipw
- # blue fired spot and three firing-pin dots on the underside (no lettering)
- under=step(p.z,2.3,1.8)*sat(-p.N[...,2]*3-1.5)
- mark=step(np.hypot((p.x+4)/4.,(p.y)/7.)+.03*mid,1.03,.95)*(1-.7*step(np.hypot((p.x+4)/2.4,(p.y)/5.),1.08,.92))*under;c=mix(c,.75*mark,(54,82,132))
- for x,y in((12,42),(-18,-4),(10,-48)):
-  d=np.hypot(p.x-x,p.y-y)+.3*jag;dot=step(d,2.5,1.7)*under;c=mix(c,.6*dot,(110,104,94));r=r+.2*dot;h=h-.04*dot
- g_=.22*q.grime*(1-edge*.5)*(1-.65*under);c=mix(c,g_,(116,100,72));r=r+.1*g_
- k=step(p.z,2.3,1.8)*sat(-p.N[...,2]*3-1.5);c=c*(1+k*(.9/(.45+.55*sat(p.ao*1.25))-1))[...,None] # the underside is white enamel too: the painter's shade from the table it stands on is taken back out
- return c,r,m,h,s
+"""python -X utf8 paint.py [sheet names] [clean] [worn]. Kidney dish: drawn stainless steel, satin walls, bright rolled edge; dried brown tide inside, washed dull, scratched floor."""
+from pathlib import Path
+exec(compile((Path.cwd().parents[2]/'Office/Kit/vessel_paint.py').read_text(encoding='utf8'),'vessel_paint','exec'))
+def steel(p,w):
+ k=p.key.split('/')[1].split('.')[0];inn=k in('in','floor');under=k in('under','ring');rim=k=='rim';z=p.z
+ c,r,m,h,s=metal(p,0,(168,167,162) if rim else (164,163,158),'Metal009',3.,.4 if rim else 1.4,.17 if rim else .27,.02 if rim else .035,0,.0,.18 if rim else .5);T=np.zeros(p.shape,'f')
+ if under:
+  q=30;im=Image.new('L',(90*q,40*q),0);d=ImageDraw.Draw(im)
+  for y,t,b in((-2.9,'ULTOR',4.6),(2.9,'18-8 STAINLESS  26 OZ.',2.5)):d.text((45*q,(20+y)*q),t,font=font('arialbd.ttf',int(b*q/.72)),fill=255,anchor='mm')
+  T=cv.remap(np.asarray(im)[:,::-1].astype('f'),np.float32((p.x+45)*q),np.float32((20-(p.y-12.5))*q),cv.INTER_LINEAR,borderValue=0)/255;T=cv.GaussianBlur(T,(0,0),max(.5,.10*p.s));h=h-.22*T;c=c*(1-.45*T)[...,None];r=r+.12*T
+ if w:
+  g=patches(p,31,14);f=patches(p,33,5);fine=patches(p,35,1.6);so=soil(p)
+  lay=sat(.40+.34*g+.14*f)*(.35 if rim else 1.);c=mix(c,.10*lay,(128,124,113));r=r+.09*lay;du=.16*so.dust*(not inn);c=mix(c,du,(140,133,120));r=r+.25*du # film of years of washing
+  if inn:
+   lv=9.5+.07*p.x+1.1*f+.8*g;t=np.exp(-((z-lv)/(.55+.25*sat(.5+f)))**2);t2=np.exp(-((z-lv-6.5-1.6*g)/.5)**2)*sat(.2+.9*g);bed=step(lv-z,0,2.2)*sat(.42+.34*g+.10*fine);st=sat(.85*t+.38*t2);v=np.maximum(bed*.40,st) # tide lines of a dried brown liquid, thin film below
+   c=mix(c,v,(82,54,36));r=r+.24*v;m=m*(1-.55*v);h=h+.03*st
+   pu=np.exp(-(((p.x-62)/27.)**2+((p.y-14)/17.)**2+.5*f)**3)*(k=='floor');ed=np.exp(-(((p.x-62)/27.)**2+((p.y-14)/17.)**2+.35*f-1)**2/.012)*(k=='floor');c=mix(c,sat(.42*pu+.55*ed),(72,42,28));r=r+.2*sat(pu+ed);m=m*(1-.5*sat(pu*.8+ed)) # last drops dried on the floor
+   for a0,b0,z1,wd in((-88,10,33,2.6),(-80,26,27,1.7),(70,34,30,2.2)):q=np.hypot(p.x-a0,p.y-b0);sd=np.where(np.abs(p.x-a0)<30,p.x-a0+(p.y-b0)*.3,99)+1.1*np.sin(z/6.+a0)+.5*f;ru_=np.exp(-(sd/wd)**4)*step(z1-z+2*f,0,1.5)*(q<34)*(k=='in');eg=np.exp(-((np.abs(sd)-wd)/.35)**2)*step(z1-z+2*f,0,1.5)*(q<34)*(k=='in');v=sat(.22*ru_+.45*eg);c=mix(c,v,(86,56,38));r=r+.2*v;m=m*(1-.45*v) # runs down the wall
+   ru=sat(p.crease*1.3)*sat(.4+.5*g);c=mix(c,.35*ru,(84,62,44));r=r+.1*ru
+  else:
+   dr=drops(p,73,7,72.,(6,40),(2.5,5.));c=mix(c,.16*sat(dr),(176,174,166));r=r+.12*sat(dr) # hard water spots
+   lo=step(z,9+3*g,1.5)*sat(.35+.4*g);c=mix(c,.24*lo,(86,78,66));r=r+.14*lo;m=m*(1-.2*lo) # table grime round the foot
+   if under:wr=np.exp(-((z-0)/.25)**2);c=mix(c,.35*wr,(120,117,110));r=r+.12*wr
+  sc_=sat(so.scr*step(g,.0,.9))*(1.5 if k=='floor' else .9);c=c*(1+.16*sc_[...,None]);r=r+.08*sc_;h=h-.03*sc_
+  for a,b,q,dp in((104,-20,6.5,.13),(-70,40,8.,.10),(20,50,5.,.09)):e=np.exp(-(((p.x-a)**2+(p.y-b)**2+((z-28)*1.0)**2)/q**2)**1.4)*(not under)*(k!='floor');h=h-dp*e;r=r+.05*e # knocks in the wall
+  if rim:e=sat(.35+.6*fine)*step(p.crest,.2,.8);c=mix(c,.10*e,(120,116,108));r=r+.05*e
+ return c,sat(r),sat(m),h,s
 if __name__=='__main__':run(globals())

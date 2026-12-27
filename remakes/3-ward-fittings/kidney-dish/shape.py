@@ -1,53 +1,37 @@
-"""Enamelled kidney dish, 237 x 124 x 37 mm, pressed from one sheet with a rolled rim. Long axis along y, bay toward +x (as the original lies).
-One closed piece: profile (inward distance d, height z) lofted round a smooth bean outline. Every level keeps a subset of the same columns and rows."""
-# (a, b): a along the dish, b across it, bay at low b. Arcs only: full round ends, and the inner side one broad curve (radius 127 mm, 24 mm deep).
-def arc(c,r,a0,a1,n=400):t=np.radians(np.linspace(a0,a1,n));return np.stack([c[0]+r*np.cos(t),c[1]+r*np.sin(t)],1)
-BACK=np.vstack([arc((0,-61),130,90,32.23),arc((63.5,-21),55,32.23,0)[1:]])   # back middle -> end
-FRONT=np.vstack([arc((84.5,-21),34,0,-121.72),arc((0,-157.75),126.75,58.28,90)[1:]]) # end -> middle of the bay
-Q=44 # fine samples per quarter
-def even(S):
- s=np.concatenate([[0],np.linalg.norm(np.diff(S,axis=0),axis=1).cumsum()]);t=np.linspace(0,s[-1],Q+1);return np.stack([np.interp(t,s,S[:,0]),np.interp(t,s,S[:,1])],1)
-M_=np.array((-1,1))
-# quarters, counterclockwise once turned: back middle -> one end, end -> bay middle, bay middle -> other end, other end -> back middle
-quarters=[even(BACK*M_),even(FRONT*M_),even(FRONT[::-1]),even(BACK[::-1])]
-L=np.vstack([q[:-1] for q in quarters]);L=np.vstack([L,L[:1]])
-L=L-np.array((0.,7.))
-XY=np.stack([-L[:,1],L[:,0]],1) # turned a quarter: long axis along y, bay toward +x
-if (XY[:-1,0]*XY[1:,1]-XY[1:,0]*XY[:-1,1]).sum()<0:raise SystemExit('outline runs clockwise')
-# profile, from the underside outward, up the wall, round the rim and down inside
-PROF=[(31,1.4),(29.3,0),(27.2,0),(21.3,1.5),(16.9,6.4),(3.45,32.7),(2.25,32.5),(.3,33.6),(.3,35.9),(2.25,37),(4.2,35.9),(4.45,33.4),(16.7,9.8),(20.8,4.95),(27.3,3.4)] # 5..11: the rolled bead, 4.5 mm
-ROWS=[[0,2,3,4,5,7,8,9,10,11,12,13,14],[0,1,3,4,5,6,7,8,9,10,11,12,13,14],[0,2,4,5,7,9,11,12,14],[2,7,9,14]]
-def arc_cols(i,n1,n2):
- "closest levels: equal pieces on each of the two arcs of a quarter (n1 on the first arc met, n2 on the second)"
- q=quarters[i];d=np.concatenate([[0],np.linalg.norm(np.diff(q,axis=0),axis=1).cumsum()]);first=[BACK,FRONT,FRONT[::-1],BACK[::-1]][i]
- ln=lambda S:np.linalg.norm(np.diff(S,axis=0),axis=1).sum();k=400 if i<3 else len(BACK)-400+1;at=int(np.argmin(np.abs(d-ln(first[:k]))))
- return np.unique(np.rint(np.concatenate([np.linspace(0,at,n1+1),np.linspace(at,Q,n2+1)])).astype(int))
+"""Ward: stainless kidney dish of 26 oz, drawn from one sheet, edge rolled outward and down, floor pressed up inside a foot ring. Millimetres, origin on the table under the middle, bay toward -y.
+Outer size 9 7/8 x 4 1/2 x 2 1/8 in of the Polar Ware dish; form from the seller's photo of it and from the steel dish on Wikimedia's plate of three."""
+exec(compile((K/"steel_file.py").read_text(encoding="utf8"),"steel_file.py","exec"))
+IN=25.4;LX,LY,H=9.875*IN,4.5*IN,2.125*IN
+def bean(n=720):
+ "Smooth closed outline of the rolled edge: a few points off the photo, then only the slow waves of them, stretched to the published length and width."
+ h=[(0,57),(34,54),(66,44.5),(94,28),(113,8),(123,-14),(122,-34),(110,-50),(90,-57),(68,-54.5),(46,-44),(24,-34.5)];q=np.array(h+[(0,-31.5)]+[(-x,y) for x,y in h[:0:-1]]);q=np.vstack([q,q[:1]])
+ def even(q,m):s=np.r_[0,np.hypot(*np.diff(q,axis=0).T).cumsum()];t=np.linspace(0,s[-1],m+1)[:-1];return np.stack([np.interp(t,s,q[:,i]) for i in(0,1)],1)
+ q=even(q,n);F=np.fft.fft(q[:,0]+1j*q[:,1]);k=np.abs(np.fft.fftfreq(n,1/n));w=np.fft.ifft(F*np.exp(-(k/7.5)**4));q=np.stack([w.real,w.imag],1);q=even(np.vstack([q,q[:1]]),n);lo,hi=q.min(0),q.max(0);q=(q-(lo+hi)/2)*np.array([LX,LY])/(hi-lo);return np.vstack([q,q[:1]])
+B=bean();_t=np.gradient(np.vstack([B[-2],B,B[1]]),axis=0)[1:-1];NB=np.stack([_t[:,1],-_t[:,0]],1)/np.hypot(*_t.T)[:,None]
+if (NB*(B-B.mean(0))).sum()<0:NB=-NB
+INSET={}
+def ring(d,z):
+ "Parallel outline, d inward: drawn in by small steps and eased after each, so that the sharp turns at the two tips become round instead of crossing."
+ if d not in INSET:
+  q=B[:-1].copy();k=np.arange(-18,19);G=[(lambda a:a/a.sum())(np.exp(-(k/v)**2)) for v in(3.2,6.5)];m=max(1,int(np.ceil(d/.25)))
+  for _ in range(m if d else 0):
+   g=G[_*d/m>21]
+   t=np.roll(q,-2,0)-np.roll(q,2,0);t/=np.hypot(*t.T)[:,None];w=np.stack([t[:,1],-t[:,0]],1);q=q-w*np.sign((w*NB[:-1]).sum())*d/m
+   if d>9:q=sum(a*np.roll(q,int(i),0) for i,a in zip(k,g));e=np.vstack([q,q[:1]]);l=np.r_[0,np.hypot(*np.diff(e,axis=0).T).cumsum()];u=np.linspace(0,1,len(q)+1)[:-1]*l[-1];b=np.stack([np.interp(u,l,e[:,a]) for a in(0,1)],1);q=.985*q+.015*b
+  INSET[d]=np.vstack([q,q[:1]])
+ q=INSET[d];return np.c_[q,np.full(len(q),z)]
+# (inward from the outer edge, height, last level that keeps this ring)
+WALL=[(28,0,3),(23.6,1.3,1),(19.4,6.6,2),(6.9,50.2,3)]
+RIM=[(6.9,50.2,3),(2.4,50.0,1),(.5,49.0,0),(0,50.8,1),(1.0,52.8,0),(3.3,H,2),(6.0,53.3,1),(7.8,50.6,3)]
+INN=[(7.8,50.6,3),(20.2,12.2,1),(22.4,5.5,2),(25.2,2.3,0),(28.6,1.25,1),(32.4,2.0,3)]
+UND=[(32.4,1.3,3),(28,0,3)]
+def half(P):
+ "Texture places: even columns, taken between the longest and the shorter rows so that neither the wall nor the foot is pulled long."
+ x=np.concatenate([np.zeros((len(P),1)),np.linalg.norm(np.diff(P,axis=1),axis=2).cumsum(1)],1);x=x-x[:,-1:]/2;w=np.linalg.norm(np.diff(P,axis=0),axis=2).mean(1);w=(np.r_[w,0]+np.r_[0,w])**.5;x=np.repeat((x*w[:,None]).sum(0)[None]/w.sum(),len(P),0);y=np.r_[0,np.linalg.norm(np.diff(P,axis=0),axis=2).mean(1).cumsum()];return np.stack([x,np.repeat(y[:,None],P.shape[1],1)],2)
 def model():
- n=((12,15,15,12),(6,7,7,6),(4,4,4,4),(3,3,3,3))[lod];rows=ROWS[lod]
- rings=np.array([np.column_stack([inset(XY,d) if d else XY,np.full(len(XY),z)]) for d,z in PROF])
- with part('bowl'):
-  ends_low=[];ends_top=[]
-  for i in range(4):
-   P=rings[:,i*Q:i*Q+Q+1]
-   if lod>1 and i in(1,2): # far away the bay must stay a shallow curve: points on it are fixed
-    t=(((108,-43),(80,-54.8),(38,-36.8)),((101.5,-50.4),(72,-53.5),(38,-36.8)))[lod-2]
-    k=[int(np.argmin(np.hypot(np.abs(quarters[i][:,0])-u,quarters[i][:,1]-v))) for u,v in t];c=np.array(sorted({0,Q,*k}))
-   elif lod>1:m=(4,3)[lod-2];c=arc_cols(i,m-1,1) if i==0 else arc_cols(i,1,m-1)
-   else:n1,n2=(((8,4),(10,5),(5,10),(4,8)),((4,2),(5,2),(2,5),(2,4)))[lod][i];c=arc_cols(i,n1,n2)
-   if lod>1: # so few corners cut far inside the curve: move them out by part of what the straight pieces lose
-    P=P.copy();full=XY[i*Q:i*Q+Q+1]
-    def sag(a,b):
-     d=full[b]-full[a];e=full[a:b+1]-full[a];t=np.clip(e@d/(d@d),0,1);return np.linalg.norm(e-t[:,None]*d,axis=1).max()
-    for u,v,z in zip(c,c[1:],c[2:]):
-     t=full[min(v+1,Q)]-full[v-1];out=np.array((t[1],-t[0]))/np.linalg.norm(t)
-     if (full[(u+v)//2]-(full[u]+full[v])/2)@out>0:P[:,v,:2]+=out*.35*(sag(u,v)+sag(v,z))/2
-   sheet(f'side{i}','enamel',P,even=True,rows=rows,cols=c)
-   # one surface: the scans run on from quarter to quarter
-   ln=[np.linalg.norm(np.diff(rings[:,k*Q:k*Q+Q+1],axis=1),axis=2).sum(1).mean() for k in range(4)] # as wide as the piece is on the sheet: the mean of its rows, not the outline
-   isl[f'bowl/side{i}'].update(root='bowl/side',at=(float(sum(ln[:i])),0.),span=(float(sum(ln)),110.))
-   ends_low+=list(P[rows[0],c[:-1]]);ends_top+=list(P[rows[-1],c[:-1]])
-  # floor and underside: flat faces placed on the sheet by the full ring, so far levels wear the same paint spot
-  from mathutils import Vector
-  for name,pts,row in(('under',ends_low,0),('floor',ends_top,-1)):
-   pts=np.array(pts);full=rings[rows[row],:,:2][:,::-1];lo_=full.min(0);key=island(name,*(full.max(0)-lo_),'enamel','u',1.,M0)
-   tri=tessellate_polygon([[Vector((q[0],q[1],0)) for q in pts]]);add(pts,[tuple(t) for t in tri],pts[:,:2][:,::-1]-lo_,key)
+ if lod>2:INN[-1]=(36.,2.0,3);UND[0]=(36.,1.3,3) # the few sides of the last level cut corners: more room between the two walls
+ c=thin(np.array([ring(0,0),ring(20,0)]).transpose(1,0,2),(.62,1.3,2.45,6.)[lod])
+ with part('dish'):
+  for n,q in(('out',WALL),('rim',RIM),('in',INN),('ring',UND)):P=np.array([ring(d,z) for d,z,_ in q]);sheet(n,'steel',P,flat=half(P),rows=[i for i,k in enumerate(q) if k[2]>=lod],cols=c,dens=1.4)
+  for n,(d,z,_) in(('floor',INN[-1]),('under',UND[0])):
+   q=ring(d,z)[c][:-1];q=q if n=='floor' else q[::-1];poly(n,'steel',q,q[:,:2]*([1,1] if n=='floor' else [-1,1]),dens=1.4)
