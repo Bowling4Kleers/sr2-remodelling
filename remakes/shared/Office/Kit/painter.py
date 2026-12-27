@@ -139,6 +139,7 @@ def far_marks(p,t,near,marks,c,r,m,h,s,ao):
 def uncover(a,on):
  "Paint under a part that lies flat on it bakes to black. Far levels have smaller or fewer parts there, so that paint gets the shade of the open paint beside it: soft at the edge, clean further in. Closed insides, which have no open paint, stay as they are."
  z=np.ones((3,3),np.uint8);k=cv.morphologyEx(((a<.008)&(on>0)).astype(np.uint8),cv.MORPH_OPEN,z)
+ if k.any():n,l,t,_=cv.connectedComponentsWithStats(k,connectivity=8);k=(k>0)&(t[l,cv.CC_STAT_AREA]>=120);k=k.astype(np.uint8) # a few black points are grain of the bake, no covered place
  if not k.any():return
  k=cv.dilate(k,z,iterations=2);ok=(k<1)&(on>0)
  if ok.sum()<.05*(on>0).sum():return

@@ -26,7 +26,7 @@ def bolt(name,fr,af=13.,h=5.5,washer=True,kind='zinc',upto=1):
  if lod<1:return near_bolt(name,fr,af,h,washer,kind,upto)
  w=1.6 if washer else 0;R=af/2/cos(pi/6);t=np.linspace(0,2*pi,7);k=af*.46*np.stack([np.cos(t[:-1]),np.sin(t[:-1])],1)
  if lod<2 and washer:
-  with part(name,upto):turn('w',kind,[(af*.72,-.4),(af*.72,w-.3),(af*.68,w),(0,w)],fr,24,tol=1.4)
+  with part(name,upto):turn('w',kind,[(af*.72,-.4),(af*.72,w-.3),(af*.68,w),(0,w)],fr,(16,24,24,24)[lod],tol=1.4)
  with part(name+'_hex',upto,face=fr.z if lod>1 else None):
   if lod<2:sheet('side',kind,np.array([fr(R*np.cos(t),R*np.sin(t),z) for z in(w-.2,w+h)]),grain='u',tol=.01)
   poly('crown',kind,fr(R*np.cos(t[:-1]),R*np.sin(t[:-1]),w+h if lod<2 else min(w+h,1.2)),k)
@@ -54,18 +54,18 @@ def caster(n,x,y,turned,brake):
  with part(f'crown{n}',2):plate('c','zinc',rounded([(38,-29),(38,29),(-46,29),(-46,-29)],[14,14,18,18],3),5,f.at(-2,0,216.5),1,tol=(1.2,1.2,2.2,1.)[lod])
  a=f.at(-T,0,0)
  for s in(-1,1): # fork leg: wide at the top, round at the axle
-  L=rounded([(-14,H-19),(15,H-19),(18,H+20),(64,205),(60,221),(-14,221),(-20,205),(-18,H+20)],[13,13,20,8,3,3,8,20],4);g=Fr(f(-T,s*(29 if s<0 else 24),0),f.x*(-s if False else 1),W.z)
+  L=rounded([(-14,H-19),(15,H-19),(18,H+20),(64,205),(60,221),(-14,221),(-20,205),(-18,H+20)],[13,13,20,8,3,3,8,20],3);g=Fr(f(-T,s*(29 if s<0 else 24),0),f.x*(-s if False else 1),W.z)
   g=Fr(f(-T,(-24 if s<0 else 29) if lod<3 else (-15.5 if s<0 else 20.5),0),f.x,W.z) # third direction looks to -y of the caster
   if lod>2:L=L+(L[:,1:]>200)*[[0,15]] # the crown above is gone, the fork itself reaches the frame
   with part(f'fork{n}{s}',3):plate('p','zinc',L,5,g,.8,tol=(1.2,1.2,2.2,2.6)[lod])
  w=Fr(a(0,0,H),f.x,W.z)
 
- with part(f'tire{n}'):turn('t','rubber',[(66,-16),(91.5,-18.5),(95.7,-16.7),(97.5,-12.5),(97.5,12.5),(95.7,16.7),(91.5,18.5),(66,16)],w,48,least=8,tol=(1.,1.,1.3,1.)[lod],cap=lod>2)
+ with part(f'tire{n}'):turn('t','rubber',[(66,-16),(91.5,-18.5),(95.7,-16.7),(97.5,-12.5),(97.5,12.5),(95.7,16.7),(91.5,18.5),(66,16)],w,(32,48,48,48)[lod],least=8,tol=(1.,1.,1.7,2.2)[lod],cap=lod>2)
  for s in(-1,1):
   g=Fr(w.o,w.x*(1 if s>0 else -1),w.y)
-  with part(f'hub{n}{s}',1,face=g.z):turn('h','hub',[(66.5,15.5),(56,9.4),(27,8.6),(22.6,19.4),(9,20.6)],g,32,tol=(1.2 if lod<1 else 3.4),shape=(lambda t,q:1.) if lod<1 else None)
+  with part(f'hub{n}{s}',1,face=g.z):turn('h','hub',[(66.5,15.5),(56,9.4),(27,8.6),(22.6,19.4),(9,20.6)],g,(18,32,32,32)[lod],tol=(1.2 if lod<1 else 3.4),shape=(lambda t,q:1.) if lod<1 else None)
   if lod<3:
-   with part(f'guard{n}{s}',0):turn('g','rubber',[(9,20.8),(21,21.2),(19.6,23.6),(9,23.8)] if lod<2 else [(20.6,20.9),(9,23.8)],g,28,tol=(2.,2.6,3.,2.)[lod])
+   with part(f'guard{n}{s}',0):turn('g','rubber',[(9,20.8),(21,21.2),(19.6,23.6),(9,23.8)] if lod<2 else [(20.6,20.9),(9,23.8)],g,(16,28,28,28)[lod],tol=(2.,2.6,3.,2.)[lod])
  L=Fr(f(-T,-29,H),f.x,W.z);bolt(f'axle{n}',L,19,8.5,upto=0);R=Fr(f(-T,29,H),-f.x,W.z);bolt(f'nut{n}',R,19,10.5,upto=0)
  if brake:
   p=[f(-T-6,0,214.4),f(-T-40,0,211),f(-T-70,0,196),f(-T-103,0,186),f(-T-118,0,190)]
@@ -79,11 +79,11 @@ def lifts():
    with part(f'arm{i}{s}'):bar('a',E,ring(15,56,7,3) if lod<3 else box(15,54),[lo+A(0,y,0)+u*(24 if lod<3 else -14),hi+A(0,y,0)-u*(24 if lod<3 else 0)],(0,1,0),caps=lod>2)
    for k,(q,r,m) in enumerate(((lo,27,'low'),(hi,31,'high'))):
     o=Fr(q+A(0,y-15,0),(1,0,0),(0,0,-1)) # third direction +y
-    with part(f'sleeve_{m}{i}{s}',2):turn('s',E,([(0,0),(r-2,0),(r,2),(r,30),(0,30)] if k==0 else [(22.2,0),(r-2,0),(r,2),(r,30),(22.2,30)]) if s>0 else ([(0,0),(r,0),(r,28),(r-2,30),(0,30)] if k==0 else [(22.2,0),(r,0),(r,28),(r-2,30),(22.2,30)]),o,24,tol=1.4,shape=lambda t,q:1.)
+    with part(f'sleeve_{m}{i}{s}',2):turn('s',E,([(0,0),(r-2,0),(r,2),(r,30),(0,30)] if k==0 else [(22.2,0),(r-2,0),(r,2),(r,30),(22.2,30)]) if s>0 else ([(0,0),(r,0),(r,28),(r-2,30),(0,30)] if k==0 else [(22.2,0),(r,0),(r,28),(r-2,30),(22.2,30)]),o,(20,24,24,24)[lod],tol=1.4,shape=lambda t,q:1.)
    g=Fr((lo[0],s*471.6 if s<0 else 471.6,lo[2]),(1,0,0),(0,0,1))
    with part(f'pin{i}{s}',3):turn('p','zinc',[(9,-8),(9,10)] if s>0 else [(9,0),(9,18)],Fr((lo[0],min(s*471.6,s*461.8),lo[2]),(1,0,0),(0,0,-1)),14)
    o=face_y(lo[0],s*527.4,lo[2],s) # pin head with a spring clip outside the base beam
-   with part(f'pin_head{i}{s}',1):turn('h','zinc',[(16,0),(16,1.6),(9.6,2.2),(9.6,7),(7.6,9.4),(0,10.2)],o,20)
+   with part(f'pin_head{i}{s}',1):turn('h','zinc',[(16,0),(16,1.6),(9.6,2.2),(9.6,7),(7.6,9.4),(0,10.2)],o,(16,20,20,20)[lod])
    with part(f'pin_clip{i}{s}',0):t=np.linspace(-2.3,2.3,9);along('c','zinc',ring(2.2,2.2,1.05,2),np.array([o(11.4*cos(a+pi/2),11.4*sin(a+pi/2),4.6) for a in t]),o.z,least=((6,4),(5,4),(4,3),(4,3))[lod])
    bead(f'lift_weld{i}{s}',np.array([(hi[0]+23.5*cos(t),s*496,520+23.5*sin(t)) for t in np.linspace(0,2*pi,17)]),2.6,(0,1,0))
 # upper frame --------------------------------------------------------------------------------------------------
@@ -105,7 +105,7 @@ def frame():
  with part('head_box'):bar('h',E,q,[(1474.5,562,661.6),(1474.5,-562,661.6)],(1,0,0),tol=.8,least=(2,5))
  for s in(-1,1):
   o=Fr((1482,s*562,560),(1,0,0),(0,0,-s)) # rubber wheels that keep the head end off the wall
-  with part(f'bumper{s}',2):turn('w','greyrub',[(0,9),(13,7),(40,6),(44.6,10),(45,73),(43,79),(38,81),(0,81.6)],Fr((1482,s*559.5,520),(1,0,0),(0,0,-s)),24,tol=1.5,shape=lambda t,r:1.)
+  with part(f'bumper{s}',2):turn('w','greyrub',[(0,9),(13,7),(40,6),(44.6,10),(45,73),(43,79),(38,81),(0,81.6)],Fr((1482,s*559.5,520),(1,0,0),(0,0,-s)),(24,24,24,24)[lod],tol=1.5,shape=lambda t,r:1.)
   with part(f'bumper_axle{s}',1):turn('a','zinc',[(0,-13.6),(17,-13.6),(17,.4),(12,.6),(12,9.3),(0,9.3)],Fr((1482,s*559.5,520),(1,0,0),(0,0,-s)),16,shape=lambda t,q:1.)
   bolt(f'bumper_bolt{s}',face_y(1482,s*(641.1 if lod<2 else 637),520,s),17,7,upto=0)
   for i,(x,z) in enumerate(((-1446,582.6),(1474,741.2))):
@@ -139,7 +139,7 @@ def board(n,x,z,s):
  """n name, x middle, z foot of the board, s the end it looks out to."""
  def crest(y):return 448-5.5*(np.abs(y)/340)**2
  t=np.linspace(0,pi/2,8);r=44;yy=np.linspace(-540,540,13);top=[(-612.5,30)]+[(-612.5,390)]+[(-568.5-r*cos(a),392.6+r*sin(a)) for a in t]+[(y,crest(y)) for y in yy]+[(568.5+r*sin(a),392.6+r*cos(a)) for a in t]+[(612.5,390),(612.5,30)]
- with part(f'{n}_frame'):bar('f',E,ring(46,31,9,2),[(x,y,z+q) for y,q in top],(1,0,0),tol=(1.2,1.2,.45,1.2)[lod],least=((6,5),(6,5),(8,4),(6,5))[lod],caps=False)
+ with part(f'{n}_frame'):bar('f',E,ring(46,31,9,2),[(x,y,z+q) for y,q in top],(1,0,0),tol=(1.2,1.2,.52,1.2)[lod],least=((6,5),(6,5),(7,4),(6,5))[lod],caps=False)
  with part(f'{n}_low'):
   q=[(-30,0),(30,0),(34.5,3),(34.5,25),(31,30),(31,68),(29,70.5),(-29,70.5),(-31,68),(-31,30),(-34.5,25),(-34.5,3),(-30,0)]
   bar('l',E,q,[(x,629,z),(x,-629,z)],(1,0,0),tol=.8,least=(2,5))
@@ -200,7 +200,7 @@ def rails():
    k=face_y(arms[1]+52,s*559.2,548.,s) # latch with its pull knob
    with part(f'latch_{n}{s}',1):plate('l','zinc',rr(74,34,5,3),4,k.at(-8,0,-.2),.8)
    with part(f'latch_rod_{n}{s}',1):turn('r','zinc',[(5,3.6),(5,20)],k.at(8,0),14)
-   with part(f'latch_knob_{n}{s}',1):turn('k','black',[(5,18),(13.4,20.4),(16,24.6),(15.6,30),(12,34),(0,36)],k.at(8,0),16,tol=(.6,1.2,2.,1.)[lod],shape=lambda t,q:1.)
+   with part(f'latch_knob_{n}{s}',1):turn('k','black',[(5,18),(13.4,20.4),(16,24.6),(15.6,30),(12,34),(0,36)],k.at(8,0),(13,16,16,16)[lod],tol=(.6,1.2,2.,1.)[lod],shape=lambda t,q:1.)
    with part(f'arrow_{n}{s}',1):plate('a','push',rr(46,15,1.5,2),.2,face_y(arms[1]+52,s*546.4,512.,s),0,mat='Parts',dens=2.2)
 # drive --------------------------------------------------------------------------------------------------------
 def drive():
@@ -269,36 +269,117 @@ def topshape(x,y,g=None):
 def ztop(x,y):
  "Height of the bedding under any point, without the raised head end."
  g=np.minimum(642-np.abs(y),1404-np.abs(x-17));k=np.clip(g/ROLL,0,1);return ZE+44*np.sqrt(1-(1-k)**2)+topshape(x,y)*np.clip(g/(ROLL*.8),0,1)
+def gapR(x,y):
+ "Distance to the edge of the bed's outline with its rounded corners."
+ r=46.;dx,dy=1404-np.abs(x-17),642-np.abs(y);return np.where((dx<r)&(dy<r),r-np.hypot(r-dx,r-dy),np.minimum(dx,dy))
+def lay(x,y,extra=0.):
+ "Height of the bedding with an even roll along edges and corners; extra adds the wide folds of the blanket."
+ g=gapR(x,y);k=np.clip(g/ROLL,0,1);return ZE+44*np.sqrt(1-(1-k)**2)+(topshape(x,y)+extra)*np.clip(g/(ROLL*.8),0,1)
+def folds(x,y):
+ "Broad soft folds of a heavy wool blanket: drawn from the tucked foot corners inward, across the hollow where one lay, and pushed up below the turned end."
+ z=np.zeros(np.broadcast(x,y).shape)
+ for a,b,t,l,w,d in((-1130,-440,.70,300,46,11),(-1010,-300,.52,330,50,8),(-1140,430,-.72,310,48,11),(-960,300,-.45,330,52,8),(-640,-120,.16,420,60,8),(-420,250,-.22,400,58,9),(-150,-260,.34,360,56,10),(80,120,-.40,380,60,11),(330,-300,.85,300,52,10),(420,260,-.95,300,54,11),(230,-20,1.45,420,56,7),(520,40,1.62,460,44,10)):
+  u=(x-a)*cos(t)+(y-b)*sin(t);v=-(x-a)*sin(t)+(y-b)*cos(t)+26*np.sin(u/170+a);z=z+1.5*d*np.exp(-(u/l)**2)*(np.exp(-(v/w)**2)-.6*np.exp(-((v-1.5*w)/(1.2*w))**2))
+ return z
+RC=33.
+def turnin(dx):
+ "How far the cloth's side draws in at a distance from the end: evenly along the roll of the edge, so the weave is not pulled aslant."
+ return RC*(np.arccos(1-np.clip(dx/46,0,1))*2/pi-1)
+def wrap(x,ys,zs,out,extra,h):
+ """Rows of cloth across the bed: down one side, over the top, down the other. ys: places on the top, zs: heights on the walls from the lowest up,
+ out(x,z,side): how far the cloth stands off the wall. h: thickness over what lies below."""
+ dx=np.maximum(1404-np.abs(x-17),0);w=642+turnin(dx);R=[]
+ def col(y,z,x=x):R.append(BED(x,y,z))
+ for s in(-1,1):
+  c=[]
+  for z in zs:
+   zz=z(x,s) if callable(z) else np.full_like(x,float(z));c.append((s*(w+out(x,zz,s)),zz))
+  t=np.linspace(0,pi/2,7)[1:];rr=ROLL+h
+  for a in t:
+   yy=np.maximum(w-ROLL+0*x,0)+ROLL*cos(a);c.append((s*(yy+h*cos(a)),lay(x,s*yy,extra(x,s*yy))+h*sin(a)))
+  if s<0:
+   for q in c:col(*q)
+   for y in ys:q=np.full_like(x,y) if abs(y)<480 else np.sign(y)*(480+(abs(y)-480)*(w-ROLL-480)/(642-ROLL-480));col(q,lay(x,q,extra(x,q))+h)
+  else:
+   for q in c[::-1]:col(*q)
+ return np.array(R).transpose(1,0,2)
+def edges(P,tol,n,near=0):
+ "Columns a far level keeps, the two at the top of the walls always among them: the end piece is joined there."
+ m=P.shape[1];return sorted({*map(int,thin(P.transpose(1,0,2),TOL[lod]*tol)),1,m-2,n-1,m-n}|({n+6,n+7,m-n-7,m-n-8} if near and lod<1 else set())) if lod>1 or near and lod<1 else None
+FOLD,HEM_=884.,598. # where the blanket is turned back, and where its stitched end lies
+def blanket():
+ "Gray wool blanket, tucked under the mattress on three sides, corners at the foot folded as on a hospital bed."
+ X=np.unique(np.r_[-1387+ROLL*(1-np.cos(np.linspace(0,pi/2,6))),np.linspace(-1343,700,64)]);ys=np.linspace(-560,560,29)
+ def out(x,z,s):
+  k=np.clip((x+1387)/110,0,1)*np.sin(pi*np.clip((z-646)/(ZE-646),0,1))**.7;return np.where(x>699,-1.5,5+k*(10*np.sin(x/74+1.7*np.sin(x/210)+s)+5*np.sin(x/33+s*2)+8)) # its last edge lies against the mattress
+ zs=[646,662,700,745,785,ZE];P=wrap(X,ys,zs,out,folds,5.);n=len(zs)
+ with part('blanket',face=(0,0,1)):
+  rw=None if lod<2 else [int(np.abs(X-v).argmin()) for v in((-1387,-1343,-1018,-532,-402,-110,148,278,700) if lod<3 else (-1387,-1343,-1018,-532,-402,-110,148,278,700))] # the roll at the foot stays full
+  r,c=sheet('top','wool',P,C_,(11.6,10.,17.,4.)[lod],'v',1.,((20,17),(10,11),(5,7),(5,6))[lod],even=True,rows=rw,cols=edges(P,(11.6,1,22,4.)[lod],n,1))
+  y=np.r_[0,np.linalg.norm(np.diff(P,axis=0),axis=2).mean(1).cumsum()];far=thin(P,TOL[3]);k_=int(np.ceil(y[-1]/globals().get('PIECE',430)));e=sorted({0,len(X)-1}|{int(far[np.abs(y[far]-y[-1]*i/k_).argmin()]) for i in range(1,k_)})
+  for j in(0,-1): # the edge tucked under the mattress, laid out flat
+   for i,(a,b) in enumerate(zip(e,e[1:])):
+    q=[v for v in r if a<=v<=b];x_=X[q];y_=P[q,j,1];t=np.array([BED(x_,y_-(92 if j else -92),641.2),P[q,j]]).transpose(1,0,2);t=t[:,::-1] if j else t;sheet(f'tuck{j}{i}','wool',t,C_,.01,'v',1.,flat=np.stack([t[...,1],t[...,0]],-1),rows=range(len(q)),cols=(0,1))
+  def wall(x,z,s):
+   "How far the wall of this level stands off: a far level's wall is straight between the rows it keeps, and the folded corner lies on that."
+   if lod<2:return out(x,z,s)
+   q=X[r];w=turnin(1404-np.abs(q-17));return np.array([np.interp(a,q,out(q,np.full(len(q),b),s)+w) for a,b in zip(x,z)])
+  m=P.shape[1];ins=list(range(n-1,m-n+1));cc=sorted({0,m-2*n+1}|{k-n+1 for k in c if n-1<=k<=m-n});y0=P[0,ins,1];H=[ZE,745,646];F=[]
+  bow=5*np.sqrt(np.clip(1-(y0/np.abs(y0).max())**8,0,1))
+  for z in H:F.append(BED(-1387.-(0 if z==ZE else bow),y0,np.where(z==ZE,P[0,ins,2]-lift(-1387.),z)))
+  F.append(BED(np.full(len(ins),-1295.),y0,641.2));sheet('foot','wool',np.array(F)[::-1],C_,.01,'v',1.,rows=range(4) if lod<2 else (0,1,3),cols=cc)
+ for s in(-1,1): # mitred corner: the side hangs over the end layer and stops in a slanting fold
+  if lod>2:break
+  with part(f'blanket_corner{s}',2):
+   zs_=np.array([ZE-5,775.,735,690,647]);x0=-1384+(ZE-5-zs_)*.95;S_=[(5,.6),(-1,3.6),(1,7.6),(9,9.6),(38,8.2),(85,3.2),(120,-.5)];wd=np.clip((ZE+14-zs_)/90,.25,1)
+   xx=np.array([x0+u*(wd if u>2 else 1) for u,_ in S_]);hh=np.array([wall(x,zs_,s)+v for x,(_,v) in zip(xx,S_)]);G=BED(xx,s*(642+hh),np.repeat(zs_[None],len(S_),0));T_=np.stack([np.repeat(-zs_[None],len(S_),0),xx],-1);sheet('fold','wool',G if s<0 else G[:,::-1],C_,.01,'u',1.,flat=T_ if s<0 else np.stack([-T_[:,::-1,0],T_[:,::-1,1]],-1),rows=range(len(S_)) if lod<1 else (0,3,6),cols=range(5) if lod<1 else (0,2,4))
 def bedding():
- cushion('mattress_top',MAT,BED,ZE,44,ROLL,topshape,96,56,(7.,6.4,6.4,6.4)[lod],1.,'cloth',C_,False)
- n=8;L=[MAT[0]]
- for a,b in zip(MAT[:-1],MAT[1:]):m=max(1,int(np.hypot(*(b-a))//46));L+=[a+(b-a)*t for t in np.linspace(0,1,m+1)[1:]]
- L=np.array(L);l=np.concatenate([[0],np.hypot(*np.diff(L,axis=0).T).cumsum()]);per=l[-1];q=np.roll(L[:-1],-1,0)-np.roll(L[:-1],1,0);q=np.vstack([q,q[:1]]);nn=np.stack([q[:,1],-q[:,0]],1)/np.hypot(q[:,0],q[:,1])[:,None]
- wave=lambda z:5.5*np.sin(l/per*2*pi*13+1.5*np.sin(l/per*2*pi*5)+z/60)+4*np.sin(l/per*2*pi*31+z/34)
- rows=[(-110,641.0,0),(-46,641.0 if lod<3 else 630.,0),(-26,645.4,.2),(-10,656,.6),(-1.5,671,1),(1.2,700,1),(1.6,740,.9),(1.4,775,.5),(0,ZE,0)]+[(-62,ZE-6,0)]*(lod>2)
- P=np.array([BED((L+nn*(o+k*.62*wave(z))[:,None])[:,0],(L+nn*(o+k*.62*wave(z))[:,None])[:,1],z) for o,z,k in rows])
- cor=[int(np.abs(l-per*t).argmin()) for t in(.06,.19,.31,.44,.56,.69,.81,.94)]
- with part('mattress_side'):sheet('wall','cloth',P,C_,6.,'u',1.,(4,9),split=cor,rows=(1,3,8,9) if lod>2 else None)
- band();pillow()
-def band():
- "Top sheet turned down across the bed: rolled fold toward the pillow, loose hem toward the feet."
- a=np.linspace(0,pi/2,7);s=[(1,0,.0),(1,0,.35),(1,0,.7),(1,0,1.)]
- Y=[];Z=[];N=[]
- for z in(702,735,770,ZE):Y.append(-642);Z.append(('w',z));N.append((-1,0))
+ blanket();turned();linen();mattress();pillow()
+def across(name,kind,edge,hem,r,body,h0,upto=9,low=(702,716),steps=40,tol=2.8,least=(6,7),shut=True):
+ "Cloth folded over the bed from side to side: a rolled fold toward the pillow at x=edge, a cut end at x=hem toward the feet. h0 is what it lies on."
+ a=np.linspace(0,pi/2,7);Y=[];Z=[];N=[]
+ for z in(low[0],low[0]*.55+ZE*.45,low[0]*.25+ZE*.75,ZE):Y.append(-642);Z.append(('w',z));N.append((-1,0))
  for t in a[1:]:Y.append(-642+ROLL-ROLL*cos(t));Z.append(('t',0));N.append((-cos(t),sin(t)))
- for y in np.linspace(-585,585,40):Y.append(y);Z.append(('t',0));N.append((0,1))
+ for y in np.linspace(-585,585,steps):Y.append(y);Z.append(('t',0));N.append((0,1))
  for t in a[::-1][:-1]:Y.append(642-ROLL+ROLL*cos(t));Z.append(('t',0));N.append((cos(t),sin(t)))
- for z in(ZE,775,744,716):Y.append(642);Z.append(('w',z));N.append((1,0))
- Y=[Y[0]]+Y+[Y[-1]];Z=[('w',702)]+Z+[('w',716)];N=[N[0]]+N+[N[-1]];Y=np.array(Y);N=np.array(N);m=len(Y);w=np.linspace(-1,1,m);end=np.ones(m);end[[0,-1]]=.02 if lod<3 else -.35 # far away the hem goes into the mattress
- edge=884+9*np.sin(w*5.1+.4)+6*np.sin(w*13)-14*w**2;hem=598+12*np.sin(w*4.2+2)+7*np.sin(w*11+1)+16*w**2
- th=np.linspace(-pi/2,pi/2,6);prof=[('e',cos(t)*8.5,8.5+8.5*sin(t)) for t in th]+[('m',f,None) for f in(.05,.14,.26,.4,.55,.7,.83,.92,.96)]+[('h',0,3.6),('h',-1.2,1.8),('h',0,.2 if lod<3 else -14.)]
- R=[]
+ for z in(ZE,low[1]*.25+ZE*.75,low[1]*.55+ZE*.45,low[1]):Y.append(642);Z.append(('w',z));N.append((1,0))
+ Y=[Y[0]]+Y+[Y[-1]];Z=[('w',low[0])]+Z+[('w',low[1])];N=[N[0]]+N+[N[-1]];Y=np.array(Y);N=np.array(N);m=len(Y);w=np.linspace(-1,1,m);end=np.ones(m);end[[0,-1]]=.02 if lod<3 else -.35
+ e,q=edge(w),hem(w);th=np.linspace(-pi/2,pi/2,6);prof=[('e',cos(t)*r,r+r*sin(t)) for t in th]+[('m',f,None) for f in(.05,.14,.26,.4,.55,.7,.83,.92,.96)]+[('h',0,body*.45),('h',-1.2,body*.2),('h',0,.2 if lod<3 else -14.)];R=[]
  for k,f,h in prof:
-  if k=='e':x=edge-8.5+f;hh=np.full(m,h if lod<3 or h>1 else -14.)
-  elif k=='m':x=edge-9+(hem-edge+9)*f;hh=16.5-9*f+2.6*np.sin(w*17+f*5)*sin(pi*f)+2.2*np.sin(w*31-f*7)*sin(pi*f)+2*np.sin(f*14+w*3)*sin(pi*f)
-  else:x=hem+f;hh=np.full(m,h)
-  hh=hh*end;z=np.array([(Z[i][1] if Z[i][0]=='w' else float(ztop(x[i],Y[i]))) for i in range(m)]);R.append(BED(x,Y+N[:,0]*(hh+1.6),z+N[:,1]*hh))
- with part('turned_band',face=(0,0,1)):sheet('band','cloth',np.array(R),C_,2.8,'v',1.,(6,7),even=True)
+  if k=='e':x=e-r+f;hh=np.full(m,h if lod<3 or h>1 else -14.)
+  elif k=='m':x=e-r+(q-e+r)*f;b=sin(pi*f);hh=2*r-(2*r-body)*f+.16*body*(2.2*np.sin(w*17+f*5)+1.8*np.sin(w*31-f*7)+1.6*np.sin(f*14+w*3))*b
+  else:x=q+f;hh=np.full(m,h)
+  hh=(hh+h0)*end;z=np.array([(Z[i][1] if Z[i][0]=='w' else float(lay(x[i],Y[i]))) for i in range(m)]);R.append(BED(x,Y+N[:,0]*(hh+1.6),z+N[:,1]*hh))
+ with part(name,upto,face=(0,0,1)):R=np.array(R);sheet('band',kind,R,C_,tol,'v',1.,least,even=True,cols=edges(R,tol,5))
+def turned():
+ "The blanket's stitched end, turned back over itself."
+ across('blanket_turn','wool',lambda w:FOLD+9*np.sin(w*5.1+.4)+6*np.sin(w*13)-14*w**2,lambda w:HEM_+12*np.sin(w*4.2+2)+7*np.sin(w*11+1)+16*w**2,10.5,11.,5.,tol=(4.2,3.8,12.,5.5)[lod])
+def linen():
+ "White cotton: lower sheet over the mattress with a loose hem at the head end, upper sheet folded out over the blanket's edge."
+ across('sheet_fold','cloth',lambda w:FOLD+52+7*np.sin(w*4.4+1.2)+5*np.sin(w*12+.6)-10*w**2,lambda w:FOLD-40+0*w,3.2,5.,1.,2,(752,757),30,(4.6,4.6,7.,4.6)[lod],(4,7))
+ X=np.unique(np.r_[np.linspace(780,1377,22),1421-ROLL*(1-np.cos(np.linspace(0,pi/2,6)))]);ys=np.linspace(-560,560,23)
+ hem=lambda x,s:np.asarray(748+9*np.sin(x/88+s)+5*np.sin(x/37+2*s))
+ def out(x,z,s):k=np.clip((ZE-z)/90,0,1)*np.clip((1421-x)/60,0,1);return 2.6+k*(3.4+3*np.sin(x/52+s)+2.2*np.sin(x/23+2*s))
+ zs=[lambda x,s:hem(x,s)+3,hem,lambda x,s:hem(x,s)+20,788,ZE];P=wrap(X,ys,zs,out,lambda x,y:0*x,1.2)
+ for j,s in((0,-1),(-1,1)):P[:,j]=BED(X,s*(np.abs(P[:,1 if s<0 else -2,1])-2.6),hem(X,s)+4) # cut edge, turned to the mattress
+ n=len(zs)
+ with part('sheet',face=(0,0,1)):
+  r,c=sheet('top','cloth',P,C_,(5.4,5.,8.,3.2)[lod],'v',1.,((12,13),(5,10),(4,6),(3,6))[lod],even=True,cols=edges(P,(5.4,1,8.,3.2)[lod],n,1));m=P.shape[1];ins=list(range(n-1,m-n+1));cc=sorted({0,m-2*n+1}|{k-n+1 for k in c if n-1<=k<=m-n});y0=P[-1,ins,1]
+  k=np.clip(1-(y0/np.abs(y0).max())**8,0,1);b=np.sqrt(k);low=748+5*np.sin(y0/60)*k+(1-k)*np.where(y0<0,hem(1421.,-1)-748,hem(1421.,1)-748)
+  F=[BED(np.full(len(ins),1421.),y0,P[-1,ins,2]-lift(1421.)),BED(1421+3*b,y0,785.),BED(1421+4*b,y0,low),BED(1421+.6*b,y0,low+3)];sheet('end','cloth',np.array(F),C_,.01,'v',1.,rows=range(4) if lod<2 else (0,2),cols=cc)
+def mattress():
+ "Foam mattress in a navy nylon cover: boxed side between two sewn edges with cord, seen where the sheet hangs short."
+ def path(d,x0):
+  a=np.linspace(0,pi/2,(7,5,5,5)[lod]);u=max(0,-d-30);r=46+d+u;q=[(x0,-642-d)]+[(x0+(1375-x0)*k,-642-d) for k in(.3,.65)]+[(1375-u+r*sin(t),-596+u-r*cos(t)) for t in a]+[(1421+d,y) for y in(-200,200)];q+=[(1375-u+r*cos(t),596-u+r*sin(t)) for t in a]+[(x0+(1375-x0)*k,642+d) for k in(.65,.3)]+[(x0,642+d)];return np.array(q)
+ rows=[(-5,641),(-.6,645.5),(.8,741),(-14,763),(-130,ZE-6)] if lod<2 else [(-1,641),(.8,748),(-42,ZE-8)] # above the hem it steps back under the sheet, out of the way of the drawn-in corners
+ with part('mattress'):
+  P=np.array([BED(q[:,0],q[:,1],z) for q,z in((path(d,672.),z) for d,z in rows)]);_,c=sheet('side','nylon',P,C_,.8,'u',1.,(4,8 if lod<3 else 11),even=True,rows=range(len(rows)))
+  q,o=path(-44,672.)[c],path(rows[0][0],672.)[c];h=len(c)//2 # the cover's underside, laid out flat: head end and both sides in two halves
+  for n,k in(('under_a',slice(0,h+1)),('under_b',slice(h,None))):t=np.array([BED(v[k,0],v[k,1],641.) for v in(q,o)]);sheet(n,'nylon',t,C_,.01,'u',1.,flat=np.stack([[v[k,0],v[k,1]] for v in(q,o)]).transpose(0,2,1),rows=(0,1),cols=range(t.shape[1]))
+ if lod<3:
+  with part('mattress_cord',2):q=path(1.6,672.);along('c','nylon',ring(8.4,8.4,4.19,2 if lod<1 else 1),BED(q[:,0],q[:,1],652.),(0,0,1),caps=False,least=((8,8),(4,10),(4,4))[lod],tol=(.8,.8,1.6)[lod],mat=C_)
+ if lod<3:
+  with part('mattress_tag',2):plate('t','lawtag',rr(58,44,2,1) if lod<1 else box(58,44),.5,face_y(1010,-642.9,float(677+lift(1010)),-1),0,mat='Parts',dens=2.2)
 def pillow():
  a,b=196.,336.;cx,cy=1118.,28.;t0=radians(5)
  nu,nv=22,30;e=lambda n:np.sin(np.linspace(-pi/2,pi/2,n+1));U,Vv=np.meshgrid(e(nv),e(nu)) # U along y, V along x
@@ -306,11 +387,11 @@ def pillow():
  f=np.clip(1-np.abs(U)**2.5,0,1)**.68*np.clip(1-np.abs(Vv)**2.2,0,1)**.68;an=np.arctan2(Vv*a,U*b);rim=np.sqrt(np.maximum(U**2,Vv**2))
  up=126*f-30*ga(px+8,py-34,80,120)*f+6.*np.sin(an*17+1.3*np.sin(3*an))*np.exp(-((rim-.86)/.14)**2)*np.clip(f*2.4,0,1)-9*ga(px+92+.34*py,0*px,11,1)*f+6*ga(px+66+.34*py,0*px,13,1)*f-7*ga(px-74-.24*py,0*px,12,1)*f-9*ga(px-150,py+260,60,70)
  lo=20*f
- X=cx+px*cos(t0)-py*sin(t0);Yy=cy+px*sin(t0)+py*cos(t0);bed=ztop(X,Yy);mid=bed+3+16*(1-f)**2
+ X=cx+px*cos(t0)-py*sin(t0);Yy=cy+px*sin(t0)+py*cos(t0);bed=lay(X,Yy)+1.2;mid=bed+3+16*(1-f)**2
  top=mid+up;low=np.maximum(bed+.6,mid-lo)
  with part('pillow'):
   for m,z in(('top',top),('low',low)):
-   fl=np.stack([px,py],-1);sheet(m,'cloth',BED(X,Yy,z),C_,(2.2,3.2,3.4,2.2)[lod],'u',1.12 if m=='top' else .5,(5,5),flat=None)
+   fl=np.stack([px,py],-1);sheet(m,'cloth',BED(X,Yy,z),C_,(5.4,3.4,6.,2.6)[lod],'u',1.12 if m=='top' else .5,(5,5),flat=None)
  i=np.concatenate([[(0,j) for j in range(nv)],[(k,nv) for k in range(nu)],[(nu,j) for j in range(nv,0,-1)],[(k,0) for k in range(nu,0,-1)],[(0,0)]]);seam=np.array([BED(X,Yy,top)[tuple(q)] for q in i])
  with part('pillow_seam',1):along('rope','cloth',ring(7.4,7.4,3.6,2),seam,(0,0,1),caps=False,least=((12,4),(12,4),(8,4),(8,4))[lod],tol=3.,mat=C_)
 def model():
