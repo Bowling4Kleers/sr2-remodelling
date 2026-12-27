@@ -36,7 +36,17 @@ def bake(what,kind='EMIT',n=1):
  bpy.ops.object.bake(type=kind,margin=5,margin_type='EXTEND',use_clear=False);r=[]
  for i in imgs:N=i.size[0];a=np.zeros(N*N*4,'f');i.pixels.foreach_get(a);r.append(a.reshape(N,N,4)[::-1])
  print('BAKED',what,kind,flush=True);return r
-_near=bake('Position'),bake('Normal'),bake('Position','AO',48)
+def shade(n):
+ "Shading by what lies close. Glass and clear plastic let the light through: what lies behind them is measured once more with them seen through."
+ r=bake('Position','AO',n);C=[k for k in SHEETS if k in CFG.get('clear',())]
+ if not C:return r
+ back=[]
+ for (g,e,c),k in zip(_nodes,SHEETS):
+  if k in C:u=next(x for x in g.nodes if x.type=='OUTPUT_MATERIAL').inputs['Surface'];back.append((g,u.links[0].from_socket,u));g.links.new(g.nodes.new('ShaderNodeBsdfTransparent').outputs[0],u)
+ t=bake('Position','AO',n)
+ for g,a,u in back:g.links.new(a,u)
+ return [r[j] if k in C else t[j] for j,k in enumerate(SHEETS)]
+_near=bake('Position'),bake('Normal'),shade(48)
 _all=[[_near[0][j][...,:3]*1000,_near[1][j][...,:3],_near[2][j][...,0],_near[0][j][...,3]>.5] for j in range(len(SHEETS))]
 for m,a in zip(SHEETS,_all):np.save(D/f'art/{m}_near.npy',a[3]) # what the near level itself shows
 # Far levels close holes and straighten bends: they show spots the near level never does. Those spots are measured on the far level itself, so print, vents and stains land there too.
@@ -45,7 +55,7 @@ for _l in(1,2,3):
  if not len(_o.data.polygons):continue
  o.hide_render=True
  if q:q.hide_render=True
- bpy.ops.object.select_all(action='DESELECT');_o.select_set(True);bpy.context.view_layer.objects.active=_o;ready(_o);_far=bake('Position'),bake('Normal'),bake('Position','AO',24)
+ bpy.ops.object.select_all(action='DESELECT');_o.select_set(True);bpy.context.view_layer.objects.active=_o;ready(_o);_far=bake('Position'),bake('Normal'),shade(24)
  for j,a in enumerate(_all):
   _new=(_far[0][j][...,3]>.5)&~a[3]
   a[0][_new]=_far[0][j][...,:3][_new]*1000;a[1][_new]=_far[1][j][...,:3][_new];a[2][_new]=_far[2][j][...,0][_new];a[3]|=_new

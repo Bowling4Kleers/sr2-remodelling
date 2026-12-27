@@ -11,4 +11,4 @@ def build(l,name=None,mats=None,only=None,known=False):
  me.polygons.foreach_set('material_index',[list(SHEETS).index((T.get(S[i]) or stand_in(S[i],T))['mat']) for i in keep]);me.polygons.foreach_set('use_smooth',[True]*len(keep));me.update()
  o=bpy.data.objects.new(name,me);bpy.context.scene.collection.objects.link(o)
  b=bmesh.new();b.from_mesh(me);loose=[v for v in b.verts if not v.link_faces];bmesh.ops.delete(b,geom=loose,context='VERTS');bmesh.ops.triangulate(b,faces=[f for f in b.faces if len(f.verts)>4],quad_method='BEAUTY',ngon_method='BEAUTY');b.to_mesh(me);b.free()
- me.set_sharp_from_angle(angle=radians(CFG.get('sharp',(38,46,61,61))[l]));bpy.context.view_layer.objects.active=o;o.select_set(True);m=o.modifiers.new('n','WEIGHTED_NORMAL');m.keep_sharp=True;m.weight=60;bpy.ops.object.modifier_apply(modifier='n');return o
+ me.set_sharp_from_angle(angle=radians(CFG.get('sharp',(38,46,61,61))[l]));bpy.context.view_layer.objects.active=o;o.select_set(True);m=o.modifiers.new('n','WEIGHTED_NORMAL');m.keep_sharp=True;m.weight=CFG.get('edge_weight',60);bpy.ops.object.modifier_apply(modifier='n');return o
