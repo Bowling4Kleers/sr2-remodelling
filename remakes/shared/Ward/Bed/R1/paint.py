@@ -152,37 +152,87 @@ def crease(p,seed,mm,L,ang,amp):
  b=cv.filter2D(cv.GaussianBlur(a,(0,0),max(.6,mm*k*.6)),-1,ker,borderType=cv.BORDER_REFLECT);b=n(b);r=np.exp(-(b/.35)**2)-.35;return amp*cv.resize(cv.GaussianBlur(r,(0,0),max(.5,mm*k*.18)),(W_,H_),interpolation=cv.INTER_CUBIC)
 def cloth(p,w):
  """Washed white cotton: scanned weave, thread slubs, creases, then stains, yellowing, pilling and grey hems."""
- k0=p.key.split('/')[0];pil=k0.startswith('pillow');bandp=k0=='turned_band';side=k0=='mattress_side';a=n(p.S('Fabric032','Color',6,1));b=n(p.S('Fabric032','Roughness',6,1));c=full(p,(186,185,177))*(1+.045*a)[...,None];r=.88+.02*b;m=np.zeros(p.shape,'f');hm=np.zeros(p.shape,'f');s=p.slope('Fabric032',6,9.,1)+.5*p.slope('cotton_jersey',11,6.,2)
+ k0=p.key.split('/')[0];pil=k0.startswith('pillow');bandp=k0=='sheet_fold';side=k0=='sheet';wall=sat((np.abs(p.y)-634)/5)*sat((818-(p.z-lift(p.x)))/12);a=n(p.S('Fabric032','Color',6,1));b=n(p.S('Fabric032','Roughness',6,1));c=full(p,(186,185,177) if pil else (187,190,190))*(1+.045*a)[...,None];r=.88+.02*b;m=np.zeros(p.shape,'f');hm=np.zeros(p.shape,'f');s=p.slope('Fabric032',6,9.,1)+.5*p.slope('cotton_jersey',11,6.,2)
  mask=sat(.45+.45*n(p.S('SurfaceImperfections008',k=.55,i=21)));mask2=sat(.4+.5*n(p.S('SurfaceImperfections008',k=.7,i=22)))
  A_=1.15 if pil else 1.;hm+=mask*crease(p,1,9,150,.25,1.5*A_)+mask2*crease(p,2,7,110,1.85,1.2*A_)+.8*crease(p,3,5,60,2.6,.8*A_)+.6*crease(p,4,4,46,.95,.6*A_)
- if not pil and not side: # squares the sheet was folded into at the laundry
-  for x0 in(-1040,-560,-80,420):hm+=.9*ga(p.x-x0-2*np.sin(p.y/90),2.6)-.5*ga(p.x-x0-7,5)
+ if not pil and not bandp: # squares the sheet was folded into at the laundry
+  for x0 in(960,1290):hm+=.9*ga(p.x-x0-2*np.sin(p.y/90),2.6)-.5*ga(p.x-x0-7,5)
   for y0 in(-318,2,322):hm+=.8*ga(p.y-y0-2*np.sin(p.x/120),2.6)-.4*ga(p.y-y0-7,5)
- if k0=='mattress_top': # pulls running in from the tucked corners
-  for sx,sy in((-1,-1),(-1,1),(1,-1),(1,1)):
-   dx,dy=sx*(p.x-17-sx*1404),sy*(p.y-sy*642);d=np.hypot(dx,dy);an=np.arctan2(-dy,-dx);hm+=1.7*np.sin(an*23+.6*sx+d/160)*np.exp(-((d-150)/170)**2)
  stitch=np.zeros(p.shape,'f')
- if bandp:
-  e=p.t['h']-p.v;hem=ga(e-27,1.1);hm+=-1.1*hem+.5*step(e,27,25)*(e<27);stitch=hem*(np.sin(p.u*2.1)>-.2)
  if pil:
   t0=np.radians(5);X,Y=p.x-1118,p.y-28;yy=-X*np.sin(t0)+Y*np.cos(t0);e=yy+318
   for o in(24,28):l=ga(e-o,1.);hm-=.8*l;stitch=np.maximum(stitch,l*(np.sin((X*np.cos(t0)+Y*np.sin(t0))*2.1)>-.2))
- if side:
-  zz=p.z-lift(p.x);hm+=1.5*np.sin(p.x/21+1.2*np.sin(p.x/67)+p.y/21)*step(zz,760,660)*mask;l=ga(zz-668,1.2);hm-=.9*l;stitch=np.maximum(stitch,.6*l)
+ if side: # loose hem: folded over twice and sewn
+  zz=p.z-lift(p.x);sg=np.sign(p.y);head=p.x>1419.5;e=np.where(head,zz-748-5*np.sin(p.y/60),zz-748-9*np.sin(p.x/88+sg)-5*np.sin(p.x/37+2*sg));wl=np.maximum(wall,head*1.)
+  hm+=1.6*np.sin(p.x/21+1.2*np.sin(p.x/67)+p.y/21)*step(e,70,10)*mask*wl;l=ga(e-22,1.1)*wl;hm+=.5*step(e,22,20)*wl-1.0*l;stitch=l*(np.sin((p.x+p.y*head)*2.1)>-.2)
  c=c*(1-.10*stitch)[...,None];lowp=cv.GaussianBlur(hm,(0,0),max(.6,5*p.s));valley=sat((lowp-hm)*.45);c=c*(1-.17*valley)[...,None]
  if w:
   q=soil(p);far=n(p.S('SurfaceImperfections008',k=.35,i=41));c=c*(1+.018*q.cloud+.022*far)[...,None]
   if pil:X,Y=p.x-1106,p.y-60;body=np.exp(-(X/120)**2-(Y/160)**2)*sat(p.N[...,2]*1.5)
   else:body=np.exp(-((p.x-300)/620)**2-((p.y+20)/270)**2)*sat(p.N[...,2])
-  ye=sat(.26+.14*far+.85*body*(.75+.3*q.cloud));c=c*(1-ye[...,None]*np.array([.075,.115,.25],'f'));r=r-.23*sat(.22+.75*body+.22*q.cloud+.20*far) # cotton that has been lain on for years is flattened and slightly greasy, the rest stays dull
+  ye=sat(.26+.14*far+.85*body*(.75+.3*q.cloud));c=c*(1-(.62 if pil else .42)*ye[...,None]*np.array([.075,.115,.25],'f'));r=r-.23*sat(.22+.75*body+.22*q.cloud+.20*far) # cotton that has been lain on for years is flattened and slightly greasy, the rest stays dull
   # washed-out rims of old stains
   for x0,y0,R,t_ in(((1070,-40,52,.8),(1160,150,30,.6)) if pil else ((452,140,76,.9),(505,196,44,.8),(250,-250,108,.65),(-420,90,62,.5),(700,-330,40,.8),(660,210,56,.6),(-960,-300,84,.4),(1010,430,48,.6))):
    d=np.hypot(p.x-x0,(p.y-y0)*1.15)+.12*R*n(p.S('SurfaceImperfections008',k=2.6,i=int(R)))+.05*R*np.sin(np.arctan2(p.y-y0,p.x-x0)*5+R);up=sat(p.N[...,2]*2);c=mix(c,.60*t_*ga(d-R,2.6)*up,(148,112,66));c=mix(c,.15*t_*step(d,R,R*.55)*up,(164,134,88))
-  for x0,y0,R in(() if pil else ((388,-92,7),(401,-80,4),(377,-104,3),(415,-97,2.4),(842,286,5),(851,297,2.6))):d=np.hypot(p.x-x0,p.y-y0)+.5*n(p.S('SurfaceImperfections008',k=9,i=3));t=step(d,R,R-1.4)*sat(p.N[...,2]*2);c=mix(c,.62*t,(104,58,42));c=mix(c,.3*ga(d-R,1.),(92,48,34)) # small old blood spots
+  for x0,y0,R in(() if pil else ((985,-452,6),(997,-441,3.6),(976,-463,2.6),(1330,372,4))):d=np.hypot(p.x-x0,p.y-y0)+.5*n(p.S('SurfaceImperfections008',k=9,i=3));t=step(d,R,R-1.4)*sat(p.N[...,2]*2);c=mix(c,.62*t,(104,58,42));c=mix(c,.3*ga(d-R,1.),(92,48,34)) # small old blood spots
   pl=step(spots(p,9,2.2,.05)+.6*(body-.45),0,.4)*sat(.3+body);hm+=.35*pl;c=c*(1+.02*pl)[...,None];r=r+.03*pl
-  if side:
-   zz=p.z-lift(p.x);k=step(zz,730,655)*sat(.45+.35*q.film+.3*q.cloud);c=mix(c,.36*k,(128,117,98));k=sat(np.maximum(ga(zz-(770),26),ga(zz-690,16)))*sat(.1+.55*q.film)*(p.N[...,1]<-.5)*((np.abs(p.x-675)<400)|(np.abs(p.x+607)<400));c=mix(c,.40*k,(116,109,98)) # grey where the rails rub
-  if bandp:k=step(p.t['h']-p.v,16,2)*sat(.4+q.film);c=mix(c,.38*k,(132,122,104));k=step(p.v,24,8)*sat(.2+.6*q.film+.2*q.cloud);c=mix(c,.28*k,(150,132,100))
+  if side:k=step(e,34,4)*wl*sat(.35+.35*q.film+.3*q.cloud);c=mix(c,.36*k,(128,117,98));k=ga(zz-770,26)*sat(.1+.55*q.film)*wl*(np.abs(p.x-970)<300);c=mix(c,.36*k,(116,109,98)) # hem that has hung on the frame, gray where the rail rubs
+  if bandp:k=ga(p.x-930,9)*sat(.2+.6*q.film+.2*q.cloud);c=mix(c,.24*k,(150,132,100))
   g=sat(p.crease*.5+.9*sat(.74-p.ao))*(.5+.5*q.film);c=mix(c,.34*g,(104,96,84));c=mix(c,.10*sat(q.film*q.speck),(150,140,122));li=step(q.lint,.62,.9)*.4;c=mix(c,li*.5,(120,114,106))
  h=np.clip(.5+hm*p.s/7,0,1);return c,sat(r),m,h,s
+def arc(p):
+ "Way across the bed over the top and down the walls, and the same way in steps of the turned end (-1 to 1)."
+ zz=p.z-lift(p.x);a=np.abs(p.y);A_=np.where(zz<808,667+808-zz,np.where(a>598,598+69*np.arctan2(a-598,np.maximum(zz-808,1e-3))/(np.pi/2),a));A_=A_*np.where(p.y<0,-1,1)
+ k=[667+106,667+106*.55,667+106*.25,667]+[598+69*t/6 for t in(5,4,3,2,1,0)];X=[-v for v in k]+list(np.linspace(-585,585,40))+k[::-1];return A_,np.interp(A_,X,(np.arange(len(X))+1)/(len(X)+1)*2-1),zz
+def yarn(p,seed,ln,wd,turn=0.):
+ "Noise drawn out along the threads: ln mm long, wd mm wide."
+ g=np.random.default_rng(p.sseed+seed);a=g.standard_normal(p.shape,dtype='f');t=p.t['turned'];sx,sy=(wd,ln) if (p.t['grain']=='v')!=t else (ln,wd);return n(cv.GaussianBlur(a,(0,0),sigmaX=max(.35,sx*p.s),sigmaY=max(.35,sy*p.s)))
+def wool(p,w):
+ """White wool blanket: felted twill of undyed wool with a few darker natural hairs, raised nap, cream whip stitches round the cut end.
+ Then years of laundry: felted, pilled, gone cream in patches, flat where people sit, gray along the rails, a few old stains."""
+ k0=p.key.split('/')[0];A_,W_,zz=arc(p)
+ if k0=='blanket': # far levels have a smaller or no corner fold, so the cloth under it is not left dark
+  q=(p.x+1384-(803-zz)*.95);un=(zz<806)&(q>8)&(q<135)&(np.abs(p.y)>600)&(p.z>640);p.ao=np.where(un,np.maximum(p.ao,.8),p.ao);p.crease=np.where(un,0,p.crease)
+ a=yarn(p,1,1.15,.36);b=yarn(p,2,.45,.4);d=yarn(p,3,4.5,1.);far=n(p.S('SurfaceImperfections008',k=.35,i=41))
+ c=full(p,(213,213,208))*(1+.050*a+.045*b+.03*d+.006*far)[...,None];r=.95+.012*a;tw_=np.sin(2*np.pi*(p.su+p.sv*.62)/5.2+.9*n(p.S('SurfaceImperfections008',k=2.2,i=77)));c=c*(1+.030*tw_)[...,None];m=np.zeros(p.shape,'f');s=1.0*p.slope('Fabric036',5,8.,3)+.6*p.slope('cotton_jersey',9,7.,2);hm=.17*a+.14*b+.17*tw_
+ for i,(q,t,v) in enumerate((((1.1,.36),(150,136,112),.022),((1.4,.36),(226,222,210),.05),((.9,.36),(112,100,84),.006))):f=yarn(p,20+i,*q);f=f-np.quantile(f[::5,::5],1-v);c=mix(c,.5*step(f,-.15,.35),t) # single hairs of natural brown and bright white
+ fl=step(spots(p,31,2.3,.0014),0,.4);c=mix(c,.6*fl,(222,217,204));hm+=.35*fl # knots of undyed wool
+ mask=sat(.45+.45*n(p.S('SurfaceImperfections008',k=.55,i=21)));mask2=sat(.4+.5*n(p.S('SurfaceImperfections008',k=.7,i=22)))
+ hm+=mask*crease(p,1,34,300,.25,3.4)+mask2*crease(p,2,27,230,1.85,2.6)
+ if k0=='blanket':
+  for x0 in(-900,-330,250):hm+=1.1*ga(p.x-x0-3*np.sin(p.y/90),6)-.6*ga(p.x-x0-15,10)
+  for y0 in(-306,12,330):hm+=1.0*ga(p.y-y0-3*np.sin(p.x/120),6)-.5*ga(p.y-y0-15,10)
+  for sg in(-1,1): # drawn tight round the tucked corner
+   dx,dy=p.x+1387,sg*(-p.y*1+sg*642);dd=np.hypot(dx,dy);an=np.arctan2(dy,dx+1e-3);hm+=2.*np.sin(an*17+.6*sg+dd/170)*np.exp(-((dd-160)/150)**2)
+  tuck=step(zz,720,650);hm+=1.7*np.sin(p.x/27+1.3*np.sin(p.x/71)+p.y/27)*tuck*mask
+ if k0=='blanket_turn': # cut end wrapped in thick yarn
+  e=p.x-(598+12*np.sin(W_*4.2+2)+7*np.sin(W_*11+1)+16*W_**2);ph=(A_+.35*e)/7.6;lp=np.abs((ph%1)-.5)*2;j=int(3);l=step(lp,.80,.35)*step(e,12.5,10.5);edge_=step(e,4.5,1.5);tw=.5+.5*np.sin((A_*.6-e)*2.6);t_=np.maximum(l,edge_)
+  c=c*(1-t_[...,None])+np.array((186,172,142),'f')*(.80+.32*tw)[...,None]*t_[...,None];hm+=.9*l+.5*edge_-.7*ga(e-13.5,1.8);r=r-.05*t_
+ low=cv.GaussianBlur(hm,(0,0),max(.6,7*p.s));v_=sat((low-hm)*.32);hi=sat((hm-low)*.30);c=c*(1-.17*v_)[...,None]
+ if w:
+  q=soil(p);c=c*(1+.010*q.cloud+.012*far)[...,None];ye=sat(.14+.14*far+.12*q.cloud);c=c*(1-ye[...,None]*np.array([.02,.036,.085],'f')) # nap worn pale on the ridges
+  sat_=np.exp(-((p.x+120)/420)**2-((p.y+470)/190)**2)*sat(p.N[...,2]);c=mix(c,.15*sat_*(.9+.12*q.cloud),(158,148,130));r=r-.06*sat_ # edge where people sit down
+  pl=spots(p,9,2.4,.03)+.5*(sat_-.4);pl=step(pl,0,.45);hm+=.42*pl;c=c*(1+.035*pl)[...,None] # pills
+  for x0,y0,R,t_,cc in((-520,180,74,.55,(150,118,74)),(-470,232,38,.5,(150,118,74)),(300,-330,58,.45,(142,118,84)),(-1010,-210,46,.4,(140,122,94)),(130,392,33,.6,(128,92,62)),(760,-160,40,.4,(146,120,82))):
+   dd=np.hypot(p.x-x0,(p.y-y0)*1.15)+.14*R*n(p.S('SurfaceImperfections008',k=2.6,i=int(R)))+.05*R*np.sin(np.arctan2(p.y-y0,p.x-x0)*5+R);up=sat(p.N[...,2]*2);c=mix(c,.42*t_*ga(dd-R,3.4)*up,cc);c=mix(c,.26*t_*step(dd,R,R*.5)*up,cc) # tide lines
+  dr=step(spots(p,17,4.5,.0009),0,.5)*sat(p.N[...,2]*2);c=mix(c,.5*dr,(136,116,86));hm+=.2*dr # crusted drops of food
+  li=step(q.lint,.52,.86);c=mix(c,.20*li,(118,112,104));c=mix(c,.05*sat(q.film+.15*q.cloud)*sat(p.N[...,2]),(152,144,128)) # dark lint and dust show on white wool
+  g=sat(p.crease*.5+.9*sat(.74-p.ao))*(.5+.5*q.film);c=mix(c,.30*g,(112,102,86))
+  k=ga(zz-775,30)*sat(.15+.6*q.film)*sat(1-p.N[...,2]*1.6)*(((np.abs(p.x-675)<400)|(np.abs(p.x+607)<400))*1.);c=mix(c,.38*k,(122,115,102));r=r-.05*k # gray where the rails rub
+ h=np.clip(.5+hm*p.s/7,0,1);return c,sat(r),m,h,s
+def nylon(p,w):
+ "Coated navy nylon of an institution mattress: tight weave, seam along the boxed side, small gathers at the cord, gray rubs."
+ zz=p.z-lift(p.x);way=p.x+p.y;a=n(p.S('Fabric032','Roughness',9,1));far=n(p.S('SurfaceImperfections008',k=.5,i=41));cord=p.key.startswith('mattress_cord')
+ c=full(p,(27,29,49))*(1+.05*a+.03*far)[...,None];r=.50+.03*a;m=np.zeros(p.shape,'f');s=.8*p.slope('Fabric032',9,6.,1);hm=crease(p,1,12,90,1.35,1.2)*sat(.5+.4*far)
+ if not cord:
+  g=step(zz,690,655);hm+=1.0*np.sin(way/7.5+1.4*np.sin(way/29))*g*sat(.55+.4*far);l=ga(zz-706,1.);hm+=.55*step(zz,706,708)-.9*l;st=l*(np.sin(way*1.9)>-.25);c=c*(1-.35*l)[...,None];c=mix(c,.55*st,(74,78,104));hm+=.35*st;hm-=1.*ga(zz-658.4,2.4)
+ if w:
+  q=soil(p);c=c*(1+.05*q.cloud)[...,None];ru=sat(p.S('Scratches003',k=1.4,i=66)*1.4)*sat(.3+.5*q.cloud);c=mix(c,.20*ru,(112,113,122));r=r+.10*ru
+  c=mix(c,.11*sat(q.film*.6+.3*far),(98,96,98));r=r+.12*sat(q.film);cr=step(p.crest+.25*q.cloud,.35,.9);c=mix(c,.34*cr,(92,94,108)) # coating rubbed gray
+  g=sat(p.crease*.6+.9*sat(.7-p.ao));c=mix(c,.30*g,(48,44,42));dr=step(spots(p,17,5,.003),0,.4);c=mix(c,.42*dr,(132,126,116));r=r+.15*dr;li=step(q.lint,.6,.9);c=mix(c,.5*li,(170,168,164))
+ h=np.clip(.5+hm*p.s/7,0,1);return c,sat(r),m,h,s
+def lawtag(p,w):
+ im=Image.new('RGB',(1160,880),(214,211,200));d=ImageDraw.Draw(im);k=(34,34,38);f=font('arialbd.ttf',150);d.text((580,110),'ULTOR',font=f,fill=k,anchor='mm');d.line((60,205,1100,205),fill=k,width=8)
+ for y,t,z in((275,'HOSPITAL MATTRESS',84),(375,'ALL NEW MATERIAL',74),(465,'POLYURETHANE FOAM  100%',68),(555,'36 x 82 x 6 IN.',74),(655,'MEETS 16 CFR 1632',68),(755,'DO NOT REMOVE THIS TAG',68)):d.text((580,y),t,font=font('arialbd.ttf',z),fill=k,anchor='mm')
+ d.rectangle((24,24,1135,855),outline=(120,118,112),width=5);return paperlike(p,im,w,(200,196,184))
 if __name__=='__main__':run(globals())

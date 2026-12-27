@@ -15,10 +15,10 @@ def touch(p,q,c,r,k):
  g=sat(p.S('Fingerprints002',k=7,i=7)*1.5);k=sat(k);c=mix(c,.26*k,(116,96,72));c=mix(c,.16*k*g,(90,73,53));return c,r+.17*k*g-.04*k
 def face0(p):return (p.N[...,1]<-.9)&p.on if hasattr(p,'on') else p.N[...,1]<-.9
 def urea(p,w):
- c,r,m,h,s=body(p,w,(188,180,165));x,z,out=p.x,p.z,-p.y
+ c,r,m,h,s=body(p,w,(176,165,154));x,z,out=p.x,p.z,-p.y
  if not w:return c,sat(r),m,h,s
  for sz,t in((1,.18),(-1,1.35)): # under each screw head: the head itself, for far levels that leave the screw out
-  X,Z=x,z-sz*30.15*Q;R=np.hypot(X,Z);k=face0(p)*(R<3.7*Q);p.ao=np.where(k,1.,p.ao);p.crease=p.crease*(1-k);d=np.abs(X*np.cos(t)-Z*np.sin(t));c=mix(c,k*1.,(166,157,138));c=mix(c,k*(d<.62*Q)*.85,(84,68,52));c=mix(c,k*(R>3.2*Q)*.6,(104,86,64))
+  X,Z=x,z-sz*30.15*Q;R=np.hypot(X,Z);k=face0(p)*(R<3.7*Q);p.ao=np.where(k,1.,p.ao);p.crease=p.crease*(1-k);d=np.abs(X*np.cos(t)-Z*np.sin(t));c=mix(c,k*1.,(170,159,147));c=mix(c,k*(d<.62*Q)*.85,(84,68,52));c=mix(c,k*(R>3.2*Q)*.6,(104,86,64))
  q=clean_soil(p);f=cl(p,1.6,81);face=step(p.N[...,1],-.75,-.95);up=sat(p.N[...,2]);dn=sat(-p.N[...,2])
  c=c*(1-sat(.35+.3*f)[...,None]*np.array([.015,.025,.055],'f'));r=r+.05*sat(q.film)+.03*f
  c,r=touch(p,q,c,r,np.exp(-(x/27)**2-((z+4)/34)**2)*(.8+.25*f));c,r=touch(p,q,c,r,.7*np.exp(-((x-30)/15)**2-((z-4)/26)**2))
@@ -33,25 +33,25 @@ def urea(p,w):
 def dark(p,w):
  c=full(p,(24,22,20));return c,np.full(p.shape,.9,'f'),np.zeros(p.shape,'f'),.5+.01*n(p.S('SurfaceImperfections008',k=4,i=3)),np.zeros((*p.shape,2),'f')
 def lever(p,w):
- c,r,m,h,s=body(p,w,(198,190,174));x,z,out=p.x,p.z,-p.y;a=radians(27.);C0=1.7*Q;L=z*np.sin(a)+(out-C0)*np.cos(a);V=z*np.cos(a)-(out-C0)*np.sin(a) # along the lever, across it
+ c,r,m,h,s=body(p,w,(204,199,189));x,z,out=p.x,p.z,-p.y;a=radians(28.);C0=4.8*Q;L=z*np.sin(a)+(out-C0)*np.cos(a);V=z*np.cos(a)-(out-C0)*np.sin(a) # along the lever, across it
  on=p.key.startswith('lever')
  if on: # moulded ON under the root, read while the lever stands up
-  k=60;im=Image.new('L',(8*k,4*k),0);ImageDraw.Draw(im).text((4*k,2*k),'ON',font=A_(2.9*k),fill=255,anchor='mm');t=stamp(p,im,8.,4.,np.clip(x/Q+4,0,8),np.clip(L/Q-6.3,0,4))/255*(V<0)*(np.abs(p.N[...,0])<.5);h=h+.55*t;c=c*(1+.05*t)[...,None]
+  k=60;im=Image.new('L',(9*k,5*k),0);ImageDraw.Draw(im).text((4.5*k,2.5*k),'ON',font=A_(4.1*k),fill=255,anchor='mm');im=im.resize((int(5.2*k),5*k));t=stamp(p,im,5.2,5.,np.clip(x/Q+2.6,0,5.2),np.clip(z/Q+4.0,0,5))/255*(out<C0+2.1*Q)*(np.abs(p.N[...,0])<.5)*(p.N[...,1]<-.7);h=h+.55*t;c=c*(1+.05*t)[...,None]
  if w:
   q=clean_soil(p);c=c*(1-sat(.4+.3*cl(p,1.8,81))[...,None]*np.array([.02,.04,.09],'f'))
   if on:
-   k=step(L/Q,9.,18.)*sat(.7+.3*q.cloud);c=mix(c,.13*k,(140,116,84));r=r-.09*k # polished by thumbs
-   c=mix(c,.5*step(L/Q,5.6,3.4)*sat(.55+.5*q.film),(92,69,46));k=sat(p.crease)*step(L/Q,12,10);c=mix(c,.65*k,(104,76,48)) # dirt at the neck and in the letters
-   k=arcs(p,x,L,9,6,12,28,(3,10),(.08,.2),1.);c=mix(c,.3*k,(222,217,205))
+   k=step(L/Q,6.,12.)*sat(.7+.3*q.cloud);c=mix(c,.13*k,(140,116,84));r=r-.09*k # polished by thumbs
+   c=mix(c,.5*step(L/Q,2.6,-.4)*sat(.55+.5*q.film),(92,69,46));k=ga(z-1.5*Q,.55)*(out<C0+3*Q)*sat(.5+.6*q.film);c=mix(c,.45*k,(104,76,48));p.crease=p.crease*.15 # dirt at the neck and in the letters
+   k=arcs(p,x,L,9,6,8,18,(3,10),(.08,.2),1.);c=mix(c,.3*k,(222,217,205))
   elif p.key.startswith('drum'):k=sat(np.abs(z)/(5.6*Q))**3*sat(.5+.4*q.film);c=mix(c,.5*k,(82,60,40));r=r+.2*k
   else: # frame: brown at the outer hair gap and packed in the lower end, clean on its ridge
-   ho=np.maximum(np.abs(x)-4.93*Q,np.abs(z)-11.7*Q);hi=np.maximum(np.abs(x)-4.6*Q,np.abs(z)-8.25*Q);k=np.exp(-np.abs(ho)/.45)+.7*np.exp(-np.abs(hi)/.4)+.45*step(-z,6.5*Q,9*Q)*(hi<0);c=mix(c,sat(.62*k)*sat(.6+.45*q.film),(88,65,43));r=r+.2*sat(k)
+   ho=np.maximum(np.abs(x)-4.93*Q,np.abs(z)-11.7*Q);hi=np.maximum(np.abs(x)-2.95*Q,np.abs(z)-9.*Q);k=np.exp(-np.abs(ho)/.45)+.7*np.exp(-np.abs(hi)/.4)+.45*step(-z,7.5*Q,9.*Q)*(hi<0);c=mix(c,sat(.62*k)*sat(.6+.45*q.film),(88,65,43));r=r+.2*sat(k)
   c,r,m,h,s=dirt(p,q,c,sat(r),m,h,s,grime=(84,64,46))
  return c,sat(r),m,h,s
 def screw(p,w):
- c,r,m,h,s=body(p,w,(174,167,152))
+ c,r,m,h,s=body(p,w,(174,163,152))
  if w:
-  q=clean_soil(p);sl=p.key.split('/')[1].startswith('slot');k=sat(p.crest*1.5)*sat(.5+.6*q.cloud);c=mix(c,.75*k,(172,160,124));m=m+.8*k;r=r+.05*k # paint gone where the driver bites
+  q=clean_soil(p);sl=p.key.split('/')[1].startswith('slot');k=sat(p.crest*1.5)*sat(.5+.6*q.cloud);c=mix(c,.30*k,(172,160,124));m=m+.3*k;r=r+.05*k # paint gone where the driver bites
   k=sat(p.crease*1.2+.9*sl)*sat(.65+.4*q.film);c=mix(c,.78*k,(74,56,40));r=r+.3*k
  return c,sat(r),sat(m),h,s
 if __name__=='__main__':run(globals())
