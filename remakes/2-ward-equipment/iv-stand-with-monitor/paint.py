@@ -41,7 +41,7 @@ def chrome(p,w):
  c,r,m,h,s=metal(p,w,(172,173,174),'Metal049B',5.,1.6,.20,.03,.25,0.,.5);k0=p.key.split('/')[0]
  if not w:return c,r,m,h,s
  q=soil(p);far=n(p.S('SurfaceImperfections008',k=.5,i=81));flatbar=k0.startswith('bar')
- pit=step(spots(p,3,1.5,.05)+.62*step(p.z,130,85)*sat(q.cloud*.9+.05)+.1*q.cloud-.52,0,.45)
+ pit=step(spots(p,3,1.5,.022)+.62*step(p.z,130,85)*sat(q.cloud*.9+.05)+.1*q.cloud-.52,0,.45)
  if k0=='pole':
   g=np.random.default_rng(12);an=np.arctan2(p.y,p.x);k=np.zeros(p.shape,'f')
   for _ in range(90):a0,z0,l=g.uniform(-3.14,3.14),g.choice([g.uniform(1010,1330),g.uniform(300,1900)],p=[.6,.4]),g.uniform(20,170);k=np.maximum(k,g.uniform(.25,1.)*ga(np.angle(np.exp(1j*(an-a0)))*16-.01*(p.z-z0),g.uniform(.2,.7))*step(np.abs(p.z-z0),l*.5,l*.2))
@@ -60,18 +60,42 @@ def chrome(p,w):
  if k0.startswith('hook'):k=np.exp(-((np.abs(p.x)-172)/26)**2)*step(p.z,1884,1872)*sat(.5+.4*q.cloud);r=r-.06*k;c=c*(1-.12*k)[...,None];k=ga(np.abs(p.x)-17,3)*sat(.3+.6*q.film);c=mix(c,.7*k,(112,70,40));m=m*(1-.7*k);r=r+.35*k
  c=mix(c,.8*pit,(86,58,40));m=m*(1-.85*pit);r=r+.4*pit;h=h-.05*pit;f=sat(q.film*.8+.4*q.hand);c=mix(c,.12*f,(130,124,112));r=r+.10*f;return c,sat(r),m,h,s
 def zinc(p,w):return metal(p,w,(164,164,159),'Metal041A',5.,2.4,.40,.06,.5,1.1,.8)
+def bright(p,w):
+ "Bright zinc of the caster forks: still shiny, dull film, a little rust only round the axle and along the cut edges."
+ c,r,m,h,s=metal(p,w,(206,208,208),'Metal049B',5.,2.,.22,.025,.10,.12,.3)
+ if w:
+  q=soil(p);R,v,an=wheel(p);k=sat(.25+.5*q.film+.3*q.cloud);c=mix(c,.22*k,(122,116,104));r=r+.10*k;k=sat(.9*ga(R-9.5,2.6)*(p.z<40)+.5*p.crease)*sat(.2+.6*q.film+.3*q.cloud);c=mix(c,.6*k,(112,74,46));m=m*(1-.6*k);r=r+.2*k
+ return c,sat(r),sat(m),h,s
 def thread_zinc(p,w):
  c,r,m,h,s=zinc(p,w);a=p.y;t=np.abs(((a/1.6)%1)-.5)*2;h=h+.22*(t-.5);c=c*(1-.28*step(t,.35,.1))[...,None]
  if w:q=soil(p);k=sat(.4+q.film)*step(t,.6,.2);c=mix(c,.6*k,(48,42,34));r=r+.1*k
  return c,sat(r),m,h,s
-def caster(p,w):
- c,r,m,h,s=plastic(p,w,(42,42,43),.6,relief=12.);k0=p.key
+AXLE=[(250,0,10),(0,250,-22),(-250,0,184),(0,-250,31)]
+def wheel(p):
+ "Which caster, distance from its axle, place across the wheel."
+ i=int(np.argmin([np.hypot(p.x.mean()-a,p.y.mean()-b) for a,b,_ in AXLE]));X,Y,t=AXLE[i];t=np.radians(t);u=(p.x-X)*np.cos(t)+(p.y-Y)*np.sin(t)+23;return np.hypot(u,p.z-25),-(p.x-X)*np.sin(t)+(p.y-Y)*np.cos(t),np.arctan2(p.z-25,u)
+def tread(p,w):
+ "Gray rubber tire: dull where it rolls, small flat cuts, dust pressed in."
+ a=n(p.S('Rubber004','Roughness',7,3));c=full(p,(92,91,93))*(1+.02*a)[...,None];r=.66+.04*a;m=np.zeros(p.shape,'f');h=.5+.01*a;s=p.slope('Rubber004',8,9.,4)
+ if not w:return c,r,m,h.astype('f'),s
+ q=soil(p);R,v,an=wheel(p);T=step(R,23.6,24.8);c=c*(1+.05*q.cloud)[...,None];k=T*sat(.55+.4*q.film+.2*q.cloud);c=mix(c,.42*k,(122,115,103));r=r+.1*k;s=s*(1-.35*T)[...,None]
+ g=step(spots(p,6,1.5,.03),0,.4)*T;c=mix(c,.7*g,(60,57,53));h=h-.10*g;k=(1-T)*sat(.35+.6*q.film);c=mix(c,.38*k,(118,110,96));r=r+.08*k;k=ga(R-19.6,.9)*sat(.5+q.film);c=mix(c,.55*k,(58,53,46));return c,sat(r),m,h.astype('f'),s
+def hub(p,w):
+ "Pale gray wheel body, hair and oily dirt round the axle."
+ a=n(p.S('Plastic013B','Roughness',5,3));c=full(p,(150,154,157))*(1+.02*a)[...,None];r=.5+.03*a;m=np.zeros(p.shape,'f');h=.5+.006*a;s=p.slope('Plastic010',6,8.5,4)
+ if not w:return c,r,m,h.astype('f'),s
+ q=soil(p);R,v,an=wheel(p);k=sat(1.2*step(R,12,7.4)+.7*ga(R-16.6,1.6))*sat(.5+.6*q.film+.3*q.cloud);c=mix(c,.7*k,(72,65,56));r=r+.18*k;b=np.sin(R*7+1.7*np.sin(an*3))*step(R,11.5,8.5);c=c*(1-.14*sat(b))[...,None];h=h+.03*b;k=sat(.3+.4*q.film);c=mix(c,.35*k,(120,112,98));k=sat(p.crest*(.4+.5*q.cloud));c=mix(c,.4*k,(184,186,184));return c,sat(r),m,h.astype('f'),s
+def enamel(p,w):
+ "Gray enamel on the flat legs with a faint hammered skin: shoe rubber on top, chips along the edges, rust at the welds and nuts."
+ a=n(p.S('PaintedMetal010','Roughness',5,61));b=n(cv.GaussianBlur(np.random.default_rng(p.seed).standard_normal(p.shape,dtype='f'),(0,0),.6*p.s));c=full(p,(120,116,117))*(1+.016*a+.02*b)[...,None];r=.40+.03*a;m=np.zeros(p.shape,'f');h=(.5+.03*b).astype('f');s=.6*p.slope('Plastic010',4,8.,64)
  if not w:return c,r,m,h,s
- q=soil(p)
- if k0.startswith('wheel') and p.t['w']>120 and p.t['h']<40:t=step(np.abs(p.v-p.t['h']/2),7.5,4.5);c=mix(c,.55*t,(76,73,69));r=r-.14*t;s=s*(1-.7*t)[...,None];g=step(spots(p,6,1.6,.04),0,.4)*t;c=mix(c,.8*g,(132,124,110));h=h-.05*g
- if k0.startswith('hood'):k=sat(sat(p.S('Scratches002',k=6,i=8)*1.8)*sat(.5+.4*q.cloud)+.5*step(spots(p,8,3,.06),0,.5));c=mix(c,.5*k,(128,125,118));h=h-.04*k
- k=sat(1.2*sat(.7-p.ao))*sat(.4+.8*q.film);c=mix(c,.65*k,(118,111,99));r=r+.2*k;return c,sat(r),m,h,s
-def thread(p,w):a=np.sin(p.v*9+1.4*np.sin(p.u*.7));c=full(p,(96,44,36))*(1+.16*a)[...,None];return c,np.full(p.shape,.9,'f'),np.zeros(p.shape,'f'),.5+.12*a,p.slope('Rubber004',5,6,4)
+ q=soil(p);top=p.key.startswith('bar_top');A_,B_=(p.x,p.y) if top else (p.y,-p.x);up=sat(p.N[...,2]);far=n(p.S('SurfaceImperfections008',k=.5,i=81));c=c*(1+.04*q.cloud+.05*far)[...,None]
+ g=np.random.default_rng(p.seed+3);k=np.zeros(p.shape,'f')
+ for _ in range(34):x0,y0,an,l,bb=g.uniform(-270,270),g.uniform(-24,24),g.normal(.2,.8),g.uniform(12,70),g.uniform(.5,2.2);u=(A_-x0)*np.cos(an)+(B_-y0)*np.sin(an);v=-(A_-x0)*np.sin(an)+(B_-y0)*np.cos(an);k=np.maximum(k,g.uniform(.3,1)*ga(v,bb)*step(np.abs(u),l*.5,l*.15)*sat(.3+.9*q.film))
+ c=mix(c,.7*k*up,(46,44,42));r=r+.08*k*up;sr=sat(p.S('Scratches003',k=2,i=66)*1.5)*sat(.3+.5*q.cloud);c=mix(c,.45*sr,(158,155,150));h=h-.03*sr
+ d=ga(np.hypot(p.x,p.y)-25,7) if top else np.exp(-np.maximum(0,np.abs(A_)-25)/8);nut=sum(ga(np.hypot(A_-x,B_)-9.5,3.6) for x in(-250,250));ru=sat(d+nut)*sat(.3+.4*q.cloud+.5*q.film)*up;c=mix(c,.75*ru,(116,72,42));r=r+.25*ru
+ dirty=up*sat(.35+.5*q.film+.3*far);c=mix(c,.34*dirty,(84,76,66));r=r+.10*dirty
+ c,r,m,h=chips(p,q,c,r,m,h,1.35*p.crest*(.5+.45*q.cloud)+.35*step(np.abs(A_),240,275)+.05,4.,.7);return dirt(p,q,c,sat(r),m,h,s)
 def rubber(p,w):return plastic(p,w,(46,45,44),.74,'Rubber004',1.,9.)
 def black(p,w):
  c,r,m,h,s=plastic(p,w,(43,43,42),.55,relief=12.)
@@ -82,7 +106,7 @@ def black(p,w):
 def olive(p,w):
  "Olive machine paint over milled aluminium."
  a=n(p.S('PaintedMetal014','Roughness',6,61));c=full(p,(112,112,82))*(1+.02*a+.02*n(p.S('Metal041A','Color',5,62)))[...,None];r=.50+.04*a;m=np.zeros(p.shape,'f');h=np.full(p.shape,.5,'f')+.006*a;s=1.4*p.slope('PaintedMetal014',7,8.,64);k0=p.key.split('/')[0]
- inner=(np.hypot(p.x,p.y)<17.4)|((p.x>0)&(np.abs(p.y)<17.2)&(np.abs(p.N[...,1])>.8)) if k0=='block' else np.zeros(p.shape,bool)
+ inner=(np.hypot(p.x,p.y)<18.2)|((p.x<0)&(np.abs(p.y)<17.2)&(np.abs(p.N[...,1])>.8)) if k0=='block' else np.zeros(p.shape,bool)
  saw=np.sin(p.z*4.2+.5*np.sin(p.x*.3));h=h+.03*saw*inner;c=c*(1+.05*saw*inner)[...,None]
  if not w:return c,r,m,h,s
  q=soil(p);c=c*(1+.05*q.cloud)[...,None];edge=0.
@@ -91,7 +115,8 @@ def olive(p,w):
  k=marks(p,31,16,10,60,.4,1.8);c=mix(c,.55*k,(158,157,136));r=r+.06*k
  ring_=ga(np.hypot(p.x,p.z-1095.5)-14,5)*(p.N[...,1]<-.6)*sat(.5+.4*q.cloud);c=mix(c,.6*ring_,(150,150,142));m=m+.5*ring_;r=r-.1*ring_ # knob rubs here
  k=sat(np.exp(-np.maximum(np.hypot(p.x,p.y)-17.5,0)/4)*(p.N[...,2]>.5)+.5*p.crease)*sat(.4+q.film);c=mix(c,.7*k,(58,48,36));r=r+.15*k
- if k0=='tab':k=np.exp(-np.maximum(np.hypot(p.x,mon(p)[1]-103)-22.4,0)/2.5);c=mix(c,.4*k,(76,72,54))
+ if k0=='tab': # black where the screw and the foot of the monitor work on the sheet
+  u_,v_,d_=mon(p);k=np.exp(-np.maximum(np.hypot(u_,v_-31)-7,0)/2.5)*(d_<-8)*sat(.5+q.film);c=mix(c,.6*k,(66,62,48));r=r+.1*k;k=(d_>-8)*sat(.3+.6*q.film+.3*q.cloud);c=mix(c,.3*k,(84,80,62))
  return dirt(p,q,c,sat(r),sat(m),h,s)
 def marks(p,seed,n_,L0,L1,b0,b1,tilt=.4):
  L,S=max(p.t['w'],p.t['h']),min(p.t['w'],p.t['h']);u,v=(p.u,p.v) if p.t['w']>=p.t['h'] else (p.v,p.u);g=np.random.default_rng(p.seed+seed);k=np.zeros(p.shape,'f')
@@ -162,7 +187,7 @@ def screen_art():
 def screen(p,w):
  a=screen_art();H,W=a.shape;u,v,_=mon(p);x,y=(u/47+.5)*W,(.5-(v-143)/55)*H;i,j=np.clip(x.astype(int),0,W-1),np.clip(y.astype(int),0,H-1);on=a[j,i];fx,fy=np.abs(x%1-.5),np.abs(y%1-.5);cell=1-.75*step(np.maximum(fx,fy),.36,.5) if p.s>5 else 1.
  on=on*(1-.55*(i==121));on=np.maximum(on,.05);sh=.55*ga(np.maximum(0,170.6-v),1.6)
- e=np.array([14,24,19],'f')+(np.array([70,190,95],'f')-np.array([14,24,19],'f'))*(on*cell)[...,None];e=e*(1-sh)[...,None];blur=cv.GaussianBlur(on.astype('f'),(0,0),1.4*p.s*.35);e=e+blur[...,None]*np.array([7,20,10],'f')
+ e=np.array([20,44,29],'f')+(np.array([70,190,95],'f')-np.array([20,44,29],'f'))*(on*cell)[...,None];e=e*(1-sh)[...,None];blur=cv.GaussianBlur(on.astype('f'),(0,0),1.4*p.s*.35);e=e+blur[...,None]*np.array([7,20,10],'f')
  c=full(p,(26,30,28));r=np.full(p.shape,.14,'f');m=np.zeros(p.shape,'f');h=np.full(p.shape,.5,'f');s=p.S('Plastic010','Normal',9,3)*0
  if w:
   q=soil(p);f=sat(q.hand*.8+.3*q.film);r=r+.22*f;c=mix(c,.20*f,(120,118,106));du=ga(np.minimum(np.abs(v-170),30),1.6)*sat(.4+q.speck);c=mix(c,.4*du,(120,114,100));r=r+.3*du
@@ -241,10 +266,15 @@ def cable_k(base,rough,scan='Plastic013B'):
   return c,sat(r),m,h,s
  return f
 cable,cable_grey=cable_k((204,203,194),.52),cable_k((158,160,158),.5)
-def tape(p,w):
- W,H=p.t['w'],p.t['h'];k=36;im=Image.new('RGB',(int(W*k),int(H*k)),(204,200,184));d=ImageDraw.Draw(im);d.text((W*k/2,H*k/2),'A04',font=FF('Inkfree.ttf',int(8*k)),fill=(34,40,70),anchor='mm',stroke_width=6,stroke_fill=(34,40,70));c=stamp(p,im,W,H) if p.key.endswith('_top') else full(p,(200,196,180));a=np.sin(p.u*6)*np.sin(p.v*6);r=np.full(p.shape,.8,'f')
- if w:q=soil(p);c=mix(c,.45*sat(.3*q.film+.4*q.hand+.3*sat(q.cloud)),(128,112,84))
- return c,r,np.zeros(p.shape,'f'),.5+.03*a,p.slope('Paper004',9,5.,3)
+def clip_shell(p,w):
+ "Beige shells of the finger clip: greasy where they are squeezed, dark in the joint."
+ c,r,m,h,s=plastic(p,0,(206,184,160),.5,'Plastic013B',1.,8.)
+ if w:q=soil(p);c=c*(1+.03*q.cloud)[...,None];k=sat(.35*q.film+.3*q.hand+1.3*sat(.88-p.ao));c=mix(c,.5*k,(118,98,76));r=r+.06*k;k=sat(p.crest*(.4+.5*q.cloud));c=mix(c,.4*k,(222,206,186));r=r-.08*k;k=sat(q.scr*(.4+.5*q.cloud));c=mix(c,.4*k,(150,130,108));h=h-.03*k
+ return c,sat(r),m,h,s
+def clip_blue(p,w):
+ c,r,m,h,s=plastic(p,0,(46,122,164),.5,'Rubber004',1.,8.)
+ if w:q=soil(p);k=sat(.3*q.film+.3*q.hand+1.2*sat(.88-p.ao));c=mix(c,.45*k,(62,74,78));r=r+.08*k;k=sat(p.crest*(.5+.5*q.cloud));c=mix(c,.4*k,(110,160,184))
+ return c,sat(r),m,h,s
 def tube(p,w):
  c=full(p,(206,211,205));a=n(p.S('Plastic013B','Roughness',5,3));r=.2+.03*a;m=np.zeros(p.shape,'f');h=.5+.003*a;s=p.slope('Plastic010',4,2.,4);f=1-np.abs(p.N@np.array([0,.8,.6],'f'));o=.30+.45*f**2
  if w:
@@ -253,7 +283,7 @@ def tube(p,w):
 def filter(p,w):
  c=full(p,(214,217,212));a=n(p.S('Plastic013B','Roughness',5,3));r=.26+.03*a;m=np.zeros(p.shape,'f');s=p.slope('Plastic010',4,2.,4);h=.5+.003*a
  T=np.array([27,94-130*S0-4.2*C0,1134.6+130*C0-4.2*S0]);d=np.dstack([p.x-T[0],p.y-T[1],p.z-T[2]]);t=d@np.array([0,-S0,C0]);R=np.linalg.norm(d-t[...,None]*np.array([0,-S0,C0]),axis=-1);an=np.arctan2(d[...,0],d@np.array([0,C0,S0]));o=np.full(p.shape,.42,'f')
- if p.key.startswith('filter'):k=step(R,8,7.4)*(t>2);rib=np.cos(an*24)*step(np.abs(R-8.8),1.,.6);h=h+.10*rib;o=o+.30*k;c=mix(c,.6*k,(226,226,218));c=c*(1-.10*k*(np.cos(R*4.2)>.6))[...,None]
+ if p.key.startswith('filter/'):k=step(R,8,7.4)*(t>2);rib=np.cos(an*24)*step(np.abs(R-8.8),1.,.6);h=h+.10*rib;o=o+.30*k;c=mix(c,.6*k,(226,226,218));c=c*(1-.10*k*(np.cos(R*4.2)>.6))[...,None]
  if w:q=soil(p);k=sat(.4*q.film+1.*sat(.85-p.ao));c=mix(c,.22*sat(.5+.6*q.cloud+.4*q.film),(196,180,136));c=mix(c,.45*k,(128,118,96));o=o+.2*k;r=r+.15*k
  return c,sat(r),m,h.astype('f'),s,sat(o)
 run(globals())
