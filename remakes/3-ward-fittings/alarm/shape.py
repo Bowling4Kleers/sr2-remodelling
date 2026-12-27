@@ -59,7 +59,7 @@ def horn(s):
     for z in D:pts.append((float(np.interp(z,[208,240,272],[21,23,28.5] if x else [19,21,26.5]))-1.5,z,float(jw(z) if x else jh(z))/2+.8))
     L=np.array([(pts[0][0],D[0]),(pts[0][2],D[0]),(pts[1][2],D[1]),(pts[1][0],D[1])]);L=np.vstack([L,L[:1]])
     F_=Fr(H(0,0,0),H.x*x+H.y*y,H.z);plate('w',RD,L,4.4,F_.at(0,0,-2.2),1. if lod<1 else 0)
-  bolt(f'plug_nut{t}',H.at(0,0,318,17),13.,7.,True,'zinc',1)
+  bolt(f'plug_nut{t}',H.at(0,0,318,17),12.7,6.8,True,'zinc',1)
  with part(f'flange{t}',3,face=H.z if lod>2 else None):
   L=rr(126,116,9,nn(4,1)) if lod<2 else box(126,116)
   if lod>2:flat('f_top',RD,H,L[:-1],FL+2.4)
@@ -80,33 +80,33 @@ def model():
   r=up+dn;c=sheet('wall',RD,np.array([P(l[::-1,0],l[::-1,1],z) for l,z in r]),M0,.35 if lod<1 else 1.,'u',1.,(2,7),rows=list(range(len(r))),split=[int(np.argmin(np.hypot(*(L[::-1]-q).T))) for q in((0,147),)],even=True)[1]
   T=up[0][0][::-1][c[:-1]][::-1];B=dn[-1][0][::-1][c[:-1]][::-1]
   flat('top',RD,P,T,Z1);D_=Fr(P(0,0,Z0),-P.x,P.y);hs=[]
-  if lod<1:hs=[circle(5.2,-62,96,10)[:-1]] # volume screw hole in the underside
+  if lod<1:hs=[circle(3.4,-62,96,10)[:-1]] # volume screw hole in the underside
   flat('low',RD,D_,(B*[-1,1])[::-1],0,hs)
   for h in hs:q=np.vstack([h,h[:1]]);loops('vol',RD,[(q,0),(q,-9.)],D_,tol=.05,corners=False);flat('vol_in',DK,D_,h,-9.)
  if lod<3:
-  with part('volume_screw',2):turn('v','zinc',[(3.6,-9.),(3.6,-5.),(3.,-4.4),(1.7,-4.4),(1.7,-7.4),(0,-7.4)],Fr(P(62,96,-75),-P.x,P.y),12,tol=1.)
+  with part('volume_screw',2):q=Fr(P(62,96,-75),-P.x,P.y);turn('v','zinc',[(2.41,-9.),(2.41,-5.),(2.,-4.5),(1.37,-4.5)],q,12,tol=1.);turn('hex','dark',[(1.37,-4.5),(1.37,-7.),(0,-7.)],q,6,tol=1.,least=6)
  # cap that closes the joint of the two horns, set back so the game's notch still shows
  C=Fr((0,-166,ZM),(1,0,0),(0,0,1))
  with part('cap',3,face=(0,-1,0) if lod>2 else None):
-  q=lambda d,r:rr(37-2*d,104-2*d,r,nn(3,1,1)) if lod<2 else box(37,104)
-  if lod<1:c=loops('c',RD,[(q(0,6),-22),(q(0,6),-1.8),(q(.55,5.4),-.5),(q(1.8,4.4),0)],C,tol=.1);flat('f',RD,C,q(1.8,4.4)[:-1],0)
+  q=lambda d,r:rr(37-2*d,104-2*d,r,nn(3,1,1))
+  if lod<1:c=loops('c',RD,[(q(0,6),-22),(q(0,6),-1.8),(q(.55,5.4),-.5),(q(1.8,4.4),0),(q(3.2,3.6),0),(q(3.9,3.2),-.9)],C,tol=.1);flat('f',RD,C,q(3.9,3.2)[:-1],-.9)
   else:
-   if lod<3:loops('c',RD,[(q(0,6),-22),(q(0,6),0)],C,tol=1.)
-   flat('f',RD,C,q(0,6)[:-1],0)
- for i,z in enumerate((-44,44)):screw(f'cap_screw{i}',C.at(0,z,-.3,24+50*i),3.6,2.4,'zinc')
+   if lod<3:loops('c',RD,[(q(0,6),-22),(q(0,6),-1.4),(q(3.9,3.2),-.9)],C,tol=.2)
+   flat('f',RD,C,q(3.9,3.2)[:-1],-.9)
  # surface box on the wall: drawn cast box, rolled rim, black gasket under the housing
  Bx=Fr((0,0,ZM),(1,0,0),(0,0,1)) # c out of the wall is -y
  with part('gasket',2,orient=False):l=rr(212,150,10,nn(3,1));loops('g','rubber',[(l,20.),(l,27.)],Bx,tol=1.)
  with part('wallbox',orient=False):
   q=lambda w,h,r:rr(w,h,r,nn(4,1,1)) if lod<2 else box(w,h)
   R_=[(q(200,148,12),0),(q(202,150,13),13.5),(q(210,158,14),15.5),(q(212,160,15),17.),(q(212,160,15),21.6),(q(210,158,14),22.8),(q(206,154,12),22.8)]
+  if lod>2:R_=[R_[0],(q(212,160,15),18.),(q(206,154,12),27.)]
   loops('w','grey',R_,Bx,tol=.3 if lod<1 else 1.,least=(2,9 if lod<2 else 5));flat('w_back','grey',Fr(Bx(0,0,0),-Bx.x,Bx.y),R_[0][0][:-1],0,dens=.45)
  if lod<3:
-  for s in(-1,1): # screw ears at the wall
+  for s in(-1,1): # screw ears at the wall, above and below the box as on Federal Signal's WB, clear of the housing
    with part(f'ear{s}',2):
-    e=np.array([(0,-15)]+[(17+13*cos(t),13*sin(t)) for t in np.linspace(-pi/2,pi/2,nn(9,4,3))]+[(0,15)]);e=np.vstack([e,e[:1]]);h=[circle(4.2,17,0,10)] if lod<1 else []
-    plate('e','grey',e*[1,1],6.,Fr((s*93.,-.1,ZM),(s,0,0),(0,0,s)),1. if lod<1 else 0)
-   screw(f'ear_screw{s}',Fr((s*110.,-5.9,ZM),(1,0,0),(0,0,1)).at(0,0,0,33*s+20),6.2,3.8,'zinc')
+    e=np.array([(0,-15)]+[(25+13*cos(t),13*sin(t)) for t in np.linspace(-pi/2,pi/2,nn(9,4,3))]+[(0,15)]);e=np.vstack([e,e[:1]]);h=[circle(4.2,25,0,10)] if lod<1 else []
+    plate('e','grey',e*[1,1],6.,Fr((0,-.1,ZM+s*(73.5 if lod<2 else 72.)),(0,0,s),(-s,0,0)),1. if lod<1 else 0)
+   screw(f'ear_screw{s}',Fr((0,-5.9,ZM+s*98.5),(1,0,0),(0,0,1)).at(0,0,0,33*s+20),6.2,3.8,'zinc')
   U=Fr((-46,-9.4,-65.9),(1,0,0),(0,-1,0)) # screwed plug in the spare cable entry below
   with part('hub',2):turn('h','grey',[(8.8,-2.),(8.8,3.),(7.6,4.),(0,4.)],U,16,tol=1.)
   if lod<3:
