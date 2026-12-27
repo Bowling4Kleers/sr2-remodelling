@@ -1,110 +1,468 @@
 {
+ "object": "Blue spruce (SR2 trees blue_spruce_1, 2 and 3)",
+ "slug": "blue-spruce-tree",
+ "file": "SR2 tree files blue_spruce_1.spt, blue_spruce_2.spt, blue_spruce_3.spt",
+ "class": "complex",
+ "budget_why": "A dense cone of needles from ankle height up that the player walks past closely; 5,200 fans are needed so that no hole shows and each needle has its real length.",
+ "size_classes": [
+  {
+   "name": "young",
+   "built_m": 3.2,
+   "serves_m": [
+    1.8,
+    4.0
+   ],
+   "copies": 122,
+   "scaled": [
+    0.56,
+    1.24
+   ],
+   "beyond": 0,
+   "shapes": {
+    "blue_spruce_1": {
+     "size_mm": [
+      1727,
+      1754,
+      3200
+     ],
+     "trunk_mm": 139,
+     "copies": 16
+    },
+    "blue_spruce_2": {
+     "size_mm": [
+      1724,
+      1797,
+      3200
+     ],
+     "trunk_mm": 173,
+     "copies": 48
+    },
+    "blue_spruce_3": {
+     "size_mm": [
+      1662,
+      1662,
+      3200
+     ],
+     "trunk_mm": 192,
+     "copies": 58
+    }
+   }
+  },
+  {
+   "name": "grown",
+   "built_m": 6.5,
+   "serves_m": [
+    4.0,
+    9.5
+   ],
+   "copies": 999,
+   "scaled": [
+    0.62,
+    1.46
+   ],
+   "beyond": 21,
+   "shapes": {
+    "blue_spruce_1": {
+     "size_mm": [
+      3507,
+      3562,
+      6500
+     ],
+     "trunk_mm": 283,
+     "copies": 414
+    },
+    "blue_spruce_2": {
+     "size_mm": [
+      3501,
+      3650,
+      6500
+     ],
+     "trunk_mm": 352,
+     "copies": 278
+    },
+    "blue_spruce_3": {
+     "size_mm": [
+      3376,
+      3376,
+      6500
+     ],
+     "trunk_mm": 390,
+     "copies": 307
+    }
+   }
+  },
+  {
+   "name": "tall",
+   "built_m": 12.6,
+   "serves_m": [
+    9.5,
+    18.0
+   ],
+   "copies": 219,
+   "scaled": [
+    0.76,
+    1.43
+   ],
+   "beyond": 32,
+   "shapes": {
+    "blue_spruce_1": {
+     "size_mm": [
+      6798,
+      6905,
+      12600
+     ],
+     "trunk_mm": 548,
+     "copies": 52
+    },
+    "blue_spruce_2": {
+     "size_mm": [
+      6787,
+      7076,
+      12600
+     ],
+     "trunk_mm": 683,
+     "copies": 61
+    },
+    "blue_spruce_3": {
+     "size_mm": [
+      6545,
+      6545,
+      12600
+     ],
+     "trunk_mm": 755,
+     "copies": 106
+    }
+   }
+  }
+ ],
+ "size_rule": "Three classes at 4 m and 9.5 m. The young tree has 11 rings and needles to the ground, the tall one 30 rings, a barer foot and more cones. Needles stay between 15 and 30 mm on 95 of 100 trees.",
  "original": {
   "size_mm": [
-   6900,
-   6580,
-   10150
+   3501,
+   3650,
+   6500
   ],
   "features": [
-   "narrow dark cone that starts almost at the ground",
-   "bare grey red trunk foot",
-   "dark dull green needles (.28,.31,.27), not bright blue",
-   "sharp single top"
+   "narrow cone with a sharp top",
+   "needles start about 1 m above the ground, bare trunk foot below",
+   "dark dull green (.28,.31,.27) with only a hint of blue",
+   "grey bark with orange spots (.55,.54,.53)"
   ],
   "places": [
-   "PI140_Tree04 (8.1 m), Tree05 (9.7 m) and Tree02 (10.2 m) in sr2_chunk140, around the yard garden",
-   "The size above is Tree02 at x 1576.29, y 24.97, z -969.80; not in inventory.json"
+   "1,340 trees in 55 city areas, 1.8 to 18 m high, middle 6.5 m",
+   "gardens, parks, hill roads and the prison yard; most in areas 106, 157, 048 and 095"
   ]
  },
  "current": {
   "faults": [
-   "no remake yet; SR2 shows an old SpeedTree with few triangles and leaf cards that always turn to the camera",
-   "leaf cards are clumps of leaves in one flat picture, seen from inside they are empty",
-   "the trunk has a visible repeat and no roots; it stands on the ground like a post"
+   "no remake yet; the game tree has about 850 triangles and flat needle clumps that turn to the camera",
+   "one sees through the cone to the sky from close by",
+   "trunk ends as a cone without roots"
   ],
   "keep": [
-   "height, crown outline, lean and trunk place of every copy",
-   "mean leaf and bark colour"
+   "cone outline, bare foot and dark green"
   ]
  },
  "counterpart": {
-  "variant": "Colorado blue spruce, Picea pungens, planted garden tree of green blue form",
-  "why": "The SR2 file is named blue spruce; the narrow cone, stiff short shoots and scaly grey red bark fit, and this tree is planted in northern gardens and parks all over North America.",
+  "variant": "Blue spruce, Picea pungens, planted garden tree in its green form",
+  "why": "File name and cone form fit; the game color is the green form that most seedlings have, not the silver garden kind.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Picea_pungens (read: 9 to 18 m in gardens, 3 to 6 m wide, stiff four sided needles 16 to 30 mm, grey brown scaly bark with a little cinnamon red, cones 6 to 11 cm with papery scales, grows wild from gardens in Ontario and Minnesota)",
-   "https://www.inaturalist.org/observations/15160609 (photo of a whole tree)",
-   "https://www.inaturalist.org/observations/34090030 (photo of the bark)"
+   "https://www.treesandshrubsonline.org/articles/picea/picea-pungens/ (needles 15 to 30 mm, cones 5 to 10 cm, planted trees 20 to 25 m with 50 to 60 cm trunk)",
+   "https://plants.ces.ncsu.edu/plants/picea-pungens/ (30 to 60 ft high, 10 to 20 ft wide, branches in rings)",
+   "https://research.fs.usda.gov/silvics/blue-spruce (shallow roots, cone sizes)",
+   "https://patents.google.com/patent/USPP10643"
   ],
   "period": {
    "introduced": "generic",
-   "source": "https://en.wikipedia.org/wiki/Picea_pungens (read: 9 to 18 m in gardens, 3 to 6 m wide, stiff four sided needles 16 to 30 mm, grey brown scaly bark with a little cinnamon red, cones 6 to 11 cm with papery scales, grows wild from gardens in Ontario and Minnesota)",
-   "note": "Living tree planted in gardens long before 2008; no product and no year."
+   "source": "https://www.treesandshrubsonline.org/articles/picea/picea-pungens/",
+   "note": "Living species, no maker or year."
   }
+ },
+ "limits": [
+  {
+   "feature": "needles",
+   "original": "a blurred dark clump",
+   "real": "single stiff needles all round the twig",
+   "photos": [
+    "g28-spr-needles",
+    "g28-spr-tip"
+   ],
+   "build": "drawn one by one on fans, real ones at eye height"
+  },
+  {
+   "feature": "branches",
+   "original": "no branches at all, only a trunk and cards",
+   "real": "rings of five to seven, one ring a year",
+   "photos": [
+    "g28-spr-under",
+    "g28-spr-fence"
+   ],
+   "build": "96 branches in rings at the measured yearly step"
+  },
+  {
+   "feature": "inside",
+   "original": "hollow, sky shows through",
+   "real": "dark thicket of dead twigs",
+   "photos": [
+    "g28-spr-inner"
+   ],
+   "build": "140 dead twigs close the view to the trunk"
+  },
+  {
+   "feature": "cones",
+   "original": "no cones anywhere",
+   "real": "hanging pale cones near the top",
+   "photos": [
+    "g28-spr-cones",
+    "g28-spr-hang"
+   ],
+   "build": "45 cones and some on the ground"
+  }
+ ],
+ "earlier": {
+  "none": "No remake is on the page; only an older draft plan, which this one replaces."
+ },
+ "shared": {
+  "places": [
+   "gardens, parks and roads of the whole city",
+   "prison yard garden"
+  ]
  },
  "dimensions": [
   {
-   "what": "largest copy width x depth x height",
+   "what": "blue_spruce_1, young size, width x depth x height",
    "mm": [
-    6900,
-    6580,
-    10150
+    1727,
+    1754,
+    3200
    ],
-   "from": "measured on the SR2 tree at scale 25, zero is the trunk foot"
+   "from": "outline of the game tree at 3.2 m height, serves 16 copies between 1.8 and 4.0 m"
   },
   {
-   "what": "height of the three copies",
+   "what": "blue_spruce_1, young size, foot width at the ground",
+   "mm": 351,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "blue_spruce_1, young size, trunk width near the foot",
+   "mm": 139,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "blue_spruce_2, young size, width x depth x height",
    "mm": [
-    8120,
-    10150
+    1724,
+    1797,
+    3200
    ],
-   "from": "measured, scale 20 to 25"
+   "from": "outline of the game tree at 3.2 m height, serves 48 copies between 1.8 and 4.0 m"
   },
   {
-   "what": "trunk width at 1.1 m",
-   "mm": 320,
-   "from": "measured on the SR2 tree at scale 25"
+   "what": "blue_spruce_2, young size, foot width at the ground",
+   "mm": 436,
+   "from": "game tree, wood in the lowest 1 percent of the height"
   },
   {
-   "what": "trunk foot width at the ground",
-   "mm": 910,
-   "from": "measured on the SR2 tree at scale 25"
+   "what": "blue_spruce_2, young size, trunk width near the foot",
+   "mm": 173,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
   },
   {
-   "what": "lowest shoots above the ground",
-   "mm": 240,
-   "from": "measured on the SR2 tree at scale 25"
+   "what": "blue_spruce_3, young size, width x depth x height",
+   "mm": [
+    1662,
+    1662,
+    3200
+   ],
+   "from": "outline of the game tree at 3.2 m height, serves 58 copies between 1.8 and 4.0 m"
+  },
+  {
+   "what": "blue_spruce_3, young size, foot width at the ground",
+   "mm": 484,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "blue_spruce_3, young size, trunk width near the foot",
+   "mm": 192,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "blue_spruce_1, grown size, width x depth x height",
+   "mm": [
+    3507,
+    3562,
+    6500
+   ],
+   "from": "outline of the game tree at 6.5 m height, serves 414 copies between 4.0 and 9.5 m"
+  },
+  {
+   "what": "blue_spruce_1, grown size, foot width at the ground",
+   "mm": 712,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "blue_spruce_1, grown size, trunk width near the foot",
+   "mm": 283,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "blue_spruce_2, grown size, width x depth x height",
+   "mm": [
+    3501,
+    3650,
+    6500
+   ],
+   "from": "outline of the game tree at 6.5 m height, serves 278 copies between 4.0 and 9.5 m"
+  },
+  {
+   "what": "blue_spruce_2, grown size, foot width at the ground",
+   "mm": 885,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "blue_spruce_2, grown size, trunk width near the foot",
+   "mm": 352,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "blue_spruce_3, grown size, width x depth x height",
+   "mm": [
+    3376,
+    3376,
+    6500
+   ],
+   "from": "outline of the game tree at 6.5 m height, serves 307 copies between 4.0 and 9.5 m"
+  },
+  {
+   "what": "blue_spruce_3, grown size, foot width at the ground",
+   "mm": 984,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "blue_spruce_3, grown size, trunk width near the foot",
+   "mm": 390,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "blue_spruce_1, tall size, width x depth x height",
+   "mm": [
+    6798,
+    6905,
+    12600
+   ],
+   "from": "outline of the game tree at 12.6 m height, serves 52 copies between 9.5 and 18.0 m"
+  },
+  {
+   "what": "blue_spruce_1, tall size, foot width at the ground",
+   "mm": 1381,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "blue_spruce_1, tall size, trunk width near the foot",
+   "mm": 548,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "blue_spruce_2, tall size, width x depth x height",
+   "mm": [
+    6787,
+    7076,
+    12600
+   ],
+   "from": "outline of the game tree at 12.6 m height, serves 61 copies between 9.5 and 18.0 m"
+  },
+  {
+   "what": "blue_spruce_2, tall size, foot width at the ground",
+   "mm": 1715,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "blue_spruce_2, tall size, trunk width near the foot",
+   "mm": 683,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "blue_spruce_3, tall size, width x depth x height",
+   "mm": [
+    6545,
+    6545,
+    12600
+   ],
+   "from": "outline of the game tree at 12.6 m height, serves 106 copies between 9.5 and 18.0 m"
+  },
+  {
+   "what": "blue_spruce_3, tall size, foot width at the ground",
+   "mm": 1907,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "blue_spruce_3, tall size, trunk width near the foot",
+   "mm": 755,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
   },
   {
    "what": "needle length",
    "mm": [
-    16,
+    15,
     30
    ],
-   "from": "read on the Wikipedia page Picea pungens"
+   "from": "Trees and Shrubs Online"
+  },
+  {
+   "what": "needle width",
+   "mm": [
+    1,
+    1.5
+   ],
+   "from": "Trees and Shrubs Online"
+  },
+  {
+   "what": "bud",
+   "mm": [
+    5,
+    8
+   ],
+   "from": "Trees and Shrubs Online"
   },
   {
    "what": "cone length",
    "mm": [
-    60,
-    110
+    50,
+    100
    ],
-   "from": "read on the Wikipedia page Picea pungens"
+   "from": "Trees and Shrubs Online"
   },
   {
-   "what": "distance between branch rings",
+   "what": "cone width",
    "mm": [
-    250,
-    450
+    30,
+    45
    ],
-   "from": "estimate from g28-spr-whole"
+   "from": "Trees and Shrubs Online"
   },
   {
-   "what": "new shoot card",
+   "what": "cone scale",
    "mm": [
-    420,
-    260
+    18,
+    24
    ],
-   "from": "chosen so needles keep real size"
+   "from": "Trees and Shrubs Online"
+  },
+  {
+   "what": "top shoot in one year",
+   "mm": [
+    127,
+    203.2
+   ],
+   "from": "patent USPP10643, 5 to 8 in"
+  },
+  {
+   "what": "side shoot in one year",
+   "mm": [
+    101.6,
+    127
+   ],
+   "from": "patent USPP10643, 4 to 5 in"
   }
  ],
  "views": {
@@ -123,181 +481,32 @@
    "g28-spr-cones"
   ],
   "underside": [
-   "g28-spr-under",
-   "g28-spr-inner"
+   "g28-spr-under"
   ]
  },
- "parts": [
-  {
-   "id": "trunk",
-   "shape": "Straight trunk running to the top, thin round scales, drops of dried resin, visible in the lowest 0.6 m and through gaps.",
-   "size_mm": [
-    320,
-    320,
-    9800
-   ],
-   "joins": "stands on the root foot, ends in the top shoot",
-   "photos": [
-    "g28-spr-bark",
-    "g28-spr-redbark",
-    "g28-spr-trunk"
-   ],
-   "material": "Bark",
-   "details": [
-    "scales 10 to 40 mm",
-    "white resin runs",
-    "dead twig stubs 20 to 80 mm"
-   ]
-  },
-  {
-   "id": "root-foot",
-   "shape": "Trunk foot where the wood spreads into roots: folds between the roots, soil and dead leaves in the hollows, no straight cut line at the ground.",
-   "size_mm": [
-    910,
-    910,
-    250
-   ],
-   "joins": "runs 200 mm under the ground sheet, rim hidden by soil and leaves",
-   "photos": [
-    "g28-spr-trunk",
-    "g28-spr-lawn"
-   ],
-   "material": "Bark",
-   "details": [
-    "five low roots over the soil",
-    "needles and cones between them",
-    "bare soil without grass"
-   ]
-  },
-  {
-   "id": "limbs",
-   "shape": "Rings of five to seven branches every 250 to 450 mm, level to slightly hanging low down and rising near the top, each fan shaped.",
-   "size_mm": [
-    3300,
-    60,
-    500
-   ],
-   "joins": "leave the trunk in rings",
-   "photos": [
-    "g28-spr-whole",
-    "g28-spr-inner",
-    "g28-spr-under"
-   ],
-   "material": "Bark",
-   "details": [
-    "bare inner third",
-    "side shoots in one plane",
-    "ends turn up"
-   ]
-  },
-  {
-   "id": "needle-shoots",
-   "shape": "Cards with fans of three to seven needle shoots, two crossed layers near, with needles standing round the twig.",
-   "size_mm": [
-    420,
-    260,
-    90
-   ],
-   "joins": "grow at the outer two thirds of each branch",
-   "photos": [
-    "g28-spr-needles",
-    "g28-spr-twig",
-    "g28-spr-tip",
-    "g28-spr-hang"
-   ],
-   "material": "SpruceNeedle",
-   "details": [
-    "orange twig between needles",
-    "paler new ends",
-    "four sided curved needles"
-   ]
-  },
-  {
-   "id": "dead-inside",
-   "shape": "Grey bare twigs and brown needles inside the crown that stop the view to the trunk.",
-   "size_mm": [
-    1200,
-    900,
-    40
-   ],
-   "joins": "fill the inner third between limbs",
-   "photos": [
-    "g28-spr-inner",
-    "g28-spr-dead"
-   ],
-   "material": "DeadTwig",
-   "details": [
-    "fine crossing twigs",
-    "lichen threads on some",
-    "no green"
-   ]
-  },
-  {
-   "id": "cones",
-   "shape": "Hanging straw brown cones in the top quarter and some on the ground.",
-   "size_mm": [
-    32,
-    32,
-    90
-   ],
-   "joins": "hang at shoot ends, 60 on the tree",
-   "photos": [
-    "g28-spr-cones",
-    "g28-spr-hang",
-    "g28-spr-scale"
-   ],
-   "material": "SpruceCone",
-   "details": [
-    "papery wavy scale edges",
-    "closed and open ones",
-    "resin on some"
-   ]
-  },
-  {
-   "id": "needle-floor",
-   "shape": "Flat ring of brown needles, small twigs and 15 cones on the soil below the crown.",
-   "size_mm": [
-    4500,
-    4500,
-    30
-   ],
-   "joins": "lies on the ground sheet of group 29",
-   "photos": [
-    "g28-spr-cones",
-    "g28-spr-trunk",
-    "g28-spr-lawn"
-   ],
-   "material": "NeedleFloor",
-   "details": [
-    "thick at the trunk",
-    "fades to grass at the rim",
-    "cone scales"
-   ]
-  }
- ],
  "moving": [
   {
    "part": "trunk",
-   "travel": "bends 10 to 60 mm at the top in normal wind, 200 mm in storm, slow 0.25 per second",
+   "travel": "top moves 20 to 80 mm, once in 4 seconds",
    "gap_mm": "none"
   },
   {
-   "part": "limbs",
-   "travel": "30 to 150 mm at the ends, each limb with its own time shift",
+   "part": "branch-rings",
+   "travel": "ends lift and fall 10 to 50 mm",
    "gap_mm": "none"
   },
   {
    "part": "needle-shoots",
-   "travel": "4 to 20 mm sway, almost no flutter because the shoots are stiff",
+   "travel": "sway 4 to 15 mm, needles themselves stay stiff",
    "gap_mm": "none"
   }
  ],
  "materials": [
   {
-   "name": "Bark",
+   "name": "SpruceBark",
    "scan": [
-    "pine_bark",
-    "Bark006"
+    "Bark006",
+    "pine_bark"
    ],
    "finish": "textured",
    "rgb": [
@@ -306,106 +515,134 @@
     0.527
    ],
    "roughness": [
-    0.8,
-    0.98
+    0.75,
+    0.95
    ],
-   "uv": "Trunk and limbs as strips that follow the wood, 1.4 px per mm at eye height; a second scan at another length is mixed by noise so no ring repeats, joints at forks are blended over 200 mm.",
+   "uv": "Strips up the trunk at 1.8 px per mm on the bare first metre, 0.8 above.",
    "wear": [
     {
-     "what": "red under scale",
-     "where": "where scales fell",
-     "how": "cinnamon brown spots 10 to 40 mm"
+     "what": "lifted scales",
+     "where": "whole trunk",
+     "how": "pale edge, dark gap below"
     },
     {
      "what": "resin",
-     "where": "below stubs",
-     "how": "white shiny runs 50 to 300 mm"
+     "where": "at old wounds",
+     "how": "white to amber runs 5 to 15 mm wide"
     },
     {
      "what": "grey lichen",
-     "where": "upper trunk",
-     "how": "flat pale spots"
-    },
-    {
-     "what": "dark foot",
-     "where": "lowest 200 mm",
-     "how": "soil splash"
+     "where": "north side",
+     "how": "flat discs"
     }
    ],
-   "scan_use": "scales of pine_bark made smaller by half so they reach spruce size; Bark006 for the red parts"
+   "scan_use": "Bark006 for thin grey scales with orange spots; pine_bark only for the red brown under skin"
   },
   {
    "name": "SpruceNeedle",
    "scan": [
-    "Moss004",
-    "Moss001"
+    "Moss004"
    ],
-   "finish": "textured",
+   "finish": "smooth",
    "rgb": [
     0.282,
     0.31,
     0.267
    ],
    "roughness": [
-    0.45,
-    0.75
+    0.4,
+    0.7
    ],
-   "uv": "One 2048 px atlas with 10 shoots, front, side and end views, 4 px per mm so single needles stay visible.",
+   "uv": "2048 px sheet with ten fans, single shoots and the top shoot, 3 px per mm; each needle is drawn.",
    "wear": [
     {
-     "what": "brown inner needles",
-     "where": "inner third",
-     "how": "red brown shoots"
+     "what": "wax worn off",
+     "where": "older inner needles",
+     "how": "dark green without blue bloom"
     },
     {
-     "what": "pale new ends",
-     "where": "outer 60 mm",
-     "how": "blue grey (.42,.50,.47) on half of the shoots"
+     "what": "brown needles",
+     "where": "lowest rings",
+     "how": "single dead ones"
     },
     {
-     "what": "missing needles",
-     "where": "low branches",
-     "how": "bare orange pegs"
+     "what": "dust",
+     "where": "road side",
+     "how": "dull grey"
     }
    ],
-   "scan_use": "only fine grain; the picture is cut from the g28 spruce photos",
-   "scan_to_add": "Nearest atlas to add: ambientCG LeafSet019 (conifer shoots) for relief; PolyHaven has only fir models, no spruce. The ambientCG leaf atlases are not in the library catalog yet; their previews were looked at on ambientcg.com.",
+   "scan_use": "no library scan shows needles; Moss004 gives only fine color noise, the needles are drawn from g28-spr-needles",
    "light_through": 0.12
+  },
+  {
+   "name": "SpruceTwig",
+   "scan": [
+    "Bark012"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.58,
+    0.4,
+    0.25
+   ],
+   "roughness": [
+    0.5,
+    0.75
+   ],
+   "uv": "Strips at 3 px per mm on the needle sheet.",
+   "wear": [
+    {
+     "what": "pegs",
+     "where": "whole twig",
+     "how": "small dark tops"
+    },
+    {
+     "what": "grey skin",
+     "where": "third year",
+     "how": "fading orange"
+    },
+    {
+     "what": "breaks",
+     "where": "inside",
+     "how": "pale wood"
+    }
+   ],
+   "scan_use": "fine rough grain, tinted orange brown"
   },
   {
    "name": "DeadTwig",
    "scan": [
-    "Bark012",
-    "lichen_rock"
+    "weathered_planks"
    ],
    "finish": "textured",
    "rgb": [
-    0.4,
-    0.37,
-    0.33
+    0.44,
+    0.42,
+    0.38
    ],
    "roughness": [
-    0.85,
-    1
+    0.75,
+    0.95
    ],
-   "uv": "Card atlas shared with the needle sheet, 2 px per mm.",
+   "uv": "Strips at 1.5 px per mm.",
    "wear": [
     {
-     "what": "grey threads",
-     "where": "twig ends",
-     "how": "lichen hair"
-    },
-    {
-     "what": "breaks",
-     "where": "ends",
-     "how": "pale splinters"
-    },
-    {
-     "what": "dust",
+     "what": "lichen",
      "where": "upper side",
-     "how": "light film"
+     "how": "grey green tufts"
+    },
+    {
+     "what": "bare ends",
+     "where": "tips",
+     "how": "silver wood"
+    },
+    {
+     "what": "dark forks",
+     "where": "joints",
+     "how": "damp stain"
     }
-   ]
+   ],
+   "scan_use": "old wood tone only"
   },
   {
    "name": "SpruceCone",
@@ -414,175 +651,758 @@
    ],
    "finish": "textured",
    "rgb": [
-    0.62,
+    0.63,
     0.48,
-    0.32
+    0.31
    ],
    "roughness": [
-    0.6,
-    0.85
+    0.5,
+    0.8
    ],
-   "uv": "One cone model sheet 512 px at 4 px per mm.",
+   "uv": "Unwrapped round the cone, 3 px per mm, scales as height.",
    "wear": [
     {
-     "what": "dark tips",
-     "where": "scales",
-     "how": "brown edges"
-    },
-    {
      "what": "resin",
-     "where": "low side",
-     "how": "white drops"
+     "where": "scale tips",
+     "how": "white dots"
     },
     {
-     "what": "grey weathering",
-     "where": "cones on the ground",
-     "how": "faded and split"
+     "what": "dark base",
+     "where": "each scale",
+     "how": "brown shade"
+    },
+    {
+     "what": "gnawed",
+     "where": "ground cones",
+     "how": "scales missing at one end"
     }
-   ]
+   ],
+   "scan_use": "fine lengthwise grain on the scales"
   },
   {
    "name": "NeedleFloor",
    "scan": [
-    "forrest_ground_03",
-    "brown_mud"
+    "leaves_forest_ground"
    ],
    "finish": "textured",
    "rgb": [
     0.36,
-    0.29,
-    0.21
+    0.27,
+    0.18
    ],
    "roughness": [
     0.85,
-    1
+    0.98
    ],
-   "uv": "World scale ground layer with a soft round mask, repeats of 1.5 and 3.7 m mixed.",
+   "uv": "World scale ground layer with soft edge.",
    "wear": [
     {
-     "what": "damp center",
-     "where": "near the trunk",
-     "how": "darker"
+     "what": "fresh needles",
+     "where": "top",
+     "how": "orange brown"
     },
     {
-     "what": "grass tips",
-     "where": "rim",
-     "how": "single blades come through"
+     "what": "damp",
+     "where": "trunk foot",
+     "how": "dark"
     },
     {
-     "what": "mold",
-     "where": "deep layer",
-     "how": "grey threads"
+     "what": "cone scales",
+     "where": "under the top",
+     "how": "pale chips"
     }
-   ]
+   ],
+   "scan_use": "ground relief; leaves are painted over with drawn needles"
   }
  ],
  "coverage": {
+  "labels and print": {
+   "absent": "a spruce carries no label or tag in the game"
+  },
+  "vents and grilles": {
+   "absent": "grown wood has no grilles"
+  },
+  "hinges and latches": {
+   "absent": "living wood bends, nothing turns on a pin"
+  },
+  "cables and strain relief": {
+   "absent": "no guy wire or cable on any copy"
+  },
+  "welds": {
+   "absent": "no metal on it"
+  },
+  "screens and lights": {
+   "absent": "nothing on it is lit"
+  },
   "materials and aging": [
-   "Bark",
+   "SpruceBark",
    "SpruceNeedle",
    "DeadTwig"
   ],
-  "labels and print": {
-   "absent": "living tree without a label or tag in the original"
-  },
   "seams and panel gaps": [
-   "trunk",
-   "limbs"
+   "branch-rings",
+   "root-flare"
   ],
-  "vents and grilles": {
-   "absent": "living tree without grilles"
-  },
-  "hinges and latches": {
-   "absent": "living wood bends, nothing on hinges"
-  },
   "feet and casters": [
-   "root-foot"
+   "root-flare"
   ],
-  "cables and strain relief": {
-   "absent": "no cable or guy wire in the original"
-  },
-  "welds": {
-   "absent": "living tree, no metal"
-  },
-  "screens and lights": {
-   "absent": "nothing lit"
-  },
   "back": [
    "trunk",
-   "limbs"
+   "branch-rings"
   ],
   "underside": [
-   "dead-inside",
-   "needle-floor"
+   "branch-rings",
+   "dead-inside"
   ]
  },
  "lods": [
   {
-   "triangles": 16000,
-   "keeps": "closer than 16 m: 1,000 crossed shoot cards, cones, dead twigs"
+   "triangles": 33000,
+   "keeps": "closer than 15 m: 5,200 fans (20,800), 96 branches (4,600), near needles (3,000), dead twigs (1,700), trunk and flare (1,500), cones and buds (1,400)"
   },
   {
-   "triangles": 6200,
-   "keeps": "16 to 45 m: 420 fans, no cones"
+   "triangles": 12400,
+   "keeps": "15 to 45 m: 2,600 fans, all branches, trunk, cones as cards"
   },
   {
-   "triangles": 1900,
-   "keeps": "45 to 110 m: 150 fans on a dark core"
+   "triangles": 3600,
+   "keeps": "45 to 110 m: 850 fans, trunk and leader"
   },
   {
-   "triangles": 12,
-   "keeps": "farther than 110 m: picture level of crossed views"
+   "triangles": 120,
+   "keeps": "farther than 110 m: trunk foot and 16 crossed pictures of the cone"
   }
  ],
  "steps": [
-  "Read place, turn, scale and mirror of each SR2 copy from the chunk (the matrices are mirrored, so the tree must be mirrored too) and set zero at the trunk foot.",
-  "Rebuild the straight trunk and the branch rings on the SR2 heights, with the bare foot free to 0.24 m.",
-  "Cut 10 needle shoots from the g28 spruce photos with orange twigs and paler ends.",
-  "Fan the shoots over the outer two thirds of each branch and turn the ends up, inside 200 mm of the SR2 cone.",
-  "Fill the inside with dead grey twig cards so no sky shows through the middle.",
-  "Mix SR2 dark green with blue grey only on new ends, so the mean color stays (.28,.31,.27).",
-  "Store wind weights: trunk 0 at the foot to 1 at the top in red, limb weight 0 at the fork to 1 at the end in green, small shoot shake in blue and one random time shift for each limb in alpha.",
-  "Render the far picture level: 8 side views and 1 top view with color, normal and depth on one 1024 px sheet, crossed by angle, and check the outline against the SR2 tree.",
-  "Add cones to the top quarter and the needle ring on the ground, then place the three copies."
+  "Read place, turn, scale and mirror of all 1,340 trees and sort them into three classes.",
+  "Build the trunk to the very top with the measured foot and taper.",
+  "Set branch rings at the yearly step of the patent, five to seven each, longest at the bottom, inside the game outline.",
+  "Paint ten fans from the own photos with every needle drawn, paler at the new growth.",
+  "Lay the fans left and right along each branch as flat sprays, two cards at an angle near.",
+  "Fill the inside with dead twigs, then add buds, leader, cones and the needle floor.",
+  "Put real needles on the shoots at eye height and test how close one can go before a card shows.",
+  "Store wind weights, make the farther levels and compare outline and color with the game tree."
  ],
  "proof": [
-  "tree from four sides next to the SR2 tree with the same camera",
-  "trunk foot at eye height",
-  "view up into the crown against the sun with light through the leaves",
-  "needle shoot close at 0.5 m, front and back",
-  "all four detail levels at their switch distance",
-  "ten seconds of wind, normal and storm",
-  "the tree at its place in the yard garden"
+  "three shapes in all classes beside the game trees",
+  "one shoot at 0.3 m beside g28-spr-needles and g28-spr-tip",
+  "bark beside g28-spr-bark",
+  "view up inside the tree beside g28-spr-under",
+  "cones beside g28-spr-cones and g28-spr-hang",
+  "looking through the tree at noon: no sky within the middle half",
+  "young, grown and tall beside a 1.8 m person",
+  "four levels at their switch distance"
  ],
  "reuse": [
-  "wind setup and far picture maker shared by all five trees",
-  "ground leaves and moss cushions shared with the other trees"
+  "wind setup and far pictures of the tree set",
+  "dead twig strips of the live oak"
  ],
- "cost": "3 copies: 48,000 triangles if all stood near; normally one near and two at level 2.",
  "decisions": [
   {
-   "question": "Silver blue garden form or green form?",
-   "chosen": "Green form with blue grey new ends",
-   "why": "SR2 color is dark dull green"
+   "question": "Blue or green?",
+   "chosen": "Dark green with a slight blue bloom on new growth",
+   "why": "That is the color in the game and common on seedlings"
   },
   {
-   "question": "Bare trunk foot?",
-   "chosen": "Kept, with needle floor",
-   "why": "SR2 shows a bare grey red foot and the lawn photo has it too"
+   "question": "Bare foot of one metre?",
+   "chosen": "Kept on grown and tall trees, less on young ones",
+   "why": "The game shows it on all copies and gardeners cut the lowest rings"
   }
  ],
- "season": "Late summer; ripe cones are built, flowers are not.",
- "leaf_picture_rights": "Photo licenses are in photos.json; many iNaturalist photos are for non commercial use only. Cut the leaf atlas from the CC0, CC BY and public domain ones or from own photos if the model is ever published.",
- "object": "Blue spruce tree (SR2 tree blue_spruce_1, 3 copies)",
- "slug": "blue-spruce-tree",
- "file": "none yet",
+ "season": "late summer",
+ "parts": [
+  {
+   "id": "trunk",
+   "shape": "Straight trunk that runs through to the very top as one tapering stem, bare for the first metre as in the game, then seen only through gaps between the branches. 20 sides low, 8 at the top.",
+   "size_mm": [
+    352,
+    352,
+    6300
+   ],
+   "joins": "One skin with the root flare; branch rings sit on it at even steps.",
+   "photos": [
+    "g28-spr-trunk",
+    "g28-spr-bark",
+    "g28-spr-redbark"
+   ],
+   "material": "SpruceBark",
+   "details": [
+    "thin round scales 10 to 40 mm that lift at the lower edge",
+    "dried white resin runs from old wounds",
+    "red brown skin where a scale has come off",
+    "slight thickening at every branch ring"
+   ]
+  },
+  {
+   "id": "root-flare",
+   "shape": "Foot that widens to about two and a half times the trunk in the lowest 400 mm, with six flat shallow roots that show for a short way and vanish under the needle floor.",
+   "size_mm": [
+    885,
+    885,
+    400
+   ],
+   "joins": "One body with the trunk; roots go 100 mm under the ground sheet.",
+   "photos": [
+    "g28-spr-trunk",
+    "g28-spr-lawn"
+   ],
+   "material": "SpruceBark",
+   "details": [
+    "roots flat and wide, not deep",
+    "scales smaller on the roots",
+    "needles fill the hollows"
+   ]
+  },
+  {
+   "id": "branch-rings",
+   "shape": "Rings of five to seven stiff branches round the stem, one ring for each year, with a few single short branches between the rings. Level in the middle, hanging a little low down, rising near the top; longest at the bottom so the tree stays a cone.",
+   "size_mm": [
+    1650,
+    38,
+    300
+   ],
+   "joins": "Grow from the trunk at nearly a right angle with a thick collar, no gap at the bark.",
+   "photos": [
+    "g28-spr-under",
+    "g28-spr-whole",
+    "g28-spr-fence"
+   ],
+   "material": "SpruceBark",
+   "details": [
+    "side twigs only left and right, so each branch is a flat fan",
+    "inner third bare",
+    "upper rings closer together"
+   ],
+   "count": 96
+  },
+  {
+   "id": "leader",
+   "shape": "Single upright top shoot with two or three short side shoots below it and a ring of buds at its end; the sharp point of the outline.",
+   "size_mm": [
+    160,
+    160,
+    480
+   ],
+   "joins": "Continues the trunk; the highest ring sits at its foot.",
+   "photos": [
+    "g28-spr-whole",
+    "g28-spr-lawn"
+   ],
+   "material": "SpruceNeedle",
+   "details": [
+    "needles all round and pointing up",
+    "bud ring at the tip",
+    "slightly bent on one tree in four"
+   ]
+  },
+  {
+   "id": "needle-shoots",
+   "shape": "Fans of shoots: a brown twig with needles standing out all round it like a bottle brush, side shoots in one plane. Near the player each fan is two bent cards at an angle plus a thin twig, so it is round from every side.",
+   "size_mm": [
+    420,
+    320,
+    110
+   ],
+   "joins": "Each fan starts on a branch side twig; the newest shoots stand outermost.",
+   "photos": [
+    "g28-spr-needles",
+    "g28-spr-tip",
+    "g28-spr-hang",
+    "g28-spr-lawn"
+   ],
+   "material": "SpruceNeedle",
+   "details": [
+    "outer 120 mm is this year's growth, paler blue green",
+    "needles point forward at 45 degrees and curve up",
+    "ten different fans",
+    "older inner needles dark green"
+   ],
+   "count": 5200
+  },
+  {
+   "id": "near-needles",
+   "shape": "On shoots at eye height within 2 m the outer 120 mm get real needles: stiff, four sided, sharp, one crossed pair of narrow triangles each, 30 to a shoot over the drawn ones.",
+   "size_mm": [
+    24,
+    1.3,
+    1.3
+   ],
+   "joins": "Each stands on a small peg of the twig.",
+   "photos": [
+    "g28-spr-needles",
+    "g28-spr-twig",
+    "g28-spr-tip"
+   ],
+   "material": "SpruceNeedle",
+   "details": [
+    "pale stripes on all four sides",
+    "sharp yellow point",
+    "curved toward the shoot tip"
+   ],
+   "count": 1500
+  },
+  {
+   "id": "twigs-and-buds",
+   "shape": "Orange brown twigs, rough with the pegs of fallen needles, ending in one large and two smaller cone shaped buds with loose papery scales.",
+   "size_mm": [
+    180,
+    4,
+    4
+   ],
+   "joins": "Carry the needles; buds stand at the ends of the outer shoots.",
+   "photos": [
+    "g28-spr-twig",
+    "g28-spr-tip",
+    "g28-spr-inner"
+   ],
+   "material": "SpruceTwig",
+   "details": [
+    "pegs 1 mm high all round",
+    "bud scales bent back",
+    "twig grooved between pegs"
+   ],
+   "count": 900
+  },
+  {
+   "id": "dead-inside",
+   "shape": "Bare grey inner twigs and dead lower branches between trunk and needles, with hanging brown needles, so one looks into a dark thicket and not through a hollow shell.",
+   "size_mm": [
+    900,
+    14,
+    250
+   ],
+   "joins": "Grow from the same branches; the two lowest rings are half dead.",
+   "photos": [
+    "g28-spr-inner",
+    "g28-spr-dead",
+    "g28-spr-under"
+   ],
+   "material": "DeadTwig",
+   "details": [
+    "fine twigs broken short",
+    "grey lichen tufts",
+    "brown needles caught in forks"
+   ],
+   "count": 140,
+   "size_from": "chosen for this model: no size of this part is printed anywhere, so it is fitted to the measured branch rings beside it and to the photos"
+  },
+  {
+   "id": "cones",
+   "shape": "Hanging pale brown cones with thin wavy scales, in the top quarter, single or in threes, and 15 opened ones on the ground. Body with 10 sides and scale rows raised at the outline.",
+   "size_mm": [
+    38,
+    38,
+    82
+   ],
+   "joins": "Hang by a short stalk from twig ends of the top rings.",
+   "photos": [
+    "g28-spr-cones",
+    "g28-spr-hang",
+    "g28-spr-scale"
+   ],
+   "material": "SpruceCone",
+   "details": [
+    "scale ends ragged and wavy",
+    "resin spots",
+    "opened ones wider"
+   ],
+   "count": 45
+  },
+  {
+   "id": "needle-floor",
+   "shape": "Flat brown bed of dropped needles, thin twigs and cone scales under the cone of branches, sharp needle layer with no grass in it.",
+   "size_mm": [
+    3300,
+    3300,
+    20
+   ],
+   "joins": "Lies on the ground sheet and thins out at the crown edge.",
+   "photos": [
+    "g28-spr-cones",
+    "g28-spr-trunk"
+   ],
+   "material": "NeedleFloor",
+   "details": [
+    "no grass within 1 m of the trunk",
+    "twigs 50 to 150 mm",
+    "bare soil spots"
+   ],
+   "size_from": "chosen for this model: no size of this part is printed anywhere, so it is fitted to the measured near needles beside it and to the photos"
+  }
+ ],
+ "drawings": {
+  "state": "complete for planning: species description, nursery standard, plant patent and published sizes; own photo measuring of each part is done when it is shaped",
+  "no_parts_list": {
+   "looked": [
+    "https://www.treesandshrubsonline.org/articles/picea/picea-pungens/",
+    "https://plants.ces.ncsu.edu/plants/picea-pungens/",
+    "https://patents.google.com/patent/USPP10643"
+   ],
+   "used": "A tree has no parts list. Its parts are taken in order from the botanical description of Trees and Shrubs Online: trunk, bark, branch, twig, bud, needle, cone, scale, seed."
+  },
+  "documents": [
+   {
+    "kind": "standard",
+    "title": "American Standard for Nursery Stock, ANSI Z60.1-2004, cone type evergreens",
+    "source": "https://www.in.gov/dnr/forestry/files/fo-ANSI_Z60_1_04.pdf",
+    "page": "page 57, table 17 and figure 17",
+    "shows": "height against spread of cone shaped evergreens; Picea pungens is named"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "ANSI Z60.1-2004, figure 17, measuring a cone type evergreen",
+    "source": "https://www.in.gov/dnr/forestry/files/fo-ANSI_Z60_1_04.pdf",
+    "page": "page 57, figure 17",
+    "shows": "outline of a cone tree with its height and spread"
+   },
+   {
+    "kind": "patent",
+    "title": "US PP10,643, blue spruce",
+    "source": "https://patents.google.com/patent/USPP10643",
+    "page": "page 1 and figures",
+    "shows": "figure 1 the tree in spring, figure 2 in summer; yearly growth of top and side shoots, twig color, 25 ft at thirty years"
+   }
+  ],
+  "still_needed": [
+   "bark scale size is printed nowhere: measured on g28-spr-bark against the trunk width when the bark is made"
+  ],
+  "parts": [
+   {
+    "part": "trunk",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "page 57, figure 17",
+    "pieces": [
+     "trunk*"
+    ],
+    "does": "one leading stem to the top",
+    "joins": "One skin with the root flare; branch rings sit on it at even steps.",
+    "seen_in": "photo g28-spr-trunk",
+    "held_by": [
+     "world"
+    ],
+    "sizes": [
+     {
+      "on": "trunk_grown",
+      "span": "middle",
+      "mm": 352,
+      "source": "original model blue_spruce_2",
+      "says": "trunk 352 mm wide near the foot at 6.5 m height"
+     },
+     {
+      "on": "trunk_tall",
+      "span": "middle",
+      "mm": 683,
+      "source": "original model blue_spruce_2",
+      "says": "trunk 683 mm wide near the foot at 12.6 m height"
+     }
+    ]
+   },
+   {
+    "part": "root flare",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "page 34, figure 9",
+    "pieces": [
+     "flare*",
+     "root*"
+    ],
+    "does": "shallow roots hold this tree",
+    "joins": "One body with the trunk; roots go 100 mm under the ground sheet.",
+    "seen_in": "photo g28-spr-trunk",
+    "held_by": [
+     "trunk"
+    ],
+    "sizes": [
+     {
+      "on": "flare_grown",
+      "span": "x",
+      "mm": 885,
+      "source": "original model blue_spruce_2",
+      "says": "foot 885 mm wide at the ground at 6.5 m height"
+     }
+    ]
+   },
+   {
+    "part": "yearly rings of branches",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "page 57, figure 17 and patent USPP10643, figure 2",
+    "pieces": [
+     "ring*",
+     "branch*",
+     "dead*"
+    ],
+    "does": "one ring grows each year",
+    "joins": "Grow from the trunk at nearly a right angle with a thick collar, no gap at the bark.",
+    "seen_in": "photo g28-spr-under",
+    "held_by": [
+     "trunk"
+    ],
+    "sizes": [
+     {
+      "on": "ring_gap",
+      "span": "z",
+      "mm": 127,
+      "source": "https://patents.google.com/patent/USPP10643",
+      "says": "terminal shoot growth 5 to 8 in a year, so rings are at least that far apart"
+     },
+     {
+      "on": "branch_step",
+      "span": "long",
+      "mm": 101.6,
+      "source": "https://patents.google.com/patent/USPP10643",
+      "says": "lateral growth 4 to 5 in a year"
+     }
+    ],
+    "with": [
+     "dead inside: lost its needles in the shade"
+    ]
+   },
+   {
+    "part": "top shoot",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "page 57, figure 17 and patent USPP10643, figure 2",
+    "pieces": [
+     "leader*"
+    ],
+    "does": "grows the tree upward",
+    "joins": "Continues the trunk; the highest ring sits at its foot.",
+    "seen_in": "photo g28-spr-whole",
+    "held_by": [
+     "trunk"
+    ],
+    "sizes": [
+     {
+      "on": "leader_year",
+      "span": "long",
+      "mm": 203.2,
+      "source": "https://patents.google.com/patent/USPP10643",
+      "says": "terminal shoot growth 5 to 8 in a year"
+     }
+    ]
+   },
+   {
+    "part": "shoots with needles",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "patent USPP10643, figure 2",
+    "pieces": [
+     "fan*"
+    ],
+    "does": "make the dense cone",
+    "joins": "Each fan starts on a branch side twig; the newest shoots stand outermost.",
+    "seen_in": "photo g28-spr-needles",
+    "held_by": [
+     "branch-rings"
+    ],
+    "sizes": [
+     {
+      "on": "fan_year",
+      "span": "long",
+      "mm": 114.3,
+      "source": "https://patents.google.com/patent/USPP10643",
+      "says": "lateral growth 4 to 5 in, 4-1/2 in on average"
+     }
+    ]
+   },
+   {
+    "part": "single needle",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "Trees and Shrubs Online, needle description",
+    "pieces": [
+     "needle*",
+     "floor*"
+    ],
+    "does": "leaf of the tree",
+    "joins": "Each stands on a small peg of the twig.",
+    "seen_in": "photo g28-spr-needles",
+    "held_by": [
+     "needle-shoots"
+    ],
+    "sizes": [
+     {
+      "on": "needle_1",
+      "span": "long",
+      "mm": 30,
+      "source": "https://www.treesandshrubsonline.org/articles/picea/picea-pungens/",
+      "says": "needles 15 to 30 mm long, 1 to 1.5 mm wide"
+     },
+     {
+      "on": "needle_2",
+      "span": "short",
+      "mm": 1.5,
+      "source": "https://www.treesandshrubsonline.org/articles/picea/picea-pungens/",
+      "says": "needles 1 to 1.5 mm wide, four sided"
+     }
+    ],
+    "with": [
+     "needle floor: years of dropped needles"
+    ]
+   },
+   {
+    "part": "twig with buds",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "patent USPP10643, figure 2",
+    "pieces": [
+     "twig*",
+     "bud*"
+    ],
+    "does": "next year's growth",
+    "joins": "Carry the needles; buds stand at the ends of the outer shoots.",
+    "seen_in": "photo g28-spr-twig",
+    "held_by": [
+     "branch-rings"
+    ],
+    "sizes": [
+     {
+      "on": "bud_1",
+      "span": "long",
+      "mm": 8,
+      "source": "https://www.treesandshrubsonline.org/articles/picea/picea-pungens/",
+      "says": "buds 5 to 8 mm long, 3 to 4 mm wide"
+     }
+    ]
+   },
+   {
+    "part": "seed cone",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "Trees and Shrubs Online, cone description",
+    "pieces": [
+     "cone*"
+    ],
+    "does": "holds the seeds",
+    "joins": "Hang by a short stalk from twig ends of the top rings.",
+    "seen_in": "photo g28-spr-cones",
+    "held_by": [
+     "branch-rings"
+    ],
+    "sizes": [
+     {
+      "on": "cone_1",
+      "span": "long",
+      "mm": 100,
+      "source": "https://www.treesandshrubsonline.org/articles/picea/picea-pungens/",
+      "says": "seed cones 5 to 10 cm long, 3 to 4.5 cm wide"
+     },
+     {
+      "on": "cone_2",
+      "span": "round",
+      "mm": 45,
+      "source": "https://www.treesandshrubsonline.org/articles/picea/picea-pungens/",
+      "says": "cones 3 to 4.5 cm wide"
+     }
+    ]
+   },
+   {
+    "part": "pollen cones",
+    "drawing": "description page",
+    "left_out": "spring only, 2 to 3 cm",
+    "number": "none: a grown part, no maker and no part number"
+   },
+   {
+    "part": "seeds",
+    "drawing": "description page",
+    "left_out": "3 mm, inside the closed scales",
+    "number": "none: a grown part, no maker and no part number"
+   }
+  ]
+ },
  "fasteners": [],
  "cushions": [],
  "glow": [],
  "sockets": [],
  "marks": [],
  "open": [],
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "tree-root-flare",
+    "name": "Tree foot with roots",
+    "parts": [
+     "root-flare"
+    ],
+    "how": "one foot builder: width, number of folds and root length change, bark comes from the tree",
+    "also_in": [
+     "live-oak-tree",
+     "black-gum-tree",
+     "grey-poplar-tree",
+     "apple-tree",
+     "aspen-tree",
+     "fallen-trees",
+     "potted-bonsai"
+    ]
+   },
+   {
+    "kit": "dead-wood",
+    "name": "Dead branches and stubs",
+    "parts": [
+     "dead-inside"
+    ],
+    "how": "one set of twelve pieces, placed and scaled lengthwise",
+    "also_in": [
+     "live-oak-tree",
+     "apple-tree",
+     "fallen-trees"
+    ]
+   },
+   {
+    "kit": "leaf-shoot-builder",
+    "name": "Leafy shoot cards",
+    "parts": [
+     "needle-shoots"
+    ],
+    "how": "same card shapes and sheet layout, leaves painted for each kind",
+    "also_in": [
+     "live-oak-tree",
+     "black-gum-tree",
+     "grey-poplar-tree",
+     "aspen-tree",
+     "apple-tree",
+     "burford-holly",
+     "american-boxwood",
+     "potted-bonsai"
+    ]
+   },
+   {
+    "kit": "leaf-litter",
+    "name": "Fallen leaves under a tree",
+    "parts": [
+     "needle-floor"
+    ],
+    "how": "one spreader, leaves come from the sheet of the tree",
+    "also_in": [
+     "live-oak-tree",
+     "black-gum-tree",
+     "grey-poplar-tree",
+     "aspen-tree",
+     "apple-tree",
+     "burford-holly",
+     "american-boxwood",
+     "fallen-trees"
+    ]
+   },
+   {
+    "kit": "needle-brush",
+    "name": "Needle shoot",
+    "parts": [
+     "needle-shoots"
+    ],
+    "how": "one brush builder: needle length, number per bundle and direction change",
+    "also_in": [
+     "potted-bonsai"
+    ]
+   },
+   {
+    "kit": "pine-cone",
+    "name": "Hanging or standing cone",
+    "parts": [
+     "cones"
+    ],
+    "how": "one spiral builder, other scale shape and length",
+    "also_in": [
+     "potted-bonsai"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g28-spr-whole": {
    "object": "blue spruce tree",

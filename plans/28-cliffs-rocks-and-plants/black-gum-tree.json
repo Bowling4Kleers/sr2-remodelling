@@ -1,107 +1,381 @@
 {
+ "object": "Black gum (SR2 trees black_gum_1, 2 and 3)",
+ "slug": "black-gum-tree",
+ "file": "SR2 tree files black_gum_1.spt, black_gum_2.spt, black_gum_3.spt",
+ "class": "complex",
+ "budget_why": "1,397 copies, up to 35 m high, with level shelves of leaves seen from below and bark blocks deep enough to change the outline of the trunk at arm length.",
+ "size_classes": [
+  {
+   "name": "grown",
+   "built_m": 10.5,
+   "serves_m": [
+    3.3,
+    15.0
+   ],
+   "copies": 1169,
+   "scaled": [
+    0.31,
+    1.43
+   ],
+   "beyond": 96,
+   "shapes": {
+    "black_gum_1": {
+     "size_mm": [
+      8575,
+      8356,
+      10500
+     ],
+     "trunk_mm": 564,
+     "copies": 408
+    },
+    "black_gum_2": {
+     "size_mm": [
+      8121,
+      8803,
+      10500
+     ],
+     "trunk_mm": 611,
+     "copies": 484
+    },
+    "black_gum_3": {
+     "size_mm": [
+      7107,
+      8735,
+      10500
+     ],
+     "trunk_mm": 661,
+     "copies": 277
+    }
+   }
+  },
+  {
+   "name": "old",
+   "built_m": 18.5,
+   "serves_m": [
+    15.0,
+    34.6
+   ],
+   "copies": 228,
+   "scaled": [
+    0.81,
+    1.87
+   ],
+   "beyond": 17,
+   "shapes": {
+    "black_gum_1": {
+     "size_mm": [
+      15108,
+      14723,
+      18500
+     ],
+     "trunk_mm": 994,
+     "copies": 75
+    },
+    "black_gum_2": {
+     "size_mm": [
+      14309,
+      15510,
+      18500
+     ],
+     "trunk_mm": 1077,
+     "copies": 100
+    },
+    "black_gum_3": {
+     "size_mm": [
+      12523,
+      15390,
+      18500
+     ],
+     "trunk_mm": 1165,
+     "copies": 53
+    }
+   }
+  }
+ ],
+ "size_rule": "Up to 15 m the grown class serves, above it the old class with thicker limbs, more dead wood and blocks up to 5 m. Leaves keep 60 to 120 mm on 86 of 100 trees and never pass the rare real 160 mm on 98 of 100.",
  "original": {
   "size_mm": [
-   10530,
-   10350,
-   11650
+   8121,
+   8803,
+   10500
   ],
   "features": [
-   "wide leaning crown in level tiers with gaps between them",
-   "thick trunk that spreads widely at the ground",
-   "lowest leaves about 1.7 m above the ground on the largest copy",
-   "grey bark (.41,.42,.42) and dull green leaves (.33,.42,.24)"
+   "trunk swells strongly at the ground",
+   "black_gum_2 leans in an S-curve, black_gum_1 has a narrow top, black_gum_3 a low crown",
+   "crown of level star shaped leaf clumps with gaps",
+   "grey bark (.41,.42,.42), middle green leaves (.33,.42,.24)"
   ],
   "places": [
-   "PI140_Tree13 and Tree14 in sr2_chunk140 (10.2 and 11.6 m high), PI151_Tree10, Tree11, Tree12 in sr2_chunk151 (8.7, 9.5 and 10.2 m)",
-   "The size above is the largest copy, Tree14 at x 1579.62, y 24.66, z -1020.46; the trees are stored as SpeedTrees and are missing in inventory.json"
+   "1,397 trees in 92 city areas, 3.3 to 34.6 m high, middle 10.5 m",
+   "streets, parks, waterfront and the prison yard; most in areas 182, 183 and 171"
   ]
  },
  "current": {
   "faults": [
-   "no remake yet; SR2 shows an old SpeedTree with few triangles and leaf cards that always turn to the camera",
-   "leaf cards are clumps of leaves in one flat picture, seen from inside they are empty",
-   "the trunk has a visible repeat and no roots; it stands on the ground like a post"
+   "the old draft plan took leaf sizes from an encyclopedia page and gave bark blocks of 15 to 60 mm, too small beside the pen in the photo",
+   "its leaf scan Leaf002 is a deeply cut weed leaf and is dropped",
+   "no remake yet; the game tree has about 1,000 triangles"
   ],
   "keep": [
-   "height, crown outline, lean and trunk place of every copy",
-   "mean leaf and bark colour"
+   "lean, foot width and crown outline of each shape",
+   "grey bark and middle green"
   ]
  },
  "counterpart": {
   "variant": "Black gum, Nyssa sylvatica, middle aged open grown tree",
-  "why": "The SR2 file is named black gum, and its level branch tiers, grey ridged trunk and untoothed oval leaves fit this species, which grows wild as far north as southern Ontario.",
+  "why": "File name, level tiers of limbs, blocky grey bark and plain oval leaves all fit this species of eastern North America.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Nyssa_sylvatica (read: 20 to 25 m high, trunk 0.5 to 1 m, leaves 5 to 12 cm, bark furrowed like alligator hide with age, black blue fruit about 10 mm, range reaches southern Ontario and central Michigan)",
-   "https://commons.wikimedia.org/wiki/File:Nyssa_sylvatica_25zz.jpg (photo of a whole tree)",
-   "https://www.inaturalist.org/observations/307483816 (photo of bark with a pen)"
+   "https://www.treesandshrubsonline.org/articles/nyssa/nyssa-sylvatica/ (leaf, stalk, bud, fruit and measured trees of 24 m with 102 cm trunk)",
+   "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/ (40 to 70 ft high, 20 to 35 ft wide, bark in squared blocks, limbs at right angles)",
+   "https://digital.wpi.edu/downloads/0k225c52j?locale=de (branching of a Black Tupelo)"
   ],
   "period": {
    "introduced": "generic",
-   "source": "https://en.wikipedia.org/wiki/Nyssa_sylvatica (read: 20 to 25 m high, trunk 0.5 to 1 m, leaves 5 to 12 cm, bark furrowed like alligator hide with age, black blue fruit about 10 mm, range reaches southern Ontario and central Michigan)",
-   "note": "Living wild tree of eastern North America, not a product; no year or maker applies."
+   "source": "https://www.treesandshrubsonline.org/articles/nyssa/nyssa-sylvatica/",
+   "note": "Living species, no maker or year."
   }
+ },
+ "limits": [
+  {
+   "feature": "bark",
+   "original": "grey picture 128 pixels wide",
+   "real": "thick squared blocks with deep gaps",
+   "photos": [
+    "g28-gum-blocks",
+    "g28-gum-pen"
+   ],
+   "build": "680 blocks raised in the mesh of the lower 1.6 m"
+  },
+  {
+   "feature": "limbs",
+   "original": "two crossed pictures, the bare wood is only a trunk",
+   "real": "level crooked limbs in tiers",
+   "photos": [
+    "g28-gum-under",
+    "g28-gum-branch"
+   ],
+   "build": "32 real limbs with side branches"
+  },
+  {
+   "feature": "leaves",
+   "original": "star shaped clumps with pointed ends",
+   "real": "oval leaves with blunt tips, bunched at spurs",
+   "photos": [
+    "g28-gum-leaf",
+    "g28-gum-shine"
+   ],
+   "build": "shoots drawn from the photos, laid flat in shelves"
+  },
+  {
+   "feature": "foot",
+   "original": "cone with straight sides",
+   "real": "bottle shaped foot with rounded folds",
+   "photos": [
+    "g28-gum-foot"
+   ],
+   "build": "measured width with six folds"
+  }
+ ],
+ "earlier": {
+  "none": "No remake is on the page; only an older draft plan, which this one replaces."
+ },
+ "shared": {
+  "places": [
+   "streets, parks and waterfront of the whole city",
+   "prison yard garden"
+  ]
  },
  "dimensions": [
   {
-   "what": "largest copy width x depth x height",
+   "what": "black_gum_1, grown size, width x depth x height",
    "mm": [
-    10530,
-    10350,
-    11650
+    8575,
+    8356,
+    10500
    ],
-   "from": "measured on the SR2 tree at scale 16, zero is the trunk foot"
+   "from": "outline of the game tree at 10.5 m height, serves 408 copies between 3.3 and 15.0 m"
   },
   {
-   "what": "height of all five copies",
+   "what": "black_gum_1, grown size, foot width at the ground",
+   "mm": 1286,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "black_gum_1, grown size, trunk width near the foot",
+   "mm": 564,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "black_gum_2, grown size, width x depth x height",
    "mm": [
-    8700,
-    11650
+    8121,
+    8803,
+    10500
    ],
-   "from": "measured, scale 12 to 16"
+   "from": "outline of the game tree at 10.5 m height, serves 484 copies between 3.3 and 15.0 m"
   },
   {
-   "what": "trunk width at 1.0 m",
-   "mm": 660,
-   "from": "measured on the SR2 tree at scale 16"
+   "what": "black_gum_2, grown size, foot width at the ground",
+   "mm": 1494,
+   "from": "game tree, wood in the lowest 1 percent of the height"
   },
   {
-   "what": "trunk foot width at the ground",
-   "mm": 1550,
-   "from": "measured on the SR2 tree at scale 16"
+   "what": "black_gum_2, grown size, trunk width near the foot",
+   "mm": 611,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
   },
   {
-   "what": "lowest leaves above the ground",
-   "mm": 1720,
-   "from": "measured on the SR2 tree at scale 16"
+   "what": "black_gum_3, grown size, width x depth x height",
+   "mm": [
+    7107,
+    8735,
+    10500
+   ],
+   "from": "outline of the game tree at 10.5 m height, serves 277 copies between 3.3 and 15.0 m"
+  },
+  {
+   "what": "black_gum_3, grown size, foot width at the ground",
+   "mm": 1177,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "black_gum_3, grown size, trunk width near the foot",
+   "mm": 661,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "black_gum_1, old size, width x depth x height",
+   "mm": [
+    15108,
+    14723,
+    18500
+   ],
+   "from": "outline of the game tree at 18.5 m height, serves 75 copies between 15.0 and 34.6 m"
+  },
+  {
+   "what": "black_gum_1, old size, foot width at the ground",
+   "mm": 2266,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "black_gum_1, old size, trunk width near the foot",
+   "mm": 994,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "black_gum_2, old size, width x depth x height",
+   "mm": [
+    14309,
+    15510,
+    18500
+   ],
+   "from": "outline of the game tree at 18.5 m height, serves 100 copies between 15.0 and 34.6 m"
+  },
+  {
+   "what": "black_gum_2, old size, foot width at the ground",
+   "mm": 2632,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "black_gum_2, old size, trunk width near the foot",
+   "mm": 1077,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "black_gum_3, old size, width x depth x height",
+   "mm": [
+    12523,
+    15390,
+    18500
+   ],
+   "from": "outline of the game tree at 18.5 m height, serves 53 copies between 15.0 and 34.6 m"
+  },
+  {
+   "what": "black_gum_3, old size, foot width at the ground",
+   "mm": 2074,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "black_gum_3, old size, trunk width near the foot",
+   "mm": 1165,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
   },
   {
    "what": "leaf length",
    "mm": [
-    50,
+    60,
     120
    ],
-   "from": "read on the Wikipedia page Nyssa sylvatica"
+   "from": "Trees and Shrubs Online, 6 to 12 cm"
   },
   {
-   "what": "fruit length",
-   "mm": 10,
-   "from": "read on the Wikipedia page Nyssa sylvatica"
-  },
-  {
-   "what": "bark block size",
+   "what": "leaf width",
    "mm": [
-    15,
+    30,
     60
    ],
-   "from": "estimate from g28-gum-pen, taking the pen as 140 mm"
+   "from": "Trees and Shrubs Online, 3 to 6 cm"
   },
   {
-   "what": "new shoot card",
+   "what": "leaf stalk",
    "mm": [
-    450,
-    300
+    5,
+    15
    ],
-   "from": "chosen so single leaves keep their real size"
+   "from": "Trees and Shrubs Online"
+  },
+  {
+   "what": "end bud",
+   "mm": 10,
+   "from": "Trees and Shrubs Online, about 1 cm"
+  },
+  {
+   "what": "fruit",
+   "mm": [
+    8,
+    12
+   ],
+   "from": "Trees and Shrubs Online"
+  },
+  {
+   "what": "shared fruit stalk",
+   "mm": [
+    36,
+    43
+   ],
+   "from": "Trees and Shrubs Online"
+  },
+  {
+   "what": "measured real tree, height and trunk",
+   "mm": [
+    24000,
+    1020
+   ],
+   "from": "Trees and Shrubs Online, 24 m x 102 cm"
+  },
+  {
+   "what": "bark block width on an old trunk",
+   "mm": [
+    38,
+    70
+   ],
+   "from": "measured on photo g28-gum-pen, the pen taken as 145 mm"
+  },
+  {
+   "what": "bark block height on an old trunk",
+   "mm": [
+    65,
+    100
+   ],
+   "from": "measured on photo g28-gum-pen, the pen taken as 145 mm"
+  },
+  {
+   "what": "gap between blocks",
+   "mm": [
+    7,
+    16
+   ],
+   "from": "measured on photo g28-gum-pen, the pen taken as 145 mm"
   }
  ],
  "views": {
@@ -126,181 +400,32 @@
    "g28-gum-back"
   ]
  },
- "parts": [
-  {
-   "id": "trunk",
-   "shape": "Leaning trunk that stays one piece to two thirds of the height, round, slightly bent, with ridged bark that turns to blocks near the ground.",
-   "size_mm": [
-    660,
-    660,
-    7000
-   ],
-   "joins": "rises from the root foot, carries limbs in tiers",
-   "photos": [
-    "g28-gum-foot",
-    "g28-gum-bark",
-    "g28-gum-blocks",
-    "g28-gum-pen"
-   ],
-   "material": "Bark",
-   "details": [
-    "ridges 10 to 25 mm deep low down",
-    "bark finer above 4 m",
-    "two healed branch scars"
-   ]
-  },
-  {
-   "id": "root-foot",
-   "shape": "Trunk foot where the wood spreads into roots: folds between the roots, soil and dead leaves in the hollows, no straight cut line at the ground.",
-   "size_mm": [
-    1600,
-    1600,
-    300
-   ],
-   "joins": "runs 200 mm under the ground sheet, rim hidden by soil and leaves",
-   "photos": [
-    "g28-gum-foot",
-    "g28-gum-litter"
-   ],
-   "material": "Bark",
-   "details": [
-    "six wide folds",
-    "moss on the shaded side",
-    "dead leaves in the hollows"
-   ]
-  },
-  {
-   "id": "limbs",
-   "shape": "About 28 limbs leaving the trunk nearly level, in tiers 0.6 to 1.1 m apart, crooked, with short side branches and hanging ends.",
-   "size_mm": [
-    5200,
-    140,
-    900
-   ],
-   "joins": "grow out of the trunk with a thick collar",
-   "photos": [
-    "g28-gum-under",
-    "g28-gum-old",
-    "g28-gum-branch"
-   ],
-   "material": "Bark",
-   "details": [
-    "smooth grey upper wood",
-    "forks at wide angles",
-    "a few dead stubs low down"
-   ]
-  },
-  {
-   "id": "leaf-shoots",
-   "shape": "Bent cards with 7 to 14 shiny oval leaves crowded at the shoot end, laid in level layers; single leaves stick out of the outline.",
-   "size_mm": [
-    450,
-    300,
-    80
-   ],
-   "joins": "sit on twigs of the limbs, never float",
-   "photos": [
-    "g28-gum-leaf",
-    "g28-gum-shine",
-    "g28-gum-back",
-    "g28-gum-sky",
-    "g28-gum-spots"
-   ],
-   "material": "GumLeaf",
-   "details": [
-    "leaf edge smooth, tip blunt",
-    "paler back with raised vein",
-    "hang in layers with sky gaps"
-   ]
-  },
-  {
-   "id": "twigs",
-   "shape": "Thin reddish grey twigs with many short spurs that carry the leaves, seen between the tiers.",
-   "size_mm": [
-    500,
-    8,
-    8
-   ],
-   "joins": "from limbs to leaf shoots",
-   "photos": [
-    "g28-gum-twig",
-    "g28-gum-branch"
-   ],
-   "material": "GumTwig",
-   "details": [
-    "spurs 5 to 20 mm",
-    "half moon leaf scars",
-    "pointed buds"
-   ]
-  },
-  {
-   "id": "fruit",
-   "shape": "Small bunches of one to three dark blue fruits on long stalks, in the middle crown only.",
-   "size_mm": [
-    10,
-    10,
-    12
-   ],
-   "joins": "hang on twig spurs among leaves",
-   "photos": [
-    "g28-gum-fruit",
-    "g28-gum-size"
-   ],
-   "material": "GumFruit",
-   "details": [
-    "pale blue bloom",
-    "green unripe ones",
-    "about 40 bunches near level only"
-   ]
-  },
-  {
-   "id": "fallen-leaves",
-   "shape": "Thin ring of dropped leaves under the crown, red brown and green, denser on the side away from the wind.",
-   "size_mm": [
-    6000,
-    6000,
-    30
-   ],
-   "joins": "lies on the ground sheet of group 29",
-   "photos": [
-    "g28-gum-litter",
-    "g28-gum-foot"
-   ],
-   "material": "DeadLeaf",
-   "details": [
-    "curled leaves near level",
-    "flat print far",
-    "more against the root foot"
-   ]
-  }
- ],
  "moving": [
   {
    "part": "trunk",
-   "travel": "bends 10 to 60 mm at the top in normal wind, 200 mm in storm, slow 0.25 per second",
+   "travel": "top moves 15 to 60 mm in normal wind, 180 mm in storm",
    "gap_mm": "none"
   },
   {
    "part": "limbs",
-   "travel": "30 to 150 mm at the ends, each limb with its own time shift",
+   "travel": "ends move 30 to 120 mm up and down more than sideways",
    "gap_mm": "none"
   },
   {
    "part": "leaf-shoots",
-   "travel": "8 to 40 mm sway with 3 to 10 mm flutter",
+   "travel": "sway 8 to 35 mm, leaves flutter 3 to 9 mm",
    "gap_mm": "none"
   }
  ],
  "materials": [
   {
-   "name": "Bark",
+   "name": "GumBark",
    "scan": [
-    "Bark001",
-    "Bark004"
+    "Bark001"
    ],
    "finish": "textured",
    "rgb": [
-    0.41,
+    0.409,
     0.42,
     0.42
    ],
@@ -308,279 +433,848 @@
     0.8,
     0.98
    ],
-   "uv": "Trunk and limbs as strips that follow the wood, 1.4 px per mm at eye height; a second scan at another length is mixed by noise so no ring repeats, joints at forks are blended over 200 mm.",
+   "uv": "Strips along the trunk at 1.6 px per mm to 4 m; block pattern lined up with the raised blocks of the mesh, second scan offset mixed in so no ring repeats.",
    "wear": [
     {
-     "what": "deep black gaps",
-     "where": "lower 3 m",
-     "how": "furrows between blocks darker by half"
+     "what": "missing blocks",
+     "where": "lower 2 m",
+     "how": "lighter brown flat patch"
     },
     {
      "what": "moss",
-     "where": "shaded side up to 0.8 m",
-     "how": "green film and small cushions"
+     "where": "shaded folds of the foot",
+     "how": "green in the gaps first"
     },
     {
      "what": "grey lichen",
      "where": "sunny side",
-     "how": "flat pale spots 10 to 60 mm"
-    },
-    {
-     "what": "broken plates",
-     "where": "ridge tops",
-     "how": "lighter brown under wood"
+     "how": "flat discs 10 to 60 mm"
     }
    ],
-   "scan_use": "Bark001 for the block pattern low, Bark004 above"
+   "scan_use": "Bark001 has the same squared blocks with deep dark gaps"
+  },
+  {
+   "name": "GumLimb",
+   "scan": [
+    "japanese_hackberry_bark"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.46,
+    0.46,
+    0.44
+   ],
+   "roughness": [
+    0.65,
+    0.88
+   ],
+   "uv": "Strips at 1 px per mm along the limbs.",
+   "wear": [
+    {
+     "what": "green top",
+     "where": "upper side of level limbs",
+     "how": "thin film"
+    },
+    {
+     "what": "branch rings",
+     "where": "joints",
+     "how": "dark wrinkles"
+    },
+    {
+     "what": "dead ends",
+     "where": "below the crown",
+     "how": "bare and silver"
+    }
+   ],
+   "scan_use": "fine smooth limb bark; its moss is taken down to a trace"
+  },
+  {
+   "name": "GumTwig",
+   "scan": [
+    "Bark003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.42,
+    0.31,
+    0.25
+   ],
+   "roughness": [
+    0.5,
+    0.75
+   ],
+   "uv": "Strips at 2 px per mm on the leaf sheet.",
+   "wear": [
+    {
+     "what": "leaf scars",
+     "where": "spurs",
+     "how": "half moons with three dots"
+    },
+    {
+     "what": "pores",
+     "where": "whole twig",
+     "how": "pale dots"
+    },
+    {
+     "what": "grey skin",
+     "where": "older part",
+     "how": "peeling film"
+    }
+   ],
+   "scan_use": "grain only"
   },
   {
    "name": "GumLeaf",
    "scan": [
-    "Leaf002",
     "Leaf001"
    ],
-   "finish": "textured",
+   "finish": "smooth",
    "rgb": [
     0.326,
     0.417,
     0.243
    ],
    "roughness": [
-    0.35,
-    0.7
+    0.2,
+    0.5
    ],
-   "uv": "One 2048 px atlas with 12 shoots and 10 single leaves, front and back painted apart, about 3 px per mm on leaves; copies differ in color by 8 percent.",
+   "uv": "2048 px sheet with twelve shoots and twelve leaves, face and back, 3 px per mm.",
    "wear": [
     {
-     "what": "red brown spots",
-     "where": "one leaf in six",
-     "how": "round 2 to 6 mm"
+     "what": "brown black spots",
+     "where": "one leaf in five",
+     "how": "2 to 6 mm, round"
+    },
+    {
+     "what": "early red",
+     "where": "one leaf in forty, inside",
+     "how": "whole leaf scarlet"
     },
     {
      "what": "torn edge",
      "where": "outer leaves",
-     "how": "missing bites"
-    },
-    {
-     "what": "early red leaf",
-     "where": "a few inner shoots",
-     "how": "single red leaves as in real late summer"
+     "how": "missing pieces"
     }
    ],
-   "scan_use": "library leaf scan gives only fine relief and vein depth; the picture is cut from the g28 photos",
-   "scan_to_add": "Best atlas to add: ambientCG LeafSet022 (long smooth edged glossy leaves), with LeafSet003 for the backs. The ambientCG leaf atlases are not in the library catalog yet; their previews were looked at on ambientcg.com.",
-   "light_through": 0.35
-  },
-  {
-   "name": "GumTwig",
-   "scan": [
-    "Bark012",
-    "Bark003"
-   ],
-   "finish": "textured",
-   "rgb": [
-    0.42,
-    0.37,
-    0.33
-   ],
-   "roughness": [
-    0.6,
-    0.85
-   ],
-   "uv": "Twigs as strips at 2 px per mm, one tenth of the bark sheet.",
-   "wear": [
-    {
-     "what": "pale pores",
-     "where": "whole twig",
-     "how": "dots under 1 mm"
-    },
-    {
-     "what": "leaf scars",
-     "where": "at spurs",
-     "how": "dark half moons"
-    },
-    {
-     "what": "dead ends",
-     "where": "one twig in ten",
-     "how": "grey and split"
-    }
-   ]
+   "scan_use": "vein relief only at half strength, the real face is almost flat and very glossy",
+   "light_through": 0.32
   },
   {
    "name": "GumFruit",
    "scan": [
-    "Leaf003"
+    "Leaf001"
    ],
-   "finish": "textured",
+   "finish": "smooth",
    "rgb": [
+    0.1,
     0.11,
-    0.12,
-    0.19
+    0.2
    ],
    "roughness": [
     0.3,
     0.6
    ],
-   "uv": "Small patch of the leaf atlas, 4 px per mm.",
+   "uv": "Patch on the leaf sheet at 5 px per mm.",
    "wear": [
     {
      "what": "bloom",
-     "where": "top side",
+     "where": "top half",
      "how": "pale blue dust"
+    },
+    {
+     "what": "rubbed spots",
+     "where": "sides",
+     "how": "dark shine"
     },
     {
      "what": "wrinkles",
      "where": "old fruit",
-     "how": "small folds"
-    },
-    {
-     "what": "green side",
-     "where": "unripe ones",
-     "how": "green to blue change"
+     "how": "fine folds"
     }
-   ]
+   ],
+   "scan_use": "faint skin relief only"
   },
   {
-   "name": "DeadLeaf",
+   "name": "GumLitter",
    "scan": [
-    "ScatteredLeaves003",
-    "brown_mud_leaves_01"
+    "ScatteredLeaves001",
+    "leaves_forest_ground"
    ],
    "finish": "textured",
    "rgb": [
-    0.4,
-    0.29,
-    0.19
+    0.46,
+    0.22,
+    0.13
    ],
    "roughness": [
-    0.8,
-    0.97
+    0.5,
+    0.9
    ],
-   "uv": "World scale ground layer with a soft mask, 60 single leaves as cards from the same sheet.",
+   "uv": "Ground layer with soft mask and single leaves in red and brown.",
    "wear": [
     {
+     "what": "black spots",
+     "where": "most leaves",
+     "how": "2 to 6 mm"
+    },
+    {
      "what": "curl",
-     "where": "edges",
-     "how": "bent up 5 to 15 mm"
+     "where": "dry ones",
+     "how": "edges up 10 mm"
     },
     {
-     "what": "mold",
-     "where": "damp foot",
-     "how": "dark dots"
-    },
-    {
-     "what": "breaks",
-     "where": "tips",
-     "how": "missing corners"
+     "what": "decay",
+     "where": "foot folds",
+     "how": "dark and flat"
     }
-   ]
+   ],
+   "scan_use": "spread and dry leaf tone"
   }
  ],
  "coverage": {
-  "materials and aging": [
-   "Bark",
-   "GumLeaf",
-   "GumTwig"
-  ],
   "labels and print": {
-   "absent": "living tree without a label or tag in the original"
+   "absent": "a black gum carries no label or tag in the game"
   },
-  "seams and panel gaps": [
-   "root-foot",
-   "limbs"
-  ],
   "vents and grilles": {
-   "absent": "living tree without grilles"
+   "absent": "grown wood has no grilles"
   },
   "hinges and latches": {
-   "absent": "living wood bends, nothing on hinges"
+   "absent": "living wood bends, nothing turns on a pin"
   },
-  "feet and casters": [
-   "root-foot"
-  ],
   "cables and strain relief": {
-   "absent": "no cable or guy wire in the original"
+   "absent": "no guy wire or cable on any copy"
   },
   "welds": {
-   "absent": "living tree, no metal"
+   "absent": "no metal on it"
   },
   "screens and lights": {
-   "absent": "nothing lit"
+   "absent": "nothing on it is lit"
   },
+  "materials and aging": [
+   "GumBark",
+   "GumLeaf",
+   "GumLitter"
+  ],
+  "seams and panel gaps": [
+   "bark-blocks",
+   "root-flare"
+  ],
+  "feet and casters": [
+   "root-flare"
+  ],
   "back": [
    "trunk",
    "limbs"
   ],
   "underside": [
-   "leaf-shoots",
-   "limbs"
+   "limbs",
+   "leaf-shoots"
   ]
  },
  "lods": [
   {
-   "triangles": 14500,
-   "keeps": "closer than 18 m: 900 shoot cards, twigs, fruit, bark relief"
+   "triangles": 33800,
+   "keeps": "closer than 18 m: 3,600 cards (14,400), 32 limbs with branches (7,000), trunk with 680 blocks and flare (7,900), low leaves and stalks (3,700), fruit and litter (800)"
   },
   {
-   "triangles": 5600,
-   "keeps": "18 to 45 m: 380 bigger cards, limbs without spurs"
+   "triangles": 12600,
+   "keeps": "18 to 50 m: 2,000 cards, all limbs, trunk with blocks as relief picture"
   },
   {
-   "triangles": 1900,
-   "keeps": "45 to 110 m: 130 cards, trunk and main limbs"
+   "triangles": 3900,
+   "keeps": "50 to 125 m: 760 cards, trunk and 14 limbs"
   },
   {
-   "triangles": 12,
-   "keeps": "farther than 110 m: picture level of crossed views"
+   "triangles": 200,
+   "keeps": "farther than 125 m: trunk and 24 crossed pictures of the crown"
   }
  ],
  "steps": [
-  "Read place, turn, scale and mirror of each SR2 copy from the chunk (the matrices are mirrored, so the tree must be mirrored too) and set zero at the trunk foot.",
-  "Rebuild trunk and 28 limbs along the SR2 branch lines, add the wide foot and roots below the ground.",
-  "Cut 12 shoots from g28 gum photos and the leaf atlas, with separate face and back.",
-  "Lay the shoots in level tiers inside the SR2 crown outline, keep the sky gaps between the tiers and stay within 250 mm of the outline.",
-  "Bend leaf normals halfway to the crown outside so light falls softly, and give the leaves a light-through value.",
-  "Store wind weights: trunk 0 at the foot to 1 at the top in red, limb weight 0 at the fork to 1 at the end in green, leaf flutter in blue and one random time shift for each limb in alpha.",
-  "Render the far picture level: 8 side views and 1 top view with color, normal and depth on one 1024 px sheet, crossed by angle, and check the outline against the SR2 tree.",
-  "Make two versions from the same parts and give the five copies their own turn, scale and leaf tint."
+  "Read place, turn, scale and mirror of all 1,397 trees and split them at 15 m.",
+  "Trace trunk line, lean and measured foot width of the three game shapes.",
+  "Grow 28 to 36 level limbs in tiers inside the game outline, lowest tier hanging.",
+  "Raise the bark blocks on the lower trunk at the size read off g28-gum-pen, smaller and flatter on the grown class; let them fade at 3 m, 5 m on the old class.",
+  "Paint twelve shoots and leaves, face and back, from the own photos; lay the shoots flat in shelves.",
+  "Add leaf meshes below 4 m, fruit in the middle crown, moss and litter at the foot.",
+  "Store wind weights and light through the leaves, shade leaves toward the crown outside.",
+  "Make the farther levels and compare outline and color with the game tree."
  ],
  "proof": [
-  "tree from four sides next to the SR2 tree with the same camera",
-  "trunk foot at eye height",
-  "view up into the crown against the sun with light through the leaves",
-  "shoot close at 0.5 m, front and back",
-  "all four detail levels at their switch distance",
-  "ten seconds of wind, normal and storm",
-  "the tree at its place in the yard garden"
+  "three shapes in both classes beside the game trees",
+  "lower trunk beside g28-gum-blocks and g28-gum-pen",
+  "foot beside g28-gum-foot",
+  "view up along the trunk beside g28-gum-under",
+  "shoot beside g28-gum-shine, leaf back beside g28-gum-back",
+  "fruit beside g28-gum-size",
+  "old and grown class beside a 1.8 m person",
+  "four levels at their switch distance and ten seconds of wind"
  ],
  "reuse": [
-  "wind setup and far picture maker shared by all five trees",
-  "ground leaves and moss cushions shared with the other trees"
+  "wind setup, litter spreader and far pictures of the tree set",
+  "root flare method of the live oak"
  ],
- "cost": "5 copies: 72,500 triangles if all stood near, in play one near (14,500) and four at level 2 or 3.",
  "decisions": [
   {
-   "question": "Which color season?",
-   "chosen": "Late summer green with a few red leaves",
-   "why": "SR2 leaves are dull green"
+   "question": "Fruit and red leaves, which the game does not show?",
+   "chosen": "A few of both near only",
+   "why": "The real tree has them in late summer and they do not change the look from afar"
   },
   {
-   "question": "Fruit, which SR2 does not show?",
-   "chosen": "Few small bunches near only",
-   "why": "a real tree has them, they do not change the look from afar"
+   "question": "Bark blocks in mesh or picture?",
+   "chosen": "Mesh up to 1.6 m, picture above",
+   "why": "The gaps are deep enough to be seen from the side at arm length"
   }
  ],
- "season": "Late summer. Its small green flowers (g28-gum-flower) come in spring and are not built.",
- "leaf_picture_rights": "Photo licenses are in photos.json; many iNaturalist photos are for non commercial use only. Cut the leaf atlas from the CC0, CC BY and public domain ones or from own photos if the model is ever published.",
- "object": "Black gum tree (SR2 tree black_gum_2, 5 copies)",
- "slug": "black-gum-tree",
- "file": "none yet",
+ "season": "late summer green with first red leaves",
+ "parts": [
+  {
+   "id": "trunk",
+   "shape": "Single trunk that stays one stem almost to the top, leaning and S-curved on black_gum_2, straighter on 1 and 3. 32 sides near; deep bark blocks break the outline in the lower third.",
+   "size_mm": [
+    611,
+    611,
+    8600
+   ],
+   "joins": "One skin with the root flare; limbs leave it nearly at right angles.",
+   "photos": [
+    "g28-gum-crown",
+    "g28-gum-under",
+    "g28-gum-foot"
+   ],
+   "material": "GumBark",
+   "details": [
+    "bark in thick squared blocks low, long ridges above, smooth grey near the top",
+    "lean and S-curve of each game shape kept",
+    "two healed limb scars with rolled lips"
+   ]
+  },
+  {
+   "id": "bark-blocks",
+   "shape": "Raised bark plates of the lower trunk as real mesh: squared blocks with flat tops and narrow dark gaps, like alligator hide, turned slightly with the lean of the stem.",
+   "size_mm": [
+    55,
+    85,
+    16
+   ],
+   "joins": "Stand on the trunk skin, gaps 7 to 16 mm wide; mesh blocks up to 1.6 m, above that the same blocks as relief picture until they fade at 3 m.",
+   "photos": [
+    "g28-gum-blocks",
+    "g28-gum-pen",
+    "g28-gum-bark"
+   ],
+   "material": "GumBark",
+   "details": [
+    "block edges broken and rounded",
+    "single blocks missing, paler wood below",
+    "gaps join to long upright lines"
+   ],
+   "count": 680,
+   "size_from": "chosen for this model: no size of this part is printed anywhere, so it is fitted to the measured trunk beside it and to the photos"
+  },
+  {
+   "id": "root-flare",
+   "shape": "Foot that swells to about two and a half times the trunk, almost a bottle shape, with six wide rounded folds that run out into roots.",
+   "size_mm": [
+    1494,
+    1494,
+    800
+   ],
+   "joins": "One body with the trunk, 250 mm under the ground sheet.",
+   "photos": [
+    "g28-gum-foot",
+    "g28-gum-litter"
+   ],
+   "material": "GumBark",
+   "details": [
+    "folds 80 to 150 mm deep",
+    "moss on the shaded folds",
+    "leaves caught between the roots"
+   ]
+  },
+  {
+   "id": "limbs",
+   "shape": "28 to 36 slim limbs that leave the trunk level, in loose tiers 0.5 to 0.9 m apart, the lowest hanging at the ends, the upper ones rising. Crooked, with many short stiff side branches.",
+   "size_mm": [
+    3400,
+    110,
+    800
+   ],
+   "joins": "Grow out of the trunk with a low ring; no limb is thicker than a third of the trunk there.",
+   "photos": [
+    "g28-gum-under",
+    "g28-gum-branch",
+    "g28-gum-old"
+   ],
+   "material": "GumLimb",
+   "details": [
+    "smooth pale grey upper side",
+    "wide forks near 90 degrees",
+    "ends droop on the lowest tier",
+    "a few dead stubs under the crown"
+   ],
+   "count": 32,
+   "size_from": "chosen for this model: no size of this part is printed anywhere, so it is fitted to the measured trunk beside it and to the photos"
+  },
+  {
+   "id": "twigs",
+   "shape": "Reddish brown thin twigs with short spurs set at right angles, each spur crowded with half moon leaf scars and one pointed bud.",
+   "size_mm": [
+    340,
+    3,
+    3
+   ],
+   "joins": "From limb branches to leaf shoots.",
+   "photos": [
+    "g28-gum-twig",
+    "g28-gum-branch"
+   ],
+   "material": "GumTwig",
+   "details": [
+    "spurs 5 to 25 mm",
+    "three dots in each leaf scar",
+    "brown pointed end bud"
+   ],
+   "count": 2600
+  },
+  {
+   "id": "leaf-shoots",
+   "shape": "Bent cards with 10 to 14 glossy oval leaves bunched at the twig end, lying almost flat so the crown shows level shelves with sky between them. Two crossed near the player.",
+   "size_mm": [
+    330,
+    280,
+    90
+   ],
+   "joins": "Each card starts on a spur; none floats.",
+   "photos": [
+    "g28-gum-shine",
+    "g28-gum-leaf",
+    "g28-gum-sky"
+   ],
+   "material": "GumLeaf",
+   "details": [
+    "twelve different shoots",
+    "leaves point outward like a hand",
+    "outer leaves hang by their tips"
+   ],
+   "count": 3600,
+   "size_from": "chosen for this model: no size of this part is printed anywhere, so it is fitted to the measured near leaves beside it and to the photos"
+  },
+  {
+   "id": "near-leaves",
+   "shape": "Leaf meshes for shoots below 4 m: oval, widest beyond the middle, plain edge, short blunt tip, folded a little along the middle vein. Six triangles.",
+   "size_mm": [
+    92,
+    46,
+    8
+   ],
+   "joins": "Short reddish stalk on the spur.",
+   "photos": [
+    "g28-gum-leaf",
+    "g28-gum-back",
+    "g28-gum-spots"
+   ],
+   "material": "GumLeaf",
+   "details": [
+    "very glossy face, veins hardly sunk",
+    "paler back with raised net",
+    "brown spots on some, first red leaves inside"
+   ],
+   "count": 560
+  },
+  {
+   "id": "leaf-stalks",
+   "shape": "Slender stalks, grooved on top, green with a red side, two triangles each on the leaf meshes and drawn on the cards.",
+   "size_mm": [
+    12,
+    1.6,
+    1.4
+   ],
+   "joins": "Joins spur and leaf base.",
+   "photos": [
+    "g28-gum-shine",
+    "g28-gum-back"
+   ],
+   "material": "GumLeaf",
+   "details": [
+    "red on the sunny side",
+    "thicker foot",
+    "groove on top"
+   ],
+   "count": 560
+  },
+  {
+   "id": "fruit",
+   "shape": "Small oval fruits, blue black with a pale bloom, two or three on one long thin stalk, on every fifteenth shoot of the middle crown.",
+   "size_mm": [
+    9,
+    9,
+    11
+   ],
+   "joins": "Fruit stands on its own short foot at the end of the shared stalk, which starts at a spur.",
+   "photos": [
+    "g28-gum-fruit",
+    "g28-gum-size"
+   ],
+   "material": "GumFruit",
+   "details": [
+    "shared stalk about 40 mm long",
+    "some still green",
+    "bird pecks and missing fruits"
+   ],
+   "count": 150
+  },
+  {
+   "id": "leaf-litter",
+   "shape": "Fallen leaves under the crown, shiny red, brown and black spotted, single leaves near the flare and a soft print farther out.",
+   "size_mm": [
+    5200,
+    5200,
+    20
+   ],
+   "joins": "Lies on the ground sheet, thicker in the flare folds.",
+   "photos": [
+    "g28-gum-litter",
+    "g28-gum-foot"
+   ],
+   "material": "GumLitter",
+   "details": [
+    "red and brown mixed",
+    "leaf backs pale",
+    "black spots"
+   ],
+   "size_from": "chosen for this model: no size of this part is printed anywhere, so it is fitted to the measured near leaves beside it and to the photos"
+  }
+ ],
+ "drawings": {
+  "state": "complete for planning: species description, a drawing of the branching with its numbers and published sizes; own photo measuring of each part is done when it is shaped",
+  "no_parts_list": {
+   "looked": [
+    "https://www.treesandshrubsonline.org/articles/nyssa/nyssa-sylvatica/",
+    "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+    "https://digital.wpi.edu/downloads/0k225c52j?locale=de"
+   ],
+   "used": "A tree has no parts list. Its parts are taken in order from the botanical description of Trees and Shrubs Online: trunk, bark, bud, leaf, stalk, flower stalk, fruit, stone."
+  },
+  "documents": [
+   {
+    "kind": "parts drawing",
+    "title": "Black Tupelo built from trunk, limbs, branches and leaves, after Weber and Penn",
+    "source": "https://digital.wpi.edu/downloads/0k225c52j?locale=de",
+    "page": "page 20, figure of the Black Tupelo",
+    "shows": "how many branches of each order this very species is drawn with, their angles and how they turn round the stem"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "American Standard for Nursery Stock, ANSI Z60.1-2004, figure 1",
+    "source": "https://www.in.gov/dnr/forestry/files/fo-ANSI_Z60_1_04.pdf",
+    "page": "page 19, figure 1",
+    "shows": "where trunk width and lowest branch are measured"
+   }
+  ],
+  "still_needed": [
+   "bark block size is printed nowhere: it was read off g28-gum-pen with the pen taken as 145 mm, so it may be 7 percent off"
+  ],
+  "parts": [
+   {
+    "part": "trunk",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "Black Tupelo figure, page 20",
+    "pieces": [
+     "trunk*",
+     "block*",
+     "limb*",
+     "stub*"
+    ],
+    "does": "one leading stem that carries level tiers of limbs",
+    "joins": "One skin with the root flare; limbs leave it nearly at right angles.",
+    "seen_in": "photo g28-gum-crown",
+    "held_by": [
+     "world"
+    ],
+    "sizes": [
+     {
+      "on": "trunk_grown",
+      "span": "middle",
+      "mm": 611,
+      "source": "original model black_gum_2",
+      "says": "trunk 611 mm wide near the foot at 10.5 m height"
+     },
+     {
+      "on": "trunk_old",
+      "span": "middle",
+      "mm": 994,
+      "source": "original model black_gum_1",
+      "says": "trunk 994 mm wide near the foot at 18.5 m height"
+     }
+    ],
+    "with": [
+     "bark blocks: old bark that split as the trunk grew thicker",
+     "limbs: hold the leaves in level layers"
+    ]
+   },
+   {
+    "part": "root flare",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "page 34, figure 9",
+    "pieces": [
+     "flare*",
+     "root*"
+    ],
+    "does": "holds the tree on soft wet ground",
+    "joins": "One body with the trunk, 250 mm under the ground sheet.",
+    "seen_in": "photo g28-gum-foot",
+    "held_by": [
+     "trunk"
+    ],
+    "sizes": [
+     {
+      "on": "flare_grown",
+      "span": "x",
+      "mm": 1494,
+      "source": "original model black_gum_2",
+      "says": "foot 1494 mm wide at the ground at 10.5 m height"
+     }
+    ]
+   },
+   {
+    "part": "twig with end bud",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "Trees and Shrubs Online, twig and bud",
+    "pieces": [
+     "twig*"
+    ],
+    "does": "carry leaves in bunches at the spurs",
+    "joins": "From limb branches to leaf shoots.",
+    "seen_in": "photo g28-gum-twig",
+    "held_by": [
+     "trunk"
+    ],
+    "sizes": [
+     {
+      "on": "twig_bud",
+      "span": "long",
+      "mm": 10,
+      "source": "https://www.treesandshrubsonline.org/articles/nyssa/nyssa-sylvatica/",
+      "says": "terminal bud about 1 cm long"
+     }
+    ]
+   },
+   {
+    "part": "single leaf",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "Trees and Shrubs Online, leaf description",
+    "pieces": [
+     "leaf*",
+     "shoot*",
+     "litter*"
+    ],
+    "does": "catches the light",
+    "joins": "Short reddish stalk on the spur.",
+    "seen_in": "photo g28-gum-leaf",
+    "held_by": [
+     "twigs"
+    ],
+    "sizes": [
+     {
+      "on": "leaf_1",
+      "span": "long",
+      "mm": 120,
+      "source": "https://www.treesandshrubsonline.org/articles/nyssa/nyssa-sylvatica/",
+      "says": "leaves 6 to 12 cm long, 3 to 6 cm wide"
+     },
+     {
+      "on": "leaf_2",
+      "span": "middle",
+      "mm": 60,
+      "source": "https://www.treesandshrubsonline.org/articles/nyssa/nyssa-sylvatica/",
+      "says": "leaves 3 to 6 cm wide"
+     }
+    ],
+    "with": [
+     "leaf shoots: make the shelves of the crown",
+     "leaf litter: this species drops red leaves from August on"
+    ]
+   },
+   {
+    "part": "leaf stalk",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "Trees and Shrubs Online, leaf description",
+    "pieces": [
+     "stalk*"
+    ],
+    "does": "holds the leaf",
+    "joins": "Joins spur and leaf base.",
+    "seen_in": "photo g28-gum-shine",
+    "held_by": [
+     "twigs"
+    ],
+    "sizes": [
+     {
+      "on": "stalk_1",
+      "span": "long",
+      "mm": 15,
+      "source": "https://www.treesandshrubsonline.org/articles/nyssa/nyssa-sylvatica/",
+      "says": "petiole 5 to 15 mm, rarely 30 mm"
+     }
+    ]
+   },
+   {
+    "part": "fruit on its shared stalk",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "Trees and Shrubs Online, fruit description",
+    "pieces": [
+     "fruit*",
+     "fruitstalk*"
+    ],
+    "does": "food for birds in late summer",
+    "joins": "Fruit stands on its own short foot at the end of the shared stalk, which starts at a spur.",
+    "seen_in": "photo g28-gum-fruit",
+    "held_by": [
+     "twigs"
+    ],
+    "sizes": [
+     {
+      "on": "fruit_1",
+      "span": "long",
+      "mm": 12,
+      "source": "https://www.treesandshrubsonline.org/articles/nyssa/nyssa-sylvatica/",
+      "says": "fruit 8 to 12 mm long"
+     },
+     {
+      "on": "fruitstalk_1",
+      "span": "long",
+      "mm": 43,
+      "source": "https://www.treesandshrubsonline.org/articles/nyssa/nyssa-sylvatica/",
+      "says": "peduncles 36 to 43 mm"
+     }
+    ]
+   },
+   {
+    "part": "flowers",
+    "drawing": "description page",
+    "left_out": "small and green in spring only, 1/8 in; photo g28-gum-flower is kept",
+    "number": "none: a grown part, no maker and no part number"
+   },
+   {
+    "part": "fruit stone",
+    "drawing": "description page",
+    "left_out": "inside the fruit and never seen",
+    "number": "none: a grown part, no maker and no part number"
+   }
+  ]
+ },
  "fasteners": [],
  "cushions": [],
  "glow": [],
  "sockets": [],
  "marks": [],
  "open": [],
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "tree-root-flare",
+    "name": "Tree foot with roots",
+    "parts": [
+     "root-flare"
+    ],
+    "how": "one foot builder: width, number of folds and root length change, bark comes from the tree",
+    "also_in": [
+     "live-oak-tree",
+     "grey-poplar-tree",
+     "apple-tree",
+     "aspen-tree",
+     "blue-spruce-tree",
+     "fallen-trees",
+     "potted-bonsai"
+    ]
+   },
+   {
+    "kit": "tree-limb-joint",
+    "name": "Limb and branch with collar",
+    "parts": [
+     "limbs"
+    ],
+    "how": "one joint builder for every fork, angle and thickness change",
+    "also_in": [
+     "live-oak-tree",
+     "grey-poplar-tree",
+     "apple-tree",
+     "aspen-tree",
+     "fallen-trees",
+     "potted-bonsai",
+     "potted-fig-tree"
+    ]
+   },
+   {
+    "kit": "leaf-shoot-builder",
+    "name": "Leafy shoot cards",
+    "parts": [
+     "leaf-shoots",
+     "twigs"
+    ],
+    "how": "same card shapes and sheet layout, leaves painted for each kind",
+    "also_in": [
+     "live-oak-tree",
+     "grey-poplar-tree",
+     "aspen-tree",
+     "apple-tree",
+     "burford-holly",
+     "american-boxwood",
+     "potted-bonsai",
+     "blue-spruce-tree"
+    ]
+   },
+   {
+    "kit": "near-leaf-builder",
+    "name": "Single leaf with stalk",
+    "parts": [
+     "near-leaves",
+     "leaf-stalks"
+    ],
+    "how": "one builder: outline, fold, bulge and stalk length change for each kind",
+    "also_in": [
+     "live-oak-tree",
+     "grey-poplar-tree",
+     "aspen-tree",
+     "apple-tree",
+     "burford-holly",
+     "american-boxwood",
+     "potted-fig-tree"
+    ]
+   },
+   {
+    "kit": "leaf-litter",
+    "name": "Fallen leaves under a tree",
+    "parts": [
+     "leaf-litter"
+    ],
+    "how": "one spreader, leaves come from the sheet of the tree",
+    "also_in": [
+     "live-oak-tree",
+     "grey-poplar-tree",
+     "aspen-tree",
+     "apple-tree",
+     "blue-spruce-tree",
+     "burford-holly",
+     "american-boxwood",
+     "fallen-trees"
+    ]
+   }
+  ],
+  "edited_from": [
+   {
+    "part": "fruit",
+    "made_from": "live-oak-tree acorns",
+    "change": "drop the cup, shrink to 11 mm, blue skin, two or three on one long stalk",
+    "weak": true
+   },
+   {
+    "part": "fruit",
+    "made_from": "burford-holly berries",
+    "change": "stretch to an oval, blue skin, longer shared stalk"
+   }
+  ]
+ },
  "photo_sources": {
   "g28-gum-whole": {
    "object": "black gum tree",

@@ -1,110 +1,345 @@
 {
+ "object": "Grey poplar (SR2 trees grey_poplar_1, 2 and 3)",
+ "slug": "grey-poplar-tree",
+ "file": "SR2 tree files grey_poplar_1.spt, grey_poplar_2.spt, grey_poplar_3.spt",
+ "class": "complex",
+ "budget_why": "Up to 33 m high with separate leaf clouds seen against the sky, two colored leaves that turn in the wind and 900 single bark pores at eye height.",
+ "size_classes": [
+  {
+   "name": "grown",
+   "built_m": 12,
+   "serves_m": [
+    6.0,
+    16.4
+   ],
+   "copies": 342,
+   "scaled": [
+    0.5,
+    1.37
+   ],
+   "beyond": 13,
+   "shapes": {
+    "grey_poplar_1": {
+     "size_mm": [
+      5715,
+      4931,
+      12000
+     ],
+     "trunk_mm": 598,
+     "copies": 120
+    },
+    "grey_poplar_2": {
+     "size_mm": [
+      5473,
+      5597,
+      12000
+     ],
+     "trunk_mm": 248,
+     "copies": 101
+    },
+    "grey_poplar_3": {
+     "size_mm": [
+      6810,
+      6810,
+      12000
+     ],
+     "trunk_mm": 804,
+     "copies": 121
+    }
+   }
+  },
+  {
+   "name": "old",
+   "built_m": 22,
+   "serves_m": [
+    16.5,
+    33.3
+   ],
+   "copies": 154,
+   "scaled": [
+    0.75,
+    1.51
+   ],
+   "beyond": 3,
+   "shapes": {
+    "grey_poplar_1": {
+     "size_mm": [
+      10477,
+      9040,
+      22000
+     ],
+     "trunk_mm": 1096,
+     "copies": 63
+    },
+    "grey_poplar_2": {
+     "size_mm": [
+      10034,
+      10261,
+      22000
+     ],
+     "trunk_mm": 454,
+     "copies": 39
+    },
+    "grey_poplar_3": {
+     "size_mm": [
+      12485,
+      12485,
+      22000
+     ],
+     "trunk_mm": 1473,
+     "copies": 52
+    }
+   }
+  }
+ ],
+ "size_rule": "Two classes split at 16.5 m. The old one has the ridged foot, thicker arms and more dead ends. Leaves stay between 40 and 110 mm on 98 of 100 trees.",
  "original": {
   "size_mm": [
-   9620,
-   9970,
-   14030
+   5715,
+   4931,
+   12000
   ],
   "features": [
-   "dense egg shaped crown on one clear trunk",
-   "the highest trees of the island, 12 to 14 m",
-   "pale grey bark (.47,.47,.43), dark and rough at the foot",
-   "green leaves (.34,.42,.26) with some very light ones"
+   "pale trunk with rows of dark pits, bare to a third of the height",
+   "light green rounded leaf clouds with white parts",
+   "grey_poplar_3 with two big side arms, grey_poplar_2 with a thin trunk of 250 mm",
+   "leaf (.34,.42,.26), bark (.47,.47,.43)"
   ],
   "places": [
-   "PI140_Tree06 (12.3 m), Tree07 (14.0 m) and Tree15 (13.2 m) in sr2_chunk140, east side of the yard garden",
-   "The size above is Tree07 at x 1581.27, y 25.24, z -946.51; not in inventory.json"
+   "496 trees in 59 city areas, 6 to 33 m high, middle 12.7 m",
+   "parks, river banks and wide roads; most in areas 172, 160 and 058"
   ]
  },
  "current": {
   "faults": [
-   "no remake yet; SR2 shows an old SpeedTree with few triangles and leaf cards that always turn to the camera",
-   "leaf cards are clumps of leaves in one flat picture, seen from inside they are empty",
-   "the trunk has a visible repeat and no roots; it stands on the ground like a post"
+   "leaf and bark sizes in the older draft plan were estimated from photos",
+   "no remake yet; the game tree has about 1,100 triangles",
+   "limbs are pushed into the trunk without a joint"
   ],
   "keep": [
-   "height, crown outline, lean and trunk place of every copy",
-   "mean leaf and bark colour"
+   "outline and place of the limbs of the three shapes",
+   "two colored crown, pale pitted trunk"
   ]
  },
  "counterpart": {
-  "variant": "Grey poplar, Populus x canescens, young park tree",
-  "why": "The SR2 file is named grey poplar; pale bark with a dark cracked foot, a dense high crown and leaves with whitish backs are its marks, and the photos show it as a planted park and roadside tree.",
+  "variant": "Grey poplar, Populus x canescens, grown park tree",
+  "why": "File name, rows of dark diamond pores on pale bark and leaves with white undersides fit this cross of white poplar and aspen.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Populus_%C3%97_canescens (read: up to 40 m, trunk over 1.5 m, leaves less lobed than white poplar with thin grey down below)",
-   "https://commons.wikimedia.org/wiki/File:Graupappel%2C_Thiemstra%C3%9Fe%2C_Cottbus.jpg (photo of a whole tree)",
-   "https://commons.wikimedia.org/wiki/File:2020-08-19_%E2%80%94_Populus_%C3%97_canescens_%28bark%29%2C_Haaksbergen_%E2%80%93_2.jpg (photo of the bark)"
+   "https://www.treesandshrubsonline.org/articles/populus/populus-canescens/ (100 ft high, trunk more than 12 ft round, leaves 1 to 2 in and 3 to 4 in)",
+   "https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8 (stalk 2 to 6 cm, blade 4 to 11 cm, many suckers)"
   ],
   "period": {
    "introduced": "generic",
-   "source": "https://en.wikipedia.org/wiki/Populus_%C3%97_canescens (read: up to 40 m, trunk over 1.5 m, leaves less lobed than white poplar with thin grey down below)",
-   "note": "Living tree, a natural cross of two poplars, not a product; no maker and no year applies."
+   "source": "https://www.treesandshrubsonline.org/articles/populus/populus-canescens/",
+   "note": "Living natural cross of two poplars, no maker or year."
   }
+ },
+ "limits": [
+  {
+   "feature": "leaf backs",
+   "original": "white blotches in a picture",
+   "real": "white felt below, dark gloss above",
+   "photos": [
+    "g28-pop-pair",
+    "g28-pop-backs"
+   ],
+   "build": "two sided leaves with their own color and gloss"
+  },
+  {
+   "feature": "bark",
+   "original": "stripes of dark dots",
+   "real": "single diamond pores with raised lips in level rows",
+   "photos": [
+    "g28-pop-diamond",
+    "g28-pop-scars"
+   ],
+   "build": "900 marks at true size, raised at eye height"
+  },
+  {
+   "feature": "limb joints",
+   "original": "tubes stuck into the trunk",
+   "real": "ringed collars with a dark fold",
+   "photos": [
+    "g28-pop-fork"
+   ],
+   "build": "one skin with wrinkles under each limb"
+  },
+  {
+   "feature": "foot",
+   "original": "smooth cone",
+   "real": "strong ridges and coarse dark bark",
+   "photos": [
+    "g28-pop-foot",
+    "g28-pop-old"
+   ],
+   "build": "flare of measured width with five to seven ridges"
+  }
+ ],
+ "earlier": {
+  "none": "No remake is on the page; only an older draft plan, which this one replaces."
+ },
+ "shared": {
+  "places": [
+   "parks, river banks and roads of the whole city",
+   "prison yard garden"
+  ]
  },
  "dimensions": [
   {
-   "what": "largest copy width x depth x height",
+   "what": "grey_poplar_1, grown size, width x depth x height",
    "mm": [
-    9620,
-    9970,
-    14030
+    5715,
+    4931,
+    12000
    ],
-   "from": "measured on the SR2 tree at scale 16, zero is the trunk foot"
+   "from": "outline of the game tree at 12 m height, serves 120 copies between 6.0 and 16.4 m"
   },
   {
-   "what": "height of the three copies",
+   "what": "grey_poplar_1, grown size, foot width at the ground",
+   "mm": 979,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "grey_poplar_1, grown size, trunk width near the foot",
+   "mm": 598,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "grey_poplar_2, grown size, width x depth x height",
    "mm": [
-    12280,
-    14030
+    5473,
+    5597,
+    12000
    ],
-   "from": "measured, scale 14 to 16"
+   "from": "outline of the game tree at 12 m height, serves 101 copies between 6.0 and 16.4 m"
   },
   {
-   "what": "trunk width at 1.5 m",
-   "mm": 640,
-   "from": "measured on the SR2 tree at scale 16"
+   "what": "grey_poplar_2, grown size, foot width at the ground",
+   "mm": 1133,
+   "from": "game tree, wood in the lowest 1 percent of the height"
   },
   {
-   "what": "trunk foot width at the ground",
-   "mm": 1120,
-   "from": "measured on the SR2 tree at scale 16"
+   "what": "grey_poplar_2, grown size, trunk width near the foot",
+   "mm": 248,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
   },
   {
-   "what": "lowest leaves above the ground",
-   "mm": 2100,
-   "from": "measured on the SR2 tree at scale 16"
+   "what": "grey_poplar_3, grown size, width x depth x height",
+   "mm": [
+    6810,
+    6810,
+    12000
+   ],
+   "from": "outline of the game tree at 12 m height, serves 121 copies between 6.0 and 16.4 m"
   },
   {
-   "what": "leaf length",
+   "what": "grey_poplar_3, grown size, foot width at the ground",
+   "mm": 1555,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "grey_poplar_3, grown size, trunk width near the foot",
+   "mm": 804,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "grey_poplar_1, old size, width x depth x height",
+   "mm": [
+    10477,
+    9040,
+    22000
+   ],
+   "from": "outline of the game tree at 22 m height, serves 63 copies between 16.5 and 33.3 m"
+  },
+  {
+   "what": "grey_poplar_1, old size, foot width at the ground",
+   "mm": 1795,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "grey_poplar_1, old size, trunk width near the foot",
+   "mm": 1096,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "grey_poplar_2, old size, width x depth x height",
+   "mm": [
+    10034,
+    10261,
+    22000
+   ],
+   "from": "outline of the game tree at 22 m height, serves 39 copies between 16.5 and 33.3 m"
+  },
+  {
+   "what": "grey_poplar_2, old size, foot width at the ground",
+   "mm": 2078,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "grey_poplar_2, old size, trunk width near the foot",
+   "mm": 454,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "grey_poplar_3, old size, width x depth x height",
+   "mm": [
+    12485,
+    12485,
+    22000
+   ],
+   "from": "outline of the game tree at 22 m height, serves 52 copies between 16.5 and 33.3 m"
+  },
+  {
+   "what": "grey_poplar_3, old size, foot width at the ground",
+   "mm": 2851,
+   "from": "game tree, wood in the lowest 1 percent of the height"
+  },
+  {
+   "what": "grey_poplar_3, old size, trunk width near the foot",
+   "mm": 1473,
+   "from": "game tree, middle width between 4 and 12 percent of the height"
+  },
+  {
+   "what": "blade length",
    "mm": [
     40,
-    90
+    110
    ],
-   "from": "estimate from g28-pop-back held in a hand"
+   "from": "Flora of New Zealand, 4 to 11 cm"
+  },
+  {
+   "what": "blade width",
+   "mm": [
+    25,
+    100
+   ],
+   "from": "Flora of New Zealand, 2.5 to 10 cm"
   },
   {
    "what": "leaf stalk",
    "mm": [
-    25,
+    20,
     60
    ],
-   "from": "estimate from g28-pop-pair"
+   "from": "Flora of New Zealand, 2 to 6 cm"
   },
   {
-   "what": "diamond pores",
+   "what": "small crown leaves",
    "mm": [
-    5,
-    25
+    25.4,
+    50.8
    ],
-   "from": "estimate from g28-pop-scars"
+   "from": "Trees and Shrubs Online, 1 to 2 in"
   },
   {
-   "what": "new shoot card",
-   "mm": [
-    500,
-    350
-   ],
-   "from": "chosen so leaves keep real size"
+   "what": "thickest measured trunk, round",
+   "mm": 4801,
+   "from": "Trees and Shrubs Online, 15-3/4 ft at 105 ft height"
+  },
+  {
+   "what": "height of that tree",
+   "mm": 32004,
+   "from": "Trees and Shrubs Online, 105 ft"
   }
  ],
  "views": {
@@ -116,8 +351,7 @@
   ],
   "side": [
    "g28-pop-row",
-   "g28-pop-winter",
-   "g28-pop-foot"
+   "g28-pop-winter"
   ],
   "top": [
    "g28-pop-leaves"
@@ -125,179 +359,32 @@
   "underside": [
    "g28-pop-under",
    "g28-pop-fork",
-   "g28-pop-backs",
    "g28-pop-back"
   ]
  },
- "parts": [
-  {
-   "id": "trunk",
-   "shape": "Straight round trunk, pale and smooth with rows of dark diamond pores and black scar lines; the lowest 1.2 m is dark and deeply cracked.",
-   "size_mm": [
-    640,
-    640,
-    11500
-   ],
-   "joins": "stands on the root foot, runs into the crown top",
-   "photos": [
-    "g28-pop-scars",
-    "g28-pop-diamond",
-    "g28-pop-lent",
-    "g28-pop-old"
-   ],
-   "material": "Bark",
-   "details": [
-    "diamonds in cross rows",
-    "eyebrow lines over old branches",
-    "change to dark bark is ragged"
-   ]
-  },
-  {
-   "id": "root-foot",
-   "shape": "Trunk foot where the wood spreads into roots: folds between the roots, soil and dead leaves in the hollows, no straight cut line at the ground.",
-   "size_mm": [
-    1120,
-    1120,
-    300
-   ],
-   "joins": "runs 200 mm under the ground sheet, rim hidden by soil and leaves",
-   "photos": [
-    "g28-pop-foot",
-    "g28-pop-old"
-   ],
-   "material": "Bark",
-   "details": [
-    "five low folds",
-    "black cracks 20 to 40 mm deep",
-    "grass and soil in the folds"
-   ]
-  },
-  {
-   "id": "limbs",
-   "shape": "About 24 limbs that rise steeply at 40 to 60 degrees, longest in the middle of the crown, pale with dark rings at the joints.",
-   "size_mm": [
-    4300,
-    120,
-    3500
-   ],
-   "joins": "leave the trunk with dark folded collars",
-   "photos": [
-    "g28-pop-under",
-    "g28-pop-fork",
-    "g28-pop-winter"
-   ],
-   "material": "Bark",
-   "details": [
-    "pale skin with diamonds",
-    "thin ends hang",
-    "two dead lower stubs"
-   ]
-  },
-  {
-   "id": "leaf-shoots",
-   "shape": "Cards with 8 to 15 round toothed leaves on long stalks, turned all ways so that one leaf in four shows its white back.",
-   "size_mm": [
-    500,
-    350,
-    140
-   ],
-   "joins": "sit on twigs all over the crown, thinner at the bottom",
-   "photos": [
-    "g28-pop-leaves",
-    "g28-pop-pair",
-    "g28-pop-flash",
-    "g28-pop-back"
-   ],
-   "material": "PoplarLeaf",
-   "details": [
-    "wavy blunt teeth",
-    "white felt back",
-    "flat stalk lets them tremble"
-   ]
-  },
-  {
-   "id": "twigs",
-   "shape": "Olive grey knobby twigs with short pointed buds, seen in the lower crown gaps.",
-   "size_mm": [
-    600,
-    9,
-    9
-   ],
-   "joins": "between limbs and shoots",
-   "photos": [
-    "g28-pop-bud",
-    "g28-pop-flash"
-   ],
-   "material": "PoplarTwig",
-   "details": [
-    "downy young ends",
-    "buds 6 to 9 mm",
-    "ring marks each year"
-   ]
-  },
-  {
-   "id": "suckers",
-   "shape": "Six to ten small shoots with white backed leaves that come from the roots around the trunk.",
-   "size_mm": [
-    250,
-    250,
-    450
-   ],
-   "joins": "grow from the ground within 2.5 m of the trunk",
-   "photos": [
-    "g28-pop-foot"
-   ],
-   "material": "PoplarLeaf",
-   "details": [
-    "two to six leaves each",
-    "kept low as if mown",
-    "two dry ones"
-   ]
-  },
-  {
-   "id": "fallen-leaves",
-   "shape": "Scattered single leaves on the ground around the trunk, about one in three lying with its white side up, built as bent cards.",
-   "size_mm": [
-    7000,
-    7000,
-    25
-   ],
-   "joins": "lies on the ground sheet of group 29",
-   "photos": [
-    "g28-pop-pair",
-    "g28-pop-spot"
-   ],
-   "material": "DeadPoplarLeaf",
-   "details": [
-    "white and brown mixed",
-    "denser at the foot",
-    "flat print from 20 m"
-   ]
-  }
- ],
  "moving": [
   {
    "part": "trunk",
-   "travel": "bends 10 to 60 mm at the top in normal wind, 200 mm in storm, slow 0.25 per second",
+   "travel": "top moves 20 to 90 mm, once in 5 seconds",
    "gap_mm": "none"
   },
   {
    "part": "limbs",
-   "travel": "30 to 150 mm at the ends, each limb with its own time shift",
+   "travel": "ends move 40 to 160 mm, each with its own start time",
    "gap_mm": "none"
   },
   {
-   "part": "leaf-shoots",
-   "travel": "15 to 60 mm sway with 5 to 20 mm quick tremble that shows the white backs",
+   "part": "near-leaves",
+   "travel": "turn up to 40 degrees round the stalk so the white side flashes",
    "gap_mm": "none"
   }
  ],
  "materials": [
   {
-   "name": "Bark",
+   "name": "PoplarBark",
    "scan": [
-    "Bark007",
-    "Bark005"
+    "Bark005",
+    "Bark010"
    ],
    "finish": "textured",
    "rgb": [
@@ -306,39 +393,104 @@
     0.434
    ],
    "roughness": [
-    0.8,
-    0.98
+    0.6,
+    0.85
    ],
-   "uv": "Trunk and limbs as strips that follow the wood, 1.4 px per mm at eye height; a second scan at another length is mixed by noise so no ring repeats, joints at forks are blended over 200 mm.",
+   "uv": "Strips at 1.8 px per mm to 4 m, 0.9 above; pores are laid on as single marks.",
    "wear": [
     {
-     "what": "dark cracked foot",
-     "where": "lowest 1.2 m",
-     "how": "deep black furrows, ragged upper edge"
-    },
-    {
-     "what": "yellow lichen",
-     "where": "one side of the trunk",
-     "how": "dots 5 to 30 mm"
+     "what": "dark rain runs",
+     "where": "below limb joints",
+     "how": "grey black streaks"
     },
     {
      "what": "green film",
-     "where": "shaded side",
-     "how": "thin algae up to 3 m"
+     "where": "shaded side to 2 m",
+     "how": "thin powder"
     },
     {
-     "what": "scar lines",
-     "where": "below old branches",
-     "how": "black raised lines"
+     "what": "scratches and carvings",
+     "where": "at 1 to 1.6 m on park trees",
+     "how": "healed black lines"
     }
    ],
-   "scan_use": "the diamond pores are not in any library scan; they are painted from g28-pop-scars and g28-pop-lent as color and height"
+   "scan_use": "Bark005 for the smooth skin, Bark010 for the rough grain between the pores"
+  },
+  {
+   "name": "PoplarFootBark",
+   "scan": [
+    "Bark007",
+    "bark_willow_02"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.4,
+    0.38,
+    0.33
+   ],
+   "roughness": [
+    0.8,
+    0.97
+   ],
+   "uv": "Blended up the trunk in the grooves to 0.6 m on grown and 2.5 m on old trees.",
+   "wear": [
+    {
+     "what": "mower marks",
+     "where": "80 to 200 mm",
+     "how": "pale fresh chips"
+    },
+    {
+     "what": "green growth",
+     "where": "groove floors",
+     "how": "moss tint"
+    },
+    {
+     "what": "soil",
+     "where": "ground line",
+     "how": "brown fill"
+    }
+   ],
+   "scan_use": "coarse ridges of the old foot"
+  },
+  {
+   "name": "PoplarTwig",
+   "scan": [
+    "Bark003"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.62,
+    0.6,
+    0.54
+   ],
+   "roughness": [
+    0.7,
+    0.92
+   ],
+   "uv": "Strips at 2 px per mm on the leaf sheet.",
+   "wear": [
+    {
+     "what": "felt worn off",
+     "where": "older part",
+     "how": "brown shine"
+    },
+    {
+     "what": "rings",
+     "where": "spurs",
+     "how": "dark lines"
+    },
+    {
+     "what": "buds",
+     "where": "tips",
+     "how": "grey felt cones"
+    }
+   ],
+   "scan_use": "grain only"
   },
   {
    "name": "PoplarLeaf",
    "scan": [
-    "Leaf001",
-    "Leaf003"
+    "Leaf001"
    ],
    "finish": "textured",
    "rgb": [
@@ -347,132 +499,99 @@
     0.255
    ],
    "roughness": [
-    0.35,
-    0.7
+    0.3,
+    0.85
    ],
-   "uv": "One 2048 px atlas with 12 shoots and 10 single leaves, front and back painted apart, about 3 px per mm on leaves; copies differ in color by 8 percent.",
+   "uv": "2048 px sheet with twelve shoots and ten leaves; face gloss .3 to .5, back felt .8 to .85 and near white (.72,.74,.68).",
    "wear": [
     {
      "what": "brown spots",
-     "where": "one leaf in eight",
-     "how": "2 to 8 mm"
+     "where": "one leaf in four",
+     "how": "2 to 5 mm"
     },
     {
-     "what": "holes",
-     "where": "outer leaves",
-     "how": "round bites"
-    },
-    {
-     "what": "worn felt",
+     "what": "felt gone",
      "where": "old backs",
-     "how": "green shows through the white"
+     "how": "grey green patches"
+    },
+    {
+     "what": "torn edges",
+     "where": "outer leaves",
+     "how": "small rips"
     }
    ],
-   "scan_use": "library leaf scan gives only fine relief and vein depth; the picture is cut from the g28 photos",
-   "scan_to_add": "No atlas with this leaf exists there; LeafSet024 (toothed oval leaves) is the nearest for vein relief, the shape comes from the photos. The ambientCG leaf atlases are not in the library catalog yet; their previews were looked at on ambientcg.com.",
-   "light_through": 0.25
+   "scan_use": "vein relief only; two colored sides are painted from g28-pop-pair",
+   "light_through": 0.24
   },
   {
-   "name": "PoplarTwig",
+   "name": "PoplarLitter",
    "scan": [
-    "Bark012"
+    "ScatteredLeaves006",
+    "forest_leaves_03"
    ],
    "finish": "textured",
    "rgb": [
-    0.4,
-    0.38,
-    0.3
+    0.52,
+    0.46,
+    0.33
    ],
    "roughness": [
-    0.6,
-    0.85
+    0.7,
+    0.95
    ],
-   "uv": "Strips at 2 px per mm on the bark sheet.",
+   "uv": "Ground layer with soft mask, white side leaves as single pieces.",
    "wear": [
     {
-     "what": "down",
-     "where": "young ends",
-     "how": "pale hair film"
+     "what": "white backs",
+     "where": "half of the leaves",
+     "how": "grey white felt"
     },
     {
-     "what": "ring scars",
-     "where": "year joints",
-     "how": "dark rings"
+     "what": "brown faces",
+     "where": "other half",
+     "how": "dull brown"
     },
     {
-     "what": "cracks",
-     "where": "old wood",
-     "how": "fine lines"
+     "what": "crumbs",
+     "where": "on paths",
+     "how": "small bits"
     }
-   ]
-  },
-  {
-   "name": "DeadPoplarLeaf",
-   "scan": [
-    "forest_leaves_03",
-    "ScatteredLeaves001"
    ],
-   "finish": "textured",
-   "rgb": [
-    0.45,
-    0.4,
-    0.31
-   ],
-   "roughness": [
-    0.8,
-    0.97
-   ],
-   "uv": "World scale ground layer with mask plus 50 single leaf cards.",
-   "wear": [
-    {
-     "what": "curl",
-     "where": "edges",
-     "how": "bent 5 to 20 mm"
-    },
-    {
-     "what": "mold",
-     "where": "wet places",
-     "how": "black dots"
-    },
-    {
-     "what": "breaks",
-     "where": "edges",
-     "how": "torn teeth"
-    }
-   ]
+   "scan_use": "spread only"
   }
  ],
  "coverage": {
-  "materials and aging": [
-   "Bark",
-   "PoplarLeaf",
-   "PoplarTwig"
-  ],
   "labels and print": {
-   "absent": "living tree without a label or tag in the original"
+   "absent": "a poplar carries no label or tag in the game"
   },
-  "seams and panel gaps": [
-   "trunk",
-   "limbs"
-  ],
   "vents and grilles": {
-   "absent": "living tree without grilles"
+   "absent": "grown wood has no grilles"
   },
   "hinges and latches": {
-   "absent": "living wood bends, nothing on hinges"
+   "absent": "living wood bends, nothing turns on a pin"
   },
-  "feet and casters": [
-   "root-foot"
-  ],
   "cables and strain relief": {
-   "absent": "no cable or guy wire in the original"
+   "absent": "no guy wire or cable on any copy"
   },
   "welds": {
-   "absent": "living tree, no metal"
+   "absent": "no metal on it"
   },
   "screens and lights": {
-   "absent": "nothing lit"
+   "absent": "nothing on it is lit"
   },
+  "materials and aging": [
+   "PoplarBark",
+   "PoplarFootBark",
+   "PoplarLeaf"
+  ],
+  "seams and panel gaps": [
+   "limbs",
+   "root-flare"
+  ],
+  "feet and casters": [
+   "root-flare",
+   "suckers"
+  ],
   "back": [
    "trunk",
    "limbs"
@@ -484,70 +603,634 @@
  },
  "lods": [
   {
-   "triangles": 15500,
-   "keeps": "closer than 18 m: 950 shoot cards, suckers, twigs, bark relief"
+   "triangles": 32400,
+   "keeps": "closer than 18 m: 3,500 cards (14,000), limbs, branches and twigs (7,800), low leaves and stalks (4,800), trunk with pores and flare (5,000), suckers and litter (800)"
   },
   {
-   "triangles": 6000,
-   "keeps": "18 to 50 m: 400 bigger cards, main limbs"
+   "triangles": 12200,
+   "keeps": "18 to 50 m: 1,850 cards, all limbs and branches, pores as relief picture"
   },
   {
-   "triangles": 2000,
-   "keeps": "50 to 120 m: 140 cards and trunk"
+   "triangles": 3800,
+   "keeps": "50 to 130 m: 720 cards, trunk and 14 limbs"
   },
   {
-   "triangles": 12,
-   "keeps": "farther than 120 m: picture level of crossed views"
+   "triangles": 200,
+   "keeps": "farther than 130 m: trunk, three limbs and 24 crossed pictures"
   }
  ],
  "steps": [
-  "Read place, turn, scale and mirror of each SR2 copy from the chunk (the matrices are mirrored, so the tree must be mirrored too) and set zero at the trunk foot.",
-  "Rebuild trunk and limbs along the SR2 branch lines with steep joints and dark collars.",
-  "Paint the pale bark with diamond pores in cross rows and blend it to the dark foot with a ragged edge.",
-  "Cut 12 shoots from the g28 poplar photos with green faces and white backs.",
-  "Fill the egg shaped SR2 crown, dense outside and open inside, within 250 mm of the outline.",
-  "Set light-through to 0.25 because the felt back stops much light, and turn normals to the outside.",
-  "Store wind weights: trunk 0 at the foot to 1 at the top in red, limb weight 0 at the fork to 1 at the end in green, strong leaf tremble with quick small turns around the stalk in blue and one random time shift for each limb in alpha.",
-  "Render the far picture level: 8 side views and 1 top view with color, normal and depth on one 1024 px sheet, crossed by angle, and check the outline against the SR2 tree.",
-  "Place suckers and leaves on the ground, then place the three copies with their own turn and tint."
+  "Read place, turn, scale and mirror of all 496 trees and split them at 16.5 m.",
+  "Trace trunk and the 14 to 15 wood lines of each game shape, set foot and trunk to the measured widths.",
+  "Join trunk, arms and limbs in one skin with ringed collars.",
+  "Lay on the pores in level rows, raise their lips up to 3 m; blend the ridged bark in at the foot.",
+  "Paint twelve shoots and ten leaves with a dark face and a white back.",
+  "Hang the shoots so that separate clouds stay visible, then leaf meshes, stalks, suckers and litter.",
+  "Store wind weights with a leaf turn round the stalk that shows the white side.",
+  "Make the farther levels, with the share of white leaves kept, and compare with the game tree."
  ],
  "proof": [
-  "tree from four sides next to the SR2 tree with the same camera",
-  "trunk foot at eye height",
-  "view up into the crown against the sun with light through the leaves",
-  "shoot close at 0.5 m, front and back",
-  "all four detail levels at their switch distance",
-  "ten seconds of wind, normal and storm",
-  "the tree at its place in the yard garden"
+  "three shapes in both classes beside the game trees",
+  "trunk at eye height beside g28-pop-diamond and g28-pop-scars",
+  "foot beside g28-pop-foot and g28-pop-old",
+  "leaf face and back beside g28-pop-pair",
+  "limb joint beside g28-pop-fork",
+  "crown from below beside g28-pop-under",
+  "ten seconds of wind with the white sides flashing",
+  "four levels at their switch distance"
  ],
  "reuse": [
-  "wind setup and far picture maker shared by all five trees",
-  "ground leaves and moss cushions shared with the other trees"
+  "smooth pored bark and leaf stalk setup of the aspen",
+  "wind setup, litter spreader and far pictures of the tree set"
  ],
- "cost": "3 copies: 46,500 triangles if all stood near; normally one near and two at level 2.",
  "decisions": [
   {
-   "question": "Grey poplar or the more lobed white poplar?",
-   "chosen": "Grey poplar",
-   "why": "it is the name in the SR2 file and the leaf picture is round"
-  },
-  {
-   "question": "Suckers on a garden lawn?",
-   "chosen": "A few low ones",
-   "why": "the photo of a planted tree shows them, and they stay under 0.45 m"
+   "question": "How much white in the crown?",
+   "chosen": "A third of the leaves show their backs at rest",
+   "why": "The game picture shows about that share and wind adds more"
   }
  ],
- "season": "Late summer; no picture of its catkins was saved and none are built.",
- "leaf_picture_rights": "Photo licenses are in photos.json; many iNaturalist photos are for non commercial use only. Cut the leaf atlas from the CC0, CC BY and public domain ones or from own photos if the model is ever published.",
- "object": "Grey poplar tree (SR2 tree grey_poplar_2, 3 copies)",
- "slug": "grey-poplar-tree",
- "file": "none yet",
+ "season": "late summer green",
+ "parts": [
+  {
+   "id": "trunk",
+   "shape": "Tall stout trunk, bare to a third of the height, that goes on as leading stem on grey_poplar_1 and 2 and breaks into two strong arms and a middle stem on 3. 32 sides near.",
+   "size_mm": [
+    598,
+    598,
+    9800
+   ],
+   "joins": "One skin with the flare and the big limbs, joints swollen and ringed.",
+   "photos": [
+    "g28-pop-scars",
+    "g28-pop-diamond",
+    "g28-pop-lent",
+    "g28-pop-fork"
+   ],
+   "material": "PoplarBark",
+   "details": [
+    "bands of dark diamond pores, often joined into cross rows",
+    "yellow grey smooth skin between them",
+    "lower 2 m rough and ridged on old trees",
+    "wrinkle rings under each limb"
+   ]
+  },
+  {
+   "id": "diamond-pores",
+   "shape": "Diamond shaped pores as single marks: a dark sunk slit with a raised lip, alone on young wood, joined in rows of three to eight on the main trunk. On the first 3 m the lips stand out in the mesh.",
+   "size_mm": [
+    22,
+    16,
+    4
+   ],
+   "joins": "Sunk 2 to 5 mm into the bark skin, laid on one by one at true size.",
+   "photos": [
+    "g28-pop-diamond",
+    "g28-pop-lent",
+    "g28-pop-scars"
+   ],
+   "material": "PoplarBark",
+   "details": [
+    "black middle, pale rim",
+    "rows run level round the trunk",
+    "larger and rougher low down"
+   ],
+   "count": 900,
+   "size_from": "chosen for this model: no size of this part is printed anywhere, so it is fitted to the measured trunk beside it and to the photos"
+  },
+  {
+   "id": "root-flare",
+   "shape": "Foot with five to seven strong ridges that run out into thick roots near the surface; bark there dark, deep and coarse.",
+   "size_mm": [
+    979,
+    979,
+    600
+   ],
+   "joins": "One body with the trunk, 200 mm under the ground sheet.",
+   "photos": [
+    "g28-pop-foot",
+    "g28-pop-old"
+   ],
+   "material": "PoplarFootBark",
+   "details": [
+    "ridges 20 to 45 mm deep on the old class",
+    "roots lift the lawn or paving edge a little",
+    "green growth between ridges"
+   ]
+  },
+  {
+   "id": "limbs",
+   "shape": "Twelve to fifteen limbs as measured on the game trees, rising at 40 to 60 degrees and curving up, two of them big arms on grey_poplar_3. Each is round and smooth, pale, with black pits.",
+   "size_mm": [
+    3506,
+    210,
+    2600
+   ],
+   "joins": "Leave the trunk through ringed collars with a dark fold on top.",
+   "photos": [
+    "g28-pop-fork",
+    "g28-pop-winter",
+    "g28-pop-under"
+   ],
+   "material": "PoplarBark",
+   "details": [
+    "ends knobbly and drooping",
+    "bark whitest on the upper limbs",
+    "stubs of lost branches with a dark eye"
+   ],
+   "count": 14
+  },
+  {
+   "id": "branches",
+   "shape": "Knobbly side branches with many short spurs, thick for their length, the outer ones hanging.",
+   "size_mm": [
+    1500,
+    45,
+    500
+   ],
+   "joins": "Grow from the limbs with a wrinkled ring.",
+   "photos": [
+    "g28-pop-winter",
+    "g28-pop-flash",
+    "g28-pop-under"
+   ],
+   "material": "PoplarBark",
+   "details": [
+    "spurs ringed by old scars",
+    "grey felt on the youngest wood",
+    "few dead ends inside"
+   ],
+   "count": 95,
+   "size_from": "chosen for this model: no size of this part is printed anywhere, so it is fitted to the measured limbs beside it and to the photos"
+  },
+  {
+   "id": "twigs",
+   "shape": "Young twigs covered in grey white felt, with small round felted buds and thick leaf stalk joints.",
+   "size_mm": [
+    260,
+    4,
+    4
+   ],
+   "joins": "From branch spurs to leaf stalks.",
+   "photos": [
+    "g28-pop-bud",
+    "g28-pop-flash"
+   ],
+   "material": "PoplarTwig",
+   "details": [
+    "felt rubs off to brown shine",
+    "buds 5 to 8 mm",
+    "swollen joints"
+   ],
+   "count": 2100,
+   "size_from": "chosen for this model: no size of this part is printed anywhere, so it is fitted to the measured leaf shoots beside it and to the photos"
+  },
+  {
+   "id": "leaf-shoots",
+   "shape": "Bent cards with 9 to 13 leaves on long stalks, dark glossy above and grey white below; a third of the leaves are turned so the crown looks two colored, as in the game.",
+   "size_mm": [
+    320,
+    270,
+    140
+   ],
+   "joins": "Each card starts on a twig; leaves hang from it.",
+   "photos": [
+    "g28-pop-leaves",
+    "g28-pop-flash",
+    "g28-pop-backs"
+   ],
+   "material": "PoplarLeaf",
+   "details": [
+    "twelve shoots, four of them mostly backs",
+    "leaves of two sizes on one shoot",
+    "gaps between the leaf clouds stay open"
+   ],
+   "count": 3500
+  },
+  {
+   "id": "near-leaves",
+   "shape": "Leaf meshes on the shoots below 4 m: rounded to oval blade with blunt uneven teeth or shallow lobes, slightly waved, eight triangles, face and back with their own color.",
+   "size_mm": [
+    66,
+    58,
+    7
+   ],
+   "joins": "Hangs on its long stalk.",
+   "photos": [
+    "g28-pop-pair",
+    "g28-pop-back",
+    "g28-pop-spot",
+    "g28-pop-leaves"
+   ],
+   "material": "PoplarLeaf",
+   "details": [
+    "dark gloss above, white felt below",
+    "felt thinner on old leaves",
+    "brown spots and torn edges"
+   ],
+   "count": 480
+  },
+  {
+   "id": "leaf-stalks",
+   "shape": "Long stalks, flattened near the blade and round at the foot, felted, two triangles each.",
+   "size_mm": [
+    42,
+    1.8,
+    1
+   ],
+   "joins": "From twig joint to blade base.",
+   "photos": [
+    "g28-pop-pair",
+    "g28-pop-bud"
+   ],
+   "material": "PoplarLeaf",
+   "details": [
+    "grey felt",
+    "flat upper half",
+    "bend first in the wind"
+   ],
+   "count": 480
+  },
+  {
+   "id": "suckers",
+   "shape": "Thin shoots from the roots in lawns and wild ground, with soft white felted leaves larger and more lobed than in the crown.",
+   "size_mm": [
+    380,
+    340,
+    620
+   ],
+   "joins": "Rise from the ground sheet 1 to 6 m from the trunk.",
+   "photos": [
+    "g28-pop-foot",
+    "g28-pop-back"
+   ],
+   "material": "PoplarLeaf",
+   "details": [
+    "white stems",
+    "leaves lobed like a maple",
+    "often mown to 100 mm on lawns"
+   ],
+   "count": 6,
+   "size_from": "chosen for this model: no size of this part is printed anywhere, so it is fitted to the measured root flare beside it and to the photos"
+  },
+  {
+   "id": "leaf-litter",
+   "shape": "Dropped leaves lying face up and white side up in equal parts, with bits of twig, thin on grass and gathered along walls.",
+   "size_mm": [
+    4600,
+    4600,
+    18
+   ],
+   "joins": "Lies on the ground sheet.",
+   "photos": [
+    "g28-pop-spot",
+    "g28-pop-foot"
+   ],
+   "material": "PoplarLitter",
+   "details": [
+    "white backs bright among brown",
+    "stalks still on",
+    "twig bits 40 to 120 mm"
+   ],
+   "size_from": "chosen for this model: no size of this part is printed anywhere, so it is fitted to the measured near leaves beside it and to the photos"
+  }
+ ],
+ "drawings": {
+  "state": "complete for planning: two species descriptions, nursery standard and published sizes; own photo measuring of each part is done when it is shaped",
+  "no_parts_list": {
+   "looked": [
+    "https://www.treesandshrubsonline.org/articles/populus/populus-canescens/",
+    "https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8",
+    "https://www.in.gov/dnr/forestry/files/fo-ANSI_Z60_1_04.pdf"
+   ],
+   "used": "A tree has no parts list. Its parts are taken in order from the description in the New Zealand flora: trunk, bark, suckers, shoot, bud, stalk, blade, catkin."
+  },
+  "documents": [
+   {
+    "kind": "standard",
+    "title": "Flora of New Zealand, Populus x canescens",
+    "source": "https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8",
+    "page": "page 1, description",
+    "shows": "stalk, blade, felt and suckers with their sizes"
+   },
+   {
+    "kind": "dimension drawing",
+    "title": "American Standard for Nursery Stock, ANSI Z60.1-2004, figure 1",
+    "source": "https://www.in.gov/dnr/forestry/files/fo-ANSI_Z60_1_04.pdf",
+    "page": "page 19, figure 1",
+    "shows": "where trunk width and lowest branch are measured"
+   }
+  ],
+  "still_needed": [
+   "pore size is printed nowhere: measured on g28-pop-diamond against the trunk width when the bark is made",
+   "no plant patent drawing of grey poplar was found"
+  ],
+  "parts": [
+   {
+    "part": "trunk",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "page 19, figure 1",
+    "pieces": [
+     "trunk*",
+     "pore*"
+    ],
+    "does": "carries the crown high over the street",
+    "joins": "One skin with the flare and the big limbs, joints swollen and ringed.",
+    "seen_in": "photo g28-pop-scars",
+    "held_by": [
+     "world"
+    ],
+    "sizes": [
+     {
+      "on": "trunk_grown",
+      "span": "middle",
+      "mm": 598,
+      "source": "original model grey_poplar_1",
+      "says": "trunk 598 mm wide near the foot at 12 m height"
+     },
+     {
+      "on": "trunk_old",
+      "span": "middle",
+      "mm": 1096,
+      "source": "original model grey_poplar_1",
+      "says": "trunk 1096 mm wide near the foot at 22 m height"
+     }
+    ],
+    "with": [
+     "diamond pores: let the wood breathe"
+    ]
+   },
+   {
+    "part": "root flare",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "page 34, figure 9",
+    "pieces": [
+     "flare*",
+     "root*",
+     "sucker*"
+    ],
+    "does": "wide shallow roots that send up suckers",
+    "joins": "One body with the trunk, 200 mm under the ground sheet.",
+    "seen_in": "photo g28-pop-foot",
+    "held_by": [
+     "trunk"
+    ],
+    "sizes": [
+     {
+      "on": "flare_grown",
+      "span": "x",
+      "mm": 979,
+      "source": "original model grey_poplar_1",
+      "says": "foot 979 mm wide at the ground at 12 m height"
+     }
+    ],
+    "with": [
+     "suckers: this tree spreads by its roots"
+    ]
+   },
+   {
+    "part": "limbs",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "page 19, figure 1",
+    "pieces": [
+     "limb*",
+     "branch*"
+    ],
+    "does": "carry separate rounded leaf clouds",
+    "joins": "Leave the trunk through ringed collars with a dark fold on top.",
+    "seen_in": "photo g28-pop-fork",
+    "held_by": [
+     "trunk"
+    ],
+    "sizes": [
+     {
+      "on": "limb_1",
+      "span": "long",
+      "mm": 3506,
+      "source": "original model grey_poplar_1",
+      "says": "longest side limb 3506 mm from trunk to end at 12 m height"
+     }
+    ],
+    "with": [
+     "branches: carry the shoots"
+    ]
+   },
+   {
+    "part": "leafy shoot",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "Trees and Shrubs Online, leaf description",
+    "pieces": [
+     "shoot*",
+     "twig*"
+    ],
+    "does": "make the two colored crown",
+    "joins": "Each card starts on a twig; leaves hang from it.",
+    "seen_in": "photo g28-pop-leaves",
+    "held_by": [
+     "limbs"
+    ],
+    "sizes": [
+     {
+      "on": "shoot_leaf",
+      "span": "middle",
+      "mm": 101.6,
+      "source": "https://www.treesandshrubsonline.org/articles/populus/populus-canescens/",
+      "says": "larger leaves 3 to 4 in long and wide"
+     }
+    ],
+    "with": [
+     "twigs: carry the leaves"
+    ]
+   },
+   {
+    "part": "single leaf",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "New Zealand flora page, leaf description",
+    "pieces": [
+     "leaf*",
+     "litter*"
+    ],
+    "does": "shows white in the wind",
+    "joins": "Hangs on its long stalk.",
+    "seen_in": "photo g28-pop-pair",
+    "held_by": [
+     "leaf-shoots"
+    ],
+    "sizes": [
+     {
+      "on": "leaf_1",
+      "span": "long",
+      "mm": 110,
+      "source": "https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8",
+      "says": "blade 4 to 11 cm long, 2.5 to 10 cm wide"
+     },
+     {
+      "on": "leaf_2",
+      "span": "long",
+      "mm": 50.8,
+      "source": "https://www.treesandshrubsonline.org/articles/populus/populus-canescens/",
+      "says": "small leaves 1 to 2 in long"
+     }
+    ],
+    "with": [
+     "leaf litter: late summer leaf drop"
+    ]
+   },
+   {
+    "part": "leaf stalk",
+    "number": "none: a grown part, no maker and no part number",
+    "drawing": "New Zealand flora page, leaf description",
+    "pieces": [
+     "stalk*"
+    ],
+    "does": "lets the leaf turn over",
+    "joins": "From twig joint to blade base.",
+    "seen_in": "photo g28-pop-pair",
+    "held_by": [
+     "leaf-shoots"
+    ],
+    "sizes": [
+     {
+      "on": "stalk_1",
+      "span": "long",
+      "mm": 60,
+      "source": "https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8",
+      "says": "petiole 2 to 6 cm long"
+     }
+    ]
+   },
+   {
+    "part": "catkins",
+    "drawing": "description page",
+    "left_out": "early spring only, 2 to 4 in",
+    "number": "none: a grown part, no maker and no part number"
+   }
+  ]
+ },
  "fasteners": [],
  "cushions": [],
  "glow": [],
  "sockets": [],
  "marks": [],
  "open": [],
+ "shared_parts": {
+  "kits": [
+   {
+    "kit": "tree-root-flare",
+    "name": "Tree foot with roots",
+    "parts": [
+     "root-flare"
+    ],
+    "how": "one foot builder: width, number of folds and root length change, bark comes from the tree",
+    "also_in": [
+     "live-oak-tree",
+     "black-gum-tree",
+     "apple-tree",
+     "aspen-tree",
+     "blue-spruce-tree",
+     "fallen-trees",
+     "potted-bonsai"
+    ]
+   },
+   {
+    "kit": "tree-limb-joint",
+    "name": "Limb and branch with collar",
+    "parts": [
+     "limbs",
+     "branches"
+    ],
+    "how": "one joint builder for every fork, angle and thickness change",
+    "also_in": [
+     "live-oak-tree",
+     "black-gum-tree",
+     "apple-tree",
+     "aspen-tree",
+     "fallen-trees",
+     "potted-bonsai",
+     "potted-fig-tree"
+    ]
+   },
+   {
+    "kit": "smooth-pored-bark",
+    "name": "Smooth bark with diamond pores",
+    "parts": [
+     "trunk",
+     "diamond-pores"
+    ],
+    "how": "same skin and pore marks, other tint and spacing; the two trees are close relatives",
+    "also_in": [
+     "aspen-tree"
+    ]
+   },
+   {
+    "kit": "leaf-shoot-builder",
+    "name": "Leafy shoot cards",
+    "parts": [
+     "leaf-shoots",
+     "twigs"
+    ],
+    "how": "same card shapes and sheet layout, leaves painted for each kind",
+    "also_in": [
+     "live-oak-tree",
+     "black-gum-tree",
+     "aspen-tree",
+     "apple-tree",
+     "burford-holly",
+     "american-boxwood",
+     "potted-bonsai",
+     "blue-spruce-tree"
+    ]
+   },
+   {
+    "kit": "near-leaf-builder",
+    "name": "Single leaf with stalk",
+    "parts": [
+     "near-leaves",
+     "leaf-stalks"
+    ],
+    "how": "one builder: outline, fold, bulge and stalk length change for each kind",
+    "also_in": [
+     "live-oak-tree",
+     "black-gum-tree",
+     "aspen-tree",
+     "apple-tree",
+     "burford-holly",
+     "american-boxwood",
+     "potted-fig-tree"
+    ]
+   },
+   {
+    "kit": "leaf-litter",
+    "name": "Fallen leaves under a tree",
+    "parts": [
+     "leaf-litter"
+    ],
+    "how": "one spreader, leaves come from the sheet of the tree",
+    "also_in": [
+     "live-oak-tree",
+     "black-gum-tree",
+     "aspen-tree",
+     "apple-tree",
+     "blue-spruce-tree",
+     "burford-holly",
+     "american-boxwood",
+     "fallen-trees"
+    ]
+   },
+   {
+    "kit": "root-shoots",
+    "name": "Shoots from the roots",
+    "parts": [
+     "suckers"
+    ],
+    "how": "same stems, own leaves",
+    "also_in": [
+     "aspen-tree"
+    ]
+   }
+  ],
+  "edited_from": []
+ },
  "photo_sources": {
   "g28-pop-whole": {
    "object": "grey poplar tree",
