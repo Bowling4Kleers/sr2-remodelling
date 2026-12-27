@@ -1,79 +1,104 @@
 """Double hotplate of the ward's drug kitchen (SR2 burnerDrugA02, object 717, nine copies). Millimetres, z 0 on the counter, x along the long side, controls toward -y.
-Slab size, two plates that fill the top and four feet in the corners are the game's. Folded steel box, louvred screwed-on ends, cast plates in bright skirts, dial knobs, pilot lamps,
-rocker switch and small rubber feet follow the photographed Cadco CDR-2C (g3-hot-front, g3-hot-side, g3-hot-side2) and E.G.O. plates (g3-hot-plate-top)."""
+Slab size, two plates that fill the top and four feet in the corners are the game's. Pressed shell with a bead round the top, black pan below its rim, chrome spill rings, cast plates,
+knobs with a numbered skirt, red lamp windows and block feet follow the Cadco DKR-S2 on the maker's sheet of April 2005; louvres, nuts and rating label below follow photographs of its single-plate sister KR-S2."""
 exec(compile((K/'steel_file.py').read_text(encoding='utf8'),'steel_file.py','exec'))
-M0='Body';ST='shell';PIECE=1300
+M0='Body';PIECE=1300
+exec(compile((Path.cwd().parents[1]/'mains.py').read_text(encoding='utf8'),'mains.py','exec'))
 nn=lambda *v:v[min(lod,len(v)-1)]
-HX,HY,ZB,ZT=288.,149.,19.,69.;CX=(-143.,143.);B=2.4
-FRONT=Fr((0,-HY,0),(1,0,0),(0,0,1));KN=((-146.,0.),(136.,0.));KZ=41.
+CX=(-143.,143.);ZF,ZR,ZT=19.,33.,61.;KN=(-46.,212.);KZ=35.;PX,PY=554.,276.
+BELOW=Fr((0,0,ZF),(1,0,0),(0,-1,0));FRONT=Fr((0,-149,0),(1,0,0),(0,0,1))
 def flat(name,kind,fr,L,z=0,dens=1.,holes=()):q=np.asarray(L,float);poly(name,kind,fr(q[:,0],q[:,1],z),q,holes,mat=M0,dens=dens)
-def quad(x0,y0,x1,y1):return np.array([(x0,y0),(x1,y0),(x1,y1),(x0,y1)],float)
 def housing():
- a=np.linspace(0,pi/2,5);b=B if lod<3 else 0
- with part('housing',orient=False):
-  flat('top',ST,W,quad(-HX,-HY+b,HX,HY-b),ZT)
-  for n_,s in(('front',1),('back',-1)):
-   f=Fr((0,-s*HY,0),(s,0,0),(0,0,1));flat(n_,'panel' if s>0 else ST,f,quad(-HX,ZB,HX,ZT-b),0,dens=2. if s>0 else 1.)
-   if lod<3:P=np.array([[f(x,ZT-B+B*sin(t),-B+B*cos(t)) for x in(-HX,HX)] for t in a]);sheet('bend_'+n_,ST,P,tol=.001,least=(2,2),grain='u',rows=nn((0,1,2,3,4),(0,2,4),(0,4)))
-  for i,s in enumerate((-1,1)): # screwed end, set a little inside the wrapper so its cut edge shows
-   f=Fr((s*(HX-(1.2 if lod<2 else 0)),0,0),(0,s,0),(0,0,1));flat(f'end{i}',ST,f,quad(-HY,ZB,HY,ZT),0) if lod>1 else flat(f'end{i}',ST,f,quad(-HY+1,ZB,HY-1,ZT-1),0)
-   if lod<2:L=np.array([(HY,ZB),(HY,ZT),(-HY,ZT),(-HY,ZB)],float);J=np.array([(HY-1,ZB),(HY-1,ZT-1),(-HY+1,ZT-1),(-HY+1,ZB)],float);g=Fr((s*HX,0,0),(0,s,0),(0,0,1));sheet(f'cut{i}',ST,np.array([g(L[:,0],L[:,1],0),g(J[:,0],J[:,1],0),g(J[:,0],J[:,1],-1.2)]),tol=.001,least=(3,4),grain='u')
-  flat('floor','under',Fr((0,0,0),(-1,0,0),(0,1,0)),quad(-HX,-HY,HX,HY),-ZB,dens=.7)
-def louvres():
- "Two groups of four lanced slits in each end; the metal is pushed out and open below."
- m=nn(9,5,3);u=np.linspace(-1,1,m);k=np.sqrt(np.maximum(1-np.abs(u)**(4 if lod<2 else 40),0));k[[0,-1]]=0
- for i,s in enumerate((-1,1)):
-  for j,y in enumerate((-72.,72.)):
-   for r in range(4):
-    f=Fr((s*(HX-(1.2 if lod<2 else 0)),y,26.2+r*10.4),(0,s,0),(0,0,1))
-    with part(f'louvre{i}{j}{r}',2,share='louvre',orient=False):
-     x=-u*38;R=[(6.4,0.),(4.6,1.9),(.6,3.6)] if lod<1 else [(6.4,0.),(.6,3.6)] if lod<2 else [(6.4,0.),(.6,3.6),(.5,0.)];sheet('l',ST,np.array([f(x,.6+(h-.6)*(.35+.65*k),d*k) for h,d in R]),tol=.001,least=(len(R),m),grain='u',dens=1.4)
-     if lod<2:sheet('gap','dark',np.array([f(x,.6*np.ones(m),3.6*k),f(x,2.6*np.ones(m),0*k)]),tol=.001,least=(2,m),grain='u',dens=.8)
-def ends():
- for i,s in enumerate((-1,1)):
-  for j,(y,z) in enumerate(((-139,30),(-139,58),(139,30),(139,58))):screw(f'end_screw{i}{j}',Fr((s*(HX-(1.2 if lod<2 else 0)),y,z),(0,s,0),(0,0,1)).at(turn=37*j+20*i),3.6,2.2)
+ "Sheet drawn into an upside-down tray: hollow lower edge, soft upper edge, raised bead all round, two pressed rings."
+ S=lambda d:rr(576-2*d,298-2*d,max(22-d,2.),nn(6,3,2,1))
+ a=np.linspace(0,pi/2,nn(5,3,3,2));bend=[(S(9*(1-cos(t))),52+9*sin(t)) for t in a]
+ bead=[(S(13.4),61.),(S(14.6),62.5),(S(16),63.),(S(17.4),62.5),(S(18.6),61.)] if lod<1 else [(S(13.4),61.),(S(16),63.),(S(18.6),61.)] if lod<2 else [(S(18.6),61.)] # the flat top keeps its outline at every level, or its paint shifts
+ R=([(S(5.2),35.),(S(1.),33.)] if lod<2 else [])+[(S(0),ZR)]+bend+bead
+ with part('housing'):
+  c=loops('s','shell',R,W,tol=(.03,.1,.2,.4)[lod],corners=False,least=(len(R),5));flat('top','shell',W,R[-1][0][c[:-1]],R[-1][1])
+ for i,x in enumerate(CX):
+  with part(f'press{i}',2,orient=False):turn('p','shell',nn([(127.4,60.8),(125.2,62.2),(122.8,63.8),(116.,63.7)],[(127.4,60.8),(125.2,62.2),(122.8,63.8),(116.,63.7)],[(127.4,60.8),(122.8,63.8),(116.,63.7)]),Fr((x,0,0),(1,0,0),(0,1,0)),64,tol=(1.1,1.1,.9,1.)[lod])
 def plates():
  for i,x in enumerate(CX):
   f=Fr((x,0,0),(1,0,0),(0,1,0))
-  with part(f'skirt{i}',orient=False):turn('s','skirt',[(111,68.6),(111,72.4),(117.8,73.4),(118.8,75.),(118.8,80.6),(118.2,81.6),(117.,82.)] if lod<1 else [(111,68.6),(111,72.4),(118.8,75.),(118.8,81.),(117.,82.)] if lod<2 else [(111,68.6),(111,72.4),(118.8,75.),(118.8,81.4),(117.,82.)],f,64,tol=.8)
-  with part(f'plate{i}',orient=False):
-   p=[(117.4,81.6),(117.4,83.6),(116.8,85.),(115.4,85.8),(113.6,86.),(31.,86.),(29.4,85.4),(27.8,85.2)] if lod<1 else [(117.4,81.6),(117.,84.6),(113.6,86.),(31.,86.),(28.4,85.2)] if lod<2 else [(117.4,81.6),(117.4,84.4),(114.6,86.),(27.8,nn(86,86,84.4,81.))]
-   turn('p','iron',p,f,64,tol=.8);n=SIDES();flat('mid','iron',f,circle(p[-1][0],0,0,n)[:-1],p[-1][1])
-def SIDES():
+  with part(f'ring{i}',3,orient=False):turn('r','skirt',[(118.7,63.2),(118.2,65.),(114.95,67.8),(113.1,75.),(112.3,75.7),(111.2,74.)],f,64,tol=(1.,1.,.9,.8)[lod])
+  with part(f'plate{i}',3,orient=False):
+   p=nn([(110.,72.4),(110.,77.2),(108.9,78.7),(107.2,79.),(31.,79.),(28.6,79.5),(25.,79.),(22.8,77.7)],[(111.4,73.6),(110.,77.2),(107.8,79.),(31.,79.),(28.6,79.5),(24.,77.8)],[(110.,72.),(110.,77.4),(107.6,79.),(24.,77.4)],[(113.,75.),(110.,78.4),(107.6,79.)])
+   turn('p','iron',p,f,64,tol=.9);n_=SIDES(p[0][0]);flat('mid','iron',f,circle(p[-1][0],0,0,n_)[:-1],p[-1][1])
+def SIDES(big):
  "Sides the turned plate has at this level, so the middle meets it corner to corner."
- big=nn(117.4,117.4,118.,118.);n=next(k_ for k_ in(12,16,24,32,48,64) if big*(1-cos(pi/k_))<=TOL[0]*.8 or k_==64);low=(10,8,6,5)[lod];s=max([k_ for k_ in range(1,n//low+1) if n%k_==0 and big*(1-cos(pi*k_/n))<=TOL[lod]*.8] or [1]);return n//s
+ if lod>2:return n_sides(112.)
+ return n_sides(110.)
+def n_sides(big):
+ n=next(k_ for k_ in(12,16,24,32,48,64) if big*(1-cos(pi/k_))<=TOL[0]*.9 or k_==64);low=(10,8,6,5)[lod];s=max([k_ for k_ in range(1,n//low+1) if n%k_==0 and big*(1-cos(pi*k_/n))<=TOL[lod]*.9] or [1]);return n//s
+def pan():
+ P=lambda d:rr(PX-2*d,PY-2*d,max(17-d,2.),nn(6,3,2,1));E=lambda d:rr(500-2*d,222-2*d,max(24-d,2.),nn(6,3,1,1));g=BELOW;Q_=rr(573.6,295.6,20.8,nn(6,3,2,1)) # inner side of the housing: a channel runs round the pan, open from below as on the photo
+ with part('housing_inner',2,orient=False):loops('inner','under',[(Q_,-14.4),(Q_,-37.),(P(-.3),-37.2)] if lod<2 else [(Q_,-17.5),(P(-.2),-17.6)],g,tol=(.03,.1,.2,.4)[lod],corners=False,least=(2,5))
+ with part('pan',3):
+  R=[(P(0),-37.),(P(0),-3.),(P(.9),-.9),(P(3.),0.)] if lod<1 else [(P(0),-37.),(P(0),-2.),(P(2.4),0.)] if lod<2 else [(P(0),-17.5),(P(0),1.6)] if lod<3 else [(Q_,-17.5),(P(0),-17.5),(P(0),1.6)]
+  F_=[(E(0),0.),(E(1.),.4),(E(2.6),1.4),(E(4.),1.6)] if lod<1 else [(E(0),0.),(E(4.),1.6)]
+  c=loops('w','under',R,g,tol=(.03,.1,.2,.4)[lod],corners=False,least=(len(R),5));q=R[-1][0][c[:-1]]
+  if lod<2:
+   k=loops('e','under',F_,g,tol=(.03,.1,.2,.4)[lod],corners=False,least=(len(F_),5));h=F_[0][0][k[:-1]];poly('rim','under',g(q[:,0],q[:,1],0.),q,[(g(h[:,0],h[:,1],0.),h)],mat=M0,dens=.8);flat('field','under',g,F_[-1][0][k[:-1]],1.6,dens=.8)
+  else:flat('floor','under',g,q,1.6,dens=.8)
+ for i,x in enumerate(CX):
+  louvres(i,x)
+  f=g.at(x,0,1.6,20+25*i)
+  with part(f'dimple{i}',2,orient=False):turn('d','under',[(14.4,-.2),(12.2,.9),(10.8,.9),(9.6,.0)],f,24,tol=(.4,1.,1.,1.)[lod])
+  bolt(f'nut{i}',f,af=13.,h=6.2,washer=False,kind='zinc')
+  with part(f'stud{i}',2,orient=False):turn('s','nut',[(4.,6.),(4.,8.2),(3.3,8.9),(0,8.9)],f,12,tol=1.)
+SLOT=[(a,b) for b in np.arange(-5,6)*17. for a in(-72.,-24.,24.,72.) if not(abs(a)<30 and abs(b)<30)]
+def louvres(i,x):
+ "Slits cut in the floor of the pan with one lip pushed out, as on the underside photo."
+ for n_,(a,b) in enumerate(SLOT):slit(f'slit{i}_{n_}',BELOW.at(x+a,b,1.6),'under','slit0_0' if i+n_ else None)
+def slit(name,g,kind,share):
+ u=np.array([-15.5,-12.,12.,15.5]);k=np.array([0,1,1,0.])
+ with part(name,2,orient=False,share=share):
+  R=[g(u,-3.2+0*u,.05+0*u),g(u,.6+0*u,1.7*k),g(u,1.8+0*u,2.*k)] if lod<1 else [g(u,-3.2+0*u,.05+0*u),g(u,1.8+0*u,2.*k)] if lod<2 else [g(u[[0,3]]*.9,np.array([y_,y_]),.4 if name[:4]=='vent' else .3) for y_ in(-3.,2.)]
+  sheet('l',kind,np.array(R),tol=.001,least=(len(R),len(R[0])),grain='u')
+  if lod<1:h=Fr(g(0,1.7,0),g.x*-1,g.z);sheet('d','dark',np.array([h(np.array([-12.,12.]),np.full(2,.05),0),h(np.array([-12.,12.]),np.full(2,1.95),0)]),tol=.001,least=(2,2),grain='u',dens=.6)
 def controls():
- for i,(x,t) in enumerate(KN): # round knob with a bar across it, its line at OFF
-  g=FRONT.at(x,KZ,0,t)
-  with part(f'knob{i}',3,orient=False):
-   turn('k','knob',[(13.6,-.2),(13.6,3.6),(12.8,4.8),(11.8,5.)] if lod<1 else [(13.6,-.2),(13.6,4.),(12.4,5.)] if lod<2 else [(13.6,-.2),(12.6,5.)],g,32,tol=.8);lid=nn(24,12,8,6)
-   n=len(circle(1,0,0,1)) if 0 else None
-  with part(f'dial{i}',3,orient=False):flat('d','knob',g,circle(nn(11.8,12.4,12.6,12.6),0,0,nn(32,16,12,8))[:-1],nn(4.9,4.9,4.9,4.9),dens=1.4)
-  with part(f'grip{i}',2,orient=False):
-   L=lambda w,h:rr(w,h,min(w,h)/2-.4,nn(3,1,1));R=[(L(8.6,24.6),4.4),(L(7.2,23.6),16.6),(L(5.8,22.2),17.6)] if lod<1 else [(L(8.6,24.6),4.4),(L(6.8,23.),17.2)]
-   c=loops('g','knob',R,g,tol=.05,corners=False,least=(len(R),len(R[0][0])),dens=1.5);flat('face','knob',g,R[-1][0][c[:-1]],R[-1][1],dens=2.)
- for i,x in enumerate((-196.,184.)):
+ for i,x in enumerate(KN):
   g=FRONT.at(x,KZ)
-  with part(f'pilot{i}',2,orient=False):turn('b','chrome',[(5.4,-.2),(5.4,.9),(4.6,1.5),(4.,1.5)] if lod<1 else [(5.4,-.2),(5.2,1.1),(4.,1.5)],g,16,tol=.8,dens=1.4);turn('l','lens',[(4.,1.2),(3.7,3.),(2.6,4.3),(1.2,4.9),(0,5.)] if lod<1 else [(4.,1.2),(3.4,3.7),(0,5.)],g,16,tol=.8,dens=2.)
- g=FRONT.at(232.,KZ)
- with part('switch_frame',3,orient=False):
-  o=rr(17,27,1.4,nn(2,1,1,1));q=rr(12.4,21.4,.6,nn(2,1,1,1));R=[(o,0),(o,1.4),(rr(15.8,25.8,.9,nn(2,1,1,1)),2.),(q,2.),(q,-2.)] if lod<1 else [(o,0),(o,2.),(q,2.),(q,0.)]
-  c=loops('f','bezel',R,g,tol=.05,corners=False,least=(len(R),len(o)),dens=1.4)
- with part('rocker',3,orient=False): # pressed at its lower half: off
-  h=10.4;Q=[(-h,-2.4),(-h,.8),(0,1.4),(h,4.8),(h,-2.4)];x=(-5.9,5.9);sheet('r','rocker',np.array([[g(a,y,z) for a in x] for y,z in Q]),tol=.001,least=(5,2),grain='u',dens=2.)
-  for k_,a in enumerate(x if lod<3 else ()):
-   q=np.array(Q)[:,::1];q=q if k_ else q[::-1];flat(f's{k_}','rocker',Fr(g(a,0,0),(0,0,1),g.z) if k_==0 else Fr(g(a,0,0),(0,0,1),g.z),Q if k_==0 else Q,0) if 0 else poly(f's{k_}','rocker',np.array([g(a,y,z) for y,z in q]),np.array(q))
+  with part(f'boss{i}',2,orient=False):turn('b','bezel',nn([(17.4,-6.),(17.,1.2),(9.,1.2)],[(17.4,-6.),(17.2,1.2),(9.,1.2)],[(17.4,-6.),(17.4,1.2),(9.,1.2)]),g,32,tol=.8)
+  with part(f'knob{i}',3,orient=False):
+   turn('s','knob',nn([(17.,2.4),(19.,2.6),(19.,4.2),(17.2,10.2)],[(17.,2.4),(19.,2.8),(17.4,10.2)],[(18.8,2.4),(17.,10.)],[(6.,.6),(18.8,1.2),(16.6,25.)]),g,32,tol=.8,dens=1.6)
+  with part(f'knob_back{i}',2,orient=False):turn('b','knob',nn([(3.6,1.),(3.6,2.5),(17.05,2.4)],[(3.6,1.),(3.6,2.5),(17.05,2.4)],[(3.6,1.),(18.9,2.4)]),g,32,tol=.8) # back of the knob and the shaft it is pushed on
+  with part(f'grip{i}',3,orient=False):
+   if lod<1:
+    t=np.linspace(0,2*pi,81);z_=np.array([0,1.]*40+[0]);G=lambda r,d:np.stack([(r-d*z_)*np.cos(t),(r-d*z_)*np.sin(t)],1)
+    R=[(G(17.1,.9),10.),(G(16.4,.9),23.4),(G(14.8,.1),25.)];loops('g','knob',R,g,tol=.001,corners=False,least=(3,81),dens=1.6);q=R[-1][0][:-1:4];q2=R[-1][0][:-1];flat('face','knob',g,q2,25.,dens=1.8)
+   elif lod<3:n_=nn(24,16,10);R=[(circle(16.8,0,0,n_),10.),(circle(16.2,0,0,n_),23.4),(circle(14.4,0,0,n_),25.)][:: nn(1,1,2)];loops('g','knob',R,g,tol=.001,corners=False,least=(len(R),n_+1),dens=1.6);flat('face','knob',g,R[-1][0][:-1],25.,dens=1.8)
+   else:flat('face','knob',g,circle(16.6,0,0,8)[:-1],25.)
+  with part(f'lamp{i}',3,orient=False): # window snapped into the pan wall right under the rim
+   h=Fr((x+40,-PY/2,26.4),(1,0,0),(0,0,1));B_=lambda d:rr(28-2*d,10.4-2*d,nn(1.6,1.6,0,0),nn(3,2,0,0));R=[(B_(0),-.7),(B_(0),1.9),(B_(.7),2.6)] if lod<1 else [(B_(0),-.7),(B_(.2),2.6)];c=loops('l','lens',R,h,tol=.03,corners=False,least=(len(R),5),dens=1.6);flat('face','lens',h,R[-1][0][c[:-1]],2.6,dens=1.6)
+ b=FRONT.at(-222,44.)
+ with part('badge',3):
+  t=np.linspace(0,2*pi,nn(33,33,17,17));e=lambda d:np.stack([(21-d)*np.cos(t),(8.2-d)*np.sin(t)],1);R=[(e(0),-.2),(e(0),.6),(e(.8),1.)] if lod<1 else [(e(0),-.2),(e(.4),1.)];c=loops('b','badge',R,b,tol=.02,corners=False,least=(len(R),5),dens=1.6);flat('face','badge',b,R[-1][0][c[:-1]],1.,dens=1.8)
+ with part('hot_label',3,face=W.z):flat('t','hotlabel',W.at(0,-116,61.12),rr(50,11,5.4,nn(5,3,2,1))[:-1],0,dens=1.8)
+ with part('rating',3,face=BELOW.z):flat('t','rating',BELOW.at(0,20,1.72),rr(66,46,nn(2.,2.,0,0),nn(3,1,0,0))[:-1],0,dens=1.6)
 def feet():
- for i,(x,y) in enumerate(((-262,-122),(262,-122),(262,122),(-262,122))):
-  f=Fr((x,y,0),(-1,0,0),(0,1,0))
-  with part(f'foot{i}',share='foot',orient=False):
-   turn('f','rubber',[(16,-ZB),(16,-3.),(14.,-1.),(11.,0)] if lod<1 else [(16,-ZB),(15.4,-1.4),(12,0)] if lod<2 else [(16,-ZB),(13,0)],f,24,tol=1.4)
-   if lod<1:turn('hole','rubber',[(5.4,0),(5.,-8.)],f,16,tol=1.4);flat('ring','rubber',f,circle(11.,0,0,FS(16.))[:-1],0,holes=[(lambda q:(f(q[:,0],q[:,1],0),q))(circle(5.4,0,0,FS(5.4))[:-1])]);flat('deep','rubber',f,circle(5.,0,0,FS(5.4))[:-1],-8.)
-   else:flat('ring','rubber',f,circle(nn(11,12,13,13),0,0,FS(16.))[:-1],0)
-  screw(f'foot_screw{i}',f.at(0,0,-8.,50*i+12),3.6,2.2) if lod<1 else None
-def FS(big):n=next(k_ for k_ in(12,16,24,32,48,64) if big*(1-cos(pi/k_))<=TOL[0]*1.4 or k_==64);low=(10,8,6,5)[lod];s=max([k_ for k_ in range(1,n//low+1) if n%k_==0 and big*(1-cos(pi*k_/n))<=TOL[lod]*1.4] or [1]);return n//s
+ "Moulded blocks under the four corners, inner side slanted, a rubber disc let into the end."
+ for i,(sx,sy) in enumerate(((-1,-1),(1,-1),(1,1),(-1,1))):
+  f=Fr((sx*263.,sy*127.5,0),(-sx,0,0),(0,sy,0));f=Fr(f(0,0,0),f.x,f.y);L=lambda w,h,r:rr(w,h,r,nn(4,2,1,1))
+  o=lambda w0,w1,h,r:L(w1-w0,h,r)+[(w0+w1)/2,0]
+  up=1. if f(0,0,1)[2]>0 else -1.
+  R=[(o(-17,21,28,3.5),34.*up),(o(-16.4,18.4,27,3.5),22.*up),(o(-15.2,13.6,25,3.5),2.4*up),(o(-14.2,12.6,23,2.8),1.2*up)] if lod<1 else [(o(-17,21,28,3.5),34.*up),(o(-15.2,13.6,25,3.5),1.2*up)]
+  with part(f'foot{i}',3,share='foot0' if i else None):
+   c=loops('f','rubber',R,f,tol=.05,corners=False,least=(len(R),5));flat('sole','rubber',f,R[-1][0][c[:-1]],1.2*up)
+  if lod<3:
+   with part(f'pad{i}',2,share='pad0' if i else None):turn('p','pad',nn([(9.,1.4),(8.8,0.),(3.,0.),(2.6,.8),(0,.8)],[(9.,1.4),(8.8,0.),(0,0.)]),f if up>0 else Fr(f(0,0,0),f.x,f.y*-1),12,tol=1.2)
 def rear():
- b=Fr((-214,HY,34.),(-1,0,0),(0,0,1)) # moulded strain relief; the cord is laid for each place
- with part('relief',2,orient=False):turn('r','bushing',[(8.6,-.2),(8.6,2.2),(7.8,3.),(6.4,3.2),(6.2,15.),(5.6,16.2),(4.8,16.4),(4.6,8.),(0,8.)] if lod<1 else [(8.6,-.2),(8.2,3.),(6.3,3.2),(5.8,16.4),(0,16.4)],b,16,tol=1.)
- for j,(x,z) in enumerate(((-270,28),(270,28),(0,28))):screw(f'back_screw{j}',Fr((x,HY,z),(-1,0,0),(0,0,1)).at(turn=50*j),3.6,2.2)
-def model():housing();louvres();ends();plates();controls();feet();rear()
+ "Back of the rim as on the KR-S2: three pairs of air slits, earth post, oval plate with the stepped cord clamp."
+ b=Fr((0,149,0),(-1,0,0),(0,0,1))
+ for n_,(x,z) in enumerate([(x,z) for x in(110.,40.,-10.) for z in(39.,47.)]):slit(f'vent{n_}',b.at(x,z,0.,180),'shell','vent0' if n_ else None)
+ with part('post',2,orient=False):turn('p','zinc',[(3.4,-.2),(3.4,2.6),(2.2,3.2),(2.2,6.2),(1.6,6.8),(0,6.8)],b.at(75.,43.),12,tol=1.)
+ g=b.at(214.,43.8)
+ with part('clamp_plate',2):
+  o=lambda d:rr(38-2*d,18.6-2*d,9.2-d,nn(6,4,2,1))+[-7.4,0];Q=[(o(0),-.3),(o(0),1.6),(o(1.),2.4)] if lod<1 else [(o(0),-.3),(o(.4),2.4)];c=loops('o','bushing',Q,g,tol=.03,corners=False,least=(len(Q),5));flat('face','bushing',g,Q[-1][0][c[:-1]],2.4)
+ with part('relief',2,orient=False):turn('r','bushing',[(8.7,2.),(8.7,11.),(7.9,11.9),(4.6,11.9)],g.at(0,-2.,0),24,tol=.8)
+ with part('clamp_key',2):plate('k','bushing',rr(6.4,8.8,.6 if lod<1 else 0,1 if lod<1 else 0),3.8,Fr(g(0,4.4,7.4),g.x,g.z*-1),.4 if lod<2 else 0)
+ with part('clamp_slot',2):plate('k','bushing',rr(8.4,3.,.4 if lod<1 else 0,1 if lod<1 else 0),1.,g.at(0,1.,11.7),.3 if lod<1 else 0)
+ y=149.;cord('cord',([(-214,148.,38.4)] if lod>2 else [])+[(-214,y+9,38.2),(-214,y+14,37.4),(-213,y+30,29.),(-206,y+41,11.),(-190,y+47,4.9),(-150,y+47,4.75),(-100,y+41,4.75),(-50,y+42,4.75),(-14,y+45,7.),(6,y+45.4,9.6)],r=4.75)
+ plug(Fr((45,y+45.4,10.9),(0,1,0),(0,0,1)))
+def model():housing();plates();pan();controls();feet();rear()
