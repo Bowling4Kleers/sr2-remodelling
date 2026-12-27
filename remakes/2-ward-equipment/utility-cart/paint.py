@@ -1,4 +1,4 @@
-"""python -X utf8 paint.py [sheet names] [clean] [worn]. Utility cart: worn sheet steel, light grey legs, off-white strips, blue-grey grips and tires, black rods, zinc casters."""
+"""python -X utf8 paint.py [sheet names] [clean] [worn]. Utility cart: worn sheet steel, light grey legs, blue strips, black grips and tires, blue-grey rods, zinc casters."""
 from pathlib import Path
 _s=(Path.cwd().parents[1]/'Bed/R1/paint.py').read_text(encoding='utf8');exec(compile(_s[:_s.rindex("if __name__")],'bed_paint','exec'))
 LEG=((-363,-256),(363,-260),(363,256),(-363,260));TURN=(-31,64,171,12)
@@ -17,7 +17,7 @@ def steel(p,w):
  k=arcs(p,x,y,3 if top else 13,110,430,300,(30,320),(.25,.8))*fl;c=c*(1+.16*k)[...,None];r=r+.10*k;h=h-.03*k
  k=arcs(p,x,y,5 if top else 15,24 if top else 60,420,290,(30,220),(.8,3.4),.7)*fl;c=mix(c,(.35 if top else .55)*k,(70,69,65));m=m*(1-.3*k);r=r+.12*k
  dull=sat(.30+.32*far+.3*q.film)*fl;c=mix(c,(.28 if top else .42)*dull,(124,121,112));r=r+.17*dull;m=m*(1-.25*dull)
- rm=np.exp(-np.maximum(np.abs(e-(22 if top else 58))-6,0)/9)*sat(.35+.6*q.film+.2*q.cloud)*fl;c=mix(c,.42*rm,(82,70,52));m=m*(1-.45*rm);r=r+.2*rm # line under the strips the cloth does not reach
+ rm=np.exp(-np.maximum(np.abs(e-(8 if top else 58))-6,0)/9)*sat(.35+.6*q.film+.2*q.cloud)*fl;c=mix(c,.42*rm,(82,70,52));m=m*(1-.45*rm);r=r+.2*rm # line under the strips the cloth does not reach
  k=np.exp(-np.maximum(e,0)/40)*sat(.2+.5*q.film+.25*far)*fl;c=mix(c,.26*k,(104,95,80));m=m*(1-.3*k)
  if top:
   for X,Y,R,t in((-210,-90,38,.8),(-168,-66,38,.5),(240,120,44,.6)):
@@ -31,9 +31,6 @@ def steel(p,w):
  return c,sat(r),sat(m),h,s
 def under(p,w):
  c,r,m,h,s=metal(p,w,(124,126,123),'Metal041A',4.,2.,.48,.05,.4,.7,.5);x,y=p.x,p.y
- if p.key.startswith('hat'):
-  for q_ in(-23.5,23.5):
-   d=np.hypot(((x+420)%92)-46,np.abs(np.abs(y)-120)-23.5);h=h-.07*step(d,3.2,1.6);c=mix(c,.4*ga(d-3.2,.9),(96,92,84))
  if w:q=soil(p);k=sat(.38+.4*q.film+.2*q.cloud);c=mix(c,.42*k,(94,88,77));m=m*(1-.5*k);r=r+.18*k
  return c,sat(r),sat(m),h,s
 def chipped(p,q,c,r,m,h,bias,rust,mm=3.6,prime=(148,147,141)):
@@ -75,25 +72,11 @@ def grip(p,w):
  return c,sat(r),m,h,s
 def rod(p,w):
  c,r,m,h,s=plastic(p,w,(80,113,121),.46,relief=4.)
- if w:q=soil(p);f=cl(p,1.3,22);bd=ga(np.abs(p.x)-470,28)*sat(p.N[...,2]+.6);c,r,m,h=chipped(p,q,c,r,m,h,1.0*p.crest*(.5+.4*q.cloud)+.62*bd*sat(.4+.6*f),.1,3.,(120,118,112));k=sat(p.N[...,2])*sat(.3+.5*q.film);c=mix(c,.35*k,(104,96,83));r=r+.1*k
+ if w:q=soil(p);f=cl(p,1.3,22);bd=ga(np.abs(p.x)-488,24)*sat(p.N[...,2]+.6);c,r,m,h=chipped(p,q,c,r,m,h,1.0*p.crest*(.5+.4*q.cloud)+.62*bd*sat(.4+.6*f),.1,3.,(120,118,112));k=sat(p.N[...,2])*sat(.3+.5*q.film);c=mix(c,.35*k,(104,96,83));r=r+.1*k
  return c,sat(r),sat(m),h,s
-def black(p,w):
- c,r,m,h,s=plastic(p,w,(40,40,39),.52,relief=7.)
- if w:q=soil(p);k=sat(p.N[...,2])*sat(.5+.5*q.film);c=mix(c,.42*k,(114,105,91));k=sat(p.crest*(.8+.5*q.cloud));c=mix(c,.5*k,(120,117,110))
- return c,sat(r),m,h,s
-def zinc(p,w):
- c,r,m,h,s=metal(p,w,(154,154,149),'Metal041A',5.,2.2,.40,.06,.5,1.2,.8)
- if w and p.z.mean()<120:
-  q=soil(p);k=sat(.25+.5*q.film);c=mix(c,.35*k,(92,84,71));m=m*(1-.4*k);r=r+.14*k
-  if p.key.startswith('race'):k=ga(p.z-92,2.4)*sat(.6+.5*q.cloud);c=mix(c,.85*k,(38,33,27));m=m*(1-.7*k)
- return c,sat(r),sat(m),h,s
-def tread(p,w):
- "Black tire on a paler hub, hair wound round the axle."
- i=int(np.argmin([np.hypot(p.x.mean()-a,p.y.mean()-b) for a,b in LEG]));X,Y=LEG[i];t=np.radians(TURN[i]);u=(p.x-X)*np.cos(t)+(p.y-Y)*np.sin(t)+24;R=np.hypot(u,p.z-40);hb=step(R,27.6,26.8);c,r,m,h,s=rubberlike(p,w,(40,40,43),1.1);c2,r2,m2,h2,s2=plastic(p,w,(120,128,131),.5,relief=8.);c=c*(1-hb[...,None])+c2*hb[...,None];r=r*(1-hb)+r2*hb;h=h*(1-hb)+h2*hb-.12*ga(R-27.2,.7);s=s*(1-hb[...,None])+s2*hb[...,None];T=step(R,38,39.4)
- if w:
-  q=soil(p);f=cl(p,.9,21);k=T*sat(.55+.4*f);c=mix(c,.48*k,(74,69,61));r=r+.05*k;k=step(R,21,11)*sat(.65+.4*q.cloud);b=n(cv.GaussianBlur(np.random.default_rng(4).standard_normal(p.shape,dtype='f'),(0,0),sigmaX=max(.4,.3*p.s),sigmaY=max(.5,3*p.s)));c=mix(c,.7*k,(72,65,56));c=mix(c,.5*k*sat(b),(128,121,108));r=r+.2*k;h=h+.08*k*b;k=hb*sat(.3+.5*q.film);c=mix(c,.4*k,(98,91,78));k=arcs(p,p.z*3,u*3,5,14,120,120,(20,90),(1.,3.),1.)*(1-hb)*(1-T);c=mix(c,.6*k,(40,40,39))
- return c,sat(r),m,h,s
+AXLE=[(x,y,t) for (x,y),t in zip(LEG,TURN)];SIZE=75;TIRE=(47,46,49)
+exec(compile((Path.cwd().parents[1]/'castor_paint.py').read_text(encoding='utf8'),'castor_paint.py','exec'))
 def name(p,w):
- k=24;W_,H_=52,15;im=Image.new('RGB',(W_*k,H_*k),(28,52,96));d=ImageDraw.Draw(im);d.rounded_rectangle((.7*k,.7*k,(W_-.7)*k,(H_-.7)*k),1.2*k,outline=(196,196,188),width=int(.35*k));lg=Image.open(LB.parent/'cut/rhombus.png').convert('RGBA');a=lg.getchannel('A');a=a.crop(a.getbbox());hh=int(10.6*k);ww=int(a.width*hh/a.height);a=a.resize((ww,hh),Image.LANCZOS);im.paste(Image.new('RGB',a.size,(204,203,194)),(int(3.4*k),int((H_*k-hh)/2)),a);d.text((3.4*k+ww+(W_*k-3.4*k-ww)/2-1.*k,H_*k/2),'RHOMBUS',font=font('arialbd.ttf',int(6.2*k)),fill=(204,203,194),anchor='mm')
+ k=24;W_,H_=52,17;im=Image.new('RGB',(W_*k,H_*k),(28,52,96));d=ImageDraw.Draw(im);d.rounded_rectangle((.7*k,.7*k,(W_-.7)*k,(H_-.7)*k),1.2*k,outline=(196,196,188),width=int(.35*k));lg=Image.open(LB.parent/'cut/rhombus.png').convert('RGBA');a=lg.getchannel('A');a=a.crop(a.getbbox());hh=int(11.6*k);ww=int(a.width*hh/a.height);a=a.resize((ww,hh),Image.LANCZOS);im.paste(Image.new('RGB',a.size,(204,203,194)),(int(3.4*k),int((H_*k-hh)/2)),a);d.text((3.4*k+ww+(W_*k-3.4*k-ww)/2-1.*k,H_*k/2),'RHOMBUS',font=font('arialbd.ttf',int(6.2*k)),fill=(204,203,194),anchor='mm')
  return paperlike(p,im,w,(150,149,143),.32)
 if __name__=='__main__':run(globals())
