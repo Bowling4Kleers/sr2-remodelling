@@ -33,7 +33,7 @@ def vinyl(p,w):
  k=ga(d,2.6)*sat(.55+.5*q.film);c=mix(c,.55*k,(104,96,82));r=r+.2*k;q.dust=q.dust*.7 # crumbs and dust in the seams
  return dirt(p,q,c,sat(r),m,h,s)
 def vinyl_rear(p,w):
- c,r,m,h,s=grain(p,(37,36,35));s=s*.6;b,_=back_place(p)
+ c,r,m,h,s=grain(p,(37,36,35));s=s*.28;h=.5+.3*(h-.5);b,_=back_place(p)
  if w:
   q=soil(p);f1,f2=cl(p,.8,21),cl(p,1.3,22);c=c*(1+.05*q.cloud)[...,None];wr=crease(p,31,1.6,40,.3,1.);h=h+.08*wr;k=ga(b-30,34)*sat(.3+.6*f2);c=mix(c,.35*k,(98,92,82))
   k=arcs(p,p.x,b,51,26,260,300,(20,120),(.3,1.3),.6);c=mix(c,.5*k,(112,107,98));h=h-.08*k;k=ga(b-196,2.2)*(np.abs(p.x)>66)*sat(.6+.5*f2);c=mix(c,.5*k,(150,146,136)) # rubs along the ward wall
@@ -45,11 +45,11 @@ def welt(p,w):
   q=soil(p);f2=cl(p,1.3,22);k=sat(.25+.5*f2);c=mix(c,.4*k,(98,94,86));fr_=(p.y<-196)&(p.z<500)|(p.z>890);cut=step(sat(.1+.75*f2)*fr_+.4*spots(p,11,2.6,.5)-1.,0,.12);c,r,h,s=torn(p,c,r,h,s,cut);k=sat(.35+.4*q.film);c=mix(c,.35*k,(98,90,76))
  return c,sat(r),m,h,s
 def band(p,w):
- "Reeded edge strip of soft bright aluminium, pinned every 60 mm, joined at the back."
+ "Edge strip after Eagle A-219: soft bright aluminium, three grooves, both edges falling away, joined at the back."
  seat=p.key.startswith('seat');v=(p.z-407) if seat else back_place(p)[1]-3;v=v if seat else 40-v;H_=44. if seat else 40.;side=np.abs(p.N[...,0])>(np.abs(p.N[...,1]) if seat else np.abs(p.N[...,2]));u=np.where(side,p.y if seat else p.z,p.x)
  c,r,m,h,s=metal(p,w,(158,158,154),'Metal009',4.,2.,.33,.06,.6,.0,.8);face=(v>2.)&(v<H_-2.);gr=np.zeros(p.shape,'f')
- for k in(.17,.31,.69,.83):gr=np.maximum(gr,ga(v-k*H_,.55)*face)
- h=h-.42*gr;c=c*(1-.5*gr[...,None]);r=r+.2*gr;U=(u%60)-30;R=np.hypot(U,v-H_/2);pin=step(R,1.75,1.45)*face;h=h+.34*pin*np.sqrt(np.clip(1-(R/1.9)**2,0,1));ed=ga(R-2.1,.35)*face;c=mix(c,.7*ed,(52,48,42));c=mix(c,.5*pin,(170,166,152))
+ for k in(.25,.5,.75):gr=np.maximum(gr,ga(v-k*H_,.6)*face)
+ h=h-.42*gr;c=c*(1-.45*gr[...,None]);r=r+.2*gr;fall=sat((3.2-v)/3.2)+sat((v-H_+2.4)/2.4);h=h-.3*fall;c=c*(1-.08*fall)[...,None]
  if seat:j=(p.y>150)*(np.abs(p.N[...,1])>.5)*ga(p.x-22,.35)
  else:j=(p.z<640)*(p.N[...,2]<-.5)*ga(p.x+18,.35)
  h=h-.4*j;c=mix(c,.85*j,(40,37,33))
@@ -63,35 +63,46 @@ def band(p,w):
   k=ga(v-H_+1.2,1.4)*sat(.5+.5*q.film);c=mix(c,.7*k,(42,38,33));k=ga(v,1.8)*sat(.5+.5*q.film);c=mix(c,.6*k,(54,48,41))
  return c,sat(r),sat(m),h,s
 def chrome(p,w):
- "Chrome gone grey over the years, nearly black in the shade as in the game; rust comes through on the floor loop."
- c,r,m,h,s=metal(p,w,(126,125,122),'Metal009',6.,1.2,.24,.05,.5,.35,.5)
+ "Chrome dulled grey in patches, as on the ribbed cantilever set; a few rust pits on the floor loop."
+ c,r,m,h,s=metal(p,w,(196,196,193),'Metal009',6.,.5,.17,.025,.10,.15,.25)
  if w:
-  q=soil(p);f=cl(p,1.1,21);f2=cl(p,5.,22);z=p.z;low=np.exp(-np.maximum(z-6,0)/46.);k=sat(.38+.35*f+.2*q.cloud);c=mix(c,.30*k,(74,71,66));r=r+.12*k;m=m*(1-.15*k)
-  pit=step(spots(p,5,1.2,.05)+.62*low*sat(.55+.5*f2)+.30*sat(-p.N[...,2])*sat(.4+.5*f)+.2*f-.32,0,.4);c=mix(c,.88*pit,(92,58,38));r=r+.42*pit;m=m*(1-.85*pit);h=h-.14*pit;halo=sat(cv.GaussianBlur(pit,(0,0),1.5*p.s)*1.6-pit);c=mix(c,.42*halo,(112,86,64))
-  k=(p.y<-150)*(z<170)*(p.N[...,1]<.2)*sat(.2+.7*f2);c=mix(c,.42*k,(56,53,49));r=r+.2*k;m=m*(1-.5*k) # shoe polish where feet hook round the legs
+  q=soil(p);f=cl(p,1.1,21);f2=cl(p,5.,22);z=p.z;low=np.exp(-np.maximum(z-6,0)/46.);k=sat(.38+.35*f+.2*q.cloud);c=mix(c,.30*k,(128,126,121));r=r+.10*k;m=m*(1-.08*k)
+  pit=step(spots(p,5,1.2,.05)+.62*low*sat(.55+.5*f2)+.12*sat(-p.N[...,2])*sat(.4+.5*f)+.2*f-1.02,0,.4);c=mix(c,.88*pit,(92,58,38));r=r+.42*pit;m=m*(1-.85*pit);h=h-.05*pit;halo=sat(cv.GaussianBlur(pit,(0,0),1.5*p.s)*1.6-pit);c=mix(c,.30*halo,(140,116,92))
+  k=(p.y<-150)*(z<170)*(p.N[...,1]<.2)*sat(.2+.7*f2);c=mix(c,.30*k,(72,69,64));r=r+.14*k;m=m*(1-.35*k) # shoe polish where feet hook round the legs
   k=arcs(p,p.gu,p.gv,71,34,900,60,(5,40),(.1,.5),1.);c=mix(c,.5*k,(168,168,164));h=h-.05*k
-  k=sat(p.N[...,2])*sat(.35+.45*q.film)*(z<60);c=mix(c,.5*k,(126,118,102));r=r+.3*k;m=m*(1-.6*k)
+  k=sat(p.N[...,2])*sat(.35+.45*q.film)*(z<60);c=mix(c,.16*k,(150,143,130));r=r+.10*k;m=m*(1-.15*k)
  return c,sat(r),sat(m),h,s
-def weld(p,w):
- c,r,m,h,s=chrome(p,w);a=cl(p,14,5);h=h+.12*a;return c*(1-.14*sat(.5+a))[...,None],sat(r+.12),m,h,s
+def print_on(p,im,x0,y0,k):
+ "How dark a drawn picture is at each place under the seat, read from below."
+ a=1-np.asarray(im.convert('L'),'f')/255.;return cv.remap(a,((x0-p.x)*k).astype('f'),((y0-p.y)*k).astype('f'),cv.INTER_LINEAR,borderValue=0)
 def cloth(p,w):
- "Black cambric dust cover stapled under the seat, sagging, torn at one corner."
- wv=n(p.S('Fabric030','Color',9,3));c=full(p,(38,37,36))*(1+.10*wv)[...,None];r=.90+.02*wv;m=np.zeros(p.shape,'f');h=.5+.03*wv;s=p.slope('Fabric030',9,12.,3);x,y=p.x,p.y
- lim=211-.078*y;a_,b_=lim-np.abs(x),212-np.abs(y);rc=np.where(y<0,60.,42.);e=np.where((a_<rc)&(b_<rc),rc-np.hypot(np.maximum(rc-a_,0),np.maximum(rc-b_,0)),np.minimum(a_,b_));along_=np.where(212-np.abs(y)<lim-np.abs(x),x,y);u=(along_%26)-13;st=step(np.abs(e-13),.55,.35)*step(np.abs(u),5.6,5.2);h=h+.3*st-.12*np.exp(-np.abs(e-13)/5)*np.cos(along_*2*pi/26);c=mix(c,st,(142,140,134));m=np.maximum(m,.9*st);r=r*(1-st)+.42*st
+ "Fibre board under the seat after the Daystrom chair of 1972: tan paper face, cover folded over the rim and stapled, two holes, date stamp."
+ n1=n(p.S('Fabric030','Color',6,3));c=full(p,(158,122,78));f0=cl(p,.7,5);c=c*(1+.05*f0+.025*n1)[...,None];r=.82+.02*n1;m=np.zeros(p.shape,'f');h=.5+.01*n1;s=.35*p.slope('Fabric030',6,5.,3);x,y=p.x,p.y
+ lim=214.3-.078*y;a_,b_=lim-np.abs(x),212-np.abs(y);rc=np.where(y<0,60.,42.);e=np.where((a_<rc)&(b_<rc),rc-np.hypot(np.maximum(rc-a_,0),np.maximum(rc-b_,0)),np.minimum(a_,b_));along_=np.where(212-np.abs(y)<lim-np.abs(x),x,y)
+ rag=9.5+3.2*cl(p,3.2,31)+1.4*cl(p,9.,32);fold=step(e,rag+.7,rag-.7);lth=n(p.S('Leather026','Color',7,1));c=mix(c,fold,(36,34,33));c=c*(1+.05*lth*fold)[...,None];h=h+.24*fold;r=r*(1-fold)+.55*fold;c=c*(1-.35*np.exp(-np.maximum(e-rag,0)/2.2)*(1-fold))[...,None]
+ u=(along_%38)-19;st=step(np.abs(e-6.),.55,.35)*step(np.abs(u),5.6,5.2);h=h+.2*st;c=mix(c,st,(148,140,122));m=np.maximum(m,.8*st);r=r*(1-st)+.42*st
+ for x0,y0 in((-78,92),(78,92)):
+  D=np.hypot(x-x0,y-y0);k=step(D,6.6,6.);c=c*(1-.9*k)[...,None];h=h-.45*k;c=mix(c,.4*ga(D-7,.6),(120,92,60))
+ im=Image.new('L',(1100,130),255);ImageDraw.Draw(im).text((550,65),'B07OCT1994  G 118',font=font('courbd.ttf',100),fill=20,anchor='mm');c=mix(c,.8*sat(print_on(p,im,62,-8,11.)*(1.05+.35*cl(p,8,33))),(38,34,34))
  if w:
-  q=soil(p);f2=cl(p,1.3,22);k=sat(.4+.4*q.film+.2*f2);c=mix(c,.40*k,(106,99,86));lint=sat(n(p.S('SurfaceImperfections013',k=9,i=3))*.35-.25);c=mix(c,.10*lint,(140,134,122));c=mix(c,.7*st*sat(.3+.6*f2),(106,64,40))
-  D=np.hypot((x-150)/46,(y-150)/30)+.16*f2;t=step(D,1.,.94);c=c*(1-t[...,None])+full(p,(116,92,62))*(1+.10*n(p.S('Wood066','Color',2,7)))[...,None]*t[...,None];h=h-.3*t;s=s*(1-t[...,None]);k=ga(D-1.03,.05);c=mix(c,.6*k,(120,114,102));D=np.hypot((x+70)/60,(y+66)/44)+.12*f2;c=mix(c,.4*ga(D-1,.04)+.12*step(D,1,.9),(124,104,74))
+  q=soil(p);f2=cl(p,1.3,22);k=sat(.2+.4*q.film+.25*f2);c=mix(c,.30*k*(1-fold),(104,82,56));c=mix(c,.6*st*sat(.3+.6*f2),(106,64,40))
+  for a,b,ra,rb,o in((132,-128,44,30,.5),(-60,140,58,30,.35),(40,-160,70,22,.3)):D=np.hypot((x-a)/ra,(y-b)/rb)+.18*f2;c=mix(c,(1-fold)*(o*ga(D-1,.05)+.35*o*step(D,1.,.9)),(96,66,38)) # old water rings
+  k=crease(p,33,1.2,40,.6,1.)*(1-fold);h=h+.05*k;c=c*(1+.05*np.minimum(k,0))[...,None]
  return c,sat(r),m,h,s
 def glide(p,w):
- c,r,m,h,s=plastic(p,w,(74,74,72) if p.key.startswith('glide-11') else (33,33,33),.5,relief=9.)
+ c,r,m,h,s=plastic(p,w,(34,34,34),.5,relief=7.)
  if w:q=soil(p);k=sat(-p.N[...,2]+.1)*sat(.6+.4*q.film);c=mix(c,.5*k,(104,99,90));r=r+.2*k;k=np.exp(-np.maximum(p.z,0)/2.4)*sat(.5+.5*q.film);c=mix(c,.55*k,(112,100,76))
  return c,sat(r),m,h,s
-def fibre(p,w):return rubberlike(p,w,(84,42,32))
 def tag(p,w):
- k=22;W2,H2=70,45;im=Image.new('RGB',(W2*k,H2*k),(190,168,130));d=ImageDraw.Draw(im);I=(44,40,36);im.paste(wordmark(I,34,9,(190,168,130),.95).resize((34*k,9*k)),(18*k,4*k));d.text((35*k,17.5*k),'SEATING DIVISION',font=A_(3.4*k),fill=I,anchor='mm');d.line((5*k,21*k,65*k,21*k),fill=I,width=int(.3*k))
- d.text((6*k,25.5*k),'STYLE  1200',font=A_(3.6*k),fill=I,anchor='lm');d.text((6*k,30.6*k),'COVER  BLACK    FRAME  CHROME',font=A_(2.7*k,0),fill=I,anchor='lm');d.text((35*k,38.4*k),'DO NOT REMOVE THIS TAG',font=A_(3.*k),fill=I,anchor='mm');ImageDraw.Draw(im).text((52*k,26*k),'0644',font=font('cour.ttf',int(4.6*k)),fill=(52,60,108),anchor='mm')
- c,r,m,h,s=paperlike(p,im,w,(150,130,98),.72)
- for x0 in(12,58):st=step(np.abs(p.v-3.4),.5,.3)*step(np.abs(p.u-x0),5.2,4.9);c=mix(c,st,(120,96,76));h=h+.3*st;m=m+.7*st
- if w:f=cl(p,3,9);D=p.v-19-5*f;k=step(D,2,-2);c=mix(c,.30*k,(116,86,50));c=mix(c,.5*ga(D,1.1),(92,62,34))
+ "Law label as stuffed furniture has to carry it in the United States, two by four and a half inches."
+ k=20;W2,H2=51,127;im=Image.new('RGB',(W2*k,H2*k),(196,184,158));d=ImageDraw.Draw(im);I=(40,37,36)
+ def T(y,t,q,b=1,x=25.5):d.text((x*k,y*k),t,font=A_(q*k,b),fill=I,anchor='mm')
+ L=lambda y:d.line((3*k,y*k,48*k,y*k),fill=I,width=int(.3*k))
+ T(6,'UNDER PENALTY OF LAW',3.6);T(10.6,'THIS TAG NOT TO BE REMOVED',2.5);T(13.8,'EXCEPT BY THE CONSUMER',2.5);L(17);T(21,'ALL NEW MATERIAL',3.6);T(25.2,'CONSISTING OF',2.5);T(31,'URETHANE FOAM  80%',3.3);T(35.6,'COTTON FELT  20%',3.3);L(40);T(43.6,'REG. NO.  SW 1206',2.8);L(47)
+ for i,t in enumerate(('Certification is made by the manufacturer','that the materials in this article are','described in accordance with law.')):T(51+3.4*i,t,2.15,0)
+ L(61.4);T(65.4,'MADE BY',2.4,0);im.paste(wordmark(I,30,8,(196,184,158),.95).resize((30*k,8*k)),(int(10.5*k),68*k));T(80,'SEATING DIVISION',3.);T(84.4,'STILWATER',2.8);L(88);T(92,'Date of Delivery',2.4,0);T(97,'Part No.  1206-S',2.8);T(104,'COVER BLACK   FRAME CHROME',2.2,0);L(109);T(114,'THIS ARTICLE CONTAINS NEW',2.3,0);T(117.6,'MATERIAL ONLY',2.3,0)
+ im=im.resize((51*k,116*k),Image.LANCZOS)
+ c,r,m,h,s=paperlike(p,im,w,(160,142,110),.72)
+ if w:f=cl(p,3,9);D=p.v-90-7*f;k=step(D,-2,2);c=mix(c,.25*k,(126,96,60));c=mix(c,.45*ga(D,1.1),(98,68,40))
  return c,sat(r),sat(m),h,s
 if __name__=='__main__':run(globals())

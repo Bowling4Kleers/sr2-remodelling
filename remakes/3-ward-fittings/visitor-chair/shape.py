@@ -10,7 +10,7 @@ G=lambda x,y,a,b:np.exp(-(x/a)**2-(y/b)**2)
 SP=426/13.;BP=330/14. # channel pitch
 def outline(p,r,n):return rounded(p,r,n)
 def far(L):return L[thin(L[:,None],(.01,1.1,4.4,6.)[lod])] # the same outline at every level, only with fewer points
-def seat_line():return far(rounded([(228,-212),(195,212),(-195,212),(-228,-212)],[62,44,44,62],8)) # the game's cut corners stand for the round ones of the real pads
+def seat_line():return far(rounded([(231.5,-212),(198,212),(-198,212),(-231.5,-212)],[62,44,44,62],8)) # the game's cut corners stand for the round ones of the real pads
 def back_line():return far(rounded([(147,0),(161,330),(-161,330),(-147,0)],[26,52,52,26],7))
 B=Fr((0,271,581),(1,0,0),(0,.0405,1)) # back pad: a across, b up, c toward the sitter
 SF=Fr((0,0,0),(1,0,0),(0,1,0))
@@ -34,12 +34,10 @@ TW=16.
 def tubesec(*a): # square tube section that starts on a corner, so no needless line runs down a flat side
  q=ring(*a);return np.vstack([q[1:-1],q[1:2]])
 def frame():
- c=[(143,243,12),(170.5,-242,12),(170.5,-184,395.5),(126.5,205,395.5),(126.5,280,478),(104,297.5,865)];L_=[(0,243,12)]+c+[(-x,y,z) for x,y,z in c[::-1]]+[(0,243,12)]
+ c=[(143,243,13),(170.5,-242,13),(170.5,-184,395.5),(126.5,205,395.5),(126.5,280,478),(104,297.5,865)];L_=[(0,243,13)]+c+[(-x,y,z) for x,y,z in c[::-1]]+[(0,243,13)]
  r=[0,34,46,30,34,34,24];r=r+r[1:][::-1]+[0];P=arc(L_,r,6);R=transport(P,(0,0,1))
  sec=tubesec(TW,TW,1.5,1) if lod<2 else box(TW,TW)
  with part('frame',orient=False):along('t','chrome',sec,P,R,caps=False,tol=(.12,2.4,1.4,.9)[lod],least=(2,len(sec)))
- if lod<3: # butt joint of the tube, closed with a weld and ground
-  with part('weld',2):along('w','weld',ring(TW+.9,TW+.9,3,1),[(-2.6,243,12),(-1.2,243,12),(1.2,243,12),(2.6,243,12)],(0,0,1),caps=False,scale=lambda i,q:q*(1.045 if i in(1,2) else .985),tol=(.2,.6,.6,.6)[lod],least=(2,4))
 def pad(name,L,fr,z0,rise,roll,shape,pitch,cnt,y0):
  "Channelled cushion: rows stand on the seams and on the crowns of the channels."
  if lod>1: # far: rings that start on the band itself
@@ -77,28 +75,25 @@ def cord(name,L,fr,z,r,upto=2):
 def model():
  frame();SL,BL=seat_line(),back_line()
  # seat
- band('seat_band',SL,SF,407.,44.);cord('seat_welt',SL,SF,452.8,2.7);pad('seat_cushion',SL,SF,451.5 if lod<2 else 451.,17.,24,seat_top,SP,13,-213)
+ band('seat_band',SL,SF,407.,44.);cord('seat_welt',SL,SF,452.8,2.94);pad('seat_cushion',SL,SF,451.5 if lod<2 else 451.,17.,24,seat_top,SP,13,-213)
  D=Fr((0,0,406.6 if lod<1 else 407.),(1,0,0),(0,-1,0));q=inset(SL,(3.2,3.,0,0)[lod]) if lod<2 else inset(SL,.9);q=q*[1,-1]
  with part('seat_under',face=(0,0,-1)):flat('u','cloth',D,q[:-1][::-1],0)
  # back pad: band, front channels, plain covered rear
- band('back_band',BL,B,3.-7*(lod>2),40.+7*(lod>2));cord('back_welt',BL,B,44.6,2.4);pad('back_cushion',BL,B,43.4 if lod<2 else 43.,10.,18,back_top,BP,14,0.)
+ band('back_band',BL,B,3.,40.);cord('back_welt',BL,B,44.8,2.94);pad('back_cushion',BL,B,43.4 if lod<2 else 43.,10.,18,back_top,BP,14,0.)
  R=Fr(B(0,0,0),-B.x,B.y)
  with part('back_rear',orient=False):
   l=inset(BL,2.6)*[-1,1];l=l[::-1]
-  if lod<2:loops('r','vinyl_rear',[(l,-2.6),(inset(l,2.2),-.4),(inset(l,9),1.2)],R,tol=.4,least=(3,len(l)),corners=False);flat('f','vinyl_rear',R,inset(l,9)[:-1],1.2)
-  else:flat('f','vinyl_rear',R,(inset(BL,.9)*[-1,1])[::-1][:-1],-3.+7*(lod>2)) # far away the pad reaches back to the posts: the washers between them are gone
- cord('rear_welt',BL,B,2.6,2.2)
+  loops('r','vinyl_rear',[(l,-2.6),(inset(l,3.4),1.9),(inset(l,14),4.6)] if lod<2 else [(l,-2.6),(inset(l,14),4.6)],R,tol=.4,least=(3 if lod<2 else 2,len(l)),corners=False);flat('f','vinyl_rear',R,inset(l,14)[:-1],4.6) # the cover lies against the posts
  if lod<3:
   for s in(-1,1):
    for i,(y,sx) in enumerate(((-120,166.),(120,137.))): # seat screws come up through the rails
-    x=s*(170.5+(126.5-170.5)*(y+184)/(205+184));screw(f'seat_screw{s}{i}',Fr((x,y,387.6),(1,0,0),(0,-1,0)).at(0,0,0,37*i+20*s),4.9,3.1,'zinc')
-   for i,b in enumerate((62,250)): # back screws go in through the posts, fibre washers fill the gap
+    x=s*(170.5+(126.5-170.5)*(y+184)/(205+184));screw(f'seat_screw{s}{i}',Fr((x,y,387.6),(1,0,0),(0,-1,0)).at(0,0,0,37*i+20*s),4.6,2.7,'zinc')
+   for i,b in enumerate((62,250)): # back screws go in through the posts, the posts lie against the cover
     z=581+b;t=(z-478)/(865-478);x=s*(126.5+(104-126.5)*t);y=280+17.5*t;screw(f'back_screw{s}{i}',Fr((x,y+7.7,z),(-1,0,0),(0,.045,1)).at(0,0,0,61*i-25*s),4.6,2.7,'zinc')
-    with part(f'spacer{s}{i}',1):turn('w','fibre',[(6.6,-1.),(6.6,9.)],Fr((x,y-7.4,z),(1,0,0),(0,.045,1)),12,tol=1.)
  for s in(-1,1):
-  for i,(y,x) in enumerate(((-168,166.3),(196,145.7))): # nylon saddles clipped under the floor loop
+  for i,(y,x) in enumerate(((-168,166.3),(196,145.7))): # tapered black pads glued and pinned under the floor loop
    with part(f'glide{s}{i}',3,orient=False):
-    h=[(23,0),(24,.9),(24,12.4),(23.2,13)] if lod<1 else [(23.6,0),(24,12.6)]
-    F=Fr((s*x,y,0),(1,-s*.057,0),(s*.057,1,0));l=lambda w:rr(w,34,2.2,nn(2,1)) if lod<2 else box(w,34)
-    loops('g','glide',[(l(w),z) for w,z in h],F,tol=.4,least=(2,5));flat('t','glide',F,l(h[-1][0])[:-1],h[-1][1]);flat('sole','glide',Fr(F.o,F.x,-F.y),l(h[0][0])[:-1],0)
- with part('tag',3,face=(0,0,-1)):l=rr(70,45,.6,1);flat('t_top','tag',Fr((-18,34,406.1),(-1,0,0),(0,1,0)).at(0,0,0,4),l[:-1],0,dens=1.4)
+    h=[(15.6,24.4,0),(17.4,26.8,1.3),(22,34,10.2),(21.4,33.4,11.2)] if lod<1 else [(17,26,0),(22,34,11)] # tapered block, its upper edge stands round the tube
+    F=Fr((s*x,y,0),(1,-s*.057,0),(s*.057,1,0));l=lambda w,q:rr(w,q,2.6,nn(3,1)) if lod<2 else box(w,q)
+    loops('g','glide',[(l(w,q),z) for w,q,z in h],F,tol=.4,least=(2,5));flat('t','glide',F,l(*h[-1][:2])[:-1],h[-1][2]);flat('sole','glide',Fr(F.o,F.x,-F.y),l(*h[0][:2])[:-1],0)
+ with part('tag',3,face=(0,0,-1)):l=rr(51,116,.6,1);flat('t_top','tag',Fr((-74,-62,406.1),(-1,0,0),(0,1,0)).at(0,0,0,14),l[:-1],0,dens=1.4)
