@@ -25,18 +25,26 @@ def door(name,x0,x1,z0,z1,out=0.,turn=0.,ajar=0.,drop=0.):
  with part(name):
   slab('d',DR,w,h,2.2,1.6,15.2+(out if out<4 else 0),f,FT)
  return f
+PX=4.7 # pin of a hinge stands this far beside the door edge
 def hinge(i,x,z,yo=0.):
- "Five-knuckle hinge on the edge of a proud door: barrel in the corner, one leaf on the frame with two flat screws."
- f=face(x,z,FY+yo)
- with part(f'hinge{i}',2):turn('b',HG,[(0,-33.4),(2.2,-33.4),(3.9,-32),(3.9,32),(2.2,33.4),(0,33.4)],Fr((x+4.3,FY+yo-4.1,z),(1,0,0),(0,1,0)),12,tol=.9,least=6)
+ "Five-knuckle loose pin butt hinge 2-1/2 in, sizes off National drawing N504-2 1/2T: one leaf on the frame with three flat screws, the other let into the back of the door."
+ f=face(x+PX,z,FY+yo)
+ with part(f'hinge{i}',2):turn('b',HG,[(0,-31.75),(4.4,-31.75),(4.4,31.75),(4.75,32.),(4.5,33.),(0,34.)] if lod<1 else [(0,-31.75),(4.4,-31.75),(4.4,33.),(0,34.)],Fr((x+PX,FY+yo-4.5,z),(1,0,0),(0,1,0)),16,tol=.6 if lod<1 else .9,least=6)
  with part(f'leaf{i}',2,face=(0,-1,0) if lod else None):
-  L=rr(15,64,1.6,1)
-  if lod<1:plate('l',HG,L,1.1,f.at(15.4,0),.25,mat=FT)
-  else:flat('l',HG,f.at(15.4,0),L[:-1],1.1,FT)
- for k in(-1,1):screw(f'hinge_screw{i}{k}',f.at(17.,k*21,1.0,20+67*i+k*31),3.6,.75,'zinc')
-def bow(name,f,L=112.):
- "Bow pull bent from 9 mm rod, brown enamel, standing on two flanges."
- R=12.;e=L/2-4.5;H=23.6;a=np.linspace(0,pi/2,nn(5,3,2,2));p=[(-e,.2)]+[(-e+R-R*cos(t),H-R+R*sin(t)) for t in a]+[(e-R+R*sin(t),H-R+R*cos(t)) for t in a]+[(e,.2)];P=np.array([f(0*x,x,c).reshape(3) if 0 else f(np.array([0.]),np.array([x]),np.array([c]))[0] for x,c in p]);n=nn(8,6,4,3);t=np.linspace(0,2*pi,n+1)+pi/n
- with part(name):along('rod',BR,np.stack([4.5*np.cos(t),4.5*np.sin(t)],1),P,f.x,caps=False,mat=FT,tol=.5 if lod<2 else .8,least=(nn(8,6,4,4),nn(9,7,5,4)))
- for k in(-1,1):
-  with part(f'{name}_flange{k}',2,face=f.z):turn('g',BR,[(8.2,-.2),(7.6,1.5),(0,2.)],f.at(0,k*e),12,tol=.9)
+  if lod<1: # the frame leaf holds knuckles 1, 3 and 5; dark windows stand beside the two of the door leaf
+   k=[-31.75,-21.4,-6.7,6.65,21.4,31.75];L=[(31.75,-31.75),(31.75,31.75)]
+   for j in range(4,-1,-1):e=3.4 if j%2<1 else 5.4;L+=[(e,k[j+1]),(e,k[j])]
+   plate('l',HG,np.array(L+L[:1],float),1.96,f,.2,mat=FT)
+  else:flat('l',HG,f,np.array([(3.4,-31.75),(31.75,-31.75),(31.75,31.75),(3.4,31.75)]),1.96,FT)
+ for k,(a,b) in enumerate(((19.85,24.6),(24.6,0),(19.85,-24.6))):screw(f'hinge_screw{i}_{k}',f.at(a,b,1.9,20+67*i+k*31),3.5,.4,'zinc')
+def bow(name,f,L=0.):
+ "Wire pull bent from 3/8 in rod, brown powder coat, 4 in between its screws, 1-1/4 in out; the rod itself stands on the front."
+ R=12.;e=50.8;q=4.76;H=31.75-q;a=np.linspace(0,pi/2,nn(4,3,2,2));p=[(-e,.1)]+[(-e+R-R*cos(t),H-R+R*sin(t)) for t in a]+[(e-R+R*sin(t),H-R+R*cos(t)) for t in a]+[(e,.1)];P=np.array([f(np.array([0.]),np.array([x]),np.array([c]))[0] for x,c in p]);n=nn(12,6,4,3);t=np.linspace(0,2*pi,n+1)+pi/n
+ with part(name):along('rod',BR,np.stack([q*np.cos(t),q*np.sin(t)],1),P,f.x,caps=False,mat=FT,tol=.35 if lod<1 else .5 if lod<2 else .8,least=(nn(12,6,4,4),nn(9,7,5,4)))
+def lock(name,fr,r=11.,h=3.):
+ "Round face cam lock, 22 mm: rolled chrome ring, plain plug a hair lower with a dark slit round it, stepped keyway in a wafer lock's form."
+ with part(name+'_ring',2):turn('r','chrome',[(r,-.4),(r,1.1),(10.5,2.2),(9.7,2.85),(8.9,2.9),(8.35,2.3)]+([(8.3,1.2)] if lod<1 else [(0,2.3)] if lod>2 else []),fr,24,tol=.12 if lod<1 else .5)
+ with part(name+'_plug',1,face=fr.z):
+  c=circle(8.1,n=24 if lod<1 else 12)[:-1];k=keyway(.9);z=2.25
+  if lod<1:q=np.vstack([k,k[:1]]);loops('way','dark',[(q,z),(q*.92,z-6)],fr);poly('end','dark',fr(k[:,0]*.92,k[:,1]*.92,z-6),k*.92);poly('face','chrome',fr(c[:,0],c[:,1],z),c,[(fr(k[:,0],k[:,1],z),k)],grain='round',dens=1.6)
+  else:poly('face','chrome',fr(c[:,0],c[:,1],z),c,grain='round',dens=1.6)

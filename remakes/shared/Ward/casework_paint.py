@@ -69,13 +69,13 @@ def roof(p,w):
  if w:k=sat(.72+.10*cl(p,1.1,51)+.06*cl(p,3.,52));c=mix(c,.55*k,(142,137,125));r=r+.35*k
  return c,sat(r),m,h,s
 def hinge(p,w):
- c,r,m,h,s=metal(p,w,(150,147,140),'Metal041A',6.,1.2,.34,.05,.5,.3,.5);b=p.key.endswith('0') or '/b' in p.key
+ c,r,m,h,s=metal(p,w,(158,155,148),'Metal041A',6.,1.2,.42,.05,.5,.3,.5);b=p.key.endswith('0') or '/b' in p.key
  if p.key.startswith('hinge') and max(p.t['w'],p.t['h'])>50:
   a=(p.gv/p.t['h'] if p.t['h']>p.t['w'] else p.gu/p.t['w'])*5;k=np.zeros(p.shape,'f')
-  for i in range(1,5):k=np.maximum(k,ga((a-i)*13,.45))
+  for i in(.815,1.975,3.025,4.185):k=np.maximum(k,ga((a-i)*13,.45))
   h=h-.45*k;c=mix(c,.85*k,(38,35,31));r=r+.3*k
  if w:
-  q=soil(p);f=cl(p,3.,21);k=sat(.4+.4*f);c=mix(c,.35*k,(98,84,64));r=r+.12*k;low=np.exp(-np.maximum(p.z-40,0)/130) if BASE else .25;pit=step(spots(p,5,1.3,.06)+.55*low*sat(.4+.6*f),.1,.5);c=mix(c,.8*pit,(106,66,40));r=r+.35*pit;m=m*(1-.8*pit);h=h-.08*pit
+  q=soil(p);f=cl(p,3.,21);k=sat(.4+.4*f);c=mix(c,.35*k,(98,84,64));r=r+.12*k;low=np.exp(-np.maximum(p.z-40,0)/130) if BASE else .25;pit=np.maximum(step(spots(p,5,1.1,.02)+.35*low*sat(.2+.8*f),.1,.5),.8*step(spots(p,6,2.6,.012)*sat(.5+f),.1,.6));c=mix(c,.8*pit,(94,60,40));r=r+.35*pit;m=m*(1-.8*pit);h=h-.08*pit
   if (p.seed%4)==0:k=step(spots(p,9,3.,.16),0,.25);c=c*(1-k[...,None])+full(p,(190,193,189))*k[...,None];m=m*(1-k);r=r*(1-k)+.45*k;h=h+.06*k # slips of the brush
  return c,sat(r),sat(m),h,s
 def brown(p,w):
@@ -87,9 +87,9 @@ def brown(p,w):
   k=sat(.8-p.ao)*sat(.7+.4*q.film);c=mix(c,.6*k,(52,44,37));r=r+.2*k;k=sat(p.N[...,2])*sat(.3+.5*q.film);c=mix(c,.3*k,(134,124,106));r=r+.2*k
  return c,sat(r),sat(m),h,s
 def chrome(p,w):
- c,r,m,h,s=metal(p,w,(172,169,160),'Metal041A',6.,1.2,.24,.05,.5,.3,.5)
+ p.ao=np.maximum(p.ao,.8);c,r,m,h,s=metal(p,w,(186,184,178),'Metal041A',6.,1.2,.24,.05,.5,.3,.5)
  if '_plug' in p.key:
-  im=Image.new('L',(600,600),0);d=ImageDraw.Draw(im);d.text((300,95),'ULTOR',font=A_(120),fill=255,anchor='mm');d.text((300,505),'4',font=A_(140),fill=255,anchor='mm');D=2*6.36;t=stamp(p,im,D,D,np.clip(p.u,0,D),np.clip(p.v,0,D))/255;h=h-.35*t;c=mix(c,.75*t,(54,50,44))
+  im=Image.new('L',(600,600),0);d=ImageDraw.Draw(im);d.text((300,85),'ULTOR',font=A_(66),fill=255,anchor='mm');d.text((300,520),'4172',font=A_(60),fill=255,anchor='mm');D=2*8.1;t=stamp(p,im,D,D,np.clip(p.u,0,D),np.clip(p.v,0,D))/255;h=h-.35*t;r=r+.16;c=mix(c,.75*t,(54,50,44))
  return c,sat(r),m,h,s
 def laminate(p,w):
  "Matt brown plastic laminate: twenty years of trays, spilled disinfectant and cups."
@@ -131,4 +131,8 @@ def tape(p,w):
  while d.textlength(t,font=f)>W*k*.88:q-=6;f=HAND(q)
  g=Image.new('L',im.size,0);ImageDraw.Draw(g).text((W*k/2,H*k*.50),t,font=f,fill=255,anchor='mm');g=g.rotate(1.2,Image.BICUBIC);im.paste(Image.new('RGB',im.size,(34,34,44)),(0,0),g);c,r,m,h,s=paperlike(p,im,w,(176,164,130),.62);cr=n(p.S('Fabric030','Color',8,3));h=h+.05*np.sin(p.u*2.6+.8*np.sin(p.v*.7))+.03*cr;c=c*(1+.03*cr)[...,None];return c,sat(r),m,h,s
 def sticker(p,w):
- k=30;W,H=56,28;im=Image.new('RGB',(W*k,H*k),(204,201,190));d=ImageDraw.Draw(im);I=(36,38,42);d.rounded_rectangle((k,k,(W-1)*k,(H-1)*k),k,outline=I,width=int(.35*k));L=wordmark(I,24,7,(204,201,190),.95).resize((24*k,7*k));im.paste(L,(16*k,int(2.1*k)));d.text((28*k,12.2*k),'PROPERTY NO.',font=A_(3.*k,0),fill=I,anchor='mm');d.text((28*k,17.6*k),PROP,font=font('consolab.ttf',int(6.2*k)),fill=I,anchor='mm');d.text((28*k,23.9*k),'INFIRMARY',font=A_(3.6*k),fill=I,anchor='mm');return paperlike(p,im,w,(184,176,154),.34)
+ "Inventory tag as hospitals print it: owner, name in a black bar, bar code, number in a black box."
+ k=30;W,H=50,32;im=Image.new('RGB',(W*k,H*k),(206,204,194));d=ImageDraw.Draw(im);I=(30,31,34);P=(206,204,194);g=np.random.default_rng(int(PROP))
+ d.text((25*k,3.*k),'STILWATER PRISON (360)',font=A_(2.8*k,0),fill=I,anchor='mm');d.rectangle((1.4*k,5.9*k,48.6*k,10.3*k),fill=I);d.text((25*k,8.1*k),'ULTOR  INFIRMARY',font=A_(3.6*k),fill=P,anchor='mm');x=7.
+ while x<43:a,z=g.choice([.3,.3,.7]),g.choice([.3,.3,.7]);d.rectangle((x*k,12.6*k,(x+a)*k,25.4*k),fill=I);x+=a+z
+ d.rectangle((17.6*k,26.*k,32.6*k,30.2*k),fill=I);d.text((25*k,28.1*k),PROP,font=A_(3.5*k),fill=P,anchor='mm');return paperlike(p,im,w,(184,176,154),.34)

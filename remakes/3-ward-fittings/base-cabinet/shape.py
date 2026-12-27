@@ -13,15 +13,15 @@ def case():
    if i!=1:rail(f'rail{i}{k}m',l+9,r-9,558,608,yo)
  with part('floor',face=(0,0,-1)):L=np.array([(X0+3,-306),(X1-3,-306),(X1-3,309),(X0+3,309)],float);poly('f','under',np.array([(x,y,Z0+(4 if lod<2 else 0)) for x,y in L]),L,mat=CS,dens=1.1)
  for i,x in enumerate((X0+44,J[0]-44,J[0]+44,J[1]-44,J[1]+44,X1-44)):
-  with part(f'foot{i}',2):turn('f','rubber',[(16,Z0+4),(16,0)],Fr((x,FY+42,0),(1,0,0),(0,1,0)),16,tol=1.)
+  with part(f'foot{i}',2):turn('f','rubber',[(16,Z0+4),(16,0)],Fr((x,FY+42,0),(1,0,0),(0,1,0)),12,tol=1.5)
 def fronts():
  h=0
  for i,(a,b) in enumerate(FR):
   tall=i in(2,3);z=817 if tall else 567;yo=-.9 if tall else 0.
   f=door(f'door{i}',a,b,36,z,out=.9 if tall else 0,turn=-.18 if i==0 else 0,drop=1.4 if i==0 else 0);bow(f'pull{i}',f.at(-(b-a)/2+17,(596 if tall else 346)-(36+z)/2))
-  for q in((78,426,775) if tall else (80,523)):hinge(h,b,q,yo);h+=1
+  for q in((80,773) if tall else (80,523)):hinge(h,b,q,yo);h+=1
   if tall:
-   if i==2:lock('lock',f.at(-(b-a)/2+30,266),9.5,3.4)
+   if i==2:lock('lock',f.at(-(b-a)/2+30,266))
    continue
   o=9. if i==4 else 0.;f=door(f'drawer{i}',a,b,599,817,out=o,turn=.12 if i==1 else 0);bow(f'dpull{i}',f.at(0,43.5,turn=90),111.)
   if o and lod<3: # this one was not pushed home: a dark slot and the side of its box
@@ -44,7 +44,7 @@ def counter():
   with part(f'top{s}',face=(0,0,1)):poly('t','laminate',np.column_stack([L,np.full(len(L),892.)]),L,mat=CS)
  with part('bead',2,face=(0,-.7,.7)):p=((303.5,892.05),(306.4,893.3),(308.7,896.),(310.,899.2));[sheet(f'b{i}','sealant',np.array([[(x,y,z) for x in(x0+1+i*947,x0+1+min((i+1)*947,3786))] for y,z in p]),CS,.5,least=(2,2),dens=1.3) for i in range(4)]
 def papers():
- with part('property',3,face=(-1,0,0)):g=Fr((X0-.12,-250,760),(0,-1,0),(0,0,1)).at(turn=-1.5);flat('p_top','sticker',g,rr(56,28,1.5,nn(2,1))[:-1],0,FT,1.4)
+ with part('property',3,face=(-1,0,0)):g=Fr((X0-.12,-250,760),(0,-1,0),(0,0,1)).at(turn=-1.5);flat('p_top','sticker',g,rr(50,32,1.5,nn(2,1))[:-1],0,FT,1.4)
  for i,(x,y,t) in {0:(-150,-52,1.5),4:(-120,-60,-2.),5:(-140,-50,.8)}.items():
   a,b=FR[i]
   with part(f'tape{i}',3,face=(0,-1,0)):flat('t_top','tape',face((a+b)/2+x,708+y+(-1.4 if 0 else 0),FY-16.12-(9 if i==4 else 0),t),rr(74,19,.3,1)[:-1],0,FT,1.3)
