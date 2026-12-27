@@ -2,7 +2,7 @@
 
 Every model of Saints Row 2, remade as the real thing. This is where the plans, the pictures and the list are, and where you say which one you take.
 
-<!--count-->**0.116 % finished:** 68 of 58,482 models. 4,332 have a plan, 116 are claimed.<!--/count-->
+<!--count-->**0.118 % finished:** 69 of 58,482 models. 4,332 have a plan, 115 are claimed.<!--/count-->
 
 **[Open the list](https://genesisdone.github.io/sr2-remodelling/)**: search every model, see plans and pictures, claim one.
 
