@@ -72,8 +72,8 @@ def red(p,w):
  # black road film climbing from the foot, as in the game; dust and a hand-wiped patch on the shoulder
  k=np.exp(-np.maximum(z-14,0)/30)*sat(.72+.35*q.film+.12*n2);c=mix(c,.80*k,(34,24,21));r=r+.34*k;m=m*(1-.7*k)
  k=step(z,408,466)*sat(.35+.55*q.film)*(1-.8*step(np.abs(around(a,-60+6*n2)),26,16));c=mix(c,.44*k,(146,126,110));r=r+.32*k;c=mix(c,.75*T*sat(.6+.4*q.film),(74,28,24))
- k=ga(z-463.5,3.5)*sat(.6+.4*q.cloud);c=mix(c,.7*k,(48,32,27));r=r+.2*k;k=(ga(z-361,1.1)+ga(z-335,1.1))*sat(.6+.4*q.film)*(R>105);c=mix(c,.7*k,(52,30,26))
- k=sat(p.S('Fingerprints002',k=6,i=7))*step(z,330,400)*q.film;r=r+.12*k;k=step(R,27.6,27.1)*(z>480);c=mix(c,.3*k,(90,40,34));return c,sat(r),sat(m),h,s
+ k=ga(z-468.,3.5)*sat(.6+.4*q.cloud);c=mix(c,.7*k,(48,32,27));r=r+.2*k;k=(ga(z-361,1.1)+ga(z-329.4,1.1))*sat(.6+.4*q.film)*(R>105);c=mix(c,.7*k,(52,30,26))
+ k=sat(p.S('Fingerprints002',k=6,i=7))*step(z,330,400)*q.film;r=r+.12*k;k=step(R,21.,20.4)*(z>480);c=mix(c,.3*k,(90,40,34));return c,sat(r),sat(m),h,s
 def redband(p,w):
  c,r,m,h,s=enamel(p,w,(166,41,38))
  if not w:return c,r,m,h,s
@@ -82,8 +82,8 @@ def chrome(p,w):
  lev=p.key.startswith(('handle','lever'));c,r,m,h,s=metal(p,w,(182,181,175),'Metal049B',5.,1.6,.17 if lev else .24,.05,.3,.5,.4);k0=p.key.split('/')[0]
  if k0=='disc':
   f=Fr=None;k=20;im=Image.new('L',(18*k,18*k),0);d=ImageDraw.Draw(im)
-  for y,t in((5.2,'AX'),(9.,'3000'),(12.6,'PSI')):d.text((9*k,y*k),t,font=font('arialbd.ttf',int(3.6*k)),fill=255,anchor='mm')
-  on=(p.y<-19.5).astype('f');T=stamp(p,im,18.,18.,np.clip(p.x+9,0,18),np.clip(p.z-516+9,0,18))/255*on;h=h-.3*T;c=c*(1-(.6 if w else .35)*T)[...,None];r=r+.2*T
+  for y,t in((6.9,'3000'),(11.4,'PSI')):d.text((9*k,y*k),t,font=font('arialbd.ttf',int(4.4*k)),fill=255,anchor='mm')
+  on=(p.y<-29.).astype('f');T=stamp(p,im,18.,18.,np.clip(p.x-1+9,0,18),np.clip(p.z-504.9+9,0,18))/255*on;h=h-.3*T;c=c*(1-(.6 if w else .35)*T)[...,None];r=r+.2*T
  if w:
   q=soil(p);f=cl(p,3.,31);k=sat(p.crest*(.9+.5*q.cloud));c=mix(c,.8*k,(170,142,92));r=r+.06*k;k=sat(.14+.42*q.film+.28*f);c=mix(c,.5*k,(116,106,90));r=r+.24*k;m=m*(1-.2*k);k=sat(p.crease)*.9;c=mix(c,.75*k,(52,45,36));m=m*(1-.6*k);r=r+.28*k
   k=step(spots(p,21,1.1,.02),-.1,.4)*sat(.5+.6*f);c=mix(c,.85*k,(104,66,40));m=m*(1-.7*k);r=r+.25*k;h=h-.05*k # pinhole rust through the plating
@@ -93,7 +93,7 @@ def chrome(p,w):
 def steel(p,w):
  c,r,m,h,s=metal(p,w,(156,155,149),'Metal041A',5.,2.2,.34,.06,.5,1.2,.7)
  z=p.z;k=np.zeros(p.shape,'f')
- for z0 in((540,564) if z.mean()>480 else (414.5,443.5)):k=np.maximum(k,ga(z-z0,1.1))
+ for z0 in(541,558):k=np.maximum(k,ga(z-z0,1.1))
  h=h-.35*k;c=c*(1-.16*k)[...,None]
  if w:q=soil(p);t=sat(.8*k+.3*q.film);c=mix(c,.5*t,(70,62,50));r=r+.2*t;m=m*(1-.4*t)
  return c,sat(r),sat(m),h,s
@@ -117,17 +117,36 @@ def hose(p,w):
   q=soil(p);f=cl(p,1.5,21);k=sat(p.N[...,2])*sat(.45+.55*q.film);c=mix(c,.42*k,(116,107,94));r=r+.1*k;top=step(p.z,565,600);k=step(spots(p,5,1.6,.10),0,.5)*top*sat(.5+.5*f);c=mix(c,.7*k,(12,11,10));h=h-.18*k;k=top*sat(p.crest+.4)*sat(.4+.5*f);c=mix(c,.25*k,(96,92,86))
  return c,sat(r),m,h,s
 def horn(p,w):
- "Hard black moulding: seams at both sides, moulded ribs on the grip, grey bloom and scrapes at the mouth."
+ "Hard black moulding: seams at both sides, grey bloom and scrapes at the mouth."
  c,r,m,h,s=plastic(p,w,(33,33,34),.50,'Plastic012B',1.,10.);x,y,z=p.x+168.,p.y,p.z;a=np.degrees(np.arctan2(y,x));out=p.N[...,2]>-9
- g=step(z,322,325)*step(z,409,406);k=np.maximum(0,np.cos(np.radians(a)*12))**1.*g*(np.abs(z-348)>12.6);h=h+.55*k-.25*g;c=c*(1+.10*k)[...,None];se=np.minimum(np.abs(around(a,0)),np.abs(around(a,180)))*np.radians(1)*np.hypot(x,y);t=ga(se,.35);h=h+.22*t;r=r-.06*t
+ se=np.minimum(np.abs(around(a,0)),np.abs(around(a,180)))*np.radians(1)*np.hypot(x,y);t=ga(se,.35);h=h+.22*t;r=r-.06*t
  if w:
-  q=soil(p);f=cl(p,.8,21);f2=cl(p,2.2,24);c=mix(c,.42*sat(.35+.5*f)*step(z,320,250),(86,85,83));r=r+.12*sat(.4+.5*f);k=g*(1-k)*sat(.4+.6*q.film);c=mix(c,.5*k,(112,104,92));r=r+.12*k
+  q=soil(p);f=cl(p,.8,21);f2=cl(p,2.2,24);c=mix(c,.42*sat(.35+.5*f)*step(z,320,250),(86,85,83));r=r+.12*sat(.4+.5*f);k=(ga(z-268.6,1.3)+ga(z-62.8,1.3)+ga(z-323,1.2))*sat(.5+.5*q.film);c=mix(c,.55*k,(112,104,92));r=r+.12*k
   k=arcs(p,z-150,y,3,46,150,62,(8,80),(.3,1.4),.35);c=mix(c,.62*k,(142,139,132));r=r+.08*k;h=h-.06*k;k=arcs(p,z-60,y*1.2,4,30,50,70,(6,34),(.6,2.2),.9);c=mix(c,.6*k,(126,123,116));h=h-.07*k
   k=ga(z-29,4.5)*sat(.55+.6*f2);c=mix(c,.85*k,(136,132,124));r=r+.12*k;h=h-.05*k;k=arcs(p,z-90,y,17,7,60,50,(8,34),(1.2,3.),.4)*sat(.4+.5*f2);c=mix(c,.75*k,(138,40,36)) # red paint picked up from the bottle
  return c,sat(r),m,h,s
+def grip(p,w):
+ "Rubber sleeve cut from a tube: matt black, the cut rim worn pale, palm shine and fine scuffs in the middle."
+ c,r,m,h,s=rubberlike(p,w,(30,30,30),1.);z=p.z;k=step(z,409.6,410.6);c=mix(c,.45*k,(120,118,112));h=h-.08*k*n(p.S('Plastic010','Roughness',2.,5))
+ if w:q=soil(p);f=cl(p,1.6,21);k=step(z,364,372)*step(z,409,400);r=r-.10*k*sat(.5+.5*f);c=mix(c,.30*sat(.3+.6*f)*(1-k),(110,102,90));k=arcs(p,z-385,p.y,7,12,34,33,(6,26),(.2,.9),.4);c=mix(c,.4*k,(132,128,120));h=h-.05*k;k=(ga(z-363,1.4)+ga(z-327,1.4))*sat(.5+.5*f);c=mix(c,.6*k,(140,44,38)) # red rubbed off the clip
+ return c,sat(r),m,h,s
+def rubber(p,w):return rubberlike(p,w,(26,26,26),1.)
+def nylon(p,w):
+ c,r,m,h,s=plastic(p,w,(214,210,196),.44,relief=5.)
+ if w:q=soil(p);k=sat(.25+.6*q.film);c=mix(c,.4*k,(132,116,88));r=r+.1*k
+ return c,r,m,h,s
+def nylonblack(p,w):
+ c,r,m,h,s=plastic(p,w,(27,27,28),.40,relief=5.)
+ if w:q=soil(p);k=sat(.2+.6*q.film);c=mix(c,.35*k,(112,104,92));r=r+.12*k
+ return c,r,m,h,s
 def horn_in(p,w):return dark(p,w)
 def seal(p,w):
  c,r,m,h,s=plastic(p,w,(206,170,52),.42,relief=6.)
+ if p.key.startswith('flag'): # raised words of the maker's seal
+  k=24;im=Image.new('L',(20*k,14*k),0);d=ImageDraw.Draw(im)
+  for y,t in((3.6,'SEALED'),(7.,'DO NOT'),(10.4,'REMOVE')):d.text((9.4*k,y*k),t,font=font('arialbd.ttf',int(2.9*k)),fill=255,anchor='mm')
+  Lp=p.gu if p.t['w']>p.t['h'] else p.gv;C=p.gv if p.t['w']>p.t['h'] else p.gu
+  if min(p.t['w'],p.t['h'])>8 and max(p.t['w'],p.t['h'])>25:T=stamp(p,im,20.,14.,np.clip(Lp-11.5,0,20),np.clip(C-1.5,0,14))/255;h=h+.3*T;c=c*(1-.16*T)[...,None]
  if w:q=soil(p);c=mix(c,.35*sat(.3+.6*q.film),(128,104,62))
  return c,r,m,h,s
 sealflag=seal
@@ -142,7 +161,7 @@ def tagart(k=12):
  for y in(92.8,101.8,110.8,119.8):d.line((11*k,y*k,56*k,y*k),fill=(70,60,30),width=int(.25*k))
  T(33.5,127,'STILWATER CORRECTIONAL FACILITY',2.9);return im
 def card_():
- P=np.array([(42,468.4),(58,463),(80,447),(100,419),(110,389),(112.5,358)],float);o=[]
+ P=np.array([(41,464.6),(58,461.6),(80,447),(100,419),(110,389),(112.5,358)],float);o=[]
  for i in range(5):
   a,b,c,d=P[max(i-1,0)],P[i],P[i+1],P[min(i+2,5)]
   for t in np.linspace(0,1,9)[:-1]:o.append(.5*((2*b)+(-a+c)*t+(2*a-5*b+4*c-d)*t*t+(-a+3*b-3*c+d)*t**3))
