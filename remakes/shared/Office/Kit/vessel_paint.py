@@ -58,7 +58,7 @@ def glassy(p,w,pr=None,level=None,liquid=(74,43,25),film=None,lime=(),rim=None,f
   li=np.array(liquid,'f');e=.0 if not w else .35*patches(p,71,7);k=step(z,level+.35+e*.4,level-.35+e*.4)*(~out);thin=step(z,PROF[-1,1]+5,PROF[-1,1])*.25;v=li*(1+.05*n(p.S('SurfaceImperfections008',k=2,i=72)))[...,None]
   up=ga(z-level-1.1,.8)*(~out);col=mix(v,.8*ga(z-level,1.6),li*1.6+8);c=c*(1-k[...,None])+col*k[...,None];a=a*(1-k)+(.95-thin*.2)*k;a=np.maximum(a,.55*up);c=mix(c,.6*up*(1-k),li*1.3+10);r=r*(1-k)+.10*k
   if w and film: # brown film left on the wall where it was swirled, broken edge, runs down
-   f0,zt,wd=film;t=np.abs((a_-f0+180)%360-180)/wd;edge=level+(zt-level)*np.sqrt(np.clip(1-t*t,0,1))+2.6*patches(p,81,9);fm=step(z,edge+1.2,edge-.6)*(z>level-.5)*(~out)*(t<1.02);rr=sat(.30+.16*patches(p,83,5)+.22*np.exp(-np.maximum(edge-z,0)/7.)+.18*np.exp(-np.maximum(z-level,0)/9.));e2=np.exp(-((z-edge+.6)/1.1)**2)*(~out)*(t<1)*(z>level);a=np.maximum(a,fm*rr);c=mix(c,fm,li*(2.1,2.15,1.9));a=a+.35*e2;c=mix(c,.7*e2,li*1.65);r=r+.15*fm
+   f0,zt,wd=film;t=np.abs((a_-f0+180)%360-180)/wd;edge=level+(zt-level)*np.sqrt(np.clip(1-t*t,0,1))+2.6*patches(p,81,9);fm=step(z,edge+1.2,edge-.6)*(z>level-.5)*(~out)*(t<1.02);rr=sat(.40+.13*patches(p,83,5)+.22*np.exp(-np.maximum(edge-z,0)/7.)+.18*np.exp(-np.maximum(z-level,0)/9.));e2=np.exp(-((z-edge+.6)/1.1)**2)*(~out)*(t<1)*(z>level);a=np.maximum(a,fm*rr);c=mix(c,fm,li*(1.42,1.36,1.25));a=a+.35*e2;c=mix(c,.8*e2,li*1.02);r=r+.15*fm
  if level is not None: # the wall in front of the liquid shows the liquid, not a pale veil
   k=step(z,level+1.5,level-.5)*out;c=mix(c,.72*k,np.array(liquid,'f')*1.5+10);a=a*(1-.45*k)
  if pr is not None:
