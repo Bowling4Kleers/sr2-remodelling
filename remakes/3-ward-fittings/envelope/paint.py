@@ -21,7 +21,7 @@ def kraft(p,w):
  a=n(p.S('Paper004','Color',9,1).mean(2) if p.S('Paper004','Color',9,1).ndim==3 else p.S('Paper004','Color',9,1));b=n(p.S('Paper004','Roughness',9,1));G1,G2,G3=patches(p,3,70),patches(p,5,22),patches(p,7,6)
  g=np.random.default_rng(p.seed+3).standard_normal(p.shape,dtype='f');fib=n(cv.GaussianBlur(g,(0,0),sigmaX=max(.4,1.9*p.s),sigmaY=max(.35,.13*p.s)));fi2=n(cv.GaussianBlur(np.random.default_rng(p.seed+4).standard_normal(p.shape,dtype='f'),(0,0),sigmaX=max(.4,.5*p.s),sigmaY=max(.35,.16*p.s)))
  rib=np.sin(p.x*2*np.pi/2.1+.5*G3) # fine ribs of machine kraft
- c=np.broadcast_to(np.array([192,143,86],'f'),(*p.shape,3))*(1+.028*a+.012*fib+.016*fi2+.004*rib+.014*G1)[...,None];sp=step(fi2+.5*fib,2.1,2.7);c=mix(c,.38*sp,(150,108,66));c=mix(c,.25*step(-fi2-.5*fib,2.2,2.8),(226,192,144))
+ c=np.broadcast_to(np.array([208,161,102],'f'),(*p.shape,3))*(1+.028*a+.012*fib+.016*fi2+.004*rib+.014*G1)[...,None];sp=step(fi2+.5*fib,2.1,2.7);c=mix(c,.38*sp,(150,108,66));c=mix(c,.25*step(-fi2-.5*fib,2.2,2.8),(226,192,144))
  r=.76+.05*b+.045*G2+.04*G1;s=p.slope('Paper001',4,10.,1);W1,W2=patches(p,21,34),patches(p,23,13);hm=.013*fib+.17*W1+.055*W2;m=np.zeros(p.shape,'f')
  if bk:
   # seam: the left half lies over the right one and is glued 19 mm wide
