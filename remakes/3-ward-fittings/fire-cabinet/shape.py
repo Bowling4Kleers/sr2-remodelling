@@ -1,8 +1,8 @@
 """Wall case of the ward's extinguisher (SR2 objects 1476 and 1477). Millimetres, z 0 at the lower edge, x 0 in the middle, wall at y 134, front toward -y.
-Size, wide lower rail, narrow upper rail, pane place and the high floor are the game's. Folded box with its own front frame, hinged glazed door, rubber round the pane, square pull and roller catch follow the photographed
-JL Industries Ambassador 1013F10; the red sticker follows the photographed Strike First case."""
+Size, wide lower rail, narrow upper rail, pane place and the high floor are the game's. Folded box with its own front frame, hinged glazed door, flat bar pull, glass clips and roller catch follow
+the JL Industries Ambassador 1013F10 and its replacement parts sheet; the red sticker follows the photographed Strike First case."""
 exec(compile((K/'steel_file.py').read_text(encoding='utf8'),'steel_file.py','exec'))
-M0='Body';PIECE=3000;EN='enamel';IN='inner';RB='rubber';CH='chrome'
+M0='Body';PIECE=3000;EN='enamel';IN='inner';CH='chrome'
 nn=lambda *v:v[min(lod,len(v)-1)]
 HW,HT,DP=216.,739.,267.;YB=134.;ZF=87. # half width, height, depth, wall, inner floor
 FR=Fr((0,YB,0),(1,0,0),(0,0,1)) # c runs from the wall to the front
@@ -20,58 +20,58 @@ def case():
    if lod<3:loops('return',EN,[(I,DP),(I,DP-17.)],FR,least=(2,5),dens=.7)
  with part('inside',orient=False):
   J=rect(-HW+1.2,HW-1.2,ZF,HT-1.2,.01,1) if lod<2 else rect(-HW+3,HW-3,ZF,HT-3)
-  loops('walls',IN,[(J,DP-1.2),(J,1.2)],FR,least=(2,5),dens=.42);flat('back',IN,FR,cr(J),1.2,dens=.42)
+  loops('walls',IN,[(J,DP-17.),(J,1.2)],FR,least=(2,5),dens=.42);flat('back',IN,FR,cr(J),1.2,dens=.42);x_,t_=abs(J[0,0]),J[:,1].max()
+  if lod<3:flat('rim',IN,FR,[(-x_,ZF),(-x_,t_),(x_,t_),(x_,ZF),(OX,ZF),(OX,OZ1),(-OX,OZ1),(-OX,ZF)],DP-17.,dens=.42) # tub flange behind the frame
  if 1:
-  with part('sill',3,face=(0,-1,0)):flat('s',IN,FR,box(2*HW-2.4,ZF-20,0,ZF/2+10)[:-1],DP-19,dens=.55) # folded front of the raised floor, behind the door rail
+  with part('sill',3,face=(0,-1,0)):flat('s',IN,FR,box(2*HW-2.4,ZF-20,0,ZF/2+10)[:-1],DP-17,dens=.55) # folded front of the raised floor, behind the door rail
 def door():
  D=rect(-OX+2,OX-2,OZ0+2,OZ1-2,1.);N=rect(-164,164,90,719,.8);cx,cz=0.,(OZ0+OZ1)/2;ins=lambda q,d:(q-[cx,cz])*[(190-d)/190,(352.5-d)/352.5]+[cx,cz];b=1.6
+ W=rect(-175.5,175.5,80.5,725,.5) # inner walls of the folded channel round the door
  with part('door',orient=False):
-  if lod>2:flat('face',EN,FR,D[:-1],DP+.3,holes=[cr(N)]);loops('hole',EN,[(N,DP+.3),(N,DP-5.)],FR,least=(2,5))
   a=np.linspace(0,pi/2,4) if lod<1 else [0,pi/2];R=[(D,DP-15.8)]+[(ins(D,b-b*cos(t)),DP+.3-b+b*sin(t)) for t in a] if lod<2 else [(D,DP-15.8),(D,DP+.3)]
-  if lod<3:c=loops('edge',EN,R,FR,least=(len(R),5));f=R[-1][0];flat('face',EN,FR,f[c[:-1]],DP+.3,holes=[cr(N)]);loops('hole',EN,[(N,DP+.3),(N,DP-9. if lod<2 else DP-5.)],FR,least=(2,5))
-  if lod<2:flat('rear',IN,FR,cr(D)[::-1],DP-15.8,holes=[cr(N)],dens=.25);loops('hole_in',IN,[(N,DP-9.),(N,DP-15.8)],FR,least=(2,5),dens=.6)
- # rubber channel round the pane, butted in the middle below
- G=lambda d:rect(-164+d,164-d,90+d,719-d,.8+.0*d)
- with part('gasket',3,orient=False):
-  R=[(G(0),DP-5.2),(G(1.),DP-4.4),(G(3.8),DP-4.4),(G(5.),DP-5.4),(G(5.),DP-6.2)] if lod<1 else [(G(0),DP-4.6),(G(5.),DP-4.6),(G(5.),DP-6.2)] if lod<2 else [(G(0),DP-5.),(G(5.),DP-5.)] if lod<3 else [(G(0),DP-5.),(G(5.),DP-5.)]
-  loops('g',RB,R,FR,tol=.2,least=(len(R),5));
-  if lod<1:loops('g2',RB,[(G(5.),DP-9.2),(G(5.),DP-10.4),(G(0),DP-11.)],FR,tol=.2,least=(3,5))
+  if lod<3:c=loops('edge',EN,R,FR,least=(len(R),5));f=R[-1][0];f=f[c[:-1]]
+  else:f=D[:-1]
+  flat('face',EN,FR,f,DP+.3,holes=[cr(N)]);loops('hole',EN,[(N,DP+.3),(N,DP-.9)],FR,least=(2,5))
+  if lod<2:loops('pan',IN,[(N,DP-.9),(W,DP-.9),(W,DP-15.8),(D,DP-15.8)],FR,least=(4,5),dens=.35)
 def pane():
- q=rect(-161,161,93,716,.5)[:-1] if lod<3 else rect(-164,164,90,719)[:-1];PZ=DP-6.2
+ q=(box(349,642,0,403) if lod<3 else box(328,629,0,404.5))[:-1];PZ=DP-1.
  with part('pane'):flat('front','pane',FR,q,PZ,mat='Clear')
  if lod<3:
-  with part('pane_rear',2,face=(0,1,0)):poly('rear','pane_in',FR(q[::-1][:,0],q[::-1][:,1],DP-9.2),q[::-1]*[-1,1],mat='Clear',dens=.35)
- if 1:
-  g=FR.at(6,152,PZ+nn(.12,.2,.4,.9),-1.4)
-  with part('sign',3,face=(0,-1,0)):flat('s_top','sign',g,rr(200,66,3,nn(3,1))[:-1],0,dens=1.25)
+  with part('pane_rear',2,face=(0,1,0)):poly('rear','pane_in',FR(q[::-1][:,0],q[::-1][:,1],PZ-2.3),q[::-1]*[-1,1],mat='Clear',dens=.35)
+ g=FR.at(6,152,PZ+nn(.12,.2,.4,.7),-1.4)
+ with part('sign',3,face=(0,-1,0)):flat('s_top','sign',g,rr(152.4,50.8,2,nn(3,1))[:-1],0,dens=1.6)
+ZM=(OZ0+OZ1)/2 # the maker sets pull and catch at half height of the door
 def fittings():
- if 1:
-  # piano hinge: one long barrel in the gap at the left
-  with part('hinge',3):turn('h',EN,[(0,-352),(2.6,-352),(2.6,352),(0,352)],Fr((-OX+.4,YB-DP-1.2,(OZ0+OZ1)/2),(1,0,0),(0,1,0)),12,tol=.8,least=(6,5,4,4)[lod],dens=1.2)
- # square bent pull on two feet
- g=FR.at(177,370,DP+.3);e=51.;H=27.
- q=7.;tt=np.linspace(0,pi/2,nn(5,3,2,2));PP=[g(0,-e,-.2)]+[g(0,-e+q-q*cos(t),H-4-q+q*sin(t)) for t in tt]+[g(0,e-q+q*sin(t),H-4-q+q*cos(t)) for t in tt]+[g(0,e,-.2)] # one bar, bent at both ends
- if lod>2:PP=[g(0,-e,-.2),g(0,-e,H-4),g(0,e,H-4),g(0,e,-.2)]
- sq=ring(9,8,1.2 if lod<1 else .01,2 if lod<1 else 1);sq=np.delete(sq,-2,0)
- with part('pull',3):along('p',CH,sq,PP,[(1,0,0)]*len(PP),caps=False,tol=.001,least=(len(PP),len(sq)))
- for s in(-1,1) if lod<3 else ():
-  with part(f'pull_foot{s}',2,face=(0,-1,0) if lod>1 else None):
-   if lod<2:plate('f',CH,rr(14,17,2,nn(2,1)),1.6,g.at(0,s*e,0),.5)
-   else:L_=box(14,17)[:-1];poly('f_top',CH,g.at(0,s*e,0)(L_[:,0],L_[:,1],1.6),L_)
-  screw(f'pull_screw{s}',Fr((177,YB-DP+15.6,370+s*e),(1,0,0),(0,0,-1)),3.5,2.4)
- if lod<3:
-  with part('catch',2,face=(0,1,0) if lod>1 else None):
-   k_=Fr((177,YB-DP+17.2,385),(1,0,0),(0,0,-1))
-   if lod<2:plate('c','zinc',rr(22,34,2,1),1.4,k_,.3)
-   else:L_=box(22,34)[:-1];poly('c_top','zinc',k_(L_[:,0],L_[:,1],1.4),L_)
-  with part('catch_arm',2):along('a','zinc',box(12,1.),[(186,YB-DP+18.2,385),(180,YB-DP+20,385),(170,YB-DP+22.8,385)],(0,0,1),tol=.2,least=(3,5))
-  with part('roller',2):turn('r','roller',[(0,-7),(4.2,-7),(4.2,7),(0,7)],Fr((170,YB-DP+20.8,385),(1,0,0),(0,1,0)),12,tol=.8)
-  for i,(x,z) in enumerate(((-150,150),(150,150),(-150,676),(150,676))):
-   g=Fr((x,YB-1.2,z),(1,0,0),(0,0,1)).at(turn=(17,64,-31,8)[i])
-   with part(f'washer{i}',2):turn('w','zinc',[(9.5,-.1),(9.2,1.6),(0,1.6)],g,16,tol=1.4)
-   screw(f'wall_screw{i}',g.at(0,0,1.5),4.75,3.2)
-  with part('mat',2):plate('m',RB,rr(300,180,10,nn(3,1)),4,Fr((6,YB-124,ZF+.2),(1,0,0),(0,1,0)).at(turn=1.5),.8)
- if lod>2:q=box(300,180)[:-1];g=Fr((6,YB-124,ZF+.2),(1,0,0),(0,1,0)).at(turn=1.5);h=part('mat',3,face=(0,0,1))
- if lod>2:
-  with h:poly('m_top',RB,g(q[:,0],q[:,1],1.2),q)
+ # piano hinge: one long barrel in the gap at the left, half inch knuckles
+ with part('hinge',3):turn('h',EN,[(0,-352),(2.2,-352),(2.2,352),(0,352)],Fr((-OX+.4,YB-DP-1.,ZM),(1,0,0),(0,1,0)),12,tol=.8,least=(6,5,4,4)[lod],dens=1.2)
+ # flat bar pull on two square feet, 4 in between the screws, 7/8 in deep
+ O=54.8;I=46.8;U=[(-O,0),(-I,0),(-I,14.2),(I,14.2),(I,0),(O,0),(O,22.2),(-O,22.2)]
+ U=np.array(U+U[:1],float)
+ with part('pull',3):plate('p',CH,U,9.,Fr((172.5,YB-DP-.3,ZM),(0,0,1),(0,-1,0)),.7 if lod<1 else 0,tol=.001)
+ if lod>2:return
+ B=YB-DP+15.8 # rear of the door channel
+ for s in(-1,1):screw(f'pull_screw{s}',Fr((182.5,B,ZM+s*50.8),(1,0,0),(0,0,-1)),3.9,2.3)
+ # zinc angles screwed to the rear of the channel; their long leg reaches forward and presses on the pane
+ for i,(sx,z) in enumerate(((1,ZM-215),(1,ZM+215),(-1,ZM-215),(-1,ZM+215))):
+  X=sx*173.9
+  with part(f'clip{i}',2):along('c','zinc',box(26.,1.),[(sx*186.,B+.5,z),(X,B+.5,z),(X,YB-DP+3.35,z)],(0,0,1),tol=.001,least=(3,5))
+  screw(f'clip_screw{i}',Fr((sx*180.5,B+1.,z),(1,0,0),(0,0,-1)),4.,2.4)
+ # roller catch, as photographed: one folded sheet with slotted ears, two cheeks with round ends and a long slot, a short roof; the nylon roller rides on a pin in the slots
+ k_=Fr((183,B,ZM),(1,0,0),(0,0,-1))
+ with part('catch',2):
+  for s in(-1,1):
+   E_=np.array([(-9.5,7.6),(6.5,7.6),(6.2,16.4),(4.4,18.2),(-5.5,18.2),(-9.5,13.)] if lod<1 else [(-9.5,7.6),(6.5,7.6),(5.,18.2),(-6,18.2)])*[1,s];E_=E_[::s];E_=np.vstack([E_,E_[:1]])
+   if lod<2:plate(f'ear{s}','zinc',E_,1.2,k_,.2 if lod<1 else 0,holes=[(rr(10.,3.8,1.8,3)+[-2.6,s*12.9])[::-1]] if lod<1 else [])
+   else:L_=E_[:-1];poly(f'ear_top{s}','zinc',k_(L_[:,0],L_[:,1],1.2),L_)
+   t=np.linspace(-pi/2,pi/2,nn(7,3,3));A_=np.array([(-9.5,.2),(6.2,.2)]+[(9.6+4.2*cos(q),7.3+4.2*sin(q)) for q in t]+[(-9.5,11.5)]);A_=np.vstack([A_,A_[:1]])
+   q=Fr(k_(0,s*7.95+.55,0),k_.x,k_.z)
+   if lod<2:plate(f'cheek{s}','zinc',A_,1.1,q,0,holes=[(rr(12.6,4.2,2.,3)+[5.4,7.3])[::-1]] if lod<1 else [])
+   else:poly(f'cheek{s}','zinc',Fr(k_(0,s*8.5,0),k_.x*-s,k_.z)(-A_[:-1,0]*s,A_[:-1,1],0)[::-s],A_[:-1][::-s])
+   if lod<1:q=Fr(k_(9.6,s*8.5,7.3),k_.x*-s,k_.z);c_=circle(1.9,n=8);sheet(f'pin{s}','zinc',np.array([q(c_[:,0]*w,c_[:,1]*w,z) for w,z in((1,-.3),(.8,.6))]),tol=.001,least=(2,9));poly(f'pin_top{s}','zinc',q(c_[:-1,0]*.8,c_[:-1,1]*.8,.6),c_[:-1])
+  R_=np.array([(-9.5,-8.5),(1.,-8.5),(1.,8.5),(-9.5,8.5),(-9.5,-8.5)]);plate('roof','zinc',R_,1.1,Fr(k_(0,0,11.5),k_.x,k_.y),nn(.4,0,0))
+ with part('roller',2):
+  turn('r','roller',[(0,-6.5),(5.4,-6.5),(6.,-5.8),(5.5,0),(6.,5.8),(5.4,6.5),(0,6.5)] if lod<1 else [(0,-6.5),(6.,-6.5),(6.,6.5),(0,6.5)],Fr(k_(9.6,0,7.3),k_.z,k_.x),12,tol=.6)
+  if lod<1:along('stem','roller',box(9.,6.),[k_(-7,0,7.3),k_(5.,0,7.3)],(0,0,1),tol=.001,least=(2,5)) # nylon tongue behind the roller
+ for s in(-1,1):screw(f'catch_screw{s}',k_.at(-1.4,s*12.9,1.2),4.,2.4)
+ for i,(x,z) in enumerate(((-150,150),(150,150),(-150,676),(150,676))):screw(f'wall_screw{i}',Fr((x,YB-1.2,z),(1,0,0),(0,0,1)).at(turn=(17,64,-31,8)[i]),4.6,2.7)
 def model():case();door();pane();fittings()
