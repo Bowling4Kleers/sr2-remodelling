@@ -31,18 +31,19 @@
   ]
  },
  "counterpart": {
-  "variant": "8 in schedule 40 steel pipe bollard, concrete filled with a hand rounded concrete dome, safety yellow enamel, set in a concrete footing, 1990s",
-  "why": "The width of 245 lies nearest to an 8 in pipe with 219 plus thick paint; the chamfered top of the mesh is the low concrete dome of such posts and there is no foot plate.",
+  "variant": "8 in schedule 40 steel pipe bollard, filled with concrete that is troweled into a low crown, painted yellow, set in a concrete footing",
+  "why": "The width of 245 lies nearest to an 8 in pipe (219 outside); drawings of 1997 and 1999 show the same post: a bare pipe without plate or collar, filled with concrete.",
   "sources": [
-   "Naval Facilities bollard detail (8 and 10 in pipe, 4 ft footing), found by web search",
-   "Fairfax County bollard detail, at least 36 in below ground",
-   "https://www.startsafety.uk/how-to-paint-bollards",
-   "https://www.reliance-foundry.com (rust at the base of steel bollards)"
+   "Concrete filled steel pipe bollard, detail H, SD4.2: https://facilities.uky.edu/sites/default/files/standards/129300d01.docx",
+   "Bollard, SD-MISC-BOLLARD: https://umaec.umich.edu/for.archs/details/Civil/Miscellaneous-Details/SD-MISC-BOLLARD.pdf",
+   "Steel bollard, SCD-135, June 1997: https://legacy.winnipeg.ca/finance/findata/matmgt/documents/2016/331-2016/331-2016_Drawing_SCD-135.pdf",
+   "Bollard detail, ST-G30GEN-1: https://engstandards.dev.cc.lanl.gov/drawings_details/civil_pdf/ST-G30GEN-1-R5.pdf",
+   "https://www.flickr.com/photos/67534370@N06/15310297168 (freshly filled posts)"
   ],
   "period": {
-   "introduced": "by 2006",
-   "source": "http://web.archive.org/web/20060103053912/http://www.idealshield.com/BumperPostSleeves.asp (archived 3 January 2006, sleeves for existing painted steel guard posts of 3 to 10 in)",
-   "note": "The archived page only proves that painted steel pipe guard posts were common before 2006; no dated first use of the concrete filled pipe was found."
+   "introduced": "by 1997",
+   "source": "https://legacy.winnipeg.ca/finance/findata/matmgt/documents/2016/331-2016/331-2016_Drawing_SCD-135.pdf (drawing SCD-135, June 1997)",
+   "note": "The drawing shows a steel pipe filled with concrete, dated June 1997; the Los Alamos detail of the same post was first drawn in 1999."
   }
  },
  "dimensions": [
@@ -56,22 +57,17 @@
    "from": "original mesh 1629"
   },
   {
-   "what": "pipe",
+   "what": "pipe outside",
    "mm": [
-    219,
-    1240
+    238,
+    1276
    ],
-   "from": "8 in pipe; sits inside the original outline"
+   "from": "original mesh, between its corners and its flat sides; the real 8 in pipe has 219 (drawing SD4.2: 8.625 in O.D.)"
   },
   {
-   "what": "paint and dents allowance",
-   "mm": 3,
-   "from": "estimate from photos with several coats"
-  },
-  {
-   "what": "dome rise",
-   "mm": 61,
-   "from": "original chamfer height at the top"
+   "what": "crown above the steel edge",
+   "mm": 25.4,
+   "from": "drawing SD-MISC-BOLLARD: concrete cap 1 in above edge of steel"
   },
   {
    "what": "visible height",
@@ -91,111 +87,85 @@
  ],
  "views": {
   "front": [
+   "bp-pipes-filled",
    "bol-dome"
   ],
   "back": [
+   "bp-pipes-filled",
    "bol-dome"
   ],
   "side": [
+   "bp-pipes-filled",
    "bol-dome"
   ],
   "top": [
-   "bol-dome"
+   "bp-top-painted",
+   "bp-top-core"
   ],
   "underside": [
+   "bp-pipes-filled",
    "bol-dome"
   ]
  },
  "parts": [
   {
    "id": "pipe",
-   "shape": "Round steel pipe, enlarged to 232 so the outline stays near the original eight sided shape, with one upright weld line and three shallow dents.",
+   "shape": "Straight round steel pipe of 238 with a rounded cut edge at the top.",
    "size_mm": [
-    232,
-    232,
-    1240
+    238,
+    238,
+    1276
    ],
    "joins": "stands in the ground and holds the concrete filling",
    "photos": [
+    "bp-pipes-filled",
     "bol-dome"
    ],
    "material": "Safety yellow steel",
    "details": [
-    "dent 7 deep at bumper height 560",
-    "two smaller dents",
-    "scrape band at 500 to 720"
+    "no plate, no collar",
+    "cut edge seen as a thin ring round the concrete",
+    "scrape band at 500 to 720 is paint"
    ]
   },
   {
-   "id": "dome",
-   "shape": "Hand formed concrete dome, a little off center, with trowel marks and a shallow groove at the steel rim.",
+   "id": "crown",
+   "shape": "Top of the concrete filling, troweled into a low crown, flat in the middle and falling faster toward the edge.",
    "size_mm": [
-    226,
-    226,
-    61
+    231,
+    231,
+    26
    ],
-   "joins": "flush with the pipe rim; paint runs over both",
+   "joins": "flush with the inner side of the pipe edge; paint runs over both",
    "photos": [
-    "bol-dome"
+    "bp-pipes-filled",
+    "bp-top-painted",
+    "bp-top-core"
    ],
    "material": "Yellow painted cement",
    "details": [
-    "crack 90 long",
-    "rim rust breaking through the paint",
-    "bird dirt"
+    "starts at the steel ring",
+    "air holes and brush lines",
+    "paint off in flakes down to grey concrete"
    ]
   },
   {
-   "id": "rim",
-   "shape": "Bare cut edge of the pipe, uneven by 2, seen as a thin line between dome and side.",
+   "id": "edge",
+   "shape": "Cut upper edge of the pipe, rounded by about 2, seen as a thin ring round the concrete.",
    "size_mm": [
-    232,
-    232,
-    8
+    238,
+    238,
+    10
    ],
-   "joins": "top end of the pipe",
+   "joins": "one piece with the pipe, closes round the crown",
    "photos": [
-    "bol-dome"
+    "bp-pipes-filled",
+    "bp-top-core"
    ],
    "material": "Safety yellow steel",
    "details": [
-    "rust line all round, paint gone on a third"
-   ]
-  },
-  {
-   "id": "foot-scale",
-   "shape": "Raised crust of blistered paint and rust over the lowest 170, up to 3 thick, with an uneven upper edge.",
-   "size_mm": [
-    236,
-    236,
-    170
-   ],
-   "joins": "grows out of the pipe surface just above the collar",
-   "photos": [
-    "bol-dome"
-   ],
-   "material": "Safety yellow steel",
-   "details": [
-    "loose flakes at three places",
-    "grey dirt over it as in the original"
-   ]
-  },
-  {
-   "id": "groove",
-   "shape": "Open joint between the pipe rim and the dome, 3 wide and 1 deep, full of black dirt",
-   "size_mm": [
-    232,
-    232,
-    4
-   ],
-   "joins": "between rim and dome",
-   "photos": [
-    "bol-dome"
-   ],
-   "material": "Yellow painted cement",
-   "details": [
-    "black dirt",
-    "paint bridges the joint in places"
+    "paint gone on part of the ring",
+    "black dirt in the joint"
    ]
   }
  ],
@@ -232,8 +202,8 @@
     },
     {
      "what": "old coats",
-     "where": "dents",
-     "how": "light edge, white coat, steel"
+     "where": "chips and rim",
+     "how": "light edge of old paint, then grey primer and steel"
     },
     {
      "what": "car scrapes",
@@ -266,19 +236,19 @@
    ],
    "wear": [
     {
+     "what": "flaking",
+     "where": "middle of the crown",
+     "how": "paint off down to grey concrete"
+    },
+    {
      "what": "dirt",
-     "where": "top center and groove",
-     "how": "grey-green film"
+     "where": "joint at the steel ring",
+     "how": "black line"
     },
     {
-     "what": "cracks",
-     "where": "center to rim",
-     "how": "dark line"
-    },
-    {
-     "what": "thin paint",
-     "where": "trowel ridges",
-     "how": "grey cement"
+     "what": "pits",
+     "where": "all over",
+     "how": "small dark air holes"
     }
    ],
    "uv": "planar from above at 1 px per mm"
@@ -289,11 +259,11 @@
    "Safety yellow steel",
    "Yellow painted cement"
   ],
-  "labels and print": [
-   "pipe"
-  ],
+  "labels and print": {
+   "absent": "the old post has none"
+  },
   "seams and panel gaps": [
-   "rim"
+   "crown"
   ],
   "vents and grilles": {
    "absent": "closed filled pipe"
@@ -301,21 +271,20 @@
   "hinges and latches": {
    "absent": "fixed post"
   },
-  "feet and casters": [
-   "foot-scale"
-  ],
+  "feet and casters": {
+   "absent": "the pipe goes straight into the ground"
+  },
   "cables and strain relief": {
    "absent": "no wiring"
   },
-  "welds": [
-   "pipe"
-  ],
+  "welds": {
+   "absent": "no weld can be seen on the photographed pipes"
+  },
   "screens and lights": {
    "absent": "nothing lights up"
   },
   "back": [
-   "pipe",
-   "foot-scale"
+   "pipe"
   ],
   "underside": [
    "pipe"
@@ -323,38 +292,37 @@
  },
  "lods": [
   {
-   "triangles": 1436,
-   "keeps": "round pipe, dents, dome with groove"
+   "triangles": 1404,
+   "keeps": "64 sides, rounded pipe edge, full crown"
   },
   {
-   "triangles": 476,
-   "keeps": "twenty-four steps, dome"
+   "triangles": 508,
+   "keeps": "32 sides, pipe edge, crown"
   },
   {
-   "triangles": 92,
-   "keeps": "twelve sides, dome of two rings"
+   "triangles": 156,
+   "keeps": "16 sides, crown of two rings"
   },
   {
    "triangles": 60,
-   "keeps": "eight sides, about the original"
+   "keeps": "eight sides, low crown"
   }
  ],
  "steps": [
-  "Set the original 1629 as guide and draw the pipe with 232 so it touches the flat sides of the eight corners.",
-  "Push in the dents with soft edges and add the upright weld line toward the wall side.",
-  "Shape the dome by hand, slightly off center, and cut the uneven rim.",
-  "Model the cement patch and join it to the paving height of both places.",
-  "Raise the blistered crust at the foot and break off three flakes.",
-  "Unroll, bake and paint in the order steel, rust, primer, white coat, yellow coat, dirt.",
-  "Turn each of the seven copies differently and switch between two wear masks.",
-  "Build the four levels and look at the outline of the dome at 20 m."
+  "Draw the pipe from the ground to 1276.",
+  "Round the cut edge at its top.",
+  "Set the crown inside the steel ring, 1 in high.",
+  "Lay the crown over the outline traced on the photo.",
+  "Paint the pipe from the photo of the worn yellow post.",
+  "Paint the crown from the photo of a painted top.",
+  "Build the four levels and look at the top from 20 m."
  ],
  "proof": [
   "Row of three beside the original row",
   "One post from the front at eye height",
-  "Dome from above",
-  "Foot with crust and collar at 400 mm",
-  "Dent with paint layers in side light"
+  "Crown from above beside the photo",
+  "Foot at 400 mm",
+  "Pipe and crown beside their photos"
  ],
  "reuse": [],
  "decisions": [
@@ -372,6 +340,11 @@
    "question": "Add an owner stencil?",
    "chosen": "No lettering, as in the original",
    "why": "The old post has none."
+  },
+  {
+   "question": "How high is the top?",
+   "chosen": "1 in above the steel edge",
+   "why": "The old chamfer of 61 is a rough stand-in; drawing and photo show a low crown. The whole height of 1301 stays."
   }
  ],
  "placements": [
@@ -471,18 +444,18 @@
    "original": "An eight sided prism of 38 triangles.",
    "real": "A round steel pipe, filled with concrete.",
    "photos": [
-    "bol-dome"
+    "bp-pipes-filled"
    ],
-   "build": "Forty-eight steps round, soft bumper dents, uneven coats of paint."
+   "build": "Sixty-four steps round, uneven coats of paint."
   },
   {
    "feature": "top end",
    "original": "A flat top with one chamfer.",
-   "real": "A hand smoothed dome with an open groove at the pipe rim.",
+   "real": "The concrete filling, troweled into a low crown inside the cut edge of the pipe.",
    "photos": [
-    "bol-dome"
+    "bp-pipes-filled"
    ],
-   "build": "A poured dome that ends at the old height, with rim and groove."
+   "build": "A low crown inside the steel ring; the whole height stays."
   },
   {
    "feature": "surface",
@@ -493,5 +466,6 @@
    ],
    "build": "The same yellow and dark foot, painted with streaks, chips and worn tongues of paint."
   }
- ]
+ ],
+ "simple": true
 }
