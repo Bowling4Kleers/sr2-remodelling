@@ -2,7 +2,7 @@
 from pathlib import Path
 import bpy,math,sys
 from mathutils import Vector
-D=Path('.').resolve()
+D=Path('.').resolve();sys.path.insert(0,str(D/'../../../Office/Kit'));from onesided import onesided
 out=D/'proof';out.mkdir(exist_ok=True)
 # direction, point of interest, field width in metres, image size
 import json;CFG=json.loads((D/'model.json').read_text(encoding='utf8'));views={k:tuple(v) for k,v in CFG['views'].items()}
@@ -19,7 +19,7 @@ def load(mode,l):
  sc.render.image_settings.file_format='PNG'
  sc.render.resolution_percentage=100
  ldir={'old':D.parent/'SurfaceStudy','clean':D/'Clean','wear':D}[mode]
- bpy.ops.import_scene.gltf(filepath=str(ldir/'game'/f'{CFG["name"]}_LOD{l}.glb'))
+ bpy.ops.import_scene.gltf(filepath=str(ldir/'game'/f'{CFG["name"]}_LOD{l}.glb'));onesided()
  if mode=='wear' and not l and 'save' in args:
   bpy.context.preferences.filepaths.save_version=0
   bpy.ops.file.pack_all();bpy.ops.wm.save_as_mainfile(filepath=str(D/f'{CFG["name"]}.blend'),compress=True)

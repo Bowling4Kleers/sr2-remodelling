@@ -132,7 +132,7 @@ def far_marks(p,t,near,marks,c,r,m,h,s,ao):
   if not k.any():continue
   b=np.array(FAST.get(q['kind']) or c[k].mean(0)*.9,'f');v=c.copy()
   if not mine:v[k]=b*(1.08-.5*step(R,.70,1.))[k][:,None]
-  if q['cross']:u=np.abs(d@x)/q['r'];w=np.abs(d@np.cross(z,x))/q['r'];g=k&(np.maximum(u,.5*u+.866*w)<.44) if q['cross']=='hex' else k&(u<.13) if q['cross']=='slot' else k&(np.minimum(u,w)<.13)&(np.maximum(u,w)<.52);v[g]=(24,23,21);h[g]=.22
+  if q['cross']:u=np.abs(d@x)/q['r'];w=np.abs(d@np.cross(z,x))/q['r'];g=k&(np.maximum(u,.5*u+.866*w)<.44) if q['cross']=='hex' else k&(np.hypot(u,w)<.37+.07*np.cos(6*np.arctan2(w,u))) if q['cross']=='torx' else k&(u<.13) if q['cross']=='slot' else k&(np.minimum(u,w)<.13)&(np.maximum(u,w)<.52);v[g]=(24,23,21);h[g]=.22
   c[k]=v[k]
   if mine:continue
   r[k]=.42;m[k]=.6 if q['kind'] in FAST and q['kind'] not in('black','dark') else 0;ao[k]=1
@@ -152,13 +152,13 @@ def sheet(name,wears,own):
   clear=np.ones((N,N),'f') if name in CFG.get('clear',()) else None;glow=np.zeros((N,N,3),'f') if name in CFG.get('glow',{}) else None;c=np.full((N,N,3),70,'f');r=np.full((N,N),.6,'f');m=np.zeros((N,N),'f');h=np.full((N,N),.5,'f');s=np.zeros((N,N,2),'f');ao=np.ones((N,N),'f')
   for key,t in I.items():
    if t['mat']!=name:continue
-   p=Piece(key,t,maps);q=own[t['kind']](p,wear);deep=.45+.55*sat(p.ao*1.25);c[p.box]=q[0]*deep[...,None];r[p.box],m[p.box],h[p.box],s[p.box]=q[1],q[2],q[3],q[4];ao[p.box]=sat(p.ao)
+   p=Piece(key,t,maps);q=own[t['kind']](p,wear);deep=.45+.55*sat(p.ao*1.25) if clear is None else np.ones_like(p.ao);c[p.box]=q[0]*deep[...,None];r[p.box],m[p.box],h[p.box],s[p.box]=q[1],q[2],q[3],q[4];ao[p.box]=sat(p.ao)
    far_marks(p,t,near[p.box],marks,c[p.box],r[p.box],m[p.box],h[p.box],s[p.box],ao[p.box])
    if clear is not None and len(q)>5 and q[5] is not None:clear[p.box]=sat(q[5])
    if glow is not None and len(q)>6:glow[p.box]=np.clip(q[6],0,255)
   knit(maps,near,[t for t in I.values() if t['mat']==name],c,r,m)
   c,r,m,h,s,ao,clear,glow=carry_on(maps['on'],[t for t in I.values() if t['mat']==name],c,r,m,h,s,ao,clear,glow)
-  write_set(D if wear else D/'Clean',name,np.clip(c,0,255),np.clip(r,.16,.97),sat(m),sat(h),ao,7.,slope=s);see_through(D if wear else D/'Clean',name,clear);lit(D if wear else D/'Clean',name,glow);print('painted',name,'worn' if wear else 'clean',flush=True)
+  write_set(D if wear else D/'Clean',name,np.clip(c,0,255),np.clip(r,.16 if clear is None else .04,.97),sat(m),sat(h),ao,7.,slope=s);see_through(D if wear else D/'Clean',name,clear);lit(D if wear else D/'Clean',name,glow);print('painted',name,'worn' if wear else 'clean',flush=True)
 def see_through(root,name,clear):
  "Clear plastic, glass and water: how solid each point is goes into the fourth channel of the color picture."
  if clear is None:return
@@ -170,5 +170,6 @@ def lit(root,name,glow):
  for f in sorted((root/'game/textures').glob(f'{name}_LOD*_BaseColor.png')):
   b=cv.imread(str(f));cv.imwrite(str(f).replace('_BaseColor','_Glow'),np.uint8(cv.resize(glow,(b.shape[1],b.shape[0]),interpolation=cv.INTER_AREA))[:,:,::-1])
 def run(own):
+ import gated;gated.stop(D)
  w=[k for k in('clean','worn') if k in sys.argv];w=[('clean','worn').index(k) for k in w] or [0,1]
  for a in [a for a in sys.argv[1:] if a in CFG['sheets']] or CFG['sheets']:sheet(a,w,own)

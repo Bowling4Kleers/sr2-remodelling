@@ -1,60 +1,15 @@
-"""python -X utf8 paint.py [Frame] [Vinyl]   paints both sheets piece by piece from scans, the baked shape and real positions (mm)."""
-import sys,json,zlib,numpy as np,cv2 as cv
-from functools import lru_cache
+"""python -X utf8 paint.py [Frame] [Vinyl] [worn]. Office chair: finishes of the earlier chair on the shared painter, then every part tuned by itself to its photo. Written by ref/officechair/paintgen.py: change it there."""
+import os,sys
 from pathlib import Path
-from PIL import Image,ImageDraw,ImageFont
-import scans as sc
-from pbr import write_set
-D=Path(__file__).resolve().parent;I=json.loads((D/'art/islands.json').read_text());sat=lambda a:np.clip(a,0,1);LAST=[None,0,1]
-def n(a):
- "Even swing round zero. Strips that were cut from one long wall share the scan's own middle and spread, so their tone runs on."
- return np.clip((a-LAST[1])/LAST[2],-3,3).astype('f') if a is LAST[0] else sc.norm(a)
-G=lambda x,y,cx,cy,a,b:np.exp(-((x-cx)/a)**2-((y-cy)/b)**2)
-step=lambda a,lo,hi:sat((a-lo)/(hi-lo))**2*(3-2*sat((a-lo)/(hi-lo)))
-@lru_cache(60)
-def small(id,kind,f):
- a=rust(id) if kind=='Rust' else sc.raw(id,kind);return cv.resize(a,None,fx=f,fy=f,interpolation=cv.INTER_AREA) if f<.99 else a
-@lru_cache(4)
-def rust(id):
- "How brown each point of a rusted scan is."
- r=sc.ROWS[id];a=cv.imread(str(Path(r['folder'])/r['maps']['Color'])).astype('f');return cv.GaussianBlur(sat((a[...,2]-a[...,0]-18)/70),(0,0),.8)
-class Piece:
- def __init__(s,key,t,maps):
-  s.key,s.t=key,t;g=6;w,h=(t['h'],t['w']) if t['turned'] else (t['w'],t['h']);s.s=t['s'];s.y0,s.x0=max(0,t['y']-g),max(0,t['x']-g);s.y1,s.x1=min(t['N'],int(t['y']+h*s.s)+g+1),min(t['N'],int(t['x']+w*s.s)+g+1);s.box=np.s_[s.y0:s.y1,s.x0:s.x1]
-  yy,xx=np.mgrid[s.y0:s.y1,s.x0:s.x1].astype('f');a,b=(xx-t['x'])/s.s,(yy-t['y'])/s.s;s.u,s.v=(b,a) if t['turned'] else (a,b);s.P=maps['place'][s.box].astype('f');s.N=maps['dir'][s.box].astype('f');s.ao=sat(maps['ao'][s.box].astype('f'));s.on=maps['on'][s.box];b=key.split('.')[0];s.base=zlib.crc32(b.encode());s.du,s.dv=(t.get('u0',0.),t.get('v0',0.)) if '.' in key else (0.,0.);s.long=max(max(q['w']+q.get('u0',0),q['h']+q.get('v0',0)) for k_,q in I.items() if k_.split('.')[0]==b and '.' in k_) if '.' in key else max(t['w'],t['h']);s.seed=zlib.crc32(key.encode());s.rng=np.random.default_rng(s.seed);s.shape=s.u.shape
-  s.gu,s.gv=(s.u,s.v) if t['grain']=='u' else (s.v,s.u)
-  if t['grain']=='round':cu,cv_=t['w']/2,t['h']/2;r=np.hypot(s.u-cu,s.v-cv_);s.gu,s.gv=np.arctan2(s.v-cv_,s.u-cu)*max(3.,min(cu,cv_)*.7),r
-  c=np.zeros(s.shape,'f')
-  for ax in(0,1):
-   if s.shape[ax]<4:continue
-   dP=np.roll(s.P,-1,ax)-np.roll(s.P,1,ax);dN=np.roll(s.N,-1,ax)-np.roll(s.N,1,ax);l=(dP*dP).sum(2);c+=np.where((l<9)&(l>1e-4),(dP*dN).sum(2)/np.maximum(l,.02),0)
-  c=cv.GaussianBlur(np.clip(c,-1.5,1.5),(0,0),1.1);s.crest,s.crease=sat(c/.35),sat(-c/.35);s.x,s.y,s.z=s.P[...,0],s.P[...,1],s.P[...,2]
- def S(s,id,kind='Opacity',k=4.,i=0,grain=False):
-  """Scan value at every point; k is scan pixels per millimetre. Normal maps come back as slopes in sheet directions."""
-  a=s.spread(id,kind,k,i) if kind!='Normal' and not grain and id.startswith(('Surface','Scratches','Fingerprints')) and s.t['grain']!='round' and s.long*k>.6*sc.raw(id,kind).shape[0] else s.once(id,kind,k,i,grain)
-  if '.' in s.key and kind!='Normal':b=small(id,kind,min(1.,round(1.05*s.s/k,3)));LAST[:]=[a,float(b.mean()),max(1e-6,float(b.std()))]
-  return a
- def spread(s,id,kind,k,i):
-  "Several stretches of one scan, each at its own place and turn, melted together along ragged borders, so no patch comes back on a large part."
-  key=(id,kind,k,i);s.memo=getattr(s,'memo',{})
-  if key in s.memo:return s.memo[key]
-  g=np.random.default_rng(s.base+97*i+5);u0,v0,du,dv=s.u,s.v,s.du,s.dv;out=0;tot=0;cells=np.random.default_rng(s.base+i);U,V=u0+du,v0+dv;s.du=s.dv=0.
-  for j in range(6): # borders live in the coordinates of the whole wall, so they run on across a cut
-   t=g.uniform(0,2*np.pi);s.u,s.v=U*np.cos(t)-V*np.sin(t)+900,U*np.sin(t)+V*np.cos(t)+900;a=s.once(id,kind,k,i+1000+13*j,False);m=cv.GaussianBlur(cells.standard_normal((160,260),dtype='f'),(0,0),4.);m=cv.remap(m/m.std(),np.float32(U/8+20),np.float32(V/8+20),cv.INTER_CUBIC,borderMode=cv.BORDER_REFLECT);m=np.exp(np.clip(5.*m,-40,40));out=out+a*m;tot=tot+m
-  s.u,s.v,s.du,s.dv=u0,v0,du,dv;s.memo[key]=out/tot;return s.memo[key]
- def once(s,id,kind='Opacity',k=4.,i=0,grain=False):
-  f=min(1.,round(1.05*s.s/k,3));a=small(id,kind,f);o=np.random.default_rng(s.base+7*i).uniform(0,2000,2)*f;d=(s.du,s.dv) if not grain or s.t['grain']=='u' else (s.dv,s.du);u,v=(s.gu,s.gv) if grain else (s.u,s.v);u,v=(u,v) if s.t['grain']=='round' else (u+d[0]+2e3/k,v+d[1]+2e3/k);h,w=a.shape[:2]
-  r=cv.remap(a,np.float32((u*k*f+o[0])%(w-1)),np.float32((v*k*f+o[1])%(h-1)),cv.INTER_LINEAR)
-  if kind!='Normal':return r
-  su,sv=r[...,0],r[...,1]
-  if grain and s.t['grain']=='round':return r*0
-  if grain and s.t['grain']!='u':su,sv=-sv,-su
-  return np.dstack([-sv,-su]) if s.t['turned'] else np.dstack([su,sv])
- def slope(s,id,k,deg,i=0,grain=False):
-  a=s.S(id,'Normal',k,i,grain);ref=sc.raw(id,'Normal');return a*(np.tan(np.radians(deg))/steep(id))
-@lru_cache(40)
-def steep(id):a=sc.raw(id,'Normal');return max(1e-4,float(np.percentile(np.hypot(a[...,0],a[...,1]),95)))
-mix=lambda c,k,t:c*(1-k[...,None])+np.array(t,'f')*k[...,None]
+sys.path.insert(0,str(Path.cwd().parents[1]/'Kit'))
+from painter import * # reads this folder's model.json and islands before the ward finishes below move about
+from math import pi
+_here=Path.cwd();_ward=_here.parents[2]/'Ward';BASE=False;TOPZ=1056.;PROP='';TAPES={};PULLS=[];DENTS=[]
+os.chdir(_ward/'LabDesk/R1')
+try:exec(compile((_ward/'casework_paint.py').read_text(encoding='utf8'),'case_paint','exec'))
+finally:os.chdir(_here)
+D=_here
+# finishes of the earlier chair ------------------------------------------------------------------
 def axle(p):
  "Direction of the wheel axle: the way the two flat side plates face."
  m=p.N.reshape(-1,3);m=m[(np.abs(m[:,2])<.2)&(np.linalg.norm(m,axis=1)>.5)];w,v=np.linalg.eigh(m.T@m);return v[:,2].astype('f')
@@ -187,7 +142,7 @@ def enamel(p,w):
  sr=sat(p.S('Scratches003',k=2.6,i=66)*1.4)*sat(.25+.5*q.cloud);c=mix(c,.45*sr,(168,170,170));h=h-.05*sr;c=mix(c,ch,(150,146,140));m=m+.8*ch;r=r*(1-ch)+.42*ch;h=h-.08*ch
  big=p.key.startswith(('back_shell','seat_pan'));ex=np.zeros(p.shape,'f')
  if big or p.key.startswith(('shell_rib','pan_rib','dimple')):
-  far=n(p.S('SurfaceImperfections008',k=.8,i=81));ho=sum(np.exp(-(np.hypot(p.x-a_,p.y-b_)/17)**2) for a_,b_ in((-150,-60),(150,-60),(0,-172),(-120,130),(120,130)))*(p.z<530)*(p.z>510);edge=np.exp(-np.minimum(np.minimum(p.u,p.t['w']-p.u),np.minimum(p.v,p.t['h']-p.v)).clip(0)/9.) if big and hasattr(p,'u') else 0*far;zone=1.25*step(far,1.15,2.1)+.8*ho+.9*edge*sat(.4+.5*q.cloud)+.8*p.crest*(.5+.4*q.cloud);ex=step(.42*spots(p,21,5.5,.30)+.20*spots(p,27,1.6,.3)+zone-1.15,0,.22);sr2=hairs(p,16,(8,150));c=mix(c,.6*sr2,(176,174,168));h=h-.07*sr2;m=m+.3*sr2
+  far=n(p.S('SurfaceImperfections008',k=.8,i=81));ho=sum(np.exp(-(np.hypot(p.x-a_,p.y-b_)/17)**2) for a_,b_ in((-106,-67),(0,-67),(106,-67)))*(p.z<530)*(p.z>510);edge=np.exp(-np.minimum(np.minimum(p.u,p.t['w']-p.u),np.minimum(p.v,p.t['h']-p.v)).clip(0)/9.) if big and hasattr(p,'u') else 0*far;zone=1.25*step(far,1.15,2.1)+.8*ho+.9*edge*sat(.4+.5*q.cloud)+.8*p.crest*(.5+.4*q.cloud);ex=step(.42*spots(p,21,5.5,.30)+.20*spots(p,27,1.6,.3)+zone-1.15,0,.22);sr2=hairs(p,16,(8,150));c=mix(c,.6*sr2,(176,174,168));h=h-.07*sr2;m=m+.3*sr2
   lone=step(spots(p,22,1.7,.0022),0,.3);ex=np.maximum(ex,lone);bro=step(spots(p,23,3.4,.34),-.1,.6)*ex;c=mix(c,ex,(146,141,133));c=mix(c,bro,(88,60,42));m=m*(1-ex)+.75*ex*(1-bro);r=r*(1-ex)+(.45+.35*bro)*ex;h=h-.12*ex;ha=sat(cv.GaussianBlur(bro,(0,0),3.*p.s*.5)*2-ex);c=mix(c,.42*ha,(132,96,66));ch=np.maximum(ch,ex)
   run=sat(far-.35)*sat(.4+.5*n(p.S('SurfaceImperfections014',k=1.6,i=83)));c=mix(c,.26*run,(118,98,74));r=r+.10*run
  if p.key.startswith(('arm_ear','housing','sleeve')): # old grease squeezed out of the pivot and run down
@@ -202,7 +157,7 @@ def enamel(p,w):
    for sy in(-1,1):
     t_=np.arctan2(sy*p.y-120,sx*p.x-165);d_=np.hypot(sx*p.x-165,sy*p.y-120);mm+=.22*np.sin(t_*15+sx+2*sy)*step(d_,34,62)*(sx*p.x>165)*(sy*p.y>120)
   s=s+relief(p,mm)
- rim=sat(cv.GaussianBlur(ch,(0,0),2.4)*1.6-ch);c=mix(c,.45*rim,(112,82,56));hole=sum(np.exp(-((np.hypot(p.x-a_,p.y-b_)-6)/4)**2) for a_,b_ in((-150,-60),(150,-60),(0,-172),(-120,130),(120,130)))*(p.z<530)*(p.z>510);k=sat(hole*(.5+.35*q.cloud));c=mix(c,.6*k,(116,78,50));r=r+.2*k
+ rim=sat(cv.GaussianBlur(ch,(0,0),2.4)*1.6-ch);c=mix(c,.45*rim,(112,82,56));hole=sum(np.exp(-((np.hypot(p.x-a_,p.y-b_)-7)/1.1)**2) for a_,b_ in((-106,-67),(0,-67),(106,-67)))*(p.z<530)*(p.z>510);k=sat(hole*(.5+.35*q.cloud));c=mix(c,.55*k,(84,74,62));r=r+.2*k
  return dirt(p,q,c,r,m,h,s)
 def rubber(p,w):
  a=n(p.S('Rubber004','Color',9,71));c=np.array([50,50,52],'f')*(1+.05*a)[...,None];r=.72+.03*a;m=0*r;h=.5+.01*a;s=p.slope('Rubber004',9,7,71)
@@ -213,7 +168,7 @@ def rubber(p,w):
  q=soil(p);tread=(p.key.endswith(('w3','w2','w4')))*sat(.35+.4*q.cloud);k=sat(.45*q.film+.55*tread*q.speck+.15);c=mix(c,.6*k,(118,112,102));r=r+.12*k;c=mix(c,.4*q.scr,(120,117,111));h=h-.05*q.scr
  if p.t['grain']!='round': # nicks in the tread, one flat worn spot
   g=np.random.default_rng(p.seed);mm=np.zeros(p.shape,'f')
-  for _ in range(7):a_=g.normal(0,.5);x_,y_=p.u-g.uniform(0,p.t['w']),p.v-g.uniform(4,p.t['h']-4);d_=x_*np.cos(a_)+y_*np.sin(a_);e_=-x_*np.sin(a_)+y_*np.cos(a_);mm-=g.uniform(.4,1.)*np.exp(-(d_/g.uniform(1.4,3.6))**2-(e_/.42)**2)
+  for _ in range(7):a_=g.normal(0,.5);x_,y_=p.u-g.uniform(0,p.t['w']),p.v-g.uniform(min(4,p.t['h']/2),max(p.t['h']-4,p.t['h']/2));d_=x_*np.cos(a_)+y_*np.sin(a_);e_=-x_*np.sin(a_)+y_*np.cos(a_);mm-=g.uniform(.4,1.)*np.exp(-(d_/g.uniform(1.4,3.6))**2-(e_/.42)**2)
   s=s+relief(p,mm);c=c*(1-.45*sat(-mm))[...,None]
  else: # hair wound round the axle
   g=np.random.default_rng(p.seed);o=np.zeros(p.shape,'uint8');C_=((p.t['w']/2-p.u[0,0])*p.s,(p.t['h']/2-p.v[0,0])*p.s) if not p.t['turned'] else ((p.t['h']/2-p.v[0,0])*p.s,(p.t['w']/2-p.u[0,0])*p.s)
@@ -233,16 +188,17 @@ LEAN_=.0749
 FONT='C:/Windows/Fonts/'
 def printed(p):
  """Label artwork, drawn upright and sampled where a runs right and b runs up."""
- W_,H_=p.t['w'],p.t['h'];q=12;im=Image.new('RGB',(int(W_*q),int(H_*q)),(226,221,204));d=ImageDraw.Draw(im);X=W_*q/2
- def t(txt,y,mm,f='arial.ttf',c=(48,60,58),x=None,gap=.0,a='mm'):
-  o=ImageFont.truetype(FONT+f,int(mm*q*1.36));w=sum(o.getlength(i)+gap*q for i in txt)-gap*q;x0=(X if x is None else x*q)-(w/2 if a=='mm' else 0)
-  for i in txt:d.text((x0,y*q),i,font=o,fill=c,anchor='lm');x0+=o.getlength(i)+gap*q
+ W_,H_=p.t['w'],p.t['h'];q=12;im=Image.new('RGB',(int(W_*q),int(H_*q)),(242,239,229) if p.key.startswith('tag') else (226,221,204));d=ImageDraw.Draw(im);X=W_*q/2
+ Q=q*(1.046 if p.key.startswith('label') else 1.052 if p.key.startswith('tag') else 1.) # texts were set on 78 and 84 mm wide papers, the measured ones are 81.6 and 88.4
+ def t(txt,y,mm,f='arial.ttf',c=(10,16,14),x=None,gap=.0,a='mm',b=0): # inks darker than on the photo: they have to be read on a used paper
+  o=ImageFont.truetype(FONT+f,int(mm*Q*1.36));w=sum(o.getlength(i)+gap*Q for i in txt)-gap*Q;x0=(X if x is None else x*Q)-(w/2 if a=='mm' else 0)
+  for i in txt:d.text((x0,y*Q),i,font=o,fill=c,anchor='lm',stroke_width=b,stroke_fill=c);x0+=o.getlength(i)+gap*Q
  if p.key.startswith('label'):
-  t('ULTOR',6.6,3.3,gap=.75);t('CHAIRS',13.2,3.1,'arialbd.ttf',gap=.12);t('55SCB  DEC 6 1973',21.2,3.7,'cour.ttf',(112,112,108),gap=.1);t('ULTOR BUSINESS FURNITURE, INC.',31.,2.5,gap=.12)
+  t('ULTOR',6.6,3.3,gap=.75);t('CHAIRS',13.2,3.1,'arialbd.ttf',gap=.12);t('55SCB  DEC 6 1973',21.2,3.7,'cour.ttf',(40,40,38),gap=.1,b=1);t('ULTOR BUSINESS FURNITURE, INC.',31.,2.5,gap=.12,b=1)
  elif p.key.startswith('tag'):
-  R=(196,88,70);t('PROPERTY OF',5.2,2.4,c=R,gap=.45);t('Ultor Corrections',13.,3.7,'timesi.ttf',R);d.line([(30*q,18.6*q),(54*q,18.6*q)],R,2);t('DO NOT REMOVE',24.4,1.9,c=R,x=6,gap=.25,a='l');t('N',24.,3.5,'arialbd.ttf',R,x=54,a='l');t('o',22.9,2.3,'arialbd.ttf',R,x=57.6,a='l');d.line([(57.7*q,24.9*q),(59.4*q,24.9*q)],R,3);t('2915',24.,3.5,'arialbd.ttf',R,x=62,a='l')
+  R=(82,3,2);t('PROPERTY OF',4.7,2.4,c=R,gap=.25,b=1);t('Ultor Corrections',12.,3.7,'timesi.ttf',R,b=1);d.line([(32.1*Q,20.*Q),(50.9*Q,20.*Q)],R,2);t('DO NOT REMOVE',25.1,1.9,c=R,x=7.2,gap=.55,a='l',b=1);t('N',24.6,4.5,'arialbd.ttf',R,x=47.4,a='l');t('o',23.4,2.6,'arialbd.ttf',R,x=51.9,a='l');d.line([(52.*Q,25.8*Q),(53.9*Q,25.8*Q)],R,3);t('2915',24.7,4.,'arialbd.ttf',R,x=65,gap=.2,a='l') # places read off g1-chair-labels, 88.4 mm = 327 px
  else:
-  t('7',H_/2,5.6,'segoepr.ttf',(38,52,120))
+  t('7',H_/2,3.9,'segoepr.ttf',(2,4,26),b=3)
  a=np.asarray(im).astype('f');a=cv.GaussianBlur(a,(0,0),max(.4,q/p.s*.42));return cv.remap(a,np.float32(np.clip(p.u*q,0,a.shape[1]-1)),np.float32(np.clip((H_-p.v)*q,0,a.shape[0]-1)),cv.INTER_LINEAR)
 def paper(p,w):
  face=p.key.endswith('_top');c=printed(p) if face else np.broadcast_to(np.array([222,216,198],'f'),(*p.shape,3)).copy();a=n(p.S('Paper001','Color',10,95));c=c*(1+.012*a)[...,None];r=.5+.02*a;m=0*r;h=.5+.006*a;s=p.slope('Paper001',10,5,95)
@@ -288,19 +244,97 @@ def vinyl(p,w):
  if 'arm_padL' in p.key and 'skin' in p.key:
   cut,lip=cracks(p,-300,-150,(26,20),5);c=mix(c,cut,(158,146,122));r=r*(1-cut)+.9*cut;h=h-.16*cut+.09*lip;c=mix(c,.35*lip,(84,80,74))
  k=sat(.12*q.dust+.9*p.crease*(.5+q.film)+(1.1 if seat else .75)*sat(.82-p.ao)*(.15+.9*q.film+.35*q.cloud));c=mix(c,.70*k,(132,124,109));r=r+.24*k;k=sat(-fold/1.1)*sat(.35+.5*q.film);c=mix(c,.55*k,(118,110,97));k=sat(fold/.8)*sat(.5+.4*q.cloud);c=mix(c,.30*k,(92,87,79));k=lint(p,3.4 if seat or back else 2.);c=mix(c,.62*k,(142,137,126));r=r+.2*k;return c,sat(r),m,h,s
-def sheet(name,wears=(0,1)):
- sys.path.append(str(D.parents[1]/'Kit'));import painter as PK # what every model shares: shade under covered paint, far levels, seams
- maps={k:np.load(D/f'art/{name}_{k}.npy') for k in('place','dir','ao','on')};near_=np.load(D/f'art/{name}_near.npy');marks=json.loads((D/'art/stamps.json').read_text());N=maps['ao'].shape[0];mine=[t for t in I.values() if t['mat']==name]
- for key,t in I.items():
-  if t['mat']==name:p=Piece(key,t,maps);PK.uncover(maps['ao'][p.box],near_[p.box])
- for wear in wears:
-  c=np.full((N,N,3),70,'f');r=np.full((N,N),.6,'f');m=np.zeros((N,N),'f');h=np.full((N,N),.5,'f');s=np.zeros((N,N,2),'f');ao=np.ones((N,N),'f')
-  for key,t in I.items():
-   if t['mat']!=name:continue
-   p=Piece(key,t,maps);q=globals()[t['kind']](p,wear);wide=cv.GaussianBlur(p.ao,(0,0),max(1,9*p.s));near=sat(p.ao/np.maximum(wide,.05));deep=(.90+.10*sat(p.ao*1.4))*(.72+.28*sat(near*1.12));c[p.box]=q[0]*deep[...,None];r[p.box],m[p.box],h[p.box],s[p.box]=q[1],q[2],q[3],q[4];ao[p.box]=.30+.70*sat(p.ao)
-   PK.far_marks(p,t,near_[p.box],marks,c[p.box],r[p.box],m[p.box],h[p.box],s[p.box],ao[p.box])
-  PK.knit(maps,near_,mine,c,r,m);c,r,m,h,s,ao=PK.carry_on(maps['on'],mine,c,r,m,h,s,ao)
-  write_set(D if wear else D/'Clean',name,np.clip(c,0,255),np.clip(r,.16,.97),sat(m),sat(h),ao,7.,slope=s);print('painted',name,'worn' if wear else 'clean',flush=True)
-if __name__=='__main__':
- w=[k for k,v in(('clean',0),('worn',1)) if k in sys.argv];w=[('clean','worn').index(k) for k in w] or [0,1]
- for a in [a for a in sys.argv[1:] if a in('Frame','Vinyl')] or('Frame','Vinyl'):sheet(a,w)
+
+# every part its own finish ---------------------------------------------------------------------
+exec(compile((_ward/'partpaint.py').read_text(encoding='utf8'),'partpaint','exec'))
+def chrome_(p,base,rough,seed=0,lines=.0,way='u'):
+ "Plated or ground steel: even color, all life in the roughness; lines = strength of fine lengthwise grinding."
+ b=cl(p,2.2,51+seed);v=n(p.S('Metal055A','Roughness',2.6,12));a=drawn(p,way,24.,seed) if lines else 0*b
+ return full(p,base)*(1+lines*a+.02*b)[...,None],rough+.016*v+.026*b+.02*a*(lines>0),np.ones(p.shape,'f'),np.full(p.shape,.5,'f')+.01*a,.3*p.slope('Metal055A',2.6,1.2,12)
+def solid(p,mm,seed):
+ "Even noise placed in space (mm = size of a grain), so a stretched sheet does not smear it."
+ from scipy.ndimage import map_coordinates as mc
+ g=np.random.default_rng(900+seed).standard_normal((48,48,48)).astype('f');q=[np.broadcast_to(np.asarray(a,'f'),p.shape).ravel()/mm for a in(p.x,p.y,p.z)]
+ return mc(g,q,order=1,mode='grid-wrap').reshape(p.shape).astype('f')*1.5
+def grime_(p,o,k=1.,dirt_=(74,66,55)):
+ "Dirt in the joints and a little dust on top, nothing else."
+ c,r,m,h,s=o;q=soil(p);d=sat(sat(1.-p.ao)*(.5+.5*cl(p,3.,71))*1.1+.35*p.crease)*k;c=mix(c,.6*d,dirt_);r=r+.32*d;m=m*(1-.6*d);u=q.up*sat(.35+.4*cl(p,1.4,72))*.16*k;c=mix(c,u,(140,133,120));r=r+.4*u;m=m*(1-.6*u);return c,sat(r),m,h,s
+@own('back post')
+def _(p,w,o):
+ c,r,m,h,s=o;return tuned(o,.80,.36,.36)
+@own('arm bar and arm posts',only='arm_bar')
+def _(p,w,o):return tuned(o,.97,.36,.33,.7)
+@own('column tube',only='column')
+def _(p,w,o):return tuned(o,.90,.36,.33,.8)
+@own('column cap',only='column_cap')
+def _(p,w,o): # pressed cap: bright shoulder, dark greasy ring round the collar, short scars and one oil hole
+ c,r,m,h,s=chrome_(p,(176,178,177),.34,3);d=np.hypot(p.x,p.y)
+ if w:
+  g=np.random.default_rng(91);k=sat(ga(d-27,6.5)*(.75+.25*cl(p,3,5)));c=mix(c,.62*k,(52,48,44));r=r+.16*k;m=m*(1-.45*k)
+  f=step(n(p.S('SurfaceImperfections008',k=9,i=33))+.6*ga(d-34,9),1.1,2.2);c=mix(c,.45*f,(70,64,58));r=r+.12*f
+  sc_=spots(p,17,2.2,.006);k=step(sc_,0,.25);c=mix(c,.8*k,(44,40,37));m=m*(1-.7*k);r=r+.25*k;h=h-.05*k
+ hd=np.sqrt((p.x+32.4)**2+(p.y+25.)**2+(p.z-450.8)**2);e=ga(hd-7.2,.35);c=mix(c,.55*e,(206,208,206));k=step(hd,7.,6.6);c=mix(c,.95*k,(14,13,12));m=m*(1-k);r=r*(1-k)+.7*k # hole 13.7 mm across (105 of the 710 px that are 92 mm on g1-chair-cap)
+ return grime_(p,(c,sat(r),m,h,s),.7) if w else (c,sat(r),m,h,s)
+@own('column cap',only='stem_collar')
+def _(p,w,o):
+ o=chrome_(p,(190,192,192),.24,5);return grime_(p,o,.8) if w else o
+@own('depth clamp knob',only=['clamp_knob','clamp_washer'])
+def _(p,w,o): # bright zinc gone dark: gleams on the lobes
+ p.ao=np.maximum(p.ao,.84);c,r,m,h,s=chrome_(p,(116,120,125),.31,7,.03);a=n(p.S('PaintedMetal014','Roughness',4.,9));b=solid(p,3.2,7);q_=solid(p,6.5,8);c=c*(1+.13*a+.15*b+.10*q_)[...,None];c=mix(c,.30*step(b+q_,.6,2.),(122,112,98));r=np.clip(r+.02*a+.015*b,.24,.335);s=s*.5 # zinc gone dark, mottled
+ return grime_(p,(c,r,m,h,s),.45) if w else (c,sat(r),m,h,s)
+@own('name card holder',only='holder_frame')
+def _(p,w,o): # thin aluminium, fine scratches along it
+ c,r,m,h,s=chrome_(p,(204,206,206),.27,9,.03)
+ if w:q=soil(p);k=hairs(p,40,(4,30));c=mix(c,.25*k,(212,212,208));r=r+.05*k;c,r,m,h,s=grime_(p,(c,r,m,h,s),.6)
+ return c,sat(r),m,h,s
+@own('name card holder',only='holder')
+def _(p,w,o):return tuned(o,1.,.40,.40,.7)
+@own('casters',only='caster*_hood')
+def _(p,w,o): # bright plated sheet steel, rusty on its crown and round the neck, as on g1-chair-caster
+ c,r,m,h,s=chrome_(p,(196,198,199),.31,13);r=.31+.35*(r-.31);s=s*.2 # drawn sheet: even, no clouds in its mirror image
+ if w and p.t['kind']!='dark':
+  i=0 if 'caster0' in p.key else 1;a=np.radians((90,162)[i]);g=np.radians((25,140)[i]);d=(-np.cos(g),-np.sin(g));back=(p.x-269*np.cos(a))*d[0]+(p.y-269*np.sin(a))*d[1];side=np.abs(-p.N[...,0]*d[1]+p.N[...,1]*d[0]) # behind the swivel, and how far the skin faces sideways
+  f=solid(p,9.,33);g=.6*solid(p,.9,34)+.55*solid(p,2.1,35);z_=p.z;edge=np.maximum(4.7,-6+48.6*np.sqrt(np.clip(1-np.where(z_>18,(z_-18.)/(56.+.6-18.),(18.-z_)/27.)**2,0,1)))-back;a=step(edge+1.5*f,11.,-1.5)*step(back,-6,13)*(.62+.38*step(z_,6,36)) # a thin brown film: full on the crown, thinning out over its rounded edge and toward the toe
+  thin=step(-g-2.6*a,-.9,.5);film=1-np.exp(-4.2*sat(a*(1.02+.14*f+.13*g))**1.5*(1-.6*thin));speck=step(g+1.2*a,1.15,1.8)*step(a,.03,.25);lone=.7*step(g+.3*f,1.6,1.95)*(1-step(a,.02,.2))*step(back,-14,2);k=sat(np.maximum(film,np.maximum(.9*speck,lone)))
+  c=mix(c,.97*film,(76,49,32));c=mix(c,.45*film*step(g+.5*f,.1,1.4),(108,67,37));c=mix(c,sat(.75*speck*(1-film*.5)+.5*film*step(-g,.5,1.5)),(52,35,25));c=mix(c,lone,(92,60,38));r=r+.36*k;m=m*(1-.88*k);h=h+.02*k*sat(.5+.3*g)
+  c,r,m,h,s=grime_(p,(c,r,m,h,s),.40)
+ return c,sat(r),m,h,s
+@own('casters',only='caster*_rings')
+def _(p,w,o): # plate bright on its rim, black grease in the gap under it and round the neck
+ c,r,m,h,s=chrome_(p,(150,150,148),.27,11);z=p.z-56.;k=sat(step(z,1.9,1.2)+step(z,3.6,4.6)*.8);c=mix(c,.85*k,(20,18,16));r=r*(1-k)+.38*k;m=m*(1-.85*k);return c,sat(r),m,h,s
+@own('base',only='casting')
+def _(p,w,o):return tuned(o,.96,.45,.40,.8)
+@own('back knob',only='knob_stud')
+def _(p,w,o): # black steel thread, small glints on the ridges
+ c,r,m,h,s=dark(p,w);k=sat(p.crest*1.5);return mix(c,.5*k,(92,94,98)),np.full(p.shape,.46,'f')+.02*solid(p,.8,3),np.full(p.shape,.8,'f'),h,s
+@own('back knob',only='knob')
+def _(p,w,o):return tuned(o,.72,.42,.34,.8)
+@own('seat cushion')
+def _(p,w,o):return tuned(o,1.,.47,.44,.8)
+@own('back cushion')
+def _(p,w,o):return tuned(o,1.,.47,.42,.8)
+@own('seat pan',only='seat_pan')
+def _(p,w,o):
+ if '_end' in p.key:p.ao=np.maximum(p.ao,.82);return ply(p,w)
+ return tuned(o,1.,.47,.42,.8)
+def gray_(mul):return lambda p,w,o:tuned(o,mul,.47,.42,.8)
+own('back bracket',only=['bracket','bracket_ear*'])(gray_(.82))
+own('tilt housing',only=['housing','side_plate*','sleeve'])(gray_(.80))
+own('tension spring',only='spring')(lambda p,w,o:tuned(enamel(p,w),.80,.47,.42,.4))
+own('tension spring',only=['spring_eye','spring_collar'])(gray_(.80)) # painted over together with the iron, g1-chair-mech
+@own('tension grip',only='tension_handle')
+def _(p,w,o): # where the socket ring sits far levels show the bare face: no hole of shadow there
+ return tuned(o,.80,.47,.42,.8)
+@own('lift screw',only='stem_boss')
+def _(p,w,o): # cast steel under gray enamel: pebbled skin, high spots rubbed bright
+ c,r,m,h,s=tuned(o,.86,.44,.40,.8);a=n(p.S('PaintedMetal014','Roughness',5.,21));c=c*(1+.09*a)[...,None]
+ if w:k=step(a+.5*cl(p,2.,9),.9,1.9);c=mix(c,.55*k,(176,177,174));r=r-.08*k;m=np.maximum(m,.7*k)
+ return c,sat(r),m,h+.05*a,s+1.6*p.slope('PaintedMetal014',5.,2.,21)
+
+def ply(p,w):
+ "Raw plywood of the cushion board behind the holes, orange brown and dusty."
+ a=drawn(p,'u',40.,3);b=cl(p,9.,5);d=np.min([np.hypot(p.x-x_,p.y+67) for x_ in(-106,0,106)],0);c=full(p,(112,70,38))*(1+.14*a+.08*b)[...,None]*(1-.75*sat((d-1.8)/4.6)**1.5)[...,None];r=.74+.04*a;m=np.zeros(p.shape,'f');h=np.full(p.shape,.5,'f')+.02*a;s=p.slope('Plastic010',3,3.,4)
+ if w:q=soil(p);k=sat(.25+.4*q.film);c=mix(c,.25*k,(112,92,74))
+ return c,sat(r),m,h,s
+
+if __name__=='__main__':run(globals())

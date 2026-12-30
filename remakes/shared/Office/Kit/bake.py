@@ -2,7 +2,7 @@
 import bpy,sys,json
 from pathlib import Path
 D=Path('.').resolve();bpy.ops.wm.read_factory_settings(use_empty=True)
-K=Path(__file__).resolve().parent if '__file__' in globals() else Path(sys.argv[sys.argv.index('--python')+1]).resolve().parent
+K=Path(__file__).resolve().parent if '__file__' in globals() else Path(sys.argv[sys.argv.index('--python')+1]).resolve().parent;sys.path.insert(0,str(K));import gated;gated.stop(D)
 import hashlib;LAID=hashlib.sha1(b''.join(f.read_bytes() for f in(K/'kit.py',K/'steel_file.py',D/'shape.py'))).hexdigest() # what laid the paint out
 for f in('kit','shape','mesh'):exec(compile(((K if f!='shape' else D)/f'{f}.py').read_text(encoding='utf8'),f+'.py','exec'))
 sc=bpy.context.scene;sc.render.engine='CYCLES';p=bpy.context.preferences.addons['cycles'].preferences;p.compute_device_type='OPTIX';p.get_devices();sc.cycles.device='GPU'
@@ -60,5 +60,7 @@ for _l in(1,2,3):
   _new=(_far[0][j][...,3]>.5)&~a[3]
   a[0][_new]=_far[0][j][...,:3][_new]*1000;a[1][_new]=_far[1][j][...,:3][_new];a[2][_new]=_far[2][j][...,0][_new];a[3]|=_new
  print('FAR',_l,flush=True);_o.hide_render=True
+(D/'art/baked_parts.json').unlink(missing_ok=True)
+if CFG.get('bake')=='parts':exec(compile((K/'bakeparts.py').read_text(encoding='utf8'),'bakeparts.py','exec'));by_part(_all,dup) # every part by itself, contact only with what is fixed to it
 for m,(a,b,c,d) in zip(SHEETS,_all):np.save(D/f'art/{m}_place.npy',a.astype('f'));np.save(D/f'art/{m}_dir.npy',b.astype('f2'));np.save(D/f'art/{m}_ao.npy',c.astype('f2'));np.save(D/f'art/{m}_on.npy',d)
 (D/'art/laid.txt').write_text(LAID)
