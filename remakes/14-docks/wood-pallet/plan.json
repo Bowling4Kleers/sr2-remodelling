@@ -31,9 +31,10 @@
   "keep": "outline, proportions, colours and position of the original"
  },
  "counterpart": {
-  "variant": "United States 48 x 40 in three-stringer wood pallet, two-way entry (PHS S-4840 family, solid stringers)",
-  "why": "Same build as the original: three upright 2x4 stringers, separate deck boards nailed across above and below, no blocks. The two-way version has no notches, as in the original. Real pallet about 1219 x 1016 x 127; the SR2 pallet is 1.8 times as large",
+  "variant": "United States stevedoring pallet, wood, 2-way entry, three stringers, boards on both faces (MIL-P-15943D, type I grade A)",
+  "why": "Same build as the original: three uncut stringers, wide 2 in softwood boards across both faces with gaps between them. Made for loading ships and for piers. The real one is 48 x 72 in with 6 in of board outside the stringers; ours keeps the 74 x 85 in of the game.",
   "sources": [
+   "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-P/MIL-P-15943D_5893/",
    "https://www.phsinc.com/pallet/wood-pallets/s-4840bht/",
    "https://commons.wikimedia.org/wiki/File:Mini_Pallet_2_vie.jpg",
    "https://commons.wikimedia.org/wiki/File:A_pallet_returns_to_the_earth_(7752918162).jpg",
@@ -129,12 +130,9 @@
    "from": "measured on the original mesh, object 175"
   },
   {
-   "what": "real pallet board thickness times 1.8",
-   "mm": [
-    29,
-    36
-   ],
-   "from": "16 to 20 mm real boards; the thicker original value 42 is used"
+   "what": "real board thickness",
+   "mm": 41.3,
+   "from": "MIL-P-15943D, 1-5/8 in at least; the 42 of the old mesh is kept"
   }
  ],
  "views": {
@@ -262,43 +260,45 @@
   },
   {
    "id": "nail-heads",
-   "shape": "Flat round heads, six-sided in the first level and drawn in the map elsewhere, in a loose zigzag of three per crossing, some 2 mm proud, a few sunk 2 mm with torn grain around",
+   "shape": "Flat round heads 7/16 in wide, driven flush with the boards, four at each bearing point in a loose zigzag, drawn in the maps with a small dent and rust round them",
    "size_mm": [
-    12,
-    12,
-    2
+    11.1,
+    11.1,
+    1.8
    ],
-   "joins": "Sit on the outer faces of the boards above the stringers",
+   "joins": "Flush in the outer faces of the boards above the stringers",
    "photos": [
-    "g14-pal-broken",
-    "g14-pal-rotten"
+    "vt-nails",
+    "g14-pal-broken"
    ],
    "material": "Rusted nail steel",
    "details": [
-    "zigzag spacing 60 to 110",
+    "four at each crossing",
     "dark ring",
-    "two bent and beaten over"
+    "rust along the grain"
    ]
   }
  ],
  "fasteners": [
   {
    "id": "nails",
-   "type": "bulk pallet nail with twisted shank",
-   "head": "flat round head 12 across, 2 thick (real 6.7 x 1.8)",
+   "type": "pallet nail 4 in, type II style 18, spiral shank",
+   "head": "flat round",
    "drive": "hammer driven",
-   "finish": "rusted bright steel",
+   "finish": "rusted steel",
    "size_mm": [
-    12,
-    100
+    11.1,
+    11.1,
+    1.8
    ],
-   "count": 72,
-   "where": "three in a zigzag at each of the 24 crossings of board and stringer, 12 crossings above, 12 below",
+   "count": 96,
+   "where": "four at each of the 24 crossings of board and stringer",
    "photos": [
-    "g14-pal-rotten",
-    "g14-pal-twoway",
-    "g14-pal-broken"
-   ]
+    "vt-nails"
+   ],
+   "known": "published",
+   "source": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-P/MIL-P-15943D_5893/",
+   "painted": "driven flush with the face, section 3.8 of the specification: only the flat disc shows, it is in the paint with a small dent round it"
   }
  ],
  "moving": [],

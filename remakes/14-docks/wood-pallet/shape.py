@@ -1,5 +1,6 @@
 """Whole wood pallet: eight deck boards nailed across three stringers. Millimetres. Every board lies on the corner points of the old model,
-crooked and twisted as there; worn edges, splits and nails follow the photos."""
+crooked and twisted as there; worn edges and splits follow the photos.
+Built like the stevedoring pallet of MIL-P-15943D: three stringers, 2 in boards on both faces, nails driven flush (in the paint)."""
 import zlib
 # plan corners: start of the near edge, its end, end of the far edge, start of the far edge; height of the upper face at the same corners
 TOP=[('A',[(-938,-1060),(938,-1060),(938,-776),(-938,-776)],[222,230,222,213]),('B',[(-932,-599),(942,-532),(932,-248),(-942,-315)],[211,222,231,222]),
@@ -23,6 +24,7 @@ def lumber(name,b,q,z0,z1,length,flip=False,sink=0.):
  if lod==2:st=[0]+[s for s in st if s in dict(A=(1560,),B=(820,930,1090,1180)).get(b,())]+[length]
  if lod==3:st=[0,length]
  s=np.array(st,float);n=len(s);c=(5.,0,0,0)[lod];o=[gone(b,0,s),gone(b,1,s)] if lod<3 else [0*s,0*s];W=width;H=thick
+ if lod==0:j=np.where(np.arange(n)%2,1.7,0.);j[-1]=0;o=[o[0]+j,o[1]+1.7-j] # worn edges are never straight, as on pallet-b
  sec=[(o[0]+c,0*s),(o[0],0*s+c),(o[0],0*s+H-c),(o[0]+c,0*s+H),(W-o[1]-c,0*s+H),(W-o[1],0*s+H-c),(W-o[1],0*s+c),(W-o[1]-c,0*s)]
  if lod:sec=[sec[i] for i in(0,2,4,6)]
  def at(t,h):
@@ -39,21 +41,7 @@ def lumber(name,b,q,z0,z1,length,flip=False,sink=0.):
   add(G[dn].reshape(-1,3),[(a*w+j,a*w+j+1,a*w+w+j+1,a*w+w+j) for a in range(len(dn)-1) for j in range(n-1)],UV,key)
   for e,j in((0,0),(1,n-1)):
    key=island(f'end{e}',W,H,'grain','u',1,M0);k=[(float(np.broadcast_to(t,(n,))[j]),float(np.broadcast_to(h,(n,))[j])) for t,h in sec];f=[(0,1,6,7),(1,2,5,6),(2,3,4,5)] if not lod else [(0,1,2,3)];add(G[:,j],f,k,key)
-def nails():
- for b,q,z in TOP:
-  q=np.array(q,float)
-  for i,x in enumerate((-856,None,858)):
-   for j,t in enumerate((.16,.52,.85)):
-    X=x if x is not None else -61+75*(1077-(q[0,1]*(1-t)+q[3,1]*t))/2143;X=X+(14,-16,9)[(j+i)%3];a=(X-q[0,0])/(q[1,0]-q[0,0]);w=np.array([(1-a)*(1-t),a*(1-t),a*t,(1-a)*t]);y=float(w@q[:,1]);h=float(w@np.array(z,float))
-    if b=='B' and i==1 and j==2:continue # the wedge took this one along
-    if lod>1 and abs(X-842)<9 and abs(y+819)<9:continue # stands over a worn edge that is straight at this distance
-    if lod:
-     f=Fr((X,y,h),(1,0,(z[1]-z[0])/1880),(0,1,(z[3]-z[0])/284));t=np.arange(6 if lod<2 else 4)*2*pi/(6 if lod<2 else 4);q6=np.stack([6.2*np.cos(t),6.2*np.sin(t)],1)
-     with part(f'nail{b}{i}{j}',2,share='nail',face=(0,0,1)):add(f(q6[:,0],q6[:,1],1.1 if lod<2 else .5),[tuple(range(len(t)))],q6+6.2,island('n1',12.4,12.4,'nail','round',1,M0))
-     continue
-    with part(f'nail{b}{i}{j}',2,share='nail'):turn('n','nail',[(6.4,-1.5),(6.2,1.1),(0,2.9)],Fr((X,y,h),(1,0,(z[1]-z[0])/1880),(0,1,(z[3]-z[0])/284)),n=8)
 def model():
  for i,(b,q,z) in enumerate(TOP):lumber(f'top{i}',b,q,177.5,z,1880)
  for i,(b,q) in enumerate(BAR):lumber(f'bar{i}',b,q,37,178,2145)
  for i,(b,q) in enumerate(LOW):lumber(f'low{i}',b,q,0,42,1880,True)
- nails()

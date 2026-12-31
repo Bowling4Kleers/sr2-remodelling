@@ -29,14 +29,15 @@ def wood(p,w):
  rub=sat(p.crest*(.75+.35*B+.2*C));c=mix(c,.5*rub,(190,168,136));r=r-.07*rub+.050*B+.046*C
  raw=step(soft(sd+16,u/70,v/16)+.8*rub,1.55,2.);c=mix(c,.5*raw,(176,152,118)) # fresh splinters
  scr=step(p.S('Scratches003',i=5,k=2.2),.35,.8)*up;c=mix(c,.25*scr,(172,156,132))
+ H_=np.zeros(p.shape,'f')
  for x in(-856.,858.,None): # nails: rust halo and a stain that follows the grain; the shared lower boards get the same
   if W<100:break
-  for j,t in enumerate((.16,.52,.85)):
+  for j,t in enumerate((.12,.38,.63,.88)): # four at each bearing, driven flush (MIL-P-15943D, table II)
    X=x if x is not None else -61+75*(1077-p.y)/2143;du=p.x-X-(0 if x is None else 3)
-   dv=(p.v-(t*W if low else t*W+h));X0=(14,-16,9);i=0 if x==-856. else 2 if x==858. else 1;du=p.x-X-X0[(j+i)%3];d=np.hypot(du,dv);k=np.exp(-(d/11)**2)+.55*np.exp(-(np.abs(du)/48)-(dv/6.5)**2)
+   dv=(p.v-(t*W if low else t*W+h));X0=(14,-16,9,-12);i=0 if x==-856. else 2 if x==858. else 1;du=p.x-X-X0[(j+i)%4];d=np.hypot(du,dv);k=np.exp(-(d/11)**2)+.55*np.exp(-(np.abs(du)/48)-(dv/6.5)**2)
    c=mix(c,.72*sat(k*(.9+.25*C)),(54,37,27));c=mix(c,.28*np.exp(-(d/21)**2),(112,68,40));
-   if low:hd=step(d,7.,6.);c=mix(c,.85*hd,(88,64,48));ht=ht+.05*hd
- c=c*(1+dict(wA=.42,wB=.12,wC=.16,wD=.32).get(b,0)*up)[...,None]
+   hd=step(d,6.1,5.1);H_=np.maximum(H_,hd);ht=ht+.05*hd-.04*np.exp(-((d-6.6)/1.1)**2);m=m+.4*hd;r=r-.06*hd # flat head 7/16 in in a small dent
+ c=c*(1+dict(wA=.42,wB=.12,wC=.16,wD=.32).get(b,0)*up)[...,None];c=mix(c,.92*H_,(74,58,48))
  return dirt(p,G,c,sat(r),m,ht,s,grime=(54,45,36),dust=(172,158,134))
 def grain(p,w):
  "Sawn end: arcs of the year rings, dark from water, with drying cracks."
@@ -45,8 +46,4 @@ def grain(p,w):
  c=mix(c,.8*cr,(36,28,22))
  if not w:return c,r,m,h,s
  p.ao=np.maximum(p.ao,.45);c=mix(c,.40*step(G,-.8,1.4),(78,66,53));c=mix(c,.30*step(-G+.4*f,.3,1.8),(128,120,106));return dirt(p,soil(p),c,sat(r),m,h,s,grime=(50,42,34),dust=(140,130,114))
-def nail(p,w):
- a=n(p.S('Rust004','Color',5,3));c=full(p,(98,72,54))*(1+.13*a)[...,None];r=.72+.06*a;m=np.zeros(p.shape,'f')+.45;h=.5+.05*a;s=p.slope('Rust004',5,16.,3)
- if not w:return c,r,m,h,s
- k=step(a,.1,1.6);c=mix(c,.5*k,(140,84,46));m=m-.3*k;r=r+.1*k;return c,sat(r),sat(m),h,s
 if __name__=='__main__':run(globals())
