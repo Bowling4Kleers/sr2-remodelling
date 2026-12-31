@@ -72,8 +72,8 @@
   },
   {
    "what": "bar thickness",
-   "mm": 78,
-   "from": "old mesh 80 across corners, 1 mm taken off each side so the ends stay on the flat of the ring"
+   "mm": 76.2,
+   "from": "hot rolled round bar 3 in, shop table; old mesh 80 across corners"
   },
   {
    "what": "upright bars from the middle",
@@ -140,11 +140,11 @@
    ]
   },
   {
-   "id": "upright-bars",
-   "shape": "Four round bars, the outer two shorter, cut to the curve of the ring.",
+   "id": "inner-upright-bars",
+   "shape": "Two long round bars 76.2 mm thick next to the middle, ends cut to the curve of the ring.",
    "size_mm": [
     973,
-    78,
+    76.2,
     1430
    ],
    "joins": "welded to the inner face of the ring",
@@ -159,11 +159,30 @@
    ]
   },
   {
-   "id": "level-bars",
-   "shape": "Three round bars 78 mm thick in the same plane as the upright ones, each end cut to the curve of the inner face of the ring.",
+   "id": "outer-upright-bars",
+   "shape": "Two shorter round bars 76.2 mm thick near the sides, ends cut to the steeper curve of the ring there.",
+   "size_mm": [
+    973,
+    76.2,
+    1430
+   ],
+   "joins": "welded to the inner face of the ring",
+   "photos": [
+    "g10-gr-rust",
+    "g10-gr-forged"
+   ],
+   "material": "Rusty bar steel",
+   "details": [
+    "round with 24 sides",
+    "ends follow the oval"
+   ]
+  },
+  {
+   "id": "middle-level-bar",
+   "shape": "Round bar 76.2 mm thick across the widest part of the oval, 13 mm above its middle, in one plane with the upright ones.",
    "size_mm": [
     1156,
-    78,
+    76.2,
     877
    ],
    "joins": "welded to the ring and to the upright bars",
@@ -178,39 +197,22 @@
    ]
   },
   {
-   "id": "crossing-welds",
-   "shape": "Bead in all four corners of the twelve crossings, on both sides.",
+   "id": "outer-level-bars",
+   "shape": "Two shorter round bars 76.2 mm thick above and below the middle one, ends cut to the curve of the ring.",
    "size_mm": [
-    96,
-    82,
-    96
+    1156,
+    76.2,
+    877
    ],
-   "joins": "join upright and level bars",
+   "joins": "welded to the ring and to the upright bars",
    "photos": [
-    "g10-gr-forged"
+    "g10-gr-woven",
+    "g10-gr-rust"
    ],
    "material": "Rusty bar steel",
    "details": [
-    "11 mm wide, thinner toward the middle",
-    "ripples in the relief"
-   ]
-  },
-  {
-   "id": "end-welds",
-   "shape": "Weld bead with a sloping face round each of the fourteen bar ends, following the curve where the bar meets the ring.",
-   "size_mm": [
-    94,
-    82,
-    20
-   ],
-   "joins": "join bars and ring",
-   "photos": [
-    "g10-gr-oval"
-   ],
-   "material": "Rusty bar steel",
-   "details": [
-    "8 mm wide",
-    "stays on the flat of the ring"
+    "unequal places as before",
+    "same thickness"
    ]
   }
  ],
@@ -313,8 +315,10 @@
    "ring"
   ],
   "vents and grilles": [
-   "level-bars",
-   "upright-bars"
+   "middle-level-bar",
+   "outer-level-bars",
+   "inner-upright-bars",
+   "outer-upright-bars"
   ],
   "hinges and latches": {
    "absent": "fixed grille, nothing opens"
@@ -326,8 +330,9 @@
    "absent": "no cable is part of these pieces; hanging lines are in the air-conditioner plan"
   },
   "welds": [
-   "crossing-welds",
-   "end-welds"
+   "middle-level-bar",
+   "outer-level-bars",
+   "ring"
   ],
   "screens and lights": {
    "absent": "bars and plates only, the glass of the window frames is in the building model"

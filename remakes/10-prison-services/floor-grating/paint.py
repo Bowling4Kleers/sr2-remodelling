@@ -25,16 +25,19 @@ def rust(p,w,smooth=0.):
  t=step(-.5*G[0]+.55*G[1]+.75*G[2]+.32*G[3]-1.2*N_-.5*bloom,1.6,2.1);c=mix(c,.72*t,(72,69,66));r=r-.27*t*(1-.3*k);m=m+.45*t # worn to steel
  pit=step(-.55*G[3]-.6*G[4]-.35*a,1.35,2.2)*(1-k)*(1-t);c=mix(c,.32*pit,(44,34,28))
  H=(.10*k+.025*rim+.060*G[4]+.060*F+.02*G[3]-.07*pit+.03*bloom*G[4])*(1-.45*k-.5*t)*(1-.5*smooth)+.06*k;s=1.15*(1-.4*k-.5*t)[...,None]*p.slope('Rust004',4.5,14.,3)*(1-.6*smooth);return c,r,m,H,s,G
+def beads(p):
+ "1 on a weld bead: in the four corners of each crossing, along the line where the equal bars meet, and round each end at the ring. Painted only, 9 mm wide, edge a little uneven."
+ m=np.zeros(p.shape,'f');q=1.6*soft(33,p.x/16,(p.z+p.y)/16)
+ for a in UP:
+  for b in LEVEL:
+   dx,dz=np.abs(p.x-a),np.abs(p.z-b);m=np.maximum(m,step(4.6+q-np.abs(dx-dz)*.71,-.8,.8)*(np.maximum(dx,dz)<44)*step(np.minimum(dx,dz),3.,12.))
+ e=(1-np.hypot(p.x/578.,(p.z-818)/749.5))*(578*749.5/np.hypot(749.5*p.x/np.hypot(p.x,p.z-818).clip(1),578*(p.z-818)/np.hypot(p.x,p.z-818).clip(1)));return np.maximum(m,step(9.+q-e,-.8,.8)).astype('f')
 def bar(p,w):
- c,r,m,H,s,G=rust(p,w);h=.5+.03*H;s=s+folds(p,H)
+ c,r,m,H,s,G=rust(p,w);B=beads(p);R_=np.sin((p.x+p.z+1.3*p.y)/1.9+1.2*soft(31,p.x/19,p.z/19))
+ c=mix(c,.38*B,(56,45,37))*(1+B*.03*R_)[...,None];r=r-.08*B;H=H*(1-.5*B)+B*(.30+.07*R_);s=s*(1-.6*B)[...,None]+folds(p,H);h=.5+.03*H # bead: smoother and darker than the bars, low ripples
  if not w:return c,sat(r),sat(m),h,s
  p.ao=np.maximum(p.ao,.35);q=soil(p);q.dust=.22*q.dust*(p.N[...,2]>.3);q.grime=.4*q.grime
  return dirt(p,q,c,sat(np.clip(r,.36,.95)),sat(m),h,s,grime=(38,32,27),dust=(104,94,80))
-def weld(p,w):
- "Hand laid bead: smoother and darker than the bars, low ripples across it."
- c,r,m,H,s,G=rust(p,w,1.);R_=np.sin(p.u/1.9+1.2*soft(31,p.u/19,p.v/19));H=H+.05*R_;c=mix(c,.35,(56,45,37))*(.92+.03*R_)[...,None]
- if w:p.ao=np.maximum(p.ao,.5);c=c*(.84+.16*step(p.ao,.45,.85))[...,None]
- return c,sat(r-.08),sat(m),.5+.03*H,s+folds(p,H)
 def ring(p,w):
  G=[grain(p,51+i,a) for i,a in enumerate((260,80,30,12,5))];F=grain(p,60,2.2);f=grain(p,61,1.2)
  c=full(p,(181,181,178))*(1+.02*G[0]+.015*G[2]+.012*G[3]+.012*F)[...,None];c=mix(c,.55*step(.8*G[1]+.7*G[2]+.35*G[3],.5,2.1),(134,130,122)) # gray stains
