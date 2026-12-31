@@ -1,7 +1,7 @@
 """Pinkish beige road barrier concrete: air holes, form lines, dark runs under the drain holes, black foot, broken edges with clean stone. See guide/paint.md."""
 from painter import *
-CH=[(0,-2010,70,26),(0,-1330,48,13),(0,-520,90,24),(0,330,44,12),(0,980,120,34),(0,2120,60,18),(1,-1905,52,15),(1,-900,90,26),(1,-300,40,10),(1,420,64,20),(1,1160,46,13),(1,2230,120,36)] # the chips of shape.py
-AT=[(-511,150),(-119,1339)];HX=(-1609.,0.,1609.)
+CH=[(0,-2010,70,24),(0,-1330,48,13),(0,-520,90,24),(0,330,44,12),(0,980,120,27),(0,2120,60,18),(1,-1905,52,15),(1,-900,90,26),(1,-300,40,10),(1,420,64,20),(1,1160,46,13),(1,2230,120,36)] # the chips of shape.py
+AT=[(-511,125),(-119,1339)];HX=(-1609.,0.,1609.)
 ga=lambda a,b:np.exp(-(a/b)**2)
 def full(p,c):return np.broadcast_to(np.array(c,'f'),(*p.shape,3)).copy()
 def grain(p,seed,mm):
@@ -29,9 +29,10 @@ def concrete(p,w):
  if wall:
   t=cv.GaussianBlur(np.random.default_rng(31).standard_normal((64,512),dtype='f'),(0,0),1.2);t/=t.std();drip=cv.remap(t,np.float32((X+2600)/5200*500),np.float32(Z/1339*20+20),cv.INTER_LINEAR);k=step(drip+.4*G2,.6,2.)*step(Z,300,1250);c=mix(c,.34*k,(98,86,77)) # rain runs from the top
   for i,x in enumerate(HX):
-   R=np.hypot(X-x,(Z-904)*1.012);wob=9*G2+4*G3;d=X-x-wob-6*np.sin(Z/140+i);w_=22+.05*(904-Z);k=step(904-Z,4,30)*ga(d,w_)*np.exp(-np.maximum(904-Z,0)/(520+90*i));c=mix(c,.62*k*sat(.85+.2*G3),(74,60,54));r=r-.05*k
+   R=np.hypot(X-x,(Z-904)*1.007);wob=9*G2+4*G3;d=X-x-wob-6*np.sin(Z/140+i);w_=22+.05*(904-Z);k=step(904-Z,4,30)*ga(d,w_)*np.exp(-np.maximum(904-Z,0)/(520+90*i));c=mix(c,.62*k*sat(.85+.2*G3),(74,60,54));r=r-.05*k
    k=np.exp(-(np.hypot((X-x-20)/210,(Z-330)/190))**2)*step(G1+.6*G2+.4,-.4,1.5);c=mix(c,.42*k,(92,76,68)) # the stain spreads on the flat slope
    c=mix(c,.70*ga(R-24,5.),(92,82,74));h=h+.05*ga(R-27,4.);hole=step(-R,-21.8,-20.6);c=mix(c,.94*hole,(22,18,16));r=r+.08*hole;c=mix(c,.55*ga(R-30,3.)*step(G4,-.5,1.),(188,178,164))
+ if end and not inside:R=np.hypot(np.abs(Y)-286,Z-134);c=mix(c,.6*ga(R-34,7.)*step(G4,-.6,1.),(92,82,74));k=step(-R,-30.8,-29.);c=mix(c,.94*k,(22,18,16));r=r+.08*k # the two holes at the foot, dark at every level
  if inside:c=mix(c,sat(.45+.012*np.abs(p.v-0)) if 'hole' in p.key else np.full(p.shape,.9,'f'),(24,20,18))
  low=230+80*G1+45*G2+18*G3;k=step(low-Z,-120,190);c=mix(c,.66*k,(78,68,61));k=step(120+45*G1+30*G2+14*G3-Z,-20,60);c=mix(c,.62*k,(46,40,36));r=r+.04*k # splash and road dirt, nearly black at the foot
  chip=np.zeros(p.shape,'f')
