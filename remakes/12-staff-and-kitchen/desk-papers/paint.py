@@ -1,7 +1,6 @@
 """Magazine file: pale gray-beige board with browner cut edges and a printed blank label, dark navy bound cover, cream paper. Colors are the old model's. No writing: it stands on many desks. See guide/paint.md."""
 from painter import *
 from functools import lru_cache
-from PIL import Image,ImageDraw,ImageFont
 ga=lambda a,b:np.exp(-(a/b)**2)
 def full(p,c):return np.broadcast_to(np.array(c,'f'),(*p.shape,3)).copy()
 def soft(seed,a,b):
@@ -35,12 +34,12 @@ def board(p,w):
 def cut(p,w):
  own(p);f=grain(p,21,.9);v=grain(p,22,5.);c=full(p,(138,124,100))*(1+.05*f+.05*v)[...,None];r=.84+.03*v;return c,sat(r),0*r,.5+.03*f,folds(p,.09*f+.06*v)
 def cover(p,w):
- own(p);x=p.x*1.;f=grain(p,31,.9)+.5*grain(p,32,2.6);W=grain(p,33,70);c=full(p,(36,36,54))*(1+.05*f+.07*W)[...,None];r=.52+.05*W+.03*f
+ own(p);x=p.x*1.;f=grain(p,31,.9)+.5*grain(p,32,2.6);W=grain(p,33,70);c=full(p,(36,36,54))*(1+.018*f+.045*W)[...,None];r=.52+.05*W+.03*f
  top=step(p.z,357.2,359.4);side=np.maximum(top,step(-p.x,117.5,120.))
  if w:
   k=side*step(grain(p,34,13)+.4*f,.1,1.5);c=mix(c,.42*k,(112,106,100));r=r+.12*k;m=step(grain(p,35,34)+.4*grain(p,36,9),.9,2.);r=r+.08*m;c=mix(c,.10*m,(70,70,84))
  g=ga(p.x-109,1.1)*(np.abs(p.N[...,1])>.8) # hinge groove beside the spine
- c=c*(1-.35*g)[...,None];return c,sat(r),0*r,.5+.006*f,folds(p,.035*f-.7*g+.4*grain(p,37,50))
+ c=c*(1-.35*g)[...,None];return c,sat(r),0*r,.5+.002*f,folds(p,.008*f-.7*g+.12*grain(p,37,50))
 @lru_cache(1)
 def leaves():
  r=np.random.default_rng(5);a=r.normal(size=4096).astype('f');return cv.GaussianBlur(a[None],(0,0),1.1)[0]*1.9,cv.GaussianBlur(a[None,::-1].copy(),(0,0),5.)[0]*4

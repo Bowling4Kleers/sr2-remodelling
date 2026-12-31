@@ -29,9 +29,9 @@ def model():
  lo,up=cover(3.8),cover(360.)
  with part('cover'):
   _,c=sheet('c','cover',np.array([at(lo[:,0],lo[:,1],3.8),at(up[:,0],up[:,1],360.)]),'File',rows=[0,1],tol=t);k=list(c)[:-1]
-  poly('t','cover',at(up[k,0],up[k,1],360.),up[k,:2],mat='File');poly('b','cover',at(lo[k,0],lo[k,1],3.8),lo[k,:2],mat='File',dens=.6)
+  poly('t','cover',at(up[k,0],up[k,1],360.),up[k,:2],mat='File') # its foot stands in the floor of the box, never seen
  y=lambda x,z,m:-31.6+m*(lean(x,z)-w-.9+31.6) # sheets as one block, the lines between the stacks are painted: every level shows the same
  C=[(-113,0),(115.6,0),(115.6,1),(-113,1),(-113,0)];ix=list(range(5))
  with part('papers'):
   R=np.array([at([x for x,_ in C],[y(x,z,m) for x,m in C],z) for z in(3.7,351.5)]);sheet('s','paper',R,'File',rows=[0,1],cols=ix)
-  for nm,r,z in(('t',1,351.5),('b',0,3.7)):poly(nm,'paper',R[r][ix[:-1]],np.array([(C[i][0],y(C[i][0],z,C[i][1])) for i in ix[:-1]]),mat='File',dens=1. if r else .6)
+  for nm,r,z in(('t',1,351.5),):poly(nm,'paper',R[r][ix[:-1]],np.array([(C[i][0],y(C[i][0],z,C[i][1])) for i in ix[:-1]]),mat='File',dens=1. if r else .6)
