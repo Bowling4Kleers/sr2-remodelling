@@ -16,7 +16,7 @@ def spaced():
  q=np.linspace(-pi,pi,8001);r,b=section(q=q);t=np.unwrap(np.arctan2(np.diff(b),np.diff(r)));l=np.hypot(np.diff(r),np.diff(b))
  k=np.convolve(np.abs(np.gradient(t)),np.ones(121)/121,'same')/np.maximum(l,1e-6);w=l*(np.sqrt(np.clip(k,1e-4,.05))+.10*((r[1:]>RC+50)&(np.abs(b[1:])<24)));w=(w+w[::-1])/2
  return np.interp(np.linspace(0,1,M+1),np.r_[0,w.cumsum()]/w.sum(),q)
-Q=spaced();COL=(range(0,61,2),(0,7,15,22,27,30,33,38,45,53,60),(0,10,20,30,40,50,60),(0,10,20,30,40,50,60))
+Q=spaced();COL=(range(0,61,2),(0,7,15,22,27,30,33,38,45,53,60),(0,7,15,22,30,38,45,53,60),(0,10,20,30,40,50,60))
 def sweep(name,kind,t,secs,rows,cols,edge=False):
  "Section carried round the ring; one (radius, depth) pair per angle."
  t=np.radians(t);P=np.array([S0(r*np.cos(a),r*np.sin(a),b) for a,(r,b) in zip(t,secs)]);uv=flat(P)
@@ -33,7 +33,8 @@ def bands():
    with part(f'band{i}'):sweep('b','cloth',(m-HALF,m+HALF),[(RC+(s[0]-RC)*k,s[1]*k)]*2,(0,1),COL[lod])
    continue
   o,j=section(3.,14.),section(-2.,0.);t=np.r_[m-HALF,m-HALF,np.linspace(m-HALF+.25,m+HALF-.25,5),m+HALF,m+HALF];s=[j,section(2.,13.)]+[o]*5+[section(2.,13.),j]
-  with part(f'band{i}'):sweep('b','cloth',t,s,((0,1,3,4,5,7,8),(0,2,4,6,8),(0,2,6,8))[lod],COL[lod],True)
+  if lod==2:s=[(RC+(r-RC)*1.03,b*1.03) for r,b in s] # stays outside the ring, which is a little larger at this level
+  with part(f'band{i}'):sweep('b','cloth',t,s,((0,1,3,4,5,7,8),(0,2,4,6,8),(0,2,4,6,8))[lod],COL[lod],True)
 def rope():
  q=np.linspace(-2.35,2.35,9);rows=(range(0,33,2),(0,3,6,10,13,16,19,22,26,29,32),(0,6,13,19,26,32),(0,11,21,32))[lod];cols=((0,1,2,3,4,5,6,7,8),(0,2,4,6,8),(0,4,8),(0,4,8))[lod];k=(1,1.05,1.25,1.4)[lod]
  for i,m in enumerate(MID):
