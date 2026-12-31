@@ -1,4 +1,5 @@
-"""Closed head steel drum. Millimetres, standing on z 0. Height, width, hoop heights and the plug are the old model's (a drum 1.2 times life size); rims, plugs and hoops follow the photos."""
+"""Closed head steel drum. Millimetres, standing on z 0. Height, width and hoop heights are the old model's (a drum 1.2 times as wide as a real one); rims, plugs and hoops follow ISO 15750-2 and the photos."""
+import math
 M=72;Q=np.linspace(0,2*pi,M+1)-pi/2 # starts at the front
 def lay(name,kind,P,uv,r,c,dens=1.):
  "Grid of points with given flat places; keeps rows r and columns c."
@@ -26,14 +27,42 @@ def side():
  for h in(0,36):lay(f'wall{h}','drum',P,uv,r,COL(h))
 def head(name,up):
  q=np.array([(r,z) for r,z,_ in HEAD],float);k=(1,1.004,1.004,1.006)[lod];X,Y=q[:,:1]*k*np.cos(Q),q[:,:1]*k*np.sin(Q);Z=q[:,1:]*np.ones(M+1);P=np.stack([X,Y,895-Z if up else Z],-1)
- r=[i for i,s in enumerate(HEAD) if s[2]>=lod and(up or s[2]>0 or i==len(HEAD)-1)];c=[*COL(0),*COL(36)[1:]];o=np.stack([X,Y],-1).reshape(-1,2).min(0);lay(name,'drum',P,np.stack([X,Y],-1),r,c)
- c=list(c)[:-1];j=r[-1];add(P[j][c],[tuple(range(len(c)))],np.stack([X,Y],-1)[j][c]-o,cur['share']+'/'+name)
-def plug(name,x,y,r,turned):
- f=Fr((x,y,878.4),(1,0,0),(0,1,0)).at(0,0,0,turned)
- with part(name,3):turn('ring','steel',[(r+5,-1),(r+4,6),(r-2,7.5),(r-5,6),(r-6,2.5),(0,2.5)] if lod<3 else [(r+4.6,-1),(r+4,6),(0,6)],f,n=32,**({} if lod<3 else dict(tol=.2,least=8)))
- for i in(0,1):
-  with part(f'{name}lug{i}',0):
-   a=r-9;w=r*.11;L=[(-a,-w),(a,-w),(a,w),(-a,w),(-a,-w)];plate('lug','steel',L,4.6 if i else 4.4,f.at(0,0,2.,90*i),.8)
+ r=[i for i,s in enumerate(HEAD) if s[2]>=lod and(i<len(HEAD)-1 if up else s[2]>0 or i==len(HEAD)-1)];c=[*COL(0),*COL(36)[1:]];o=np.stack([X,Y],-1).reshape(-1,2).min(0);lay(name,'drum',P,np.stack([X,Y],-1),r,c)
+ c=list(c)[:-1];j=r[-1];B=P[j][c];F=[tuple(range(len(c)))]
+ if up and lod<3: # openings under the plugs
+  from mathutils.geometry import delaunay_2d_cdt as cdt
+  L=[B]+[np.c_[np.array([px,py])+circle(pg-1,n=(24,12,8)[lod])[:-1],np.full((24,12,8)[lod],878.5)] for _,px,py,*_o,pg in PLUGS[:2 if lod<2 else 1]];B=np.concatenate(L);n=np.r_[0,np.cumsum([len(q) for q in L])]
+  v,_,F,ov,*_r=cdt([tuple(q[:2]) for q in B],[],[list(range(a,b)) for a,b in zip(n,n[1:])],2,1e-4);assert len(v)==len(B);B=B[[k[0] for k in ov]];F=[tuple(t) for t in F]
+  g=lambda t:np.cross(np.r_[B[t[1],:2]-B[t[0],:2],0],np.r_[B[t[2],:2]-B[t[0],:2],0])[2];F=[t if g(t)>0 else t[::-1] for t in F]
+ add(B,F,B[:,:2]-o,cur['share']+'/'+name)
+PLUGS=(('large',0,-258,31.75,34.05,90,27.1,2.,30.),('small',0,278,19.05,20.8,0,10.1,3.5,18.5))
+# name, place (shares of the lid after ISO 15750-2: opposite each other), then life size off the maker's drawings S-250 (2005) and S-200 (1990):
+# half across flats, radius that cuts the corners, where a corner points, cup, radius of its rolled lip, rubber ring
+def rim(ap,R,a0):
+ "Hexagon whose corners are cut by a circle, closed."
+ d=pi/6-math.acos(ap/R);t=[radians(a0)+pi/3*i+q*d for i in range(6) for q in(-1,0,1)];return np.array([(R*cos(a),R*sin(a)) for a in t+t[:1]])
+def arc(r,z,q,a,b,n=3):t=np.radians(np.linspace(a,b,n+1));return [(r+q*cos(k),z+q*sin(k)) for k in t]
+def plug(name,x,y,ap,R,a0,h,lip,g):
+ """Pressed steel plug: rim, rolled lip and deep cup are one sheet, on a rubber ring; the large one has a waisted grip bar. The edge of the opening is pressed up out of the head."""
+ f=Fr((x,y,878.4),(1,0,0),(0,1,0));L=rim(ap,R,a0);u=(g-1.5)/ap;deep=lod<(3 if name=='large' else 2)
+ with part('drum',3):turn(name+'neck','drum',[(g+7,-1.6),(g+5.5,1.6),(g+3,2.6),(g-3,2.6)],f,n=32)
+ f=Fr((x,y,879.4),(1,0,0),(0,1,0)) # the rim stands on the ring, 5 mm over the neck on the drawing
+ with part(name,3):
+  _,c=sheet('edge','steel',np.array([f(L[:,0]*a,L[:,1]*a,z) for a,z in((u,4.4 if lod<2 else .5),(.99,4.5),(1,4.9),(1,5.9),(.985,6.3))]),M0,1.,'u',1.,(3,6),even=True);I=L[c[:-1]]*.985
+  H=circle(h+(lip,lip,0,0)[lod],n=(24,12,8)[lod])[:-1] if deep else ()
+  poly('top','steel',f(I[:,0],I[:,1],6.3),I,[(f(H[:,0],H[:,1],6.3),H)] if len(H) else (),dens=1.5)
+ if deep:
+  if lod<2:
+   with part(name,1,orient=False):turn('cup','steel',[(h+lip+.9,6.1)]+arc(h+lip,6.2-lip,lip,90,180)+arc(h-2.6,-8.7,2.5,0,-90)+[(0,-11.2)],f,n=24)
+  else:
+   with part(name,2,orient=False): # far away the cup hangs straight on the edge of the hole
+    C=[circle(r,n=8) for r in(h,h-1)];sheet('cup1','steel',np.array([f(c[:,0],c[:,1],z) for c,z in zip(C,(6.3,-11.2))]),rows=[0,1],cols=range(9));poly('cup2','steel',f(C[1][:-1,0],C[1][:-1,1],-11.2),C[1][:-1])
+ if lod<2:
+  with part(name,1):turn('seal','rubber',[(g-.4,1.2),(g,2.8),(g-.4,4.6)],f,n=32)
+ if name=='large' and deep:
+  t=np.radians([-19.6,-10,0,10,19.6]);e=np.stack([26.3*np.cos(t),26.3*np.sin(t)],1);q=np.concatenate([[(0,-4.6)],e,[(0,4.6)],-e,[(0,-4.6)]]);O=[(q,0),(q,9.6),(inset(q,.7),11.4),(inset(q,2.5),12.2)]
+  with part(name+'bar',2):
+   _,c=sheet('bar','steel',np.array([f(o[:,0],o[:,1],z-11.2) for o,z in O]),M0,1.,'u',1.,(4 if lod<1 else 2,4),even=True,cols=None if lod<2 else [0,1,5,6,7,11,12]);o,z=O[-1];poly('bartop','steel',f(o[c[:-1],0],o[c[:-1],1],z-11.2),o[c[:-1]])
 def model():
  with part('drum'):side();head('top',True);head('foot',False)
- plug('large',0,-247,43,20);plug('small',12,262,21,50)
+ for q in PLUGS:plug(*q)
