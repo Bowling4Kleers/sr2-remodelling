@@ -75,13 +75,13 @@ def satin(p,w):
 def darkzinc(p,w):
  c,r,m,h,s=darkpaint(p,0);k=sat(sat(p.crest)*.8+.6*step(spots(p,7,1.2,.18),0,.4))*w;c=mix(c,.7*k,(162,158,150));m=.8*k;r=r*(1-k)+.36*k;return c,sat(r),sat(m),h,s
 def card(p,w):
- k=36;W,H=p.t['w'],p.t['h'];im=Image.new('RGB',(int(W*k),int(H*k)),(208,202,182));d=ImageDraw.Draw(im);d.text((W*k/2,H*k*.53),CARDS.get(p.key.split('/')[0],''),font=font('courbd.ttf',int(9.6*k)),fill=(44,42,46),anchor='mm');c,r,m,h,s=paperlike(p,im,w,(196,188,164),.6)
+ k=36;W,H=p.t['w'],p.t['h'];im=Image.new('RGB',(int(W*k),int(H*k)),(224,218,200));d=ImageDraw.Draw(im);d.text((W*k/2,H*k*.53),CARDS.get(p.key.split('/')[0],''),font=font('courbd.ttf',int(9.6*k)),fill=(9,9,11),anchor='mm',stroke_width=4);c,r,m,h,s=paperlike(p,im,w,(196,188,164),.6)
  if w:v=p.v;k=np.exp(-np.minimum(v,H-v)/2.2)*sat(.5+.6*cl(p,6.,21));c=mix(c,.5*k,(128,106,72))
  return c,sat(r),m,h,s
 def lowered(p):
- "The cases stand on a base: marks that belong to a case's foot start at its lower fold, 80 mm up."
+ "The cases stand on a base: marks that belong to a case's foot start at its lower fold, 4 inches up."
  import copy
- q=copy.copy(p);q.z=p.z-66;return q
+ q=copy.copy(p);q.z=p.z-87.6;return q
 _white=white
 def white(p,w):
  """White case, and the details a real one shows: folded corner seams, the joint of the two half cases, spot welds, rust where water sits in the folds."""
@@ -99,20 +99,21 @@ def white(p,w):
   d=np.hypot((y-X)*end_+1e4*(end_<.5),z-Z)*(1+.25*f2);k=step(d,9,6);k2=ga(d-12,5.);c=mix(c,.8*k2,(74,58,46));c=mix(c,.9*k,(140,134,124));m=m+.6*k;h=h-.3*k;t_=ga((y-X)*end_+1e4*(end_<.5),2.4)*step(z,Z,Z-10)*np.exp(-np.maximum(Z-z,0)/70);c=mix(c,.6*t_,(142,98,60))
  g=np.exp(-((np.abs(y)-0)/250)**2)*np.exp(-np.abs(z-395)/22)*end_*sat(.4+.6*f1);c=mix(c,.42*g,(112,104,90));r=r+.15*g # dust the louvres breathe out
  return c,sat(r),sat(m),h,s
-ZL=80.
+ZL=101.6
 def vent(p,w):
- "Louvre plate: same enamel in its own coat, dust under every slot, rust round the screws."
- c,r,m,h,s=enamel_(p,w,(186,189,184));y,z=p.y,p.z-292.;f2=cl(p,2.2,22)
- for Z in(-52,-26,0,26,52):
-  k=ga(z-Z-7.5,1.6)*step(np.abs(y),188,182);h=h+.3*k;c=c*(1+.05*k)[...,None]
-  if w:k=np.exp(-np.maximum(Z-4.5-z,0)/6.)*step(z,Z-3.,Z-6.)*step(np.abs(y),192,180)*sat(.5+.6*f2);c=mix(c,.55*k,(104,95,80));r=r+.2*k
+ "Louver plate: enamel in its own coat, dust under every hood, rust round the six screws."
+ y=np.abs(p.y)-344.;z=p.z-300.
+ if p.key.endswith('v_top'): # behind the hoods: their shadow must not stand as black bars on the plate where the far levels have no hoods, only a line under each mouth stays
+  for i_ in range(6):Z=-85.+30.*i_;k=step(np.abs(y),104.5,101.5)*step(z,Z-7,Z-1)*step(z,Z+23,Z+20);l_=.86-.40*ga(z-Z+2.,2.4);p.ao=np.where(k>.02,p.ao+(np.maximum(p.ao,l_)-p.ao)*k,p.ao);p.crease=p.crease*(1-k)
+ c,r,m,h,s=enamel_(p,w,(186,189,184));f2=cl(p,2.2,22);e=np.sign(p.y)*np.sign(p.x)
  if not w:return c,sat(r),m,h,s
- sl=np.zeros(p.shape,'f')
- for Z in(-52,-26,0,26,52):sl=np.maximum(sl,step(np.abs(z-Z),4.9,4.1)*step(np.abs(y),184.6,183.4))
+ k=np.zeros(p.shape,'f')
+ for i_ in range(6):Z=-85.+30.*i_;k=np.maximum(k,np.exp(-np.maximum(Z-z,0)/5.)*step(z,Z+.6,Z-.6)*step(np.abs(y),101,92)*sat(.45+.6*f2)) # dust the air leaves below each mouth
+ c=mix(c,.55*k,(104,95,80));r=r+.2*k
  q=soil(p);k=np.zeros(p.shape,'f')
- for Y in(-217,217):
-  for Z in(-76,76):d=np.hypot(y-Y,z-Z)+1.4*f2;k=np.maximum(k,step(d,13,6));t_=ga(y-Y,2.)*step(z,Z,Z-6)*np.exp(-np.maximum(Z-z,0)/22);k=np.maximum(k,.8*t_)
- c=mix(c,.62*k*sat(.6+.5*f2),(138,92,54));r=r+.2*k;c,r,m,h=chipped(p,q,c,r,m,h,.9*sat(p.crest)*sat(.2+.8*f2),.2,3.6,(152,150,143));k=arcs(p,y,z,91,26,230,90,(12,80),(.3,.8),.4);c=mix(c,.5*k,(140,137,128));h=h-.05*k;c,r,m,h,s=dirt(p,q,c,sat(r),m,h,s);return mix(c,.97*sl,(20,19,17)),r+.2*sl,m,h-.3*sl,s # slots stay black where a far level no longer cuts them
+ for Y in(-111.1,111.1):
+  for Z in(-94.5,0,94.5):d=np.hypot(y-Y,z-Z)+1.4*f2;k=np.maximum(k,step(d,10,5.5));t_=ga(y-Y,1.7)*step(z,Z,Z-5)*np.exp(-np.maximum(Z-z,0)/16);k=np.maximum(k,.8*t_)
+ c=mix(c,.62*k*sat(.6+.5*f2),(138,92,54));r=r+.2*k;c,r,m,h=chipped(p,q,c,r,m,h,.9*sat(p.crest)*sat(.2+.8*f2),.2,3.6,(152,150,143));k=arcs(p,y,z,91,26,115,100,(12,60),(.3,.8),.4);c=mix(c,.5*k,(140,137,128));h=h-.05*k;return dirt(p,q,c,sat(r),m,h,s)
 def base(p,w):
  c,r,m,h,s=base_(p,w)
  return c,r,m,h,s
@@ -123,11 +124,65 @@ def base_(p,w):
  q=soil(p);f1,f2=cl(p,.9,21),cl(p,2.4,22);k=np.exp(-np.maximum(z-8,0)/16)*sat(.6+.5*f2);c=mix(c,.62*k,(118,108,90));r=r+.25*k;k=ga(z-(36+5*f1),3.)*sat(.2+.7*f2);c=mix(c,.34*k,(112,104,90))
  k=arcs(p,u,z-46,31,150,2100,34,(14,150),(.8,3.2),.16);c=mix(c,.62*k,(122,117,108));r=r+.1*k;c,r,m,h=chipped(p,q,c,r,m,h,.8*sat(p.crest)*sat(.2+.8*f2)+.35*np.exp(-np.maximum(z-8,0)/10)*sat(f1),.5,4.,(142,138,130));return dirt(p,q,c,sat(r),m,h,s)
 def maker(p,w):
- "Engraved black name plate: white letters cut through the black skin."
- W,H=170.,62.;k=18;im=Image.new('L',(int(W*k),int(H*k)),0);d=ImageDraw.Draw(im);L=wordmark((255,255,255),96,22,(0,0,0),.95).convert('L').resize((96*k,22*k));im.paste(L,(37*k,5*k));d.text((85*k,33.5*k),'LABORATORY FURNITURE',font=A_(8.4*k),fill=255,anchor='mm');d.line((12*k,41.5*k,158*k,41.5*k),fill=255,width=int(.7*k))
- d.text((12*k,51*k),'MODEL  LI-60',font=A_(6.6*k),fill=255,anchor='lm');d.text((158*k,51*k),'MADE IN STILWATER',font=A_(5.2*k),fill=255,anchor='rm');d.rounded_rectangle((3*k,3*k,(W-3)*k,(H-3)*k),int(2*k),outline=255,width=int(.6*k))
- c,r,m,h,s=plastic(p,w,(34,34,34),.36,relief=5.);X=(430-p.y)+W/2;Z=p.z-660+H/2;t=stamp(p,im,W,H,np.clip(X,0,W),np.clip(Z,0,H))/255*step(-p.N[...,0],.7,.95);f2=cl(p,3.,22)
- c=mix(c,(.92-.18*w*sat(f2))*t,(212,208,196));h=h-.2*t;r=r+.2*t
- if w:q=soil(p);k=arcs(p,p.y-430,p.z-660,17,30,90,32,(6,50),(.2,.6),.5);c=mix(c,.5*k,(116,113,106));k=sat(1.-np.minimum(np.minimum(X,W-X),np.minimum(Z,H-Z))/4.)*sat(.3+.7*f2);c=mix(c,.4*k,(120,112,96));r=r+.15*k;return dirt(p,q,c,sat(r),m,h,s)
- return c,sat(r),m,h,s
+ "Slanted aluminium maker's plate: red field with the emblem, red letters and line, number struck in by hand. Laid out after the Hamilton plate."
+ k=60;W,H=76.2,18.2;im=Image.new('L',(int(W*k),int(H*k)),0);d=ImageDraw.Draw(im);X=lambda a:(a+W/2)*k;Y=lambda b:(H/2-b)*k;S=lambda a,b:(X(a),Y(b)) # a to the right, b up, from the middle
+ d.polygon([S(-39,-9.2),S(-22.9,-9.2),S(-20.6,-7.4),S(-19.4,-5.2),S(-11.9,9.2),S(-39,9.2)],fill=255);d.polygon([S(-32.2,-3.9),S(-29.,3.),S(-18.9,3.),S(-22.1,-3.9)],fill=0) # field and slanted emblem
+ for a in(-28.9,-24.6):pass
+ d.line((*S(-27.2,-4.2),*S(-26.2,-1.1)),fill=255,width=int(.55*k));d.line((*S(-25.,.2),*S(-23.6,3.2)),fill=255,width=int(.55*k));d.line((*S(-26.,-1.1),*S(-25.2,.3)),fill=255,width=int(.3*k))
+ d.line((*S(-16.2,-.35),*S(39,-.35)),fill=255,width=int(.5*k))
+ lt=Image.new('L',im.size,0);ld=ImageDraw.Draw(lt);ld.text(S(12.6,5.4),'ULTOR',font=A_(6.2*k),fill=255,anchor='mm',stroke_width=2);ld.text(S(12.6,1.35),'STILWATER U.S.A.',font=A_(2.7*k),fill=255,anchor='mm',stroke_width=4);n_=Image.new('L',im.size,0);ImageDraw.Draw(n_).text(S(.8,-3.9),'LI60 A00217',font=font('lucon.ttf',int(4.6*k)),fill=255,anchor='mm',stroke_width=5)
+ c,r,m,h,s=metal(p,.35*w,(220,219,214),'Metal041A',8.,.4,.29,.02,.04,0.,.2);U=np.clip(430-p.y+W/2,0,W);V=np.clip(p.z-660+H/2,0,H);on=step(-p.N[...,0],.7,.95);t=stamp(p,im,W,H,U,V)/255*on;t2=stamp(p,n_,W,H,U,V)/255*on;f2=cl(p,3.,22)
+ c=mix(c,t,(150,22,26));m=m*(1-t);r=r*(1-t)+.36*t;h=h+.05*t2+.16*(np.sin(U*.21+.6)+.5*np.sin(U*.47+V*.2))*on;t3=stamp(p,lt,W,H,U,V)/255*on;c=mix(c,.98*t3,(68,2,4));r=r*(1-t3)+.62*t3;h=h-.1*t2;c=mix(c,.99*t2,(7,7,8));r=r*(1-t2)+.7*t2 # letters dyed into the bare aluminium, so no gray veil lies over them; struck-in number filled with black, so that it can be read; on the Hamilton plate it is bare
+ k_=step(np.hypot(430-p.y-34.9,p.z-667.3),.85,.6)*on;c=mix(c,k_,(24,23,23));r=r+(.75-r)*k_;m=m*(1-k_);h=h-.3*k_ # small eyelet in the upper right corner, 1.4 mm wide on the photo
+ if w:
+  q=soil(p);k_=arcs(p,p.y-430,p.z-660,17,26,36,9,(4,30),(.12,.3),.5);c=mix(c,.4*k_*t,(150,146,140));k_=sat(1.-np.minimum(V,H-V)/2.)*sat(.3+.7*f2)*on;c=mix(c,.4*k_,(92,84,72));r=r+.15*k_
+  for a in(-32.4,32.8):e=np.hypot(430-p.y-a,p.z-660.1);k_=step(e,3.4,1.7)*sat(.6+.6*f2)*on;c=mix(c,.6*k_,(96,72,52));r=r+.2*k_;m=m*(1-.6*k_)
+ return c,sat(r),sat(m),h,s
+# own finishes, one for every part
+exec(compile((Path.cwd().parents[1]/'partpaint.py').read_text(encoding='utf8'),'partpaint','exec'))
+def _clean(p,o,f,t):q=f(p,False)[:5];return tuple(b+(a-b)*t for a,b in zip(o,q)) # t = share of the shared wear that stays
+_grain=lambda p,k:np.dstack([n(np.random.default_rng(p.seed+a).standard_normal(p.shape,dtype='f'))*k for a in(7,8)]) # finest molded skin the sheet can hold
+@own('frame under the top',['apron*'])
+def _(p,w,o):
+ c,r,m,h,s=tuned(o,1.,.5,.5,.5,.18);return c/(.45+.55*sat(p.ao*1.25))[...,None],r,m,h,s # the shadow under the top stays in the shadow map, the enamel itself is even
+@own('leveling feet',['foot*'])
+def _(p,w,o): # black ring of the foot, even and dull
+ c,r,m,h,s=o;a=n(cv.GaussianBlur(np.random.default_rng(p.seed+3).standard_normal(p.shape,dtype='f'),(0,0),1.1));return c*.33*(1+.13*a)[...,None],np.clip(r,.5,.9)+.03*a,m,h,s+_grain(p,.1)
+@own('wire pulls')
+def _(p,w,o): # satin plating, rubbed bright by hands on the outside of the bow, dirt only in the inner corners
+ c,r,m,h,s=metal(p,False,(200,199,196),'Metal041A',4.,.8,.21,.03,.06,0.,.5)
+ if w:q=soil(p);k=sat(.95-p.ao)*sat(.5+.5*q.film);c=mix(c,.55*k,(70,60,48));r=r+.2*k;m=m*(1-.4*k);k=step(spots(p,9,1.,.004),0,.4);c=mix(c,.7*k,(98,72,48));r=r+.3*k;m=m*(1-.6*k)
+ return c,sat(r),sat(m),h,s
+@own('card frames',['holder?'])
+def _(p,w,o): # satin nickel, brushed straight across the whole frame as on the photo, dirt only against the rolled edges
+ c,r,m,h,s=metal(p,False,(190,190,184),'Metal041A',2.,.1,.33,.004,.01,0.,.0);tb=np.random.default_rng(p.seed+5).standard_normal((900,40)).astype('f');tb=tb+.8*cv.GaussianBlur(tb,(0,0),sigmaX=.01,sigmaY=3.)*3;a=cv.remap(tb,np.asarray(np.mod(np.abs(p.x)/9.,39),'f'),np.asarray(np.mod(p.z/.07,899),'f'),cv.INTER_LINEAR)*.6;c=np.median(c.reshape(-1,3),0)*(1+.04*a)[...,None];r=.33+.03*a;h=h+.002*a
+ if w:q=soil(p);k=sat(.9-p.ao)*sat(.4+.5*q.film);c=mix(c,.5*k,(72,62,50));r=r+.15*k;m=m*(1-.35*k);k=step(spots(p,9,.8,.004),0,.4);c=mix(c,.6*k,(110,90,66));r=r+.2*k
+ return c,sat(r),sat(m),h,s
+@own('card frames',['card7'])
+def _(p,w,o): # the empty one: bare dark drawer behind the frame
+ f=np.ones(p.shape,'f');return np.ones((*p.shape,3),'f')*np.array((38,35,34),'f'),.62*f,0*f,.5*f,np.zeros((*p.shape,2),'f')
+@own('tape labels')
+def _(p,w,o):
+ c,r,m,h,s=tuned(o,(.90,.97,1.40),.5,None,1.,.8);k=step(o[0].mean(-1),125,80);return mix(c,k,(8,9,20)),sat(r+.3*k),m,h,s # marker ink nearly black, so that the words can be read
+@own('cam locks',['lock*_ring'])
+def _(p,w,o):
+ c,r,m,h,s=metal(p,False,(208,208,207),'Metal041A',3.,.4,.10,.015,.03,0.,.15)
+ if w:q=soil(p);k=sat(p.crease)*sat(.4+.5*q.film);c=mix(c,.5*k,(64,56,46));r=r+.25*k;m=m*(1-.3*k)
+ return c,sat(r),sat(m),h,s
+@own('cam locks',['lock*_plug'])
+def _(p,w,o): # smooth satin face as on the photographed lock: fine turning circles, dirt only at the rim and the keyway
+ c,r,m,h,s=metal(p,False,(186,185,181),'Metal041A',3.,.3,.29,.012,.02,0.,.1);R_=np.hypot(p.u-8.1,p.v-8.1);a=np.sin(R_*7.)+.6*np.sin(R_*11.+1.);c=c*(1+.02*a)[...,None];r=r+.02*a;h=h+.004*a-.9*(R_/8.1)**2+.16*np.exp(-((R_-4.3)/.9)**2);r=r+.012 # face slightly crowned, so that it catches the light on one side as on the photo
+ if w:q=soil(p);k=sat(.9-p.ao)*sat(.4+.5*q.film)+.35*step(R_,7.2,8.1)*sat(.4+.5*q.film);c=mix(c,.5*k,(70,62,51));r=r+.2*k;m=m*(1-.35*k)
+ return c,sat(r),sat(m),h,s
+'''cases, drawers, panels, top, louvers, plate and tapes have a finish of their own above'''
+@own('cases')
+def _(p,w,o):return tuned(o,(1.,1.,1.),.5,.44,.7)
+@own('drawers',['drawer?'])
+def _(p,w,o):return tuned(o,1.,.45,.43,.8)
+@own('kneespace panels',['panel*'])
+def _(p,w,o):return tuned(o,1.,.45,.46,.8,.8)
+@own('base strip')
+def _(p,w,o):return tuned(o,.92,.45,.46,.8)
+@own('resin top')
+def _(p,w,o):return tuned(o,1.,.42,.40,1.)
 if __name__=='__main__':run(globals())
