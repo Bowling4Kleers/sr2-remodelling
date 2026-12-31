@@ -63,8 +63,12 @@ def post(p,w):
  l=ga(x+2*soft(70,0*x,p.z/50),3.5)*web*step((p.z%25)/25,.2,.55)*(1-hole);c=mix(c,.28*l,(98,82,64))
  low=np.exp(-np.maximum(p.z,0)/150);G=grain(p,71,30);k=step(low*1.5+.35*G,.75,1.4);c=mix(c,.55*k,(92,80,62));r=r+.15*k;m=m*(1-.7*k)
  q=soil(p);q.dust=.6*q.dust;return dirt(p,q,c,sat(np.clip(r,.3,.97)),sat(m),h,s,grime=(56,53,44),dust=(150,144,126))
-def bolt(p,w):
- c,r,m,h,s=metal(p,w,(142,139,130),200,.5);m=m+.2
+def zincp(p,w,tone,rusty,skin):
+ "Zinc plated steel, dulled: bolt, washer and nut differ in tone, rust and how scratched they are."
+ c,r,m,h,s=metal(p,w,tone,200,.5);m=m+.2;fine=soft(74,(p.x+.6*p.y)/.32,(p.z+.4*p.y)/.32);c=c*(1+skin*fine)[...,None];r=r+.5*skin*fine
  if not w:return c,r,m,h,s
- k=step(grain(p,72,7)+.4*grain(p,73,2.5),.3,1.2);c=mix(c,.55*k,(110,74,50));return dirt(p,soil(p),c,sat(r+.12*k),sat(m-.4*k),h,s,grime=(48,44,38),dust=(140,132,116))
+ k=step(grain(p,72,7)+.4*grain(p,73,2.5),.3,1.2);c=mix(c,rusty*k,(118,80,54));return dirt(p,soil(p),c,sat(r+.12*k),sat(m-.4*k),h,s,grime=(48,44,38),dust=(140,132,116))
+def bolt(p,w):return zincp(p,w,(176,176,172),.4,.03)
+def nut(p,w):return zincp(p,w,(186,189,188),.35,.01)
+def washer(p,w):return zincp(p,w,(150,148,142),.5,.13)
 if __name__=='__main__':run(globals())

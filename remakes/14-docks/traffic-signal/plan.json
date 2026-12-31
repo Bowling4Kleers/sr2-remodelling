@@ -32,12 +32,11 @@
   "variant": "Chevron alignment sign W1-8 of the US traffic manual, 24 by 30 inch class, on a hot rolled U channel post",
   "why": "Same single black chevron on plain yellow without border, same rounded corners. The hat shaped post with one row of holes is the U channel post in the original texture; the photos show post, bolts and splice.",
   "sources": [
-   "https://mutcd.fhwa.dot.gov/HTM/2003/part2/fig2c-01_longdesc.htm (traffic manual of 2003, sign W1-8)",
-   "https://patents.google.com/patent/US4126403/en (US patent 4126403, Post construction, granted 1978-11-21)",
-   "https://patents.google.com/patent/US5957425/en (US patent 5957425, Safety sign post with breakaway connection, granted 1999-09-28)",
-   "https://www.safetysign.com/products/8411/chevron-alignment-sign",
-   "https://ia.iowadot.gov/erl/current/RS/content_eng/si175.pdf",
-   "Iowa DOT special provision SP-231055, posts and bolts for chevron signs"
+   "https://mutcd.fhwa.dot.gov/HTM/2003/part2/fig2c-01_longdesc.htm",
+   "https://www.safetysign.com/docs/Brimar-Chevron-Alignment-Sign.pdf",
+   "https://dot.ny.gov/document/nucor-standard-capacity-sign-supports",
+   "https://patents.google.com/patent/US4126403/en",
+   "https://www.trafficsafetystore.com/shop/reversible-chevron-symbol-signs-w1-8-24-inch-by-30-inch/RS-ALU-W1-8-24Y-HI"
   ],
   "period": {
    "introduced": "by 2003",
@@ -69,33 +68,24 @@
    "mm": [
     773,
     1913,
-    66
+    60
    ],
    "from": "measured on the original mesh, object 60"
   },
   {
-   "what": "real plate",
-   "mm": [
-    610,
-    762,
-    3
-   ],
-   "from": "24 by 30 inch size of the W1-8 sign class; the SR2 plate is 1.27 times as wide"
-  },
-  {
-   "what": "plate edge",
-   "mm": 4,
-   "from": "real aluminium sheet is thin; the 18 of the original is kept as the gap to the post plus sheet"
+   "what": "sheet of the plate",
+   "mm": 3.5,
+   "from": "real sheet is .080 to .125 in, 2 to 3.2 mm, plus the film; the 18 of the original would be a board"
   },
   {
    "what": "corner radius",
-   "mm": 58,
-   "from": "read from the original front view, 5 of 84 px, against photo g14-sign-face"
+   "mm": 42,
+   "from": "read from the original front view; the bulletin gives 1.5 in, 38 mm"
   },
   {
-   "what": "hole pitch in the post",
+   "what": "pitch of the holes",
    "mm": 25,
-   "from": "one inch pitch of the photographed channel post"
+   "from": "New York drawing sheet 1: 3/8 in holes on 1 in centres"
   },
   {
    "what": "bolt",
@@ -103,170 +93,162 @@
     8,
     64
    ],
-   "from": "5/16 by 2 1/2 inch zinc plated bolts in the Iowa provision"
+   "from": "5/16 by 2 1/2 in, shop page of the bolt"
+  },
+  {
+   "what": "washer",
+   "mm": 22,
+   "from": "shop page: 0.87 in across"
   }
  ],
  "views": {
   "front": [
-   "g14-sign-face"
+   "sign-left"
   ],
   "back": [
-   "g14-sign-pat99"
+   "sign-rear",
+   "post-whole"
   ],
   "side": [
-   "g14-sign-post",
-   "g14-sign-kit",
-   "g14-sign-pat78"
+   "post-section",
+   "bolt-long"
   ],
   "top": [
-   "g14-sign-post"
+   "post-three"
   ],
   "underside": [
-   "g14-sign-pat78"
+   "post-section"
   ]
  },
  "parts": [
   {
    "id": "plate",
-   "shape": "Aluminium sheet 4 thick with 58 corner radius, one corner bent back by 25, a shallow dent with ring crease left of the middle, burr on the edge",
+   "shape": "Aluminium sheet 3.5 thick with 42 corner radius, lower right corner bent forward a little, one black chevron printed on yellow film, bare cloudy rear",
    "size_mm": [
     773,
     925,
     29
    ],
-   "joins": "Held on the post by two bolts, stands 14 in front of the post face through two spacers",
+   "joins": "Lies on both flanges of the post, two bolts go through it",
    "photos": [
-    "g14-sign-face"
+    "sign-left",
+    "sign-rear"
    ],
    "material": "faded yellow sheeting",
    "details": [
     "bent corner",
-    "dent",
-    "chipped rim showing grey metal"
-   ]
-  },
-  {
-   "id": "chevron-print",
-   "shape": "Black chevron band 0.1 thick over the yellow film, arms 230 wide, cracks follow the dent",
-   "size_mm": [
-    470,
-    810,
-    1
-   ],
-   "joins": "Printed film on the plate front",
-   "photos": [
-    "g14-sign-face"
-   ],
-   "material": "faded yellow sheeting",
-   "details": [
-    "arm width 230",
-    "small gravel chips",
-    "crackle"
-   ]
-  },
-  {
-   "id": "plate-back",
-   "shape": "Bare sheet rear with cloudy oxidation, a paper inspection sticker and dull roller lines",
-   "size_mm": [
-    773,
-    925,
-    1
-   ],
-   "joins": "Rear face of the plate",
-   "photos": [
-    "g14-sign-post",
-    "g14-sign-pat99"
-   ],
-   "material": "dull zinc metal",
-   "details": [
-    "cloud stains",
-    "scraped line where the post rubs"
+    "rim chipped to grey metal",
+    "black chevron"
    ]
   },
   {
    "id": "post",
-   "shape": "Hot rolled hat channel, 95 wide over both flanges and 48 deep, wall 4, flanges folded outward, one row of 10 holes on a 25 pitch through the middle web, real open holes in the first level; leans 1.5 degrees and is twisted 2 degrees",
+   "shape": "Rolled hat channel, 95 over both flanges and 46 deep, wall 4, one row of holes every 25 on the flat web",
    "size_mm": [
     95,
     1774,
-    48
+    46
    ],
-   "joins": "Drives into the ground, carries the plate",
+   "joins": "Stands in the ground, carries the plate",
    "photos": [
-    "g14-sign-post",
-    "g14-sign-kit",
-    "g14-sign-pat99"
+    "post-whole",
+    "post-section",
+    "post-three"
    ],
    "material": "dull zinc metal",
    "details": [
-    "open holes",
-    "flared flanges",
-    "hammered top edge"
+    "dark round holes",
+    "flanges turned outward",
+    "square sawn ends"
    ],
    "period": {
     "introduced": "by 1978",
-    "source": "https://patents.google.com/patent/US4126403/en (US patent 4126403, Post construction, granted 1978-11-21); https://patents.google.com/patent/US5957425/en (US patent 5957425, Safety sign post with breakaway connection, granted 1999-09-28)",
-    "note": "Hat shaped channel post with a row of holes, bolted splice and ground piece."
+    "source": "https://patents.google.com/patent/US4126403/en",
+    "note": "Hat shaped channel post with a row of holes, bolted."
    }
   },
   {
    "id": "bolts",
-   "shape": "Two hex bolts with fender washers on the front and spacer, washer and nut behind the post",
+   "shape": "Two bolts 5/16 in with hexagon head and a round shank through plate and web",
    "size_mm": [
-    32,
-    75,
-    32
+    15,
+    65,
+    15
    ],
-   "joins": "Through plate and post web at 1180 and 1740",
+   "joins": "Through plate and web at 1120 and 1690",
    "photos": [
-    "g14-sign-kit",
-    "g14-sign-post",
-    "g14-sign-pat99"
+    "bolt-long",
+    "bolt-side",
+    "post-section"
    ],
    "material": "dull zinc metal",
    "details": [
-    "spacer 14 long",
-    "nut with bolt end 9 free",
-    "rust drip under the washer"
+    "hexagon head",
+    "thread end behind the nut",
+    "rust drip under the head"
    ],
    "period": {
     "introduced": "by 1978",
-    "source": "https://patents.google.com/patent/US4126403/en (US patent 4126403, Post construction, granted 1978-11-21); https://patents.google.com/patent/US5957425/en (US patent 5957425, Safety sign post with breakaway connection, granted 1999-09-28)",
-    "note": "Hat shaped channel post with a row of holes, bolted splice and ground piece."
+    "source": "https://patents.google.com/patent/US4126403/en",
+    "note": "Hat shaped channel post with a row of holes, bolted."
    }
   },
   {
-   "id": "ground-end",
-   "shape": "Pointed post end with a collar of pushed up dirt and rust, plus a splice stub with two bolts on one of the copies",
+   "id": "washers",
+   "shape": "Four flat round washers, 1.6 thick, one under each head and one under each nut",
    "size_mm": [
-    120,
-    220,
-    90
+    22,
+    2,
+    22
    ],
-   "joins": "Below the visible foot",
+   "joins": "Flat on the plate in front and on the web behind",
    "photos": [
-    "g14-sign-kit",
-    "g14-sign-post",
-    "g14-sign-pat78"
+    "washer-face",
+    "washer-set"
    ],
    "material": "dull zinc metal",
    "details": [
-    "cut point",
-    "splice stub",
-    "dirt collar"
+    "round",
+    "flat both sides",
+    "rusty edge"
    ],
    "period": {
     "introduced": "by 1978",
-    "source": "https://patents.google.com/patent/US4126403/en (US patent 4126403, Post construction, granted 1978-11-21); https://patents.google.com/patent/US5957425/en (US patent 5957425, Safety sign post with breakaway connection, granted 1999-09-28)",
-    "note": "Hat shaped channel post with a row of holes, bolted splice and ground piece."
+    "source": "https://patents.google.com/patent/US4126403/en",
+    "note": "Hat shaped channel post with a row of holes, bolted."
+   }
+  },
+  {
+   "id": "nuts",
+   "shape": "Two hexagon nuts 5/16 in behind the web, six flat sides 12.7 across, 6.9 thick, threaded through",
+   "size_mm": [
+    15,
+    7,
+    15
+   ],
+   "joins": "Screwed on the bolts, press on the rear washers",
+   "photos": [
+    "nut-top",
+    "nut-face"
+   ],
+   "material": "dull zinc metal",
+   "details": [
+    "six flat sides",
+    "bolt end stands out",
+    "rust in the corners"
+   ],
+   "period": {
+    "introduced": "by 1978",
+    "source": "https://patents.google.com/patent/US4126403/en",
+    "note": "Hat shaped channel post with a row of holes, bolted."
    }
   }
  ],
  "fasteners": [
   {
    "id": "sign-bolts",
-   "type": "hex bolt with washer, spacer and nut",
-   "head": "hex 13, washer 32",
+   "type": "hex bolt 5/16-18 with two washers and nut",
+   "head": "hex 12.7, washer 22",
    "drive": "wrench",
    "finish": "zinc plated, stained by rust",
    "size_mm": [
@@ -274,10 +256,11 @@
     64
    ],
    "count": 2,
-   "where": "through plate and post at 1180 and 1740",
+   "where": "through plate and post at 1120 and 1690",
    "photos": [
-    "g14-sign-kit",
-    "g14-sign-post"
+    "bolt-long",
+    "nut-top",
+    "washer-face"
    ]
   }
  ],
@@ -290,25 +273,14 @@
    "id": "chevron",
    "text": "one black chevron, no words",
    "symbol": "W1-8 chevron of the US traffic manual",
-   "source": "original texture and photo g14-sign-face",
-   "size_mm": "470 x 810",
+   "source": "original texture and photo sign-left",
+   "size_mm": "489 x 868",
    "place": "plate front",
    "sits": "printed flat, 0.1",
    "brand": "public road sign",
    "brand_file": "none",
-   "brand_texture": "sign sheet texture of the original, tile with the black arrow"
-  },
-  {
-   "id": "back-stamp",
-   "text": "ULTOR 04",
-   "symbol": "plain stencil letters",
-   "source": "library.py brand road gives no game mark for a sign maker, so the rule leads to ULTOR",
-   "size_mm": "letter height 14",
-   "place": "lower left of the plate back",
-   "sits": "printed flat, half worn",
-   "brand": "ULTOR",
-   "brand_file": "none, plain text",
-   "brand_texture": "none"
+   "brand_texture": "sign sheet texture of the original, tile with the black arrow",
+   "only_here": false
   }
  ],
  "materials": [
@@ -351,7 +323,7 @@
      "how": "round chips 2 to 5"
     }
    ],
-   "uv": "Front face alone at .7 px per mm; black band belongs to the same picture"
+   "uv": "Front face alone at about .7 px per mm; the black band belongs to the same picture"
   },
   {
    "name": "dull zinc metal",
@@ -397,8 +369,7 @@
    "dull zinc metal"
   ],
   "labels and print": [
-   "chevron-print",
-   "plate-back"
+   "plate"
   ],
   "seams and panel gaps": [
    "plate"
@@ -409,9 +380,9 @@
   "hinges and latches": {
    "absent": "rigid sign"
   },
-  "feet and casters": [
-   "ground-end"
-  ],
+  "feet and casters": {
+   "absent": "post goes straight into the ground"
+  },
   "cables and strain relief": {
    "absent": "no cable"
   },
@@ -422,49 +393,47 @@
    "absent": "not lit, only the sheeting shines back when a lamp hits it"
   },
   "back": [
-   "plate-back",
+   "plate",
    "post",
    "bolts"
   ],
   "underside": [
-   "ground-end"
+   "post"
   ]
  },
  "lods": [
   {
-   "triangles": 832,
-   "keeps": "open post holes, bolts, spacers, bent corner and dent"
+   "triangles": 736,
+   "keeps": "round bends of the post, bolts, washers, nuts, bent corner"
   },
   {
-   "triangles": 392,
-   "keeps": "post as hat section with hole picture, bolt heads"
+   "triangles": 320,
+   "keeps": "post as hat section, hexagon heads and nuts"
   },
   {
-   "triangles": 128,
-   "keeps": "post as three faces, plate with rounded corners"
+   "triangles": 192,
+   "keeps": "post as hat section, bolts, washers and nuts as plain pieces, plate with round corners"
   },
   {
    "triangles": 100,
-   "keeps": "plate and post strip"
+   "keeps": "plate, post and front washers"
   }
  ],
  "steps": [
   "Load objects 60 to 63, 110 and 111 and keep the arrow pointing left seen from the front",
-  "Cut the plate with round corners, add dent and bent corner",
-  "Extrude the hat section, punch the 25 pitch holes, lean and twist it",
-  "Set bolts, spacers, washers and nuts; check the 14 gap behind the plate",
-  "Add the pointed ground end and dirt collar",
-  "Unwrap, then paint the yellow and black film with chips and runs",
-  "Paint the back with zinc bloom and the small stamp",
-  "Make the simpler versions with the holes as a cut-out picture"
+  "Cut the plate with round corners and bend the lower right corner forward a little",
+  "Sweep the hat section of the post, holes painted on the flat web",
+  "Set bolts, washers and nuts through plate and web, check that they touch",
+  "Unwrap, then paint the yellow film and the black chevron with chips and runs",
+  "Paint the back and the post as old zinc with dirt and a little lichen",
+  "Make the three simpler levels and compare all four with the original"
  ],
  "proof": [
-  "Front beside g14-sign-face and original py",
-  "Back beside original ny",
-  "Post and bolts beside g14-sign-post",
-  "Side view that shows the gap",
-  "Night test: sheeting shines back softly",
-  "Four levels in clay"
+  "Front beside sign-left and the original front",
+  "Back beside sign-rear and the original back",
+  "Post and bolts beside post-section",
+  "Side view that shows the thin plate",
+  "Four levels in clay and painted"
  ],
  "reuse": [],
  "decisions": [
@@ -482,40 +451,114 @@
    "question": "Which side do the arrows point to?",
    "chosen": "To the left seen from the front, on all six",
    "why": "The texture coordinates of the six objects are the same; only their turn in the world differs, so one model serves all"
-  },
-  {
-   "question": "Which year on the back stamp?",
-   "chosen": "04 instead of 08",
-   "why": "Everything must be older than 2008; the chevron sign stands in the traffic manual of 2003, so a plate made in 2004 fits."
   }
  ],
  "open": [],
  "photo_sources": {
-  "g14-sign-face": {
-   "object": "traffic signal",
-   "source": "https://www.safetysign.com/products/8411/chevron-alignment-sign",
+  "sign-left": {
+   "object": "chevron sign on a channel post",
+   "source": "https://www.trafficsafetystore.com/shop/reversible-chevron-symbol-signs-w1-8-24-inch-by-30-inch/RS-ALU-W1-8-24Y-HI",
    "license": "unstated, reference use only"
   },
-  "g14-sign-pat99": {
-   "object": "traffic signal",
-   "source": "https://patentimages.storage.googleapis.com/pdfs/US5957425.pdf",
+  "sign-right": {
+   "object": "chevron sign on a channel post",
+   "source": "https://www.trafficsafetystore.com/shop/reversible-chevron-symbol-signs-w1-8-24-inch-by-30-inch/RS-ALU-W1-8-24Y-HI",
    "license": "unstated, reference use only"
   },
-  "g14-sign-post": {
-   "object": "traffic signal",
-   "source": "https://www.safetysign.com/products/8411/chevron-alignment-sign",
+  "sign-rear": {
+   "object": "chevron sign on a channel post",
+   "source": "https://www.tapconet.com/product/u-channel-sign-posts",
    "license": "unstated, reference use only"
   },
-  "g14-sign-kit": {
-   "object": "traffic signal",
-   "source": "https://www.safetysign.com/products/8411/chevron-alignment-sign",
+  "post-whole": {
+   "object": "chevron sign on a channel post",
+   "source": "https://www.webstaurantstore.com/lavex-6-1-12-lb-galvanized-steel-u-channel-post-for-parking-lot-sign/466CP62GAL.html",
    "license": "unstated, reference use only"
   },
-  "g14-sign-pat78": {
-   "object": "traffic signal",
-   "source": "https://patentimages.storage.googleapis.com/pdfs/US4126403.pdf",
+  "post-section": {
+   "object": "chevron sign on a channel post",
+   "source": "https://www.safetysign.com/products/8811",
+   "license": "unstated, reference use only"
+  },
+  "post-three": {
+   "object": "chevron sign on a channel post",
+   "source": "https://www.tapconet.com/product/u-channel-sign-posts",
+   "license": "unstated, reference use only"
+  },
+  "bolt-long": {
+   "object": "chevron sign on a channel post",
+   "source": "https://kent.ca/en/5-16-18-x-2-1-2-grade-5-zinc-plated-hex-cap-screw-1000081",
+   "license": "unstated, reference use only"
+  },
+  "bolt-side": {
+   "object": "chevron sign on a channel post",
+   "source": "https://kent.ca/en/5-16-18-x-2-1-2-grade-5-zinc-plated-hex-cap-screw-1000081",
+   "license": "unstated, reference use only"
+  },
+  "nut-top": {
+   "object": "chevron sign on a channel post",
+   "source": "https://kent.ca/en/5-16-18-grade-5-zinc-plated-hex-nut-1001440",
+   "license": "unstated, reference use only"
+  },
+  "nut-face": {
+   "object": "chevron sign on a channel post",
+   "source": "https://kent.ca/en/5-16-18-zinc-plated-finished-hex-nut-1009430",
+   "license": "unstated, reference use only"
+  },
+  "washer-face": {
+   "object": "chevron sign on a channel post",
+   "source": "https://kent.ca/en/5-16-zinc-plated-wide-pattern-flat-washer-1004095",
+   "license": "unstated, reference use only"
+  },
+  "washer-set": {
+   "object": "chevron sign on a channel post",
+   "source": "https://kent.ca/en/5-16-zinc-plated-wide-pattern-flat-washer-1004095",
    "license": "unstated, reference use only"
   }
  },
- "remake": "14-docks/traffic-signal"
+ "remake": "14-docks/traffic-signal",
+ "limits": [
+  {
+   "feature": "plate",
+   "original": "A board 13 to 18 mm thick with corners cut in two straight steps, chipped rim only painted.",
+   "real": "A thin aluminium sheet with truly round corners that lies on the post.",
+   "photos": [
+    "sign-left",
+    "sign-rear"
+   ],
+   "build": "Sheet 3.5 thick with round corners and small bevel, a gap to the post web, one corner bent forward."
+  },
+  {
+   "feature": "post",
+   "original": "A few flat strips with the section hinted at, holes and shadows painted on.",
+   "real": "A rolled hat section of 4 mm steel with round bends, open at both ends.",
+   "photos": [
+    "post-whole",
+    "post-section",
+    "post-three"
+   ],
+   "build": "Real hat section with wall thickness and rounded bends, holes sharp in the texture with relief."
+  },
+  {
+   "feature": "bolts, washers and nuts",
+   "original": "Missing: nothing holds the plate on the post.",
+   "real": "Two bolts with washers and nuts go through sheet and post.",
+   "photos": [
+    "post-section",
+    "sign-rear",
+    "washer-set"
+   ],
+   "build": "Hexagon heads in front, washers, nuts and thread ends behind, all as real shapes."
+  }
+ ],
+ "earlier": {
+  "none": "No earlier remake of this sign exists in the group list."
+ },
+ "shared": {
+  "places": [
+   "six bend signs along the road beside the docks",
+   "bends of roads all over the city"
+  ]
+ },
+ "class": "simple"
 }

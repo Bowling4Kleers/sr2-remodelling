@@ -50,14 +50,17 @@ def post():
   sheet('in','post',g(F),tol=.001,rows=(0,1),cols=range(N_),flat=fl(s));sheet('out','post',g(B_[::-1]),tol=.001,rows=(0,1),cols=range(N_),flat=fl(-s[::-1]))
   for i,k in enumerate((0,N_-1)):q=np.array([B_[k],F[k]] if k<1 else [F[k],B_[k]]);sheet(f'edge{i}','post',g(q),tol=.001,rows=(0,1),cols=(0,1),flat=fl((0,T_)))
   q=np.vstack([F,B_[::-1]]);poly('top','post',np.column_stack([q,0*q[:,0]+1774.]),q);poly('foot','post',np.column_stack([q,0*q[:,0]]),q*A(-1,1))
+HEX=lambda t,r:cos(pi/6)/np.cos(t%(pi/3)-pi/6) # six flat sides, corners at the full radius
 def bolts():
  for i,z in enumerate((1120.,1690.)):
   f=Fr(A(XC,YB-TH,z),A(1,0,0),A(0,0,1));k=Fr(A(XC,28.,z),A(0,0,1),A(1,0,0));n=(12,8,5,3)[lod]
-  with part(f'bolt{i}',2 if lod<2 else 3,share='bolt'):
-   turn('w','bolt',[(11.,-.5),(11.,1.6),(0.,1.6)],f,n,dens=1.4)
-   if lod<2:turn('h','bolt',[(7.6,1.2),(7.6,5.4),(6.6,6.4),(0.,6.9)] if lod<1 else [(7.6,1.2),(7.6,6.),(0,6.)],f,6,dens=1.4)
-   0 if lod>2 else turn('v','bolt',[(11.,-.5),(11.,1.6),(0.,1.6)],k,n,dens=1.4)
-   if lod<2:turn('n','bolt',[(7.6,1.2),(7.6,7.),(0.,7.)],k,6,dens=1.4)
-   if lod<1:turn('t','bolt',[(4.,6.),(4.,13.),(3.2,14.),(0.,14.3)],k,6,dens=1.4);turn('s','bolt',[(4.,-45.),(4.,1.)],k,6)
+  with part(f'washer{i}f',share='wfront'):turn('w','washer',[(11.,-.5),(11.,1.6),(0.,1.6)],f,n,dens=2.5)
+  h=(6,12,24,24)[lod]
+  if lod<3:
+   with part(f'bolt{i}_hex',2,share='bolt'):
+    turn('h','bolt',[(7.33,1.2),(7.33,5.4),(6.35,6.4),(0.,6.9)] if lod<1 else [(7.33,1.2),(7.33,6.),(0,6.)],f,h,shape=HEX,dens=1.4)
+    if lod<1:turn('t','bolt',[(4.,6.),(4.,13.),(3.2,14.),(0.,14.3)],k,6,dens=1.4);turn('s','bolt',[(4.,-45.),(4.,1.)],k,6)
+   with part(f'washer{i}b',2,share='wback'):turn('w','washer',[(11.,-.5),(11.,1.6),(0.,1.6)],k,n,dens=2.5)
+   with part(f'nut{i}_hex',2,share='nut'):turn('n','nut',[(7.33,1.2),(7.33,8.05),(0.,8.05)],k,h,shape=HEX,dens=1.4)
 def model():
  plate();post();bolts()
