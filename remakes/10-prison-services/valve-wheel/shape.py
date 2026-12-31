@@ -33,7 +33,7 @@ def spokes():
 def hub():
  q=[(12.,91),*arc(26.5,95,3.8,-86,0,4),(30.,126),*arc(24.4,130.2,5.6,-10,80,5),(12.,136.4)];n=len(q) # cast hub: soft edges as on g10-vw-wall
  with part('hub'):rev('h','iron',q,(range(n),(0,1,3,5,8,10,11),(0,1,5,8,10,11),(0,3,5,10,11))[lod],(1,3,6,8)[lod])
- bolt('nut',S0.at(0,0,136.3,17),41,16,False,'bronze',3)
+ bolt('nut',S0.at(0,0,136.3,17),41.3,13.9,False,'bronze',3)
 def stem():
  z=153.5;q=[(12.7,40. if lod<2 else 31.),(12.7,z)]
  while z<172:q+=[(10.4,z+2.5),(12.7,z+5.)];z+=5

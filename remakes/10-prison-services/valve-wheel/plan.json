@@ -35,7 +35,10 @@
   "why": "A 333 wheel is the 13 in class used on pipes of the size next to it. The photographed old wheels have the same round-topped rim, thick hub and nut on the stem.",
   "sources": [
    "https://commons.wikimedia.org/wiki/Category:Handwheels (photographed cast wheels)",
-   "https://www.mcmaster.com/products/rod-hangers (hex nut sizes)"
+   "https://www.mcmaster.com/products/rod-hangers (hex nut sizes)",
+   "https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Kitz_2412_Specification_Sheet.pdf",
+   "https://old.elkhartbrass.com/files/aa/downloads/drawings/Heavy-Duty_Hydrant_Parts.pdf",
+   "https://laurelleaffarm.com/products/antique-vintage-Eddy-fire-hydrant-valve-handle-large-industrial-cast-iron-hand-wheel-Laurel-Leaf-Farm-item-no-s1011288.htm"
   ],
   "year": "1930s",
   "period": {
@@ -96,10 +99,12 @@
  "simple": true,
  "views": {
   "front": [
+   "wheel-front",
    "g10-vw-rusty",
    "g10-vw-wall"
   ],
   "back": [
+   "wheel-rear",
    "g10-vw-hub"
   ],
   "side": [
@@ -110,6 +115,7 @@
    "g10-vw-edge"
   ],
   "underside": [
+   "valve-old",
    "g10-vw-old"
   ]
  },
@@ -124,9 +130,9 @@
    ],
    "joins": "square bore sits on the stem end, held by the nut",
    "photos": [
-    "g10-vw-rusty",
-    "g10-vw-pile",
-    "g10-vw-hub"
+    "wheel-rear",
+    "wheel-side",
+    "wheel-hub"
    ],
    "material": "Rusted cast iron",
    "details": [
@@ -146,8 +152,9 @@
    ],
    "joins": "enters the packing gland, carries the wheel",
    "photos": [
-    "g10-vw-gate",
-    "g10-vw-old"
+    "stem",
+    "valve-old",
+    "g10-vw-gate"
    ],
    "material": "Dull bronze",
    "details": [
@@ -166,8 +173,8 @@
    ],
    "joins": "seated on the pipe tee at z 0",
    "photos": [
-    "g10-vw-old",
-    "g10-vw-gate"
+    "valve-old",
+    "packing-nut"
    ],
    "material": "Rusted cast iron",
    "details": [
@@ -186,9 +193,8 @@
    ],
    "joins": "clamps the wheel on the square",
    "photos": [
-    "g10-vw-rusty",
-    "g10-vw-old",
-    "g10-vw-wall"
+    "nut-bronze",
+    "valve-old"
    ],
    "material": "Dull bronze",
    "details": [
@@ -345,20 +351,20 @@
  },
  "lods": [
   {
-   "triangles": 1494,
-   "keeps": "oval rim of 40 segments by 12, flared spokes, nuts, thread rings"
+   "triangles": 4770,
+   "keeps": "oval rim of 64 by 16, flared spokes, nuts, real thread rings"
   },
   {
-   "triangles": 816,
-   "keeps": "rim 20 by 6, nuts, thread in the relief"
+   "triangles": 1362,
+   "keeps": "rim of 32 by 12, nuts, thread in the relief"
   },
   {
-   "triangles": 436,
-   "keeps": "rim 20 by 4, hub, stem and bonnet"
+   "triangles": 424,
+   "keeps": "rim of 16 by 6, hub, both nuts, stem and bonnet"
   },
   {
-   "triangles": 264,
-   "keeps": "rim 10 by 3, two spokes and the stem"
+   "triangles": 276,
+   "keeps": "rim of 16 by 4, two spokes, hub, stem and nuts"
   }
  ],
  "steps": [
@@ -436,6 +442,51 @@
   "g10-vw-pile": {
    "object": "valve wheel",
    "source": "https://commons.wikimedia.org/wiki/File:The_Antique_Store_3_-_Get_a_Handle_on_It_(36273901073).jpg",
+   "license": "unstated, reference use only"
+  },
+  "wheel-rear": {
+   "object": "valve wheel",
+   "source": "https://laurelleaffarm.com/products/antique-vintage-Eddy-fire-hydrant-valve-handle-large-industrial-cast-iron-hand-wheel-Laurel-Leaf-Farm-item-no-s1011288.htm",
+   "license": "unstated, reference use only"
+  },
+  "wheel-front": {
+   "object": "valve wheel",
+   "source": "https://laurelleaffarm.com/products/antique-vintage-Eddy-fire-hydrant-valve-handle-large-industrial-cast-iron-hand-wheel-Laurel-Leaf-Farm-item-no-s1011288.htm",
+   "license": "unstated, reference use only"
+  },
+  "wheel-side": {
+   "object": "valve wheel",
+   "source": "https://laurelleaffarm.com/products/antique-vintage-Eddy-fire-hydrant-valve-handle-large-industrial-cast-iron-hand-wheel-Laurel-Leaf-Farm-item-no-s1011288.htm",
+   "license": "unstated, reference use only"
+  },
+  "wheel-hub": {
+   "object": "valve wheel",
+   "source": "https://laurelleaffarm.com/products/antique-vintage-Eddy-fire-hydrant-valve-handle-large-industrial-cast-iron-hand-wheel-Laurel-Leaf-Farm-item-no-s1011288.htm",
+   "license": "unstated, reference use only"
+  },
+  "stem": {
+   "object": "valve wheel",
+   "source": "https://www.webstaurantstore.com/cleveland-se50008-1-1-2-drain-valve-stem/390SE50008.html",
+   "license": "unstated, reference use only"
+  },
+  "packing-nut": {
+   "object": "valve wheel",
+   "source": "https://www.webstaurantstore.com/stero-0a-101182-nut-packing-drain-valve-brass/HPA101182.html",
+   "license": "unstated, reference use only"
+  },
+  "nut-bronze": {
+   "object": "valve wheel",
+   "source": "https://www.albanycountyfasteners.com/hex-finish-nuts-silicon-bronze-1-8-1-12-flats-x-5564-thick-3620122/",
+   "license": "unstated, reference use only"
+  },
+  "nut-bronze-top": {
+   "object": "valve wheel",
+   "source": "https://www.albanycountyfasteners.com/hex-finish-nuts-silicon-bronze-1-8-1-12-flats-x-5564-thick-3620122/",
+   "license": "unstated, reference use only"
+  },
+  "valve-old": {
+   "object": "valve wheel",
+   "source": "https://commons.wikimedia.org/wiki/File:Transformer_oil_valve_at_Massarelos_Power_Station,_Porto.jpg",
    "license": "unstated, reference use only"
   }
  },
