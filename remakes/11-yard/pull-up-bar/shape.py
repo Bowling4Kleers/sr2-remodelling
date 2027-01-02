@@ -21,6 +21,9 @@ def model():
     with part('weldlow'+nm,0):bead('w',Q,Fr((x,213,148.5),(1,0,0),(0,0,1)),4.5)
     with part('weldup'+nm,0):bead('w',Q,Fr((x,83.5,278),(1,0,0),(0,1,0)) if 0 else Fr((x,83.5,278),(-1,0,0),(0,1,0)),4.5)
     with part('weldbar'+nm,0):turn('w','weld',[(26.,-.6),(23.5,2.8),(20.,6.)],Fr((s*(X-24.5),BY,BZ),(0,-s,0),(0,0,1)),24,tol=.8,dens=1.2)
-  for i,z in enumerate((42.,222.,512.)):bolt(f'bolt{nm}{i}',Fr((x,213.4,z),(1,0,0),(0,0,1)).at(0,0,0,(11,37,52)[i]+(17 if s>0 else 0)),af=18.,h=8.,kind='bolt',upto=3)
+  for i,z in enumerate((42.,222.,512.)):
+   f=Fr((x,213.4,z),(1,0,0),(0,0,1)).at(0,0,0,(11,37,52)[i]+(17 if s>0 else 0));bolt(f'bolt{nm}{i}',f.at(0,0,1.6 if lod==1 else 2.5),af=18.,h=8.4 if lod==1 else 7.5,washer=False,kind='bolt',upto=3) # M12: 18 across, 7.5 high, washer 24 x 2.5
+   if lod<2:
+    with part(f'bolt{nm}{i}',1):turn('w','bolt',[(12.,-.4),(12.,2.2),(11.7,2.5),(0,2.5)],f,24,tol=1.4 if lod<1 else 2.2)
  with part('bar'):
   k=dict(n=(24,24,24,32)[lod],shape=lambda t,r:1.,tol=.6,dens=1.1);turn('b','pipe',[(20.,-X+20),(20.,X-20)],Fr((0,BY,BZ),(0,1,0),(0,0,1)),**k)

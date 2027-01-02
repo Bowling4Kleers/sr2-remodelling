@@ -50,13 +50,13 @@ def weld(p,w):
  return c,r,m,h,s
 def bolt(p,w):
  a=n(p.S('PaintedMetal014','Roughness',4,3));c=full(p,(150,149,145))*(1+.04*a)[...,None];r=.42+.05*a;m=np.full(p.shape,.9,'f');h=.5+.02*a;s=p.slope('Rust004',4.,10.,3)
- if w:G2,G3,G4=[grain(p,a_,b) for a_,b in((6,24),(7,8),(8,3.))];k=step(.6*G2+.6*G3+.4*G4-.4*p.crest,-.9,.6);c=c*(1-.9*k)[...,None]+rusted(p,G2,G3,G4)*(.9*k)[...,None];r=r+.35*k;m=m*(1-.92*k);return dirt(p,soil(p),c,sat(r),sat(m),h,s,grime=(52,44,38),dust=(140,132,118))
+ if w:G2,G3,G4=[grain(p,a_,b) for a_,b in((6,24),(7,8),(8,3.))];k=step(.6*G2+.6*G3+.4*G4-.4*p.crest,.5,2.);c=c*np.clip(1+.20*grain(p,9,2.6)+.10*G4,.45,1.5)[...,None];c=c*(1-.75*k)[...,None]+rusted(p,G2,G3,G4)*(.75*k)[...,None];r=r+.35*k;m=m*(1-.92*k);return dirt(p,soil(p),c,sat(r),sat(m),h,s,grime=(52,44,38),dust=(140,132,118))
  return c,r,m,h,s
 def pipe(p,w):
- x=np.abs(p.x);a=n(p.S('PaintedMetal014','Roughness',3,3));c=full(p,(172,173,181))*(1+.03*a)[...,None];r=.34+.05*a;m=np.full(p.shape,.6,'f');h=.5+.015*a;s=p.slope('Plastic004',4.,6.,3)
+ x=np.abs(p.x);a=n(p.S('PaintedMetal014','Roughness',3,3));c=full(p,(172,173,181))*(1+.03*a)[...,None];r=.34+.05*a;m=np.full(p.shape,.85,'f');h=.5+.015*a;s=p.slope('Plastic004',4.,6.,3)
  if not w:return c,r,m,h,s
  p.ao=np.maximum(p.ao,.4);ang=np.arctan2(p.z-BZ,p.y-BY)*20;g=[cv.remap(cv.GaussianBlur(np.random.default_rng(i).standard_normal((512,512),dtype='f'),(0,0),1.1)*3.9,np.float32((p.x/mm*2+256)%510),np.float32((ang/mm*2+256)%510),cv.INTER_LINEAR) for i,mm in((5,120),(6,34),(7,11),(8,4.))];G1,G2,G3,G4=g
- grip=step(x,130,190)*step(-x,-470,-425);e=.5*G1+.45*G2+.4*G3+.3*G4-1.7*grip+.8*step(x,462,490)-.45;k=step(e,.55,1.6);R=rusted(p,G2,G3,G4);c=c*(1-.88*k)[...,None]+R*(.88*k)[...,None];r=r+.36*k;m=m*(1-.92*k);h=h+.03*k*G4
+ grip=step(x,130,190)*step(-x,-470,-425);e=.5*G1+.45*G2+.4*G3+.3*G4-1.7*grip+.8*step(x,462,490)-.6;k=step(e,.55,1.6);R=rusted(p,G2,G3,G4);c=c*(1-.88*k)[...,None]+R*(.88*k)[...,None];r=r+.36*k;m=m*(1-.92*k);h=h+.03*k*G4
  t=step(G2+.5*G3,-.2,1.4)*(1-k);c=mix(c,.25*t,(146,145,147));r=r+.08*t;r=r-.06*grip;c=mix(c,.22*grip*step(G3+.6*G4,.2,1.4),(96,86,76))
  tp=step(np.abs(p.x+196),24,22)*step(G2+.8*G3+.5*G4,.6,1.);c=mix(c,.85*tp,(58,55,52));r=r*(1-tp)+.85*tp;m=m*(1-tp);h=h+.08*tp # rest of old cloth tape
  return dirt(p,soil(p),c,sat(r),sat(m),h,s,grime=(56,48,41),dust=(146,140,128))
