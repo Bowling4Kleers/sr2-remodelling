@@ -74,7 +74,7 @@ def ink():
  A_=np.maximum(np.maximum(_K['k'],_K['g']),_K['r']);_K['old']=cv.GaussianBlur(A_,(0,0),2.2);return _K
 def board(p,w):
  K=ink();u,v=(1499-p.x).astype('f'),(1598-p.z).astype('f');at=lambda m,a,b:cv.remap(m,np.float32(a*Q),np.float32(b*Q),cv.INTER_LINEAR,borderMode=cv.BORDER_CONSTANT)
- G=[grain(p,20+i,g) for i,g in enumerate((420,130,40,11,3.))];ed=np.minimum(np.minimum(u,2998-u),np.minimum(v,1546-v));c=full(p,(222,222,219))*(1+.010*G[0]+.008*G[1]+.004*G[3])[...,None]
+ G=[grain(p,20+i,g) for i,g in enumerate((420,130,40,11,3.))];ed=np.minimum(np.minimum(u,2998-u),np.minimum(v,1560-v));c=full(p,(222,222,219))*(1+.010*G[0]+.008*G[1]+.004*G[3])[...,None]
  c=mix(c,.30*np.exp(-np.maximum(ed,0)/75),(186,184,176));H=.05*G[2]+.03*G[3]+.018*G[4];r=.27+.02*G[2]+.012*G[4]
  sm=step(soft(30,(u*.94+v*.34)/300,(v*.94-u*.34)/46)+.6*G[1],.8,2.3);c=mix(c,.20*sm,(176,181,188)) # eraser went over it slightly downhill
  g=at(K['old'],2700-u*1.13,v*1.2-120)*step(G[1]+.3*G[2],-.5,1.2)+.7*at(K['old'],u*1.3-900,v*1.25+260)*step(-G[1]+.3*G[2],-.2,1.4);c=mix(c,.085*sat(g),(120,126,136));r=r+.05*sm+.03*sat(g)
@@ -82,7 +82,7 @@ def board(p,w):
  j=1-step(np.abs(u-1499),.35,.9);c=mix(c,.55*j,(120,120,116));H=H-.4*j;s=folds(p,H)
  if not w:return c,r,0*r,.5+.02*H,s
  sc_=step(soft(40,u/60,v/1.1)+.8*soft(41,u/220,v/160)+.5*step(v,900,1500),3.0,3.6);c=mix(c,.16*sc_,(150,150,148));r=r+.08*sc_+.05*G[0]+.045*G[1]
- dust=step(v,1500,1546)*step(G[2]+.5*G[3],-.6,1.4);c=mix(c,.25*dust,(140,146,148));q=soil(p);q.dust=.2*q.dust;q.grime=.35*q.grime;return dirt(p,q,c,sat(np.clip(r,.12,.8)),0*r,.5+.02*H,s,grime=(120,118,110),dust=(196,196,192))
+ dust=step(v,1514,1560)*step(G[2]+.5*G[3],-.6,1.4);c=mix(c,.25*dust,(140,146,148));q=soil(p);q.dust=.2*q.dust;q.grime=.35*q.grime;return dirt(p,q,c,sat(np.clip(r,.12,.8)),0*r,.5+.02*H,s,grime=(120,118,110),dust=(196,196,192))
 def alu(p,w):
  G=[grain(p,50+i,g) for i,g in enumerate((260,70,20,5.))];n=np.abs(p.N);al=np.where(np.abs(p.x)>1498,p.z,p.x).astype('f');cr=np.where(np.abs(p.x)>1498,p.x,p.z+p.y).astype('f') # brushed along the profile
  b=soft(60,al/420,cr/.7)+soft(61,al/200,cr/.4);c=full(p,(126,130,135))*(1+.015*G[0]+.015*G[1]+.012*G[2]+.011*b)[...,None];H=.018*b+.02*G[3];r=.44+.03*b+.02*G[3];m=np.full(p.shape,.55,'f');s=folds(p,H)
@@ -94,19 +94,20 @@ def alu(p,w):
  q=soil(p);q.dust=.25*q.dust;q.grime=.3*q.grime;return dirt(p,q,c,sat(np.clip(r,.25,.9)),m,.5+.02*H,s,grime=(62,62,62),dust=(150,150,146))
 def galv(p,w):
  "Even zinc sheet: only a fine spangle, faint rolling lines, no clouds."
- a,b=soft(90,p.x/14,p.z/14),soft(91,p.x/500,p.z/2.2);c=full(p,(138,142,146))*(1+.010*np.round(2*a)/2+.008*b)[...,None];H=.004*a+.006*b;r=.46+.006*a+.004*b
+ a,b=soft(90,p.x/14,p.z/14),soft(91,p.x/500,p.z/2.2);c=full(p,(138,142,146))*(1+.016*np.round(2*a)/2+.009*b)[...,None];H=.004*a+.006*b;r=.46+.006*a+.004*b
  if w:p.ao=np.maximum(p.ao,.6);c=c*(.75+.25*p.ao)[...,None]
  return c,r,np.full(p.shape,.35,'f'),.5+.02*H,folds(p,H)
+def zinc(p,w):return galv(p,w) # the two hanger screws wear the same zinc as the hangers
 def plain(p,w,q,rough,sd,k=.02):
  G=[grain(p,sd+i,g) for i,g in enumerate((30,9,2.5))];c=full(p,q)*(1+.03*G[0]+.03*G[1]+.03*G[2])[...,None];H=k*(G[1]+G[2]);r=rough+.03*G[1]+.02*G[2];s=folds(p,H)
  if w:
   p.ao=np.maximum(p.ao,.5);e=step(p.crest+.3*G[1],.5,1.);c=mix(c,.25*e,tuple(min(255,int(v*1.25+22)) for v in q));r=r+.05*G[0];a=soil(p);a.dust=.4*a.dust;a.grime=.5*a.grime;return dirt(p,a,c,sat(np.clip(r,.2,.97)),0*r,.5+.02*H,s,grime=(50,50,50),dust=(150,150,146))
  return c,r,0*r,.5+.02*H,s
-def cap(p,w):return plain(p,w,(74,77,81),.5,120)
 def grip(p,w):return plain(p,w,(44,46,52),.45,130)
 def felt(p,w):
- a=plain(p,w,(96,98,102),.92,140,.12);return a
+ "Black wool felt: short loose fibres, light ones over dark ones."
+ a=plain(p,w,(40,41,44),.92,140,.12);h=.9*grain(p,160,1.)+.8*grain(p,161,1.7)+.4*grain(p,162,4.);return (a[0]*np.clip(1+.42*h,.35,2.4)[...,None],*a[1:])
 def pen(p,w):
- i=np.clip(np.searchsorted((-179,300),p.x.mean()),0,2);q=((26,26,29),(18,140,58),(196,28,26))[i];o=plain(p,w,(222,222,218),.36,150);x0=(-250,-108,690)[i];l=np.abs(p.x-x0)
- on=(1-step(l,39.6,40.4))+(step(l,116.6,117.2));bd=step(l,52,53)*(1-step(l,100,101));c=mix(o[0],sat(on+.88*bd),q);return (c,*o[1:])
+ i=np.clip(np.searchsorted((-114,300),p.x.mean()),0,2);q=((40,38,40),(0,166,58),(226,54,46))[i];o=plain(p,w,(246,246,242),.36,150,.008);x0=(-250,-108,690)[i];l=np.abs(p.x-x0)
+ on=(1-step(l,42.6,43.2))+(step(l,123.8,124.2));c=mix(o[0],sat(on),q);return (c,*o[1:])
 if __name__=='__main__':run(globals())

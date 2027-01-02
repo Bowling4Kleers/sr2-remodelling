@@ -109,34 +109,22 @@
  ],
  "views": {
   "front": [
-   "g9-board-front"
+   "gh-frame"
   ],
   "side": [
-   "g9-board-profile"
+   "gh-sheet",
+   "tray-profile"
   ],
   "top": [
-   "g9-board-mount"
+   "gh-sheet",
+   "tray-section"
   ],
-  "back": {
-   "none": "No photo of a board from behind could be found.",
-   "tried": [
-    "vintage classroom whiteboard 4 x 10 porcelain steel aluminum frame marker tray back view wall clips mounting installation instructions",
-    "Claridge OR Ghent markerboard installation instructions Z clip hanger map rail aluminum trim section marker tray end cap pdf",
-    "whiteboard covered in ghosting dry erase marker writing stains old classroom photo close up",
-    "back of whiteboard aluminum frame rear galvanized steel backing hanging clip corner photo dry erase board reverse side"
-   ],
-   "instead": "Plain galvanized sheet behind the frame lips with two hangers at the top; the original wrongly repeats the front mirrored there."
-  },
-  "underside": {
-   "none": "No photo was found that shows the marker tray from below.",
-   "tried": [
-    "vintage classroom whiteboard 4 x 10 porcelain steel aluminum frame marker tray back view wall clips mounting installation instructions",
-    "Claridge OR Ghent markerboard installation instructions Z clip hanger map rail aluminum trim section marker tray end cap pdf",
-    "whiteboard covered in ghosting dry erase marker writing stains old classroom photo close up",
-    "back of whiteboard aluminum frame rear galvanized steel backing hanging clip corner photo dry erase board reverse side"
-   ],
-   "instead": "Underside after the Ghent side cut: flat tray sheet, step to the wall leg, end caps, four wall screws."
-  }
+  "back": [
+   "back-sheet"
+  ],
+  "underside": [
+   "gh-sheet"
+  ]
  },
  "parts": [
   {
@@ -149,8 +137,8 @@
    ],
    "joins": "held in the frame groove",
    "photos": [
-    "g9-board-front",
-    "g9-board-profile"
+    "gh-frame",
+    "gh-sheet"
    ],
    "material": "White board enamel",
    "details": [
@@ -168,8 +156,8 @@
    ],
    "joins": "corner keys, small screws behind",
    "photos": [
-    "g9-board-front",
-    "g9-board-profile"
+    "gh-frame",
+    "gh-sheet"
    ],
    "material": "Dull aluminum frame",
    "details": [
@@ -179,39 +167,21 @@
   },
   {
    "id": "tray",
-   "shape": "Marker tray over the whole width with a raised bead near the wall and rounded front lip.",
+   "shape": "Thin aluminum profile 1.8 thick over the whole width: back wall 47 high, channel for the board, floor with two low ribs, rounded front lip 12 high, ends sawn off.",
    "size_mm": [
     3070,
-    55,
-    14
+    103,
+    47
    ],
-   "joins": "screwed to the wall below the frame",
+   "joins": "board stands in its channel, back wall screwed to the building",
    "photos": [
-    "g9-board-profile",
-    "g9-board-mount"
+    "tray-profile",
+    "tray-section"
    ],
    "material": "Dull aluminum frame",
    "details": [
-    "bead 5 high",
-    "marker dust in the corner"
-   ]
-  },
-  {
-   "id": "tray-caps",
-   "shape": "Rounded plastic end caps 12 thick that close both ends of the tray profile and follow its lip.",
-   "size_mm": [
-    12,
-    55,
-    18
-   ],
-   "joins": "pushed into the tray profile",
-   "photos": [
-    "g9-board-mount",
-    "g9-board-profile"
-   ],
-   "material": "Grey plastic caps",
-   "details": [
-    "left one sits 1 open"
+    "ribs 21.2 apart",
+    "last rib 11.9 from the lip"
    ]
   },
   {
@@ -224,8 +194,8 @@
    ],
    "joins": "one screw in the frame, one in the wall",
    "photos": [
-    "g9-board-mount",
-    "g9-board-profile"
+    "hangers",
+    "gh-sheet"
    ],
    "material": "Dull aluminum frame",
    "details": [
@@ -242,7 +212,8 @@
    ],
    "joins": "loose in the tray",
    "photos": [
-    "g9-board-mount"
+    "markers",
+    "marker-open"
    ],
    "material": "Eraser felt",
    "details": [
@@ -254,20 +225,25 @@
  "fasteners": [
   {
    "id": "hanger-screws",
-   "type": "pan head screw no. 8",
-   "head": "dome 8 across",
+   "type": "sheet metal screw no. 8 x 1/2 in",
+   "head": "pan",
    "drive": "Phillips",
    "finish": "zinc",
    "size_mm": [
-    8,
-    8,
-    3
+    8.1,
+    8.1,
+    2.3
    ],
-   "count": 4,
-   "where": "two on each hanger",
+   "count": 2,
+   "where": "one on top of each hanger",
    "photos": [
-    "g9-board-mount",
-    "g9-board-profile"
+    "hangers",
+    "gh-sheet"
+   ],
+   "known": "published",
+   "source": "https://www.albanycountyfasteners.com/phillips-pan-head-sheet-metal-screws-zinc-8-x-1-12-8200-006-0092/",
+   "pieces": [
+    "scr*"
    ]
   }
  ],
@@ -285,7 +261,8 @@
     560
    ],
    "place": "lower left",
-   "sits": "black marker, hand written"
+   "sits": "black marker, hand written",
+   "only_here": false
   },
   {
    "id": "schmidt",
@@ -296,7 +273,8 @@
     520
    ],
    "place": "under the black line",
-   "sits": "green marker, hand written"
+   "sits": "green marker, hand written",
+   "only_here": false
   },
   {
    "id": "crossbow",
@@ -307,7 +285,8 @@
     800
    ],
    "place": "upper right",
-   "sits": "black and red marker"
+   "sits": "black and red marker",
+   "only_here": false
   }
  ],
  "materials": [
@@ -504,19 +483,19 @@
  },
  "lods": [
   {
-   "triangles": 828,
+   "triangles": 1400,
    "keeps": "tray profile, caps, hangers, eraser and markers"
   },
   {
-   "triangles": 432,
+   "triangles": 480,
    "keeps": "tray simple, no hangers"
   },
   {
-   "triangles": 236,
+   "triangles": 120,
    "keeps": "frame as four strips"
   },
   {
-   "triangles": 92,
+   "triangles": 24,
    "keeps": "box and tray"
   }
  ],
@@ -552,22 +531,47 @@
   }
  ],
  "open": [],
- "photo_sources": {
-  "g9-board-front": {
-   "object": "big whiteboard",
-   "source": "https://madisonliquidators.com/item/magnetic-whiteboard-with-aluminum-frame/64140",
-   "license": "unstated, reference use only"
-  },
-  "g9-board-profile": {
-   "object": "big whiteboard",
-   "source": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Ghent-M4-Series-InstallationInstructions.PDF",
-   "license": "unstated, reference use only"
-  },
-  "g9-board-mount": {
-   "object": "big whiteboard",
-   "source": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Ghent-M4-Series-InstallationInstructions.PDF",
-   "license": "unstated, reference use only"
-  }
+ "remake": "9-security-and-visitors/big-whiteboard",
+ "class": "simple",
+ "earlier": {
+  "none": "No earlier remake of this board exists in the group list."
  },
- "remake": "9-security-and-visitors/big-whiteboard"
+ "shared": {
+  "places": [
+   "visitor rooms",
+   "briefing rooms",
+   "classrooms and offices of the city"
+  ]
+ },
+ "limits": [
+  {
+   "feature": "writing",
+   "original": "Words and drawing in a picture of 256 x 128 dots, blurred, mirrored on the back.",
+   "real": "Streaky strokes of a felt tip, faint rests of older words.",
+   "photos": [
+    "g9-wb-ink"
+   ],
+   "build": "Every stroke redrawn at 2 dots per mm, back plain."
+  },
+  {
+   "feature": "tray",
+   "original": "A plain box along the lower edge.",
+   "real": "Thin profile with ribs and a lip, things lying in it.",
+   "photos": [
+    "tray-profile",
+    "g9-wb-tray"
+   ],
+   "build": "Real section with two ribs and lip, eraser and three markers in it."
+  },
+  {
+   "feature": "back",
+   "original": "The front picture once more, mirrored.",
+   "real": "Galvanized sheet inside the frame, hung on brackets.",
+   "photos": [
+    "back-sheet",
+    "hangers"
+   ],
+   "build": "Zinc sheet set into the frame, two slotted brackets with a screw."
+  }
+ ]
 }
