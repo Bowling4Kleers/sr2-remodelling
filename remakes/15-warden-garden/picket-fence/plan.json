@@ -30,9 +30,11 @@
   ]
  },
  "counterpart": {
-  "variant": "Pointed top 1x6 wood picket fence section on a 4x4 post in a poured concrete footing, 42 to 48 in height class",
-  "why": "The old painted fences in the photos have the same pointed flat pickets, two back rails and square posts, and the pulled post shows the lump of concrete that SR2 uses as base.",
+  "variant": "Wood picket fence section: 4 x 4 in post, two flat rails, ten pointed boards",
+  "why": "Pointed top pickets on two flat rails with a 4 x 4 in post are sold and drawn like this to this day; the drawing W4-P16 shows the same build with round tops. The boards of the game are wider (136 against 89 mm).",
   "sources": [
+   "https://www.homedepot.com/p/ProWood-3-8-in-x-3-3-8-in-x-40-1-4-in-Western-Red-Cedar-Pointed-Top-Wood-Fence-Picket-18-Pack-243756/206755904",
+   "https://cdn.shopify.com/s/files/1/2393/7423/files/Wood_-_4-ft_Picket_Fence.pdf",
    "https://www.istockphoto.com/photos/old-painted-peeling-white-picket-fence",
    "https://www.istockphoto.com/photos/old-white-fence",
    "https://www.learnalongwithme.com/replacing-rotten-fence-posts/"
@@ -124,25 +126,24 @@
  ],
  "views": {
   "front": [
-   "g15-picket-row",
-   "g15-picket-new",
-   "g15-picket-bare"
+   "g15-pf-pickets",
+   "hd-fence",
+   "g15-pf-paint"
   ],
   "back": [
-   "g15-picket-back",
-   "g15-picket-rail"
+   "hd-board",
+   "g15-pf-paint"
   ],
   "side": [
-   "g15-picket-post",
-   "g15-picket-bare"
+   "g15-pf-post",
+   "g15-pf-paint"
   ],
   "top": [
-   "g15-picket-paint",
-   "g15-foot-top"
+   "g15-pf-paint",
+   "w4p16"
   ],
   "underside": [
-   "g15-foot-pulled",
-   "g15-foot-broken"
+   "w4p16"
   ]
  },
  "parts": [
@@ -156,9 +157,9 @@
    ],
    "joins": "stands in the concrete, rails nailed on its back face",
    "photos": [
-    "g15-picket-post",
-    "g15-picket-new",
-    "g15-foot-top"
+    "g15-pf-post",
+    "hd-fence",
+    "w4p16"
    ],
    "material": "BeigeWhitePaint",
    "details": [
@@ -176,9 +177,8 @@
    ],
    "joins": "two nails into each rail",
    "photos": [
-    "g15-picket-row",
-    "g15-picket-bare",
-    "g15-picket-paint"
+    "g15-pf-pickets",
+    "g15-pf-paint"
    ],
    "material": "BeigeWhitePaint",
    "details": [
@@ -197,8 +197,8 @@
    ],
    "joins": "nailed to the post with three nails, next section meets edge to edge",
    "photos": [
-    "g15-picket-back",
-    "g15-picket-rail"
+    "hd-board",
+    "g15-pf-paint"
    ],
    "material": "BeigeWhitePaint",
    "details": [
@@ -207,81 +207,64 @@
    ]
   },
   {
-   "id": "footing",
-   "shape": "Rough poured concrete lump, about six-sided, with a trowelled sloped top around the post and earth marks on its sides.",
+   "id": "nail-heads",
+   "shape": "Flat round heads 5/16 in wide, driven flush, two at each crossing of board and rail, drawn in the maps",
    "size_mm": [
-    204,
-    376,
-    176
+    7.94,
+    7.94,
+    1.5
    ],
-   "joins": "poured around the post, only the top 20 mm shows above soil",
+   "joins": "flush in the front of the boards",
    "photos": [
-    "g15-foot-top",
-    "g15-foot-pulled",
-    "g15-foot-broken"
+    "hd-fence",
+    "nail-row"
    ],
-   "material": "PierConcrete",
+   "material": "RustyNail",
    "details": [
-    "2 mm shrink gap around the wood",
-    "small stones visible in broken sides"
+    "small dent round the head",
+    "thin rust run below"
    ]
   },
   {
-   "id": "stub",
-   "shape": "Rest of the post in the footing after the fence is destroyed, broken with long splinters above the concrete.",
+   "id": "post-top",
+   "shape": "Four flat faces sawn at a slope of about 25 degrees on the end of the post, meeting in one low point 26 above the edges",
    "size_mm": [
     110,
     90,
-    58
+    26
    ],
-   "joins": "sits in the concrete",
+   "joins": "one piece with the post",
    "photos": [
-    "g15-foot-broken",
-    "g15-bgaz-end"
+    "g15-pf-post"
    ],
-   "material": "RawSplinters",
+   "material": "BeigeWhitePaint",
    "details": [
-    "wedge splinters 20 to 90 mm",
-    "painted skin on four sides"
+    "worn edges",
+    "end grain under the paint"
    ]
   }
  ],
  "fasteners": [
   {
    "id": "picket-nails",
-   "type": "box nail 3 x 60",
-   "head": "round flat",
-   "drive": "none",
-   "finish": "rusty with paint rests",
+   "type": "common nail 10d, 3 in long",
+   "head": "flat round",
+   "drive": "hammer driven",
+   "finish": "galvanized, rusting, rests of paint",
    "size_mm": [
-    7,
-    7,
+    7.94,
+    7.94,
     1.5
    ],
    "count": 40,
    "where": "two per picket and rail",
    "photos": [
-    "g15-picket-bare",
-    "g15-picket-paint"
-   ]
-  },
-  {
-   "id": "rail-nails",
-   "type": "common nail 4 x 90",
-   "head": "round flat",
-   "drive": "none",
-   "finish": "rusty",
-   "size_mm": [
-    9,
-    9,
-    2
+    "hd-fence",
+    "nail-row"
    ],
-   "count": 6,
-   "where": "three per rail into the post",
-   "photos": [
-    "g15-picket-back",
-    "g15-picket-rail"
-   ]
+   "known": "published",
+   "source": "https://www.doitbest.com/product/715257/do-it-10d-x-3-in-9-ga-hot-galvanized-common-nails-66-ct-1-lb-715257/",
+   "painted": "driven flush with the boards, only the flat head shows; it is in the paint with a small dent and rust below it"
   }
  ],
  "moving": [],
@@ -332,78 +315,6 @@
    ]
   },
   {
-   "name": "PierConcrete",
-   "scan": [
-    "Concrete005",
-    "concrete_moss",
-    "Concrete012"
-   ],
-   "finish": "textured",
-   "rgb": [
-    138,
-    132,
-    120
-   ],
-   "roughness": [
-    0.85,
-    0.98
-   ],
-   "uv": "Piers and step pads use box layout at 3 px per mm with another place of the scan per pier.",
-   "wear": [
-    {
-     "what": "soil splash",
-     "where": "lowest 150 mm",
-     "how": "brown dots and film, thinning upward"
-    },
-    {
-     "what": "moss",
-     "where": "north sides and top edges",
-     "how": "small dark green cushions 5 to 20 mm"
-    },
-    {
-     "what": "chipped edges",
-     "where": "top corners",
-     "how": "light raw patches 10 to 40 mm"
-    }
-   ]
-  },
-  {
-   "name": "RawSplinters",
-   "scan": [
-    "weathered_planks",
-    "Wood033",
-    "Planks033A"
-   ],
-   "finish": "textured",
-   "rgb": [
-    182,
-    148,
-    104
-   ],
-   "roughness": [
-    0.8,
-    0.95
-   ],
-   "uv": "Break face on its own patch at 5 px per mm with grain along the splinters.",
-   "wear": [
-    {
-     "what": "fresh wood",
-     "where": "middle of the break",
-     "how": "light yellow fibres"
-    },
-    {
-     "what": "rot",
-     "where": "one side of the stub",
-     "how": "dark brown soft wood"
-    },
-    {
-     "what": "dirt",
-     "where": "around the foot",
-     "how": "soil in the cracks"
-    }
-   ]
-  },
-  {
    "name": "RustyNail",
    "scan": [
     "Rust004",
@@ -443,8 +354,6 @@
  "coverage": {
   "materials and aging": [
    "BeigeWhitePaint",
-   "PierConcrete",
-   "RawSplinters",
    "RustyNail"
   ],
   "labels and print": {
@@ -461,7 +370,7 @@
    "absent": "this section has no gate"
   },
   "feet and casters": [
-   "footing"
+   "post"
   ],
   "cables and strain relief": {
    "absent": "no electric parts"
@@ -477,8 +386,8 @@
    "pickets"
   ],
   "underside": [
-   "footing",
-   "pickets"
+   "pickets",
+   "rails"
   ]
  },
  "lods": [
@@ -491,11 +400,11 @@
    "keeps": "pickets as simple boards with points, nails in the normal map"
   },
   {
-   "triangles": 214,
+   "triangles": 206,
    "keeps": "ten thin boxes, two rails, post"
   },
   {
-   "triangles": 214,
+   "triangles": 202,
    "keeps": "one cut-out card with post"
   }
  ],
@@ -533,62 +442,47 @@
   }
  ],
  "open": [],
- "photo_sources": {
-  "g15-picket-row": {
-   "object": "picket fence",
-   "source": "https://www.istockphoto.com/photos/old-painted-peeling-white-picket-fence",
-   "license": "unstated, reference use only"
-  },
-  "g15-picket-new": {
-   "object": "picket fence",
-   "source": "https://www.istockphoto.com/photos/old-white-fence",
-   "license": "unstated, reference use only"
-  },
-  "g15-picket-bare": {
-   "object": "picket fence",
-   "source": "https://www.istockphoto.com/photos/old-painted-peeling-white-picket-fence",
-   "license": "unstated, reference use only"
-  },
-  "g15-picket-back": {
-   "object": "picket fence",
-   "source": "https://gardeniaorganic.com/best-size-nails-for-fence-pickets/",
-   "license": "unstated, reference use only"
-  },
-  "g15-picket-rail": {
-   "object": "picket fence",
-   "source": "https://www.alamy.com/building-a-new-fence-worker-using-a-nail-gun-to-attach-wood-pickets-to-the-rail-for-new-fence-image349091538.html",
-   "license": "unstated, reference use only"
-  },
-  "g15-picket-post": {
-   "object": "picket fence",
-   "source": "https://www.dreamstime.com/photos-images/weathered-white-wood-surface-peeling-paint-visible-grain.html",
-   "license": "unstated, reference use only"
-  },
-  "g15-picket-paint": {
-   "object": "picket fence",
-   "source": "https://www.dreamstime.com/royalty-free-stock-photography-peeling-paint-white-picket-fence-background-vertical-boards-image30655827",
-   "license": "unstated, reference use only"
-  },
-  "g15-foot-top": {
-   "object": "picket fence",
-   "source": "https://flytrapfence.com/services/fence-post-replacement/",
-   "license": "unstated, reference use only"
-  },
-  "g15-foot-pulled": {
-   "object": "picket fence",
-   "source": "https://www.learnalongwithme.com/replacing-rotten-fence-posts/",
-   "license": "unstated, reference use only"
-  },
-  "g15-foot-broken": {
-   "object": "picket fence",
-   "source": "https://diy.stackexchange.com/questions/273549/how-can-i-repair-this-rotted-fence-post-with-footing-below-ground",
-   "license": "unstated, reference use only"
-  },
-  "g15-bgaz-end": {
-   "object": "broken gazebo",
-   "source": "https://www.alamy.com/stock-photo/texture-wood-splinters.html",
-   "license": "unstated, reference use only"
-  }
+ "remake": "15-warden-garden/picket-fence",
+ "class": "furniture",
+ "earlier": {
+  "none": "No earlier remake of this fence exists in the group list."
  },
- "remake": "15-warden-garden/picket-fence"
+ "shared": {
+  "places": [
+   "warden garden",
+   "front yards of the city",
+   "church and cemetery grounds"
+  ]
+ },
+ "limits": [
+  {
+   "feature": "boards",
+   "original": "Ten equal boards with sharp corners, painted with a stretched concrete picture.",
+   "real": "Sawn boards under brushed paint, grain showing through, worn corners, no two alike.",
+   "photos": [
+    "g15-pf-paint",
+    "hd-picket"
+   ],
+   "build": "Five different boards each used twice, worn long edges, brush lines, grain and flaking paint, one broken point."
+  },
+  {
+   "feature": "nails",
+   "original": "No nails at all.",
+   "real": "Two nails through every board into each rail.",
+   "photos": [
+    "hd-fence",
+    "nail-row"
+   ],
+   "build": "Two flat nail heads at each crossing in the paint with a thin rust run below."
+  },
+  {
+   "feature": "post top",
+   "original": "A flat top with a striped picture on it.",
+   "real": "The top of a painted post slopes to four sides so that rain runs off.",
+   "photos": [
+    "g15-pf-post"
+   ],
+   "build": "Four sloped faces, 26 mm high, within the old height."
+  }
+ ]
 }

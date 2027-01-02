@@ -32,7 +32,7 @@ def coat(p,w,a,b,seed,knots,low,nails,edge_=None):
  for na,nb in nails:nd=np.minimum(nd,np.hypot(a-na,b-nb))
  foot=np.exp(-np.maximum(low,0)/85);e=.95*soft(seed+27,a/85,b/8)+.55*soft(seed+28,a/28,b/3.6)+.35*G1+1.15*foot+.75*p.crest+.8*ga(nd,14);gone=step(e,2.05,2.17);halo=sat(cv.GaussianBlur(gone,(0,0),max(1.,1.6*p.s))*1.7)*(1-gone)
  c=mix(c,.55*ck,(92,88,74));c=mix(c,.28*halo,(112,108,92));wd=wood*np.array((.92,.93,.95),'f');c=c*(1-gone)[...,None]+wd*gone[...,None];r=r*(1-gone)+.86*gone;H=H*(1-gone)+(.75*Hw-.42)*gone-.30*ck*(1-gone)
- hd=step(4.6-nd,-.4,.4);H=H+hd*(.9-.035*nd**2)-.5*ga(nd-5.6,1.)
+ hd=step(4.-nd,-.4,.4);H=H+hd*(.9-.035*nd**2)-.5*ga(nd-5.,1.)
  c=mix(c,hd*.8,(124,112,92));s=folds(p,H);h=.5+.05*H
  if not w:return c,r,m,h,s
  p.ao=np.maximum(p.ao,.5);c=c*(1+.035*G0+.03*G1)[...,None];r=r+.045*G1+.03*G2
