@@ -61,6 +61,6 @@ def screw(p,w):
  a=sc1(p,'PaintedMetal014','Roughness',4,3);G2,G3,G4=[grain(p,i,k) for i,k in((6,20),(7,6),(8,2.4))];c=full(p,(150,149,144))*(1+.04*a)[...,None];r=.40+.05*a;m=np.full(p.shape,.9,'f');h=.55+.02*a;s=p.slope('PaintedMetal014',4.,6.,3)
  cap=np.abs(p.N[...,2])>.6 if (np.abs(p.N[...,2])>.6).mean()>.2 else np.abs(p.N[...,1])>.6;x0=float(p.x[p.on].mean());A_=p.x-x0;B_=(p.y-float(p.y[p.on].mean())) if (np.abs(p.N[...,2])>.6).mean()>.2 else p.z-float(p.z[p.on].mean());cr=np.maximum(step(np.abs(A_),.75,.45)*step(np.abs(B_),2.5,2.1),step(np.abs(B_),.75,.45)*step(np.abs(A_),2.5,2.1))*cap
  h=h-.4*cr;c=mix(c,.85*cr,(26,24,22));r=r+.3*cr;m=m*(1-.8*cr)
- if w:k=step(.6*G2+.6*G3+.4*G4-.4*p.crest+.8*cr,-.5,1.);c=c*(1-.85*k)[...,None]+rusted(p,G2,G3,G4)*(.85*k)[...,None];r=r+.35*k;m=m*(1-.9*k);return dirt(p,soil(p),c,sat(r),sat(m),h,s,grime=(52,44,38),dust=(140,132,118))
+ if w:k=step(.6*G2+.6*G3+.3*G4+.5*cr,.9,2.4);c=c*(1-.6*k)[...,None]+rusted(p,G2,G3,G4)*(.6*k)[...,None];r=r+.35*k;m=m*(1-.9*k);return dirt(p,soil(p),c,sat(r),sat(m),h,s,grime=(52,44,38),dust=(140,132,118))
  return c,r,m,h,s
 if __name__=='__main__':run(globals())

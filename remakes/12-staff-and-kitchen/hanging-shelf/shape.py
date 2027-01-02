@@ -26,10 +26,16 @@ def board():
   key=island('below',1678,515,'laminate','u',.7,M0);q=[G[0,0],G[-1,0],G[-1,-1],G[0,-1]];add(q[::-1],[(0,1,2,3)],[(a[0]+839,a[1]+245) for a in q[::-1]],key)
   for i,s in((0,-1),(len(X)-1,1)):
    L=G[i];q=[(a[1],a[2]) for a in L];T=tessellate_polygon([[Vector((*a,0)) for a in q]]);nrm=[np.cross(L[t[1]]-L[t[0]],L[t[2]]-L[t[0]])[0]*s for t in T];key=island(f'end{(s+1)//2}',541,52,'laminate','u',1.,M0);add(L,[tuple(t) if k>0 else tuple(t[::-1]) for t,k in zip(T,nrm)],np.array(q)-A(-270,B0),key)
+def hoop(name,kind,sec,path,tol,least):
+ "Bar bent to a closed loop: every corner mitred, the last row is the first one, so there is no end inside the steel."
+ P=np.asarray(path,float);n=len(P);rows=[]
+ for i in range(n+1):
+  a=unit(P[i%n]-P[i-1]);b=unit(P[(i+1)%n]-P[i%n]);t=unit(a+b);x=A(1.,0,0);y=np.cross(a,x);q=sec[:,:1]*x+sec[:,1:2]*y;rows.append(P[i%n]+q-(q@t)[:,None]*a/(a@t))
+ sheet(name,kind,np.array(rows),M0,tol,'v',1.,least,even=True)
 def brackets():
- L=rounded([(265,241.2),(-184,241.2),(188,4),(265,4)],[8,7 if lod<3 else 12,14,10],(6,4,2,2)[lod]);M=[L[-2],*L[:-1]] # start and end meet in the middle of the upper run
+ L=rounded([(265,241.2),(-184,241.2),(188,4),(265,4)],[8,7 if lod<3 else 12,14,10],(6,4,2,2)[lod]) # closed, the seam lies where a bend begins
  for b,x in enumerate(BX):
-  with part(f'loop{b}',share='loop'):along('bar','steel',ring(23,8,1.4,2) if lod<2 else ring(23,8,0),[(x,p[0],p[1]) for p in M],(1,0,0),tol=(.4,.4,.4,.15)[lod],least=(len(M) if lod>2 else 2,5 if lod>1 else 3))
+  with part(f'loop{b}',share='loop'):hoop('bar','steel',ring(23,8,1.4,2) if lod<2 else ring(23,8,0),[(x,p[0],p[1]) for p in L[:-2]],tol=(.4,.4,.4,.15)[lod],least=(len(L)-1 if lod>2 else 2,5 if lod>1 else 3))
   for j,(y,z,o) in enumerate(((261.,196.,(0,-1,0)),(261.,58.,(0,-1,0)),(176.,237.2,(0,0,-1)),(-62.,237.2,(0,0,-1)))):
-   with part(f'screw{b}{j}',share='screw'):turn('s','screw',[(5.2,-.4),(5.2,.7),(4.2,2.1),(2.2,2.9),(0,3.1)] if lod<2 else [(5.2,-.4),(4.2,2.4),(0,3.1)],Fr((x,y,z),o,(1,0,0)),n=12,tol=(.5,.9,1.6,3)[lod],least=(3,2))
+   with part(f'screw{b}{j}',share='screw'):turn('s','screw',[(4.735,-.4),(4.735,1.),(3.9,2.4),(2.1,3.2),(0,3.38)] if lod<2 else [(4.735,-.4),(3.9,2.5),(0,3.38)],Fr((x,y,z),(1,0,0),np.cross(o,(1,0,0))),n=12,tol=(.5,.9,1.6,3)[lod],least=(3,2))
 def model():board();brackets()
