@@ -34,7 +34,8 @@ def finish(p,o,k):
 SIZE=dict(A=(1880,285,43),B=(1880,284,43),C=(1880,325,43),D=(1880,285,42),E=(1880,285,42),F=(1440,274,42),L=(2145,76,141),M=(2145,76,141))
 TONE=dict(A=[(147,131,109),(125,110,90),(110,96,80)],B=[(97,84,68),(122,107,88),(107,94,77)],C=[(108,95,78),(119,104,86),(108,95,78)],D=[(114,101,82),(118,104,86),(126,112,92)],E=[(147,131,110),(122,107,88),(142,127,106)],F=[(115,102,84),(112,98,80),(99,85,69)],L=[(100,87,71),(153,136,114),(100,87,71)],M=[(100,87,71),(103,89,73),(100,87,71)])
 KNOT=dict(A=[(410,120,17),(1120,250,13),(1560,90,12)],B=[(700,140,20),(1330,230,15),(1010,75,11)],C=[(560,150,25),(1050,215,24),(1540,100,12)],D=[(330,220,13),(1390,110,16),(880,60,10)],E=[(520,90,16),(1210,240,18)],F=[(620,200,15),(1130,100,13)],L=[(480,60,15),(1010,265,18),(1650,90,13),(820,180,10),(1900,300,12)],M=[(700,250,16),(1360,70,14),(300,180,9),(1750,270,11)])
-NAIL=[(b,a+da,t) for b,A_ in(('A',(82,935,1796)),('B',(36,930,1797)),('C',(980,1795))) for a in A_ for t,da in((.18,5),(.5,-7),(.8,3))]+[('C',28,.08),('C',21,.2)]
+# nails driven flush (MIL-P-15943D: head 11.1 mm, four at each bearing point): board, mm along it, share of its width
+NAIL=[(b,a+da,t) for b,A_ in(('A',(82,935,1796)),('B',(36,930,1797)),('C',(980,1795)),('D',(84,935,1798)),('E',(84,935,1798)),('F',(493,1356))) for a in A_ for t,da in((.12,14),(.38,-16),(.63,9),(.88,-12))]+[('C',28,.08),('C',21,.2)]
 PINS=dict(L=[(1951,141+44),(2015,141+28),(2083,141+43),(1939,141+30),(2008,141+45),(2079,141+34)],M=[(2010,141+38),(1922,141+36)])
 EDGE=dict(C=[((-878,216),(937,-197)),((-720,500),(937,131))],F=[((-498,717),(941,758)),((-506,991),(933,1042))]) # long edges of the torn boards
 RAW=dict(C=(0,150),F=(0,230),M=(2145,190)) # torn ends: place, reach
@@ -48,25 +49,26 @@ def wood(p,w):
  if b_ in RAW:
   e,l=RAW[b_];d=np.abs(a-e)/l;k=step(1-d+.25*soft(sd+52,a/90,b/5.)+.1*soft(sd+53,a/40,b/2.),.15,.85);c=mix(c,.55*k,(170,149,118));fb=soft(sd+54,a/70,b/1.6);c=c*(1+.13*k*fb)[...,None];s=s+folds(p,.7*k*fb)
  if not w:return c,r,mt,h,s
- p.ao=np.maximum(p.ao,.5);c,G1,G2,G3=age(p,c,H,a,b,.9);st=np.zeros(p.shape,'f')
+ p.ao=np.maximum(p.ao,.5);c,G1,G2,G3=age(p,c,H,a,b,.9);st=np.zeros(p.shape,'f');hd=st.copy()
+ for q,x,y in NAIL:
+  if q==b_ and low==(b_ in 'DEF'):
+   dv=-b-y*W if low else b-HH-y*W;d=np.hypot(a-x,dv);st=np.maximum(st,ga(np.hypot((a-x)/2.1,dv),12)*(.7+.3*G3));k=step(d,6.1,5.1);hd=np.maximum(hd,k);h=h+.05*k-.04*ga(d-6.6,1.1) # flat head in a small dent
  if not low:
-  for q,x,y in NAIL:
-   if q==b_:st=np.maximum(st,ga(np.hypot((a-x)/2.1,b-HH-y*W),12)*(.7+.3*G3))
   for x,y in PINS.get(b_,[]):st=np.maximum(st,ga(np.hypot((a-x)/2.,b-y),13)*(.8+.3*G3))
   if b_=='L':k=step(a-1868+5*G2,-4,8)*step(2132-a+5*G2,-4,8)*(1-side);c=mix(c,.42*k,(158,138,110)) # clean print of the lost board
  c=mix(c,.6*sat(st),(48,36,28));q=np.maximum(p.crest-.25,0);c=mix(c,.28*step(q+.3*G3,.3,.9),(160,143,116))
  k=step(26-p.z+14*G2,0,30)*(p.z<44);c=mix(c,.25*k,(64,58,46)) # damp from the ground
  r=r-.07+.075*G1+.05*G2-.10*step(-G1+.5*G2,.6,1.8) # dry bleached areas against handled, smoother ones
+ c=mix(c,.92*hd,(74,58,48));mt=mt+.4*hd;r=r-.06*hd
  return finish(p,(c,r,mt,h,s),1.12)
 def end(p,w):
  b_=p.key.split('/')[0][-1];g_=np.random.default_rng(ord(b_)*7+(1 if 'end1' in p.key else 0));cx,cy=g_.uniform(-.2,1.2)*SIZE[b_][1],-g_.uniform(30,110);R=np.hypot(p.u-cx,p.v-cy)+2.5*grain(p,91,40);g=np.sin(R/2.1);G2,G3=grain(p,92,30),grain(p,93,6)
  raw=(b_=='F' and 'end0' in p.key) or (b_=='M' and 'end1' in p.key);c=full(p,(140,122,96) if raw else (104,91,74))*(1+.10*g+.05*G3)[...,None];ck=step(np.cos(np.arctan2(p.v-cy,p.u-cx)*11)+.5*G2,1.05,1.3);c=mix(c,.7*ck,(38,32,26));m=np.zeros(p.shape,'f');H=.25*g-.7*ck+.15*G3+(.6*soft(5,p.u/4,p.v/3) if raw else 0)
  o=(c,.9-.02*G3,m,.5+.04*H,folds(p,H)+p.slope('Plastic004',3.,9.,3));return finish(p,o,1.05) if w else o
 def nail(p,w):
- a=n(p.S('Plastic012A','Roughness',3.,7));G1,G2,G3,G4=[grain(p,i,g) for i,g in((71,70),(73,24),(74,9),(75,3.6))];H=.35*G2+.22*G3;c=full(p,(98,72,56))*(1+.02*a+.05*G2)[...,None];r=.52+.03*a+.03*G3;m=np.full(p.shape,.6,'f');h=.5+.01*a+.05*G2;s=p.slope('Plastic004',3.,9.,7)+folds(p,H)
+ "Wire nail left in the rain: brown rust all over, matt, darker in the corners. Color read off photos/nail-wire.jpg, taken in daylight."
+ G1,G2,G3=[grain(p,i,g) for i,g in((71,70),(73,24),(74,9))];c=full(p,(104,66,46))*(1+.035*G2+.025*G3)[...,None];H=.10*G2+.06*G3;r=.84+.02*G3;m=np.zeros(p.shape,'f');h=.5+.02*G2;s=folds(p,H)
  if '_far' in p.key:p.ao=np.full(p.shape,.95,'f')
  if not w:return c,r,m,h,s
- p.ao=np.maximum(p.ao,.5);k=step(.5*G1+.55*G2+.45*G3+.25*G4+.4*p.crease,.35,1.25);b=n(p.S('Metal049B','Roughness',2.,31));rc=full(p,(112,72,50))*(1+.05*b+.06*G3)[...,None];rc=mix(rc,.5*step(-G2+.5*G4,.2,1.6),(56,44,38));c=mix(c,.7*k,rc) if False else c*(1-.7*k)[...,None]+rc*(.7*k)[...,None];r=r+.26*k;m=m*(1-.85*k)
- e=step(1.*p.crest+.3*G3+.2*G4,.6,1.5);c=mix(c,.35*e,(118,110,102));r=r-.10*e
- return dirt(p,soil(p),c,sat(np.clip(r,.28,.95)),sat(m),h,s,grime=(36,31,26),dust=(120,111,94))
+ p.ao=np.maximum(p.ao,.5);c=mix(c,.25*step(.6*G1+.5*G2+.5*p.crease,.5,1.6),(62,42,33));c=mix(c,.12*step(p.crest+.3*G3,.6,1.5),(128,82,56));return c,sat(r),m,h,s
 if __name__=='__main__':run(globals())

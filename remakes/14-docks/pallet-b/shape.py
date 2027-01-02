@@ -1,5 +1,5 @@
 """Broken wood pallet, the wrecked brother of props/wood-pallet: three deck boards left, the middle stringer torn loose and turned, one bottom board snapped short. Millimetres.
-Every board lies on the corner points of the old model, crooked and twisted as there. New: worn edges, torn ends, nail heads, and bent nails standing where the lost board was."""
+Every board lies on the corner points of the old model, crooked and twisted as there. New: worn edges, torn ends, and bent nails standing where the lost board was: MIL-P-15943D nails, wire 4.5, head 11.1. The nails in the boards are driven flush, so they are in the paint."""
 import zlib
 # plan corners: start of the near edge, its end, end of the far edge, start of the far edge; height of the upper face at the same corners
 TOP=[('A',[(-938,-1060),(937,-919),(937,-775),(-938,-775)],[222,230,222,213]),('B',[(-886,-599),(942,-532),(931,-247),(-897,-315)],[211,222,231,222]),('C',[(-878,216),(937,-197),(937,131),(-720,500)],[222,229,222,214])]
@@ -39,20 +39,17 @@ def lumber(name,b,q,z0,z1,length):
    key=island(f'side{e}',float(arc[-1]),H,'wood','u',1,M0);add(G[[up[a],up[a+1]]].reshape(-1,3),fa([0]),[(x,k) for q in z for x,k in zip(u,q)],key)
   dn=[6,7,0,1] if not lod else [3,0];key=island('low',length,W,'wood','u',.8,M0);UV=[(a,k) for i in dn for a,k in zip(s,np.clip(np.broadcast_to(sec[i][0],(n,)),0,W))];add(G[dn].reshape(-1,3),[(a*w+j,a*w+j+1,a*w+w+j+1,a*w+w+j) for a in range(len(dn)-1) for j in range(n-1)],UV,key)
   for e,j in((0,0),(1,n-1)):key=island(f'end{e}',W,H,'end','u',1,M0);k=[(float(np.broadcast_to(t,(n,))[j]),float(np.broadcast_to(h,(n,))[j])) for t,h in sec];f=[(0,1,6,7),(1,2,5,6),(2,3,4,5)] if not lod else [(0,1,2,3)];add(G[:,j],f,k,key)
-# nail heads: board, mm along it, share of its width
-NAIL=[(b,a+da,t) for b,A_ in(('A',(82,935,1796)),('B',(36,930,1797)),('C',(980,1795))) for a in A_ for t,da in((.18,5),(.5,-7),(.8,3))]+[('C',28,.08),('C',21,.2)]
 # standing nails: place on the bar, lean direction in degrees, lean
-PIN=[(-862,884,20,8),(-846,948,205,30),(-861,1016,120,14),(866,872,250,24),(851,941,80,6),(862,1012,10,38),(-394,872,300,20),(-356,792,150,10)]
+PIN=[(-862,884,20,8,3),(-846,948,205,30,15),(-861,1016,120,14,0),(866,872,250,24,15),(851,941,80,6,0),(862,1012,10,38,15),(-394,872,300,20,9),(-356,792,150,10,0)] # last: how far it is bent over at the head
 def nails():
- for i,(b,a,t) in enumerate(NAIL):
-  _,q,z=TOP['ABC'.index(b)];q=np.array(q,float);z=np.array(z,float);a=a/1880;w=np.array([(1-a)*(1-t),a*(1-t),a*t,(1-a)*t]);x,y=w@q;h=float(w@z);f=Fr((x,y,h),(1,0,(z[1]-z[0])/1880),(0,1,(z[3]-z[0])/284))
-  with part(f'nail{i}',2,share='nail'):turn('n','nail',[(6.4,-1.5),(5.8,1.4),(0,2.6)] if lod<1 else [(6.4,-1.5),(0,2.6)],f,(8,6,4)[min(lod,2)])
- for i,(x,y,d,l) in enumerate(PIN):
+ for i,(x,y,d,l,B) in enumerate(PIN):
   d,l=radians(d),radians(l);z=A(sin(l)*cos(d),sin(l)*sin(d),cos(l));f=Fr((x,y,178.),np.cross((-sin(d),cos(d),0),z),(-sin(d),cos(d),0))
   with part(f'pin{i}',1,share='pin'):
-   m=(6,4,4)[min(lod,2)];an=np.linspace(0,2*pi,m+1);R=3.4;c=[(0,0,-6),(0,0,26),(5,0,40),(15,0,52)] if lod<1 else [(0,0,-6),(0,0,28),(15,0,52)] if lod<3 else [(0,0,-6),(9,0,52)]
-   along('s','nail',np.column_stack([R*np.cos(an),R*np.sin(an)]),np.array([f(*map(float,q)) for q in c]),f.y,tol=.001,least=(len(c),m+1));e=unit(f(10,0,12)-f.o)
-   if lod<3:turn('h','nail',[(0,-1.),(6.6,-1.),(6.6,1.4),(0,1.8)] if lod<1 else [(0,-1.),(6.6,0.),(0,1.8)],Fr(f(15.,0.,52.),np.cross(f.y,e),f.y),(8,5,4)[lod])
+   m=(6,4,4)[min(lod,2)];an=np.linspace(0,2*pi,m+1);R=2.25;c=[(0,0,-6),(0,0,26),(B/3,0,40),(B,0,52)] if lod<1 else [(0,0,-6),(0,0,28),(B,0,52)] if lod<3 else [(0,0,-6),(B*.6,0,52)]
+   if not B:c=[c[0],c[-1]]
+   along('s','nail',np.column_stack([R*np.cos(an),R*np.sin(an)]),np.array([f(*map(float,q)) for q in c]),f.y,tol=.001,least=(len(c),m+1));e=unit(f(B*2/3,0,12)-f.o)
+  if lod<3:
+   with part(f'pinhead{i}',1,share='pinhead'):turn('h','nail',[(2.25,-3.6),(3.,-1.9),(4.65,-.9),(5.29,-.64),(5.55,0),(5.29,.64),(4.65,.9),(0,1.1)] if lod<1 else [(0,-1.),(5.55,0.),(0,1.6)],Fr(f(float(B),0.,52.),np.cross(f.y,e),f.y),(12,5,4)[lod],tol=.05 if lod<1 else 1.)
 def model():
  for i,(b,q,z) in enumerate(TOP):lumber(f'top{i}',b,q,177.5,z,1880)
  for i,(b,q) in enumerate(BAR):lumber(f'bar{i}',b,q,37,178,2145)
